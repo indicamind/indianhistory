@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and the End of the Rains"
-excerpt: "Rama restores Sugriva to his throne. When autumn comes and there is still no word of the search for Sita, he sends Lakshmana to Kishkindha."
+title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and Lakshmana’s Visit"
+excerpt: "Rama restores Sugriva to his throne. As autumn sets in, he sends Lakshmana to Kishkindha to ask why the search for Sita has yet to begin."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 1355
+publishedThroughVerse: 1443
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
@@ -22,7 +22,9 @@ Vali calls Sugriva to his side. He gives his brother the golden necklace and ask
 
 Sugriva is crowned in Kishkindha and names Angada his heir. Rama and Lakshmana shelter in a mountain cave. As the rains fill the streams and the cries of peacocks sound over the hills, Rama wonders how Sita is enduring the season alone. [1]
 
-The rains end. Hanuman reminds Sugriva of his promise and the king sends for his forces. On the mountain, Rama still waits for word. He sends Lakshmana to confront Sugriva. This translation covers Kishkindha Kanda 4.1.1–4.31.51, entries 4.1–4.1355 in this reader. [1]
+The rains end. Hanuman reminds Sugriva of his promise and the king sends for his forces. On the mountain, Rama still waits for word. He sends Lakshmana to confront Sugriva. [1]
+
+Hanuman tells Sugriva why the brothers are angry. When Lakshmana reaches the palace, Sugriva sends Tara to meet him. This translation covers Kishkindha Kanda 4.1.1–4.33.66, entries 4.1–4.1443 in this reader. [1]
 
 ## 4.1
 
@@ -13574,6 +13576,886 @@ The king is to bring his household to the gate in a public gesture of respect.
 
 Their closing advice repeats the obligation Hanuman had already brought to Sugriva’s attention.
 
+## 4.1356
+
+### Meaning
+
+Hearing Angada’s words and learning that Lakshmana was angry, self-possessed Sugriva rose from his seat along with his ministers.
+
+### Explanation
+
+Only now does the warning brought by Angada draw a response from the king.
+
+## 4.1357
+
+### Meaning
+
+Skilled in counsel and thoroughly versed in deliberation, he weighed what mattered most and addressed those advisers, themselves experts in counsel.
+
+### Explanation
+
+The repetition of *mantra*, counsel, brings out what the king and his ministers have in common.
+
+## 4.1358
+
+### Meaning
+
+“I have said nothing wrong and done nothing wrong either. I wonder why Lakshmana, Raghava’s brother, is angry.
+
+### Explanation
+
+Sugriva considers what he has said and done without considering what he has left undone.
+
+## 4.1359
+
+### Meaning
+
+“People ill-disposed to me, enemies always looking for an opening, must have told Raghava’s younger brother of faults I never committed.
+
+### Explanation
+
+The king suspects that someone has tried to break up the alliance.
+
+## 4.1360
+
+### Meaning
+
+“Here each of you must use his judgment and proceed in due order. First take time to find out precisely what is on his mind.
+
+### Explanation
+
+Sugriva asks the whole council to take part in determining Lakshmana’s intentions.
+
+## 4.1361
+
+### Meaning
+
+“I am certainly not afraid of Lakshmana or of Raghava. But a friend angry without cause is bound to give one alarm.
+
+### Explanation
+
+The king distinguishes fear of either brother from alarm at the prospect of losing a friend.
+
+## 4.1362
+
+### Meaning
+
+“It is easy enough to make a friend. Keeping one is hard. Minds are changeable and even a trifle can break affection.
+
+### Explanation
+
+Keeping friends was the first outstanding duty Hanuman named for the new king at 4.1197.
+
+## 4.1363
+
+### Meaning
+
+“That is the reason for my fear. What noble Rama has done for me I can never repay.”
+
+### Explanation
+
+Sugriva understands how great a debt he owes even as he searches for a cause of offence.
+
+## 4.1364
+
+### Meaning
+
+When Sugriva had spoken, Hanuman, foremost of the vanaras, stood among the vanara ministers and gave his own view of the matter.
+
+### Explanation
+
+Hanuman answers the king’s request for an assessment of the brothers’ motives.
+
+## 4.1365
+
+### Meaning
+
+“Lord of the vanara hosts, it is no wonder at all that you remember the great kindness done for you with such affection.
+
+### Explanation
+
+Hanuman begins by accepting the king’s declaration of gratitude.
+
+## 4.1366
+
+### Meaning
+
+“The hero Raghava cast all fear far away and for your sake killed Vali, whose prowess was equal to Indra’s.
+
+### Explanation
+
+Hanuman names both the service Rama did and the danger he faced in doing it.
+
+## 4.1367
+
+### Meaning
+
+“It is his very friendship that has made Raghava angry. There is no doubt of it. He has sent his brother Lakshmana, bringer of prosperity.
+
+### Explanation
+
+Friendship gives Rama grounds for expecting more from Sugriva.
+
+## 4.1368
+
+### Meaning
+
+“Best of judges of the time, you have been careless and lost track of it. Auspicious autumn has begun, dark with seven-leaved trees in flower.
+
+### Explanation
+
+The address takes *kalavidām* in the sense of *kālavidām*, ‘of those who know the time’. Hanuman points to the trees Rama has also seen in bloom.
+
+## 4.1369
+
+### Meaning
+
+“The sky has lost its clouds. The planets and stars shine clear. Clear too are all the quarters, the rivers and the lakes.
+
+### Explanation
+
+The signs of autumn are plain in the sky and on the ground alike.
+
+## 4.1370
+
+### Meaning
+
+“The time for a campaign has come and you have failed to notice, chief of vanaras. Clearly it is because you have been negligent that Lakshmana has come here.
+
+### Explanation
+
+Hanuman finds a reason for the visit in Sugriva’s own conduct.
+
+## 4.1371
+
+### Meaning
+
+“You must put up with harsh words from noble Raghava, even through another man’s mouth. His wife has been stolen and he is in distress.
+
+### Explanation
+
+Lakshmana comes with a message that carries the authority and anguish of Rama himself.
+
+## 4.1372
+
+### Meaning
+
+“You are at fault. I see no course open to you but to join your hands and appease Lakshmana.
+
+### Explanation
+
+Hanuman recommends a personal act of submission before any argument about the delay.
+
+## 4.1373
+
+### Meaning
+
+“Ministers appointed to office must tell a king what is good for him. That is why I put fear aside and speak my settled conviction.
+
+### Explanation
+
+Hanuman explains why the duty of his office requires him to speak frankly.
+
+## 4.1374
+
+### Meaning
+
+“Raghava in anger could lift his bow and bring the whole world under his control, gods, asuras and gandharvas included.
+
+### Explanation
+
+Hanuman measures the consequences of offending an ally with such power.
+
+## 4.1375
+
+### Meaning
+
+“One should never anger a man one will have to appease again, least of all when one remembers his past kindness and feels gratitude for it.
+
+### Explanation
+
+The trouble of making peace is itself a reason to avoid breaking it.
+
+## 4.1376
+
+### Meaning
+
+“King, go with your son and your friends, bow your head to him and stand by your agreement, subject to his will as a wife is to her husband’s.
+
+### Explanation
+
+The comparison makes clear how fully Hanuman expects Sugriva to yield.
+
+## 4.1377
+
+### Meaning
+
+“Lord of the vanaras, you must not dismiss the command of Rama and his younger brother even in thought. Your own mind will come to know the human strength of this Raghava, radiant as the king of the gods.”
+
+### Explanation
+
+The syntax of the last line is uneven. The reading here keeps the contrast between Raghava’s human strength and his likeness to Indra.
+
+## 4.1378
+
+### Meaning
+
+Then Lakshmana, slayer of enemy heroes, received word in reply and entered the lovely cavern of Kishkindha on Rama’s orders.
+
+### Explanation
+
+The long wait at the gate ends when word comes back to Lakshmana.
+
+## 4.1379
+
+### Meaning
+
+At the sight of Lakshmana all the great, powerful vanaras on guard at the gate stood with palms joined.
+
+### Explanation
+
+The guardians who took up weapons at his approach now greet him respectfully.
+
+## 4.1380
+
+### Meaning
+
+But when they saw Dasharatha’s son breathing hard in his anger the vanaras took fright and made no move to surround him.
+
+### Explanation
+
+The guards leave the angry visitor a clear path into the city.
+
+## 4.1381
+
+### Meaning
+
+Radiant Lakshmana looked upon that great, wonderful cavern of jewels, lovely with flowering groves and strewn with precious stones.
+
+### Explanation
+
+Inside the rocky entrance lies a whole city with groves of its own.
+
+## 4.1382
+
+### Meaning
+
+Mansions and palaces crowded it. Jewels of every kind adorned it, and so did flowering trees that bore as fruit whatever one might wish for.
+
+### Explanation
+
+The trees promise a bounty as astonishing as the wealth of the buildings.
+
+## 4.1383
+
+### Meaning
+
+The vanaras gave it beauty too, sons of gods and gandharvas, pleasing to look upon in their heavenly garlands and robes, able to take any form they wished.
+
+### Explanation
+
+The splendour of the inhabitants reflects their celestial parentage.
+
+## 4.1384
+
+### Meaning
+
+Sandalwood, aloeswood and lotuses filled it with sweet fragrance. The scent of maireya wine and honey liquor delighted those on the great roads.
+
+### Explanation
+
+Lakshmana can smell the festive drinks even in the broad streets.
+
+## 4.1385
+
+### Meaning
+
+Its many-storeyed palaces looked like Mount Vindhya and Mount Meru. There Raghava saw clear mountain streams as well.
+
+### Explanation
+
+Here Raghava, a descendant of Raghu, is Lakshmana. The description moves across the city with him.
+
+## 4.1386
+
+### Meaning
+
+He saw Angada’s lovely residence and the homes of Mainda, Dvivida, Gavaya, Gavaksha, Gaja and Sharabha,
+
+### Explanation
+
+The tour of the chiefs’ residences begins with the heir apparent.
+
+## 4.1387
+
+### Meaning
+
+of Vidyunmali, Sampati, Suryaksha, Hanuman, Virabahu, Subahu and noble Nala,
+
+### Explanation
+
+Hanuman’s residence is among those of the vanara chiefs on the royal road.
+
+## 4.1388
+
+### Meaning
+
+of Kumuda, Sushena, Tara, Jambavan, Dadhivaktra, Nila, Supatala and Sunetra.
+
+### Explanation
+
+Tara here is the male chief Tāra. The queen’s name is Tārā.
+
+## 4.1389
+
+### Meaning
+
+Along the royal road Lakshmana saw the splendid houses of all these high-minded vanara chiefs, buildings of great substance.
+
+### Explanation
+
+The description gathers the many residences into one view of the main avenue.
+
+## 4.1390
+
+### Meaning
+
+They gleamed like white clouds, decked with perfumes and garlands, rich in money and grain and graced by jewels among women.
+
+### Explanation
+
+Both stored provisions and visible luxuries show the wealth of the chiefs.
+
+## 4.1391
+
+### Meaning
+
+The lovely house of the vanara king, like the abode of great Indra, was hard to approach, enclosed by a wall of white rock.
+
+### Explanation
+
+The king’s own house stands apart behind a barrier of stone.
+
+## 4.1392
+
+### Meaning
+
+Its white palace towers rose like the peaks of Kailasa. Flowering trees adorned it, bearing fruit to satisfy every desire,
+
+### Explanation
+
+The opening *shulkaih* is read as *shuklaih*, ‘white’, in the comparison with Kailasa.
+
+## 4.1393
+
+### Meaning
+
+glorious trees given by great Indra, dark as rain clouds, with heavenly flowers and fruit and cool, delightful shade.
+
+### Explanation
+
+The gift from Indra explains the extraordinary trees in the palace grounds.
+
+## 4.1394
+
+### Meaning
+
+Strong vanaras stood at the door with weapons in hand. The shining house was draped with heavenly garlands and its gateway was of burnished gold.
+
+### Explanation
+
+Armed guards stand among the decorations at the palace entrance.
+
+## 4.1395
+
+### Meaning
+
+Mighty Sumitra’s son entered Sugriva’s lovely house unopposed, like the sun entering a great cloud.
+
+### Explanation
+
+The vast house can no more stop Lakshmana than a cloud can stop the sun.
+
+## 4.1396
+
+### Meaning
+
+The righteous prince passed through seven courts crowded with vehicles and seats and saw the vast, closely guarded inner apartments.
+
+### Explanation
+
+Each courtyard brings the visitor closer to the king’s private quarters.
+
+## 4.1397
+
+### Meaning
+
+Here and there stood couches of gold and silver and many fine seats spread with costly coverings.
+
+### Explanation
+
+The splendour of the outer buildings continues in the furnishings inside.
+
+## 4.1398
+
+### Meaning
+
+Even as he entered, he heard a continuous sweet sound, voices mingling with strings, the syllables of the song keeping even time with the beat.
+
+### Explanation
+
+The sound of music reaches Lakshmana before he sees the king.
+
+## 4.1399
+
+### Meaning
+
+In Sugriva’s house the mighty prince saw many women of different figures, proud of their beauty and youth.
+
+### Explanation
+
+The visitor has reached the part of the palace where the women live.
+
+## 4.1400
+
+### Meaning
+
+He saw women of good birth wearing wreaths of flowers, busy making fine garlands and adorned with the best of ornaments.
+
+### Explanation
+
+Flowers appear both in the wreaths already worn and in those being made.
+
+## 4.1401
+
+### Meaning
+
+Lakshmana also noticed Sugriva’s attendants. None seemed dissatisfied or overworked, and none was poorly equipped.
+
+### Explanation
+
+The comforts of the palace extend to those who serve the king.
+
+## 4.1402
+
+### Meaning
+
+Hearing the chime of anklets and the sound of girdles, glorious Sumitra’s son grew embarrassed.
+
+### Explanation
+
+The word beside the anklets is understood here as the women’s jingling waistbands.
+
+## 4.1403
+
+### Meaning
+
+The sound of the ornaments also set off a rush of anger. The hero made his bowstring ring, filling every quarter with the sound.
+
+### Explanation
+
+Lakshmana answers the delicate sound of jewellery with the unmistakable sound of a weapon.
+
+## 4.1404
+
+### Meaning
+
+But propriety held mighty-armed Lakshmana back. Sharing Rama’s grief, he withdrew to one side and stood there.
+
+### Explanation
+
+The bowstring can announce his presence without his intruding farther into the women’s apartments.
+
+## 4.1405
+
+### Meaning
+
+From the sound of the bow Sugriva, lord of the leapers, knew his visitor had arrived. Frightened, he stirred from his fine seat.
+
+### Explanation
+
+The warning from the gate has become an immediate presence in the palace.
+
+## 4.1406
+
+### Meaning
+
+“Just as Angada reported to me earlier, Sumitra’s son is here beyond a doubt, devoted as ever to his brother.”
+
+### Explanation
+
+Sugriva knows that Lakshmana has come out of affection for Rama.
+
+## 4.1407
+
+### Meaning
+
+Angada had told him, and now the twang of the bowstring made the vanara realise Lakshmana had arrived. His mouth went dry.
+
+### Explanation
+
+Fear shows itself in the king’s physical response to the sound.
+
+## 4.1408
+
+### Meaning
+
+Then Sugriva, foremost of vanaras, his mind shaken by fear, spoke to lovely Tara about what would be best, trying to remain composed.
+
+### Explanation
+
+The king turns to Tara to advise him and to meet the visitor.
+
+## 4.1409
+
+### Meaning
+
+“Fair-browed Tara, what can have caused such anger that Raghava’s younger brother, so gentle by nature, seems to have come in a rage?
+
+### Explanation
+
+Sugriva asks Tara to explain a change in Lakshmana’s usual manner.
+
+## 4.1410
+
+### Meaning
+
+“What grounds do you see for the prince’s anger, faultless lady? Surely that best of men would not be angry for no reason.
+
+### Explanation
+
+Sugriva now admits that Lakshmana must have some cause for complaint.
+
+## 4.1411
+
+### Meaning
+
+“If you know of anything we have done to displease him, weigh it quickly in your mind and tell me at once.
+
+### Explanation
+
+The king asks Tara to identify an offence that he could not recognise himself.
+
+## 4.1412
+
+### Meaning
+
+“Or better, lovely lady, go and see him yourself and win him over with words of comfort.
+
+### Explanation
+
+Sugriva moves from asking Tara for advice to asking her to act for him.
+
+## 4.1413
+
+### Meaning
+
+“He is pure of heart. At the sight of you he will give up his anger. Great-hearted men never act cruelly towards women.
+
+### Explanation
+
+The king relies on Lakshmana’s own standards of conduct to protect his envoy.
+
+## 4.1414
+
+### Meaning
+
+“Once you have approached him with soothing words and his senses and mind are calm, I shall see that lotus-eyed subduer of enemies.”
+
+### Explanation
+
+Sugriva means to wait for Tara to calm Lakshmana before meeting him.
+
+## 4.1415
+
+### Meaning
+
+Tara went stumbling into Lakshmana’s presence, her eyes unsteady with drink, the cords of her girdle and her gold chain hanging loose. Her slender, shapely figure bent as she walked.
+
+### Explanation
+
+The loosened ornaments and uncertain step show the state in which Tara leaves the king’s company.
+
+## 4.1416
+
+### Meaning
+
+At the very sight of the vanara king’s wife, the noble prince stood aloof and lowered his face. In the presence of a woman his anger receded.
+
+### Explanation
+
+Lakshmana reacts just as Sugriva hoped. His first gesture is to lower his eyes.
+
+## 4.1417
+
+### Meaning
+
+Drink and the kindness in the prince’s glance had dispelled Tara’s shyness. With the boldness of friendship she spoke words full of meaning and meant to soothe.
+
+### Explanation
+
+Tara can speak freely once she sees the change in Lakshmana’s expression.
+
+## 4.1418
+
+### Meaning
+
+“What is the root of your anger, prince? Who disobeys your spoken order? Who could go without fear to meet a forest fire sweeping into a wood of dry trees?”
+
+### Explanation
+
+Tara asks who would dare provoke a man with such power to destroy.
+
+## 4.1419
+
+### Meaning
+
+On hearing the soothing opening, Lakshmana felt free to speak and answered in words that made his friendly purpose clear.
+
+### Explanation
+
+Tara’s approach allows Lakshmana to voice a grievance without treating her as an enemy.
+
+## 4.1420
+
+### Meaning
+
+“Why is this husband of yours living at the bidding of desire, neglecting duty and the affairs of his kingdom? How can you, devoted to his welfare, fail to see it?
+
+### Explanation
+
+Lakshmana asks Tara to apply her concern for Sugriva to the danger of his present course.
+
+## 4.1421
+
+### Meaning
+
+“He gives no thought to the concerns of his kingdom or to us in our grief. He and his council of ministers live for pleasure alone, Tara.
+
+### Explanation
+
+Lakshmana charges the whole council with joining the king in his pleasures.
+
+## 4.1422
+
+### Meaning
+
+“The lord of the leapers set a limit of four months. Now, carried away by drink and amusement, he fails to notice that those months are gone.
+
+### Explanation
+
+Sugriva has lost track of a deadline he himself set.
+
+## 4.1423
+
+### Meaning
+
+“Drinking like this wins no praise as a way of securing duty and prosperity. Drink wears away both the will to pursue one’s interests and the practice of duty.
+
+### Explanation
+
+The phrase *arthasya kamah* is taken as the desire to pursue one’s material interests.
+
+## 4.1424
+
+### Meaning
+
+“A man who fails to return a kindness commits a grave breach of duty. The loss of a friend of worth is a great loss to his interests too.
+
+### Explanation
+
+The failure to repay Rama carries both a moral cost and a practical one.
+
+## 4.1425
+
+### Meaning
+
+“A friend is the greatest of assets. Truth is the highest commitment of duty. Both have been abandoned. This is no way to stand by duty.
+
+### Explanation
+
+Lakshmana brings the two losses together in the broken promise to a friend.
+
+## 4.1426
+
+### Meaning
+
+“As matters now stand, what are we to do next? You know what the task calls for. Tell us what ought to be done.”
+
+### Explanation
+
+The criticism ends with an invitation to Tara to advise the brothers.
+
+## 4.1427
+
+### Meaning
+
+Tara heard his words, gentle in themselves and intent on duty and practical interests. With the king’s task already delayed, she answered him again in confidence.
+
+### Explanation
+
+The phrase *gatārthe ... kārye* is difficult. The missed time for the king’s task is understood from the preceding exchange.
+
+## 4.1428
+
+### Meaning
+
+“Prince, this is no time for anger, and one should not turn one’s anger on one’s own people. Hero, you ought to bear even a lapse on the part of someone who wants your good.
+
+### Explanation
+
+Tara counts Sugriva among Lakshmana’s own people by virtue of the alliance.
+
+## 4.1429
+
+### Meaning
+
+“How could a prince of outstanding qualities be angry with someone of lesser character? What man like you, a source of austerity and master of his strength, would fall under the sway of anger?
+
+### Explanation
+
+Tara makes Lakshmana’s superiority a reason for showing restraint.
+
+## 4.1430
+
+### Meaning
+
+“I know the anger of the friend of the vanara hero. I know the importance of timing in this task. I know what you have accomplished for us and I know too what must be done here.
+
+### Explanation
+
+Tara’s repeated ‘I know’ answers Lakshmana’s charge that she has failed to see the problem.
+
+## 4.1431
+
+### Meaning
+
+“I know too, best of men, how irresistible the power of desire is. And I know against whom desire has bound Sugriva’s head today.
+
+### Explanation
+
+Desire is called ‘born in the body’. The unusual division *sugrīvam astakam* is taken here as *sugrīva-mastakam*, ‘Sugriva’s head’. Tara goes on to speak of his closeness to her.
+
+## 4.1432
+
+### Meaning
+
+“You have come so completely under the sway of anger that you cannot see what it is to be ruled by desire. A man absorbed in pleasure pays no heed to place or time, interest or duty.
+
+### Explanation
+
+Tara asks Lakshmana to use his own experience of anger to understand Sugriva’s condition.
+
+## 4.1433
+
+### Meaning
+
+“For now forgive him, slayer of enemy heroes. This lord of the vanara race, your brother, has lived for pleasure at my side, casting off shame in his pursuit of desire.
+
+### Explanation
+
+Tara admits her own closeness to Sugriva. The irregular *bhrātarm* is read as *bhrātaram*, ‘brother’.
+
+## 4.1434
+
+### Meaning
+
+“Even great seers who delight in duty and austerity fall in love, long for their desires and become prisoners of infatuation. How could this king, a monkey fickle by nature, fail to get caught up in pleasures?”
+
+### Explanation
+
+Tara argues from the susceptibility of the most disciplined people to that of a vanara.
+
+## 4.1435
+
+### Meaning
+
+After addressing these weighty words to Lakshmana of boundless power, the vanara lady, her eyes unsteady with drink, went on in distress to speak in her husband’s interest.
+
+### Explanation
+
+Tara has more to offer in Sugriva’s defence than an appeal for indulgence.
+
+## 4.1436
+
+### Meaning
+
+“Best of men, even under the sway of desire Sugriva gave orders some time ago to mobilise the forces to accomplish your purpose.
+
+### Explanation
+
+Tara tells Lakshmana about the muster ordered at 4.1216–1220. The form *kāmsya* is taken as *kāmasya*, ‘of desire’.
+
+## 4.1437
+
+### Meaning
+
+“Vast numbers of mighty vanaras who can change shape at will have come from their homes on many mountains, hundreds of thousands of crores of them.
+
+### Explanation
+
+Tara gives the size of the gathering in multiples of a crore, ten million.
+
+## 4.1438
+
+### Meaning
+
+“Come in then, mighty-armed one. You have guarded your good conduct. Honest men may look upon a friend’s wives in friendship without guile.”
+
+### Explanation
+
+Tara addresses the scruple that stopped Lakshmana outside the private apartments at 4.1404.
+
+## 4.1439
+
+### Meaning
+
+With Tara’s permission, urged on too by her haste, the mighty-armed subduer of enemies entered the inner chambers.
+
+### Explanation
+
+Tara’s invitation lets Lakshmana go in without compromising his sense of propriety.
+
+## 4.1440
+
+### Meaning
+
+There he saw Sugriva shining like the sun, seated on a magnificent golden throne spread with costly coverings.
+
+### Explanation
+
+Lakshmana’s first sight of the king is of the splendour of his seat.
+
+## 4.1441
+
+### Meaning
+
+He was famous, beautiful as a god, his limbs bright with heavenly ornaments, wearing heavenly garlands and garments, as hard to conquer as great Indra.
+
+### Explanation
+
+Divine finery and the comparison with Indra display the king’s new eminence.
+
+## 4.1442
+
+### Meaning
+
+He was surrounded by women in heavenly ornaments and garlands. Lakshmana grew angrier still, his eyes red, the very image of Death.
+
+### Explanation
+
+The sight of the court rekindles the anger Tara had quieted.
+
+## 4.1443
+
+### Meaning
+
+The hero on the splendid throne, the colour of fine gold, held Ruma in a tight embrace. Wide-eyed Sugriva saw the wide-eyed son of Sumitra, undaunted in spirit.
+
+### Explanation
+
+The two men finally see each other face to face. The verse gives both the same broad eyes.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–31. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–33. The English translation follows the Devanagari text in this reader.

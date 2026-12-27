@@ -37,7 +37,17 @@ Anuvaka 1 introduces Bhrigu’s formal request (*adhīhi bhagavo brahma*) and Va
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 1):* The narrative of father and son serves to extol the value of this knowledge. Bhrigu approaches Varuna respectfully for instruction about Brahman. Varuna lists food (body), *prāṇa* (vital eater), and the instruments of perception (sight, hearing, mind, speech) as doorways to apprehending Brahman, and then states Brahman’s defining mark: that from which all beings from Brahma down to a blade of grass arise, by which they live and grow, and into which they merge without ever departing from its reality at birth, continuance, or dissolution. Why did Bhrigu spontaneously practice *tapas* even before Varuna explicitly named it? Because Varuna’s teaching was left incomplete—giving gateways and a cosmological definition rather than pointing out Brahman directly—so Bhrigu understood that an inner discipline was needed, and *tapas* (defined in *Smṛti* as one-pointed concentration of the outer senses and inner mind) is the pre-eminent means for every difficult attainment.
+*Commentary on the first anuvāka.* The story praises this knowledge by telling us that a father taught it to his dear son. “Bhṛgu, the son of Varuṇa.” The particle *vai* calls a familiar person to mind, the well-known man named Bhṛgu. *Vāruṇi* means Varuṇa’s offspring. Wishing to know Brahman, he approached his father Varuṇa with this mantra, “Revered sir, teach me Brahman.” “Teach” means “instruct me, tell me.”
+
+To his son, who had approached him in the proper manner, the father spoke these words, “Food, breath, the eye, the ear, the mind, speech.” Food is the body. Breath within it is the eater. Next come the instruments of apprehension, the eye, ear, mind and speech. He named these as doors to the realization of Brahman.
+
+Having named the doors beginning with food, he told Bhṛgu the distinguishing mark of Brahman. What is that? “From which these beings are born,” all beings from Brahmā down to a tuft of grass. “By which, once born, they live,” sustaining their vital breaths and growing. At dissolution they return to that Brahman and enter it, attaining identity with it. At birth, during continuance and at dissolution beings never leave behind that which is their very self. This is Brahman’s distinguishing mark. “Seek to know that Brahman.” Desire to know it distinctly. Recognize Brahman so characterized through the doors beginning with food.
+
+Another revealed passage also shows that these are doors to Brahman, “Those who know the breath of breath, the eye of the eye, the ear of the ear, the food of food, the mind of mind, have recognized the ancient, primordial Brahman.”
+
+Hearing from his father the doors to Brahman and its distinguishing mark, Bhṛgu practised austerity to realize Brahman. How did he recognize austerity as the means when his father had yet to prescribe it? His father had left something unsaid. He had named food and the rest as doors to understanding Brahman and given its mark in the words “from which these beings” and so on. That left something over, for he had never pointed out Brahman directly. Otherwise he would have told his enquiring son, “Here is Brahman, and such is its nature.” He left the statement incomplete. Bhṛgu could infer that his father expected another means of knowing Brahman.
+
+Why austerity in particular? Because it is the most effective of all. Of all the means directed to particular goals, people know austerity as the most effective. So Bhṛgu adopted austerity as a means to knowledge of Brahman even before his father prescribed it. That austerity consists in collecting the outer and inner faculties, since knowledge of Brahman comes through them. Tradition says, “To concentrate mind and senses on one point is the highest austerity. Greater than all duties, it is called the supreme duty.” And he, having practised austerity…
 
 ### Explanation
 
@@ -67,11 +77,15 @@ In Anuvaka 2, Bhrigu tests Varuna’s three-part definition against gross physic
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 2):* Bhrigu initially concluded that food is Brahman because beings visibly originate from, live by, and dissolve into food. Yet applying Varuna’s definition and reasoning, doubt returned because food itself is seen to be a produced effect (created out of earlier elements). Varuna’s repeated instruction “seek Brahman by *tapas*” establishes that concentrated inquiry remains the essential instrument until the definition of Brahman is fulfilled without residue and all questioning ceases.
+*Commentary on the second anuvāka.* He understood that food was Brahman. Food possesses the mark already stated. How? “From food alone these beings are born. By food they live once born. Into food they pass and enter.” The point is that it makes sense to call food Brahman.
+
+Having practised austerity and recognized food as Brahman by the definition and by reasoning, he fell into doubt again. He approached his father Varuṇa. “Teach me Brahman, revered sir.” What caused his doubt? He saw that food itself comes into being.
+
+The repeated instruction to practise austerity establishes its excellence as a means. As long as you have yet to find the fullest expression of Brahman’s defining mark, as long as your desire to know persists, austerity alone is your means. Seek to know Brahman through austerity alone. The rest is straightforward.
 
 ### Explanation
 
-Shankara identifies the logical reason Bhrigu outgrows the food-hypothesis: whatever is itself an originated effect cannot be the ultimate unconditioned source of all beings.
+The opening of the commentary reads *bahati* in this copy. The translation takes it as a damaged repetition of *brahmeti* in the preceding passage. Bhṛgu’s doubt arises because food itself has an origin.
 
 ## 3.7
 
@@ -127,7 +141,11 @@ In Anuvaka 6, Bhrigu’s progression mirrors the five sheaths of Chapter 2 (*ann
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 6):* Purified by *tapas*, Bhrigu saw that *prāṇa*, *manas*, and *vijñāna* did not fully satisfy the definition of Brahman, and so penetrated step by step to the innermost non-dual bliss (*ānanda*). The Upanishad therefore teaches that any seeker of Brahman must practise *tapas*—composure of senses and mind. Summing up the narrative, scripture declares this *Bhārgavī Vāruṇī Vidyā* to rest in the supreme cavity of the heart (*parame vyoman*), the non-dual bliss beyond the five sheaths. Anyone who follows this path becomes established in supreme Brahman itself, and also receives visible worldly fruits: abundant food (*annavān*), vigorous digestive fire (*annāda*), offspring, livestock, spiritual radiance (*brahmavarcasa*) born of calm, self-control, and wisdom, and renown born of righteous conduct.
+*Commentary on the sixth anuvāka.* Purified by austerity, Bhṛgu could not see the full mark of Brahman in breath or those that followed. Step by step he entered deeper within. Through austerity alone he recognized the innermost bliss as Brahman. The point of the section is that whoever wishes to know Brahman must practise the highest austerity, collecting the outer and inner faculties.
+
+Now revelation draws the story to a close and states in its own words what the story was intended to convey. The knowledge is called *Bhārgavī* because Bhṛgu knew it, *Vāruṇī* because Varuṇa taught it. Beginning with the self made of food, it finds its completion in the highest space, the cave of the heart, in supreme, nondual bliss. Anyone else who likewise enters in this very order through austerity alone and knows bliss as Brahman stands firm through being grounded in this knowledge. He stands firm in bliss, in supreme Brahman. He becomes Brahman itself.
+
+The text also tells us his visible reward. “Rich in food” means he has ample food. If it meant simply having food, everyone would have food and knowledge would confer no distinction. Likewise “eater of food” means his digestive fire burns strongly. How does he become great? Through offspring, sons and the like, through animals such as cattle and horses, and through the radiance of sacred knowledge, the brilliance born of tranquillity, self-restraint and knowledge. He becomes great in the renown that springs from good conduct.
 
 ### Explanation
 
@@ -157,7 +175,11 @@ Opening the practical vows (*vrata*s) of Anuvakas 7–10, the Upanishad commands
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 7):* Because food served as the initial doorway to knowing Brahman, one should revere food like a teacher and never despise it; this vow (*vrata*) praises food as an instrument of realization. Calling *prāṇa* “food” and the body “eater” rests on containment: whatever resides within another is its “food.” Since *prāṇa* dwells in the body, *prāṇa* is food and the body is eater; conversely, since the body’s survival depends on *prāṇa*, the body is established in *prāṇa* and is its food. Thus both are mutually food and eater, and knowing this interdependence brings stability and abundance.
+*Commentary on the seventh anuvāka.* Since food served as the door through which Brahman became known, one must no more revile food than a teacher. This is the vow taught to one who knows Brahman in this way. The instruction praises food. Food deserves praise because it is a means of realizing Brahman.
+
+“Breath is food,” since breath is inside the body. Whatever rests within another is its food. Breath rests in the body. Thus breath is food and the body the eater. The body too is food and breath the eater. Why? The body rests in breath because its continuance depends on breath. Thus both body and breath are food and eater. Each is food insofar as it rests in the other, and eater insofar as it supports the other.
+
+Whoever knows food resting in food in this way becomes established as food and eater. What follows, “he becomes rich in food and an eater of food,” is as before.
 
 ### Explanation
 
@@ -187,7 +209,7 @@ Anuvaka 8 adds a second vow—not to spurn or push away food—and shifts the mu
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 8):* “One must not reject food” means one should not turn food away out of fastidious fancies of good and bad; like the previous vow, it glorifies food so that food remains honoured and unrejected. The mutual relation of food and eater between water and fire/light is to be understood in the same way as *prāṇa* and the body.
+*Commentary on the eighth anuvāka.* “One should not reject food.” One should not turn it away. As before, the vow is meant to praise food. When one refrains from rejecting it on the strength of imagined distinctions of good and bad, food is praised and honoured. Apply the foregoing explanation also to the passages that follow, beginning with “Water is food.”
 
 ### Explanation
 
@@ -217,7 +239,7 @@ Anuvaka 9 advances from not criticizing and not rejecting food to actively culti
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 9):* For the meditator who contemplates water and fire under the qualities of food and eater, the prescribed vow is to produce and gather food in abundance.
+*Commentary (Shankara’s Bhāṣya on Anuvaka 9):* For the meditator who contemplates water and fire under the qualities of food and eater, the prescribed vow is to produce food in abundance.
 
 ### Explanation
 
@@ -247,7 +269,13 @@ Anuvaka 10.1 connects the agricultural vow of producing ample food with the soci
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 10.1):* For the meditator on earth and space, the vow is never to refuse anyone seeking shelter; and since sheltering a guest entails feeding him, one must gather plentiful food by all lawful means, so that generous hosts never say “there is none,” but always declare “food is ready for him.” Moreover, food returns in the exact manner and season it is given: if given in early youth (*mukhataḥ*) or with foremost respect and courtesy, abundance accrues in early life and with honour; if given in middle age or with middling courtesy, it returns accordingly; if given late in life or grudgingly with disrespect (*antataḥ*), it returns late and with humiliation.
+*Commentary on the tenth anuvāka.* Likewise one who contemplates earth and space must refuse no one lodging. Never turn away anyone who has come seeking a place to stay. When lodging is given, food must certainly be given too. Therefore by whatever means one should secure ample food. That is, one should lay in a large store.
+
+Learned people who have food tell a guest who seeks it, “Food has been prepared for him.” They do not refuse him by saying “There is none.” This too is a reason to secure ample food. That connects the injunction with what precedes.
+
+The text also declares the greatness of giving food. In whatever manner and at whatever time one offers food, it comes back in just that manner and at that time. How? “This food prepared at the outset.” This may mean in the first part of life or with the finest treatment, honouring the guest who has come seeking food before anything else. Supply the verb “gives.”
+
+What reward comes to the giver? “At the outset,” early in life or with the finest treatment, food is prepared for the one who gave it. It comes as it was given. Likewise “in the middle” means in middle age or with middling courtesy. “At the end” means late in life or with the poorest treatment, with disrespect. Food is prepared for him in just the same way.
 
 ### Explanation
 
@@ -267,7 +295,13 @@ Anuvaka 10.2 shifts from social vows to *samājñā*s—recognizing Brahman as t
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 10.2):* Whoever knows the greatness of food and its giving gains that fruit. The text then teaches ways of meditating on Brahman: in speech as *kṣema* (guarding what one possesses); in *prāṇa* and *apāna* as *yogakṣema* (acquiring what is unattained and preserving what is attained, which really depend on Brahman rather than breath alone); in the hands as work (*karma*); in the feet as motion (*gati*); and in the anus as evacuation/release (*vimukti*). These are the *mānuṣīḥ samājñāḥ*—meditations anchored in human faculties. Next come the *daivīḥ samājñāḥ* (cosmic meditations): meditating on Brahman as *tṛpti* (satisfaction, since rain yields food) in rain, and as *bala* (force) in lightning.
+*Commentary on the tenth anuvāka, continued.* “Whoever knows thus.” To whoever knows the greatness of food just described and the result of giving it, that very result comes. Now the text teaches ways to contemplate Brahman.
+
+“As preservation in speech.” Preservation means guarding what one has acquired. Contemplate Brahman as present in speech in the form of preservation. “Acquisition and preservation.” Acquisition is gaining what one has yet to obtain. Both occur when the two breaths are strong. Yet the two breaths alone do not cause them. Brahman causes them. So contemplate Brahman as present in the inward and downward breaths as acquisition and preservation.
+
+In each of the following cases too contemplate Brahman in the form specified. Brahman accomplishes action, so contemplate it as present in the hands as action. “As movement in the feet, as release in the anus.” These contemplations are called human because they occur in human beings and concern the individual. The word *samājñāḥ* means ways of knowing, insights, meditations.
+
+Next the text gives the divine contemplations, those concerning the gods. “As satisfaction in rain.” Rain brings satisfaction through food and the like, so contemplate Brahman as present in rain in the form of satisfaction. Likewise contemplate Brahman in the corresponding forms in the other cases, as power in lightning for example.
 
 ### Explanation
 
@@ -287,7 +321,11 @@ Anuvaka 10.3 completes the divine meditations (cattle, stars, procreation—whic
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 10.3):* One should meditate on Brahman as renown in cattle, light in the constellations, and procreation, immortality (via a son freeing one from ancestral debt), and pleasure in the generative organ. Because everything rests in space, meditating on all-in-space means meditating on space as Brahman—the foundation (*pratiṣṭhā*) of all—whereby the meditant becomes well-established (*pratiṣṭhāvān*), in keeping with the Vedic principle “as one meditates on Him, that one becomes.” Likewise, meditating on Brahman as greatness (*mahaḥ*) makes one great, and as thinking (*manas*) makes one capable of deep reflection (*mānavān*).
+*Commentary on the tenth anuvāka, continued.* As renown in cattle and as light in the stars. Procreation, immortality through a son who releases one from debt, and joy, that is, pleasure, all depend on the generative organ. Contemplate Brahman present there in this form.
+
+Everything rests in space. Contemplate everything in space as Brahman itself. Space too is Brahman. Therefore “one should contemplate it as the foundation” of everything. By contemplating the quality of stability one becomes firmly established. Understand the same principle throughout. Each result recognized in a given instance is Brahman itself. By contemplating it one comes to possess it. Another revealed passage says, “As they contemplate him, so one becomes.”
+
+“Contemplate it as greatness.” Contemplate it as possessing the quality of greatness, and one becomes great. “Contemplate it as mind.” Mind means thinking. One becomes thoughtful, capable of reflection.
 
 ### Explanation
 
@@ -297,7 +335,7 @@ Shankara cites the classic Upanishadic law of meditation (*taṃ yathā yathopā
 
 ### Meaning
 
-“One should meditate on that as homage (*namaḥ*)—all objects of desire bow down before one. One should meditate on that as Brahman (*brahma*)—one becomes endowed with Brahman. One should meditate on that as the destroyer around Brahman (*brahmaṇaḥ parimara*)—around such a person hating rivals die, and unfriendly kinsmen perish. He who is this one in the human person and he who is yonder one in the sun—both are one.”
+“One should meditate on that as homage (*namaḥ*)—all objects of desire bow down before one. One should meditate on that as Brahman (*brahma*)—one becomes endowed with Brahman. One should meditate on that as the place of dissolution of Brahman (*brahmaṇaḥ parimara*)—around such a person hating rivals die, and unfriendly kinsmen perish. He who is this one in the human person and he who is yonder one in the sun—both are one.”
 
 ### Explanation
 
@@ -307,7 +345,11 @@ Anuvaka 10.4 adds three further meditations: *namaḥ* (reverent submission, cau
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 10.4):* Meditating on Brahman as *namaḥ* (homage) causes all desirable objects to submit humbly to the meditant; meditating on it as *brahma* (the supreme vast) makes one endowed with its greatness; meditating on it as *brahmaṇaḥ parimara*—knowing from other Vedic texts that the five deities (lightning, rain, moon, sun, and fire) perish into wind (*vāyu*), which is non-different from space (*ākāśa*), i.e., Brahman—causes both openly hating rivals (*dviṣantaḥ sapatnāḥ*) and unfriendly kinsmen (*apriyā bhrātṛvyāḥ*) to perish around the knower.
+*Commentary on the tenth anuvāka, continued.* “Contemplate it as homage.” Homage is bowing. Contemplate it with the quality of bowing. Things one desires bow to such a worshipper, becoming submissive. They are called desires because they are desired, that is, objects of enjoyment. “Contemplate it as Brahman.” Contemplate it as the most vast. One becomes endowed with Brahman, sharing that quality.
+
+“Contemplate it as the place of dissolution of Brahman.” Five deities perish in it, lightning, rain, moon, sun and fire. Another revealed text identifies wind as that place of dissolution. This wind is one with space. Thus space is the place of dissolution of Brahman. Contemplate space in the form of wind as that place of dissolution.
+
+Competitors may be rivals without hating the person who knows this. Hence the qualification “rivals who hate.” Those rivals who hate him perish, giving up their lives. And kinsmen he dislikes perish too, even if they do not hate him.
 
 ### Explanation
 
@@ -317,7 +359,15 @@ Shankara supplies the Vedic background (cf. *Aitareya Brāhmaṇa* 8.28 / *Kau�
 
 ### Meaning
 
-*Commentary (Shankara’s Bhāṣya on Anuvaka 10.5):* Because the food-and-eater sequence began with *prāṇa* and stopped at *ākāśa* (space), transmigration (*saṃsāra*), which consists in the duality of enjoyed object and enjoyer (*bhojyabhoktṛtva*), belongs solely to the realm of created effects—never to the *Ātman* itself, to which it is only falsely attributed by illusion. Should someone object that the individual soul (*jīva*) is also a product of the Supreme Self and therefore genuinely transmigrates, Shankara replies that scripture states the un-transmigrating Supreme Self itself created the world and entered it (*tat sṛṣṭvā tad evānuprāviśat*), and affirms absolute identity (*tat tvam asi*). Pleasure and fear belong to the objectified mind, not to the unperceived seer—just as heat burns fuel, not fire itself. As for the opposing arguments of Sankhya (*Kāpila*) and Vaisheshika (*Kāṇāda*) schools, they lack authoritative root and contradict the Veda. Therefore the non-transmigrating unity of the Self is established: “He who is in the person and he who is in the sun are one.”
+*Commentary on the tenth anuvāka, continued.* Beginning with “Breath is food, the body the eater,” the text has spoken of food and eater only among effects, ending with space. Granted, but what does that establish? It establishes that transmigration, brought about by being the object of enjoyment and the enjoyer, belongs to the realm of effects alone. We attribute it to the Self in error.
+
+Is the individual self too an effect of the supreme Self? In that case it might indeed be subject to transmigration. No. Revelation teaches that the one free from transmigration itself entered. “Having created it, he entered that very thing.” The supreme Self, the cause of space and the rest, itself free of transmigration, entered the effects. Thus the living self that entered the effect is the supreme Self itself, free of transmigration. The words “having created, he entered” also require a common agent. The suffix *ktvā* is appropriate if one agent performs both acts.
+
+Did the one who entered then pass into another state? No. We have already rejected literal entry and explained its other purpose. Does the specific wording “as this living self” mean that it entered with a different attribute? No. “That is reality. That is the Self. You are that.” These words refer to the same thing.
+
+But do we not observe the living self undergoing transmigration? No. The perceiver cannot itself be perceived. Is it the self with the qualities of transmigration that we perceive? No. Qualities are inseparable from their bearer and cannot be made objects in this way, any more than heat can be burnt or light illuminated. Can we infer that the perceiver suffers from seeing fear and similar states? No. We perceive both fear and suffering. They are therefore no properties of the perceiver.
+
+Does this contradict the systems of reasoning of Kapila, Kaṇāda and others? No objection follows. They can be in error since they lack a foundation and conflict with the Veda. Revelation and reasoning establish the Self’s freedom from transmigration. Its unity establishes this too. How is it one? The text says, “The one here in the person and the one there in the sun are one.” All that follows is as before.
 
 ### Explanation
 
@@ -341,7 +391,7 @@ Anuvaka 10.5 depicts the liberated knower (repeated from 2.42 with gerunds *upas
 
 ### Explanation
 
-Anuvaka 10.6 delivers the culminating *Sāman* song of non-dual realization. Speaking as the universal Self, the sage declares identity with both food (the experienced cosmos) and its eater (the experiencer), with the unifying poet (*ślokakṛt*) who joins them, and with the primordial *Ṛta* older than the gods—concluding with a striking reversal (“I, being food, eat the eater of food,” i.e., all duality dissolves into the Self) and radiant cosmic victory before closing with *ity upaniṣat*.
+The singer speaks as both food and its eater. The numeral 3 marks a prolonged vowel. In this copy it sometimes separates parts of a single word, as in *ṛtasya*, “of cosmic order,” and *admi*, “I eat.” The word list identifies the parts on either side.
 
 ## 3.34
 

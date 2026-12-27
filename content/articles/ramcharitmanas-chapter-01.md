@@ -4142,7 +4142,7 @@ Daśaratha observes the Vedic *saṃskāras* of childbirth (*Nāndīmukha* ances
 
 ### Meaning
 
-"Flags, banners, and arches overspread the city—how it was decked out defies description! Showers of flowers fell from the sky, and all the people were immersed in supreme bliss. Gathering in groups, women rushed out wearing natural adornments; carrying golden pitchers and auspicious platters, singing, they entered the king's gate, waved *āratī* lamps, made sacrificial offerings, and fell again and again at the baby's feet. Bards, heralds, panegyrists, and singers chanted the pure virtues of the Lord of the Raghus. Everyone gave away all they owned—even those who received gifts did not keep them! Mud of musk, sandalwood, and saffron splashed through every street and lane!"
+"Flags, banners, and arches overspread the city—how it was decked out defies description! Showers of flowers fell from the sky, and all the people were immersed in supreme bliss. Gathering in groups, women rushed out wearing natural adornments; carrying golden pitchers and auspicious platters, singing, they entered the king's gate, waved *āratī* lamps, made gifts in his honour, and fell again and again at the baby's feet. Bards, heralds, panegyrists, and singers chanted the pure virtues of the Lord of the Raghus. Everyone gave away all they owned—even those who received gifts did not keep them! Mud of musk, sandalwood, and saffron splashed through every street and lane!"
 
 ### Explanation
 
@@ -4222,11 +4222,11 @@ Completing the quartet, Lakṣmaṇa's name signifies auspiciousness (*lakṣa�
 
 ### Meaning
 
-"The guru bestowed the names after deep reflection: 'King, your four sons are the very essence of the Vedas!' He whom sages count as their wealth, devotees as their all, and Śiva as his very life—delighted in childhood play! From infancy itself, knowing Rāma as his benefactor and master, Lakṣmaṇa cherished devotion to Rāma's feet. Between the two brothers Bharata and Śatrughna grew an intimacy like master and servant! Looking at the beauty of both pairs—dark and fair—the mothers snapped twigs [to ward off the evil eye]! Though all four were abodes of character, beauty, and virtue, Rāma was preeminently an ocean of joy; the moon of grace shone in his heart, and his enchanting smile seemed like its moonbeams! Sometimes in her lap, sometimes in a fine cradle, his mother fondled him calling him 'dear darling'!"
+"The guru bestowed the names after deep reflection: 'King, your four sons are the very essence of the Vedas!' He whom sages count as their wealth, devotees as their all, and Śiva as his very life—delighted in childhood play! From infancy itself, knowing Rāma as his benefactor and master, Lakṣmaṇa cherished devotion to Rāma's feet. Between the two brothers Bharata and Śatrughna grew an intimacy like master and servant! Looking at the beauty of both pairs—dark and fair—the mothers snapped blades of grass [to ward off the evil eye]! Though all four were abodes of character, beauty, and virtue, Rāma was preeminently an ocean of joy; the moon of grace shone in his heart, and his enchanting smile seemed like its moonbeams! Sometimes in her lap, sometimes in a fine cradle, his mother fondled him calling him 'dear darling'!"
 
 ### Explanation
 
-Even as infants, the brothers display their lifelong pairings—Rāma with Lakṣmaṇa, Bharata with Śatrughna—while the queens perform the traditional folk gesture of snapping grass/twigs (*tṛṇa tornā*) against the evil eye (*nazar*).
+Lakṣmaṇa loves Rāma as his master, and Śatrughna loves Bharata in the same way. As the mothers gaze at the boys, they snap blades of grass to ward off the evil eye.
 
 ## 1.417
 
@@ -4242,11 +4242,17 @@ This celebrated *dohā* encapsulates the theological wonder of *saguṇa* incarn
 
 ### Meaning
 
-"His dark body held the beauty of ten million Kāmas, deep as a blue lotus or raincloud; the gleam of nails on his crimson lotus feet looked like pearls resting on lotus petals! The marks of thunderbolt, banner, and goad shone [on his soles], and the sound of his anklets charmed sages' minds. A waist-girdle of little bells, three folds on his belly, and a deep navel known to whoever beheld it; broad arms richly adorned, a tiger's-claw charm (*harinakha*) looking exceedingly lovely upon his chest; the beauty of a jewel-necklace and pendant, and Brahmin foot-mark (*bhṛgulatā* / *vipra-caraṇa*) enchanting the heart to behold; conch-like neck, exceedingly lovely chin, and a face filled with the beauty of countless Kāmas; two tiny teeth each [upper and lower] with rosy lips—who can describe his nose and *tilaka*? Handsome ears, lovely cheeks, and exceedingly dear, sweet lisping words! Glossy, dark curling locks adorned in many ways by his mother; dressed in a yellow tunic (*jhaguliyā*), his crawling upon knees and palms delighted me! Not even Vedas or Śeṣa can describe his beauty—only he knows it who has beheld it even in a dream!"
+His dark body had the beauty of ten million gods of love, the deep colour of a blue lotus or a rain cloud. The nails on his rosy lotus feet gleamed like pearls resting on petals. The lines on his soles traced a thunderbolt, a banner and a sprout. The sound of his anklets captivated the sages.
+
+Little bells circled his waist. His belly had three folds. Only someone who has seen it knows how deep his navel was. His powerful arms bore many ornaments. A claw charm looked lovely on his breast, as did the jewelled necklace and its pendant. The very sight of the Brahmin’s footprint there drew the heart.
+
+His neck was like a conch, his chin lovely. The beauty of countless gods of love filled his face. Two teeth above, two below, and rosy lips! Who could describe his nose and the mark on his forehead? His ears were handsome, his cheeks lovely. How dear his sweet lisping words were!
+
+His mother dressed his glossy baby curls in all sorts of ways and put a little yellow tunic on him. How I loved to watch him crawl on hands and knees! The Vedas and Śeṣa cannot describe his beauty. Only someone who has seen it, even in a dream, knows it.
 
 ### Explanation
 
-Śiva offers a tender *bāla-līlā* portrait of toddler Rāma—including the folk protective tiger-claw pendant (*baghanakhā* / *harinakha*), baby *jhaguliyā* tunic, two pairs of baby teeth, and crawling on all fours.
+The copy reads *aṅkura*, “sprout,” in the list of marks on his feet. The *hari nakha* on his chest is an animal claw worn as a charm. The poem moves from the marks of divinity to details of the baby’s teeth, clothes and first movements.
 
 ## 1.419
 
@@ -4302,7 +4308,7 @@ Rāma reveals his cosmic *virāṭ-rūpa* to Kauśalyā, fulfilling the very Ved
 
 ### Meaning
 
-"Countless suns, moons, Śivas, and four-faced Brahmās; many mountains, rivers, oceans, earths, and forests; Time, *karma*, qualities, knowledge, and nature—she saw even things never heard of before! She saw Māyā fully arrayed in every way, standing exceedingly terrified with joined palms; she saw the individual soul (*jīva*) whom Māyā makes dance, and she saw Devotion (*bhakti*) which sets the soul free! Her body thrilled, no speech came to her mouth; closing her eyes, she bowed her head at his feet. Seeing his mother amazed, the Slayer of Khara became an infant once more! She could not utter praise, feeling awe: 'I mistook the Father of the universe for my son!' Hari consoled his mother in many ways: 'Listen, mother—never mention this anywhere!'"
+"Countless suns, moons, Śivas, and four-faced Brahmās; many mountains, rivers, oceans, earths, and forests; Time, *karma*, qualities, knowledge, and nature—she saw even things never heard of before! She saw Māyā powerful in every way, standing exceedingly terrified with joined palms; she saw the individual soul (*jīva*) whom Māyā makes dance, and she saw Devotion (*bhakti*) which sets the soul free! Her body thrilled, no speech came to her mouth; closing her eyes, she bowed her head at his feet. Seeing his mother amazed, the Slayer of Khara became an infant once more! She could not utter praise, feeling awe: 'I mistook the Father of the universe for my son!' Hari consoled his mother in many ways: 'Listen, mother—never mention this anywhere!'"
 
 ### Explanation
 
@@ -4322,7 +4328,7 @@ Having glimpsed his cosmic infinity, Kauśalyā begs to stay free from delusion�
 
 ### Meaning
 
-"Hari enacted many childhood pastimes, giving immense joy to his servants. After some time passed, all the brothers grew bigger, bringing joy to their family. The guru came and performed the tonsure ceremony (*cūḍākaraṇa*), and Brahmins again received abundant gifts. Countless supremely enchanting deeds the four young princes went about performing. He who is beyond reach of mind, deed, and word—that Lord roamed in Daśaratha's courtyard! When the king called him at mealtime, he would not leave his band of playmates and come; when Kauśalyā went to call him, the Lord toddled away with little steps! He whose end neither the Vedas crying 'Not this' nor Śiva could find—his mother ran stubbornly to catch him! With bodies covered in dust they returned, and the king laughed and seated them in his lap!"
+"Hari enacted many childhood pastimes, giving immense joy to his servants. After some time passed, all the brothers grew bigger, bringing joy to their family. The guru came and performed the tonsure ceremony (*cūḍākaraṇa*), and Brahmins again received abundant gifts. Countless supremely enchanting deeds the four young princes went about performing. He who is beyond reach of mind, deed, and word—that Lord roamed in Daśaratha's courtyard! When the king called him at mealtime, he would not leave his band of playmates and come; when Kauśalyā went to call him, the Lord toddled away with little steps! He whose end neither the Vedas crying 'Not this' nor Śiva could find—his mother ran stubbornly to catch him! He came back covered in dust. The king laughed and sat him on his lap."
 
 ### Explanation
 
@@ -4382,7 +4388,7 @@ This *dohā* closes the Ayodhyā childhood section and prepares for Rāma's firs
 
 ### Meaning
 
-"All this story I have sung; listen attentively to what follows! The great, wise sage Viśvāmitra dwelt in a forest, recognizing it as an auspicious hermitage, where sages performed *japa* and sacrifice—yet greatly feared Mārīca and Subāhu! The moment they saw a sacrifice, the night-rovers rushed in and caused havoc, distressing the sages. Anxiety gripped Gādhi's son [Viśvāmitra]: 'Without Hari these sinful night-rovers will not die!' Then the great sage reflected in his mind: 'The Lord has incarnated to remove the earth's burden! On this pretext let me go behold his feet, and entreat him to bring both brothers! With my eyes filled I shall behold that Lord, abode of wisdom, detachment, and all virtues!'"
+"All this story I have sung; listen attentively to what follows! The great, wise sage Viśvāmitra dwelt in a forest, recognizing it as an auspicious hermitage, where sages performed *japa* and sacrifice—yet greatly feared Mārīca and Subāhu! The moment they saw a sacrifice, the night-rovers rushed in and caused havoc, distressing the sages. Anxiety gripped Gādhi's son [Viśvāmitra]: 'Without Hari these sinful night-rovers will not die!' Then the great sage reflected in his mind: 'The Lord has incarnated to remove the earth's burden! On this pretext let me go behold his feet. Let me make my request and bring the two brothers back with me! With my eyes filled I shall behold that Lord, abode of wisdom, detachment, and all virtues!'"
 
 ### Explanation
 
@@ -4422,11 +4428,11 @@ Viśvāmitra frames the request not as a sacrifice of Rāma's safety, but as the
 
 ### Meaning
 
-"Hearing those exceedingly unwelcome words, the king's heart trembled and the luster of his face faded: 'In my fourth stage of life [old age] I obtained four sons! Brahmin, you have spoken without reflecting! Ask for land, cows, wealth, or my treasury—I will give away everything gladly today! Nothing is dearer than body and life—even that, sage, I will give in a single instant! All my sons are dear to me as life, yet I cannot bring myself to give Rāma, Master! Where are those exceedingly terrible, cruel night-rovers, and where are my tender, lovely young boys!' Hearing the king's words steeped in the nectar of love, the wise sage rejoiced in heart! Then Vasiṣṭha reasoned with him in many ways, dispelling the king's doubt and fear. With deep affection he summoned both sons, clasped them to his heart, and instructed them in many ways: 'These two sons are the lords of my life; sage, now you are their father—there is no other!'"
+"Hearing those exceedingly unwelcome words, the king's heart trembled and the luster of his face faded: 'In my fourth stage of life [old age] I obtained four sons! Brahmin, you have spoken without reflecting! Ask for land, cows, wealth, or my treasury—I will give away everything gladly today! Nothing is dearer than body and life—even that, sage, I will give in a single instant! All my sons are dear to me as life, yet I cannot bring myself to give Rāma, Master! Where are those exceedingly terrible, cruel night-rovers, and where are my tender, lovely young boys!' Hearing the king's words steeped in the nectar of love, the wise sage rejoiced in heart! Then Vasiṣṭha reasoned with him in many ways, until the king’s doubt was gone. With deep affection he summoned both sons, clasped them to his heart, and instructed them in many ways: 'These two sons are the lords of my life; sage, now you are their father—there is no other!'"
 
 ### Explanation
 
-Torn between fatherly terror and royal truthfulness, Daśaratha initially tries to offer everything else—even his own life—until Guru Vasiṣṭha privately reveals Rāma's divine capability and persuades him to entrust the boys to Viśvāmitra.
+Daśaratha offers everything he owns, even his life, before he agrees to part with Rāma. The copy reads *bahu nidhi* where the sense seems to require *bahu bidhi*, “in many ways.” The passage gives no details of what Vasiṣṭha says.
 
 ## 1.437
 
@@ -4443,31 +4449,37 @@ Rāma and Lakṣmaṇa take leave of Kauśalyā and depart joyfully with Viśvā
 
 ### Meaning
 
-"Crimson-eyed, broad-chested and mighty-armed, with a body dark as a blue lotus and *tamāla* tree, yellow cloth tied at their waists with fine quivers, and lovely bows and arrows in both hands! Dark and fair, handsome were the two brothers—Viśvāmitra had found a great treasure! 'Lord, I now know you to be the protector of Brahmins—you left your own father for my sake, Bhagavān!' As they walked along, the sage pointed out [Tāṭakā]; hearing them, Tāṭakā rushed out in wrath! With a single arrow he took away her life; knowing her wretched, he granted her his own abode! Then the sage, recognizing his Lord in his heart, imparted to that treasury of all knowledge the sciences [*Balā* and *Atibalā*] by which neither hunger nor thirst afflicts one, and matchless strength and radiance shine in the body!"
+"Crimson-eyed, broad-chested and mighty-armed, with a body dark as a blue lotus and *tamāla* tree, yellow cloth tied at their waists with fine quivers, and lovely bows and arrows in both hands! Dark and fair, handsome were the two brothers—Viśvāmitra had found a great treasure! 'Lord, I now know you to be the protector of Brahmins—you left your own father for my sake, Bhagavān!' As they walked along, the sage pointed out [Tāṭakā]; hearing them, Tāṭakā rushed out in wrath! With a single arrow he took away her life; knowing her wretched, he granted her his own abode! The sage recognized his Lord in his heart. To the very source of learning he taught a science that keeps hunger and thirst away and fills the body with matchless strength and radiance."
 
 ### Explanation
 
-Rāma slays the demoness Tāṭakā with one arrow and grants her liberation (*nija pada*). Viśvāmitra then initiates Rāma and Lakṣmaṇa into the *Balā* and *Atibalā* mantras—traditional *vidyās* conferring stamina against hunger and fatigue.
+Viśvāmitra recognizes his lord and teaches the very source of knowledge. The verse describes the effects of this teaching, including freedom from hunger and thirst. The phrase *mohi niti* in the sage’s speech is unclear. The translation takes it in the sense “for my sake.”
 
 ## 1.439
 
 ### Meaning
 
-"Having imparted all his lore [*ayudha* / *vidyā*] and brought the Lord to his own hermitage, he offered roots, fruits, and tubers as food, knowing him as the benefactor of devotees."
+Having handed over all his weapons, the sage brought the Lord to his hermitage. Knowing how dear devotion was to him, he offered him tubers, roots and fruit to eat.
 
 ### Explanation
 
-At Siddhāśrama, Viśvāmitra surrenders his esoteric armory of divine weapons and feeds his divine guests simply.
+The first word in this copy is *āyuṣa*, “lifespan.” The translation tentatively reads *āyudha*, “weapons.” The transfer of knowledge took place in the preceding passage.
 
 ## 1.440
 
 ### Meaning
 
-"At dawn the Lord of the Raghus said to the sage: 'Go and perform your sacrifice fearlessly!' All the sages began making fire-offerings while Rāma stood guard over the sacrifice. Hearing of it, the wrathful, sage-hating demon Mārīca charged in with his helpers. Rāma struck him with a headless arrow—he flew a hundred *yojanas* across the ocean! Next he slew Subāhu with the fire-arrow, and his younger brother [Lakṣmaṇa] wiped out the demon army! Having slain the demons and made the twice-born fearless, all the gods and sages sang praises. There the Lord of the Raghus stayed a few days, showing grace to the Brahmins; for devotion's sake the Brahmins recounted many stories and Purāṇas, even though the Lord knew all! Then the sage respectfully explained: 'Lord, let us go witness a marvelous affair—a bow-sacrifice!' Gladly the Lord of the Raghu clan set out with the best of sages. Along the road they saw a hermitage devoid of birds, deer, or living creatures; seeing a stone, the Lord asked the sage, and the sage told the entire story in detail:"
+At dawn the lord of the Raghus told the sage, “Go ahead with your sacrifice without fear.” All the sages began to make offerings in the fire. Rāma himself stood guard over the sacrifice.
+
+When Mārīca heard of it, that furious night-rover, enemy of the sages, charged with his allies. Rāma struck him with an arrow without a point. He flew a hundred yojanas across the ocean. Then Rāma killed Subāhu with a fire arrow and his younger brother destroyed the army of night-rovers. With the demons slain and the Brahmins freed from fear, all the gods and sages sang the Lord’s praises.
+
+The lord of the Raghus stayed there a few more days out of kindness to the Brahmins. Out of devotion they told many tales from the Purāṇas, though the Lord already knew them.
+
+Then the sage respectfully invited him, “Lord, let us go and see something, the sacrifice of the bow.” The lord of Raghu’s line gladly set off with the great sage. On the way they came upon a hermitage without a bird, a deer or any living creature. Seeing a stone, the Lord asked the sage about it. The sage told the whole story in detail.
 
 ### Explanation
 
-Rāma spares Mārīca by hurling him across the ocean with a blunt (*binu phara*) arrow—preserving him for the future golden-deer episode—while slaying Subāhu. Afterward, Viśvāmitra invites the brothers to King Janaka's *dhanuṣa-yajña* in Mithilā; on the way they pass Sage Gautama's deserted hermitage, where Rāma asks about a lonely slab of stone.
+Rāma uses an arrow without a tip against Mārīca. He survives and later appears as the golden deer. The copy reads *nirmayakārī* where the context suggests *nirbhayakārī*, “making fearless.”
 
 ## 1.441
 
@@ -4483,7 +4495,7 @@ Viśvāmitra summarizes Ahalyā's plight and petitions Rāma to redeem her by th
 
 ### Meaning
 
-"At the touch of his purifying, sorrow-destroying feet, that true embodiment of austerity appeared! Beholding the Lord of the Raghus, giver of joy to devotees, she stood before him with joined palms. Overwhelmed with supreme love, her body thrilled; no words could come to her mouth to speak! Supremely fortunate, she clung to his feet while streams of tears flowed from both eyes. Steadying her mind and recognizing the Lord, she attained devotion by Raghupati's grace, and in exceedingly pure words began a hymn of praise: 'Victory to the Hero of the Raghus, attainable through spiritual wisdom! I am an impure woman, Lord, while you are purifier of the world, foe of Rāvaṇa, and giver of joy to devotees! Lotus-eyed, liberator from worldly fear—save me, save me who have come for refuge! What the sage cursed me with, he did exceedingly well—I count it a supreme favor! I have feasted my eyes upon Hari, liberator from existence; Śaṅkara himself knows this gain! This is my prayer, Lord, of simple intellect: Master, I ask no other boon—may the bee of my mind ever drink the nectar of love for the pollen of your lotus feet! Those feet from which the supremely pure celestial Gaṅgā sprang and rested on Śiva's head—those very lotus feet worshipped by Brahmā the compassionate Hari placed upon my head!' Thus, falling again and again at Hari's feet, Gautama's wife received the boon dearest to her heart and departed joyfully to her husband's realm!"
+"At the touch of his purifying, sorrow-destroying feet, that true embodiment of austerity appeared! Beholding the Lord of the Raghus, giver of joy to devotees, she stood before him with joined palms. Overwhelmed with supreme love, her body thrilled; no words could come to her mouth to speak! Supremely fortunate, she clung to his feet while streams of tears flowed from both eyes. Steadying her mind and recognizing the Lord, she attained devotion by Raghupati's grace, and in exceedingly pure words began a hymn of praise: 'Victory to the Hero of the Raghus, attainable through spiritual wisdom! I am an impure woman, Lord, while you are purifier of the world, foe of Rāvaṇa, and giver of joy to devotees! Lotus-eyed, liberator from worldly fear—save me, save me who have come for refuge! What the sage cursed me with, he did exceedingly well—I count it a supreme favor! I have feasted my eyes upon Hari, liberator from existence; Śaṅkara himself knows this gain! Lord, I am a simple woman. This is my prayer. Master, I ask no other boon—may the bee of my mind ever drink the nectar of love for the pollen of your lotus feet! Those feet from which the supremely pure celestial Gaṅgā sprang and rested on Śiva's head—those very lotus feet worshipped by Brahmā the compassionate Hari placed upon my head!' Thus, falling again and again at Hari's feet, Gautama's wife received the boon dearest to her heart and departed joyfully to her husband's realm!"
 
 ### Explanation
 
@@ -4503,11 +4515,11 @@ This *dohā* draws a direct personal exhortation from Ahalyā's deliverance.
 
 ### Meaning
 
-"Rāma and Lakṣmaṇa walked on with the sage and reached the world-purifying Gaṅgā. Gādhi's son [Viśvāmitra] narrated the entire story of how the celestial river came down to earth. Then the Lord bathed together with the sages, and Brahmins received varied gifts. Departing joyfully with the host of sages, they soon drew near the city of Videha [Janakpur]. When Rāma beheld the loveliness of the city, he and his brother rejoiced exceedingly: step-wells, wells, rivers, and varied ponds with nectar-like water and jeweled steps; intoxicated bees hummed sweetly and birds of many hues sang; forests of varied colors bloomed, and cool, gentle, fragrant breezes ever brought delight!"
+"Rāma and Lakṣmaṇa walked on with the sage and reached the world-purifying Gaṅgā. Gādhi's son [Viśvāmitra] narrated the entire story of how the celestial river came down to earth. Then the Lord bathed together with the sages, and Brahmins received varied gifts. Departing joyfully with the host of sages, they soon drew near the city of Videha [Janakpur]. When Rāma beheld the loveliness of the city, he and his brother rejoiced exceedingly: step-wells, wells, rivers, and varied ponds with nectar-like water and jeweled steps; intoxicated bees hummed sweetly and birds of many hues sang; lotuses of every colour bloomed, and cool, gentle, fragrant breezes ever brought delight!"
 
 ### Explanation
 
-After bathing in the Gaṅgā and hearing Bhagīratha's story, the party arrives at Mithilā (Janakpur), whose gardens and waterways delight Rāma and Lakṣmaṇa.
+Viśvāmitra tells the brothers how the river of the gods came to earth. At the ponds near Mithilā, *bana jāta* is read as “born in water,” the lotuses among which bees and birds gather.
 
 ## 1.445
 
@@ -4523,7 +4535,7 @@ The lush outskirts of Janakpur herald the blossoming of love (*śṛṅgāra*) a
 
 ### Meaning
 
-"The beauty of the city defies description—wherever the mind goes, there it is captivated! Lovely markets and wondrous balconies inlaid with gems, as though Brahmā had fashioned them with his own hands! Wealthy merchants, noble as Kubera, sat displaying wares of every kind. Crossroads and lovely streets were constantly sprinkled with fragrant water. Auspicious shrines stood by every home, as though painted by Kāmadeva's own artists! The men and women of the city were handsome, pure, saintly, virtuous, wise, and accomplished. Exceedingly matchless was Janaka's palace, beholding whose splendor even gods stood amazed! Hearts grew astonished on seeing the fort—as though it had gathered in the beauty of all worlds!"
+"The beauty of the city defies description—wherever the mind goes, there it is captivated! Lovely markets and remarkable shops inlaid with gems, as though Brahmā had fashioned them with his own hands! Wealthy merchants, noble as Kubera, sat displaying wares of every kind. Crossroads and lovely streets were constantly sprinkled with fragrant water. Every home looked auspicious, as if the god of love himself had painted it. The men and women of the city were handsome, pure, saintly, virtuous, wise, and accomplished. Exceedingly matchless was Janaka's palace, beholding whose splendor even gods stood amazed! Hearts grew astonished on seeing the fort—as though it had gathered in the beauty of all worlds!"
 
 ### Explanation
 
@@ -4533,7 +4545,7 @@ Tulsīdās portrays Janakpur as a harmonious fusion of material prosperity, arti
 
 ### Meaning
 
-"White mansions, jewels, gold, and varied silks finely wrought in manifold ways—how can the beauty of the lovely palace where Sītā dwelt be described?"
+White mansions with panels of gold and gems fitted together in all sorts of designs. How can one describe the beauty of the house where Sītā lived?
 
 ### Explanation
 
@@ -4553,7 +4565,7 @@ While rival suitors camp in grand pavilions, Viśvāmitra chooses a serene mango
 
 ### Meaning
 
-"Taking ministers, pure-minded warriors, noble Brahmins, his guru [Śatānanda], and kinsmen, the joyful king went forth in this manner to meet the foremost sage."
+"Taking upright ministers, many warriors, noble Brahmins, his guru [Śatānanda], and kinsmen, the joyful king went forth in this manner to meet the foremost sage."
 
 ### Explanation
 
@@ -4673,7 +4685,7 @@ Mithilā's citizens abandon chores to gaze at the princes, while the women on pa
 
 ### Meaning
 
-"'In tender youth, abodes of beauty, dark and fair, dwellings of joy—upon each limb of theirs crores upon crores of Kāmas might be offered in sacrifice!'"
+"'In tender youth, abodes of beauty, dark and fair, dwellings of joy—upon each limb of theirs hundreds of crores upon crores of gods of love might be offered in sacrifice!'"
 
 ### Explanation
 
@@ -4683,11 +4695,11 @@ The women invoke the folk gesture of *nyochāvara* (waving offerings around a be
 
 ### Meaning
 
-"'Tell me, friend, what embodied being would not be captivated beholding this beauty?' One spoke lovingly in gentle words: 'Listen, wise friend, to what I heard: these two are Daśaratha's boys, a lovely pair of young royal swans! They are the protectors of Sage Kauśika's sacrifice, who slew night-rovers on the battlefield! He of dark limbs and lovely lotus eyes, who humbled the pride of Mārīca's mighty arms—that abode of joy is Kauśalyā's son; his name is Rāma, bow and arrow in hand! And the fair youth girt in fine attire, carrying bow and arrow behind Rāma, is Lakṣmaṇa, Rāma's younger brother—hear, friend, his mother is Sumitrā!'"
+"'Tell me, friend, what embodied being would not be captivated beholding this beauty?' One spoke lovingly in gentle words: 'Listen, wise friend, to what I heard: these two are Daśaratha's boys, a lovely pair of young royal swans! They are the protectors of Sage Kauśika's sacrifice, who slew night-rovers on the battlefield! He of dark limbs and lovely lotus eyes, who humbled Mārīca and Subāhu—that abode of joy is Kauśalyā's son; his name is Rāma, bow and arrow in hand! And the fair youth girt in fine attire, carrying bow and arrow behind Rāma, is Lakṣmaṇa, Rāma's younger brother—hear, friend, his mother is Sumitrā!'"
 
 ### Explanation
 
-One well-informed lady identifies Rāma and Lakṣmaṇa by lineage, mothers, and recent victory at Siddhāśrama.
+The speaker identifies the two princes by their parents and their defence of the sacrifice. The copy has *subhuja*, which could describe strong arms. The translation takes it as the name of Mārīca’s companion Subāhu, killed in the encounter at 1.440.
 
 ## 1.463
 
@@ -4723,7 +4735,13 @@ They recognize how rare a privilege it is to behold Rāma in person.
 
 ### Meaning
 
-"Another spoke: 'You have spoken well, friend—in this marriage lies the supreme good of all!' Someone objected: 'Śaṅkara's bow is hard, while these are tender-limbed youths in dark hue—the whole affair is perplexing, wise friend!' Hearing this, another spoke gently: 'Friend, some say of him that though he looks small, his majesty is immense! She by touching the dust of whose lotus feet Ahalyā—who committed heavy sin—was redeemed: will he ever fail to break Śiva's bow? Never let go of this conviction even by mistake! The Creator who fashioned and adorned Sītā also thoughtfully fashioned this dark groom!' Hearing her words, all rejoiced and murmured softly, 'May it be so!'"
+Another said, “Well said, friend. This match would be a great blessing for us all.”
+
+One woman said, “Śiva’s bow is stiff, and this dark young prince has such tender limbs. It puzzles me, my wise friend.”
+
+Hearing her, another spoke gently. “Friend, some say that though he looks small, his power is great. Ahalyā had sinned grievously, yet the touch of the dust of his lotus feet set her free. Could he leave Śiva’s bow unbroken? Never doubt it, even for a moment. The Creator who fashioned and adorned Sītā made this dark groom with her in mind.”
+
+They all rejoiced at her words and said softly, “May it be so.”
 
 ### Explanation
 
@@ -4763,7 +4781,7 @@ The children find innocent excuses to touch Rāma and Lakṣmaṇa's hands and c
 
 ### Meaning
 
-"Knowing all the children to be conquered by love, Rāma lovingly praised their homes; at each one's request, calling them fondly, the two brothers went along! Rāma pointed out the architecture to his younger brother in gentle, sweet, enchanting words—he by whose command Māyā creates multitudes of worlds in the blink of an eye, for devotion's sake that Merciful to the lowly looked in wonder around the bow-sacrifice hall! Having seen the marvel, they started back toward the guru, fearing in mind that it had grown late—he from fear of whom Fear itself feels fear displays the power of service to one's teacher! Speaking sweet, lovely words, they gently dismissed the children."
+"Knowing all the children to be conquered by love, Rāma lovingly praised their homes; at each one's request, calling them fondly, the two brothers went along! Rāma pointed out the architecture to his younger brother in gentle, sweet, enchanting words—he by whose command Māyā creates multitudes of worlds in the blink of an eye, for devotion's sake that Merciful to the lowly looked in wonder around the bow-sacrifice hall! Having seen the marvel, they started back toward the guru, fearing in mind that it had grown late—he from fear of whom Fear itself feels fear displays the power of service to one's teacher! Speaking sweet, lovely words, they had to insist before the children would leave."
 
 ### Explanation
 
@@ -4884,11 +4902,11 @@ Rāma preserves complete *maryādā* (moral propriety) even in romantic attracti
 
 ### Meaning
 
-"'Brother, this is Janaka's daughter, on whose account the bow-sacrifice is being held! Her companions have brought her to worship Gaurī, and she walks through the garden shedding radiance! Beholding her supernatural beauty, my naturally pure mind has been stirred! Brahmā knows all the reason why—and listen, brother, auspicious limbs of my right side are throbbing! It is the innate nature of the Raghu clan that our mind never sets foot upon a wrong path! I feel supreme confidence in my own heart, which has never looked upon another's woman even in a dream! Those whose backs enemies never see in battle, and whose minds and glances never fall upon another's wife, and from whom beggars never hear a "no"—such noble men are rare in the world!'"
+"'Brother, this is Janaka's daughter, on whose account the bow-sacrifice is being held! She has come with her companions to worship Gaurī, and she walks through the garden shedding radiance! Beholding her supernatural beauty, my naturally pure mind has been stirred! Brahmā knows all the reason why—and listen, brother, my limbs are throbbing auspiciously! It is the innate nature of the Raghu clan that our mind never sets foot upon a wrong path! I feel supreme confidence in my own heart, which has never looked upon another's woman even in a dream! Those whose backs enemies never see in battle, and whose minds and glances never fall upon another's wife, and from whom beggars never hear a "no"—such noble men are rare in the world!'"
 
 ### Explanation
 
-Rāma interprets the auspicious twitching of his right limbs (*śakuna*) together with his lifelong ethical restraint (*ekapatnīvrata* sensibility) as Heaven's confirmation that Sītā is his destined bride.
+Rāma trusts what his heart tells him because he has never looked at another man’s wife even in a dream. He counts the throbbing of his limbs as a good omen. The verse does not specify a side.
 
 ## 1.483
 
@@ -4904,7 +4922,7 @@ This *dohā* balances Rāma's ethical poise with genuine, ardent love.
 
 ### Meaning
 
-"Sītā looked anxiously in all directions: 'Where have the young princes gone?'—worry filled her mind! Wherever the fawn-eyed maiden glanced, it seemed a shower of white lotuses rained down! Then behind a screen of creepers her companions pointed out the dark and fair youths, utterly charming! Beholding their beauty, her eyes grew eager and rejoiced as though recognizing their own lost treasure! Her eyes grew weary gazing at Raghupati's beauty; even her eyelids forgot to blink! Overwhelmed by love, her body lost all awareness, like a female *cakora* gazing at the autumn moon! Bringing Rāma into her heart through the pathway of her eyes, the wise maiden closed the doors of her eyelids! When her companions saw Sītā overcome with love, they could say nothing and felt bashful in heart!"
+"Sītā looked anxiously in all directions: 'Where have the young princes gone?'—worry filled her mind! Wherever the fawn-eyed maiden glanced, it seemed a shower of white lotuses rained down! Then behind a screen of creepers her companions pointed out the dark and fair youths, utterly charming! Beholding their beauty, her eyes grew eager and rejoiced as though recognizing their own lost treasure! Her gaze came to rest on Raghupati’s beauty; even her eyelids forgot to blink! Overwhelmed by love, her body lost all awareness, like a female *cakora* gazing at the autumn moon! Bringing Rāma into her heart through the pathway of her eyes, the wise maiden closed the doors of her eyelids! When her companions saw Sītā overcome with love, they could say nothing and felt bashful in heart!"
 
 ### Explanation
 
@@ -4944,7 +4962,7 @@ Even the attendants lose track of time and duty in Rāma's presence.
 
 ### Meaning
 
-"Summoning courage, one clever companion clasped Sītā's hand and spoke: 'Meditate on Gaurī later—why not gaze upon the princes now?' Shyly Sītā then opened her eyes and beheld the two lions of Raghu standing right before her! Beholding Rāma's beauty from head to foot and remembering her father's vow, intense agitation seized her mind! When her companions saw Sītā overcome with emotion, all cried out in alarm, 'It is growing late! We shall come again at this very hour tomorrow!'—so saying, one companion smiled inwardly! Catching the double meaning, Sītā grew bashful, and feared her mother's scolding for the delay. Taking great courage, she enshrined Rāma in her heart and turned back, knowing herself subject to her father's authority."
+"Summoning courage, one clever companion clasped Sītā's hand and spoke: 'Meditate on Gaurī later—why not gaze upon the princes now?' Shyly Sītā then opened her eyes and beheld the two lions of Raghu standing right before her! Beholding Rāma's beauty from head to foot and remembering her father's vow, intense agitation seized her mind! When her companions saw Sītā overcome with emotion, all cried out in alarm, 'It is growing late!' One companion smiled to herself as she said, 'We shall come again at this very hour tomorrow!' Catching the double meaning, Sītā grew bashful, and feared her mother's scolding for the delay. Taking great courage, she enshrined Rāma in her heart and turned back, knowing herself subject to her father's authority."
 
 ### Explanation
 
@@ -4964,7 +4982,7 @@ This tender *dohā* depicts Sītā finding graceful excuses to steal backward gl
 
 ### Meaning
 
-"Knowing how hard Śiva's bow was, she grieved, yet walked away keeping the dark form inside her heart. When the Lord saw Jānakī departing—the mine of joy, love, beauty, and virtue—with the soft ink of supreme love he painted her portrait upon the fair wall of his heart! Then Sītā went to Bhavānī's temple; bowing at her feet, she spoke with joined palms: 'Victory, victory to the Daughter of the Lord of Mountains! Victory to the *cakora* gazing at the moon of Maheśa's face! Victory to the Mother of the Elephant-faced [Gaṇeśa] and Six-faced [Kārttikeya], Mother of the world, with limbs radiant as lightning! You have neither beginning, middle, nor end; even the Vedas know not your boundless power! Creator of prosperity and ruin across births, enchantress of the universe, sporting freely at your own will!'"
+"Knowing how hard Śiva's bow was, she grieved, yet walked away keeping the dark form inside her heart. When the Lord saw Jānakī departing—the mine of joy, love, beauty, and virtue—with the soft ink of supreme love he painted her portrait upon the fair wall of his heart! Then Sītā went to Bhavānī's temple; bowing at her feet, she spoke with joined palms: 'Victory, victory to the Daughter of the Lord of Mountains! Victory to the *cakora* gazing at the moon of Maheśa's face! Victory to the Mother of the Elephant-faced [Gaṇeśa] and Six-faced [Kārttikeya], Mother of the world, with limbs radiant as lightning! You have neither beginning, middle, nor end; even the Vedas know not your boundless power! You bring the world into being, make it flourish and bring it to ruin, enchantress of the universe, sporting freely at your own will!'"
 
 ### Explanation
 
@@ -5034,11 +5052,11 @@ In traditional poetry, the moon emerged alongside deadly *kālakūṭa* poison d
 
 ### Meaning
 
-"'It wanes and waxes, pains separated lovers, and Rāhu swallows it on finding his chance; it grieves *cakravāka* birds and hates day-lotuses—many faults belong to you, O moon! Comparing you to Vaidehī's face would incur grave fault of impropriety!' Under the pretext of the moon praising Sītā's beauty, seeing night had advanced he went to the guru; bowing at the sage's lotus feet and receiving permission, he took rest. As night ended, the Lord of the Raghus awoke; looking at his brother, he spoke thus: 'Behold, dear one, the rising sun—giver of joy to lotuses, *cakravāka* birds, and the world!' Joining his palms, Lakṣmaṇa spoke gentle words hinting at the Lord's majesty:"
+"'It wanes and waxes, pains separated lovers, and Rāhu swallows it on finding his chance; it grieves *cakravāka* birds and hates day-lotuses—many faults belong to you, O moon! Comparing you to Vaidehī's face would incur grave fault of impropriety!' Rāma had used the moon as a pretext to praise Sītā’s beauty. Seeing how late it was, he went to his teacher; bowing at the sage's lotus feet and receiving permission, he took rest. As night ended, the Lord of the Raghus awoke; looking at his brother, he spoke thus: 'Behold, dear one, the rising sun—giver of joy to lotuses, *cakravāka* birds, and the world!' Joining his palms, Lakṣmaṇa spoke gentle words hinting at the Lord's majesty:"
 
 ### Explanation
 
-At dawn, Rāma calls Lakṣmaṇa to greet the sunrise, and Lakṣmaṇa responds with an extended metaphor foreseeing Rāma's imminent triumph over the assembled kings.
+The moon delights some creatures and causes others pain. The copy reads *sikaprada*, a difficult form understood here in the sense of giving grief. At dawn Rāma names the cakravākas again among those who delight in the sunrise.
 
 ## 1.498
 
@@ -5054,7 +5072,7 @@ The sunrise becomes an allegory for Rāma eclipsing the pompous suitors in Janak
 
 ### Meaning
 
-"'All those star-like kings shed only feeble light and cannot scatter the dense darkness of the bow; lotuses, *cakravākas*, bees, and varied birds [saints and Mithilā's citizens] all rejoice that the night is ending! Even so, Lord, all your devotees will become happy once the bow is broken! The sun has risen and effortlessly destroyed the darkness; stars have hidden away and light shines over the world! Under pretext of his rising, Raghunātha, the Sun has displayed your majesty to all the kings, unveiling the glory of your mighty arms and heralding the pattern of the bow's breaking!' Hearing his brother's words, the Lord smiled; pure and naturally sacred, they bathed, completed daily rites, came to the guru, and bowed their heads at his lovely lotus feet. Then Janaka summoned Śatānanda and sent him at once to Sage Kauśika; he came and conveyed Janaka's polite invitation, and the delighted sage called the two brothers."
+"'All the kings are stars. They give light and cannot scatter the dense darkness of the bow; lotuses, *cakravākas*, bees, and birds of many kinds all rejoice that the night is ending! Even so, Lord, all your devotees will become happy once the bow is broken! The sun has risen and effortlessly destroyed the darkness; stars have hidden away and light shines over the world! Under pretext of his rising, Raghunātha, the Sun has displayed your majesty to all the kings, unveiling the glory of your mighty arms and heralding the pattern of the bow's breaking!' Hearing his brother's words, the Lord smiled; pure and naturally sacred, they bathed, completed daily rites, came to the guru, and bowed their heads at his lovely lotus feet. Then Janaka summoned Śatānanda and sent him at once to Sage Kauśika; he came and conveyed Janaka's polite invitation, and the delighted sage called the two brothers."
 
 ### Explanation
 
@@ -5104,7 +5122,7 @@ This celebrated passage (`jinha keṃ rahī bhāvanā jaisī`) expresses a core 
 
 ### Meaning
 
-"Young women looked on with glad hearts according to their longing, as though the Erotic/Romantic Sentiment (*Śṛṅgāra*) shone there in supreme, matchless form!"
+The women gazed happily, each according to her own desire. It was as if love itself had taken a form of matchless beauty.
 
 ### Explanation
 
@@ -5154,7 +5172,7 @@ The *gajamatā* necklace and *tulasī-mālā* emphasize both royal nobility and 
 
 ### Meaning
 
-"Quivers tied at their waists with yellow cloth, bows and arrows in hand, lovely over the left shoulder; yellow sacred threads gleaming, exceedingly lovely and radiant from head to foot! Beholding them, everyone became happy, gazing unblinking without shifting their pupils. Janaka rejoiced on seeing the two brothers and went to clasp the sage's lotus feet; making entreaty and telling his story, he showed the entire arena to the sage. Wherever the two noble youths walked, everyone gazed in astonishment. Everyone saw Rāma facing straight toward themselves—none knew this special marvel! 'Fine arrangement,' the sage told the king, and the delighted monarch felt supreme joy."
+"Quivers tied at their waists with yellow cloth, arrows in their hands and bows over their left shoulders; yellow sacred threads gleaming, exceedingly lovely and radiant from head to foot! Beholding them, everyone became happy, gazing unblinking without shifting their pupils. Janaka rejoiced on seeing the two brothers and went to clasp the sage's lotus feet; making entreaty and telling his story, he showed the entire arena to the sage. Wherever the two noble youths walked, everyone gazed in astonishment. Everyone saw Rāma facing straight toward themselves—none knew this special marvel! 'Fine arrangement,' the sage told the king, and the delighted monarch felt supreme joy."
 
 ### Explanation
 
@@ -5174,11 +5192,17 @@ Janaka grants Viśvāmitra and his young companions the seat of honor overlookin
 
 ### Meaning
 
-"Beholding the Lord, all the kings lost heart, like stars upon the rising of the full moon! This conviction entered every mind: 'None can break the bow besides Rāma! Even without breaking Śiva's huge bow, Sītā will place the garland on Rāma's neck! Reflecting thus, go home, brothers, instead of throwing away fame, glory, strength, and splendor!' Other kings laughed on hearing such talk—those blinded by folly and arrogance: 'Even if the bow is broken, marriage is hard to win—and without breaking it, who can wed the princess?! Even if Death itself comes once, for Sītā's sake we will conquer even him in battle!' Hearing this, other righteous, wise, pious devotees of Hari smiled:"
+At the sight of the Lord all the kings lost heart, like stars at the rising of the full moon. Each felt sure that Rāma would break the bow.
+
+“Even without his breaking Śiva’s great bow, Sītā will place the garland on Rāma’s breast. Think it over, brothers. Go home, for we have lost our fame, glory, strength and splendour.”
+
+Other kings laughed when they heard this. Pride and folly blinded them. “Even if he breaks the bow, the marriage will be hard to win. Who ever wed the princess without breaking it? Let Death himself come. For Sītā’s sake we’ll beat even him in battle.”
+
+Hearing this, other kings smiled. They were wise, righteous devotees of Hari.
 
 ### Explanation
 
-The assembled suitors split into three camps: disheartened realists ready to pack up, blustering hotheads threatening war even if Rāma succeeds, and devout, perceptive kings who recognize Rāma and Sītā's true identity.
+The phrase *saka nāhīṃ* expresses certainty. The kings who have lost heart see no doubt that Rāma will break the bow. Another group is ready to fight him even if he succeeds. The third group answers in the next couplet.
 
 ## 1.512
 
@@ -5214,7 +5238,7 @@ With all suitors seated, Janaka summons Sītā for the formal ceremony.
 
 ### Meaning
 
-"Sītā's beauty defies description—she is the Mother of the world, mine of beauty and virtue! Every simile feels petty to me, for they belong to the limbs of ordinary mortal women; if one describes Sītā using such comparisons, who wants to earn the disgrace of being called a bad poet? To what woman could Sītā be compared—where in the world is such a lovely maiden? Sarasvatī is talkative; Bhavānī is only half a body [as Ardhanārīśvara]; Rati is pitiable, knowing her husband is bodiless; and how can Vaidehī be compared to Lakṣmī, whose dear brothers are poison and liquor?! Or if the Ocean of Milk were beauty's nectar, Supreme Loveliness itself the Tortoise, Elegance the rope, Adorning Grace Mount Mandara, and Kāma himself churned it with his own lotus hands..."
+"Sītā's beauty defies description—she is the Mother of the world, mine of beauty and virtue! Every simile feels petty to me, for they belong to the limbs of ordinary mortal women; if one describes Sītā using such comparisons, who wants to earn the disgrace of being called a bad poet? To what woman could Sītā be compared—where in the world is such a lovely maiden? Sarasvatī is talkative; Bhavānī is only half a body [as Ardhanārīśvara]; Rati is pitiable, knowing her husband is bodiless; and how can Vaidehī be compared to Lakṣmī, whose dear kin are poison and liquor?! Or if the Ocean of Milk were beauty's nectar, Supreme Loveliness itself the Tortoise, Elegance the rope, Adorning Grace Mount Mandara, and Kāma himself churned it with his own lotus hands..."
 
 ### Explanation
 
@@ -5244,7 +5268,7 @@ Entering the arena, Sītā ignores the staring kings and locks her gaze straight
 
 ### Meaning
 
-"Seeing elders, modesty, and the huge assembly, Sītā felt shy; enshrining the Hero of the Raghus in her heart, she turned her gaze toward her companions."
+Out of respect for her elders, Sītā grew shy at the sight of the great gathering. Holding the hero of the Raghus in her heart, she turned her eyes towards her friends.
 
 ### Explanation
 
@@ -5274,7 +5298,7 @@ The heralds command silence across the royal pavilion.
 
 ### Meaning
 
-"'Your arm-strength is the moon, while Śiva's bow is Rāhu—heavy and hard, as known to all! Great, mighty warriors like Rāvaṇa and Bāṇāsura saw this bow and went straight back home! Whoever in this royal assembly today breaks this hard bow of the Destroyer of Tripura—him Vaidehī shall steadfastly wed without hesitation, along with victory over the three worlds!' Hearing the vow, all the kings grew eager, and self-styled heroes flared with inner pride. Girding their loins, they rose impatiently and marched forth after bowing to their chosen deities; swaggering and eyeing Śiva's bow keenly, they seized it—it did not budge even though they exerted ten million kinds of force! Those kings who possessed some discernment in mind did not even approach the bow!"
+"'Your arm-strength is the moon, while Śiva's bow is Rāhu—heavy and hard, as known to all! Great, mighty warriors like Rāvaṇa and Bāṇāsura saw this bow and quietly withdrew! Whoever in this royal assembly today breaks this hard bow of the Destroyer of Tripura—him Vaidehī shall steadfastly wed without hesitation, along with victory over the three worlds!' Hearing the vow, all the kings grew eager, and self-styled heroes flared with inner pride. Girding their loins, they rose impatiently and marched forth after bowing to their chosen deities; swaggering and eyeing Śiva's bow keenly, they seized it—it did not budge even though they exerted ten million kinds of force! Those kings who possessed some discernment in mind did not even approach the bow!"
 
 ### Explanation
 
@@ -5294,7 +5318,7 @@ In a witty poetic fancy, each failed hero's strength seems to transfer *into* th
 
 ### Meaning
 
-"Ten thousand kings at once tried to lift it—it would not move a hair's breadth! Śambhu's bow did not stir, just as a faithful wife's heart does not stir at a lecher's words! All the kings became laughing-stocks, like renunciants (*sannyāsīs*) devoid of detachment! Stripped of fame, victory, and great valor, they walked back utterly defeated, hands hanging empty! Crestfallen and defeated at heart, the kings returned to sit in their respective ranks. Surveying the kings, Janaka grew distraught and spoke words steeped, as it were, in wrath: 'From continent after continent many monarchs came hearing the vow I proclaimed; gods and demons too came in human bodies, countless warriors steadfast in battle...'"
+"Ten thousand kings at once tried to lift it—it would not move a hair's breadth! Śambhu's bow did not stir, just as a faithful wife's heart does not stir at a lecher's words! All the kings became laughing-stocks, like renunciants (*sannyāsīs*) devoid of detachment! They went back, having lost fame, victory and all their great valour to the bow. Crestfallen and defeated at heart, the kings returned to sit in their respective ranks. Surveying the kings, Janaka grew distraught and spoke words steeped, as it were, in wrath: 'From continent after continent many monarchs came hearing the vow I proclaimed; gods and demons too came in human bodies, countless warriors steadfast in battle...'"
 
 ### Explanation
 
@@ -5404,11 +5428,11 @@ Sunayanā fears Rāma is too young and delicate for the weapon that defeated Rā
 
 ### Meaning
 
-"'Exceedingly short is the mantra [*Oṃ*] under whose sway stand Brahmā, Viṣṇu, Śiva, and all gods; and a tiny goad controls a huge, furious lordly elephant!'"
+A mantra is very short, yet it holds Brahmā, Viṣṇu, Śiva and all the gods in its power. A tiny goad controls a great bull elephant in full rut.
 
 ### Explanation
 
-The *oṃkāra* syllable and the *aṅkuśa* prove that size never measures spiritual or martial potency.
+The queen’s companion gives two more examples of small things with great power. She does not name a particular mantra.
 
 ## 1.535
 
@@ -5454,7 +5478,7 @@ A classic poetic image (*upamā*): Sītā's dark, darting eyes against her radia
 
 ### Meaning
 
-"The bee of her speech was trapped inside the lotus of her mouth—it dared not come out, beholding the night of modesty! Tears stayed confined in the corners of her eyes, like a supreme miser's gold! Sensing her overwhelming agitation, she felt shy, summoned courage, and brought firm faith into her heart: 'If my vow in body, mind, and word is true, and my heart is genuinely devoted to the Raghu Lord's lotus feet, then Bhagavān, who dwells in every heart, will make me the handmaid of the Best of Raghus! Whoever holds true love for someone surely attains them—there is no doubt at all!' Gazing at the Lord, she staked her whole being on love; the Treasury of Grace, Rāma, understood everything! Casting a glance at Sītā, how did he eye the bow? Just as Garuḍa eyes a tiny snake!"
+"The bee of her speech was trapped inside the lotus of her mouth—it dared not come out, beholding the night of modesty! Tears stayed confined in the corners of her eyes, like a supreme miser's gold! Sensing her overwhelming agitation, she felt shy, summoned courage, and brought firm faith into her heart: 'If my vow in body, mind, and word is true, and my heart is genuinely devoted to the Raghu Lord's lotus feet, then Bhagavān, who dwells in every heart, will make me the handmaid of the Best of Raghus! Whoever holds true love for someone surely attains them—there is no doubt at all!' Gazing at the Lord, she felt love take hold of her whole body; the Treasury of Grace, Rāma, understood everything! Casting a glance at Sītā, how did he eye the bow? Just as Garuḍa eyes a tiny snake!"
 
 ### Explanation
 
@@ -5464,7 +5488,7 @@ Sītā seals her silent vow of love (*satya-saṅkalpa*), and Rāma instantly se
 
 ### Meaning
 
-"Lakṣmaṇa noticed the Crest-Jewel of the Raghu clan taking aim at Hara's bow; thrilling in body and pressing down the cosmos with his feet, he spoke:"
+"Lakṣmaṇa noticed the Crest-Jewel of the Raghu clan fixing his gaze on Hara’s bow; thrilling in body and pressing down the cosmos with his feet, he spoke:"
 
 ### Explanation
 
@@ -5544,7 +5568,7 @@ Generous celebrations break out across the *svayaṃvara* pavilion.
 
 ### Meaning
 
-"Cymbals, *mṛdaṅga* drums, conches, *śahnāīs*, kettledrums, and lovely tabors sounded richly while young women sang auspicious songs everywhere! With her companions, the queen [Sunayanā] rejoiced exceedingly, as though rain had fallen on parched paddy! Janaka gained peace, shedding all anxiety—like an exhausted swimmer reaching shallow footing! The rival kings turned lusterless as soon as the bow broke, like lamps fading at daybreak! How can Sītā's joy be described? Like a *cātakī* bird obtaining *Svāti* raindrops! How did Lakṣmaṇa gaze at Rāma? Like a young *cakora* gazing at the moon! Then Śatānanda gave the word, and Sītā walked toward Rāma."
+"Cymbals, *mṛdaṅga* drums, conches, *śahnāīs*, kettledrums, barrel drums and great drums sounded richly while young women sang auspicious songs everywhere! With her companions, the queen [Sunayanā] rejoiced exceedingly, as though rain had fallen on parched paddy! Janaka gained peace, shedding all anxiety—like an exhausted swimmer reaching shallow footing! The rival kings turned lusterless as soon as the bow broke, like lamps fading at daybreak! How can Sītā's joy be described? Like a *cātakī* bird obtaining *Svāti* raindrops! How did Lakṣmaṇa gaze at Rāma? Like a young *cakora* gazing at the moon! Then Śatānanda gave the word, and Sītā walked toward Rāma."
 
 ### Explanation
 
@@ -5564,7 +5588,7 @@ Sītā steps forward gracefully for the *jayamāla* ceremony.
 
 ### Meaning
 
-"How did Sītā shine amidst her companions? Like Supreme Beauty herself amidst lesser beauties! In her lotus hand shone the lovely victory-garland, overspread with the glory of conquering the universe. Modesty sat upon her body and supreme joy within her heart—none could detect her deep secret love! Drawing near and beholding Rāma's splendor, the princess stood motionless as a painted picture! Seeing this, clever companions reminded her softly: 'Place the lovely victory-garland upon him!' Hearing them, she raised the garland with both hands—overcome with love, she could hardly put it on! Her two arms shone like two lotus-stems timidly offering the victory-garland to the moon! Watching the lovely sight, her companions sang—and Sītā placed the victory-garland upon Rāma's chest!"
+"How did Sītā shine amidst her companions? Like Supreme Beauty herself amidst lesser beauties! In her lotus hand shone the lovely victory-garland, overspread with the glory of conquering the universe. Modesty sat upon her body and supreme joy within her heart—none could detect her deep secret love! Drawing near and beholding Rāma's splendor, the princess stood motionless as a painted picture! Seeing this, clever companions reminded her softly: 'Place the lovely victory-garland upon him!' Hearing them, she raised the garland with both hands—overcome with love, she could hardly put it on! Her hands and arms shone like two lotuses on their stalks timidly offering the victory-garland to the moon! Watching the lovely sight, her companions sang—and Sītā placed the victory-garland upon Rāma's chest!"
 
 ### Explanation
 
@@ -5584,11 +5608,11 @@ Heaven ratifies the union while the defeated suitors wither in chagrin.
 
 ### Meaning
 
-"Musical instruments sounded in the city and in the sky; the wicked grew downcast while all the good shone bright! Gods, Kinnaras, humans, Nāgas, and great sages gave blessings crying 'Victory, victory, victory!' Celestial brides danced and sang, releasing handful after handful of flowers; Brahmins chanted Vedic hymns everywhere, and bards recited noble lineages. Across earth, underworld, and heaven spread the fame: 'Breaking the bow, Rāma has wedded Sītā!' Men and women of the city waved *āratī* lamps and scattered lavish gifts, forgetting wealth! How lovely shone the pair of Sītā and Rāma—as though Beauty and Grace stood together in one place! Her companions urged, 'Sītā, touch the Lord's feet!'—yet she would not touch them, exceedingly afraid!"
+"Musical instruments sounded in the city and in the sky; the wicked grew downcast while all the good shone bright! Gods, Kinnaras, humans, Nāgas, and great sages gave blessings crying 'Victory, victory, victory!' Celestial brides danced and sang, releasing handful after handful of flowers; Brahmins chanted Vedic hymns everywhere, and bards recited noble lineages. Across earth, underworld, and heaven spread the fame: 'Rāma broke the bow, and Sītā chose him!' Men and women of the city waved *āratī* lamps and scattered lavish gifts, forgetting wealth! How lovely shone the pair of Sītā and Rāma—as though Beauty and Grace stood together in one place! Her companions urged, 'Sītā, touch the Lord's feet!'—yet she would not touch them, exceedingly afraid!"
 
 ### Explanation
 
-A humorous, tender detail sets up the next *dohā*: why does Sītā hesitate to touch Rāma's feet?
+Sītā has chosen Rāma by placing the garland on him. The wedding rites will follow. The next couplet explains her hesitation when her companions ask her to take hold of his feet.
 
 ## 1.553
 

@@ -13,9 +13,7 @@ tags:
 textSourceHash: "48d2ecd634ea018b181a383134519ecd744b9b8a412f289f76709c3bdfd3353f"
 ---
 
-The Dakshinamurti Upanishad (*Dakṣiṇāmūrtyupaniṣat*) is a Śaiva Upanishad belonging to the *Kṛṣṇa Yajurveda* tradition and included among the 108 Upanishads of the *Muktika* canon. Set beneath a great *bhāṇḍīra* banyan tree in Brahmāvarta, it presents a dialogue in which the long-lived sage Mārkaṇḍeya answers Śaunaka and his fellow seers regarding the secret knowledge of Dakṣiṇāmūrti—Śiva as the silent, south-facing preceptor of pure awareness.
-
-Each **Meaning** translates the corresponding entry from the Sanskrit text directly into English, preserving the *Kṛṣṇa Yajurveda* peace chants, prose dialogues, encoded mantra instructions, *dhyāna* stanzas, allegorical verses, and closing colophon in exact order (`1.1`–`1.38`). Each **Explanation** clarifies the text's Mantric encoding (*uddhāra*), Śaiva-Advaita synthesis, and contemplative symbolism. [1]
+Beneath a banyan tree the sages ask Mārkaṇḍeya how he has lived so long and how he comes to know bliss. He replies by describing Śiva as Dakṣiṇāmūrti, the teacher who faces south. After giving the mantras and images for meditation, he returns to the sages’ questions about the nature of knowledge. [1]
 
 ## 1.1
 
@@ -61,11 +59,11 @@ Mārkaṇḍeya attributes both his longevity and his inner bliss to direct real
 
 ### Meaning
 
-[They asked:] "What is that supreme secret knowledge of the truth of Śiva? Who is the deity therein? What are the mantras? What is the *japa* (repetition)? What is the *mudrā* (seal/gesture)? What is the *niṣṭhā* (steadfastness)? What is the means of that knowledge? Who is the attendant/retinue (*parikara*)? What is the offering (*bali*)? What is the time (*kāla*)? And what is that abode (*sthāna*)?"
+They asked, “What is this most secret knowledge of Śiva’s nature? Who is the deity? What are the mantras? What is to be repeated? What is the gesture? What is steadfastness? How does one gain this knowledge? Who attends him? What is the offering? What is the time? What is the place?”
 
 ### Explanation
 
-The sages lay out an eleven-point catechism covering every doctrinal, liturgical, and yogic dimension of Dakṣiṇāmūrti worship, setting the exact structural agenda for the rest of the Upanishad.
+The first question asks Mārkaṇḍeya to explain his answer. Ten more follow. After his account of the mantras, he takes up the questions about gesture, steadfastness and the other parts of worship at 1.22–1.27.
 
 ## 1.6
 
@@ -101,11 +99,11 @@ Before disclosing the first mantra, the text states its standard Vedic-Tāntric 
 
 ### Meaning
 
-Having first uttered *Oṃ* and *Namaḥ*, then the word *Bhagavate*, then *Dakṣiṇā-* and *Mūrtaye*, one should utter the dative form of the pronoun *asmad* [*mahyam*, "to me"], then speak the words *medhāṃ prajñām*, and having uttered that, one should recite the wind-seed *cchaṃ* [or *yaṃ*/*phaṭ*—specifically *cchaṃ*/*chāṃ*/*vāyubīja* in the mantra tradition, *prāyacha* / *prayaccha*], and then *Agnijāyā* [*svāhā*]—this is the twenty-four-syllabled mantra (*caturviṃśākṣaro manuḥ*).
+First pronounce Om and *namaḥ*, then the word *bhagavate*. Say *dakṣiṇā* and then draw out the word *mūrtaye*. Put the pronoun *asmad* in the dative case. Say the words *medhām* and *prajñām*. Then pronounce the seed of wind and recite *cchaṃ*. Next comes the wife of Fire. This is the mantra of twenty-four syllables.
 
 ### Explanation
 
-In accordance with Tāntric *mantroddhāra* convention, the mantra is encoded by verbal clues rather than spelled out plainly: *Oṃ namo bhagavate dakṣiṇāmūrtaye mahyaṃ medhāṃ prajñāṃ prayaccha svāhā* (where *vāyubījaṃ cchaṃ* supplies the closing syllable of *prayaccha*, yielding twenty-four syllables). It is a prayer specifically for *medhā* (retentive intellect) and *prajñā* (discerning wisdom).
+The dative marks the person for whom the prayer asks for *medhā*, the power to retain what one learns, and *prajñā*, insight. “The wife of Fire” stands for Svāhā. The copy prints the seed of wind and *cchaṃ* separately. Exactly how to join them to the preceding syllables is uncertain.
 
 ## 1.10
 
@@ -115,17 +113,17 @@ Meditation (*Dhyānam*): I praise Dakṣiṇāmūrti—of the hue of crystal and
 
 ### Explanation
 
-This *Śārdūlavikrīḍita* stanza provides the classical four-armed iconography of Medhā Dakṣiṇāmūrti: luminous white like crystal and silver (*sphaṭikarajatavarṇa*, symbolizing pure *sattva*), holding the *akṣamālā*, *amṛtakalaśa*, *vidyā* (manuscript), and *jñānamudrā*, with the crescent moon (*candracūḍa*), third eye, and serpent girdle.
+The hands hold a rosary of pearls and a jar of nectar. The word *vidyā*, “knowledge,” is pictured here as a book, an object named explicitly at 1.17.
 
 ## 1.11
 
 ### Meaning
 
-Consecration (*nyāsa*) with the mantra: Having first uttered the beginning of the Veda [*Oṃ*], then the first vowel with *visarga* [*āḥ* / or in the *uddhāra* sequence *vāgīśa* / *brahma*], then extracting the five-syllabled mantra [*namaḥ śivāya* or *dakṣiṇāmūrti*], followed by the interior syllable with *visarga*, and uttering the *Tāra* [*Oṃ*] at the end—this is the nine-syllabled mantra (*navākṣara*).
+Ritual placement with the mantra. First pronounce the beginning of the Veda, then the first vowel with the final breath sound. Draw out the five syllables, then the intervening sound with the final breath sound. At the end bring out the Tāra. This is the mantra of nine syllables.
 
 ### Explanation
 
-This compressed *uddhāra* encodes a nine-syllabled (*navākṣara*) Dakṣiṇāmūrti mantra built around *Praṇava* (*vedādi* / *tāra*), a vowel-*visarga* seed, and a five-syllabled core (traditionally reconstructed in commentaries such as Upaniṣadbrahmayogin's as *Oṃ āṃ śivāya namaḥ oṃ* or *Oṃ hāṃ nāṃ...* depending on the exact *uddhāra* key).
+“Beginning of the Veda” and *Tāra* both designate Om. The final breath sound is the *visarga*, written ḥ. The text gives the number of syllables in the middle group without spelling them out here.
 
 ## 1.12
 
@@ -135,7 +133,7 @@ Holding the gesture that grants auspiciousness [*cinmudrā*/*vyākhyānamudrā*]
 
 ### Explanation
 
-This *Sragdharā* meditation verse depicts Dakṣiṇāmūrti seated beneath the *vaṭa* (banyan) tree surrounded by great sages led by Śuka, combining traditional Śaiva emblems (axe and deer) with the relaxed posture of one arm resting on the knee (*jānvāsakta*) and the teaching *mudrā*.
+The tree beneath which the sages approach Mārkaṇḍeya reappears in the meditation. Here Śuka and other sages surround the teacher. The difficult compound about the belt seems to describe a serpent around his waist.
 
 ## 1.13
 
@@ -145,7 +143,7 @@ Consecration (*nyāsa*) with the mantra; *Brahmarṣi-nyāsa*: Having uttered th
 
 ### Explanation
 
-Together with the following verse (`1.14`), this passage encodes the eighteen-syllabled (*aṣṭādaśākṣara*) mantra using Tāntric *bīja* names: *Tāra* (*Oṃ*), *Māyā* (*hrīṃ*), *Vāgbhava* (*aiṃ*), and the dative *Dakṣiṇāmūrtaye* (with the *brūṃ namaḥ* / *brahma*-*namaḥ* sequence preserved in the Wikisource reading).
+The words *dakṣiṇā* and *mūrtaye* together form the address to Dakṣiṇāmūrti. The prayer continues into the next verse.
 
 ## 1.14
 
@@ -161,11 +159,11 @@ Completing the *uddhāra* begun in `1.13`, the mantra petitions directly for *j�
 
 ### Meaning
 
-Pallid-white with sacred ash, bearing the crescent moon, holding in His lotus hands the gesture of knowledge (*jñānamudrā*), *rudrākṣa* rosary, *vīṇā*, and book, lovely with the yogic meditation-band (*yogapaṭṭa*), seated upon the teacher's dais (*vyākhyāpīṭha*), served by hosts of foremost sages, gracious, accompanied by serpents, clad in animal hide—may Lord Dakṣiṇāmūrti protect us forever.
+His limbs are pale with ash. He wears a crescent moon. His lotus hands shine with the gesture of knowledge, a rosary, a vīṇā and a book. A meditation strap adorns him. Seated on the teaching platform, he smiles upon the great sages gathered to serve him. He wears serpents and a garment of hide. May the Lord Dakṣiṇāmūrti always protect us.
 
 ### Explanation
 
-Here Dakṣiṇāmūrti is visualized as the universal preceptor upon the *vyākhyāpīṭha* (seat of exposition), holding the *vīṇā* (lute, symbolizing harmony and *nāda*) alongside the rosary, manuscript, and *jñānamudrā*, draped in ash and tiger/deer skin (*kṛttivāsa*) with a *yogapaṭṭa* supporting His meditative posture.
+The first long compound about the hands has *mṛdrā* in this copy, understood as *mudrā*, “gesture.” The strap supports the seated posture. The text identifies neither the beads of the rosary nor the animal whose hide he wears.
 
 ## 1.16
 
@@ -175,7 +173,7 @@ Consecration (*nyāsa*) with the mantra; [*Brahmarṣi-nyāsa*]: One should utte
 
 ### Explanation
 
-This *uddhāra* encodes the twelve-syllabled mantra: *Oṃ śrīṃ Sāmbaśivāya tubhyaṃ svāhā* (*Tāra* = *Oṃ*, *Ramā-bīja* = *śrīṃ*, *Sāmbaśivāya* = 5 syllables, *tubhyaṃ* = 2, *Analajāyā* = *svāhā* = 2; total = 12 syllables, invoking Śiva together with Ambā).
+The instruction calls this a twelve-sound mantra. Taking *Tāra* as Om, Ramā’s seed as *śrīṃ* and the wife of Fire as *svāhā* gives eleven spoken syllables with *Sāmbaśivāya tubhyam*. The verse does not explain how it counts the sounds.
 
 ## 1.17
 
@@ -235,7 +233,7 @@ The *mudrā* is silence (*maunamudrā*). Steadfastness (*niṣṭhā*) is abidin
 
 ### Explanation
 
-Returning to the remaining questions posed in `1.5`, Mārkaṇḍeya shifts from external ritual to inward realization: the true *mudrā* is *mauna* (inner silence beyond conceptual chatter), and *niṣṭhā* is uninterrupted abidance in the non-dual identity *So 'ham* ("He am I").
+Asked what the gesture is, Mārkaṇḍeya answers “silence.” He explains steadfastness by how long one abides in the thought *so ’ham*, “I am he.”
 
 ## 1.23
 
@@ -245,7 +243,7 @@ The means of knowledge (*jñānasādhana*) is the continuous repetition (*āmre�
 
 ### Explanation
 
-*Japa* is elevated from mechanical recitation to contemplative *abheda-smaraṇa*—repeating the mantra while recognizing one's non-separation from the deity signified by it.
+The word *abheda* means absence of division. As one repeats the mantra, one understands oneself to be one with the deity.
 
 ## 1.24
 
@@ -255,7 +253,7 @@ One-pointedness of mind upon Him is the attendant retinue (*parikara*).
 
 ### Explanation
 
-Instead of external attendants or courtly entourages, the sole *parikara* surrounding the deity in inward worship is single-pointed mental absorption (*ekatānatā*).
+The sages asked who attends the deity. Mārkaṇḍeya names the mind’s undivided attention as the attendant.
 
 ## 1.25
 
@@ -265,7 +263,7 @@ Surrendering the movements of one's limbs is the offering (*bali*).
 
 ### Explanation
 
-*Bali* (ritual oblation) is internalized as *aṅgaceṣṭārpaṇa*—dedicating all bodily actions and gestures to the Supreme rather than performing them out of egoistic agency.
+The offering here consists of the movements of one’s own body.
 
 ## 1.26
 
@@ -275,17 +273,17 @@ The three abodes (*trīṇi dhāmāni*) are time (*kāla*).
 
 ### Explanation
 
-The three states or luminaries/abodes—commonly interpreted as the waking, dream, and deep-sleep states (*jāgrat*, *svapna*, *suṣupti*), or the three fires/luminaries (sun, moon, fire) marking cosmic divisions—constitute *kāla* (time) within which contemplative practice unfolds and which is ultimately transcended in Śiva.
+The answer to “What is the time?” consists of three words. It leaves the three abodes unnamed.
 
 ## 1.27
 
 ### Meaning
 
-The twelfth-finger-breadth station (*dvādaśāntapada*) [above the crown] is the abode (*sthāna*).
+The place is the station called “the end of twelve.”
 
 ### Explanation
 
-Completing the eleven answers to `1.5`, *sthāna* is identified with the subtle yogic center *dvādaśānta* (twelve *aṅgulas* above the *brahmarandhra*, or the subtle summit of *prāṇa* and awareness in Śaiva yoga).
+This is the last of the questions at 1.5. The name *dvādaśānta* gives the number twelve. This answer gives no unit or point from which to measure.
 
 ## 1.28
 
@@ -311,41 +309,41 @@ Answering how knowledge arises, Mārkaṇḍeya uses the metaphor of an oil lamp
 
 ### Meaning
 
-"In the worthless darkness of delusion, it arises indeed of its own accord—having made dispassion the lower fire-stick (*araṇi*) and knowledge the upper fire-stick (*uttarāraṇi*)."
+In the insubstantial darkness of delusion the light rises of its own accord. Make detachment the lower fire stick and knowledge the upper one …
 
 ### Explanation
 
-Shifting to the Vedic *araṇi* fire-churning metaphor, spiritual enlightenment is kindled by rubbing *jñāna* (knowledge) against the base of *vairāgya* (dispassion), dispelling the darkness of *moha* spontaneously from within.
+The lamp in the preceding verse gives way to two sticks used to kindle a fire. The Sanskrit sentence continues into the next entry.
 
 ## 1.31
 
 ### Meaning
 
-"For the complete pacification of dense darkness, one should impart the hidden meaning to the son of Mṛkaṇḍu [Mārkaṇḍeya], named Viveka (Discrimination), who has been assailed by the son of the Sun of delusion [Yama / mortality]."
+… and impart the hidden meaning to dispel the dense darkness. The son of Mṛkaṇḍu, here called Discernment, has fallen into the power of delusion, the son of the Sun.
 
 ### Explanation
 
-This allegorical verse plays on Mārkaṇḍeya's own Purāṇic rescue from Yama (the son of Sūrya, *bhānuja*) by Śiva: here *Mṛkaṇḍuja* represents *Viveka* (discriminative inquiry) threatened by *moha* and mortality, rescued when the secret *Śivatattva* is imparted.
+The compound *mohabhānujasaṃkrāntam* is difficult. This rendering takes the son of the Sun to be Yama, god of death, who here represents delusion. The name “son of Mṛkaṇḍu” brings the speaker Mārkaṇḍeya into the image. The description continues in the next verse.
 
 ## 1.32
 
 ### Meaning
 
-"Reviving the one bound by the noose of non-inquiry into reality and distressed by the fear of duality, He abides in His own bliss, established in His own true nature."
+He restores to life the one bound by the noose of failure to examine reality and tormented by fear of duality. He abides in his own bliss, established in his own nature.
 
 ### Explanation
 
-Continuing the allegory of `1.31`, just as Śiva freed Mārkaṇḍeya from Yama's noose, Dakṣiṇāmūrti frees the seeker from *avichāra* (lack of philosophical inquiry) and *dvaitabhaya* (the fear inherent in duality, echoing *Taittirīya Upaniṣad* 2.7), restoring him to *nijānanda* (innate bliss).
+The one in the noose is the figure called Discernment in 1.31. The change of grammatical subject distinguishes him from the one who revives him.
 
 ## 1.33
 
 ### Meaning
 
-"Intelligence/wisdom (*śemuṣī*) is called *dakṣiṇā*; that toward which His face is turned—He is declared by the knowers of Brahman to be *Dakṣiṇābhimukha* Śiva."
+Intelligence is called *dakṣiṇā*. The teachers of Brahman call that Śiva who keeps his face turned towards her *Dakṣiṇābhimukha*.
 
 ### Explanation
 
-This verse offers an esoteric etymology of the name *Dakṣiṇāmūrti*: rather than merely "facing the geographical south," *dakṣiṇā* means *śemuṣī* (pure, subtle intelligence/insight), so *Dakṣiṇābhimukha* signifies Śiva as the conscious reality ever turned toward awakened intuition (or grasped by subtle *buddhi*).
+The word *dakṣiṇā* gives two senses to Śiva’s name. As a direction it is south. In this verse it also names the intelligence towards which he turns.
 
 ## 1.34
 

@@ -12,9 +12,7 @@ tags:
 textSourceHash: "7e08b280824734b562470d98f53204cb26e7e61bdef3deaefe655497e2f83ab0"
 ---
 
-The Devi Upanishad (*Devyupaniṣat*, also known as the *Devī Atharvaśīrṣa*) is a foundational Śākta Upanishad attached to the *Atharvaveda* and included among the 108 texts of the *Muktika* canon. Opening with a dialogue in which the gods ask the Great Goddess who she is, it weaves the Vedic *Devīsūkta* (*Rigveda* 10.125) and *Durgāsūkta* together with Tantric mantra-science, encoding the fifteen-syllable *Śrīvidyā*, the *Māyā-bīja* (*Hrīṃ*), and the nine-syllable *Navārṇa* mantra.
-
-Each **Meaning** translates the corresponding Sanskrit entry directly into English, preserving the introductory title, benediction, peace invocations, Vedic and Tantric verses, *phalaśruti*, and closing colophon in exact order. Each **Explanation** clarifies the text's Vedic quotations, coded syllable extractions (*mantroddhāra*), and Śākta-Vedāntic theology without softening or anachronism. [1]
+The gods approach the Goddess and ask who she is. She answers first in her own voice, taking up words from the hymn to Vāc in the Ṛgveda. Then the gods speak in turn, naming her as Durgā, Speech, Aditi and the mother of the world. The closing verses describe the syllables used to invoke her and the benefits the text attributes to recitation. [1]
 
 ## 1.1
 
@@ -60,7 +58,7 @@ This is the first stanza of the *Atharvavedic* peace invocation (*Śāntipāṭh
 
 ### Meaning
 
-May Indra of wide renown grant us well-being; may Pūṣan, knower of all, grant us well-being; may Tārkṣya of unharmed felly grant us well-being; may Bṛhaspati grant us well-being.
+May Indra of great renown grant us well-being. May Pūṣan, who knows all, grant us well-being. May Tārkṣya, whose wheel rim is intact, grant us well-being. May Bṛhaspati grant us well-being.
 
 ### Explanation
 
@@ -84,17 +82,17 @@ All the gods approached the Goddess and asked: "Who are you, O Great Goddess (*M
 
 ### Explanation
 
-The Upanishad opens dramatically with the Vedic pantheon (*sarve devāḥ*) gathering around the Goddess to inquire into her fundamental identity—setting up the self-revelation that follows.
+The gods ask a single question together. The answer runs from 1.8 to 1.13.
 
 ## 1.8
 
 ### Meaning
 
-She replied: "I am of the nature of Brahman (*Brahmasvarūpiṇī*). From Me arises the universe consisting of primordial nature (*prakṛti*) and spirit (*puruṣa*), both void (*śūnya*) and non-void (*aśūnya*). I am bliss and non-bliss; I am knowledge and non-knowledge (*vijñānāvijñāne*). Brahman and non-Brahman are to be known"—thus declared the *Atharvaṇa Śruti*.
+She said, “Brahman is my very nature. From me comes the world of primal nature and spirit, both the empty and the nonempty. I am joy and its absence. I am knowledge and the lack of it. Both Brahman and what is other than Brahman are to be known.” So says the revelation of the Atharvaveda.
 
 ### Explanation
 
-The Goddess identifies herself directly with non-dual Brahman as the source of both *prakṛti* and *puruṣa* and all pairs of opposites—void and fullness, bliss and sorrow, knowledge and ignorance, higher and lower Brahman (*brahmābrahmaṇī* in the source text).
+The final pair is printed *brahmā brahmaṇī*. The dual *veditavye* calls for two things to be known. The translation tentatively understands the words together as *brahmābrahmaṇī*, continuing the sequence of opposites.
 
 ## 1.9
 
@@ -104,7 +102,7 @@ The Goddess identifies herself directly with non-dual Brahman as the source of b
 
 ### Explanation
 
-Extending the non-dual claim across ontology, epistemology, and space, the Goddess encompasses both the gross elements (earth, water, fire, air, ether) and subtle categories beyond them, scriptural revelation and worldly lore, and every spatial direction.
+The Goddess names pairs of opposites, then extends her claim to space in every direction.
 
 ## 1.10
 
@@ -124,17 +122,17 @@ This and the following three verses adapt the Vedic *Vāgāmbhṛṇī Sūkta* (
 
 ### Explanation
 
-Adapting *Rigveda* 10.125.2 with the addition of Brahmā and Prajāpati, the Goddess declares herself the supporter (*dadhāmi*) of the deities of sacred drink, craftsmanship, nourishment, fortune, cosmic traversal (*urukrama Viṣṇu*), and creation.
+The opening names recur in Ṛgveda 10.125.2. Here the Goddess also names Viṣṇu, Brahmā and Prajāpati among those she sustains.
 
 ## 1.12
 
 ### Meaning
 
-"I bestow wealth upon the sacrificer who brings oblations, prepares [the offering] well, and presses the Soma. I am the sovereign queen (*Rāṣṭrī*), the gatherer of treasures; I bring forth the Father (Heaven) upon the summit of this [world]."
+“I give wealth to the sacrificer who brings an offering and presses Soma, the one well worth protecting. I am the sovereign queen who gathers treasures. I give birth to the father at the summit of this world.”
 
 ### Explanation
 
-Combining lines from *Rigveda* 10.125.3 and 10.125.7, the verse presents the Goddess as both the dispenser of ritual fruit (*draviṇam*) and *Rāṣṭrī* ("Empress/Sovereign Queen"), who even generates the sky-father (*pitaram*) at the crest of the cosmos.
+The speaker names herself as the power that gathers wealth and as the mother of the father. Compare Ṛgveda 10.125.2, 10.125.3 and 10.125.7. The rare word *suprāvye* qualifies the sacrificer. Its precise sense is uncertain.
 
 ## 1.13
 
@@ -154,13 +152,13 @@ Those gods said: "Salutation to the Goddess, to the Great Goddess; constant salu
 
 ### Explanation
 
-Having heard her self-revelation, the gods respond in unison with a famous hymn of praise (later echoed in the *Devī Māhātmya*, Chapter 5), honoring her simultaneously as transcendent *Mahādevī* and cosmic *Prakṛti*.
+The gods now address the Goddess in their own words. They bow to her as both the great Goddess and nature itself.
 
 ## 1.15
 
 ### Meaning
 
-"I take refuge in that Goddess Durgā, of the color of fire, blazing with ascetic power (*tapas*), radiant offspring of the sun/fire (*vairocanī*), sought after for the fruits of actions; thoroughly she destroys darkness."
+“I take refuge in that goddess Durgā, the colour of fire, radiant, ablaze with the heat of austerity, sought out for the fruits of action. She destroys darkness utterly.”
 
 ### Explanation
 
@@ -210,11 +208,11 @@ Quoting *Rigveda* 10.72.5, the verse recalls the Vedic cosmogonic paradox of Dak
 
 ### Meaning
 
-*Kāma* (*ka*), *yoni* (*e*), *kāmakalā* (*ī*), *vajrapāṇi* (*la*), *guhā* (*hrīṃ*), *ha-sa*, *mātariśvan* (*ka*), *abhra* (*ha*), *indra* (*la*), again *guhā* (*hrīṃ*), *sa-kalā* (*sa-ka*), and together with *māyā* (*la-hrīṃ*)—this universal, widely famed [mantra] is the Mother of the universe, the Primordial Wisdom (*Ādividyā*)—Om.
+Desire, the womb, the power of desire, the bearer of the thunderbolt, the cave. Ha and sa, Mātariśvan, the cloud, Indra, the cave again. Sa, ka and la, with Māyā. She who reaches far is the mother of the universe, the first knowledge. Om.
 
 ### Explanation
 
-In Tantric *mantroddhāra* (coded extraction), each symbolic term denotes a Sanskrit letter or seed-syllable, yielding the fifteen-syllable *Śrīvidyā* (*Pañcadaśākṣarī* / *Kādividyā*) mantra of Lalitā Tripurasundarī: *ka-e-ī-la-hrīṃ | ha-sa-ka-ha-la-hrīṃ | sa-ka-la-hrīṃ*. Thus *kāma* encodes *ka*, *yoni* encodes *e*, *kāmakalā* encodes *ī*, *vajrapāṇi* (Indra's thunderbolt/la) encodes *la*, *guhā* encodes *hrīṃ*, *mātariśvan* (wind) encodes *ka*, *abhra* (sky/cloud) encodes *ha*, and *māyā* encodes *hrīṃ*.
+The verse gives names and sounds in three groups. Read as the fifteen syllables of Śrīvidyā, they give *ka e ī la hrīṃ*, *ha sa ka ha la hrīṃ*, *sa ka la hrīṃ*. The word *guhā*, “cave,” closes each of the first two groups. *Māyā* has the same place in the third. The translation keeps the names in the order in which the verse gives them.
 
 ## 1.21
 
@@ -224,7 +222,7 @@ In Tantric *mantroddhāra* (coded extraction), each symbolic term denotes a Sans
 
 ### Explanation
 
-The four iconographic attributes—noose (*pāśa*), elephant goad (*aṅkuśa*), sugarcane bow (*dhanus*), and five flower-arrows (*bāṇa*)—identify *Mahāvidyā* specifically with Lalitā Tripurasundarī, personifying attraction, restraint, mind, and the five senses.
+The noose, goad, bow and arrows help the listener picture the power just invoked through sounds. The noose and goad reappear in the meditation at 1.30.
 
 ## 1.22
 
@@ -250,11 +248,13 @@ Returning from esoteric mantra-encoding to direct supplication, the gods address
 
 ### Meaning
 
-"She indeed is the eight Vasus; she is the eleven Rudras; she is the twelve Ādityas; she is the Viśvedevas, both drinkers of Soma and non-drinkers of Soma; she is the Yātudhānas, Asuras, Rakṣases, Piśācas, Yakṣas, and Siddhas. She is *sattva*, *rajas*, and *tamas*; she is the form of Brahmā, Viṣṇu, and Rudra; she is the Prajāpatis, Indras, and Manus; she is the planets, constellations, and luminaries, and time consisting of *kalās*, *kāṣṭhās*, and the rest. Her I continually praise."
+“She is the eight Vasus, the eleven Rudras, the twelve Ādityas. She is all the gods, those who drink Soma and those who do not. She is the Yātudhānas, Asuras, Rakṣases, Piśācas, Yakṣas and Siddhas.
+
+“She is lucidity, activity and darkness. Hers are the forms of Brahmā, Viṣṇu and Rudra. She is the Prajāpatis, the Indras and the Manus, the planets, constellations and lights. She takes the form of time in its measures, the kalā, the kāṣṭhā and the rest. I praise her always.”
 
 ### Explanation
 
-This sweeping prose litany identifies the Goddess with every class of beings—Vedic gods, demons, spirits, perfected adepts—as well as the three cosmic qualities (*guṇas*), the Trimūrti (Brahmā, Viṣṇu, Rudra), celestial bodies, and all subdivisions of cosmic time.
+The repeated *saiṣā* means “she, this very one.” The list moves from whole groups of beings to the three qualities of nature and even to the units in which time is counted.
 
 ## 1.25
 
@@ -270,11 +270,11 @@ In Śākta theology, the Goddess is celebrated as *bhuktimuktipradāyinī*—gra
 
 ### Meaning
 
-That seed-syllable (*bīja*) of the Goddess—joined with the letter of the sky (*viyad* = *ha*), combined with fire (*vītihotra* = *ra*), and adorned with the half-moon [and nasal dot] (*ardhendu* = *īṃ*)—accomplishes all ends.
+The seed syllable of the Goddess, joined with the form of space, combined with fire and shining with a crescent moon, accomplishes every purpose.
 
 ### Explanation
 
-This stanza encodes the single-syllable *Māyā-bīja* (*Hrīṃ*), the core seed-syllable of the Goddess: sky (*viyad* = *ha*), fire (*vītihotra* = *ra*), and the crescent-moon resonance (*ī* + *candrabindu*/*anusvāra* = *īṃ*).
+The three images describe the seed syllable *hrīṃ*. Space and fire stand for the sounds *h* and *r*. The verse ends its description with the shape of the crescent.
 
 ## 1.27
 
@@ -290,21 +290,21 @@ The Upanishad links the Tantric *bīja* (*Hrīṃ*) to contemplative renunciates
 
 ### Meaning
 
-*Vāk* (*Aiṃ*), *Māyā* (*Hrīṃ*), and *Brahmabhū* (*Klīṃ*); thereafter the sixth [consonant from *ka*, i.e., *ca*] joined with the face (*ā*, forming *cā*); *sūrya* (*ma*) with the left ear (*u*) and *bindu* (*ṃ*, forming *mu*); and the third [consonant of the cerebral class, *ḍa*] joined with the eighth [or *ṇa* + *ā*, forming *ṇḍā*]—
+Speech, Māyā and the source of Brahman. From that, the sixth joined with the face. The sun, the right ear and the dot. Joined to these, the third from the eighth …
 
 ### Explanation
 
-Together with 1.29, this verse encodes the nine-syllable *Navārṇa* mantra of Caṇḍī/Durgā (*Aiṃ Hrīṃ Klīṃ Cāmuṇḍāyai Vicce*), revered in the *Durgā Saptaśatī* (*Devī Māhātmya*) tradition. The opening trio names the three *bījas* (*Vāgbhava* = *Aiṃ*, *Māyā* = *Hrīṃ*, *Kāmarāja*/*Brahmabhū* = *Klīṃ*), followed by the coded syllables of *Cāmuṇḍāyai*.
+This verse and the next give clues to the nine sounds of a mantra. The first three names stand for *aiṃ*, *hrīṃ* and *klīṃ*. The word *avāma* means “not left,” hence the right ear. The compact wording of the last group makes the counting uncertain.
 
 ## 1.29
 
 ### Meaning
 
-And *vāyu* (*ya*) joined with *Nārāyaṇa* (*ā*) and the lower lip (*e*, forming *yai*), followed by *vicce*—this nine-syllable mantra (*navārṇaka*) is the giver of great bliss.
+… joined with Nārāyaṇa, and wind joined with the lower lip. *Vicce*. The formula of nine sounds would give great bliss.
 
 ### Explanation
 
-Completing the coded extraction (*mantroddhāra*) begun in 1.28, the syllables yield *Cā-mu-ṇḍā-yai Vi-cce*, completing the nine-syllable *Navārṇa* formula (*Aiṃ-Hrīṃ-Klīṃ-Cā-mu-ṇḍā-yai-Vi-cce*).
+The names, numbers and parts of the body in these two verses are read together as the formula *aiṃ hrīṃ klīṃ cāmuṇḍāyai vicce*. Only the ending *vicce* is given directly here.
 
 ## 1.30
 
@@ -334,17 +334,17 @@ Because Brahmā and the others do not know Her true nature, She is called *Ajñe
 
 ### Explanation
 
-This prose section offers six apophatic and ontological epithets of the Goddess, reconciling her transcendent unity (*Ekā*, *Ajñeyā*, *Ajā*) with her immanent multiplicity (*Naikā*, *viśvarūpiṇī*).
+The last two names answer one another. She is one because she alone is present everywhere. She is many because she takes the form of the whole world.
 
 ## 1.33
 
 ### Meaning
 
-Of mantras, the Goddess is the matrix-alphabet (*mātṛkā*); of words, She is the form of knowledge; of cognitions, She is that which transcends the mind (*cinmayātītā*); of voids, She is the witness of the void (*śūnyasākṣiṇī*).
+The Goddess is the mother of the letters of mantras. In words she takes the form of knowledge. In all that is known she is consciousness itself and goes beyond it. In the voids she is the witness of the void.
 
 ### Explanation
 
-Moving upward through subtler levels of reality, the verse places the Goddess as the phonemic matrix (*mātṛkā*) underlying mantras, the intelligible meaning behind words, the ground beyond conceptual thought, and the aware witness even of emptiness (*śūnya*).
+The word *mātṛkā* means a mother and here evokes the letters out of which mantras are formed. The last line distinguishes emptiness from the awareness that witnesses it.
 
 ## 1.34
 
@@ -360,21 +360,21 @@ Playing on the root *durga* ("difficult to access/traverse" and "remover of dist
 
 ### Meaning
 
-Whoever studies this *Atharvaśīrṣa* obtains the fruit of reciting the five *Atharvaśīrṣas*. Whoever installs an image (*arcā*) after knowing this *Atharvaśīrṣa*—
+Whoever studies this Atharvaśīrṣa gains the fruit of reciting five Atharvaśīrṣas. Whoever understands this Atharvaśīrṣa and installs an image …
 
 ### Explanation
 
-Here begins the closing *phalaśruti* (statement of benefits). The text equates its study with the recitation of all five major *Atharvaśīrṣa* Upanishads (traditionally Gaṇapati, Nārāyaṇa, Rudra, Sūrya, and Devī) and links its knowledge to temple or shrine consecration (*arcā-sthāpana*).
+The account of the rewards of recitation begins here. The second sentence continues into the next numbered entry. This copy reads *jñātvā*, “having understood.”
 
 ## 1.36
 
 ### Meaning
 
-Even without reciting it ten million times (*śatalakṣam*), attains perfection in image-worship (*arcāsiddhi*). One hundred and eight [recitations] are declared as its preparatory observance (*puraścaryā-vidhi*).
+… even after ten million recitations, does not attain success in the worship of the image. The prescribed preliminary observance for her is one hundred and eight recitations.
 
 ### Explanation
 
-Completing the sentence from 1.35, the verse asserts that understanding the *Devī Upaniṣad* makes *arcā-siddhi* accessible without immense numerical *japa* (*śatalakṣa* = 10,000,000), setting 108 repetitions as the standard *puraścaryā* rule.
+The first sentence is difficult. Read as *na arcā-siddhiṃ vindati*, the text denies success even after recitation. This sits uneasily with “having understood” in the preceding line. The same joined sounds could also be divided as *na arcā-asiddhiṃ vindati*, “does not meet with failure in worship.” The number prescribed for the preliminary observance is clear.
 
 ## 1.37
 
@@ -384,17 +384,21 @@ Whoever recites it ten times is immediately freed from sins, and crosses over gr
 
 ### Explanation
 
-Ten recitations (*daśavāram*) are prescribed as an accessible daily or crisis observance yielding rapid purification and deliverance from *mahādurga* (grave difficulties).
+The text names ten recitations here. It attributes deliverance from danger to the grace of the Goddess.
 
 ## 1.38
 
 ### Meaning
 
-Reciting at dawn destroys the sin committed during the night; reciting at dusk destroys the sin committed during the day. Practicing it at dusk and dawn, the sinner becomes sinless. Reciting at midnight during the fourth *sandhyā*, one attains perfection of speech (*vāksiddhi*). Reciting before a new image, the living presence of the deity (*devatāsānnidhya*) comes to abide there. Reciting during the rite of infusing life-breath (*prāṇapratiṣṭhā*), the vital breaths are established. Reciting on a Tuesday coinciding with the Aśvinī asterism (*bhaumāśvinyām*) in the presence of the Great Goddess, one crosses over great death. Whoever knows this [attains liberation]—thus ends the Upanishad.
+One who recites at dawn destroys the sin committed at night. One who recites at dusk destroys the sin committed during the day. By practising at dusk and dawn, a sinner becomes free of sin.
+
+Recitation at midnight, the fourth meeting of times, brings perfection of speech. Recitation before a new image brings the deity’s presence. Recitation at the rite of installing the vital breaths establishes them there. One who recites in the presence of the Great Goddess on a Tuesday under the stars of Aśvinī crosses beyond the great death.
+
+Whoever knows this … Thus ends the Upanishad.
 
 ### Explanation
 
-This final *phalaśruti* maps specific liturgical times and settings—dawn, dusk, midnight (*turīyasandhyā*), image consecration (*prāṇapratiṣṭhā*), and the astrological conjunction of Tuesday (*Bhauma*) with the *Aśvinī nakṣatra*—to distinct ritual and soteriological fruits.
+The closing formula *ya evaṃ veda*, “whoever knows this,” breaks off without a further statement of the result. The opening peace prayer follows it.
 
 ## 1.39
 
@@ -410,7 +414,7 @@ The first stanza of the *Atharvavedic* *Śāntipāṭha* (*Rigveda* 1.89.8) is r
 
 ### Meaning
 
-May Indra of wide renown grant us well-being; may Pūṣan, knower of all, grant us well-being; may Tārkṣya of unharmed felly grant us well-being; may Bṛhaspati grant us well-being.
+May Indra of great renown grant us well-being. May Pūṣan, who knows all, grant us well-being. May Tārkṣya, whose wheel rim is intact, grant us well-being. May Bṛhaspati grant us well-being.
 
 ### Explanation
 

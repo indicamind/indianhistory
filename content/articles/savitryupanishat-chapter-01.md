@@ -13,9 +13,7 @@ tags:
 textSourceHash: "d55743f5a8789f994538126c522af3c3d5fea3b0e414febcb7c54989adfc84d8"
 ---
 
-The Savitri Upanishad (*Sāvitryupaniṣat*) is a classical *Sāmānya Vedānta* Upanishad attached to the *Sāmaveda* and numbered seventy-fifth in the 108-text *Muktika* canon. Opening with a series of nine complementary *Savitṛ–Sāvitrī* pairs—from fire and earth to mind and speech, and man and woman—it maps the three quarters (*pādas*) of the *Gāyatrī* (*Sāvitrī*) mantra onto the three worlds and cosmic lights, promises victory over repeated death (*punarmṛtyu*), and concludes by transmitting the *Balā* and *Atibalā* mantra-lore (*vidyā*) celebrated in the *Rāmāyaṇa* for overcoming hunger, thirst, and exhaustion.
-
-Each **Meaning** translates the corresponding entry from the Sanskrit Wikisource text directly into English in exact order, preserving the introductory verses, *Sāmaveda* peace invocations, all fifteen numbered doctrinal and liturgical units (including manuscript variant readings printed in the source), and closing colophon. Each **Explanation** clarifies the Vedic cosmology, *Gāyatrī* theology, and Tantric-mantric *nyāsa* elements without omission. [1]
+“Who is Savitṛ, and who is Sāvitrī?” The question comes nine times. The answers range from fire and earth to mind and speech, then man and woman. The text takes up the three lines of the prayer to Savitṛ and concludes with an invocation of Balā and Atibalā. [1]
 
 ## 1.1
 
@@ -41,7 +39,7 @@ This traditional mnemonic couplet lists the sequence of ten Upanishads grouped a
 
 ### Meaning
 
-Om. May my limbs, speech, vital breath, eye, ear, and also strength and all the senses grow vigorous. All is the Brahman of the Upanishads; may I never deny Brahman, and may Brahman never reject me. Let there be non-denial; let there be non-denial in me. Whatever virtues are taught in the Upanishads, may they abide in me who am devoted to the Self—may they abide in me.
+Om. May my limbs grow strong, and my speech, my breath, my sight and hearing, my strength and all my senses. All is Brahman as the Upanishads teach. May I never deny Brahman. May Brahman never reject me. Let there be no rejection. Let there be no rejection on my part. May the virtues of the Upanishads abide in me as I devote myself to that Self. May they abide in me.
 
 ### Explanation
 
@@ -65,7 +63,7 @@ Who is *Savitṛ*, and who is *Sāvitrī*? Fire (*Agni*) is *Savitṛ*, and Eart
 
 ### Explanation
 
-Adapting *Bṛhadāraṇyaka* and *Chāndogya* Upanishadic pair-meditations (*mithuna-upāsanā*), the Upanishad defines *Savitṛ* (the impelling/generating principle) and *Sāvitrī* (its receptive/manifesting counterpart) as inseparable cosmic complements—beginning with terrestrial fire and earth.
+The question will be repeated nine times. Each answer names two sources, called “wombs,” and then asks us to see them as a single pair. Where we find the one, we also find the other.
 
 ## 1.6
 
@@ -75,7 +73,7 @@ Who is *Savitṛ*, and who is *Sāvitrī*? Varuṇa is *Savitṛ*, and the Water
 
 ### Explanation
 
-The second cosmic pair links Varuṇa, Vedic lord of waters and cosmic order (*ṛta*), with the element of water itself.
+Where the first pair has the dual *yonī*, “two wombs,” this and the following pairs have *yoniḥ*, “womb.” The translation follows the accompanying *dve*, “two,” and the wording of the first pair.
 
 ## 1.7
 
@@ -95,7 +93,7 @@ Who is *Savitṛ*, and who is *Sāvitrī*? Sacrifice (*Yajña*) is *Savitṛ*, a
 
 ### Explanation
 
-Turning to the liturgical cosmos, the text pairs ritual action (*yajña*) with poetic meter (*chandas*, traditionally identified with *Gāyatrī* itself).
+The sacrifice is paired with the metres of the verses used in it. The word *chandāṃsi* is plural.
 
 ## 1.9
 
@@ -125,7 +123,7 @@ Who is *Savitṛ*, and who is *Sāvitrī*? The Moon (*Candra*) is *Savitṛ*, an
 
 ### Explanation
 
-Night's luminaries mirror the daytime heavens: the lunar orb is paired with the constellations (*nakṣatras*).
+The moon and the stars form the pair that follows the sun and heaven.
 
 ## 1.12
 
@@ -145,37 +143,37 @@ Who is *Savitṛ*, and who is *Sāvitrī*? Man (*Puruṣa*) is *Savitṛ*, and W
 
 ### Explanation
 
-The ninth and culminating *mithuna* grounds human life itself in the *Savitṛ–Sāvitrī* polarity of male and female, completing a unified continuum from elemental fire to embodied generation.
+Man and woman complete the nine pairs. The text returns to them at the end of its explanation of the prayer, at 1.16.
 
 ## 1.14
 
 ### Meaning
 
-The three quarters (*pādatrayam*) of *Sāvitrī*: This is her first quarter: "*Bhūḥ tat savitur vareṇyam*" ("Earth; that adorable [splendor] of Savitṛ"). Fire (*Agni*) indeed is adorable; the Waters (*Āpaḥ*) are adorable; the Moon (*Candramā*) is adorable. (10)
+The three lines of Sāvitrī. Her first line is “Earth. That which is most desirable of Savitṛ.” Fire is indeed desirable, the waters are desirable and the moon is desirable. (10)
 
 ### Explanation
 
-Beginning the analysis of the three eight-syllable *pādas* of the *Ṛgveda* 3.62.10 *Sāvitrī* (*Gāyatrī*) mantra prefixed by the three *vyāhṛtis*, this section associates the first quarter (*bhūḥ tat savitur vareṇyam*) with terrestrial fire, water, and lunar light.
+The three lines come from Ṛgveda 3.62.10. Here each begins with the name of a world. The first repeats *vareṇyam*, “worthy of being chosen,” for fire, the waters and the moon.
 
 ## 1.15
 
 ### Meaning
 
-This is her second quarter, consisting of radiance (*bharga*): "*Bhuvaḥ bhargo devasya dhīmahi*" ("Mid-region; we meditate upon the radiant glory of the God"). Fire indeed is radiance; the Sun (*Āditya*) indeed is radiance; the Moon indeed is radiance. (11)
+Her second line is full of light. “Midspace. May we meditate on the radiance of the god.” Fire is radiance, the sun is radiance and the moon is radiance. (11)
 
 ### Explanation
 
-The second quarter (*bhuvaḥ bhargo devasya dhīmahi*) centers on *bhargas* (effulgent spiritual light), identified with the three great cosmic luminaries: Agni, Āditya, and Candra.
+The word *bhargas*, “radiance,” supplies the object of the prayer. The preceding line told us whose radiance it is.
 
 ## 1.16
 
 ### Meaning
 
-This is her third quarter: "*Svaḥ dhiyo yo naḥ pracodayāt*" ("Heaven; who may impel our intellects"). Woman and Man indeed generate [progeny / insight]. (12)
+Her third line is “Heaven. May he impel our thoughts.” Woman and man together bring forth life. (12)
 
 ### Explanation
 
-Linking the third quarter (*svaḥ dhiyo yo naḥ pracodayāt*) back to the ninth *mithuna* (`1.13`), the text connects mental illumination (*dhī*) with generative creative power (*prajanana*).
+The final verb *prajanayataḥ* has two subjects, the woman and the man of the ninth pair at 1.13. The Sanskrit leaves what they bring forth unstated.
 
 ## 1.17
 
@@ -191,27 +189,31 @@ As in the *Brāhmaṇas* and early Upanishads, overcoming *punarmṛtyu*—dying
 
 ### Meaning
 
-For *Balā* and *Atibalā*, *Virāṭ Puruṣa* is the seer (*ṛṣi*); *Gāyatrī* is the meter (*chandas*); *Gāyatrī* is the deity (*devatā*); the letters *a*, *u*, and *ma* are the seed-syllables (*bījādyāḥ*); the application (*viniyoga*) is the dispelling of hunger and the like; *klām* and the rest form the six-limbed ritual placement (*ṣaḍaṅganyāsa*). Meditation (*dhyāna*): "Constantly I experience within me those two, *Balā* and *Atibalā*, whose palm-tips [var.: moistened palms] hold nectar, rich in all life-restoration, expert in removing sin, twin rays of the essence of the Vedas, modifications made of *Praṇava*, having sun-like forms." (var.: *balātī*)
+For Balā and Atibalā the seer is the Cosmic Person. Gāyatrī is the metre and Gāyatrī the deity. The sounds *a*, *u* and *m* serve as the seeds and related elements. The purpose is to dispel hunger and the like. The sequence beginning with *klām* has six parts (the ritual placement on six limbs).
+
+Meditation. I continually experience those two, Balā and Atibalā. They have nectar at the tips of their hands, abundant power to restore all to life and great skill in removing sin. Two rays, the very essence of the Vedas, they are two forms of Om, their bodies like the sun.
 
 ### Explanation
 
-The closing portion of the Upanishad transmits the *Balā-Atibalā* *mantra-vidyā* (famed in *Vālmīki Rāmāyaṇa* *Bālakāṇḍa* 22 as the twin powers taught by Viśvāmitra to Rāma and Lakṣmaṇa to eliminate hunger, thirst, and fatigue). It supplies the standard Tantric-Vedic *ṛṣi-chandas-devatā-viniyoga-nyāsa-dhyāna* preliminaries, preserving the Sanskrit Wikisource's editorial variant notes (*talārdrau*, *ṣaḍaṅganyāsaḥ*, *balātī*).
+The copy offers *talārdrau*, “with moist palms,” as an alternative in the line about nectar. The final words *balātibalāntau* are uncertain. The copy also gives the fragment *balātī*. The rendering follows the two names at the beginning of the passage.
 
 ## 1.19
 
 ### Meaning
 
-"*Oṃ hrīṃ* O Balā, Great Goddess, *hrīṃ* O Mahābalā, *klīṃ* O bestower of the attainment of the fourfold human goals, of the nature of *tat savitur* granting boons, *hrīṃ* of the nature of *vareṇyaṃ bhargo devasya* granting boons, O Atibalā, embodiment of all compassion, O Balā, destroyer of all hunger and exhaustion [var.: hunger and delusion], *dhīmahi dhiyo yo naḥ*, in birth-abundance [var.: *pracuryaḥ*], of the nature of *yā pracodayāt*, having *Praṇava* at your crest, *huṃ phaṭ svāhā*." (14)
+Om hrīṃ. Balā, great Goddess! Hrīṃ, mighty one! Klīṃ, you who grant success in the four aims of human life. “That of Savitṛ.” You whose nature is to grant boons. Hrīṃ. “The desirable radiance of the god.” Giver of boons, Atibalā, embodiment of all compassion!
+
+Balā, you who drive away all hunger and fatigue. “May we meditate. Our thoughts, who …” *Jāte pracuryā*. “She who may impel.” You whose essence is that prayer, you who bear Om at your crown. Huṃ phaṭ svāhā. (14)
 
 ### Explanation
 
-This *mantra* weaves the words of the *Gāyatrī* mantra directly together with the *Śākta bījas* (*oṃ hrīṃ klīṃ*), invocations of *Balā* and *Atibalā* as forms of the Great Goddess (*Mahādevī*) removing hunger and fatigue (*kṣucchrama* / *kṣudbhrama*), and *astra* endings (*huṃ phaṭ svāhā*).
+The invocation distributes words of the prayer in 1.14–1.16 among the names of the two goddesses. The copy repeats part of the invocation in parentheses, with “hunger and confusion” in place of “hunger and fatigue.” It also gives *jāte pracuryaḥ* in place of *jāte pracuryā*. These words may relate to birth and abundance, but their sense here is uncertain.
 
 ## 1.20
 
 ### Meaning
 
-Fruit of the *vidyā*: One who knows thus becomes one whose purpose is fulfilled (*kṛtakṛtya*) and wins residence in the same world (*salokatā*) as *Sāvitrī* itself. Thus ends the Upanishad. (15)
+The fruit of this knowledge. One who knows in this way fulfils the purpose of life and wins a place in the very world of Sāvitrī. Thus ends the Upanishad. (15)
 
 ### Explanation
 
@@ -221,7 +223,7 @@ This concluding *vidyāphala* promises spiritual fulfillment (*kṛtakṛtyatā*
 
 ### Meaning
 
-Om. May my limbs, speech, vital breath, eye, ear, and also strength and all the senses grow vigorous. All is the Brahman of the Upanishads; may I never deny Brahman, and may Brahman never reject me. Let there be non-denial; let there be non-denial in me. Whatever virtues are taught in the Upanishads, may they abide in me who am devoted to the Self—may they abide in me.
+Om. May my limbs grow strong, and my speech, my breath, my sight and hearing, my strength and all my senses. All is Brahman as the Upanishads teach. May I never deny Brahman. May Brahman never reject me. Let there be no rejection. Let there be no rejection on my part. May the virtues of the Upanishads abide in me as I devote myself to that Self. May they abide in me.
 
 ### Explanation
 
@@ -231,7 +233,7 @@ The *Sāmaveda* peace invocation is recited again at the end of the Upanishad.
 
 ### Meaning
 
-Om. Peace, peace, peace. Hariḥ Om Tat Sat.
+Om. Peace, peace, peace. Hari. Om. That is the real.
 
 ### Explanation
 

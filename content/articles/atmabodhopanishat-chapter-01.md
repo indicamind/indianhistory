@@ -1,9 +1,7 @@
 ---
 title: "Atmabodha Upanishad — Chapter 1"
 excerpt: >-
-  An original English meaning and philosophical explanation of every verse in the
-  Atmabodha Upanishad, uniting meditation on Nārāyaṇa and the Praṇava with a
-  sustained Advaitic hymn of non-dual Self-realization.
+  The Atmabodha Upanishad opens with the eight syllables of the salutation to Nārāyaṇa. In its second chapter the speaker compares himself to an ocean that feels no longing for the water in a wave.
 scriptureChapterFor: "atmabodhopanishat"
 chapter: 1
 tags:
@@ -12,9 +10,9 @@ tags:
 textSourceHash: "2df20cfbc31511cd794201a395d88f6cc3c937853d54c960757bab908693c74f"
 ---
 
-The Atmabodha Upanishad (*Ātmabodhopaniṣat*, "The Upanishad of Self-Awakening") is a classical Sanskrit Upanishad affiliated with the *Rigveda* and included among the 108 texts of the *Muktika* canon. Structured in two internal sections (*adhyāyas*), it bridges Vaiṣṇava contemplation of Nārāyaṇa and the eight-syllable mantra (*Oṃ Namo Nārāyaṇāya*) with non-dual Advaita Vedānta, moving from Vedic citations on *prajñāna* (pure consciousness) as Brahman to a first-person declaration of *jīvanmukti* (liberation while living) beyond the three bodies and social identities.
+The first chapter begins with a salutation to Nārāyaṇa. It separates Om into A, U and M, and finds the light of a lamp in the lotus of the heart. It ends with a prayer for a place in the world where light never fades.
 
-Each **Meaning** translates the corresponding Sanskrit entry directly into English, preserving the opening invocation, section headings, prose and metrical verses, closing peace chant, and colophon in exact order. Each **Explanation** sets out the text's Vedic parallels, Advaitic metaphors, and doctrinal context without softening or anachronism. [1]
+In the second chapter the speaker says both “I am bound” and “I am free.” A pot breaks while the sun that lit it still shines. In the same way, he says, the witness that lights up the body survives its destruction. [1]
 
 ## 1.1
 
@@ -50,11 +48,11 @@ The opening prose passage equates inward bliss (*pratyagānanda*), the supreme P
 
 ### Meaning
 
-Now, within this lotus that is the city of Brahman (*brahmapura*), there is that which has the mere flash of lightning, shining like a lamp.
+Now from this lotus, the city of Brahman, comes a light like a flash of lightning, shining like a lamp.
 
 ### Explanation
 
-*Brahmapura* ("the city of Brahman") is a classical Upanishadic designation for the body or the heart-center (*Chāndogya Upaniṣad* 8.1.1; *Muṇḍaka Upaniṣad* 2.2.7). Within this heart-lotus (*puṇḍarīka*), the luminous Self shines instantaneously like lightning (*taḍit*) and steadily like a lamp (*dīpa*).
+The word *tasmāt* points back to the lotus as the source of the light. The heart appears as a lotus again in entry 1.8.
 
 ## 1.5
 
@@ -80,11 +78,11 @@ Rejecting any infinite regress of causes, the text defines Nārāyaṇa as the i
 
 ### Meaning
 
-Freed from sorrow and delusion, meditating upon Viṣṇu, one never sinks into despair. Non-duality becomes fearlessness; he goes from death to death who perceives as it were multiplicity here.
+Free from grief and delusion, one who meditates on Viṣṇu does not despair. Duality and nonduality become fearlessness. Whoever sees what is here as though it were many goes from death to death.
 
 ### Explanation
 
-The verse blends Vaiṣṇava devotion ("meditating upon Viṣṇu") with classic Upanishadic non-dualism (*Kaṭha Upaniṣad* 2.1.10–11; *Bṛhadāraṇyaka Upaniṣad* 4.4.19). Fear arises from duality; seeing plurality (*nānā*) binds one to repeated death, whereas non-dual realization (*dvaitādvaita* here signifying freedom from dualistic division) grants fearlessness.
+The unusual singular phrase *dvaitādvaitam* joins “duality” and “nonduality.” How the pair relates to fearlessness is uncertain. The last sentence turns on *iva*, “as though,” in its warning about seeing many separate things.
 
 ## 1.8
 
@@ -110,11 +108,11 @@ Quoting the closing line of the *Aitareya Upaniṣad* (3.1.4), the text describe
 
 ### Meaning
 
-Where light shines unceasingly, in that most revered world—place me, O self-existent one, in that immortal, undecaying world, in that imperishable, undecaying world; and one attains immortality. Om, salutation.
+Where light shines without ceasing, in that most honoured world, place me, O self-existent one, in the immortal world, undamaged, in the unfailing world, undamaged. And one attains immortality. Om, homage.
 
 ### Explanation
 
-Adapted from the Soma Pavamāna hymn of the *Rigveda* (9.113.7–9), this prayer asks to be established in the realm of perpetual, uncreated light (*jyotir ajasram*). Here the Vedic petition for an undecaying heaven (*akṣita*, *acyuta loka*) is reinterpreted as the deathless state of Brahman-realization.
+The prayer repeats *akṣate*, “undamaged,” with both descriptions of the world. The readings of *abhyarhitamam* and the address in *svamānamṛte* are uncertain. The last sentence turns from the prayer “place me” to a statement about its result.
 
 ## 1.11
 
@@ -140,11 +138,11 @@ Opening a ten-stanza contemplative hymn, the speaker declares the collapse of *m
 
 ### Meaning
 
-I am the supreme, non-different from the innermost Self; all scriptural injunctions and prohibitions have been shattered for me. I have risen above all stages of life (*āśramas*); I am solely all-pervading, blissful, full consciousness (*saṃvit*).
+I am the supreme, inseparable from the innermost Self. For me every command and prohibition has fallen away. I have cast off membership in any stage of life. I am consciousness alone, full of far-reaching bliss.
 
 ### Explanation
 
-In classical Advaita Vedānta, Vedic commands (*vidhi*) and prohibitions (*niṣedha*) as well as the duties of the four *āśramas* (student, householder, forest-dweller, renunciate) apply only while one identifies as a finite doer. Realizing non-difference from the supreme (*pratyagabhinnapara*), the knower stands beyond prescribed action as *ativarṇāśramī*.
+The form *samudastāśramitaḥ* is difficult. This reading takes it to describe someone who has left behind the standing and obligations of a particular stage of life.
 
 ## 1.14
 
@@ -200,21 +198,21 @@ Repeating negative and positive qualifiers of infinity (*niravadhi*, *niḥsīma
 
 ### Meaning
 
-I am to be known and worshiped by the sacred traditions (*āgamas*); I am dear to the heart of all worlds. I am a dense mass of supreme bliss (*paramānandaghana*); I am solely the form of supreme, boundless bliss (*bhūman*).
+I am to be known and worshipped through the sacred teachings. I am dear to the heart of every world. I am a solid mass of supreme bliss. I have the form of the one fullness of supreme bliss.
 
 ### Explanation
 
-The term *bhūman* ("plenitude, infinity") recalls the *Chāndogya Upaniṣad* (7.23.1), where Sanatkumāra teaches Nārada that only the Infinite (*bhūman*) is bliss (*sukham*), whereas the finite holds no lasting joy. (The source reading *agamāstaiḥ* corresponds to *āgamāntaiḥ* or *āgamaiḥ* in parallel editions.)
+The form *agamāstaiḥ* is obscure. The rendering “through the sacred teachings” assumes a reference to the *āgamas*. The last line speaks of bliss both as a solid mass and as fullness.
 
 ## 1.20
 
 ### Meaning
 
-I am pure, I am non-dual, I am continuous being, I am devoid of beginning. I have quelled the three inner limits; I am [apparently] bound [yet] liberated; I am the wondrous Self (*adbhutātmā*).
+I am pure and without a second. I am continuous being, without beginning. In me the three limits have fallen still. I am bound. I am free. I am the wondrous Self.
 
 ### Explanation
 
-In the text's paradoxical phrasing (*baddho mukto 'ham*), the single reality appears bound from the standpoint of ignorance yet is eternally free in truth—or, as in the *Avadhūta* tradition, transcends the very opposition of bondage and liberation. *Antatritaya* refers to the three boundaries or divisions (such as waking, dreaming, and deep sleep, or beginning, middle, and end).
+The text places *baddhaḥ*, “bound,” beside *muktaḥ*, “free,” without qualifying either. In entry 1.22 the speaker says that both still appear in ordinary experience. The three limits are left unnamed.
 
 ## 1.21
 
@@ -250,41 +248,41 @@ Using the classic Advaita rope-snake analogy (*rajju-sarpa*), the verse explains
 
 ### Meaning
 
-Therefore, because it exists [only] in the form of the substratum of the manifold, the world is not [independently real]; just as sugar exists thoroughly pervaded by sugarcane juice, so is it.
+Brahman alone exists as the support of the manifest world. The world therefore has no existence of its own. Just as sugar is permeated by the juice of the cane, so…
 
 ### Explanation
 
-Complementing the rope-snake illustration of error with an analogy of immanence, the verse compares the world to crystalline sugar (*śarkarā*) and Brahman to sugarcane juice (*ikṣurasa*): the effect has no substance apart from its material cause.
+The opening completes the sentence about the reality of Brahman in the previous verse. The sugar and its juice introduce a comparison that continues into the next verse.
 
 ## 1.25
 
 ### Meaning
 
-In the form of non-dual Brahman, I indeed pervade the three worlds; all living beings, from Brahmā down to a tiny worm, are superimposed (*kalpitāḥ*) upon Me.
+…as nondual Brahman I pervade all three worlds. All living creatures, from Brahmā down to the worm, are imagined in me.
 
 ### Explanation
 
-Everything across the hierarchy of embodied life—from the creator deity Brahmā to the smallest insect (*brahmādikīṭaparyanta*)—is an appearance projected (*kalpita*) onto the single non-dual Self.
+The speaker takes the place of the juice in the comparison with sugar. The form *vyāptaḥ* usually means “pervaded.” Its construction with “the three worlds” is difficult, and the active reading here is tentative.
 
 ## 1.26
 
 ### Meaning
 
-Just as bubbles, waves, and other modifications exist in the ocean, and just as the ocean does not desire the water contained within a wave—so too [with me]:
+As a wave lies in the sea among bubbles and other changing forms, as the ocean has no longing for the water in a wave, so…
 
 ### Explanation
 
-This stanza forms a syntactic pair with the following verse, establishing the metaphor of ocean (*sindhu*) and wave (*taraṅga*): the whole has no need to crave what already belongs to its own nature.
+The opening compound is difficult. The wave is taken here as one of the forms of changing water. The next verse gives the wish that follows from the comparison.
 
 ## 1.27
 
 ### Meaning
 
-May I have no craving for the pleasure of sense-objects, since I am bliss itself—just as a wealthy man has no longing for poverty.
+…may I have no wish for the pleasure of the senses, since bliss is my very nature. As a rich man has no desire for poverty, so it is with me.
 
 ### Explanation
 
-Completing the comparison from 1.26, sensual pleasure (*viṣayānanda*) is likened to poverty beside the ocean of natural bliss (*ānandarūpatā*) that the realized sage already is.
+The speaker first compares himself to the ocean that already holds the water of every wave. He then compares the pleasure he might seek to the poverty a rich man would hardly wish for.
 
 ## 1.28
 
@@ -360,11 +358,11 @@ The social and physical labels of 1.33 are assigned strictly to the gross physic
 
 ### Meaning
 
-These belong to the subtle body (*liṅga-deha*); indeed, they do not exist in me, who am without a subtle body (*aliṅga*). Inertia, fondness, delight, and joy—these properties belong to the causal body (*kāraṇa-deha*)—
+These belong to the subtle body. They have no place in one who is without a subtle body. Inertia, fondness and delight belong to the causal body…
 
 ### Explanation
 
-Psychological drives and sensory impairments belong to the subtle body (*liṅga-deha*), while ignorance-laden inertia (*jaḍatva*) and the transient pleasures of deep sleep (*priya*, *moda*, *pramoda* in Vedāntic taxonomy) belong to the causal body (*kāraṇa-deha*).
+The first line assigns the conditions listed at the end of the preceding verse to the subtle body. The second begins a new list, whose relation to the speaker is given in the next verse.
 
 ## 1.36
 
@@ -430,11 +428,11 @@ Completing the sentence from 1.40, everything from the ego-principle to the phys
 
 ### Meaning
 
-Because my nature is bliss, I have no sorrow; it appears as though real only through ignorance. Having meditated upon this Upanishad of Self-awakening (*Ātmaprabodha*) even for a *muhūrta* (a short period), one does not return again; one does not return again—thus ends the Upanishad.
+Since I am bliss, I have no sorrow. Through ignorance it appears real. Whoever contemplates the Upanishad of awakening to the Self for even a short time does not return again, does not return again. Thus ends the Upanishad.
 
 ### Explanation
 
-Completing the *Saccidānanda* triad, sorrow is dismissed as an illusion born of *ajñāna*. The closing *phalaśruti* declares that even a *muhūrta* (traditionally one-thirtieth of a day, about forty-eight minutes) of absorbed contemplation on this teaching frees the aspirant from rebirth (*na sa punar āvartate*), repeated for finality.
+The name of the teaching is incomplete in the supplied form *ātmaprabodhopaniṣa*. The closing promise repeats the words about freedom from rebirth.
 
 ## 1.43
 

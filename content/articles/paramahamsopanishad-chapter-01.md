@@ -3,7 +3,7 @@ title: "Paramahamsa Upanishad — Chapter 1"
 excerpt: >-
   English translation and philosophical explanation of all 9 entries of the
   Paramahamsa Upanishad, a classical Śukla Yajurveda Saṃnyāsa Upaniṣad
-  recording Nārada's inquiry to Bhagavān (Brahmā/Nārāyaṇa) on the rare
+  recording Nārada's inquiry to the Blessed Lord on the rare
   paramahaṃsa path, the staff of knowledge (jñānadaṇḍa), and freedom from
   dualities and wealth.
 scriptureChapterFor: "paramahamsopanishad"
@@ -44,23 +44,23 @@ The threefold repetition of *śānti* concludes the opening peace invocation.
 
 Then Nārada approached the Blessed Lord and asked: "What is this path of the *paramahaṃsa* yogins, and what is their state (*sthiti*)?" The Blessed Lord said to him: "This *paramahaṃsa* path is exceedingly rare in the world, not common among the many; if even one exists, he alone is the one ever established in purity, he alone is the Cosmic Person of the Veda (*Vedapuruṣa*)—so the wise consider him. He is the Great Person (*Mahāpuruṣa*) whose mind abides always in Me alone; therefore I too abide in him alone.
 
-"He, having renounced his sons, friends, wife, kinsmen, and the rest, the top-knot (*śikhā*), sacred thread (*yajñopavīta*), Vedic recitation (*svādhyāya*), and all ritual actions, and having forsaken this cosmic sphere (*brahmāṇḍa*), may adopt a loincloth (*kaupīna*), a staff (*daṇḍa*), and a covering cloth (*ācchādana*) for the upkeep of his body and for the benefit of the world—yet that is not the highest (*mukhya*). If it be asked what is the highest, this is the highest:" (1)
+"He, having renounced his sons, friends, wife, kinsmen, and the rest, the top-knot (*śikhā*), sacred thread (*yajñopavīta*), Vedic recitation (*svādhyāya*), and all ritual actions, and having forsaken this cosmic sphere (*brahmāṇḍa*), may adopt a loincloth (*kaupīna*), a staff (*daṇḍa*), and a covering cloth (*ācchādana*) for the upkeep of his body and for the benefit of the world. Even so, he is not the foremost. If you ask who is foremost, it is the following man." (1)
 
 ### Explanation
 
-The Lord begins by declaring the extreme rarity of the true *paramahaṃsa*, distinguishing between the secondary (*gauṇa*) stage of keeping minimal ascetic gear (*kaupīna, daṇḍa, ācchādana*) for bodily sustenance and helping others, and the primary (*mukhya*) path expounded in `1.4`.
+The question has the damaged form *mārna*, read as *mārga*, path, from the answer that follows. The Lord allows the renouncer a loincloth, a staff and a covering for his own use and the good of others. He then asks who is foremost among such renouncers.
 
 ## 1.4
 
 ### Meaning
 
-"A *paramahaṃsa* carries neither staff, nor top-knot, nor sacred thread, nor covering garment. Neither cold nor heat, neither pleasure nor pain, neither honor nor dishonor affects him; free from the six waves (*ṣaḍūrmi*), having abandoned censure, pride, envy, hypocrisy, arrogance, desire, aversion, pleasure, pain, lust, anger, greed, delusion, elation, jealousy, egoism, and the rest, his own body is seen like a corpse (*kuṇapam iva*), because that body is destroyed [in identification]. Because he is ever turned away from that which is the cause of doubt, perverse error, and false knowledge, that is eternal awakening (*nityabodha*), that is self-standing presence—'I am that tranquil, unmoving, non-dual mass of consciousness-bliss (*advayānanda-cidghana*).'
+"A *paramahaṃsa* carries neither staff, nor top-knot, nor sacred thread, nor covering garment. Neither cold nor heat, neither pleasure nor pain, neither honor nor dishonor affects him; free from the six waves (*ṣaḍūrmi*), having abandoned censure, pride, envy, hypocrisy, arrogance, desire, aversion, pleasure, pain, lust, anger, greed, delusion, elation, jealousy, egoism, and the rest, he sees his own body as a corpse, for he has cast that body aside. He has turned away forever from the cause of doubt, inverted understanding and false knowledge. That is abiding awareness. That is remaining in oneself alone. ‘I am that peaceful, unmoving, undivided mass of nondual bliss and awareness.’
 
 "That alone is my supreme abode; that alone is the top-knot; that alone is the sacred thread. By the knowledge of the oneness of the Supreme Self (*Paramātman*) and the individual Self (*Ātman*), the very distinction between them is shattered—that is *sandhyā* (twilight/union)." (2)
 
 ### Explanation
 
-In the *mukhya* ideal, the *paramahaṃsa* is *avadhūta*—discarding external *śikhā*, *yajñopavīta*, and *daṇḍa* because non-dual consciousness itself serves as his true insignia, and the realization of *Paramātma-Ātma-aikya* constitutes his *sandhyā* worship.
+The long list of things renounced includes apparent misspellings of *dambha*, hypocrisy, *icchā*, wish, and *krodha*, anger. The text reads *vidghana*, a solid mass of awareness. The renouncer calls that awareness his topknot and sacred thread. Knowledge of the unity of the two selves serves as his twilight worship.
 
 ## 1.5
 
@@ -70,13 +70,13 @@ In the *mukhya* ideal, the *paramahaṃsa* is *avadhūta*—discarding external 
 
 ### Explanation
 
-This celebrated verse draws a sharp moral and philosophical line between genuine *ekadaṇḍa* renunciation—holding the "staff of knowledge" (*jñānadaṇḍa*)—and hypocritical external asceticism (*kāṣṭhadaṇḍa*) that retains greed and lacks *titikṣā*, *vairāgya*, and *śama*.
+The staff that earns a renouncer the title *ekadaṇḍin* is knowledge. The verse warns what awaits a man who carries wood while lacking the qualities it lists. The damaged word after *idam antaram*, “this difference,” is read as *jñātvā*, “having understood.”
 
 ## 1.6
 
 ### Meaning
 
-"Clad in the directions (*āśāmbara*, naked), offering no formal salutations, no *svāhā*, no *svadhā*, unaffected by blame or praise, taking whatever comes by chance (*yādṛcchika*)—such should the mendicant (*bhikṣu*) be. No invocation, no dismissal, no mantra, no meditation, no worship; neither target nor non-target, neither separate nor non-separate, neither 'I' nor 'you' nor 'all'; homeless and steady-minded indeed is that *bhikṣu*. He must never accept gold and the like, nor worldly esteem, nor sight [of treasure].
+"Clad in the directions (*āśāmbara*, naked), offering no formal salutations, no *svāhā*, no *svadhā*, neither blaming nor praising, taking whatever comes by chance (*yādṛcchika*)—such should the mendicant (*bhikṣu*) be. No invocation, no dismissal, no mantra, no meditation, no worship; neither an object of attention nor its opposite, neither separate nor non-separate, neither 'I' nor 'you' nor 'all'; homeless and steady-minded indeed is that *bhikṣu*. He must never take possession of gold or the like. Neither the world nor the sight of it, nor any hindrance.
 
 "If it be asked, 'What harm is there?'—there is indeed harm! Because if a mendicant looks at gold with relish (*rasena*), he becomes a killer of a Brāhmaṇa; if a mendicant touches gold with relish, he becomes an outcaste (*paulkasa*); if a mendicant accepts gold with relish, he becomes a killer of the Self (*ātmahā*). Therefore a mendicant must neither look at, nor touch, nor accept gold with relish.
 
@@ -84,7 +84,7 @@ This celebrated verse draws a sharp moral and philosophical line between genuine
 
 ### Explanation
 
-After describing the *paramahaṃsa*'s total transcendence of ritual (*āvāhana*, *visarjana*) and subject-object duality (*na ahaṃ na tvaṃ*), the text issues one of the strictest ascetic warnings in the Upaniṣads against *hiraṇya-parigraha* (desiring, touching, or hoarding gold/wealth), before closing with the non-dual realization *tat brahmaivāham asmi*.
+The reading *nākakṣyam* is uncertain. Its position after *lakṣyam*, an object of attention, suggests *nālakṣyam*, “nor its opposite.” The broken sequence with *lokam*, world, *avalokam*, sight, and *ābādhakam*, hindrance, has no clear syntax. The warning that follows repeats *rasena*, “with relish,” for each of three acts involving gold. Even looking with desire has a consequence.
 
 ## 1.7
 

@@ -4,7 +4,7 @@ excerpt: >-
   The eighth maṇḍala opens with a call to friends at a Soma pressing. The singer asks them to join their voices in praise of Indra alone.
 scriptureChapterFor: rigveda-samhita
 chapter: 8
-publishedThroughVerse: 930
+publishedThroughVerse: 1426
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "3438c63b2e7b3ffafd18708e9be03256ddfabfcfe3c2a24f73c357b03afe1f2
 
 The eighth maṇḍala opens with a call to friends at a Soma pressing. The singer asks them to join their voices in praise of Indra alone.
 
-The English follows the Sanskrit through hymn 8.44. The Kāṇvas sing of the prizes Indra wins and the gifts they themselves have received. They call the Aśvins to their morning offerings and hear the Maruts on the march. In hymn 8.18 the singers seek safety from the sons of Aditi. The following hymns call on Agni, the Maruts and the Aśvins. A husband and wife press Soma together in hymn 8.31. The singers return to Agni in hymns 8.43 and 8.44. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 8.80. The Kāṇvas sing of the prizes Indra wins and the gifts they themselves have received. They call the Aśvins to their morning offerings and hear the Maruts on the march. In hymn 8.18 the singers seek safety from the sons of Aditi. The following hymns call on Agni, the Maruts and the Aśvins. A husband and wife press Soma together in hymn 8.31. The singers return to Agni in hymns 8.43 and 8.44. A plea for release from bad dreams in hymn 8.47 gives way to the voices of those who have drunk Soma in 8.48. Later songs alternate praise of the gods with accounts of gifts received from patrons. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 8.1
 
@@ -9314,6 +9314,4966 @@ Before misfortunes reach us, Agni, before assailants come, wise and generous one
 ### Explanation
 
 The twice-repeated “before” asks for protection in time to avert the danger.
+
+## 8.931
+
+### Meaning
+
+Those whose friend is youthful Indra kindle Agni and spread the sacred grass in due order.
+
+### Explanation
+
+The household’s friendship with Indra appears in its treatment of the fire.
+
+## 8.932
+
+### Meaning
+
+Tall is the pile of fuel, abundant the recitation, broad the wooden post of those whose friend is youthful Indra.
+
+### Explanation
+
+The extent of the preparations suggests the household’s means.
+
+## 8.933
+
+### Meaning
+
+Without a fight the hero with his warriors drives away what battle had enclosed, for those whose friend is youthful Indra.
+
+### Explanation
+
+The victor takes what was guarded without having to fight for it again.
+
+## 8.934
+
+### Meaning
+
+At birth the slayer of Vṛtra took hold of the base of his weapon and questioned his mother. “Who are the fierce ones? Which of them are famous?”
+
+### Explanation
+
+The newborn warrior’s first concern is the reputation of his opponents.
+
+## 8.935
+
+### Meaning
+
+The powerful mother answered you in words. “He who sought to make an enemy of you will not fight.”
+
+### Explanation
+
+The middle of the reply is difficult. The reference to someone seeking enmity is clear.
+
+## 8.936
+
+### Meaning
+
+Listen too, generous one. What a man wants of you, that you carry through. What you make firm is firm.
+
+### Explanation
+
+The repeated adjective makes the god’s act conclusive.
+
+## 8.937
+
+### Meaning
+
+When Indra, maker of contests, goes to the race seeking fine horses, foremost driver among charioteers,
+
+### Explanation
+
+The account of the race leads directly to a request for victory.
+
+## 8.938
+
+### Meaning
+
+tear all challengers away in every direction, bearer of the bolt. Be the most renowned for us.
+
+### Explanation
+
+The singer now speaks to the driver himself.
+
+## 8.939
+
+### Meaning
+
+May Indra put our chariot in front to win, a chariot that tricks cannot damage.
+
+### Explanation
+
+First place and protection from sabotage go together.
+
+## 8.940
+
+### Meaning
+
+May we turn your hatreds aside, strong one, and be fit to receive your gift. Indra, may we reach those who have cattle,
+
+### Explanation
+
+The wish to approach men of means continues into the next verse.
+
+## 8.941
+
+### Meaning
+
+even going slowly, bearer of the stone, ourselves rich in horses, owning a hundred cows, flourishing and unharmed.
+
+### Explanation
+
+The travellers already possess a herd large enough to slow their pace.
+
+## 8.942
+
+### Meaning
+
+For day after day your gracious word rises and distributes thousands and hundreds to the singers.
+
+### Explanation
+
+A promise from Indra is counted in gifts.
+
+## 8.943
+
+### Meaning
+
+We know you as a winner of wealth, Indra, one who breaks even firm things, a breaker into a household as it were.
+
+### Explanation
+
+The last comparison is difficult, but the emphasis falls on breaking resistance.
+
+## 8.944
+
+### Meaning
+
+Poet, may the drops gladden even you at the summit, bold one, when we approach you as a trader.
+
+### Explanation
+
+Calling the god a Paṇi suggests a transaction in which the singers expect a return.
+
+## 8.945
+
+### Meaning
+
+If a rich man who gives nothing has neglected you when gifts were due, bring us his property.
+
+### Explanation
+
+The singer asks for wealth to change hands.
+
+## 8.946
+
+### Meaning
+
+Here your friends with Soma look you over, Indra, as owners of thriving herds look at an animal.
+
+### Explanation
+
+The glance is that of someone taking stock of livestock.
+
+## 8.947
+
+### Meaning
+
+We call you here from far away for help, you who are not deaf, whose ears can hear.
+
+### Explanation
+
+The insistence on hearing anticipates an appeal for a response.
+
+## 8.948
+
+### Meaning
+
+If you would hear this call and do the deed so hard to face, you would be our closest kin.
+
+### Explanation
+
+Kinship would be proved by action.
+
+## 8.949
+
+### Meaning
+
+Even if we have felt afraid in coming near you, Indra, be our giver of cows.
+
+### Explanation
+
+The request for cattle survives the fear of the giver’s power.
+
+## 8.950
+
+### Meaning
+
+We have caught hold of you as old men grasp a staff, lord of might. We want you here in our gathering.
+
+### Explanation
+
+The god is as necessary to these men as a support for walking.
+
+## 8.951
+
+### Meaning
+
+Sing praise to Indra, the warrior of many exploits whom no one chooses to face in battle.
+
+### Explanation
+
+The champion’s reputation discourages challengers.
+
+## 8.952
+
+### Meaning
+
+Bull, at the pressing I send the pressed juice toward you to drink. Take your fill, enjoy the rapture to the full.
+
+### Explanation
+
+The host follows the movement of the liquid with two imperatives.
+
+## 8.953
+
+### Meaning
+
+Let no foolish seekers of help deceive you, nor those who jeer. Never favour men who hate prayer.
+
+### Explanation
+
+The singer distinguishes his own company from rival petitioners.
+
+## 8.954
+
+### Meaning
+
+Here with a great supply of milk let them cheer you for a mighty gift. Drink like a wild bull at a lake.
+
+### Explanation
+
+The animal drinks freely from an ample source.
+
+## 8.955
+
+### Meaning
+
+Tell in the assemblies the ancient and new things the slayer of Vṛtra has set in motion far away.
+
+### Explanation
+
+The public telling binds distant exploits to the community.
+
+## 8.956
+
+### Meaning
+
+Indra drank pressed Soma from the vessel for the thousand-armed one. There he pointed out his manly strength.
+
+### Explanation
+
+The reference of “thousand-armed” is uncertain. The drinking precedes the display of power.
+
+## 8.957
+
+### Meaning
+
+Among Turvaśa and Yadu, making himself known, he achieved that true and undeniable deed in the struggle for victory.
+
+### Explanation
+
+The two named peoples are witnesses to the feat.
+
+## 8.958
+
+### Meaning
+
+I have proclaimed to you the one who brings the peoples across, who opens the prize rich in cattle, common to all,
+
+### Explanation
+
+The person praised is named in the next stanza.
+
+## 8.959
+
+### Meaning
+
+Indra present when Soma is pressed, like Ṛbhukṣan to be turned toward us in recitations, the one who strengthens Tugra’s son.
+
+### Explanation
+
+The comparison with Ṛbhukṣan may also be a title of Indra himself.
+
+## 8.960
+
+### Meaning
+
+He split the broad mountain open for Triśoka, cutting through the very enclosure to make a path for cows to go out.
+
+### Explanation
+
+A named beneficiary appears in the story of the released cattle.
+
+## 8.961
+
+### Meaning
+
+What you have set your mind on, what in your joy you mean to carry out, do not do that, Indra. Be merciful.
+
+### Explanation
+
+The prayer abruptly asks for restraint from the powerful ally.
+
+## 8.962
+
+### Meaning
+
+Even a small deed by one such as you is heard of over the earth. Let your mind come this way, Indra.
+
+### Explanation
+
+The singer urges the god to consider the far reach of his acts.
+
+## 8.963
+
+### Meaning
+
+Yours indeed will be those fine reports and praises if you show us mercy, Indra.
+
+### Explanation
+
+Mercy itself can make the god famous.
+
+## 8.964
+
+### Meaning
+
+Do not kill us for one offence, hero, nor for two, nor three, nor for many.
+
+### Explanation
+
+An increasing count of faults measures the scope of the plea.
+
+## 8.965
+
+### Meaning
+
+For I fear one such as you, fierce, crushing all before him, a wonder-worker able to overcome assaults.
+
+### Explanation
+
+The appeal now comes from a single frightened speaker.
+
+## 8.966
+
+### Meaning
+
+May I never know the loss of a friend or the loss of a son, lord of abundant goods. Let your mind turn back to us.
+
+### Explanation
+
+The speaker names the losses he dreads.
+
+## 8.967
+
+### Meaning
+
+Young men, what friend, unprovoked, has said to a friend, “I leave you”? Who wants to go away from us?
+
+### Explanation
+
+A question of loyalty follows the fear of loss. The short quotation is difficult.
+
+## 8.968
+
+### Meaning
+
+So far off at the pressing, bull, unsated you have swept much away, moving like a die down a slope.
+
+### Explanation
+
+The downward rush is clear, though the comparison with a gaming piece and the preceding verb are uncertain.
+
+## 8.969
+
+### Meaning
+
+I take hold of these two bays of yours, yoked by speech to a splendid chariot, if you would give them to the priests of prayer.
+
+### Explanation
+
+The singer reaches for horses that words have already harnessed.
+
+## 8.970
+
+### Meaning
+
+Break apart all hatreds. Beat back hindrances and attacks. Bring us that desirable wealth.
+
+### Explanation
+
+The closing three requests share the same final line.
+
+## 8.971
+
+### Meaning
+
+Whatever lies in a strong place, Indra, whatever in a firm one, whatever was carried off into a remote place, bring us that desirable wealth.
+
+### Explanation
+
+The prize is to be recovered even from a secure hiding place. The last location is uncertain.
+
+## 8.972
+
+### Meaning
+
+That ample gift of yours of which every man gains a share, bring us that desirable wealth.
+
+### Explanation
+
+The last line asks for a share in a bounty already widely known.
+
+## 8.973
+
+### Meaning
+
+Rich in goods, Indra, our guide and driver of the bays, we belong to one such as you.
+
+### Explanation
+
+The worshippers open by declaring their allegiance.
+
+## 8.974
+
+### Meaning
+
+For we know you as a true giver of food, bearer of the stone. We know you as a giver of riches,
+
+### Explanation
+
+The two halves repeat the claim of knowledge.
+
+## 8.975
+
+### Meaning
+
+you whose greatness the singers celebrate with songs, lord of a hundred aids and a hundred powers.
+
+### Explanation
+
+The two titles give equal weight to strength and readiness to assist.
+
+## 8.976
+
+### Meaning
+
+Well led indeed is the mortal whom the Maruts protect, whom guileless Aryaman and Mitra protect.
+
+### Explanation
+
+The singer names other divine protectors beside his guide Indra.
+
+## 8.977
+
+### Meaning
+
+Gaining heroic strength with cattle and horses, urged by Aditi’s son, he always prospers in much-coveted wealth.
+
+### Explanation
+
+The measure of good guidance is a flourishing household.
+
+## 8.978
+
+### Meaning
+
+We seek a gift from that strong and fearless Indra. We approach the master of wealth.
+
+### Explanation
+
+The last phrase explains why Indra is asked for a gift.
+
+## 8.979
+
+### Meaning
+
+For all fearless aids are gathered in him. Let the bay steeds bear the wealthy one to the pressed juice for his delight.
+
+### Explanation
+
+The prayer moves from strength concentrated in the god to the team that carries him.
+
+## 8.980
+
+### Meaning
+
+That choice delight of yours, Indra, best slayer of Vṛtra, winner of sunlight with men, invincible in battle,
+
+### Explanation
+
+The attributes of the warrior pass to the exhilaration he feels.
+
+## 8.981
+
+### Meaning
+
+invincible and renowned, victorious in contests, lord desired by all! Strongest and best, come to our pressings. May we reach a pen full of cows.
+
+### Explanation
+
+The list of powers gives way to an invitation and a hope for cattle.
+
+## 8.982
+
+### Meaning
+
+As before, greatest of the great, serve us well with cattle, horses and chariots.
+
+### Explanation
+
+The singers ask for tangible services from their patron.
+
+## 8.983
+
+### Meaning
+
+I find no end at all to your bounty, hero. Grant us gifts now, generous stone bearer, as you have helped our thoughts with prizes.
+
+### Explanation
+
+The speaker takes the previous reward of a poem as a reason to ask again.
+
+## 8.984
+
+### Meaning
+
+That lofty friend makes himself heard. Praised by many, he knows all births. At the appointed time all men with outstretched ladles call mighty Indra.
+
+### Explanation
+
+Many arms reach out together to the god who knows every lineage.
+
+## 8.985
+
+### Meaning
+
+May that wealthy, generous slayer of Vṛtra stand before us and protect us in contests.
+
+### Explanation
+
+The foremost fighter takes the place of guard.
+
+## 8.986
+
+### Meaning
+
+Sing aloud to your hero in the delights of the juice, sing in mighty voice to discerning Indra, the name worth hearing, the powerful one, as the word directs.
+
+### Explanation
+
+The poet singles out the sound of the name itself. The last comparison is abbreviated.
+
+## 8.987
+
+### Meaning
+
+A giver of property for the body, a giver of goods, a giver of a racehorse in contests, much-invoked one, now then,
+
+### Explanation
+
+Three gifts are named before the next stanza continues the appeal.
+
+## 8.988
+
+### Meaning
+
+master of all goods, victorious even over this figure of a pleading man, now then,
+
+### Explanation
+
+The description of the petitioner and the closing particles are obscure. The praise continues across the stanza break.
+
+## 8.989
+
+### Meaning
+
+we praise you for great and ample food, for the generous one who comes readily and travels far. With rites and songs of all men you seek to worship the Maruts. I sing to you with homage and song.
+
+### Explanation
+
+The switches between plural and singular address leave the precise roles of the worshippers uncertain.
+
+## 8.990
+
+### Meaning
+
+They fly with their charges along the mountain ridges. At the rite I proclaim the worship of those of mighty sound, the favour of those of great noise.
+
+### Explanation
+
+The sound and movement of the Maruts reach the sacrifice.
+
+## 8.991
+
+### Meaning
+
+Bring a crushing blow to bad intentions, most powerful Indra. Bring us fitting wealth, inspirer of thought, the best, inspirer of thought,
+
+### Explanation
+
+The repeated title appeals to the god’s power to move the mind.
+
+## 8.992
+
+### Meaning
+
+winner, great winner, fierce, brilliant, most alert, gracious, victorious king! Bring the strong one who overcomes, the helper foremost in contests.
+
+### Explanation
+
+The object sought may be a champion or a prize horse.
+
+## 8.993
+
+### Meaning
+
+Let him come who, though no god, received the gift of such givers, as Vaśa son of Aśva received from Pṛthuśravas son of Kanīta at this dawn.
+
+### Explanation
+
+The account of royal gifts opens with the names of recipient and donor.
+
+## 8.994
+
+### Meaning
+
+I won sixty thousand horses and ten thousands, twenty hundreds of camels, ten hundreds of dark mares, ten hundreds of the three-red ones, ten thousand cattle.
+
+### Explanation
+
+The numbers follow the order of the gifts. How the extra ten thousands attach and which animals the last colour describes are uncertain.
+
+## 8.995
+
+### Meaning
+
+Ten dark horses, swift and sure of success, their manes flowing, turned the wheel rim back and forth.
+
+### Explanation
+
+The singer watches one team at work. Several epithets of the horses are rare.
+
+## 8.996
+
+### Meaning
+
+Gifts of generous Pṛthuśravas son of Kanīta! Giving a golden chariot, the patron became most generous and won the highest fame.
+
+### Explanation
+
+The chariot brings distinction to the man who gives it away.
+
+## 8.997
+
+### Meaning
+
+Come to us, Vāyu, for great offspring, for the rite and for strength. For we have done much to prompt a gift from you, a great gift at once.
+
+### Explanation
+
+The prayer turns from a human patron to the wind god.
+
+## 8.998
+
+### Meaning
+
+He travels by horses and clothes himself in bright rays, three times seven of the seventies. With these Somas and Soma pressers come to give, drinker of Soma, drinker of the clear strained juice.
+
+### Explanation
+
+The number is given in groups. Whether it counts rays or a team is uncertain.
+
+## 8.999
+
+### Meaning
+
+The wise one gladdened even this man of mine himself to grant a splendid gift, at the noiseless axle, for the skilful man of Nahuṣa’s people, for the better worker.
+
+### Explanation
+
+The relation of the description of the axle to the giver is difficult.
+
+## 8.1000
+
+### Meaning
+
+A sovereign in a form worthy of praise, bathed in ghee, Vāyu! Driven by horses, driven by dust, driven by dogs, that charge is here, here it is now.
+
+### Explanation
+
+The images of a racing team and a hunt converge in a sudden rush.
+
+## 8.1001
+
+### Meaning
+
+Then I won a treasure dear to the swift one, sixty thousand horses, stallions as it were.
+
+### Explanation
+
+The next line explicitly names geldings, so the comparison with stallions is striking.
+
+## 8.1002
+
+### Meaning
+
+Like cows going to the herd the geldings come near. The geldings come to me.
+
+### Explanation
+
+The same approach is described first by comparison and then directly.
+
+## 8.1003
+
+### Meaning
+
+Then when he made a hundred camels cry out in the moving herd, then twenty hundreds among the white ones,
+
+### Explanation
+
+The noise makes the size of the moving gift audible. The white animals are not further identified.
+
+## 8.1004
+
+### Meaning
+
+the poet Tarukṣa received a hundred from the Dāsa Balbūtha. Vāyu, these people of yours rejoice, guarded by Indra. They rejoice, guarded by gods.
+
+### Explanation
+
+Here a Dāsa is named as the giver to a poet.
+
+## 8.1005
+
+### Meaning
+
+Then that stately woman, wearing a gold disc and facing Vaśa son of Aśva, is led away.
+
+### Explanation
+
+The last image returns to Vaśa, the recipient named earlier. The woman’s identity is left unstated.
+
+## 8.1006
+
+### Meaning
+
+Great is your help for the giver, great Varuṇa and Mitra. Ādityas, evil cannot reach the man you protect from deceit. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The opening assurance becomes the refrain of the hymn.
+
+## 8.1007
+
+### Meaning
+
+Gods, you know how to put evil away. Ādityas, spread shelter above us like birds spreading wings. Your aid is faultless, your aid is good.
+
+### Explanation
+
+Protection takes the shape of wings extended over nestlings.
+
+## 8.1008
+
+### Meaning
+
+Extend that shelter over us as birds their wings. All-knowing gods, we think of all your defences. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The wing image becomes a second, direct appeal.
+
+## 8.1009
+
+### Meaning
+
+For the man to whom you granted a home and means of life, discerning ones, these Ādityas rule the wealth of every human being. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The gift of one home rests on power over all human wealth.
+
+## 8.1010
+
+### Meaning
+
+May evils turn aside from us as a driver avoids rough ground. May we live in Indra’s shelter and the Ādityas’ care. Your aid is faultless, your aid is good.
+
+### Explanation
+
+A skilled driver sees the danger and takes a different path.
+
+## 8.1011
+
+### Meaning
+
+Only by going astray does a man lose what you give. Gods, he gains no small share from you whom you speed on, Ādityas. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The first clause about losing a gift is difficult. The next insists that the gods give generously.
+
+## 8.1012
+
+### Meaning
+
+No sharp missile, no heavy blow shall fall on the man for whom you have secured wide shelter, Ādityas. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The cover withstands both cutting and crushing weapons.
+
+## 8.1013
+
+### Meaning
+
+Gods, we are in you as fighters in their armour. Protect us from great guilt and small alike. Your aid is faultless, your aid is good.
+
+### Explanation
+
+Armour now gives a close-fitting image of protection against wrongdoing.
+
+## 8.1014
+
+### Meaning
+
+Let Aditi protect us. Let Aditi grant shelter, mother of wealthy Mitra, Aryaman and Varuṇa. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The prayer turns to the mother of the divine guardians.
+
+## 8.1015
+
+### Meaning
+
+Gods, spread over us the shelter that offers refuge, what is good and free from sickness, that threefold defence. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The threefold covering includes safety from illness.
+
+## 8.1016
+
+### Meaning
+
+Ādityas, look down like scouts from a bank. Lead us by an easy route as one leads horses to a good ford. Your aid is faultless, your aid is good.
+
+### Explanation
+
+A good view from above reveals the safest crossing.
+
+## 8.1017
+
+### Meaning
+
+No good here for a man possessed by demons, no leaving or approaching for him. Good for the cow, for the milch cow and for the hero seeking fame. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The paired words for coming and going exclude the threatening presence.
+
+## 8.1018
+
+### Meaning
+
+Gods, whatever wrong is open or hidden, put it all on Trita Āptya, far away from us. Your aid is faultless, your aid is good.
+
+### Explanation
+
+Trita is asked to bear the wrong removed from this community.
+
+## 8.1019
+
+### Meaning
+
+Daughter of heaven, shining one, carry off to Trita Āptya the evil of dreams among our cows and among us. Your aid is faultless, your aid is good.
+
+### Explanation
+
+Dawn can remove what has afflicted sleepers in the night.
+
+## 8.1020
+
+### Meaning
+
+Daughter of heaven, let him make himself a necklace or a garland of it. We put all the evil of dreaming around Trita Āptya. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The discarded dream becomes something another may wear around his neck.
+
+## 8.1021
+
+### Meaning
+
+Carry that as food, that for work, that share to him who has sat down for it. Dawn, carry the evil dream to Trita and Dvita. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The dream is apportioned like a share at a meal, now to two recipients.
+
+## 8.1022
+
+### Meaning
+
+As we settle a fraction, a quarter or a debt, so we settle all the evil of dreams upon Āptya. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The transfer is reckoned like the payment of an obligation.
+
+## 8.1023
+
+### Meaning
+
+Today we have won and gained. We are free of guilt. Dawn, let the bad dream we feared vanish with your light. Your aid is faultless, your aid is good.
+
+### Explanation
+
+The singers declare victory as daylight breaks.
+
+## 8.1024
+
+### Meaning
+
+With clear insight I have tasted the sweet nourishment of the thoughtful one who opens wider space. All gods and mortals come together around him, calling him honey.
+
+### Explanation
+
+The drink is described by its taste before the poet names Soma.
+
+## 8.1025
+
+### Meaning
+
+You have entered within. Become Aditi for us, averting divine anger. Drop of Soma, delighting in Indra’s friendship, prosper for wealth like a willing horse at the yoke.
+
+### Explanation
+
+The drop is asked to give the freedom associated with Aditi. The last comparison implies a draught animal.
+
+## 8.1026
+
+### Meaning
+
+We have drunk Soma. We have become immortal. We have reached the light and found the gods. What can hostility do to us now? What can a mortal’s treachery do, immortal one?
+
+### Explanation
+
+A collective voice breaks in with four declarations and two challenges.
+
+## 8.1027
+
+### Meaning
+
+Drunk into our hearts, bring us peace, Soma drop. Be kind as a father to his son, wise as a friend to a friend, you of wide renown. Soma, extend our life that we may live.
+
+### Explanation
+
+An assertion of immortality leads to a very human request for more years.
+
+## 8.1028
+
+### Meaning
+
+These glorious, protecting draughts have bound me together at my joints as straps of cowhide bind a chariot. Let the drops guard me against coming apart as I move and keep injury away.
+
+### Explanation
+
+The leather binding of the chariot supplies the model for bodily wholeness.
+
+## 8.1029
+
+### Meaning
+
+Make me blaze like fire kindled by rubbing. Let us see clearly. Make us better off. In your rapture, Soma, I think myself rich. Go forward toward prosperity.
+
+### Explanation
+
+The speaker feels the onset of Soma as a sudden kindling.
+
+## 8.1030
+
+### Meaning
+
+With eager mind may we enjoy you pressed, as we enjoy inherited wealth. King Soma, lengthen our lives as the sun stretches out the shining days.
+
+### Explanation
+
+A father’s property is a gift his heirs may rightfully enjoy.
+
+## 8.1031
+
+### Meaning
+
+King Soma, be kind. Let us fare well. We are your sworn followers, know that. Skill stirs and anger too, Soma drop. Do not hand us over to the enemy to do as he pleases.
+
+### Explanation
+
+The drinkers remind their lord of their shared bond when anger threatens.
+
+## 8.1032
+
+### Meaning
+
+You are the guardian of our body, Soma, watcher of men seated in every limb. When we break your ordinances, be gracious to us, good friend, beneficent god.
+
+### Explanation
+
+Soma can guard the body from within because the drink has entered it.
+
+## 8.1033
+
+### Meaning
+
+May I keep company with a friend gentle on the belly, one who will not hurt me when drunk, lord of bays. For this Soma laid within us I go to Indra to prolong life.
+
+### Explanation
+
+The first epithet links the friend with the effect of drinking. The relation between Soma and Indra in the last request is compressed.
+
+## 8.1034
+
+### Meaning
+
+Those debilitating illnesses have gone away. The dark things fled in terror. Far-ranging Soma has risen within us. We have reached the place where life is prolonged.
+
+### Explanation
+
+The vanishing of darkness accompanies a sense of renewed health.
+
+## 8.1035
+
+### Meaning
+
+Fathers, the immortal drop drunk into our hearts has entered mortal men. Let us serve that Soma with an offering. May we live in his mercy and good graces.
+
+### Explanation
+
+The ancestors are witnesses as mortals welcome the immortal guest.
+
+## 8.1036
+
+### Meaning
+
+Soma, in accord with the fathers you have stretched through heaven and earth. We would serve you, drop, with an offering. May we be masters of riches.
+
+### Explanation
+
+The presence felt within a human body now extends over both worlds.
+
+## 8.1037
+
+### Meaning
+
+Protecting gods, speak for us. Let neither sleep nor idle chatter rule us. Ever dear to Soma and rich in heroes, may we speak at the assembly.
+
+### Explanation
+
+The singers want to stay awake and speak purposefully in company.
+
+## 8.1038
+
+### Meaning
+
+Soma, you sustain our life on every side. Watcher of men, you are with the people who find sunlight. Drop, united with your aids, guard us from behind and from in front.
+
+### Explanation
+
+The closing request surrounds the worshippers with protection.
+
+## 8.1039
+
+### Meaning
+
+Sing aloud for your people to generous Indra as he is known, the wealthy giver who helps singers by a thousand at a time.
+
+### Explanation
+
+The opening comparison measures the scale of Indra’s giving.
+
+## 8.1040
+
+### Meaning
+
+Like a force with a hundred fronts he advances boldly. He kills the Vṛtras for the giver. His gifts swell and flow like streams from a mountain, the gifts of one who feeds many.
+
+### Explanation
+
+A military advance becomes the rush of water down slopes.
+
+## 8.1041
+
+### Meaning
+
+Indra, lover of song, the pressed drops that bring delight fill you for giving, hero with the bolt, as waters fill a lake in their own home.
+
+### Explanation
+
+The lake gives an image of the god’s capacity.
+
+## 8.1042
+
+### Meaning
+
+Drink the sweetest of the honey, harmless, carrying us through, swelling full, so that in your delight you may scatter gifts boldly upon us like small grains from your own hand.
+
+### Explanation
+
+The last comparison with small things may indicate the number of gifts rather than their size.
+
+## 8.1043
+
+### Meaning
+
+Come running to our song like a horse set moving by the pressers, Indra. Among the Kaṇvas the milk cows, gifts to you, sweeten it for you, self-powered one.
+
+### Explanation
+
+Milk makes the drink sweet as the singers prepare their song.
+
+## 8.1044
+
+### Meaning
+
+We have approached the mighty one with homage as we would a hero, powerful, of unfailing wealth. O bolt bearer, our thoughts flow to you, Indra, like water from a well to one drawing it.
+
+### Explanation
+
+The poet’s resource for answering divine wealth is a flow of thoughts.
+
+## 8.1045
+
+### Meaning
+
+Wherever you are now, whether at a sacrifice or on earth, come from there to our rite with swift horses, great thinker, mighty with mighty ones.
+
+### Explanation
+
+The question of location leads straight to the required journey.
+
+## 8.1046
+
+### Meaning
+
+Your quick bays, swift and victorious like winds, carry you around Manu’s descendants, around all that sees the sunlight.
+
+### Explanation
+
+The horses’ range extends beyond the human population.
+
+## 8.1047
+
+### Meaning
+
+Indra, we seek just so much of your cattle-rich favour as when you helped Medhyātithi, generous one, and Nīpātithi when the prize was at stake,
+
+### Explanation
+
+The singers begin to measure their request against named grants.
+
+## 8.1048
+
+### Meaning
+
+as with Kaṇva and Trasadasyu, generous one, with Paktha of the ten pens, as when you won cattle and gold for Gośarya and Ṛjiśvan, Indra.
+
+### Explanation
+
+The opening reference to cattle is joined by gold at the close.
+
+## 8.1049
+
+### Meaning
+
+Sing well for aid to the renowned and generous strong one who grants desirable wealth by the thousand to the presser who praises him.
+
+### Explanation
+
+The opening recalls the preceding hymn’s gift to singers.
+
+## 8.1050
+
+### Meaning
+
+Indra’s weapons with a hundred points are hard to overcome, his charges great. Like a mountain full of sustenance he swells among generous men when the pressings gladden him.
+
+### Explanation
+
+The hundred fronts of the preceding hymn reappear as the points of weapons.
+
+## 8.1051
+
+### Meaning
+
+When the pressed drops gladdened the beloved one like waters, my pressing was set out, good one, like milk cows coming to a giver.
+
+### Explanation
+
+The images of water and milk frame the offering.
+
+## 8.1052
+
+### Meaning
+
+Your thoughts flow with honey to the faultless one calling for aid. Good one, the drops calling you have set you here among the praises.
+
+### Explanation
+
+The drops themselves take the singers’ part in the invitation.
+
+## 8.1053
+
+### Meaning
+
+Advancing like a runner, delight at our Soma, good sacrificer. Acclamations sweeten it for you, lord of sweetness. You welcome the call at Paura’s house.
+
+### Explanation
+
+The name Paura may refer to a patron or his family.
+
+## 8.1054
+
+### Meaning
+
+Sing of the fierce hero who singles out and fights for wealth, master of great bounty. Like water from a well you always swell with riches for the giver, bearer of the bolt.
+
+### Explanation
+
+The familiar well image now describes the god’s gifts.
+
+## 8.1055
+
+### Meaning
+
+Whether you are far away now or on earth or in heaven, Indra, yoke your bays and come, great thinker, lofty with lofty ones.
+
+### Explanation
+
+The team can bring Indra from either world.
+
+## 8.1056
+
+### Meaning
+
+Your unfailing chariot bays have the full power of wind. With them you struck down Manu’s Dasyu foe. With them you circle the light.
+
+### Explanation
+
+Wind supplies the standard of power for the team.
+
+## 8.1057
+
+### Meaning
+
+May we obtain so much of this fresh wealth, hero, as when you helped Etaśa win the prize and helped Vaśa at the ten pens,
+
+### Explanation
+
+A series of precedents begins with Etaśa and Vaśa.
+
+## 8.1058
+
+### Meaning
+
+as with Kaṇva, generous one, at the sacrificial rite, with Dīrghanītha lord of the house, as when you sought to win for Gośarya. For me, stone bearer, win a cattle pen gleaming gold.
+
+### Explanation
+
+The transition from earlier gifts to the speaker’s wish is abrupt. Some of the names may be descriptions.
+
+## 8.1059
+
+### Meaning
+
+Indra, as you drank pressed Soma with Manu son of Saṃvaraṇa, with Nīpātithi, Medhyātithi, Puṣṭigu and Śruṣṭigu, generous one,
+
+### Explanation
+
+The singers invite Indra by reciting the names of earlier hosts.
+
+## 8.1060
+
+### Meaning
+
+Pārṣadvāṇa set old Praskaṇva upright as he lay abandoned. Aided by you, the seer Vṛka, wolf to the Dasyu, sought to win thousands of cows.
+
+### Explanation
+
+The opening comparison gives way to two deeds. The division of the names at the end is uncertain.
+
+## 8.1061
+
+### Meaning
+
+The knowing one who inspires seers escapes even recitations. Address that Indra with a new thought, as one who cannot be harmed, to win enjoyment.
+
+### Explanation
+
+The paradox of an elusive inspirer prompts a new kind of song.
+
+## 8.1062
+
+### Meaning
+
+For him they chanted a seven-headed, threefold song at the highest station. He made all these worlds resound. Then manly power was born.
+
+### Explanation
+
+The poem assigns numbers to the song without naming its seven heads.
+
+## 8.1063
+
+### Meaning
+
+We call that Indra who gives us goods. We know his fresh goodwill. May we reach a pen full of cattle.
+
+### Explanation
+
+A known disposition to give supports a new request.
+
+## 8.1064
+
+### Meaning
+
+The man you help with a gift, good one, gains an increase of wealth. We who have pressed call you, generous Indra, lover of song.
+
+### Explanation
+
+The singers hope to be counted among those helped.
+
+## 8.1065
+
+### Meaning
+
+You never fail the giver, Indra, never leave him behind. Nearer and nearer, generous one, more and more your divine gift accumulates.
+
+### Explanation
+
+The repetitions suggest a gift growing as it approaches.
+
+## 8.1066
+
+### Meaning
+
+He reached Krivi with force and struck Śuṣṇa down with weapons. When he propped up that heaven and spread it wide, then the earthly one was born.
+
+### Explanation
+
+The final description does not specify which earthly being is meant.
+
+## 8.1067
+
+### Meaning
+
+Every Ārya and Dāsa here, the rival who guards treasure, belongs to him. Even beyond the rival, among Ruśama and Parīrava, that wealth is set apart for you.
+
+### Explanation
+
+The final names and the sense of the verb of anointing wealth are uncertain.
+
+## 8.1068
+
+### Meaning
+
+Eager poets sang a honeyed chant dripping with ghee. Among us wealth spread wide, and a bull’s strength. Among us the drops are pressed.
+
+### Explanation
+
+The qualities of the drink reappear in the song.
+
+## 8.1069
+
+### Meaning
+
+As you drank pressed Soma with Manu and Vivasvat, strong one, as you welcomed the song with Trita, Indra, you delight in Āyu’s company.
+
+### Explanation
+
+Each host is remembered for what pleased the guest.
+
+## 8.1070
+
+### Meaning
+
+You rejoiced at the pressing with Pṛṣadhra, Medhya and Mātariśvan, Indra, as you enjoyed Soma with Daśaśipra, Daśoṇya, Syūmaraśmi and Ṛjūnas.
+
+### Explanation
+
+The names continue the roll of earlier hosts. Some may be titles.
+
+## 8.1071
+
+### Meaning
+
+He took the recitations for himself alone. He boldly drank Soma. For him Viṣṇu strode three steps in keeping with Mitra’s laws.
+
+### Explanation
+
+Indra receives both ritual acclaim and an ally’s assistance.
+
+## 8.1072
+
+### Meaning
+
+Indra of a hundred powers, prizewinner who delights in a man’s praises at the contest, we call you as milkers call an easy cow, seeking fame.
+
+### Explanation
+
+The desire to win renown is as familiar as a milker’s wish for milk.
+
+## 8.1073
+
+### Meaning
+
+Our giver is our father, great, fierce, maker of rulers. May the fierce generous one, rich in goods even without effort, grant us cows and horses.
+
+### Explanation
+
+The god’s fatherhood consists in providing for his people.
+
+## 8.1074
+
+### Meaning
+
+The man to whom you give generously, good one, furthers his wealth. Seeking goods we call with praise the master of goods, Indra of a hundred powers.
+
+### Explanation
+
+The words for wealth and its owner answer one another.
+
+## 8.1075
+
+### Meaning
+
+Never do you stray. You guard both births. Fourth Āditya, your call, your immortal power as Indra, has taken its place in heaven.
+
+### Explanation
+
+The two births and the designation of Indra as fourth Āditya are left unexplained.
+
+## 8.1076
+
+### Meaning
+
+Generous Indra, lover of song, you give and keep giving to the worshipper. Good one, hear our songs, fine praise and call as you heard Kaṇva.
+
+### Explanation
+
+The present singers appeal to an earlier hearing.
+
+## 8.1077
+
+### Meaning
+
+The ancient thought has been praised. Speak the prayer for Indra. They have sung the many lofty truths. The singer’s insights have been released.
+
+### Explanation
+
+Inherited thought releases fresh words from a living singer.
+
+## 8.1078
+
+### Meaning
+
+Indra shook together great riches, the two lands and the sun. Bright, clear Somas mixed with milk together made Indra rejoice.
+
+### Explanation
+
+The same repeated word joins the things shaken and the drinks mixed.
+
+## 8.1079
+
+### Meaning
+
+Indra, generous one, we seek you, highest of donors, eldest of bulls, foremost breaker of forts, finder of cows, master of wealth.
+
+### Explanation
+
+The titles rise to superlatives before the petition names wealth.
+
+## 8.1080
+
+### Meaning
+
+You who pressed hard upon Āyu, Kutsa and Atithigva, growing day by day, we call you, master of bays, lord of a hundred powers, as we seek the prize.
+
+### Explanation
+
+The verb suggests force exerted on three men elsewhere named as allies.
+
+## 8.1081
+
+### Meaning
+
+Let the stones pour for us the sweet essence of all the drops pressed among people far away and those nearby.
+
+### Explanation
+
+The song brings the yield of distant and local pressings together.
+
+## 8.1082
+
+### Meaning
+
+Strike down all hatreds and give help. Let all win wealth. Even among those left over your stalks exhilarate where you drink your fill of Soma.
+
+### Explanation
+
+The phrase for those remaining may refer to the last people served or to the remaining stalks.
+
+## 8.1083
+
+### Meaning
+
+Come closer, Indra, with carefully measured aids. Most kindly one, come with the kindest protections, good friend, with good friends.
+
+### Explanation
+
+A series of related epithets draws the god and his company close.
+
+## 8.1084
+
+### Meaning
+
+Make the winner of races, lord of good men and watcher of all, a sharer among the people. With your powers carry forward those who recite for you and purify resolve in due sequence.
+
+### Explanation
+
+The shift in the first line leaves open whether the lord or a worshipper is to receive a share.
+
+## 8.1085
+
+### Meaning
+
+May we have your most effective help in the contests. Victorious through invocations and calls to the gods, we remember you.
+
+### Explanation
+
+Victory is attributed to the officiants’ work.
+
+## 8.1086
+
+### Meaning
+
+Lord of bays, in pursuit of the prize I enter the race for your prayer with unfailing aids. Longing for horses and cattle, I strive for you alone at the head of the struggles.
+
+### Explanation
+
+The race involves the making of a prayer as much as the prize it wins.
+
+## 8.1087
+
+### Meaning
+
+Indra, the singers celebrate this exploit of yours with songs. Chanting, the men of Puru secured food dripping with ghee. They reached it with their thoughts.
+
+### Explanation
+
+The poets claim a material benefit from inspired speech.
+
+## 8.1088
+
+### Meaning
+
+Those in whose pressings you delight approach Indra for aid through good work. As you rejoiced with Saṃvarta and Kṛśa, rejoice with us, Indra.
+
+### Explanation
+
+Two earlier hosts supply the comparison for the present feast.
+
+## 8.1089
+
+### Meaning
+
+All you gods in accord, come near to us. Let Vasus and Rudras come to our aid. Let the Maruts hear our call.
+
+### Explanation
+
+The invitation expands from Indra to whole companies.
+
+## 8.1090
+
+### Meaning
+
+May Pūṣan, Viṣṇu, Sarasvatī and the seven rivers favour my invocation. Waters, wind, mountains, tree and earth, hear the call.
+
+### Explanation
+
+The sequence of listeners moves from named gods to the natural world.
+
+## 8.1091
+
+### Meaning
+
+With the splendid bounty you have, most generous Indra, be our companion at the feast for our growth, a Bhaga for giving, Vṛtra slayer.
+
+### Explanation
+
+The giver takes the role of Bhaga who apportions shares.
+
+## 8.1092
+
+### Meaning
+
+Lord of contests, lord of men, you bring us to the prize, wise one. Through the feast, invocations and receptions of the gods the victors are widely known.
+
+### Explanation
+
+The reputation of victors passes into the songs of worship.
+
+## 8.1093
+
+### Meaning
+
+Lord, there are blessings, Indra, for the life of peoples. Generous one, approach to help us. Milk out swelling nourishment.
+
+### Explanation
+
+The last request pictures the blessing as a full udder.
+
+## 8.1094
+
+### Meaning
+
+We would serve you with songs, Indra. You in turn, lord of a hundred powers, settle a great, substantial and lasting gift on our Praskaṇva, one that brings no shame.
+
+### Explanation
+
+The collective request singles out Praskaṇva as the recipient.
+
+## 8.1095
+
+### Meaning
+
+I have seen much of Indra’s valour. Your bounty draws near, Vṛka, wolf to the Dasyu.
+
+### Explanation
+
+The words Dasyave Vṛka form the donor’s designation and mean “wolf to the Dasyu.”
+
+## 8.1096
+
+### Meaning
+
+A hundred white bulls gleam like stars in heaven. In their greatness they seem to prop up heaven.
+
+### Explanation
+
+The white herd fills the singer’s field of vision.
+
+## 8.1097
+
+### Meaning
+
+A hundred reeds, a hundred dogs, a hundred dressed hides, a hundred tufts of balbaja grass for me, four hundred red cows.
+
+### Explanation
+
+The gift list includes worked materials as well as animals. The use of the reeds is unspecified.
+
+## 8.1098
+
+### Meaning
+
+Descendants of Kaṇva, you have good gods. Ranging from one source of food to another, keep moving like horses.
+
+### Explanation
+
+The family of singers is pictured travelling in search of support.
+
+## 8.1099
+
+### Meaning
+
+Then they proclaimed the great fame of Sāpta, who lacked nothing. The dark mares swept across the roads and vanished even from sight.
+
+### Explanation
+
+The name and the rapid passage of the mares are difficult to connect. The animals may have obscured the road.
+
+## 8.1100
+
+### Meaning
+
+Your gift came into sight, Vṛka, wolf to the Dasyu, one to be proud of, its power broad as heaven.
+
+### Explanation
+
+The singer returns to the patron of the preceding hymn.
+
+## 8.1101
+
+### Meaning
+
+Vṛka, wolf to the Dasyu, son of Pūtakrata, freely gave me ten thousand from his lasting wealth.
+
+### Explanation
+
+The patron’s descent is added to his title.
+
+## 8.1102
+
+### Meaning
+
+A hundred asses for me, a hundred wool-bearing ewes, a hundred male slaves, and garlands besides.
+
+### Explanation
+
+The people given with the animals are called dāsas. The precise sense of the final expression is uncertain.
+
+## 8.1103
+
+### Meaning
+
+There too a woman conspicuously adorned was led forth for Pūtakratā, like a mare in the herd of horses.
+
+### Explanation
+
+The woman is compared to a member of the herd. The name and role of the recipient are uncertain.
+
+## 8.1104
+
+### Meaning
+
+Agni appeared, knowing bearer of offerings, with his fine chariot. Agni shone with bright flame. The sun shone high. The sun shone in heaven.
+
+### Explanation
+
+The closing lines set the rising fire beside the sun.
+
+## 8.1105
+
+### Meaning
+
+Gods worthy of worship, harnessed by ancient purpose, come swiftly by chariot, Nāsatyas, with your powers. Drink this third pressing.
+
+### Explanation
+
+The Aśvins are invited to the last of three pressings.
+
+## 8.1106
+
+### Meaning
+
+The gods in three true elevens saw you at the forefront of truth. Enjoying our sacrifice and pressing, drink Soma, Aśvins, with fire alight.
+
+### Explanation
+
+The compressed opening connects the pair to the full company of thirty-three gods.
+
+## 8.1107
+
+### Meaning
+
+Admirable is that deed of yours, Aśvins. The bull of heaven, midair and earth, a thousand praises and those in quest of cattle, come to all of them to drink.
+
+### Explanation
+
+The objects of the summons form a difficult list. The bull’s identity is unclear.
+
+## 8.1108
+
+### Meaning
+
+Here is your allotted share, worshipful pair. Come to these songs, Nāsatyas. Drink sweet Soma among us. Help the giver with your powers.
+
+### Explanation
+
+The prepared share and the expected help are both named.
+
+## 8.1109
+
+### Meaning
+
+The priests in agreement carry on this sacrifice, arranging it in many ways. The learned Brahmin was appointed to it. What understanding of it belongs to the sacrificer himself?
+
+### Explanation
+
+The question distinguishes those who perform the work from the person on whose behalf they do it.
+
+## 8.1110
+
+### Meaning
+
+Only one Agni is kindled in many ways. One sun has arisen over all. A single Dawn lights up this whole world. It is the one that has become all this in its many forms.
+
+### Explanation
+
+The reply finds unity in the fires lit by different priests and in the light that fills the world.
+
+## 8.1111
+
+### Meaning
+
+I call your shining, bannered, three-wheeled chariot, easy to ride, comfortable to sit in, rich in gifts. At its harnessing the splendid giver was born. I call you to drink what remains.
+
+### Explanation
+
+The three-wheeled chariot suggests the Aśvins. The feminine name or epithet Citramaghā may point to their companion.
+
+## 8.1112
+
+### Meaning
+
+Indra and Varuṇa, these allotted shares run forth to honour you at the pressings. Rite after rite you busy yourselves with the pressings when you help the sacrificing presser.
+
+### Explanation
+
+The motion of the shares is the flow of juice.
+
+## 8.1113
+
+### Meaning
+
+Plants and waters were effective. Indra and Varuṇa attained greatness, the two who sped beyond the path through space, whom no enemy without gods can approach.
+
+### Explanation
+
+The opening adjective may describe powers of warding off danger. Its relation to the pair is uncertain.
+
+## 8.1114
+
+### Meaning
+
+This is true of you, Indra and Varuṇa. Kṛśa’s seven voices milk a wave of sweetness. With them help the giver, lords of splendour, who undeceived attends you with his thoughts.
+
+### Explanation
+
+The seven voices yield liquid like a row of milk cows.
+
+## 8.1115
+
+### Meaning
+
+Seven sisters dripping ghee, belonging to Soma, quick to give, dwell at the seat of truth. With those dripping ghee for you, Indra and Varuṇa, give and help the sacrificer.
+
+### Explanation
+
+The seven voices of the preceding verse now appear as sisters.
+
+## 8.1116
+
+### Meaning
+
+For great good fortune we have spoken true greatness and power to the two brilliant ones. Indra and Varuṇa, lords of splendour, help us who pour ghee with three groups of seven.
+
+### Explanation
+
+The repeated seven is multiplied by three. The groups are left unnamed.
+
+## 8.1117
+
+### Meaning
+
+Indra and Varuṇa, when at first you gave the seers insight, the thought of speech and what is heard, I saw through ardour the stations the wise created as they spread the sacrifice.
+
+### Explanation
+
+Personal vision reaches back to the beginning of inspired speech.
+
+## 8.1118
+
+### Meaning
+
+Indra and Varuṇa, give the sacrificers a kindly mind free of pride and growing wealth. Give us offspring, nourishment and prosperity. Lengthen our span for a long life.
+
+### Explanation
+
+The closing petitions join a disposition of mind to the fortunes of the household.
+
+## 8.1119
+
+### Meaning
+
+Agni, come with the fires. We choose you as invoking priest. Let the outstretched ladle with its offering anoint you, best of sacrificers, to sit on the grass.
+
+### Explanation
+
+The ladle is understood from the action and appears explicitly in the next line.
+
+## 8.1120
+
+### Meaning
+
+For the ladles move toward you, son of strength, Aṅgiras, at the rite. We seek the child of vigour, ghee-haired Agni, foremost at sacrifices.
+
+### Explanation
+
+The ghee on the flames is pictured as hair.
+
+## 8.1121
+
+### Meaning
+
+Agni, you are poet and ordainer, invoking priest, purifier worthy of worship, delightful and best at sacrifice, bright one to be praised at rites with inspired thoughts.
+
+### Explanation
+
+The titles combine the roles of poet, priest and god.
+
+## 8.1122
+
+### Meaning
+
+Bring the willing gods faithfully to the feast, youngest one, tireless one. Good one, come to the food well laid out. Rejoice, placed here by our thoughts.
+
+### Explanation
+
+The messenger also takes a place at the feast.
+
+## 8.1123
+
+### Meaning
+
+You spread far indeed, Agni, protector and poet of truth. As you are kindled, the inspired workers seek your favour, shining one.
+
+### Explanation
+
+The fire gains reach as the priests kindle it.
+
+## 8.1124
+
+### Meaning
+
+Burn and shine, brightest one. Grant joy to the clan and to the singer. You are great. May my patrons be in the gods’ shelter, victorious over foes and possessed of good fires.
+
+### Explanation
+
+The petition includes those who support the singer.
+
+## 8.1125
+
+### Meaning
+
+As you consume the grown brushwood on earth, Agni, so burn whoever hates us and plots evil, you of friendly greatness.
+
+### Explanation
+
+What fire does to thickets it is asked to do to hostile men.
+
+## 8.1126
+
+### Meaning
+
+Do not deliver us to a mortal foe possessed by demons or to a slanderer. Youngest one, guard us with unfailing, swift and kindly guards.
+
+### Explanation
+
+Several dangers are named before the requested protection.
+
+## 8.1127
+
+### Meaning
+
+Protect us, Agni, with one song. Protect with a second. Protect with three songs, lord of nourishment. Protect with four, good one.
+
+### Explanation
+
+The four appeals count the songs as they accumulate.
+
+## 8.1128
+
+### Meaning
+
+Protect us against every demon and every ungiving man. Help us in contests. We approach you, closest kinsman, for the divine gathering and for growth.
+
+### Explanation
+
+The appeal to kinship makes the guardian a member of the family.
+
+## 8.1129
+
+### Meaning
+
+Agni, purifier, give us praiseworthy wealth that increases sustenance and, with good guidance, the coveted gift of still greater fame, incomparable one.
+
+### Explanation
+
+The singer pairs material support with the honour accompanying it. The address before the last request is uncertain.
+
+## 8.1130
+
+### Meaning
+
+With it may we win against the defiant in battle, passing beyond the rival’s commands. Increase us with food, lord of powers. Rouse thoughts that find wealth.
+
+### Explanation
+
+A gift from Agni can support both victory and invention.
+
+## 8.1131
+
+### Meaning
+
+Like a bull sharpening and tossing his horns, Agni has sharp jaws that cannot be challenged, fine-toothed young son of strength.
+
+### Explanation
+
+The horns of the bull and the teeth of the fire share a cutting edge.
+
+## 8.1132
+
+### Meaning
+
+No one dares face your teeth when you spread out, bull Agni. Priest, make the offering well poured. Win us many desirable gifts.
+
+### Explanation
+
+The same mouth that threatens enemies receives the libation.
+
+## 8.1133
+
+### Meaning
+
+You lie in the woods of your two mothers. Mortals kindle you. Untiring, you carry offerings when the gift is prepared. Then you rule among gods.
+
+### Explanation
+
+The two pieces of kindling wood serve as mothers.
+
+## 8.1134
+
+### Meaning
+
+Seven priests praise you, Agni, lavish giver without shame. You split the rock with heat and flame. Stand forth above the peoples, Agni.
+
+### Explanation
+
+The fire praised at the rite also has the force to break a rock.
+
+## 8.1135
+
+### Meaning
+
+With grass spread and food in place, let us invoke for you Agni again and again, the unrestrained one, Agni the priest among all generations of men.
+
+### Explanation
+
+The repeated name summons Agni in his many appearances.
+
+## 8.1136
+
+### Meaning
+
+In shelter at Suṣāman’s he draws near to you, Agni, with discerning insight. In your eagerness bring a prize of many forms close at hand to help us.
+
+### Explanation
+
+The location and the unstated subject of the first line are uncertain.
+
+## 8.1137
+
+### Meaning
+
+Agni, singer and lord of the clan, god who scorches demons, you are the great master who never leaves home, guardian of heaven yet eager for the house.
+
+### Explanation
+
+The guardian of the sky is always at the hearth.
+
+## 8.1138
+
+### Meaning
+
+Let no demon enter us, bright and wealthy one, no spell of sorcerers. Agni, drive want, hunger and the demon-ridden beyond the pasture.
+
+### Explanation
+
+The household needs a boundary against hunger as well as hostile magic.
+
+## 8.1139
+
+### Meaning
+
+May Indra hear both parts of our speech and turn this way. With undivided thought may the generous one, strongest of all, come to drink Soma.
+
+### Explanation
+
+The request joins hearing the singers to coming for the drink.
+
+## 8.1140
+
+### Meaning
+
+The two powers of insight fashioned him, the sovereign bull, for strength. You take first seat among your peers, for your mind desires Soma.
+
+### Explanation
+
+The two female powers who fashion Indra may represent heaven and earth.
+
+## 8.1141
+
+### Meaning
+
+Pour yourself full of the pressed drink, wealthy Indra. We know you, lord of bays, victorious in battles, daring even what none dares.
+
+### Explanation
+
+The exhortation to drink leads directly to a claim about courage.
+
+## 8.1142
+
+### Meaning
+
+Generous Indra, true without fail, let it be as you wish in your resolve. Fair-jawed one, may we win the prize with your aid, even as we hurry on, bearer of the stone.
+
+### Explanation
+
+The prize seekers are already on the move.
+
+## 8.1143
+
+### Meaning
+
+Help now, Indra, lord of powers, with all your aids. Hero, we follow you as we follow Bhaga, the famous finder of wealth.
+
+### Explanation
+
+Following Indra means following the distributor of fortune.
+
+## 8.1144
+
+### Meaning
+
+You are rich in horses, producer of many cattle, god, a golden spring. No one can diminish your giving. Whatever I ask, bring that.
+
+### Explanation
+
+A spring supplies a picture of continually renewed riches.
+
+## 8.1145
+
+### Meaning
+
+Come to the wanderer yourself. Find a share for acquiring goods. Rouse yourself for the cow hunt, generous one, and rouse the horse for the quest, Indra.
+
+### Explanation
+
+The singer asks for movement from both god and horse.
+
+## 8.1146
+
+### Meaning
+
+You freely give herds in many thousands and hundreds. We whose speech is inspired have brought Indra the fort breaker here for help by singing.
+
+### Explanation
+
+The gift of herds comes from one who breaks open enclosures.
+
+## 8.1147
+
+### Meaning
+
+Whether a poet or a man without inspiration has served your word, Indra, he has gladdened you by longing for you, lord of a hundred powers. Another pressed forward among those ahead.
+
+### Explanation
+
+The first contrast opens the rite to more than poets. The last words are obscure.
+
+## 8.1148
+
+### Meaning
+
+If only the strong-armed crusher, breaker of forts, would hear my call! Seeking wealth we invoke its lord, Indra of a hundred powers, with our songs.
+
+### Explanation
+
+An individual wish becomes a collective call.
+
+## 8.1149
+
+### Meaning
+
+We count ourselves neither wicked nor poor nor dull when we make Indra the bull our friend at the pressing.
+
+### Explanation
+
+The drinkers’ estimate of themselves changes in this company.
+
+## 8.1150
+
+### Meaning
+
+We have yoked the fierce one, victor in battles, unassailable settler of debts. The prizewinner knows even the turning point, best charioteer, the racer he will catch.
+
+### Explanation
+
+The end moves into the vocabulary of racing. The precise object of the pursuit is uncertain.
+
+## 8.1151
+
+### Meaning
+
+Indra, make us fearless before what we fear. Generous one, help us with your aids. Strike hatreds apart, strike attacks apart.
+
+### Explanation
+
+The word for fear is repeated within the very word for safety.
+
+## 8.1152
+
+### Meaning
+
+You are master of the great bounty and dwelling of the worshipper, lord of gifts. We who have pressed call you, generous Indra, lover of songs.
+
+### Explanation
+
+The singers identify themselves by the work they have done.
+
+## 8.1153
+
+### Meaning
+
+Indra is our lookout and Vṛtra slayer, our chosen guard from afar. May he guard the last man and the middle man. May he watch behind and before us.
+
+### Explanation
+
+No one in the line is to be left exposed.
+
+## 8.1154
+
+### Meaning
+
+Guard us, Indra, from west and south, north and east, on every side. Keep divine terror far from us and far the weapons of the godless.
+
+### Explanation
+
+The plain front and rear become the four quarters.
+
+## 8.1155
+
+### Meaning
+
+Every today, every tomorrow and beyond, Indra, save us. Lord of good men, guard us singers through all our days, by day and night.
+
+### Explanation
+
+The repetition of today and tomorrow extends the watch into the future.
+
+## 8.1156
+
+### Meaning
+
+The breaker, the hero, the great giver of mighty gifts has joined us for a feat of strength. Both your arms are bulls, lord of a hundred powers, the arms that drove the bolt down.
+
+### Explanation
+
+The hymn ends with the force behind the weapon that ensures protection.
+
+## 8.1157
+
+### Meaning
+
+Bring him the praise he enjoys. Those who have Soma increase Indra’s great strength with their recitations. Good are Indra’s gifts.
+
+### Explanation
+
+The closing affirmation marks every stanza of the hymn.
+
+## 8.1158
+
+### Meaning
+
+Unpaired, unequalled by men, alone and untiring, he grew far beyond many peoples and all born things by his strength. Good are Indra’s gifts.
+
+### Explanation
+
+The growth begun by the singers leaves even their own powers behind.
+
+## 8.1159
+
+### Meaning
+
+The swift giver seeks victory even with an untrained horse. Indra, this must be proclaimed of you as you prepare your exploits. Good are Indra’s gifts.
+
+### Explanation
+
+The horse makes the advantage of having Indra on one’s side especially clear.
+
+## 8.1160
+
+### Meaning
+
+Come, Indra. We shall make prayers that increase you and delight you, strongest one. Here is good for the seeker of renown. Good are Indra’s gifts.
+
+### Explanation
+
+The poet expects the prayer to benefit both parties.
+
+## 8.1161
+
+### Meaning
+
+Indra, you make bold even the bold man’s mind as he serves with sharp Somas and approaches with homage. Good are Indra’s gifts.
+
+### Explanation
+
+The worshipper’s courage grows in service.
+
+## 8.1162
+
+### Meaning
+
+Ṛcīṣama looks down like a man into wells. Welcoming the skilful presser, he makes him a friend and ally. Good are Indra’s gifts.
+
+### Explanation
+
+The title Ṛcīṣama belongs to Indra in this description of the drinker and presser.
+
+## 8.1163
+
+### Meaning
+
+All the gods granted you heroic strength, Indra, in keeping with your resolve. You became guardian of all, much praised. Good are Indra’s gifts.
+
+### Explanation
+
+A common grant gives one god universal guardianship.
+
+## 8.1164
+
+### Meaning
+
+Indra, I sing your strength, highest at the divine gathering, when you kill Vṛtra by force, lord of powers. Good are Indra’s gifts.
+
+### Explanation
+
+The singer’s example of supreme strength is the defeat of Vṛtra.
+
+## 8.1165
+
+### Meaning
+
+As at a gathering he made generations of men display their beauty. Indra is known for that conspicuous act and famed for it. Good are Indra’s gifts.
+
+### Explanation
+
+An assembly gives many people the occasion to appear in splendour. The comparison is compressed.
+
+## 8.1166
+
+### Meaning
+
+Your strength rose at birth, Indra. They raised you and your resolve. Possessor of many cows, generous one, many thrived under your protection. Good are Indra’s gifts.
+
+### Explanation
+
+Three upward movements link birth, growth and the prosperity of dependants.
+
+## 8.1167
+
+### Meaning
+
+You and I, Vṛtra slayer, let us team up for gains. Even the ungenerous man, bearer of the stone, will take thought for us both, hero. Good are Indra’s gifts.
+
+### Explanation
+
+A singer offers himself as Indra’s partner.
+
+## 8.1168
+
+### Meaning
+
+Let us praise that true Indra, never a false one. Great is the blow against the man who does not press, many the lights for the presser. Good are Indra’s gifts.
+
+### Explanation
+
+The final pair sets injury and light on opposite sides of the pressing.
+
+## 8.1169
+
+### Meaning
+
+He, first of the great ones, full of longing, has adorned himself by his powers. Through his doors Manu the father attained inspired thoughts among the gods.
+
+### Explanation
+
+The first word of desire can also be read as the name Vena. The reference to the father is compressed.
+
+## 8.1170
+
+### Meaning
+
+The stones bearing Soma have risen like a measure of heaven. Recitations and prayer are to be spoken.
+
+### Explanation
+
+The stones are raised for pressing as the speakers prepare their verses.
+
+## 8.1171
+
+### Meaning
+
+Knowing Indra uncovered the cows for the Aṅgirases. I praise that deed of his manhood.
+
+### Explanation
+
+The god knows where the cattle are hidden.
+
+## 8.1172
+
+### Meaning
+
+As of old may Indra, strengthener of poets, bearer of speech, gracious when the chant is offered, come to us for help.
+
+### Explanation
+
+Speech itself is something the god carries.
+
+## 8.1173
+
+### Meaning
+
+Now in accord with your will, the worshippers cry svāhā for a boon. The chants have sung of speed, Indra, for the gift of a herd.
+
+### Explanation
+
+The cry for a boon is followed by the specific request for cattle.
+
+## 8.1174
+
+### Meaning
+
+In Indra are all acts of valour, those done and those still to do. The songs know him as the rite itself.
+
+### Explanation
+
+Past and future action are held together in the god.
+
+## 8.1175
+
+### Meaning
+
+When the clan of the five peoples released its cries to Indra, he laid low the rival’s utterances by force. He is the dwelling of honour.
+
+### Explanation
+
+The identity of the rival and the final word for honour or measure are uncertain.
+
+## 8.1176
+
+### Meaning
+
+Here is the praise that follows you. You have done those heroic deeds. You helped the wheel along its course.
+
+### Explanation
+
+The moving wheel suggests a chariot or the sun’s journey.
+
+## 8.1177
+
+### Meaning
+
+When this bull made an opening he strode wide for life. I took it for the livestock as one takes barley.
+
+### Explanation
+
+The link between the wide opening and the gift of fodder is uncertain.
+
+## 8.1178
+
+### Meaning
+
+Holding that, seeking aid with you, sons of Dakṣa, may we serve the growth of him who has the Maruts at his side.
+
+### Explanation
+
+The company of the Maruts identifies Indra.
+
+## 8.1179
+
+### Meaning
+
+With the singers of verses we cry out for the strength of the seat appointed in season, hero. Indra, may we win with you as ally.
+
+### Explanation
+
+The closing wish is clear although the opening phrase about strength is difficult.
+
+## 8.1180
+
+### Meaning
+
+May the Rudras and mountains be generous to us in one accord at the killing of Vṛtra, at the battle call. A rich gift was laid down for the reciter and singer. May the gods with Indra first protect us.
+
+### Explanation
+
+The hymn closes by drawing the whole company into a prayer for protection.
+
+## 8.1181
+
+### Meaning
+
+Let praises lift you to delight. Give a gift, bearer of the stone. Strike down those who hate prayer.
+
+### Explanation
+
+The demands pair generosity to singers with violence against their enemies.
+
+## 8.1182
+
+### Meaning
+
+Trample the ungiving Paṇis underfoot. You are great, for no one can stand against you.
+
+### Explanation
+
+The Paṇis stand accused of withholding gifts.
+
+## 8.1183
+
+### Meaning
+
+You rule those who press, Indra, and those who do not press. You are king of peoples.
+
+### Explanation
+
+Indra’s power extends beyond his own worshippers. The terms can also refer to pressed and unpressed juice.
+
+## 8.1184
+
+### Meaning
+
+Come, advance, dweller in heaven, acclaimed by the peoples. You fill both worlds.
+
+### Explanation
+
+The call to advance addresses a god already present on a cosmic scale.
+
+## 8.1185
+
+### Meaning
+
+Even that mountain, that hill holding hundreds and thousands, you broke apart for singers.
+
+### Explanation
+
+The hill is a store of wealth for those who praise.
+
+## 8.1186
+
+### Meaning
+
+We call you at the daytime pressing, we call you at night. Fulfil our desire.
+
+### Explanation
+
+The two calls cover all hours of worship.
+
+## 8.1187
+
+### Meaning
+
+Where is that young bull, thick-necked and unbowed? What priest serves him?
+
+### Explanation
+
+The singer imagines the god as a guest elsewhere.
+
+## 8.1188
+
+### Meaning
+
+To whose pressing does the bull go down with pleasure? Who, then, has a longing for Indra?
+
+### Explanation
+
+The questions try to find who has secured the guest.
+
+## 8.1189
+
+### Meaning
+
+Whom have your gifts reached, slayer of Vṛtra? Whom your powers of manhood? Who is nearest you in recitation?
+
+### Explanation
+
+The speaker asks which singer and patron are receiving the benefits.
+
+## 8.1190
+
+### Meaning
+
+Here is Soma being pressed for you among the Purus, among Manu’s people. Come for it, hurry, drink!
+
+### Explanation
+
+The present hosts name their people in answer to the earlier questions.
+
+## 8.1191
+
+### Meaning
+
+Here is your beloved drink at Śaryaṇāvat, on the Suṣomā, most intoxicating in Ārjīka.
+
+### Explanation
+
+The singer locates the Soma in places dear to the drinker.
+
+## 8.1192
+
+### Meaning
+
+For a great gift, for bold delight, come to that lovely drink. Hurry, Indra, drink!
+
+### Explanation
+
+The appeal to hurry repeats the call made two stanzas earlier.
+
+## 8.1193
+
+### Meaning
+
+Whether men call you in the east or west, north or south, Indra, come swiftly with your swift ones.
+
+### Explanation
+
+All four directions are places of departure for the god.
+
+## 8.1194
+
+### Meaning
+
+Or whether you delight in the juice at heaven’s spring, in Svarṇara or on the ocean,
+
+### Explanation
+
+The invitation follows Indra from earthly directions to distant waters.
+
+## 8.1195
+
+### Meaning
+
+I summon you with songs, great and broad, like a cow for sustenance, Indra, to drink Soma.
+
+### Explanation
+
+An animal called in for milking provides the comparison.
+
+## 8.1196
+
+### Meaning
+
+Indra, may your great bays bear your majesty here, god, carrying it upon the chariot.
+
+### Explanation
+
+The horses carry the greatness of their rider as a load.
+
+## 8.1197
+
+### Meaning
+
+Indra, you are sung and praised, great and fierce, maker of rulers. Come, drink our pressing.
+
+### Explanation
+
+The titles give way to the host’s plain invitation.
+
+## 8.1198
+
+### Meaning
+
+We have pressed the juice and prepared food. We summon you. Here is our grass for you to sit upon.
+
+### Explanation
+
+Food, drink and a place to sit are ready together.
+
+## 8.1199
+
+### Meaning
+
+Even though you belong to many, Indra, we call you ourselves.
+
+### Explanation
+
+The singers press their invitation despite the demands of other hosts.
+
+## 8.1200
+
+### Meaning
+
+Men have milked out this sweetness of Soma for you with stones. Enjoy it, Indra, drink it.
+
+### Explanation
+
+The pressing stones do the work of milking.
+
+## 8.1201
+
+### Meaning
+
+Look past all the rival poets and come quickly. Bestow great renown on us.
+
+### Explanation
+
+Renown is at stake in the competition between poets.
+
+## 8.1202
+
+### Meaning
+
+The king gave me speckled mares with golden trappings. Gods, let the generous man suffer no harm.
+
+### Explanation
+
+The epithet for the golden decoration is uncertain. The singer asks for safety for the donor.
+
+## 8.1203
+
+### Meaning
+
+Above the thousand spotted mares I received a bright, large, broad piece of shining gold.
+
+### Explanation
+
+The metal is a separate gift beyond the herd.
+
+## 8.1204
+
+### Meaning
+
+The generous descendants of Durgaha made me famous among gods with a thousand.
+
+### Explanation
+
+The family is named after the size of its gift is known.
+
+## 8.1205
+
+### Meaning
+
+Pressed hard, I call with your powerful songs on Indra who finds treasure. Singing aloud at the rite where Soma is pressed, I call him to help, like a champion who wins the prize.
+
+### Explanation
+
+The worshipper wants a competitor who will bring home the winnings.
+
+## 8.1206
+
+### Meaning
+
+Neither the headstrong nor the stubborn fools can restrain the handsome-jawed god when the draught excites him. Attentively he gives the busy singer who presses Soma something worth a song.
+
+### Explanation
+
+Indra’s gift becomes the subject of the next recitation.
+
+## 8.1207
+
+### Meaning
+
+The mighty one who polishes horses, the one who has a golden tool, shakes open the broad enclosure full of cattle. It is Indra the Vṛtra slayer.
+
+### Explanation
+
+The terms mṛkṣa and kīja are obscure. The pairing seems to associate his work on the horses with a golden implement.
+
+## 8.1208
+
+### Meaning
+
+He scatters up for the giver even treasure buried deep and amassed in plenty. The handsome-jawed bolt bearer with the bays, Indra himself, will do as he wishes by his resolve.
+
+### Explanation
+
+An underground hoard is as accessible to him as cattle behind a gate.
+
+## 8.1209
+
+### Meaning
+
+Hero whom many praise, we assemble for you what you loved from men even long ago, Indra, the sacrifice, the recitation, the word that wins.
+
+### Explanation
+
+The speakers claim continuity with the earliest offerings.
+
+## 8.1210
+
+### Meaning
+
+Join us at the Soma draughts for delight, much invoked bearer of the bolt, shining Soma drinker. Surely you will be the best giver of coveted riches to the poet who presses for you.
+
+### Explanation
+
+The same man composes a prayer and prepares the drink.
+
+## 8.1211
+
+### Meaning
+
+Only yesterday we had the bolt bearer drink here. Bring pressed Soma for him in common today too. Make ready now to be heard.
+
+### Explanation
+
+Yesterday’s reception provides a reason to expect another visit.
+
+## 8.1212
+
+### Meaning
+
+Even the fierce wolf that tears at sheep comes to his rites. Come here, Indra, gladly accepting this song of ours, with your brilliant insight.
+
+### Explanation
+
+The wolf intrudes into the ritual scene. Its relation to the worshippers is left open.
+
+## 8.1213
+
+### Meaning
+
+What feat of manhood has this Indra left undone? Who with ears to hear has not heard of the Vṛtra slayer since his birth?
+
+### Explanation
+
+The question measures fame by the ability to hear at all.
+
+## 8.1214
+
+### Meaning
+
+How great are his unassailable powers! What has the Vṛtra slayer left standing? Indra attacks all the Bekanāṭas who see daylight, and the Paṇis too, with his skill.
+
+### Explanation
+
+The verb of attack is suggested by the final abhi, directed against two named groups.
+
+## 8.1215
+
+### Meaning
+
+In great numbers we bring prayers forward to you like tribute, matchless Indra, Vṛtra slayer, much invoked lord of the bolt.
+
+### Explanation
+
+The songs are the assembled people’s payment to a ruler.
+
+## 8.1216
+
+### Meaning
+
+Many hopes are set on you, doer of great deeds, and calls for aid go up to you, Indra. Come past the rival’s pressings, generous one. Mightiest, hear my call.
+
+### Explanation
+
+The rival too offers Soma, so the singer asks Indra to pass that invitation by.
+
+## 8.1217
+
+### Meaning
+
+We are yours, Indra, we poets belong to you alone. No one else besides you, much invoked bountiful one, will show us mercy.
+
+### Explanation
+
+The exclusive claim answers the competition between sacrifices.
+
+## 8.1218
+
+### Meaning
+
+Rescue us from this poverty, from hunger and accusation. Help us with your aid and your bright insight, most capable one who knows a way through.
+
+### Explanation
+
+Want and public reproach stand side by side as threats.
+
+## 8.1219
+
+### Meaning
+
+Let Soma be pressed for you, Kalas. Have no fear. This one is fading away. He is leaving of his own accord.
+
+### Explanation
+
+The address to the Kalas is abrupt. The departing threat has no name here.
+
+## 8.1220
+
+### Meaning
+
+Now let us beg those sovereign Ādityas, so ready to show mercy, for protection, that they may come to our aid.
+
+### Explanation
+
+The opening names the whole family of rulers before the next verse singles out three.
+
+## 8.1221
+
+### Meaning
+
+May Mitra, Varuṇa and Aryaman take us across distress as the Ādityas know how.
+
+### Explanation
+
+Crossing a narrow place gives the hymn its image of rescue.
+
+## 8.1222
+
+### Meaning
+
+For the Ādityas have a splendid shield worthy of song for one who gives, who makes the preparations.
+
+### Explanation
+
+The gift is matched by the gods’ protection.
+
+## 8.1223
+
+### Meaning
+
+Great is the help of you great ones, Varuṇa, Mitra and Aryaman. We choose your many acts of aid.
+
+### Explanation
+
+The plural repeats the opening request for help.
+
+## 8.1224
+
+### Meaning
+
+Take us into your care alive, Ādityas, before the killing. Where are you, hearers of our call?
+
+### Explanation
+
+The plea insists that help must arrive while lives can still be saved.
+
+## 8.1225
+
+### Meaning
+
+That shield you have for the weary man pressing Soma, that shelter, use it to speak up for us.
+
+### Explanation
+
+The gods defend the worker by pleading his cause.
+
+## 8.1226
+
+### Meaning
+
+Gods, there is room to escape distress. There is a treasure for one without guilt, Ādityas, even for one whose fault is hidden.
+
+### Explanation
+
+The difficult final epithet can point to a fault unknown to its bearer.
+
+## 8.1227
+
+### Meaning
+
+May this barrier never bind us. Let it turn aside from us to leave us room. Indra indeed is famed as master.
+
+### Explanation
+
+A sudden appeal to Indra interrupts the address to the Ādityas.
+
+## 8.1228
+
+### Meaning
+
+Gods eager to help, do not strike us with the harm that belongs to our crooked foes.
+
+### Explanation
+
+The singers fear that a blow meant for enemies might fall on them.
+
+## 8.1229
+
+### Meaning
+
+And I approach you in speech, great goddess Aditi, so merciful, to ask for aid.
+
+### Explanation
+
+Aditi receives the epithet used of her sons at the opening.
+
+## 8.1230
+
+### Meaning
+
+In deep distress bring us clear of one who wants us dead, mother of mighty sons. Let no one harm a child of ours.
+
+### Explanation
+
+The appeal to a mother extends the request to the next generation.
+
+## 8.1231
+
+### Meaning
+
+Give us safe ground with wide pasture and broad reach, where we can spread out and our children live.
+
+### Explanation
+
+The open space needed by a growing family answers the opening image of confinement.
+
+## 8.1232
+
+### Meaning
+
+Those who head the settlements, beyond deception, glorious in themselves, guard the ordinances without treachery.
+
+### Explanation
+
+The relative clause prepares the address in the next verse.
+
+## 8.1233
+
+### Meaning
+
+You Ādityas, release us from the wolves’ jaws, as one frees a thief in bonds, Aditi.
+
+### Explanation
+
+The captive’s bonds supply a second image of danger alongside the wolves.
+
+## 8.1234
+
+### Meaning
+
+Far away with this arrow, Ādityas! Let ill will go far from us without striking us down.
+
+### Explanation
+
+The danger includes the intention behind the shot.
+
+## 8.1235
+
+### Meaning
+
+For we have always enjoyed your help, generous Ādityas, in the past and now.
+
+### Explanation
+
+Past experience grounds the prayer for another rescue.
+
+## 8.1236
+
+### Meaning
+
+Wise gods, you give a lasting life even to one who turns back from wrongdoing.
+
+### Explanation
+
+A change of course can restore a life in peril.
+
+## 8.1237
+
+### Meaning
+
+Grant us that fresh gain, Ādityas, which will set us free like a captive released from his bonds, Aditi.
+
+### Explanation
+
+A return to the bound thief of verse fourteen makes freedom itself the prize.
+
+## 8.1238
+
+### Meaning
+
+We have no strength of our own to leap clear, Ādityas. Do show us mercy.
+
+### Explanation
+
+The speakers cannot cross the obstruction unaided.
+
+## 8.1239
+
+### Meaning
+
+May Vivasvat’s missile, the fashioned arrow, never kill us before old age, Ādityas.
+
+### Explanation
+
+The arrow returns with a named owner and a limit on when death may come.
+
+## 8.1240
+
+### Meaning
+
+Tear hatred apart, tear distress apart, Ādityas, tear apart what has been bound together. Scatter affliction in every direction.
+
+### Explanation
+
+Repeated vi pulls the threatening things apart one by one.
+
+## 8.1241
+
+### Meaning
+
+We turn you our way like a chariot for help and favour, mightiest Indra, lord of the good, doer of great deeds who overcomes assaults.
+
+### Explanation
+
+The callers take the role of drivers steering a car.
+
+## 8.1242
+
+### Meaning
+
+Great in force, great in resolve, gifted with skill, you have filled everything with your greatness, O thinker.
+
+### Explanation
+
+The poet addresses the god both as a strong man and as a mind at work.
+
+## 8.1243
+
+### Meaning
+
+Great one, in your might your two hands closed around the golden bolt as it struck the ground.
+
+### Explanation
+
+The movement of both hands around the weapon is the focus of the line.
+
+## 8.1244
+
+### Meaning
+
+I invoke the master of unbending strength common to all men, for aid in the courses of the peoples and their chariots.
+
+### Explanation
+
+The call continues over the next two stanzas.
+
+## 8.1245
+
+### Meaning
+
+I call for assistance on the ever-growing one whom men separately summon for help in contests for sunlight.
+
+### Explanation
+
+The prize is light itself, and the contestants have competing calls.
+
+## 8.1246
+
+### Meaning
+
+Indra beyond measure, friend to the hymn, fierce, lavish with gifts, the very master of riches.
+
+### Explanation
+
+The series of titles completes the description of the one invoked.
+
+## 8.1247
+
+### Meaning
+
+Again and again I urge that Indra to drink, for a great reward. The dancer commands the ancient praise of the peoples.
+
+### Explanation
+
+The title dancer gives Indra a place in the performance of praise.
+
+## 8.1248
+
+### Meaning
+
+Powerful one, no mortal has attained the full measure of your friendship. No one can reach your powers.
+
+### Explanation
+
+The singer sees the gift of friendship as inexhaustible.
+
+## 8.1249
+
+### Meaning
+
+Helped by you, with you as our teammate, may we win the great prize in battles for the waters and the sun, bearer of the bolt.
+
+### Explanation
+
+Waters and sunlight appear together as spoils of battle.
+
+## 8.1250
+
+### Meaning
+
+We seek you with sacrifices, with songs, greatest lover of songs, Indra. Help us as you once helped Purumāyya in the contests.
+
+### Explanation
+
+A named beneficiary sets the precedent for the present appeal.
+
+## 8.1251
+
+### Meaning
+
+Your friendship is sweet and your guidance sweet, master of the stone. Yours is a sacrifice to be stretched out wide.
+
+### Explanation
+
+The image of spreading a sacrifice leads into a series of prayers for room.
+
+## 8.1252
+
+### Meaning
+
+Spread out room for our bodies. Make room for our home. Give us room to live.
+
+### Explanation
+
+The same word for breadth begins each request.
+
+## 8.1253
+
+### Meaning
+
+We call to mind a path wide for men, wide for cattle, wide for the chariot, a road where the gods travel.
+
+### Explanation
+
+The road must accommodate the whole company, including its animals.
+
+## 8.1254
+
+### Meaning
+
+Six men stand beside me, two by two, in the joy of Soma, men whose gifts are sweet.
+
+### Explanation
+
+The hymn turns to the donors in attendance at the pressing.
+
+## 8.1255
+
+### Meaning
+
+I received two straight-running horses from Indrota, two bays from Ṛkṣa’s son and two reds from the descendant of Aśvamedha.
+
+### Explanation
+
+The horses are listed in pairs, with colour distinguishing the last two.
+
+## 8.1256
+
+### Meaning
+
+From Atithigva’s son I got horses with fine chariots, from Ṛkṣa’s with fine reins, from Aśvamedha’s beautifully adorned ones.
+
+### Explanation
+
+The list now distinguishes the gifts by their equipment.
+
+## 8.1257
+
+### Meaning
+
+I won six horses with mares from Indrota of Atithigva’s line, in company with Pūtakratu.
+
+### Explanation
+
+The six horses come with females, called brides in the verse.
+
+## 8.1258
+
+### Meaning
+
+A red mare stands out among these straight runners, accompanied by stallions and fitted with fine reins and a whip.
+
+### Explanation
+
+The eye settles on one animal in the group.
+
+## 8.1259
+
+### Meaning
+
+Friends of bounty, no mortal, even one eager to find fault, could fasten blame on you.
+
+### Explanation
+
+The generosity just described makes a slanderer powerless.
+
+## 8.1260
+
+### Meaning
+
+Again and again he serves up your nourishment in Triṣṭubh for the drop that cheers heroes, with your thought and with abundant invention, to win wisdom.
+
+### Explanation
+
+The verse offers metrical speech as food for Soma.
+
+## 8.1261
+
+### Meaning
+
+You seek the bellowing one among your white cows, the bellowing one among those in restless motion, the lord of your milk cows that must not be killed.
+
+### Explanation
+
+The bull’s voice identifies him among the moving herd.
+
+## 8.1262
+
+### Meaning
+
+Those dappled cows of his, yielding rich milk, mix it with Soma at the birth of the gods, the clans in heaven’s three realms of light.
+
+### Explanation
+
+The earthly mixing of milk and juice takes place also in a heavenly landscape.
+
+## 8.1263
+
+### Meaning
+
+Sing out to Indra the master of cattle, with a voice that makes him known, the son of truth, lord of the good.
+
+### Explanation
+
+A singer receives an instruction about how to name Indra.
+
+## 8.1264
+
+### Meaning
+
+The golden ones have been let loose to join the ruddy ones upon the grass where we lift our voices together.
+
+### Explanation
+
+The two colours may belong to streams of drink or to animals. The nouns are left unstated.
+
+## 8.1265
+
+### Meaning
+
+For Indra the cows supplied milk to mix in, sweetness for the bearer of the bolt, when he found them in hiding.
+
+### Explanation
+
+Finding the cows makes the milk for his own draught available.
+
+## 8.1266
+
+### Meaning
+
+When Indra and I go up to the summit, the home of the bright one, we shall drink the sweetness and keep company three times seven at our friend’s dwelling.
+
+### Explanation
+
+The verbs pair the speaker and Indra. No unit follows the count of twenty-one.
+
+## 8.1267
+
+### Meaning
+
+Sing, sing out, Priyamedhas, sing! Let the little sons sing too. Sing boldly as if against a fort.
+
+### Explanation
+
+The whole family joins a chant with the force of a siege.
+
+## 8.1268
+
+### Meaning
+
+Let the gargara sound down, the godhā resound all around and the tawny one ring out on every side. The prayer is raised for Indra.
+
+### Explanation
+
+Three distinct sounds accompany the voices. The precise instruments are uncertain.
+
+## 8.1269
+
+### Meaning
+
+When the dappled ones come flying, easy to milk and free from kicking, catch hold of the one that kicks away, Soma, for Indra to drink.
+
+### Explanation
+
+Soma plays the part of the restive animal amid a docile herd.
+
+## 8.1270
+
+### Meaning
+
+Indra drank, Agni drank, all the gods rejoiced. Varuṇa himself shall dwell here. The waters sang to him like lowing cows around a calf.
+
+### Explanation
+
+The voices of the waters take over the cattle imagery.
+
+## 8.1271
+
+### Meaning
+
+Varuṇa, a good god you are. The seven rivers stream along your palate as through a hollow pipe.
+
+### Explanation
+
+The rivers pass through a part of the god’s body. Kākuda is taken here as the roof of the mouth.
+
+## 8.1272
+
+### Meaning
+
+He made the well-yoked flying mares hasten to the giver, a swift leader. A wonder indeed was he who was loosed close at hand.
+
+### Explanation
+
+The rare verb aphāṇayat suggests setting the team in motion. The identity of the one released is uncertain.
+
+## 8.1273
+
+### Meaning
+
+Mighty Indra strides beyond, beyond all hatreds. As a boy he split the porridge while it cooked, from afar with his voice.
+
+### Explanation
+
+The startling feat in the kitchen belongs to the young god of the following verse.
+
+## 8.1274
+
+### Meaning
+
+Like a tiny boy mounting a new chariot, he will cook for father and mother a mighty buffalo, a beast of immense powers.
+
+### Explanation
+
+The size of the child contrasts with the animal he prepares for his parents.
+
+## 8.1275
+
+### Meaning
+
+Come now, handsome-jawed master of the house, mount the golden chariot. Then we two shall join the bright red one with a thousand feet, moving safely, unharmed.
+
+### Explanation
+
+The thousand feet suggest a movement beyond the reach of an ordinary team.
+
+## 8.1276
+
+### Meaning
+
+So those who bow sit near that sovereign. They turn his well-set purpose towards coming and giving.
+
+### Explanation
+
+The worshippers hope to direct the ruler’s intentions by their homage.
+
+## 8.1277
+
+### Meaning
+
+Following those of the ancient home, the Priyamedhas have attained their former bounty, with grass spread and food laid out.
+
+### Explanation
+
+The family named earlier claims its share in the gifts of the past.
+
+## 8.1278
+
+### Meaning
+
+I sing the king of the peoples, the chariot rider whose course none can check, who crosses every battle line, the eldest, the slayer of Vṛtra.
+
+### Explanation
+
+The opening describes a ruler through his movement across hostile ground.
+
+## 8.1279
+
+### Meaning
+
+Adorn that Indra for help amid much slaughter. The beautiful bolt was set in the hand of the great one who holds the two realms apart, as the sun was set in heaven.
+
+### Explanation
+
+A bright object finds its proper place in the god’s hand and in the sky.
+
+## 8.1280
+
+### Meaning
+
+No one by work could reach the one who made ever-growing Indra, nor by sacrifices reach Indra himself, praised by all, skilful, unassailable, bold in strength.
+
+### Explanation
+
+The verse distinguishes Indra from the unnamed one who made him.
+
+## 8.1281
+
+### Meaning
+
+Unconquered, fierce, victorious in battles, at his birth the great wide-ranging milk cows bellowed together. Heavens and earths kept bellowing.
+
+### Explanation
+
+The repeated sound carries the lowing of cattle across the worlds.
+
+## 8.1282
+
+### Meaning
+
+Indra, if you had a hundred heavens and a hundred earths, even a thousand suns could not match you, bolt bearer. Heaven and earth could not reach you at birth.
+
+### Explanation
+
+The largest imagined numbers fall short even of the infant god.
+
+## 8.1283
+
+### Meaning
+
+Bull, you filled everything with manly greatness and strength, mightiest. Protect us in the enclosure full of cattle, bountiful bolt bearer, with brilliant acts of help.
+
+### Explanation
+
+The appeal descends from the scale of worlds to a single cattle pen.
+
+## 8.1284
+
+### Meaning
+
+No godless mortal has obtained the food, long-lived one. He harnesses the two swift dappled steeds, Indra harnesses his bays.
+
+### Explanation
+
+The last line repeats the harnessing and supplies the god’s name.
+
+## 8.1285
+
+### Meaning
+
+I call for you on that mighty Indra, worthy of honour, able to give, to be summoned at fords, in wild country, to be summoned in contests.
+
+### Explanation
+
+The recurring summons covers hard crossings and open competition alike.
+
+## 8.1286
+
+### Meaning
+
+Reach up for us, generous hero, for a great gift! Reach up for a mighty act of giving, bountiful one, up for great fame, Indra!
+
+### Explanation
+
+Three upward reaches ask first for a gift and finally for its lasting reputation.
+
+## 8.1287
+
+### Meaning
+
+Indra, devoted to truth, you crush those who revile you for our sake. Dwell in our midst, mighty in valour. Between the thighs you battered the Dāsa down with blows.
+
+### Explanation
+
+The last line gives a particular bodily target for the blows.
+
+## 8.1288
+
+### Meaning
+
+Let his own friend Parvata shake down the Dasyu of alien observances, outside mankind, who sacrifices nothing and seeks no gods. Let Parvata make him easy to kill.
+
+### Explanation
+
+The speaker denies the enemy a place among human beings and appeals to Indra’s ally.
+
+## 8.1289
+
+### Meaning
+
+Mightiest Indra, take some of these in your hand to give us, as one gathers grains. Favouring us, take a second handful, favouring us.
+
+### Explanation
+
+The implicit object is something the god can scoop up as readily as grain.
+
+## 8.1290
+
+### Meaning
+
+Friends, find a way. How shall we manage a song in honour of Śara, that liberal patron who knows no shame?
+
+### Explanation
+
+The question about fitting praise leads to a pointed reckoning of gifts.
+
+## 8.1291
+
+### Meaning
+
+Great one, many seers with ritual grass will praise you, Śara, for giving away your calves like this, just one at a time.
+
+### Explanation
+
+The emphasis on a single calf per gift gives the praise a possible edge of mockery.
+
+## 8.1292
+
+### Meaning
+
+The generous son of Śūradeva took a calf by the ear and led it to the three of us, like a patron bringing a she-goat to suckle.
+
+### Explanation
+
+Three recipients must apparently share one calf. The closing comparison sharpens the joke.
+
+## 8.1293
+
+### Meaning
+
+Agni, use your great powers to guard us from every refusal of generosity and from mortal hatred.
+
+### Explanation
+
+The singer asks protection against both withholding and active hostility.
+
+## 8.1294
+
+### Meaning
+
+Human anger has no mastery over you, dear from birth. You yourself command the nights.
+
+### Explanation
+
+Agni’s sway extends through the darkness of night.
+
+## 8.1295
+
+### Meaning
+
+With all the gods, child of nourishment, flame of good omen, give us wealth everyone desires.
+
+### Explanation
+
+The flame’s good omen takes shape in the requested gift.
+
+## 8.1296
+
+### Meaning
+
+Agni, hostile powers cannot separate from wealth the mortal giver whom you defend.
+
+### Explanation
+
+Aid consists in keeping what has already been gained.
+
+## 8.1297
+
+### Meaning
+
+Poet Agni, the man you urge on to wealth at the contest for wisdom will reach the cattle with your help.
+
+### Explanation
+
+The poet’s competition ends with a material prize.
+
+## 8.1298
+
+### Meaning
+
+Agni, give the mortal donor wealth with many heroes. Lead us forward to something better.
+
+### Explanation
+
+The request joins a thriving household to an increase in wealth.
+
+## 8.1299
+
+### Meaning
+
+Make room for us, Jātavedas. Do not hand us over to a mortal who wishes us harm and plots evil.
+
+### Explanation
+
+The god who knows births can prevent a surrender to enemies.
+
+## 8.1300
+
+### Meaning
+
+Agni, let no godless man divert the gift you give as a god. You rule over riches.
+
+### Explanation
+
+The opposition of god and godless man turns on control of a gift.
+
+## 8.1301
+
+### Meaning
+
+Child of nourishment, good friend, measure out a share of mighty wealth to us singers.
+
+### Explanation
+
+The singers claim their share as friends of the giver.
+
+## 8.1302
+
+### Meaning
+
+Let our songs go to the beautiful one with the darting flame. Let our sacrifices go with homage to the greatly praised possessor of riches for help.
+
+### Explanation
+
+Two parallel movements carry speech and sacrifice towards the flame.
+
+## 8.1303
+
+### Meaning
+
+To Agni, son of strength, knower of births, for gifts of choice things. Immortal among mortals, he has become in two ways the most delightful invoking priest among the people.
+
+### Explanation
+
+The phrase in two ways is left open. Agni belongs both to the gods and to the human settlement.
+
+## 8.1304
+
+### Meaning
+
+I call Agni in your worship of the gods, Agni as the rite proceeds, Agni first in our thoughts, Agni in the race, Agni for success in the field.
+
+### Explanation
+
+Five calls cover the sacrifice and the work for which help is wanted.
+
+## 8.1305
+
+### Meaning
+
+In friendship let Agni, master of choice goods, give us food. For our children and descendants we always seek Agni, the good one who guards our bodies.
+
+### Explanation
+
+The household’s wish for food goes hand in hand with physical safety.
+
+## 8.1306
+
+### Meaning
+
+Purumīḷha, praise Agni of the darting flame in songs for help, famous Agni for wealth. Men, praise Agni for a good light and shelter.
+
+### Explanation
+
+The command expands from the named singer to the men around him.
+
+## 8.1307
+
+### Meaning
+
+We sing Agni to keep hatred away from us, Agni to give us peace and relief. May he be called as protector in every clan, a dweller among the swift.
+
+### Explanation
+
+The last epithet ṛṣūṇām can suggest a company of swift movers. Their identity is uncertain.
+
+## 8.1308
+
+### Meaning
+
+Prepare the oblation. Let the officiating Adhvaryu come. Knowing the direction of this rite, he wins it once more.
+
+### Explanation
+
+The officer charged with the work of sacrifice must know its instructions.
+
+## 8.1309
+
+### Meaning
+
+Let the invoking priest take his seat among Manu’s people facing the sharp Soma shoot, glad of its friendship.
+
+### Explanation
+
+The seat brings the reciter face to face with the plant.
+
+## 8.1310
+
+### Meaning
+
+They seek him within the people, the fierce Rudra beyond them, with their thought. With the tongue they catch him, the grain.
+
+### Explanation
+
+The final sasam can suggest a crop. The riddle links searching in thought and grasping with the tongue.
+
+## 8.1311
+
+### Meaning
+
+The kindred bow grew hot. The giver of strength mounted the wood. With his tongue he struck the stone.
+
+### Explanation
+
+Heat, wood and stone point to ritual work, but the bow’s precise relation to the others is unclear.
+
+## 8.1312
+
+### Meaning
+
+Roaming bright here, the calf finds no one to tether him. He goes to sing of what belongs to his mother.
+
+### Explanation
+
+The free calf carries the image of a bright force no one can bind.
+
+## 8.1313
+
+### Meaning
+
+And now his great lofty team equipped with horses comes into view, the harness of the chariot.
+
+### Explanation
+
+The untethered calf gives way to the visible bonds of a team.
+
+## 8.1314
+
+### Meaning
+
+Seven milk a single cow. Two set five loose beside her at the ford, over the sound of the river.
+
+### Explanation
+
+The line counts the seven first together and then as two and five.
+
+## 8.1315
+
+### Meaning
+
+With Vivasvat’s ten, with a threefold goad, Indra moved the bucket of heaven this way.
+
+### Explanation
+
+The bucket anticipates the well below. The ten may be the fingers at work.
+
+## 8.1316
+
+### Meaning
+
+The newest swift one in three parts goes around the rite. The invoking priests anoint themselves with sweetness.
+
+### Explanation
+
+The threefold movement echoes the threefold implement. The feminine subject has no explicit name.
+
+## 8.1317
+
+### Meaning
+
+With homage they pour into the inexhaustible well that goes round, with its wheel high and its opening down below.
+
+### Explanation
+
+The high wheel and low opening give the well a mechanism for turning.
+
+## 8.1318
+
+### Meaning
+
+The stones have come right up to the sweetness poured into the bowl at the outflow of the well.
+
+### Explanation
+
+Pressing stones appear beside the well, bringing the image back to Soma.
+
+## 8.1319
+
+### Meaning
+
+Cows, come to the well! Both its great golden ears give abundance to the sacrifice.
+
+### Explanation
+
+The two ears may be the projecting handles of a vessel used to draw the liquid.
+
+## 8.1320
+
+### Meaning
+
+Pour splendour into the pressed juice, the crowning beauty of heaven and earth. Let Rasā receive the bull.
+
+### Explanation
+
+The name Rasā evokes flowing water. The strong draught suits the title bull.
+
+## 8.1321
+
+### Meaning
+
+They recognised their own home. Like calves joining their mothers, they came together with their kindred.
+
+### Explanation
+
+The mixing of like with like is pictured as a family reunion.
+
+## 8.1322
+
+### Meaning
+
+At the corners of the eater’s mouth they make a support in heaven. In Indra and in Agni are homage and sunlight.
+
+### Explanation
+
+The act of eating has a counterpart high in the sky. The eater is unnamed.
+
+## 8.1323
+
+### Meaning
+
+With the sun’s seven rays the stranger milked swelling food, nourishment that walks on seven feet.
+
+### Explanation
+
+The seven of the milking returns both in the sunbeams and in what is drawn.
+
+## 8.1324
+
+### Meaning
+
+Mitra and Varuṇa, I take my share of Soma at sunrise. That is medicine for the sick.
+
+### Explanation
+
+The speaker identifies a specific hour for taking the draught.
+
+## 8.1325
+
+### Meaning
+
+And now the hidden station of this lovely one! With his tongue he stretched across the sky.
+
+### Explanation
+
+The tongue that struck the stone earlier can now span heaven.
+
+## 8.1326
+
+### Meaning
+
+Rise up for one who seeks truth. Yoke the chariot, Aśvins. Let your help stay close at hand.
+
+### Explanation
+
+The repeated request for help close at hand sets the pace for the twins’ journey.
+
+## 8.1327
+
+### Meaning
+
+Come, Aśvins, in a chariot faster even than a blink. Let your help stay close at hand.
+
+### Explanation
+
+The blink measures how little time the worshipper has to spare.
+
+## 8.1328
+
+### Meaning
+
+Cover the heat with snow for Atri, Aśvins. Let your help stay close at hand.
+
+### Explanation
+
+The first example of rescue sets cold against the fire threatening Atri.
+
+## 8.1329
+
+### Meaning
+
+Where are you? Where have you gone? Where did you fly like two falcons? Let your help stay close at hand.
+
+### Explanation
+
+The repeated where makes the distance of the swift rescuers a puzzle.
+
+## 8.1330
+
+### Meaning
+
+If only you would hear this call today, at any hour at all! Let your help stay close at hand.
+
+### Explanation
+
+Repeating the word for when leaves the hour open.
+
+## 8.1331
+
+### Meaning
+
+Aśvins, most often called on the road, I seek the closest kinship. Let your help stay close at hand.
+
+### Explanation
+
+Nearness now has a family sense as well as a measure of distance.
+
+## 8.1332
+
+### Meaning
+
+You two Aśvins, make a sheltering house for Atri. Let your help stay close at hand.
+
+### Explanation
+
+A house is the practical form the longed-for help takes.
+
+## 8.1333
+
+### Meaning
+
+You keep the fire from scorching Atri as he speaks lovely words. Let your help stay close at hand.
+
+### Explanation
+
+The endangered man is also a singer who can address his rescuers.
+
+## 8.1334
+
+### Meaning
+
+With his plea Saptavadhri stilled the stream of fire. Let your help stay close at hand.
+
+### Explanation
+
+The name evokes seven bonds. The plea subdues what is pictured as a current of flame.
+
+## 8.1335
+
+### Meaning
+
+Come here, lords of vigorous wealth. Hear this call of mine. Let your help stay close at hand.
+
+### Explanation
+
+The singer turns from the account of rescue to his own immediate call.
+
+## 8.1336
+
+### Meaning
+
+What is this tale told of you in the old way, as though you were two old men? Let your help stay close at hand.
+
+### Explanation
+
+The question challenges the twins to act in the present.
+
+## 8.1337
+
+### Meaning
+
+Aśvins, you share one birth, one bond of kinship. Let your help stay close at hand.
+
+### Explanation
+
+Two uses of the word same underline the unity of the pair.
+
+## 8.1338
+
+### Meaning
+
+That chariot of yours, Aśvins, which travels the airy regions, heaven and earth! Let your help stay close at hand.
+
+### Explanation
+
+The thought waits for the request to approach in the following verse.
+
+## 8.1339
+
+### Meaning
+
+Come right up to us with thousands of cattle and horses. Let your help stay close at hand.
+
+### Explanation
+
+The chariot carries the promise of a great herd.
+
+## 8.1340
+
+### Meaning
+
+Do not look past us as you bring thousands of cattle and horses. Let your help stay close at hand.
+
+### Explanation
+
+A negative command guards against being passed over on the road.
+
+## 8.1341
+
+### Meaning
+
+Dawn has come with a ruddy face. True to the order, she has made light. Let your help stay close at hand.
+
+### Explanation
+
+Daybreak gives the approaching twins a visible sign.
+
+## 8.1342
+
+### Meaning
+
+Aśvins, he looks keenly, like an axeman studying a tree. Let your help stay close at hand.
+
+### Explanation
+
+The comparison singles out the searching glance before a blow. The subject is unnamed.
+
+## 8.1343
+
+### Meaning
+
+Pressed by the black clan, break through boldly as through a fort! Let your help stay close at hand.
+
+### Explanation
+
+The closing command is singular even though the refrain still calls on two helpers.
+
+## 8.1344
+
+### Meaning
+
+Seeking strength for you, I praise Agni, beloved guest of every clan, the one at your doors, with thoughts of power expressed in speech.
+
+### Explanation
+
+Each clan receives the same guest in its own house.
+
+## 8.1345
+
+### Meaning
+
+Men with oblations praise him with eulogies like a friend, pouring melted butter for his drink.
+
+### Explanation
+
+Agni receives the hospitality due to a friend.
+
+## 8.1346
+
+### Meaning
+
+Worthy of honour is Jātavedas, who sent the raised offerings into heaven at the worship of the gods.
+
+### Explanation
+
+The flame carries an offering upward after the worshipper lifts it.
+
+## 8.1347
+
+### Meaning
+
+We have reached the greatest Vṛtra slayer, the eldest, Agni of Anu’s line. Before his face great Śrutarvan, son of Ṛkṣa, prospers.
+
+### Explanation
+
+The hymn introduces a patron by name and lineage in the fire’s presence.
+
+## 8.1348
+
+### Meaning
+
+Immortal Jātavedas, visible through the darkness, called with ghee, deserving praise.
+
+### Explanation
+
+These titles continue the portrait of the fire the singers have approached.
+
+## 8.1349
+
+### Meaning
+
+This is the Agni whom these people under pressure worship with offerings as they pour with ladles extended.
+
+### Explanation
+
+The outstretched ladles make the worshippers’ appeal visible.
+
+## 8.1350
+
+### Meaning
+
+We have set this fresh thought before you, Agni, delightful, well-born, wise, unerring, wondrous guest.
+
+### Explanation
+
+A new composition is offered to the household guest of the opening.
+
+## 8.1351
+
+### Meaning
+
+Agni, may it please you, bringing utmost peace and delight. Grow by it, well praised.
+
+### Explanation
+
+The feminine pronoun refers back to the newly offered thought.
+
+## 8.1352
+
+### Meaning
+
+Bright with brilliance, may it lay great fame upon fame in victory over Vṛtra.
+
+### Explanation
+
+The repeated sounds accumulate glory as the prayer asks.
+
+## 8.1353
+
+### Meaning
+
+A horse indeed, an ox that fills the chariot, a fierce lord of the good like Indra! Peoples, you press forward his renown and every praiseworthy deed.
+
+### Explanation
+
+The sequence of animals and a ruler conveys the force of the one being praised. Its syntax is compressed.
+
+## 8.1354
+
+### Meaning
+
+Agni, Aṅgiras, whom Gopavana delighted with song, purifier, hear the call.
+
+### Explanation
+
+The poet names the singer who has already pleased Agni.
+
+## 8.1355
+
+### Meaning
+
+You whom men in distress worship to win the prize, be alert in the fight to overcome Vṛtra.
+
+### Explanation
+
+The demand for attention is made at the very moment of contest.
+
+## 8.1356
+
+### Meaning
+
+As I call at the home of Śrutarvan, son of Ṛkṣa, who sends delight flowing, I stroke the heads of four, like troops of creatures with tufts of hair.
+
+### Explanation
+
+The next verse identifies these four maned animals as a team of horses.
+
+## 8.1357
+
+### Meaning
+
+Four swift, running horses of the mightiest, with a fine chariot, shall bear me to refreshment as birds carried Tugra’s son.
+
+### Explanation
+
+A journey behind a fast team recalls a famous rescue by flight.
+
+## 8.1358
+
+### Meaning
+
+I have truly pointed you out, great river Paruṣṇī. No mortal, O waters, gives more horses than the mightiest.
+
+### Explanation
+
+The river and the waters witness the closing claim about the donor.
+
+## 8.1359
+
+### Meaning
+
+Harness the horses most skilled at bringing the gods, Agni, like a charioteer. Sit down as the ancient invoking priest.
+
+### Explanation
+
+The fire acts as driver and priest in bringing the gods to worship.
+
+## 8.1360
+
+### Meaning
+
+Better informed than we, speak for us to the gods, O god. Make all choice things worthy of trust.
+
+### Explanation
+
+Agni can address the other gods as one of their own.
+
+## 8.1361
+
+### Meaning
+
+For when the offering is poured on you, youngest son of strength, you become a keeper of order, worthy of worship.
+
+### Explanation
+
+The ancient priest is young each time the fire is fed.
+
+## 8.1362
+
+### Meaning
+
+This Agni rules the prize in thousands and hundreds. He is the head of riches, the seer.
+
+### Explanation
+
+Two high counts describe the scale of the prize.
+
+## 8.1363
+
+### Meaning
+
+Aṅgiras, bend him nearer to the sacrifice with joint calls, as the Ṛbhus bend a wheel rim.
+
+### Explanation
+
+A craftsman’s pressure on wood illustrates what many voices together can do.
+
+## 8.1364
+
+### Meaning
+
+Virūpa, now with your customary voice send fine praise to that bull who reaches heaven.
+
+### Explanation
+
+The poet addresses a named singer and asks for a familiar performance.
+
+## 8.1365
+
+### Meaning
+
+Which Paṇi shall we lay low among the cattle with the army of Agni who sees far away?
+
+### Explanation
+
+The speaker seeks an adversary in a contest for cattle.
+
+## 8.1366
+
+### Meaning
+
+Let the clans of the gods never leave us, as the milk-streaming cows that must not be killed might leave a scrawny one.
+
+### Explanation
+
+The fear of abandonment is pictured through the herd’s weakest member.
+
+## 8.1367
+
+### Meaning
+
+Let no distress from any malicious hater on every side hit us like a wave striking a boat.
+
+### Explanation
+
+Danger comes with the sudden impact of water on a hull.
+
+## 8.1368
+
+### Meaning
+
+Agni, the peoples sing homage to your power, O god. Batter the enemy with your strength.
+
+### Explanation
+
+The singers ask the god to turn the power they praise against their foe.
+
+## 8.1369
+
+### Meaning
+
+Will you bring wealth together for our cattle quest, Agni? Maker of room, make room for us.
+
+### Explanation
+
+The name for the god repeats the action the singer requests.
+
+## 8.1370
+
+### Meaning
+
+In this great contest for wealth do not cast us off as a carrier drops a load. Win the whole haul of riches.
+
+### Explanation
+
+A labourer setting down a burden shows how easily a protector might let go.
+
+## 8.1371
+
+### Meaning
+
+May this misfortune with its fear pursue someone other than us, Agni. Increase our powerful strength.
+
+### Explanation
+
+The prayer redirects danger towards another person.
+
+## 8.1372
+
+### Meaning
+
+The man whose labour the reverent have welcomed, or whose sacrifice is sound, is the one Agni helps to prosper.
+
+### Explanation
+
+The rite’s success is measured in part by its reception among worshippers.
+
+## 8.1373
+
+### Meaning
+
+Cross from the distant stretch of land towards the nearer ones. Protect the people where I am.
+
+### Explanation
+
+The speaker locates the request in his own company.
+
+## 8.1374
+
+### Meaning
+
+We have long known your help, Agni, as we know a father’s. Now we ask your favour.
+
+### Explanation
+
+The hymn closes by invoking experience shared within a family.
+
+## 8.1375
+
+### Meaning
+
+Now I call this master of wonders, Indra who rules by might. With the Maruts at his side he cannot be turned aside.
+
+### Explanation
+
+The hymn introduces a force that no one can deflect when Indra has his companions.
+
+## 8.1376
+
+### Meaning
+
+This Indra, friend of the Maruts, split Vṛtra’s head apart with his hundred-jointed bolt.
+
+### Explanation
+
+The weapon has many joints, just as the warrior has many allies.
+
+## 8.1377
+
+### Meaning
+
+Growing strong, Indra, friend of the Maruts, drove Vṛtra apart and set the waters bound for the sea free.
+
+### Explanation
+
+The liberated waters give the blow its consequence.
+
+## 8.1378
+
+### Meaning
+
+Here is Indra with the Maruts, by whom this sunlight was won, here to drink Soma.
+
+### Explanation
+
+The winner of light comes to receive a drink at the present rite.
+
+## 8.1379
+
+### Meaning
+
+We call with songs upon Indra, accompanied by the Maruts, furnished with pressed Soma, powerful and vast.
+
+### Explanation
+
+The singers place the drink beside the strength of its recipient.
+
+## 8.1380
+
+### Meaning
+
+With an ancient thought we call Indra with the Maruts to drink this Soma.
+
+### Explanation
+
+The words are old, the Soma is before them now.
+
+## 8.1381
+
+### Meaning
+
+In company with the Maruts, bountiful Indra of a hundred powers, drink Soma at this sacrifice, much praised one.
+
+### Explanation
+
+The invitation changes to a direct command to drink.
+
+## 8.1382
+
+### Meaning
+
+For you alone with the Maruts, Indra, master of the stone, these pressed Soma draughts are offered from the heart, attended by recitations.
+
+### Explanation
+
+The worshippers give the drink both thought and voice.
+
+## 8.1383
+
+### Meaning
+
+Drink the pressed Soma, Indra, friend of the Maruts, at the quests for heaven, sharpening your bolt with strength.
+
+### Explanation
+
+The drink prepares Indra for further deeds.
+
+## 8.1384
+
+### Meaning
+
+Rising with strength you shook your jaws, Indra, after drinking the Soma pressed in the vessel.
+
+### Explanation
+
+The shaking jaws show the first physical effect of the draught.
+
+## 8.1385
+
+### Meaning
+
+Both heaven and earth trembled in response to your roaring, Indra, when you became the Dasyu slayer.
+
+### Explanation
+
+The worlds now respond with a movement like that of Indra’s jaws.
+
+## 8.1386
+
+### Meaning
+
+From Indra I measured out the body of speech, eight-footed, nine-cornered, touching truth.
+
+### Explanation
+
+An image of speech as a measured figure closes the hymn. The relation between its feet and corners remains a riddle.
+
+## 8.1387
+
+### Meaning
+
+As soon as he was born, the god of a hundred powers questioned his mother. “Who are the fierce ones? Who have made a name for themselves?”
+
+### Explanation
+
+The newborn seeks adversaries before he has even grown.
+
+## 8.1388
+
+### Meaning
+
+Then she told the mighty boy of Aurṇavābha and Ahīśuva. “Let them be the ones for you to lay low, my son.”
+
+### Explanation
+
+The mother names the first targets of her son’s strength. The last epithet is taken in a hostile sense.
+
+## 8.1389
+
+### Meaning
+
+The Vṛtra slayer struck them together like spokes driven into a socket with a tool. Grown great, he became the Dasyu slayer.
+
+### Explanation
+
+The blow resembles a wheelwright fitting spokes into their holes.
+
+## 8.1390
+
+### Meaning
+
+In a single draught Indra drank thirty pools of Soma together, mere little drops to him.
+
+### Explanation
+
+The diminutive kāṇukā shrinks a whole series of pools to a mouthful.
+
+## 8.1391
+
+### Meaning
+
+He pierced the Gandharva in the bottomless spaces. From prayers alone Indra grew.
+
+### Explanation
+
+A victory in unbounded space is credited to the prayers that strengthen him.
+
+## 8.1392
+
+### Meaning
+
+Indra struck the cooked porridge out of the mountains. He held the shaft with its butt well set.
+
+### Explanation
+
+The unusual image of prepared food within the mountains leads to a description of the weapon.
+
+## 8.1393
+
+### Meaning
+
+A hundred fittings and a thousand feathers has your single arrow, Indra, the one you made your ally.
+
+### Explanation
+
+A single ally is equipped on the scale of an army.
+
+## 8.1394
+
+### Meaning
+
+With it bring food for the singers, for men and women to eat, newborn one, steadfast in skill.
+
+### Explanation
+
+The weapon is put to work to feed the assembled people.
+
+## 8.1395
+
+### Meaning
+
+These greatest deeds of yours are done. With your ample heart you held firm.
+
+### Explanation
+
+The heart gives the god the capacity to carry through such deeds.
+
+## 8.1396
+
+### Meaning
+
+Urged by you, wide-striding Viṣṇu brought all these, Indra, a hundred buffaloes, porridge cooked in milk and the boar Emuṣa.
+
+### Explanation
+
+The food requested from the newborn god is now supplied by his ally.
+
+## 8.1397
+
+### Meaning
+
+Your bow is powerful, well made and excellent in construction. Its golden butt fits well. Your arms are a delight, both perfectly formed, fitted to the sweep of the bow and growing with it.
+
+### Explanation
+
+The obscure final pair of epithets seems to link the shape and strength of the arms to the weapon.
+
+## 8.1398
+
+### Meaning
+
+Bring us the offering cake, Indra, a thousand measures of food and hundreds of cattle, hero.
+
+### Explanation
+
+A host’s offering appears first among the gifts the singers hope to receive.
+
+## 8.1399
+
+### Meaning
+
+Bring us seasoning, a cow, a horse and ointment, together with measures of gold.
+
+### Explanation
+
+The list runs from food and personal care to livestock and gold. Manā seems to be a measure here.
+
+## 8.1400
+
+### Meaning
+
+And boldly bring us many ornaments for the ears. You have a name for this, generous one.
+
+### Explanation
+
+Indra’s reputation encourages increasingly specific requests.
+
+## 8.1401
+
+### Meaning
+
+No one, Indra, matches your power to increase our goods, no one wins or gives so well. Hero, the singer has no one else besides you.
+
+### Explanation
+
+The singer puts his own dependency at the end of a list of unrivalled qualities.
+
+## 8.1402
+
+### Meaning
+
+Indra cannot be cheated. The mighty one cannot be outdone. He hears and sees everything.
+
+### Explanation
+
+The source of his advantage is command of both sight and hearing.
+
+## 8.1403
+
+### Meaning
+
+Undeceived, he seeks to discern the anger of mortals. He detects it before a word of reproach.
+
+### Explanation
+
+The ability to hear and see reaches even an unspoken intention.
+
+## 8.1404
+
+### Meaning
+
+The swift disposer, Vṛtra slayer and Soma drinker, has his belly full for the exercise of his power.
+
+### Explanation
+
+The hymn now turns from the wealth Indra gives to what fills him.
+
+## 8.1405
+
+### Meaning
+
+In you, Soma, riches and every kind of good fortune have come together, generous gifts that never fail.
+
+### Explanation
+
+The address shifts directly to the drink.
+
+## 8.1406
+
+### Meaning
+
+My desire for barley, for cattle and for gold seeks you alone. In its longing for horses it goes in search of you.
+
+### Explanation
+
+A single desire travels in pursuit of several goods.
+
+## 8.1407
+
+### Meaning
+
+In hope of you alone, Indra, I even take a sickle in hand. Bountiful one, fill me with a shining share of barley, whether newly cut or already gathered.
+
+### Explanation
+
+The harvest makes the singer an active participant in getting the food he asks for. The sense of kāśinā is uncertain.
+
+## 8.1408
+
+### Meaning
+
+This is Soma, the doer no one can seize, winner of all, breaker through, a seer inspired by poetic skill.
+
+### Explanation
+
+The hymn presents the drink as a poet who can act.
+
+## 8.1409
+
+### Meaning
+
+He clothes what is naked. He heals all that is hurt. The blind man has seen ahead, the lame man has stepped out.
+
+### Explanation
+
+The hymn claims visible changes in the capacities of those who receive Soma’s help.
+
+## 8.1410
+
+### Meaning
+
+Soma, you will grant wide shelter against enmities we bring on ourselves and those made by others.
+
+### Explanation
+
+The speaker admits that danger can originate in one’s own actions.
+
+## 8.1411
+
+### Meaning
+
+With insight and your skills, possessor of pressed juice, you drove the hatred of the wicked away even from heaven and earth.
+
+### Explanation
+
+The reach of protection widens from individuals to both worlds.
+
+## 8.1412
+
+### Meaning
+
+If seekers reach their goal, may I too reach the giver’s gift. May they turn towards the desire of one who thirsts.
+
+### Explanation
+
+The general rule about seekers becomes a plea from one thirsty speaker.
+
+## 8.1413
+
+### Meaning
+
+He found what had been lost long ago. He raised up the man who lives by truth. He lengthened a life that had no extension.
+
+### Explanation
+
+Finding, lifting and prolonging give three forms of recovery.
+
+## 8.1414
+
+### Meaning
+
+Be kind to us and prone to mercy, your purpose free from arrogance and beyond constraint. Soma, be peace for our heart.
+
+### Explanation
+
+The prayer seeks a gentle temper in the god and calm in the drinker.
+
+## 8.1415
+
+### Meaning
+
+Do not set us trembling, Soma. Do not terrify us, king. Do not strike our heart with your fierce heat.
+
+### Explanation
+
+The same power that restored the sick is feared by those who invoke it.
+
+## 8.1416
+
+### Meaning
+
+When from your own seat you look down on the ill intentions of the gods, king, drive hatred away. Bountiful one, drive away mishaps.
+
+### Explanation
+
+The singer asks Soma to counter hostility even when it comes from the gods.
+
+## 8.1417
+
+### Meaning
+
+I know no other source of strength, no other giver of mercy, god of a hundred powers. Indra, have mercy on us.
+
+### Explanation
+
+The hymn opens with an exclusive claim on the god’s help.
+
+## 8.1418
+
+### Meaning
+
+You who always helped us win the prize in days gone by, never failing, Indra, have mercy on us.
+
+### Explanation
+
+The same request now rests on earlier victories.
+
+## 8.1419
+
+### Meaning
+
+Well then, champion of the needy, are you indeed the protector of one who presses Soma? Can you help us, Indra?
+
+### Explanation
+
+The worshipper challenges the god to live up to his title.
+
+## 8.1420
+
+### Meaning
+
+Indra, help our chariot forward, even though it is at the back, lord of the stone. Put it out in front for me.
+
+### Explanation
+
+The contest becomes a race in which the singer’s car is trailing.
+
+## 8.1421
+
+### Meaning
+
+Come now, why are you sitting there? Make our chariot first, our prize-seeking fame the highest.
+
+### Explanation
+
+Impatience gives the prayer the pace of the race itself.
+
+## 8.1422
+
+### Meaning
+
+Help our chariot in its quest for the prize. It is easy for you. What stands in the way? Make us winners!
+
+### Explanation
+
+The challenge takes the form of a question about the god’s ease of action.
+
+## 8.1423
+
+### Meaning
+
+Stand firm, Indra, you are a fort. This good thought, suited to the time, comes to the place prepared for you.
+
+### Explanation
+
+The timely composition reaches its own destination in the midst of the race.
+
+## 8.1424
+
+### Meaning
+
+May no blame fall to our share. The course is wide, the prize is set out, those without gifts turned away.
+
+### Explanation
+
+A cleared course and a waiting prize set the conditions for competition.
+
+## 8.1425
+
+### Meaning
+
+When you take the fourth name worthy of sacrifice, that is what we desire. Then you will carry us like a master.
+
+### Explanation
+
+The singer assumes knowledge of a fourth name without telling us the other three.
+
+## 8.1426
+
+### Meaning
+
+Ekadyu has strengthened and delighted you, immortals, gods and all you goddesses. Grant him a gift worthy of praise. May the man rich in thought come quickly in the morning.
+
+### Explanation
+
+The closing appeal names Ekadyu and widens the audience to the divine assembly. Dhiyāvasu may also be a personal name.
 
 ## Sources
 

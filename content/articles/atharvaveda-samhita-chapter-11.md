@@ -330,11 +330,11 @@ The surface of the prepared rice is treated as a body with mouth and limbs.
 
 ### Meaning
 
-Brown one, sow strife among those who approach you without being Brahmins. May those who eat you, descendants of seers, rich in nourishment and spreading out in front, come to no harm.
+Brown one, sow a demonic force and strife among those who approach you without being Brahmins. May those who eat you, descendants of seers, rich in nourishment and spreading out in front, come to no harm.
 
 ### Explanation
 
-The blessing for the designated eaters is paired with hostility to unauthorized claimants.
+The speaker asks that the descendants of seers eat safely and that strife beset the others. The reading of *rakṣaḥ* is uncertain. I take it as a harmful power sown along with strife. A verbal reading would give a separate appeal for protection.
 
 ## 11.33
 

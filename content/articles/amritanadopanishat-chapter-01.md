@@ -80,11 +80,11 @@ Even *Oṃkāra* as a voiced or meditative support is an instrumental means (*up
 
 ### Meaning
 
-Leaving behind the *mātrā* (prosodic mora), the *liṅga* (symbolic mark), and the *pada* (word or station), devoid of letters and consonants (*śabdavyañjanavarjita*), through the vowel-less *m* (*asvara makāra*) one reaches the subtle state (*padaṃ sūkṣmam*).
+Leaving behind the stage marked by units of sound, one goes by way of the vowel-less *m* to the subtle state, free of sound and consonants.
 
 ### Explanation
 
-In *Oṃkāra* analysis (*A-U-M* plus the silent *ardhamātrā*), the final nasal resonance of *M* stripped of vowel articulation (*asvara makāra*) serves as the bridge from articulated speech (*śabda-vyañjana*) to the unmanifest, subtle Absolute.
+The closing *m* of Om can be sustained without a following vowel. The verse takes the traveller from the measured sounds of recitation towards silence.
 
 ## 1.8
 
@@ -120,7 +120,7 @@ Metallurgical smelting provides the analogy for *prāṇāyāma*: just as bellow
 
 ### Meaning
 
-By *prāṇāyāma* one should burn away defects; by *dhāraṇā*, sin and impurity (*kilbiṣam*); by *pratyāhāra*, worldly attachments (*saṃsargān*); and by *dhyāna*, the non-lordly qualities (*anīśvarān guṇān*).
+By *prāṇāyāma* one should burn away defects; by *dhāraṇā*, sin and impurity (*kilbiṣam*); by *pratyāhāra*, worldly attachments (*saṃsargān*); and by *dhyāna*, the qualities that leave one without mastery (*anīśvarān guṇān*).
 
 ### Explanation
 
@@ -140,11 +140,11 @@ Once cleansing is accomplished, contemplation turns toward the luminous, auspici
 
 ### Meaning
 
-*Rucira* (exhalation / radiant outflow), *recaka*, and drawing in of the wind (*vāyor ākarṣaṇam*): three *prāṇāyāmas* are declared—*recaka* (exhalation), *pūraka* (inhalation), and *kumbhaka* (retention).
+A pleasing exhalation, and likewise the drawing in of air. Three forms of breath control are taught here, emptying, filling and holding.
 
 ### Explanation
 
-The verse introduces the classical threefold division of *prāṇāyāma*: *recaka* (emptying the breath), *pūraka* (filling), and *kumbhaka* (holding the breath steady like a full jar). Notice the opening phrase *ruciraṃ recakaṃ caiva*, echoing the catchword *rucira* from `1.12`.
+The opening *ruciram* echoes the last line of 1.12. It can qualify *recakam*, exhalation. The second line names the three phases, which the text defines separately in 1.15–1.17.
 
 ## 1.14
 
@@ -240,11 +240,11 @@ Three classic seated postures are named (*padmāsana*, *svastikāsana*, and *bha
 
 ### Meaning
 
-Closing one nostril with a finger, drawing in the wind (*māruta*), holding the [internal] fire, one should contemplate the sound (*śabda*) alone.
+Closing a nostril with a finger and drawing air in through one nostril, one should hold the fire and contemplate sound alone.
 
 ### Explanation
 
-Using alternate/single-nostril control, the yogin draws the breath inward to kindle inner *agni* and fixes attention exclusively on the subtle internal sound (*śabda* / *nāda*).
+The verse mentions air, fire and sound in succession. It leaves the connection between holding the fire and attending to sound unexplained.
 
 ## 1.24
 
@@ -260,11 +260,11 @@ Repeating *Oṃ*—identified with *ekākṣara brahman* (cf. *Bhagavadgītā* 8
 
 ### Meaning
 
-Afterward, the wise knower of mantras should meditate in the order stated above; this coarse-to-subtle (*sthūlātisthūlamātrā*) progression begins upward from the navel (*nābher ūrdhvam upakramaḥ*).
+Then the wise knower of mantras should meditate in the order already described. The measure here is gross and very gross, with the starting point above the navel.
 
 ### Explanation
 
-Meditation traces the upward ascent of *prāṇa* and *Oṃkāra* from the navel center (*nābhi*) toward the heart, throat, and crown, progressing through measured units (*mātrās*).
+The text has *sthūla* followed by *atisthūla*, ‘very gross’. The endings of this compound and the phrase about beginning above the navel are irregular in the supplied reading, so the connection between the two phrases is uncertain.
 
 ## 1.26
 
@@ -334,7 +334,7 @@ For one who practices rightly and continuously by this method in due sequence, k
 
 ### Explanation
 
-Verses `1.32`–`1.33` present a progressive timeline of meditative fruits: steady three-month practice awakens direct intuitive *jñāna*.
+The text promises that knowledge will arise of itself after three months of regular practice. The next verse continues the count month by month.
 
 ## 1.33
 
@@ -344,7 +344,7 @@ In four [months] one perceives the gods; in five, one becomes equal in prowess [
 
 ### Explanation
 
-Continuing the timeline, four months yield subtle vision of deities (*devadarśana*), five bring supernormal power (*tulyavikrama*), and six culminate in *kaivalya* at will (*icchayā*).
+The verse measures the practitioner’s progress against the gods. First the practitioner sees them, then equals their power. The final promise is the freedom to attain liberation at will.
 
 ## 1.34
 
@@ -360,11 +360,11 @@ The text assigns decreasing durations (*mātrās*) to meditation on the five gro
 
 ### Meaning
 
-And space (*ākāśa*) has one *mātrā*; then one should meditate on the half-*mātrā* (*ardhamātrā*). Having accomplished mastery (*siddhi*) with the mind, one should meditate upon the Self within the Self.
+And space (*ākāśa*) has one *mātrā*; then one should meditate on the half-*mātrā* (*ardhamātrā*). Having accomplished mastery (*siddhi*) with the mind, one should meditate by oneself, within the Self.
 
 ### Explanation
 
-Completing the elemental sequence, *ākāśa* receives one *mātrā*, leading finally to the subtle *ardhamātrā* (half-mora) of *Oṃkāra*, beyond the five elements, where the mind contemplates *ātman* directly in *ātman*.
+The sequence of measures decreases from five for earth to one for space. Attention then turns to half a measure. The final phrase pairs *ātmanā*, ‘by oneself’, with *ātmani*, ‘within the Self’.
 
 ## 1.36
 
@@ -374,23 +374,23 @@ Completing the elemental sequence, *ākāśa* receives one *mātrā*, leading fi
 
 ### Explanation
 
-Verses `1.36`–`1.41` turn to subtle *prāṇa*-physiology. Here the natural spatial reach or extension of *prāṇa* is measured as 30.5 *aṅgulas* (a figure found in several Yoga Upanishads alongside the 12- or 36-*aṅgula* breath measures).
+The measure concerns the reach of the outward breath. The unit is the width of a finger.
 
 ## 1.37
 
 ### Meaning
 
-Eighty and a hundred, and thirteen thousand, and a hundred thousand less one inhalations-and-exhalations constitute the measure of a day and a night (*ahorātra*).
+Eighty and a hundred, thirteen thousand, and a hundred thousand less one breath, by the measure of a day and a night.
 
 ### Explanation
 
-This verse records a traditional respiratory count over a twenty-four-hour *ahorātra* cycle. While later Haṭha-yoga treatises commonly cite 21,600 breaths per day-and-night, the Sanskrit text of the *Amṛtanāda Upaniṣad* here compounds the numbers *aśīti* (80), *śata* (100), *trayodaśa sahasra* (13,000), and *ekona-lakṣa* (100,000 minus 1).
+The last expression, *lakṣaś caikona-niḥśvāsa*, is difficult. This reading attaches ‘one short’ to the hundred thousand and takes *niḥśvāsa* as the unit. The text gives the figures in words, without a separate total.
 
 ## 1.38
 
 ### Meaning
 
-The first, *prāṇa*, is located in the heart; *apāna* in the lower orifice (*guda*); *samāna* in the region of the navel (*nābhideśa*); *udāna* rests in the throat (*kaṇṭha*);
+The first, *prāṇa*, is located in the heart; *apāna* in the anus (*guda*); *samāna* in the region of the navel (*nābhideśa*); *udāna* rests in the throat (*kaṇṭha*);
 
 ### Explanation
 
@@ -434,7 +434,7 @@ Whoever's breath (*māruta*), piercing this orb (*maṇḍalam*), rises to the c
 
 ### Explanation
 
-The closing doctrinal verse returns to the *mokṣadvāra* of `1.30`: when *prāṇa* ascends through the cranial center at death, rebirth ceases regardless of external place or circumstance. The repetition of *na sa bhūyo 'bhijāyate* marks the traditional conclusion of the Upanishad.
+The last declaration is repeated. The first occurrence has *abijāyate*, the second *abhijāyata*. Both are understood here as forms of the verb for being born. The passage links freedom from rebirth to the breath reaching the crown.
 
 ## 1.43
 

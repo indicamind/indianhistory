@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Ayodhya Kanda, Preparing for Exile"
-excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. Sita and Lakshmana insist on joining him. They give away their wealth and go on foot to take leave of the king."
+title: "Valmiki Ramayana — Ayodhya Kanda, From Ayodhya through Kosala"
+excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. Sita and Lakshmana go with him. At the Tamasa they slip away from the sleeping citizens and travel on through Kosala."
 scriptureChapterFor: valmiki-ramayana
 chapter: 2
-publishedThroughVerse: 1509
+publishedThroughVerse: 1937
 tags: [Scriptures, Ramayana, Valmiki, Ayodhya Kanda]
 textSourceHash: 33afbc2817257d6f5ff76bd0dcd8b246ef7533d7b7c8cd5cf368bafb2310d589
 ---
@@ -18,7 +18,11 @@ Sumantra brings Rama in triumph through the streets of Ayodhya. The prince finds
 
 Lakshmana offers to seize the kingdom for Rama and challenges his brother’s belief that fate has decided the matter. Kausalya gives Rama leave to go and calls on the gods, the rivers and even the wild animals to protect him. At home Sita asks why he has returned without the royal parasol. When he tells her to remain in Ayodhya, she gives her own account of a wife’s duty. [1]
 
-Sita tells Rama that anywhere with him is heaven. Lakshmana asks to lead the way with his bow, a digging tool and a basket. Before leaving they give away their wealth, and an old Brahmin wins as many cows as he can reach with a throw of his staff. Dasharatha begs his son to stay one more night. When the king faints, Sumantra turns on Kaikeyi. This translation covers Ayodhya Kanda 2.1.1–2.35.37, entries 2.1–2.1509 in this reader. [1]
+Sita tells Rama that anywhere with him is heaven. Lakshmana asks to lead the way with his bow, a digging tool and a basket. Before leaving they give away their wealth, and an old Brahmin wins as many cows as he can reach with a throw of his staff. Dasharatha begs his son to stay one more night. When the king faints, Sumantra turns on Kaikeyi. [1]
+
+Rama asks for bark garments in place of the army his father would send with him. Sita stands with a piece of bark in her hand until Rama ties it over her silk. As they leave, Sumantra hears two commands from opposite sides. Dasharatha cries out for him to stop and Rama tells him to drive on. Back in the palace Sumitra comforts Kausalya. On the road elderly Brahmins appeal to the horses themselves to turn back. [1]
+
+Rama sees the people of Ayodhya asleep beneath the trees. To spare them another night in the open, he asks Sumantra to lay a false trail. The townspeople lose the chariot tracks and return to grieving families. Meanwhile Rama points out to Sita the country that Manu once gave to Ikshvaku. This translation covers Ayodhya Kanda 2.1.1–2.49.18, entries 2.1–2.1937 in this reader. [1]
 
 ## 2.1
 
@@ -15110,6 +15114,4286 @@ The queen was quite unmoved. She showed no sign of distress. No one could detect
 
 At the start of his speech Sumantra had lost his normal colour. The queen’s face gives away nothing.
 
+## 2.1510
+
+### Meaning
+
+Then the king of Ikshvaku’s line, tormented by his pledge, sighed deeply. With tears in his eyes he said to Sumantra again and again,
+
+### Explanation
+
+The king turns to his charioteer with orders for the journey he has failed to prevent.
+
+## 2.1511
+
+### Meaning
+
+“Charioteer, quickly make ready an army with all four divisions and a full complement of treasure to escort Rama.
+
+### Explanation
+
+The four arms of the army are elephants, chariots, cavalry and infantry.
+
+## 2.1512
+
+### Meaning
+
+“Let elegant courtesans and wealthy merchants spread out in a long procession to grace the prince’s army.
+
+### Explanation
+
+The phrase for courtesans means women who make their living by their beauty.
+
+## 2.1513
+
+### Meaning
+
+“Give generous gifts of many kinds to the people who depend on him and to those whose feats of strength delight him. Assign them to this service too.
+
+### Explanation
+
+Dasharatha wants Rama to retain the company of his own household and companions in sport.
+
+## 2.1514
+
+### Meaning
+
+“Let the finest weapons, citizens, carts and hunters who range the forest follow the prince of Kakutstha’s house.
+
+### Explanation
+
+Hunters who know the ground join a procession otherwise drawn from the city.
+
+## 2.1515
+
+### Meaning
+
+“Hunting deer and elephants, drinking wild honey and seeing one river after another, he will never think of the kingdom.
+
+### Explanation
+
+The king pictures the exile as a royal hunting expedition.
+
+## 2.1516
+
+### Meaning
+
+“All the grain in my stores and all the wealth in my treasury, let both go with Rama when he lives in the lonely forest.
+
+### Explanation
+
+The two reserves together would support both the prince and the proposed escort.
+
+## 2.1517
+
+### Meaning
+
+“He will offer sacrifices at holy places, give suitable fees to the priests and meet the seers. He will live happily away in the forest.
+
+### Explanation
+
+The treasury would allow Rama to keep up a king’s religious gifts far from the capital.
+
+## 2.1518
+
+### Meaning
+
+“Strong-armed Bharata shall govern Ayodhya. As for glorious Rama, send him on his way with everything he desires.”
+
+### Explanation
+
+The king proposes to divide the responsibilities and pleasures of royalty between the brothers.
+
+## 2.1519
+
+### Meaning
+
+As the descendant of Kakutstha spoke, fear seized Kaikeyi. Her mouth went dry and her voice failed her.
+
+### Explanation
+
+The unusual *śeṣam* appears to stand for *śoṣam*, dryness, alongside the loss of voice.
+
+## 2.1520
+
+### Meaning
+
+Downcast and frightened, Kaikeyi spoke. Facing the king himself, Kaikeyi spoke these words,
+
+### Explanation
+
+The repeated announcement draws attention to the queen recovering her voice and confronting the king.
+
+## 2.1521
+
+### Meaning
+
+“Good sir, Bharata will never accept an empty kingdom stripped of its people, as tasteless as liquor with the rich part already drunk off.”
+
+### Explanation
+
+Kaikeyi compares what would be left to the dregs of a drink.
+
+## 2.1522
+
+### Meaning
+
+When Kaikeyi cast shame aside and spoke so cruelly, King Dasharatha addressed the wide-eyed queen,
+
+### Explanation
+
+The narrator describes her manner before giving the king’s reply.
+
+## 2.1523
+
+### Meaning
+
+“Why goad me as I pull, when you have already put me under the yoke, you ignoble woman? Why did you not put a stop to this undertaking at the outset?”
+
+### Explanation
+
+The king likens himself to a draught animal already doing the work forced on it. The words around *dhuri*, the yoke, are broken in this text.
+
+## 2.1524
+
+### Meaning
+
+Hearing his angry words, beautiful Kaikeyi grew twice as angry herself and said to the king,
+
+### Explanation
+
+The king’s protest provokes a sharper demand from Kaikeyi.
+
+## 2.1525
+
+### Meaning
+
+“In your own family Sagara banished his eldest son, the one known as Asamanja. This son of yours should go just as he did.”
+
+### Explanation
+
+Kaikeyi offers a precedent for sending an eldest son away without royal honours.
+
+## 2.1526
+
+### Meaning
+
+At that King Dasharatha said only, “Shame!” Everyone there felt ashamed, but she took no notice.
+
+### Explanation
+
+The king’s single word and the crowd’s response leave Kaikeyi unmoved.
+
+## 2.1527
+
+### Meaning
+
+An elderly minister named Siddhartha was there, a man of integrity whom the king held in high regard. He said to Kaikeyi,
+
+### Explanation
+
+A senior member of the court now recalls the circumstances of the banishment.
+
+## 2.1528
+
+### Meaning
+
+“Asamanja used to seize children playing in the street and throw them into the waters of the Sarayu. That wicked man took pleasure in it.
+
+### Explanation
+
+Siddhartha begins with what the prince did to the citizens’ children.
+
+## 2.1529
+
+### Meaning
+
+“At the sight all the townspeople went in anger to the king and said, ‘You who make the kingdom prosper, choose Asamanja alone or all of us.’
+
+### Explanation
+
+The citizens demand that the king choose between his son and his people.
+
+## 2.1530
+
+### Meaning
+
+“The king asked them, ‘What has caused this fear?’ Questioned by the king, his subjects replied,
+
+### Explanation
+
+Sagara asks to hear the cause of the demand before acting on it.
+
+## 2.1531
+
+### Meaning
+
+“‘This madman, in his folly, takes boundless delight in throwing our little boys into the Sarayu as they play.’
+
+### Explanation
+
+The citizens give their own account of the cruelty Siddhartha described.
+
+## 2.1532
+
+### Meaning
+
+“When he heard what his subjects said, O king, he sent that harmful son away to do what would please them.
+
+### Explanation
+
+The address to the king brings Dasharatha directly into the minister’s account.
+
+## 2.1533
+
+### Meaning
+
+“The father quickly put his son into a carriage with his wife and belongings and ordered his men, ‘This man is to be banished for life.’
+
+### Explanation
+
+The sentence imposed on Asamanja was permanent.
+
+## 2.1534
+
+### Meaning
+
+“Taking a digging blade and a basket, he ranged over the rugged mountains, wandering in every direction like a man guilty of evil deeds.
+
+### Explanation
+
+The tools suggest the work of digging for food in rough country.
+
+## 2.1535
+
+### Meaning
+
+“That was how the righteous King Sagara cast his son off. What evil has Rama done to be banished in the same way?
+
+### Explanation
+
+Siddhartha grants the precedent and asks whether Rama has incurred the same penalty.
+
+## 2.1536
+
+### Meaning
+
+“We can see no fault at all in Rama. Hell is as remote from him as a stain from the moon.
+
+### Explanation
+
+Siddhartha compares the difficulty of finding Rama in hell to finding a blemish on the shining moon.
+
+## 2.1537
+
+### Meaning
+
+“But if you see some fault in Rama, queen, tell us exactly what it is today. Then let Rama be banished.
+
+### Explanation
+
+The minister asks Kaikeyi to state the grounds for her demand before the court.
+
+## 2.1538
+
+### Meaning
+
+“To cast off an innocent man devoted to the right path would burn away even Indra’s splendour, so great a violation of dharma is it.
+
+### Explanation
+
+The broken verb across the second line is read together as *nirdahet*, “would burn away.”
+
+## 2.1539
+
+### Meaning
+
+“Enough, queen, of destroying Rama’s good fortune. Fair-faced lady, you must also guard against the reproach of the world.”
+
+### Explanation
+
+The minister closes with a warning about the judgement of the people whose confidence Sagara kept.
+
+## 2.1540
+
+### Meaning
+
+Hearing Siddhartha’s words, the king spoke to Kaikeyi, his voice growing weaker still, broken by grief,
+
+### Explanation
+
+Dasharatha speaks again after his minister has finished the comparison with Sagara.
+
+## 2.1541
+
+### Meaning
+
+“Woman of evil conduct, you will not listen to this advice. You know nothing of my good or your own. You have chosen a miserable path. Your acts are wicked, far from the way of good people.
+
+### Explanation
+
+The king judges both the choice she has made and the manner in which she pursues it.
+
+## 2.1542
+
+### Meaning
+
+“Today I shall leave kingdom, happiness and wealth behind and follow Rama. You and King Bharata together can enjoy the kingdom at your pleasure for years to come.”
+
+### Explanation
+
+Dasharatha speaks of Bharata as king already as he threatens to leave with Rama.
+
+## 2.1543
+
+### Meaning
+
+When Rama heard the senior minister’s words, he turned to Dasharatha. Knowing the respect due to him, he spoke with humility,
+
+### Explanation
+
+Rama answers the king’s orders for an armed escort.
+
+## 2.1544
+
+### Meaning
+
+“King, I have given up pleasures and shall live on what grows in the forest. What use have I for a retinue when I have given up every attachment?
+
+### Explanation
+
+Rama sees a travelling court as incompatible with the life he has agreed to lead.
+
+## 2.1545
+
+### Meaning
+
+“Suppose a man gives away his finest elephant and sets his heart on keeping its girth. Why such affection for a rope when he is parting with the best of elephants?
+
+### Explanation
+
+The elephant’s girth stands for the royal escort, a mere accessory to a far greater gift.
+
+## 2.1546
+
+### Meaning
+
+“Just so, best of good men, lord of the world, what use have I for an army? I surrender it all. Let them bring me only garments of bark.
+
+### Explanation
+
+Rama names the one thing he needs in place of the equipment of kingship.
+
+## 2.1547
+
+### Meaning
+
+“Bring me both a digging tool and a basket as I set off to spend four and ten years living in the forest.”
+
+### Explanation
+
+The two tools will serve to dig up and carry roots for food.
+
+## 2.1548
+
+### Meaning
+
+Kaikeyi herself fetched the bark garments. Without a trace of shame before the throng she told Rama, “Put them on.”
+
+### Explanation
+
+The queen personally supplies the clothing for exile in full view of the court.
+
+## 2.1549
+
+### Meaning
+
+That tiger among men took the two pieces of bark from Kaikeyi, cast off his fine cloth and dressed in the garments of a sage.
+
+### Explanation
+
+The dual *cīre* indicates a pair of garments.
+
+## 2.1550
+
+### Meaning
+
+There and then, in his father’s presence, Lakshmana too removed his two fine garments and took the coverings of an ascetic.
+
+### Explanation
+
+The phrase for an ascetic’s coverings, *tāpasācchādane*, is divided between two forms here.
+
+## 2.1551
+
+### Meaning
+
+Sita, dressed in silk, saw the bark intended for her to wear and took fright like a spotted doe at the sight of a snare.
+
+### Explanation
+
+The comparison catches her first reaction to the unfamiliar garment.
+
+## 2.1552
+
+### Meaning
+
+She took it in distress, looking almost ashamed, and addressed her husband, who resembled the king of the Gandharvas.
+
+### Explanation
+
+The splendour of her husband survives his change of dress.
+
+## 2.1553
+
+### Meaning
+
+With eyes full of tears, Sita, who knew duty and saw what it demanded, spoke to her husband, the very image of the Gandharva king,
+
+### Explanation
+
+This second introduction to her question adds the tears in her eyes and her understanding of duty.
+
+## 2.1554
+
+### Meaning
+
+“How do the sages who live in the forest tie on this bark?” Sita had no practice at it and kept getting confused.
+
+### Explanation
+
+Her uncertainty concerns the practical task of fastening the garment.
+
+## 2.1555
+
+### Meaning
+
+With one piece of bark around her neck and the other in her hand, Janaka’s daughter stood there embarrassed, at a loss what to do.
+
+### Explanation
+
+The scene pauses with one piece still loose in her hand.
+
+## 2.1556
+
+### Meaning
+
+Rama, foremost of those who uphold dharma, came to her quickly and tied the bark around Sita himself, over her silk.
+
+### Explanation
+
+He solves the immediate difficulty without asking her to remove the silk.
+
+## 2.1557
+
+### Meaning
+
+At the sight of Rama fastening the upper garment of bark on Sita, the women of the inner apartments shed tears.
+
+### Explanation
+
+Here *uttamam* is taken to indicate the upper piece of clothing.
+
+## 2.1558
+
+### Meaning
+
+Deeply distressed, they addressed Rama in his blazing splendour. “Child, this spirited woman has received no such order to live in the forest.
+
+### Explanation
+
+The women distinguish the command given to Rama from Sita’s choice to share it.
+
+## 2.1559
+
+### Meaning
+
+“While you are away in the lonely forest obeying your father, my lord, let us at least have the comfort of seeing her.
+
+### Explanation
+
+The women ask that Sita’s presence relieve the pain of Rama’s absence.
+
+## 2.1560
+
+### Meaning
+
+“My boy, go to the forest with Lakshmana to help you. This lovely woman should not have to live like an ascetic in the woods.
+
+### Explanation
+
+They propose that Lakshmana alone accompany his brother.
+
+## 2.1561
+
+### Meaning
+
+“Grant our request, son. Let radiant Sita stay. You yourself, ever devoted to duty, have no wish to stay now.
+
+### Explanation
+
+Rama’s commitment to leave is the one point on which the women expect no change.
+
+## 2.1562
+
+### Meaning
+
+Though Dasharatha’s son heard them speaking so, he went on fastening the bark with Sita, whose resolve matched his own.
+
+### Explanation
+
+The shared disposition of the couple explains why the appeals have no effect.
+
+## 2.1563
+
+### Meaning
+
+Seeing the pair of bark garments in her hands, Vasishtha, the king’s preceptor, stopped Sita and spoke to Kaikeyi,
+
+### Explanation
+
+The preceptor first checks Sita, then addresses the queen who gave her the garments.
+
+## 2.1564
+
+### Meaning
+
+“You go too far, foolish Kaikeyi, disgrace to your family. You have tricked the king and now you will not keep to the agreed limits.
+
+### Explanation
+
+For Vasishtha the terms of the promise itself set a boundary to what the queen may demand.
+
+## 2.1565
+
+### Meaning
+
+“Woman without decency, Queen Sita need not go to the forest. Sita will occupy the seat prepared for Rama.
+
+### Explanation
+
+Vasishtha proposes that Sita take the throne in her husband’s place.
+
+## 2.1566
+
+### Meaning
+
+“For every man who has taken a wife, his wife is his very self. Since she is Rama’s own self, she shall govern the earth.
+
+### Explanation
+
+The preceptor grounds Sita’s right to rule in the unity of husband and wife.
+
+## 2.1567
+
+### Meaning
+
+“But if Videha’s princess goes to the forest with Rama, we too shall follow, and this city will go with us.
+
+### Explanation
+
+The alternative to Sita’s rule is a city emptied of its inhabitants.
+
+## 2.1568
+
+### Meaning
+
+“The frontier guards too will go wherever Rama goes with his wife. The country will follow with its means of livelihood, the city with all its belongings.
+
+### Explanation
+
+Vasishtha extends the migration to the people on the very borders of the kingdom.
+
+## 2.1569
+
+### Meaning
+
+“Bharata and Shatrughna will dress in bark and roam the woods. Bharata will live beside his elder brother of Kakutstha’s house in the forest.
+
+### Explanation
+
+Even the son meant to benefit from the boon will take on the life of exile.
+
+## 2.1570
+
+### Meaning
+
+“Then rule all alone, wicked woman bent on harming the people. You will have an empty earth, its people gone, with the trees for company.
+
+### Explanation
+
+The trees are the last subjects left to the queen in this picture of her reign.
+
+## 2.1571
+
+### Meaning
+
+“Where Rama is no king there will be no kingdom. The forest where he makes his home will become the kingdom.
+
+### Explanation
+
+Rama’s presence determines where the political community will live.
+
+## 2.1572
+
+### Meaning
+
+“If Bharata is the king’s own son, he cannot rule a land his father has not given him, or behave as a son should towards you.
+
+### Explanation
+
+Vasishtha predicts that loyalty to his father will estrange Bharata from his mother.
+
+## 2.1573
+
+### Meaning
+
+“Even if you were to leap from the surface of the earth into the sky, he knows the ways of his father’s line and will act no differently.
+
+### Explanation
+
+The impossible leap measures how little Kaikeyi’s efforts can change her son’s conduct.
+
+## 2.1574
+
+### Meaning
+
+“So in your eagerness for your son’s advantage you have done what displeases him. There is no one in the world who is not devoted to Rama.
+
+### Explanation
+
+He counts Bharata among those most loyal to his brother.
+
+## 2.1575
+
+### Meaning
+
+“Today itself, Kaikeyi, you will see cattle, beasts of prey, deer and birds going with Rama and even the trees turning towards him.
+
+### Explanation
+
+Even the trees left behind as Kaikeyi’s subjects will turn to face Rama.
+
+## 2.1576
+
+### Meaning
+
+“Now take that bark away, queen, and give your daughter-in-law the finest ornaments. No garment of bark was prescribed for her.” So Vasishtha forbade her wearing it.
+
+### Explanation
+
+The preceptor distinguishes Sita’s freedom to travel from any obligation to dress as an ascetic.
+
+## 2.1577
+
+### Meaning
+
+“Daughter of the king of Kekaya, you asked that Rama alone live in the forest. Let her live there with Rama, adorned as she always is and keeping up her daily toilette.
+
+### Explanation
+
+Vasishtha addresses Kaikeyi by her royal birth as he insists on Sita’s right to the habits of a princess.
+
+## 2.1578
+
+### Meaning
+
+“Let the princess travel surrounded by the best carriages and attendants, with clothes and every fitting provision. She was left out of what you asked when the boons were granted.”
+
+### Explanation
+
+The repeated appeal to the terms of the boons denies Kaikeyi authority over Sita’s dress and escort.
+
+## 2.1579
+
+### Meaning
+
+Though the king’s teacher, foremost of Brahmins and unequalled in influence, spoke in this way, Sita never wavered. She longed to return her dear husband’s love.
+
+### Explanation
+
+Sita keeps to her decision even as Vasishtha releases her from any obligation under the boons.
+
+## 2.1580
+
+### Meaning
+
+As Sita put on bark like a woman with no protector, though her protector was there, all the people cried out, “Shame on you, Dasharatha!”
+
+### Explanation
+
+The crowd directs its outrage at the king while Rama himself helps Sita dress.
+
+## 2.1581
+
+### Meaning
+
+Grieved by that outcry, the king lost all desire to live and all faith in his own righteousness and good name.
+
+### Explanation
+
+The cry strikes at the very things the king hopes to preserve by keeping his pledge.
+
+## 2.1582
+
+### Meaning
+
+The king of Ikshvaku’s line heaved a hot sigh and said to his wife, “Kaikeyi, Sita must not go in a garment of kusha grass.
+
+### Explanation
+
+The king specifies the rough grass used for the covering here.
+
+## 2.1583
+
+### Meaning
+
+“She is delicate and young and has always known comfort. My teacher was right when he said she was unsuited to the forest.
+
+### Explanation
+
+Dasharatha takes up Vasishtha’s objection to imposing exile on Sita.
+
+## 2.1584
+
+### Meaning
+
+“Whom has this poor child ever wronged? The daughter of a great king stands dazed in the midst of the people, dressed in bark like some wandering nun.
+
+### Explanation
+
+The damaged question at the start is repeated more clearly in the king’s next appeal about Sita’s innocence.
+
+## 2.1585
+
+### Meaning
+
+“I never promised you that Janaka’s daughter would wear bark. Let the princess go to the forest in comfort, fully equipped, with all her jewels.
+
+### Explanation
+
+The opening is corrupt. The references to bark, a promise and the princess’s ornaments indicate the contrast the king intends.
+
+## 2.1586
+
+### Meaning
+
+“I, unworthy to live, made a cruel promise and bound myself to it. What you have taken up in your childish folly will consume me as the bamboo’s own blossom consumes it.
+
+### Explanation
+
+The image is of bamboo dying after it flowers. What the king brought forth himself now threatens his life.
+
+## 2.1587
+
+### Meaning
+
+“Even if Rama has done you some wrong, wicked woman, what injury has Videha’s daughter done you here, you vile creature?
+
+### Explanation
+
+The king grants the case against Rama only for the sake of the question. The word *pāpe*, wicked woman, is split in the text.
+
+## 2.1588
+
+### Meaning
+
+“What harm does Janaka’s daughter do you here, poor girl, with her gentle ways and eyes wide open like a doe’s?
+
+### Explanation
+
+The king returns to Sita’s gentleness and the startled look in her eyes.
+
+## 2.1589
+
+### Meaning
+
+“Is it not enough for you, wicked woman, to have Rama banished? What do you gain by committing these further wretched sins?
+
+### Explanation
+
+Forcing the clothing of exile on Sita adds an offence beyond the original demand.
+
+## 2.1590
+
+### Meaning
+
+“Queen, my promise went only as far as the words I heard you speak to Rama when he came here for his consecration.
+
+### Explanation
+
+The end of the line is broken. The words about consecration suggest Rama’s arrival at the palace expecting to be installed.
+
+## 2.1591
+
+### Meaning
+
+“But you want to go beyond that and go to hell, since you can look on even the princess of Mithila dressed in bark.”
+
+### Explanation
+
+The king takes Kaikeyi’s willingness to watch this scene as proof that she has exceeded the promise.
+
+## 2.1592
+
+### Meaning
+
+Lamenting like this, the great king saw no end to his sorrow. In utter misery he fell to the ground, overwhelmed by the calamity that had befallen his son.
+
+### Explanation
+
+The king’s collapse interrupts his protest against Sita’s treatment.
+
+## 2.1593
+
+### Meaning
+
+As his father sat with bowed head speaking in this way, Rama, ready to set out for the forest, said to him,
+
+### Explanation
+
+Rama’s last request concerns the mother he must leave behind.
+
+## 2.1594
+
+### Meaning
+
+“Righteous king, here is my mother, the honoured Kausalya. She is old and generous of heart. My lord, she does not reproach you.
+
+### Explanation
+
+Rama recalls Kausalya’s restraint in her dealings with the king.
+
+## 2.1595
+
+### Meaning
+
+“Giver of boons, show her still greater regard now. She has never known misfortune before, and without me she has fallen into a sea of sorrow.
+
+### Explanation
+
+Rama asks his father to increase his care as the queen loses the company of her son.
+
+## 2.1596
+
+### Meaning
+
+“Honour her, you who deserve honour yourself, so grief for her son will not overpower her. Thinking of me, poor woman, she may live on in your care.
+
+### Explanation
+
+The damaged verb after *yathā* seems to express the hope that she may escape the worst of her grief.
+
+## 2.1597
+
+### Meaning
+
+“You who are like great Indra, take such care of my mother who bore me that, wasted by grief while I am in the forest, she does not give up her life and go to Yama’s abode.”
+
+### Explanation
+
+The final request makes explicit what Rama fears. Yama’s dwelling is the realm of the dead.
+
+## 2.1598
+
+### Meaning
+
+The king heard Rama’s words and together with his wives saw him dressed as a sage. His senses deserted him.
+
+### Explanation
+
+The sight of Rama confirms how near the moment of departure is.
+
+## 2.1599
+
+### Meaning
+
+Burning with sorrow, he could not look back at Rama. When he did look at him, he was too wretched to reply.
+
+### Explanation
+
+The king struggles first to meet his son’s eyes and then to speak.
+
+## 2.1600
+
+### Meaning
+
+For a moment the mighty king seemed unaware of anything. Then in his grief, thinking only of Rama, the strong-armed king lamented,
+
+### Explanation
+
+His first words as he recovers are about what he might have done to deserve this loss.
+
+## 2.1601
+
+### Meaning
+
+“I must once have robbed many mothers of their young or done violence to living creatures. That must be why this has come upon me.
+
+### Explanation
+
+Dasharatha imagines a past act of cruelty that would mirror his separation from his child.
+
+## 2.1602
+
+### Meaning
+
+“Yet life will not leave the body before its time has come. Tormented as I am by Kaikeyi, there is no death for me.
+
+### Explanation
+
+The king takes his own survival as proof that death must await its appointed hour.
+
+## 2.1603
+
+### Meaning
+
+“Must I see my son standing before me, bright as fire, his two fine garments laid aside for the covering of an ascetic?
+
+### Explanation
+
+The opening *mo* is unclear. The contrast between the son’s radiance and his clothing carries the lament.
+
+## 2.1604
+
+### Meaning
+
+“All these people suffer for the sake of Kaikeyi alone. She has resorted to this deceit in pursuit of her own ends.”
+
+### Explanation
+
+The king sets the interests of one person against the distress of the whole gathering.
+
+## 2.1605
+
+### Meaning
+
+With these words, his eyes veiled in tears, he cried “Rama!” just once and could say no more.
+
+### Explanation
+
+His son’s name is the last word he can manage before falling silent.
+
+## 2.1606
+
+### Meaning
+
+A moment later the king came to himself again and, with both eyes full of tears, said to Sumantra,
+
+### Explanation
+
+He gathers himself to order the chariot for Rama’s journey.
+
+## 2.1607
+
+### Meaning
+
+“Harness the very best horses to the royal chariot and bring it here. Take this noble prince beyond the bounds of this country.
+
+### Explanation
+
+Sumantra is to drive Rama out of the settled territory of the kingdom.
+
+## 2.1608
+
+### Meaning
+
+“This, I suppose, is what they call the reward good men earn for their virtues, that a brave and righteous man is banished to the forest by his father and mother.”
+
+### Explanation
+
+Dasharatha speaks bitterly of the reward Rama’s good conduct has brought him.
+
+## 2.1609
+
+### Meaning
+
+Swift to act, Sumantra understood the king’s command, harnessed horses to a decorated chariot and brought it there.
+
+### Explanation
+
+The charioteer acts without further protest once he has his orders.
+
+## 2.1610
+
+### Meaning
+
+With joined palms the charioteer told the prince that the gold-trimmed chariot stood ready, drawn by the finest steeds.
+
+### Explanation
+
+Sumantra reports to the prince himself that they can leave.
+
+## 2.1611
+
+### Meaning
+
+The king, who knew what suited time and place, hurriedly summoned the officer in charge of the treasury and gave a firm order, honourable in every respect,
+
+### Explanation
+
+The king still has time to make provision for his daughter-in-law.
+
+## 2.1612
+
+### Meaning
+
+“Count up the years the princess of Videha will be away and bring fine clothes and choice ornaments for her at once, enough for them all.”
+
+### Explanation
+
+The king wants Sita supplied for the full fourteen years.
+
+## 2.1613
+
+### Meaning
+
+At the king’s command the officer went to the treasury, brought everything out and at once presented it all to Sita.
+
+### Explanation
+
+The entire provision passes straight into Sita’s hands.
+
+## 2.1614
+
+### Meaning
+
+Ready for the forest, the high-born princess of Videha decked her shapely limbs with those varied ornaments.
+
+### Explanation
+
+The word *sujāta* describes both Sita’s noble birth and the beauty of her limbs.
+
+## 2.1615
+
+### Meaning
+
+Beautifully adorned, the princess of Videha lit up that house as the radiance of the many-rayed sun lights the sky at dawn.
+
+### Explanation
+
+The first effect of the ornaments is the light filling the house she is about to leave.
+
+## 2.1616
+
+### Meaning
+
+Her mother-in-law put both arms around the princess of Mithila, who showed no sign of weakness. She pressed her nose to the crown of Sita’s head and said,
+
+### Explanation
+
+Smelling the crown of a child’s head is a gesture of parental affection.
+
+## 2.1617
+
+### Meaning
+
+“In all this world unfaithful women, though always honoured by those who love them, have no regard for a husband once he has fallen on hard times.
+
+### Explanation
+
+Kausalya introduces her counsel to Sita with a warning about marital fidelity in adversity.
+
+## 2.1618
+
+### Meaning
+
+“Such is the nature of women. After enjoying happiness, at the slightest misfortune they go astray and even desert their husbands.
+
+### Explanation
+
+Kausalya broadens the warning into a judgement about women in general.
+
+## 2.1619
+
+### Meaning
+
+“Young women are false by nature, fickle, hard to fathom at heart, intent on evil. In a single instant they lose affection.
+
+### Explanation
+
+The speed with which affection can change is the point of the closing phrase.
+
+## 2.1620
+
+### Meaning
+
+“Neither family nor kindness done, learning, gifts nor attentive care can hold a woman’s heart. Their hearts are inconstant.
+
+### Explanation
+
+Kausalya lists the ties she thinks may fail under pressure.
+
+## 2.1621
+
+### Meaning
+
+“But for virtuous women firm in good conduct, truth, sacred learning and self-control, the husband alone stands above all else as the highest source of purity.
+
+### Explanation
+
+She now describes the women she holds up as examples for Sita.
+
+## 2.1622
+
+### Meaning
+
+“Do not look down on my son because he has been banished. Rich or poor, let him be your god.”
+
+### Explanation
+
+Her counsel comes back to the loss of Rama’s worldly position.
+
+## 2.1623
+
+### Meaning
+
+Sita understood the words of duty and practical wisdom addressed to her. Standing before her mother-in-law with palms joined, she answered,
+
+### Explanation
+
+Her gesture shows the respect with which she receives the advice.
+
+## 2.1624
+
+### Meaning
+
+“I shall do all that my honoured lady instructs me to do. I know how to behave towards my husband. I have been taught it too.
+
+### Explanation
+
+Sita speaks of knowledge she already has as well as instruction she has received.
+
+## 2.1625
+
+### Meaning
+
+“My lady should not put me on a level with the wicked. I can no more depart from duty than the light can leave the moon.
+
+### Explanation
+
+The moon and its radiance express the inseparability of Sita and her duty.
+
+## 2.1626
+
+### Meaning
+
+“No one can play a vina without strings. A chariot cannot run without wheels. A woman without a husband cannot thrive in happiness even if she has a hundred sons.
+
+### Explanation
+
+Sita uses two objects deprived of what makes them work to express the place of a husband in a woman’s life.
+
+## 2.1627
+
+### Meaning
+
+“A father gives within limits, a mother within limits, a son within limits. What woman would not honour a husband who gives without limit?
+
+### Explanation
+
+The repetition of *mitam*, measured, prepares for *amita*, beyond measure.
+
+## 2.1628
+
+### Meaning
+
+“My lady, as a woman of good standing with this understanding of what is greater and lesser in the teachings on duty, why should I slight him? A husband is a woman’s god.”
+
+### Explanation
+
+Sita closes with the very principle with which Kausalya ended her counsel.
+
+## 2.1629
+
+### Meaning
+
+Sita’s words went straight to Kausalya’s heart. The pure-hearted queen suddenly shed tears born of grief and joy together.
+
+### Explanation
+
+She faces the separation from her son with new assurance of Sita’s devotion.
+
+## 2.1630
+
+### Meaning
+
+Rama, deeply versed in duty, approached his mother, held in such honour among his mothers, and spoke with joined palms,
+
+### Explanation
+
+Rama turns first to Kausalya in the gathering of his father’s wives.
+
+## 2.1631
+
+### Meaning
+
+“Mother, do not grieve. Look after my father. My time in the forest will soon come to an end.
+
+### Explanation
+
+Having asked his father to care for Kausalya, Rama now entrusts his father to her.
+
+## 2.1632
+
+### Meaning
+
+“Nine years and five will pass as though you slept. You will see me back here safe and sound, surrounded by friends.”
+
+### Explanation
+
+Rama makes the fourteen years seem as brief as a single sleep.
+
+## 2.1633
+
+### Meaning
+
+When he had said these few well-chosen words to his own mother, he looked around and saw his three hundred and fifty mothers.
+
+### Explanation
+
+The number is given as three hundreds and half a hundred. Rama regards his father’s wives as mothers.
+
+## 2.1634
+
+### Meaning
+
+Dasharatha’s son joined his palms and addressed those grieving mothers too with words befitting his duty,
+
+### Explanation
+
+The gesture he made to Kausalya is repeated before all the queens.
+
+## 2.1635
+
+### Meaning
+
+“Whatever harsh thing I may have done out of familiarity or ignorance, forgive me for it, all of you. I take my leave of you.”
+
+### Explanation
+
+His farewell begins with a request for forgiveness for the offences of everyday life together.
+
+## 2.1636
+
+### Meaning
+
+All those women, their minds overcome with sorrow, heard Rama’s composed words, so full of a sense of duty.
+
+### Explanation
+
+The calm of his farewell contrasts with the grief of his listeners.
+
+## 2.1637
+
+### Meaning
+
+As Rama spoke, a cry rose from the king’s wives like the call of female cranes.
+
+### Explanation
+
+The separate voices blend into a single long cry.
+
+## 2.1638
+
+### Meaning
+
+Dasharatha’s house had once resounded like thunder with muraja and panava drums. Now disaster had struck. The house was full of wailing and lamentation, sunk in misery.
+
+### Explanation
+
+The sounds of celebration once heard in the palace give way to the cries of the bereaved.
+
+## 2.1639
+
+### Meaning
+
+Then Rama, Sita and Lakshmana, palms joined, bowed at the king’s feet. With heavy hearts they circled him, keeping him on their right.
+
+### Explanation
+
+The three take their leave together with a respectful clockwise circuit of the king.
+
+## 2.1640
+
+### Meaning
+
+Having obtained his leave, Rama, who knew his duty, bowed with Sita to his mother, dazed with grief.
+
+### Explanation
+
+Permission from the king precedes the farewell to Kausalya.
+
+## 2.1641
+
+### Meaning
+
+Lakshmana followed close behind his brother and bowed to Kausalya. Then he clasped the feet of his own mother Sumitra.
+
+### Explanation
+
+Lakshmana honours his elder brother’s mother before turning to his own.
+
+## 2.1642
+
+### Meaning
+
+As strong-armed Lakshmana bowed, Sumitra, weeping, drew her face to the crown of her son’s head. Wishing him well, she said,
+
+### Explanation
+
+Sumitra gives the same affectionate greeting that Kausalya gave Sita.
+
+## 2.1643
+
+### Meaning
+
+“You have my leave to live in the forest, my son, so devoted are you to those you love. Never neglect your brother Rama as he goes on his way.
+
+### Explanation
+
+The opening *sṛṣṭaḥ* can mean sent forth or created. Here Sumitra gives Lakshmana leave to accompany Rama.
+
+## 2.1644
+
+### Meaning
+
+“In trouble or in prosperity, he is your refuge, blameless son. It is the duty of good people in this world to follow the will of their elders.
+
+### Explanation
+
+Rama’s authority as elder brother holds through both extremes of fortune.
+
+## 2.1645
+
+### Meaning
+
+“This is the way of life that has always befitted our house, giving generously, taking the vows of sacrifice and laying down one’s body in battle.”
+
+### Explanation
+
+Sumitra recalls what the royal house asks of its members in ritual and in war.
+
+## 2.1646
+
+### Meaning
+
+Having spoken so to Lakshmana, ready to leave and full of love for Rama, Sumitra kept saying, “Go, go!
+
+### Explanation
+
+Her repeated command urges on a son who is already prepared for the journey.
+
+## 2.1647
+
+### Meaning
+
+“See Dasharatha in Rama. See me in Janaka’s daughter. See Ayodhya in the wilderness. Go happily, my child.”
+
+### Explanation
+
+Sumitra gives Lakshmana a father, a mother and a home to take with him into exile.
+
+## 2.1648
+
+### Meaning
+
+Then Sumantra, courteous and versed in the forms of courtesy, addressed Rama with joined palms as Matali would address Indra,
+
+### Explanation
+
+Matali is Indra’s charioteer. The comparison honours both the driver and his passenger.
+
+## 2.1649
+
+### Meaning
+
+“Prince of great renown, may all go well with you. Mount the chariot. Rama, I shall take you quickly wherever you direct me.
+
+### Explanation
+
+The charioteer leaves the choice of destination to Rama.
+
+## 2.1650
+
+### Meaning
+
+“You must live fourteen years in the forest. It is time to begin those years the queen has laid upon you.”
+
+### Explanation
+
+Sumantra marks the journey as the beginning of the term set by Kaikeyi.
+
+## 2.1651
+
+### Meaning
+
+Beautiful Sita put on her ornaments and gladly climbed into the sun-bright chariot.
+
+### Explanation
+
+Her delight at boarding the chariot fulfils her wish to go with Rama.
+
+## 2.1652
+
+### Meaning
+
+The brothers stowed the various weapons and their armour in the chariot, together with the shield and the basket.
+
+### Explanation
+
+The word *kaṭhina* appears to name a carrying basket. The line about loading the chariot recurs at 2.1654.
+
+## 2.1653
+
+### Meaning
+
+Sita’s father-in-law had reckoned the length of her forest stay and given her clothes and jewellery to take as she followed her husband.
+
+### Explanation
+
+The gifts are recalled here between two descriptions of the brothers loading their weapons.
+
+## 2.1654
+
+### Meaning
+
+The brothers stowed their array of weapons and their armour in the chariot, together with the shield and the basket.
+
+### Explanation
+
+Where the earlier line has *jātāni*, kinds, this one has *jālāni*, collections.
+
+## 2.1655
+
+### Meaning
+
+When Sumantra saw both brothers aboard with Sita as the third, he urged on the fine horses boldly. They were as swift as the wind.
+
+### Explanation
+
+All three travellers are in place before the chariot moves.
+
+## 2.1656
+
+### Meaning
+
+As Rama set out for the great forest for many a long night, a stupor fell over the city. The people’s strength failed them.
+
+### Explanation
+
+The repeated *mūrcchā* evokes a faint coming over the whole city and its people.
+
+## 2.1657
+
+### Meaning
+
+The city was in turmoil and confusion. Elephants in rut raged, horses jingled and clattered, and a great roar filled the streets.
+
+### Explanation
+
+Even the animals contribute to the uproar surrounding the departure.
+
+## 2.1658
+
+### Meaning
+
+Then the whole city, children and old people alike, in the greatest distress ran towards Rama as a man tormented by heat runs to water.
+
+### Explanation
+
+The comparison turns the move towards Rama into a search for relief.
+
+## 2.1659
+
+### Meaning
+
+Clinging to the sides and back of the chariot, faces turned towards him and wet with tears, all of them in misery called out to the driver,
+
+### Explanation
+
+The plea for the reins to be drawn in identifies the person they address.
+
+## 2.1660
+
+### Meaning
+
+“Charioteer, draw in the horses’ reins. Go slowly, slowly. Let me see Rama’s face. Soon we shall hardly have a chance to see it.
+
+### Explanation
+
+Each speaker asks for a last look in the first person singular before speaking for them all.
+
+## 2.1661
+
+### Meaning
+
+“Rama’s mother must have a heart of iron, no doubt of it. How else can it keep from breaking when her son, like a child of the gods, goes to the forest?
+
+### Explanation
+
+The people wonder how Kausalya can survive this parting.
+
+## 2.1662
+
+### Meaning
+
+“Happy the princess of Videha, who has fulfilled her duty and followed her husband like his shadow. Devoted to dharma, she never leaves him, any more than sunlight leaves Meru.
+
+### Explanation
+
+The crowd finds two images for Sita’s constancy, a shadow and the light on the mountain.
+
+## 2.1663
+
+### Meaning
+
+“Ah, Lakshmana, you have your heart’s desire! You will serve your godlike brother, who always speaks so kindly.
+
+### Explanation
+
+The people envy Lakshmana the chance to stay with the departing prince.
+
+## 2.1664
+
+### Meaning
+
+“To follow him is a great achievement for you, a great rise in fortune and the very road to heaven.”
+
+### Explanation
+
+Serving his brother in exile appears to them a greater privilege than staying in the capital.
+
+## 2.1665
+
+### Meaning
+
+As they said this they could no longer hold back their tears. Then the king, sick at heart, surrounded by the grieving women,
+
+### Explanation
+
+The text starts to describe the king here and repeats the entire phrase at the start of the next verse.
+
+## 2.1666
+
+### Meaning
+
+then the king, sick at heart, surrounded by the grieving women, came out of the house saying, “I must see my dear son.”
+
+### Explanation
+
+Dasharatha leaves the palace to catch another glimpse of Rama.
+
+## 2.1667
+
+### Meaning
+
+Ahead of him rose the loud sound of women weeping, like the cries of cow elephants when a great bull is caught and bound.
+
+### Explanation
+
+The cry of the herd echoes the distress of the royal women at their separation from Rama.
+
+## 2.1668
+
+### Meaning
+
+His father, the glorious king of Kakutstha’s line, looked as he sank down like the full moon overtaken at the appointed hour by an eclipse.
+
+### Explanation
+
+Even in his collapse the king retains the likeness of the full moon.
+
+## 2.1669
+
+### Meaning
+
+Glorious Rama, Dasharatha’s son, whose mind none could fathom, urged the charioteer, “Drive on quickly.”
+
+### Explanation
+
+The order to hurry comes just when the king most wants to see his son.
+
+## 2.1670
+
+### Meaning
+
+“Go!” Rama told the charioteer. “Stop!” cried the people. On the road, pressed from both sides, the driver could not do both.
+
+### Explanation
+
+The same two commands will come from Rama and his father.
+
+## 2.1671
+
+### Meaning
+
+As strong-armed Rama left, the dust on the ground settled under the falling tears of the townspeople.
+
+### Explanation
+
+The crowd weeps enough to lay the dust of the road.
+
+## 2.1672
+
+### Meaning
+
+As Rama departed, the city was spent with weeping and tears, crying “Alas! Alas!” Distraught beyond endurance, it lay in a daze.
+
+### Explanation
+
+The whole city takes on the exhaustion of its grieving inhabitants.
+
+## 2.1673
+
+### Meaning
+
+Tears born of anguish flowed from the women’s eyes like water from lotuses shaken by the stir of fish.
+
+### Explanation
+
+The movement beneath the surface sets drops rolling from the flowers.
+
+## 2.1674
+
+### Meaning
+
+Seeing the whole city of one mind, the glorious king fell in his grief like a tree cut through at the root.
+
+### Explanation
+
+The united response of the people brings Dasharatha to the ground.
+
+## 2.1675
+
+### Meaning
+
+Then a roar went up behind Rama as people saw the king sink down in terrible distress.
+
+### Explanation
+
+The sound carries news of the king’s fall to those travelling ahead.
+
+## 2.1676
+
+### Meaning
+
+Some cried, “Alas, Rama!” Others called out for Rama’s mother. They lamented for the great royal household now loud with cries.
+
+### Explanation
+
+The cries name both the son who is leaving and the mother who remains.
+
+## 2.1677
+
+### Meaning
+
+Rama looked back and saw the despairing king, his mind bewildered, and his own mother following along the road.
+
+### Explanation
+
+Both parents are now on the road behind the chariot.
+
+## 2.1678
+
+### Meaning
+
+Like a colt held by a rope looking towards its mother, Rama, drawn tight by the bonds of duty, could not look up openly.
+
+### Explanation
+
+The word for a rope or noose links the tethered colt to the prince constrained by dharma.
+
+## 2.1679
+
+### Meaning
+
+They were on foot, those two who deserved a carriage, who deserved no hardship and were used to comfort. Seeing them, he urged the driver, “Go quickly!”
+
+### Explanation
+
+The spectacle of his parents walking behind him hastens his decision to leave.
+
+## 2.1680
+
+### Meaning
+
+That tiger among men could no more bear the painful sight of his father and mother than an elephant can bear the prick of the goad.
+
+### Explanation
+
+The pain of seeing them is felt as a physical wound.
+
+## 2.1681
+
+### Meaning
+
+Rama’s mother ran towards him like a loving cow hurrying back to the stall for the calf tethered there.
+
+### Explanation
+
+The earlier image of a tethered young animal is now seen from the mother’s side.
+
+## 2.1682
+
+### Meaning
+
+There was Kausalya, weeping as she ran after the chariot, crying, “Rama, Rama! Ah, Sita! Lakshmana!”
+
+### Explanation
+
+The mother calls each of the three travellers by name as she runs.
+
+## 2.1683
+
+### Meaning
+
+Again and again he looked at his mother, tears streaming from her eyes for Rama, Lakshmana and Sita, her steps almost like a dance.
+
+### Explanation
+
+Her unsteady movements are seen from the moving chariot.
+
+## 2.1684
+
+### Meaning
+
+“Stop!” cried the king. “Go, go!” cried Rama. Sumantra felt as though he were caught between two wheels.
+
+### Explanation
+
+The driver is torn between the authority of the king and that of his passenger.
+
+## 2.1685
+
+### Meaning
+
+Rama told him, “Even if the king reproaches you, tell him, ‘I did not hear.’ The worst thing about grief is to prolong it.”
+
+### Explanation
+
+Rama gives Sumantra both an answer for his father and a reason to drive on.
+
+## 2.1686
+
+### Meaning
+
+The charioteer did as Rama said. Taking leave of the people, he urged the horses on at speed though they were already moving.
+
+### Explanation
+
+The driver has chosen which command to follow.
+
+## 2.1687
+
+### Meaning
+
+The king’s retinue turned back after circling Rama in reverence. But in thought and in the rush of their tears the people did not turn back.
+
+### Explanation
+
+The contrast is between turning back in body and continuing to follow Rama in spirit. The closing *mānuṣam* is awkward here.
+
+## 2.1688
+
+### Meaning
+
+“If you wish to see someone return, you should not follow him too far.” So the ministers counselled the great king Dasharatha.
+
+### Explanation
+
+A short maxim gives the king a reason to stop if he hopes for Rama’s return.
+
+## 2.1689
+
+### Meaning
+
+Hearing their excellent advice, the miserable king stood still with his wives. His limbs streamed with sweat and his face was desolate as he watched his son.
+
+### Explanation
+
+The king has stopped walking. His eyes continue to follow the chariot.
+
+## 2.1690
+
+### Meaning
+
+As that tiger among men departed with joined palms, a cry of anguish rose from the women in the inner apartments.
+
+### Explanation
+
+The scene returns from the road to the women left behind in the palace.
+
+## 2.1691
+
+### Meaning
+
+“Where can he be going, the protector who was the hope and refuge of these poor, weak people with no one to look after them?
+
+### Explanation
+
+The question about his destination is also a question about who will care for his dependants.
+
+## 2.1692
+
+### Meaning
+
+“He never loses his temper even when abused. He avoids what provokes anger, calms all who are angry and shares their grief. Where is he going?
+
+### Explanation
+
+The women recall both his control over his own anger and his power to soothe others.
+
+## 2.1693
+
+### Meaning
+
+“He treats us just as he treats his mother Kausalya. Where is that radiant, noble man going?
+
+### Explanation
+
+The other queens speak of the respect he showed them as mothers.
+
+## 2.1694
+
+### Meaning
+
+“Driven to the forest by the king under Kaikeyi’s torment, where does he go, the saviour of these people and of the world?
+
+### Explanation
+
+The women trace Rama’s departure to the pressure Kaikeyi put on the king.
+
+## 2.1695
+
+### Meaning
+
+“Ah, the king has lost his senses! He will send Rama to live in the forest, Rama who is righteous, pledged to truth and dear to every living being.”
+
+### Explanation
+
+The closing verb is unusual for sending someone away. The preceding words about the king’s command guide the sense here.
+
+## 2.1696
+
+### Meaning
+
+All the queens, like cows bereft of their calves, wept in their anguish and cried aloud.
+
+### Explanation
+
+The comparison with a cow parted from her calf now embraces all the queens.
+
+## 2.1697
+
+### Meaning
+
+Already burning with sorrow for his son, the king heard that terrible cry of pain from the inner apartments and fell into deeper misery.
+
+### Explanation
+
+The sound from inside the palace adds to the king’s own grief.
+
+## 2.1698
+
+### Meaning
+
+No offerings were poured into the sacred fires. The sun disappeared. Elephants dropped their mouthfuls of food and cows would not let their calves drink.
+
+### Explanation
+
+The interruption of ritual is followed by changes in the sky and in the animals’ habits.
+
+## 2.1699
+
+### Meaning
+
+Elephants dropped their mouthfuls of food and cows would not let their calves drink. Even a mother receiving her firstborn son felt no joy.
+
+### Explanation
+
+The text repeats the line about the animals before turning to a human mother.
+
+## 2.1700
+
+### Meaning
+
+Trishanku, red-limbed Mars, Jupiter and Mercury too, all the heavenly bodies stood in ominous array about the moon.
+
+### Explanation
+
+The name *Lohitāṅga*, red-limbed, singles out Mars by colour. The sky is described as an omen.
+
+## 2.1701
+
+### Meaning
+
+The stars had lost their fire and the planets their brilliance. The stars of Vishakha showed through the sky as if wreathed in smoke.
+
+### Explanation
+
+Vishakha is the one lunar mansion singled out in the darkened sky.
+
+## 2.1702
+
+### Meaning
+
+When Rama went away to the forest the city heaved like a great ocean whipped up by a storm wind.
+
+### Explanation
+
+The city itself seems to move under the shock of his departure.
+
+## 2.1703
+
+### Meaning
+
+Every quarter was in confusion, as though wrapped in darkness. No planet, no star, nothing at all shone out.
+
+### Explanation
+
+The earlier dimming of the lights in the sky gives way to complete darkness.
+
+## 2.1704
+
+### Meaning
+
+All at once the entire population of the city sank into despair. No one gave a thought to food or recreation.
+
+### Explanation
+
+The ordinary pursuits of a day in Ayodhya have lost their appeal.
+
+## 2.1705
+
+### Meaning
+
+Racked by wave after wave of grief, sighing long and often, all the people of Ayodhya mourned for their king.
+
+### Explanation
+
+Their pity now extends to the ruler who must endure the loss of his son.
+
+## 2.1706
+
+### Meaning
+
+The people on the royal road had faces blurred with tears. No one looked happy. Every one of them was lost in grief.
+
+### Explanation
+
+The royal road that had filled for the coronation now holds a grieving crowd.
+
+## 2.1707
+
+### Meaning
+
+No cool wind blew. The moon lost its gentle aspect. The sun gave the world no warmth. Everything was in disorder.
+
+### Explanation
+
+Wind, moon and sun have each ceased to provide their familiar comfort.
+
+## 2.1708
+
+### Meaning
+
+The women’s sons, husbands and brothers wanted nothing. Everyone abandoned everything and thought of Rama alone.
+
+### Explanation
+
+The compact expression with *strīṇām*, “of the women,” links the list of family relationships.
+
+## 2.1709
+
+### Meaning
+
+All Rama’s friends lay dazed beneath the weight of their sorrow. They did not leave their beds.
+
+### Explanation
+
+The verb written *juhus* appears to mean “left” here, with the bed as its object.
+
+## 2.1710
+
+### Meaning
+
+Bereft of great-hearted Rama, Ayodhya shook terribly, like the earth with all its mountains bereft of Indra. Burdened by fear, the city roared with its elephants, warriors and troops of horses.
+
+### Explanation
+
+The last comparison sets the city and all its forces beside a world deprived of its divine protector.
+
+## 2.1711
+
+### Meaning
+
+As long as he could see the shape of the dust cloud rising behind Rama, the best of Ikshvaku’s line never drew his eyes away.
+
+### Explanation
+
+Dust marks the course of the chariot after the travellers themselves have grown distant.
+
+## 2.1712
+
+### Meaning
+
+As long as the king could see his dear and deeply righteous son, he seemed to grow taller on the earth at the sight of him.
+
+### Explanation
+
+The construction with *vyavardhata*, “grew,” is incomplete. The image seems to be of the king stretching up to keep Rama in view.
+
+## 2.1713
+
+### Meaning
+
+When the king could no longer see even the dust behind Rama, grief and despair brought him down to the ground.
+
+### Explanation
+
+The loss of that last visible trace ends his effort to remain standing.
+
+## 2.1714
+
+### Meaning
+
+Queen Kausalya went to his right arm and Kaikeyi, so fond of Bharata, came to his left side.
+
+### Explanation
+
+Both wives move to help the fallen king.
+
+## 2.1715
+
+### Meaning
+
+The king, a man versed in statecraft, righteousness and discipline, saw Kaikeyi and spoke to her, his senses shaken,
+
+### Explanation
+
+The usual qualities of the king frame a speech made in extreme distress.
+
+## 2.1716
+
+### Meaning
+
+“Kaikeyi, woman of evil conduct, do not touch me. I have no wish to see you. You are no wife of mine, no kin of mine.
+
+### Explanation
+
+He refuses her help as he breaks the bonds of marriage and kinship in words.
+
+## 2.1717
+
+### Meaning
+
+“Those who depend on you have no claim on me, nor I on them. You have deserted duty for your own advantage alone. I desert you.
+
+### Explanation
+
+The repeated verb of abandonment makes his rejection of her answer her rejection of duty.
+
+## 2.1718
+
+### Meaning
+
+“I renounce every bond I made when I took your hand and led you around the fire, both in this world and in the next.
+
+### Explanation
+
+Taking the hand and going round the sacred fire recall the acts by which they were married.
+
+## 2.1719
+
+### Meaning
+
+“If Bharata is pleased to receive this enduring kingdom, may no offering he makes to me as his departed father ever reach me.”
+
+### Explanation
+
+The curse on the son’s offerings is conditional on Bharata’s satisfaction at receiving the throne.
+
+## 2.1720
+
+### Meaning
+
+Then Queen Kausalya, herself wasted by grief, raised the king from the dust that covered him and turned back.
+
+### Explanation
+
+Kausalya is the wife who helps the king to his feet.
+
+## 2.1721
+
+### Meaning
+
+The righteous king thought of his son living as an ascetic and burned with remorse as though he had deliberately killed a Brahmin or touched fire with his bare hand.
+
+### Explanation
+
+One comparison conveys guilt, the other the burning sensation of remorse.
+
+## 2.1722
+
+### Meaning
+
+Again and again the king turned back and faltered in the tracks of the chariot. His face had lost its brightness, like the sun in eclipse.
+
+### Explanation
+
+Where the crowd’s tears had settled the dust, the chariot tracks still mark Rama’s path.
+
+## 2.1723
+
+### Meaning
+
+Remembering his dear son, he lamented in his anguish. When he realised that Rama had reached the edge of the city, he said,
+
+### Explanation
+
+At the boundary of Ayodhya the king can only imagine what lies ahead for his son.
+
+## 2.1724
+
+### Meaning
+
+“I can see in the road the hoofprints of the fine horses carrying my son. That noble son himself I cannot see.
+
+### Explanation
+
+The same verb for seeing appears twice, first of the tracks, then of the absent traveller.
+
+## 2.1725
+
+### Meaning
+
+“Somewhere today he will surely take shelter at the foot of a tree and lie down to sleep with a piece of wood or a stone beneath his head.
+
+### Explanation
+
+The king supplies the details of a bed his son has yet to make.
+
+## 2.1726
+
+### Meaning
+
+“Poor boy, he will rise from the ground covered in dust, breathing hard like a great bull elephant coming up from a spring.
+
+### Explanation
+
+The sight of a bull elephant emerging from water suggests the heavy breath and effort of rising.
+
+## 2.1727
+
+### Meaning
+
+“Poor boy, he will rise from the ground covered in dust, breathing hard like a great bull elephant coming up from a spring.
+
+### Explanation
+
+This verse repeats the preceding one. Words for the spring and the bull elephant run across the divisions in the second line.
+
+## 2.1728
+
+### Meaning
+
+“People who roam the woods will surely see long-armed Rama rise and go his way, the protector of the world with no one to protect him.
+
+### Explanation
+
+The shared word *nātha*, protector, makes the reversal of Rama’s position especially sharp.
+
+## 2.1729
+
+### Meaning
+
+“Kaikeyi, have your wish! Live in the kingdom as a widow. Today she will go to the forest, worn out by treading on thorns.
+
+### Explanation
+
+The line shifts abruptly from Kaikeyi to an unnamed woman, apparently Sita. The address to Kaikeyi recurs at 2.1731.
+
+## 2.1730
+
+### Meaning
+
+“She knows nothing of the woods. Surely she will be terrified when she hears the deep, hair-raising roar of wild beasts.
+
+### Explanation
+
+The form after *śvāpada*, wild animal, is damaged. The verb “hear” and the adjectives suggest the sound of the animals.
+
+## 2.1731
+
+### Meaning
+
+“Kaikeyi, have your wish! Live in the kingdom as a widow. I cannot bear to live without that tiger among men.”
+
+### Explanation
+
+The king explains why he has spoken of Kaikeyi as a widow.
+
+## 2.1732
+
+### Meaning
+
+So the king lamented as he entered the finest of cities, surrounded by a crowd, like a man returning from a funeral bath to a house of mourning.
+
+### Explanation
+
+The comparison evokes the bath taken after attending the dead. The exact sense of *ariṣṭam* here is uncertain.
+
+## 2.1733
+
+### Meaning
+
+The king saw the whole city, its squares and doorways empty, its shops and shrines shut, its people weary, weak and grieving, its broad highways thinly thronged. Thinking only of Rama, he entered his palace lamenting, like the sun going behind a cloud.
+
+### Explanation
+
+The empty streets lead into an image of the king’s own light disappearing.
+
+## 2.1734
+
+### Meaning
+
+Without Rama, the princess of Videha and Lakshmana, the palace was like a great still lake from which Garuda had carried off the serpents.
+
+### Explanation
+
+The stillness of the lake follows the removal of the creatures that lived in its depths. Suparna is Garuda, the great bird.
+
+## 2.1735
+
+### Meaning
+
+Then, lamenting in a choking voice, the king uttered a few pitiful words, so faint and low that their meaning was barely clear.
+
+### Explanation
+
+His voice has almost gone by the time he can ask where he wants to be taken.
+
+## 2.1736
+
+### Meaning
+
+“Take me quickly to the house of Kausalya, Rama’s mother.” The palace ushers led the king away as he spoke.
+
+### Explanation
+
+The king chooses to be with the mother of the son whose absence he feels so keenly.
+
+## 2.1737
+
+### Meaning
+
+The ushers led the king as he spoke and respectfully settled him there in Kausalya’s house.
+
+### Explanation
+
+The first half repeats the action of the ushers before giving the destination.
+
+## 2.1738
+
+### Meaning
+
+Even after he entered Kausalya’s apartments and climbed onto the bed, his mind was still in turmoil.
+
+### Explanation
+
+Resting his body gives the king no rest of mind.
+
+## 2.1739
+
+### Meaning
+
+The king saw the house bereft of both his sons and of his daughter-in-law as well, like the sky that has lost its moon.
+
+### Explanation
+
+The darkened sky returns as an image of the palace without all three travellers.
+
+## 2.1740
+
+### Meaning
+
+At that sight the mighty king raised his arm and cried in a loud voice, “Ah, Rama! You are leaving me!
+
+### Explanation
+
+The gesture reaches out to the son who is already beyond the city.
+
+## 2.1741
+
+### Meaning
+
+“How happy those fortunate men will be who live to see that day, who will see Rama come back and take him into their arms!”
+
+### Explanation
+
+The king speaks of the reunion as a joy others may live to see.
+
+## 2.1742
+
+### Meaning
+
+Night came, like the night of his own death. At midnight Dasharatha said to Kausalya,
+
+### Explanation
+
+The damaged phrase containing *kālarātri* likens the darkness to a last night of life.
+
+## 2.1743
+
+### Meaning
+
+“My sight followed Rama and even now it has not come back. I cannot see you, Kausalya. Please touch me with your hand.”
+
+### Explanation
+
+He asks for the certainty of touch where his sight fails him.
+
+## 2.1744
+
+### Meaning
+
+The queen saw the king on his bed, his thoughts still fixed on Rama. In still greater distress she sat close beside him, sighing deeply, and broke into bitter lament.
+
+### Explanation
+
+The syllable *upa* is repeated around the words for sitting down in this text. Kausalya now takes her place beside the king.
+
+## 2.1745
+
+### Meaning
+
+Seeing the king sunk in sorrow on his bed, Kausalya, herself in anguish over her son, addressed the lord of the earth,
+
+### Explanation
+
+Kausalya’s grief for Rama now finds voice beside her husband.
+
+## 2.1746
+
+### Meaning
+
+“Descendant of Raghu, tiger among men, Kaikeyi has spread her poison like a fork-tongued snake. Now she will roam about like a serpent that has shed its skin.
+
+### Explanation
+
+The opening *rāghavo* is taken as an address to the king alongside “tiger among men.”
+
+## 2.1747
+
+### Meaning
+
+“The fortunate queen has banished Rama and gained her desire. At ease herself, she will frighten me all the more, like a venomous snake in the house.
+
+### Explanation
+
+The snake that moves freely is now inside the home Kausalya must share with her rival.
+
+## 2.1748
+
+### Meaning
+
+“If only Rama could stay at home, even if he had to beg through the city for food! Better even to give my son away as a slave, if that was your will.
+
+### Explanation
+
+The syntax of *kāmakāraḥ*, “acting at will,” is difficult. Kausalya imagines even servitude as preferable to exile.
+
+## 2.1749
+
+### Meaning
+
+“Kaikeyi has cast Rama down from his position just as she pleased and allotted him to the Rakshasas like their share of an offering set out by a keeper of the sacred fire on a holy day.
+
+### Explanation
+
+In Kausalya’s eyes exile exposes her son to the Rakshasas as directly as an offering made to them.
+
+## 2.1750
+
+### Meaning
+
+“Surely that hero with the gait of a lordly elephant, that mighty bowman, is entering the forest now with his wife and Lakshmana.
+
+### Explanation
+
+The mother pictures Rama’s familiar stride in a place she cannot see.
+
+## 2.1751
+
+### Meaning
+
+“What will become of them in the forest? They have never known hardship, yet at Kaikeyi’s wish and with your consent they have been cast out to live in the woods.
+
+### Explanation
+
+Kausalya holds Dasharatha responsible for consenting to the exile.
+
+## 2.1752
+
+### Meaning
+
+“These poor young people, deprived of their jewels and banished just when life should bear fruit for them, how will they live on meals of roots and fruit?
+
+### Explanation
+
+The word for fruit first means the rewards of youth and then the food they must gather.
+
+## 2.1753
+
+### Meaning
+
+“If only that blessed moment would come now and end my grief, when I could see Rama here with his wife and brother!
+
+### Explanation
+
+Kausalya’s thoughts turn from the first hours of exile to the moment of return.
+
+## 2.1754
+
+### Meaning
+
+“When will glorious Ayodhya, at the mere news that the two heroes are here, fill with happy people and wear a garland of flags raised high?
+
+### Explanation
+
+The flags make a garland for the whole city before the people even see the princes.
+
+## 2.1755
+
+### Meaning
+
+“When will the city rejoice to see those two tigers among men back from the wilderness, swelling with delight like the sea at the turn of the moon?
+
+### Explanation
+
+The tide supplies Kausalya’s image for an entire city rising in joy.
+
+## 2.1756
+
+### Meaning
+
+“When will the strong-armed hero enter Ayodhya with Sita before him in the chariot, like a bull with a young cow in front of him?
+
+### Explanation
+
+She imagines the order in which the couple will appear on their return.
+
+## 2.1757
+
+### Meaning
+
+“When will thousands of people on the royal road shower my two sons, those conquerors of enemies, with parched grain as they come in?
+
+### Explanation
+
+Kausalya calls Rama and Lakshmana alike her sons. The shower of grain marks an auspicious welcome.
+
+## 2.1758
+
+### Meaning
+
+“When shall I see them enter Ayodhya, wearing lovely earrings, their weapons and swords held high like the peaks of two mountains?
+
+### Explanation
+
+The word for earrings is damaged. The two armed brothers are pictured as mountains crowned with peaks.
+
+## 2.1759
+
+### Meaning
+
+“When will the daughters of the twice-born go joyfully round the city, keeping it to their right, offering flowers and fruit?
+
+### Explanation
+
+The girls’ auspicious circuit extends the welcome to the city as a whole.
+
+## 2.1760
+
+### Meaning
+
+“When will he come to me, mature in judgement and in years, radiant as a god and wise in duty, yet playing about like a child of three?
+
+### Explanation
+
+In the adult who will return she still sees the small boy who used to play at her side.
+
+## 2.1761
+
+### Meaning
+
+“Hero, I must once have been so cruel as to cut the teats of mothers whose calves were eager to drink. I am sure of it.
+
+### Explanation
+
+Kausalya imagines an earlier wrong that would account for her own loss, just as Dasharatha did at 2.1601.
+
+## 2.1762
+
+### Meaning
+
+“Tiger among men, I love my child, yet Kaikeyi has torn him from me by force as a lion robs a loving cow of her young calf.
+
+### Explanation
+
+The figure of a cow parted from her calf now includes a predator responsible for the loss.
+
+## 2.1763
+
+### Meaning
+
+“I have only one son. I cannot bear to live without him, rich in virtues and master of every branch of learning.
+
+### Explanation
+
+Her earlier inclusion of Lakshmana among her sons gives way to the loss of her only child by birth.
+
+## 2.1764
+
+### Meaning
+
+“What strength can I have to go on living here when I cannot see my dear son, with his mighty arms and his great strength?
+
+### Explanation
+
+The strength she misses in her absent son answers her own lack of strength.
+
+## 2.1765
+
+### Meaning
+
+“This fire born of grief for my child has flared up and burns me as the glorious sun in all its splendour scorches the earth with its rays in summer.”
+
+### Explanation
+
+The Sanskrit name for fire means the eater of offerings. Here the fire feeds on a mother’s grief.
+
+## 2.1766
+
+### Meaning
+
+While Kausalya, finest of women, lamented like this, Sumitra, firm in dharma, spoke to her of what was right,
+
+### Explanation
+
+The mother of Lakshmana now comforts the mother of Rama.
+
+## 2.1767
+
+### Meaning
+
+“My lady, that son of yours is the finest of men, endowed with every good quality. What do you gain by lamenting like this or weeping so pitifully?
+
+### Explanation
+
+Sumitra begins by asking Kausalya to consider who her son is.
+
+## 2.1768
+
+### Meaning
+
+“Your mighty son, my lady, has gone away and given up the kingdom to do right by his noble father and keep him true to his word.
+
+### Explanation
+
+The last word appears as *vādinām* where a singular agreeing with “father” would give the sense “one who speaks truth.”
+
+## 2.1769
+
+### Meaning
+
+“Excellent Rama stands by the duty good people have always practised faithfully, the duty that bears fruit after death. Never grieve for him.
+
+### Explanation
+
+Sumitra directs attention to a reward that lies beyond the loss of the kingdom.
+
+## 2.1770
+
+### Meaning
+
+“Blameless Lakshmana always behaves towards him in the best possible way. Compassionate towards all creatures, Lakshmana is a blessing to that great soul.
+
+### Explanation
+
+Sumitra points to her own son’s conduct as a source of reassurance for Rama’s mother.
+
+## 2.1771
+
+### Meaning
+
+“Accustomed to comfort though she is, Videha’s daughter follows your righteous son in full knowledge of the hardships of living in the wilderness.
+
+### Explanation
+
+Sita’s understanding of what lies ahead gives weight to her decision.
+
+## 2.1772
+
+### Meaning
+
+“Your son is mighty, devoted to self-control and the vow of truth. He sends the banner of his fame flying round the world. What has he failed to gain?
+
+### Explanation
+
+The banner is an emblem of a renown that travels beyond the kingdom.
+
+## 2.1773
+
+### Meaning
+
+“Surely the sun, recognising Rama’s purity and supreme greatness, will never scorch his body with its rays.
+
+### Explanation
+
+Kausalya had compared her grief to the scorching sun. Sumitra imagines that same sun sparing Rama.
+
+## 2.1774
+
+### Meaning
+
+“A gentle breeze will come out of the woods to attend Rama at all times, bringing comfort with just the right blend of warmth and coolness.
+
+### Explanation
+
+The wind will serve the exiled prince like an attendant anticipating his needs.
+
+## 2.1775
+
+### Meaning
+
+“At night as he sleeps the moon will gladden that blameless son, touching him with cool rays and embracing him like a father.
+
+### Explanation
+
+A father’s embrace awaits Rama even on a night far from Dasharatha.
+
+## 2.1776
+
+### Meaning
+
+“Brahma gave him divine weapons, powerful as he is, when he saw the lord of the Danavas, Timidhvaja’s son, slain in battle.
+
+### Explanation
+
+Sumitra names the weapons as another source of protection. The verse does not explicitly identify the slayer.
+
+## 2.1777
+
+### Meaning
+
+“A hero, a tiger among men, relying on the strength of his own arms, he will live without fear even in the forest, just as in his own house.
+
+### Explanation
+
+Rama can rely on his own powers as well as the weapons he received.
+
+## 2.1778
+
+### Meaning
+
+“His enemies perish once they come within reach of his arrows. How can the earth fail to submit to his rule?
+
+### Explanation
+
+The range of his bow serves as a measure of his power to command.
+
+## 2.1779
+
+### Meaning
+
+“Such are Rama’s splendour, courage and goodness of heart that when his stay in the forest ends he will quickly recover his own kingdom.
+
+### Explanation
+
+To Sumitra the kingdom remains Rama’s even while he is absent.
+
+## 2.1780
+
+### Meaning
+
+“He could be the sun’s own sun, the fire of fire, the lord of the lord, the supreme splendour of splendour itself, the glory of fame and the patience of patience.
+
+### Explanation
+
+The final words after *kīrtyāḥ*, “of fame,” appear incomplete. The translation supplies the repeated pattern of praise from the first half.
+
+## 2.1781
+
+### Meaning
+
+“He is the god of the gods and the best of all living beings. What can he lack, queen, whether in the forest or in the city?
+
+### Explanation
+
+The contrast between palace and forest loses its force for someone described in these terms.
+
+## 2.1782
+
+### Meaning
+
+“Soon Rama, foremost of men, will be consecrated with these three beside him, the Earth, the princess of Videha and the goddess of fortune.
+
+### Explanation
+
+The earth he will govern and royal fortune are personified alongside Sita.
+
+## 2.1783
+
+### Meaning
+
+“At the sight of him departing, tears of sorrow flow. Soon your eyes will pour out tears of joy.
+
+### Explanation
+
+The first verb is plural in the text. The promise of joy addresses Kausalya directly.
+
+## 2.1784
+
+### Meaning
+
+“The goddess of fortune, like Sita, has followed the unconquered lord as he goes dressed in kusha grass and bark. What could be beyond his reach?
+
+### Explanation
+
+Fortune herself accompanies Rama in the rough clothing of exile.
+
+## 2.1785
+
+### Meaning
+
+“Lakshmana himself, finest of archers, goes before him carrying arrows, sword and weapons. What could be beyond his reach?
+
+### Explanation
+
+The question now rests on the strength of the companion guarding Rama’s path.
+
+## 2.1786
+
+### Meaning
+
+“You will see him back again when his forest life is over. Put grief and bewilderment aside, queen. I tell you the truth.
+
+### Explanation
+
+Sumitra gives Kausalya her word that the reunion will happen.
+
+## 2.1787
+
+### Meaning
+
+“Blameless lady, blessed lady, you will see your son again like the moon risen, bowing his head at these two feet of yours.
+
+### Explanation
+
+The moon that disappeared from the palace in Dasharatha’s lament rises again in Sumitra’s promise.
+
+## 2.1788
+
+### Meaning
+
+“Seeing him enter once more, consecrated and radiant in his majesty, you will soon shed tears of joy.
+
+### Explanation
+
+The hope of seeing Rama return expands into the hope of seeing him crowned.
+
+## 2.1789
+
+### Meaning
+
+“No grief, queen, no distress! I see no sign of harm to Rama. You will soon see your son with Sita and Lakshmana.
+
+### Explanation
+
+The prediction includes the safe return of all three travellers.
+
+## 2.1790
+
+### Meaning
+
+“Blameless queen, when everyone else looks to you for comfort, why let your own heart fall into such distress?
+
+### Explanation
+
+Sumitra reminds Kausalya of her responsibility to the others in the palace.
+
+## 2.1791
+
+### Meaning
+
+“With Rama for your son, queen, you have no cause to grieve. No one in the world holds more firmly than Rama to the right path.
+
+### Explanation
+
+She returns to the reason she gave at the outset for confidence in Rama.
+
+## 2.1792
+
+### Meaning
+
+“Soon, when you see your son with his friends bowing in greeting, you will let fall tears of delight like a bank of cloud in the rains.
+
+### Explanation
+
+Summer heat gives way to the relief of the monsoon in this image of a mother’s tears.
+
+## 2.1793
+
+### Meaning
+
+“Soon your generous son will be back in Ayodhya, pressing your feet with his two soft, full hands.
+
+### Explanation
+
+The remembered hands make the welcome vivid even before it takes place.
+
+## 2.1794
+
+### Meaning
+
+“Once more your brave son will greet you and bow with his friends beside him. You will sprinkle him with tears of joy as a bank of cloud showers a mountain.”
+
+### Explanation
+
+The image of the rain cloud is completed by the mountain receiving its shower.
+
+## 2.1795
+
+### Meaning
+
+With many such words lovely Queen Sumitra, blameless and skilled in speaking comfort, reassured Rama’s mother. Having spoken, she fell silent.
+
+### Explanation
+
+The damaged *kuśalānādyā* appears to combine “skilled” with an epithet meaning blameless.
+
+## 2.1796
+
+### Meaning
+
+At the words of Lakshmana’s mother, grief left the body of Rama’s mother, the king’s wife, as quickly as a cloud with little water vanishes in autumn.
+
+### Explanation
+
+The image of rain ends with the thinning of clouds after the rainy season.
+
+## 2.1797
+
+### Meaning
+
+Devoted to noble Rama, a man of proven courage, the people followed him as he set out to live in the forest.
+
+### Explanation
+
+The narrative leaves the palace and returns to the travellers on the road.
+
+## 2.1798
+
+### Meaning
+
+Even after the king and his circle of friends had been compelled to turn back, those following Rama’s chariot would not turn back at all.
+
+### Explanation
+
+The king’s return has not brought the procession of townspeople to an end.
+
+## 2.1799
+
+### Meaning
+
+Rich in virtues and great in renown, he was as dear as the full moon to the people who lived in Ayodhya.
+
+### Explanation
+
+The people seek the sight of Rama as they would the light of the full moon.
+
+## 2.1800
+
+### Meaning
+
+Though his own subjects pleaded with him, the prince of Kakutstha’s house kept on towards the forest, making his father true to his word.
+
+### Explanation
+
+The appeal comes from people whose loyalty to him has survived the loss of the throne.
+
+## 2.1801
+
+### Meaning
+
+Rama gazed at them fondly as if drinking them in with his eyes. He spoke with love to his subjects as to his own children,
+
+### Explanation
+
+The word *prajā* serves twice, first for a ruler’s subjects and then for a parent’s children.
+
+## 2.1802
+
+### Meaning
+
+“If you want to please me, give Bharata in still greater measure the love and regard the people of Ayodhya have for me.
+
+### Explanation
+
+Rama asks the people to show their devotion to him through their treatment of Bharata.
+
+## 2.1803
+
+### Meaning
+
+“He is a man of good conduct, a joy to Kaikeyi. He will do what gives you pleasure and what is good for you, just as he should.
+
+### Explanation
+
+Rama distinguishes what the people like from what benefits them and promises both.
+
+## 2.1804
+
+### Meaning
+
+“Mature in wisdom though young in years, gentle and endowed with courage, he will be a fitting ruler for you and dispel your fears.
+
+### Explanation
+
+Youth and maturity, gentleness and strength, are paired in the portrait of Bharata.
+
+## 2.1805
+
+### Meaning
+
+“He has the qualities of a king and has been chosen as heir apparent. Your ruler’s command must be obeyed by me too and by all good men.
+
+### Explanation
+
+The sequence of particles before *mayā*, “by me,” is irregular. Rama includes himself among those subject to royal command.
+
+## 2.1806
+
+### Meaning
+
+“If you want to do me a kindness, see to it that the great king does not grieve when I have gone to live in the forest.”
+
+### Explanation
+
+Rama’s parting request to the people concerns his father’s well-being.
+
+## 2.1807
+
+### Meaning
+
+The more firmly Dasharatha’s son stood by duty, the more the people wanted Rama as their lord.
+
+### Explanation
+
+The very conduct with which Rama commends his brother strengthens his own claim in their eyes.
+
+## 2.1808
+
+### Meaning
+
+Rama and the son of Sumitra seemed to bind the grieving, tear-blinded people with cords of virtue and draw them close again.
+
+### Explanation
+
+The word *guṇa* suggests both a virtue and a cord. The final *āsanam* is difficult and appears to convey nearness here.
+
+## 2.1809
+
+### Meaning
+
+The twice-born, elder in three respects, in knowledge, years and vigour, called from far behind, their heads trembling with age,
+
+### Explanation
+
+Age that gives the Brahmins authority also makes it hard for them to keep up.
+
+## 2.1810
+
+### Meaning
+
+“Ho there! Ho there! Swift, well-bred horses carrying Rama, turn back! You must go no further. Act for your master’s good.
+
+### Explanation
+
+The elders now appeal directly to the horses drawing the chariot.
+
+## 2.1811
+
+### Meaning
+
+“Creatures have ears, horses especially. Now that you have heard our plea, turn back.
+
+### Explanation
+
+The elders appeal to the animals as listeners capable of acting on a request.
+
+## 2.1812
+
+### Meaning
+
+“Your master is a hero of pure heart, firm in his blessed vow. By rights you should carry him in, never carry him away from the city to the forest.”
+
+### Explanation
+
+The two verbs differ by a prefix, one for carrying towards and one for carrying away.
+
+## 2.1813
+
+### Meaning
+
+Seeing the elderly Brahmins pouring out these words of distress, Rama immediately stepped down from the chariot.
+
+### Explanation
+
+The elders’ plight brings Rama down to the road beside them.
+
+## 2.1814
+
+### Meaning
+
+Rama went on foot with Sita and Lakshmana, taking short steps, still intent on reaching the forest.
+
+### Explanation
+
+His shortened stride lets the older walkers keep near him.
+
+## 2.1815
+
+### Meaning
+
+Rama, devoted to right conduct, looked on those Brahmins walking on foot with compassion. He could not leave them behind in a chariot.
+
+### Explanation
+
+His concern for the elders changes the way he travels even as his destination remains fixed.
+
+## 2.1816
+
+### Meaning
+
+Seeing Rama still going on, the anxious Brahmins in great distress said to him,
+
+### Explanation
+
+Getting out of the chariot has fallen short of what the elders asked.
+
+## 2.1817
+
+### Meaning
+
+“This whole company of Brahmins follows you, friend of Brahmins. Even these sacred fires go with you, carried on the shoulders of the twice-born.
+
+### Explanation
+
+The travelling fires show that the Brahmins have brought their ritual responsibilities with them.
+
+## 2.1818
+
+### Meaning
+
+“Look at our parasols earned at the Vajapeya sacrifice. They follow behind you like swans at the close of the rains.
+
+### Explanation
+
+The line of pale parasols calls to mind a flock of migrating birds.
+
+## 2.1819
+
+### Meaning
+
+“You have been denied the royal parasol and the sun’s rays beat on you. We shall shade you with these parasols of our own from the Vajapeya.
+
+### Explanation
+
+The priests offer to use their ritual honours to replace the royal emblem denied to Rama.
+
+## 2.1820
+
+### Meaning
+
+“Dear child, our thoughts have always followed the mantras of the Vedas. For your sake we have turned those thoughts to following you into forest life.
+
+### Explanation
+
+The same expression for following links devotion to the sacred words with attachment to Rama.
+
+## 2.1821
+
+### Meaning
+
+“The Vedas, our greatest wealth, live in our hearts. Our wives will stay at home, protected by their own good conduct.
+
+### Explanation
+
+The elders explain what they can carry with them and whom they can leave behind.
+
+## 2.1822
+
+### Meaning
+
+“We need not decide again. Our minds are firmly set on going where you go. When you yourself give heed to dharma, what more is there to consider about our duty?
+
+### Explanation
+
+The last question is compressed. The elders appear to take Rama’s observance of dharma as their own guide.
+
+## 2.1823
+
+### Meaning
+
+“Turn back, we beg you, bowing heads whose hair is white as swans, heads dusty from falling to the ground before you, man of measured conduct.
+
+### Explanation
+
+The white hair and dust of prostration make the old men’s appeal visible.
+
+## 2.1824
+
+### Meaning
+
+“Many Brahmins who have come here have sacrifices under way. Their completion, dear child, depends on your turning back.
+
+### Explanation
+
+Following Rama has interrupted rites already begun at home.
+
+## 2.1825
+
+### Meaning
+
+“Living beings love you, those that move and those rooted in place. When they beg you, show love to those who love you.
+
+### Explanation
+
+The elders widen their appeal to include plants as well as animals.
+
+## 2.1826
+
+### Meaning
+
+“The trees cannot follow you. They rise under the force of the wind, their roots straining upward, as if crying out.
+
+### Explanation
+
+The reading around the roots is difficult. The wind seems to give the trees both motion and a voice.
+
+## 2.1827
+
+### Meaning
+
+“Even the birds, still in one spot in the trees, have stopped moving about and feeding. They too appeal to you who have compassion for every creature.”
+
+### Explanation
+
+The birds show their distress through stillness while the trees seem to struggle to move.
+
+## 2.1828
+
+### Meaning
+
+As the Brahmins cried out for him to turn back, the Tamasa came into view, as though the river too would bar Rama’s way.
+
+### Explanation
+
+The first river across their path seems to join the petition of the townspeople.
+
+## 2.1829
+
+### Meaning
+
+Sumantra quickly unhitched the weary horses from the chariot and walked them about. When they had drunk and their limbs had been bathed, he put them out to graze close to the Tamasa.
+
+### Explanation
+
+The chariot has reached a stopping place. The horses are given water, a bath and pasture.
+
+## 2.1830
+
+### Meaning
+
+Rama settled on the lovely bank of the Tamasa. Looking up at Sita, he spoke to Lakshmana,
+
+### Explanation
+
+The first halt beside the river gives Rama a chance to speak to his brother about the journey.
+
+## 2.1831
+
+### Meaning
+
+“Son of Sumitra, now that we have set out for the woods, tonight is the first night of our forest life. May all go well with you. Do not pine for home.
+
+### Explanation
+
+Rama counts the term of exile from the night they first spend away from Ayodhya.
+
+## 2.1832
+
+### Meaning
+
+“Look at the empty woods. All around us they seem to weep as the animals and birds come home and settle into their hiding places.
+
+### Explanation
+
+The sounds of the creatures returning to shelter give the deserted woods a voice.
+
+## 2.1833
+
+### Meaning
+
+“Tonight the city of Ayodhya, my father’s capital, men and women alike, will surely mourn us now that we have gone.
+
+### Explanation
+
+The cries in the forest bring the people left behind to Rama’s mind.
+
+## 2.1834
+
+### Meaning
+
+“For the people love the king for his many virtues, tiger among men, and they love you and me, Shatrughna and Bharata too.
+
+### Explanation
+
+Rama includes all four brothers in the affection of the people.
+
+## 2.1835
+
+### Meaning
+
+“I grieve for my father and my honoured mother. Could they both go blind from weeping so constantly?
+
+### Explanation
+
+The damaged *vānaudha* may stand for *vāndhau*, “or both blind.” This reading recalls the king’s loss of sight at 2.1743.
+
+## 2.1836
+
+### Meaning
+
+“Surely righteous Bharata will comfort my father and mother with words about duty, prosperity and the pleasures of life.
+
+### Explanation
+
+Rama names the three aims of human life that Bharata can draw on in consoling them.
+
+## 2.1837
+
+### Meaning
+
+“When I think again and again of Bharata’s kindness, Lakshmana, I cease to worry about my father and mother.
+
+### Explanation
+
+The thought of Bharata’s compassion answers Rama’s fear for his parents.
+
+## 2.1838
+
+### Meaning
+
+“Tiger among men, by following me you have done what was needed. I should have had to look for help to protect the princess of Videha.
+
+### Explanation
+
+Rama acknowledges the practical need that Lakshmana’s presence has already met.
+
+## 2.1839
+
+### Meaning
+
+“Tonight, son of Sumitra, I shall live on water alone. That is what I prefer, even though the forest offers food of many kinds.”
+
+### Explanation
+
+Rama chooses a simple observance for the first night of his exile.
+
+## 2.1840
+
+### Meaning
+
+After speaking to Lakshmana, Rama also said to Sumantra, “Good friend, be vigilant in looking after the horses.”
+
+### Explanation
+
+The charioteer has charge of the animals on which the next stage of travel depends.
+
+## 2.1841
+
+### Meaning
+
+When the sun had set, Sumantra secured the horses, gave them plenty of grass and came back close by.
+
+### Explanation
+
+The last expression suggests that the driver takes his place near the party after tending the team.
+
+## 2.1842
+
+### Meaning
+
+After observing the sacred twilight prayers, the charioteer saw that night had fallen. With Lakshmana he made a bed for Rama.
+
+### Explanation
+
+The evening observance marks the transition from travel to the work of making camp.
+
+## 2.1843
+
+### Meaning
+
+Rama saw the bed made of leaves on the bank of the Tamasa and lay down with his wife, Lakshmana beside him.
+
+### Explanation
+
+The next verse shows that Lakshmana stays awake as his brother sleeps.
+
+## 2.1844
+
+### Meaning
+
+When Lakshmana saw his brother fast asleep with Sita, he told the charioteer of Rama’s many virtues.
+
+### Explanation
+
+Praise of the sleeping prince occupies the two men keeping watch.
+
+## 2.1845
+
+### Meaning
+
+The sun rose on Lakshmana and the charioteer still awake on the bank of the Tamasa. They had spent the night speaking of Rama’s virtues.
+
+### Explanation
+
+The account of the vigil runs ahead to sunrise before the poem returns to Rama’s plans for leaving.
+
+## 2.1846
+
+### Meaning
+
+Rama spent that night with his subjects there, some distance from the Tamasa with its banks crowded with herds of cattle.
+
+### Explanation
+
+The text has *vidūrataḥ*, “at a distance,” though the bed was described as on the riverbank at 2.1843.
+
+## 2.1847
+
+### Meaning
+
+Rising and taking in the sight of those people, radiant Rama spoke to his brother Lakshmana, a man of auspicious signs,
+
+### Explanation
+
+The followers from Ayodhya have stayed the night beside the travellers.
+
+## 2.1848
+
+### Meaning
+
+“Son of Sumitra, look at them now, Lakshmana, asleep at the foot of the trees, concerned for us and heedless even of their homes.
+
+### Explanation
+
+Rama sets their care for him beside their indifference to their own comfort.
+
+## 2.1849
+
+### Meaning
+
+“So firmly are these citizens resolved to bring us back that they would give up their lives before they would give up their purpose.
+
+### Explanation
+
+The verb with “lives” is damaged. The refusal to abandon their resolve supplies the contrast.
+
+## 2.1850
+
+### Meaning
+
+“Let us climb into the chariot quickly while they are still asleep and take the road where we need fear nothing from any quarter.
+
+### Explanation
+
+Sleep offers a chance to leave without another painful appeal from the people.
+
+## 2.1851
+
+### Meaning
+
+“The people of Ikshvaku’s city must never again have to sleep under trees out of love for me.
+
+### Explanation
+
+The rough shelter he has chosen for himself is a hardship Rama wishes to spare his followers.
+
+## 2.1852
+
+### Meaning
+
+“It is for princes to free the townspeople from suffering even when they have brought it on themselves. A prince must never cause his people pain.”
+
+### Explanation
+
+The duty of a king’s son applies to the hardship the citizens have willingly accepted by following him.
+
+## 2.1853
+
+### Meaning
+
+Lakshmana answered Rama, who stood there like duty in person. “That pleases me, wise brother. Get in quickly.”
+
+### Explanation
+
+The narrator gives human form to the duty Rama has just described.
+
+## 2.1854
+
+### Meaning
+
+Then glorious Rama told Sumantra, “Harness the chariot. I shall go on to the forest. Good sir, be quick to get away from here.”
+
+### Explanation
+
+Once Lakshmana agrees, the charioteer receives his orders to leave.
+
+## 2.1855
+
+### Meaning
+
+The charioteer hurried to harness those fine horses to the carriage. Then with joined palms he reported to Rama,
+
+### Explanation
+
+Sumantra signals that they can depart as soon as the travellers are ready.
+
+## 2.1856
+
+### Meaning
+
+“Mighty-armed prince, foremost of chariot warriors, here is your chariot ready harnessed. May good befall you. Climb aboard with Sita and Lakshmana.”
+
+### Explanation
+
+The formal invitation to mount includes all three travellers.
+
+## 2.1857
+
+### Meaning
+
+Rama mounted the carriage with all his belongings and crossed the swift Tamasa, its eddies swirling in confusion.
+
+### Explanation
+
+The river that seemed to block Rama’s path now lies between him and the sleeping people.
+
+## 2.1858
+
+### Meaning
+
+Once across, the glorious, strong-armed prince reached a good broad road, clear of thorns and safe even for people inclined to see danger.
+
+### Explanation
+
+The road fulfils Rama’s wish for a way free of danger at 2.1850.
+
+## 2.1859
+
+### Meaning
+
+To put the townspeople off his track, Rama told the driver, “Charioteer, get on the chariot and drive north.
+
+### Explanation
+
+The northward run is meant to mislead anyone trying to follow the tracks.
+
+## 2.1860
+
+### Meaning
+
+“Drive fast for a little while and bring the chariot back. Take care to do it so that the people cannot tell where I have gone.”
+
+### Explanation
+
+The verb before “chariot” is unclear. Sumantra’s return in the next verse indicates the intended manoeuvre.
+
+## 2.1861
+
+### Meaning
+
+The charioteer heard Rama’s orders and did as he was told. When he came back he reported to Rama that the carriage was ready.
+
+### Explanation
+
+The chariot returns to pick up the waiting party after laying the false trail.
+
+## 2.1862
+
+### Meaning
+
+Then the two brothers who brought glory to Raghu’s line mounted the harnessed chariot with Sita. The driver urged the horses down the road to the forest of the ascetics.
+
+### Explanation
+
+The road they now take leads towards a place of religious austerities.
+
+## 2.1863
+
+### Meaning
+
+The great chariot warrior, Dasharatha’s son, rode into the forest with his driver. He had turned the chariot north, mindful of an auspicious sign for departure.
+
+### Explanation
+
+The last compound is badly damaged. It seems to connect the northward turn with an auspicious beginning. Rama has also given a practical reason at 2.1859.
+
+## 2.1864
+
+### Meaning
+
+When dawn broke and the townspeople found themselves without Rama, they were stunned, unable to move for grief.
+
+### Explanation
+
+Rama’s departure is now seen by those who slept through it.
+
+## 2.1865
+
+### Meaning
+
+Worn out with tears of grief, they looked this way and that in misery. They could not catch even a glimpse of Rama.
+
+### Explanation
+
+Their eyes search in every direction for the prince who was beside them the night before.
+
+## 2.1866
+
+### Meaning
+
+Bereft of that wise prince, their faces drawn with despair, those proud people were reduced to uttering pitiful cries,
+
+### Explanation
+
+The people who set out so resolutely are now helpless to find him.
+
+## 2.1867
+
+### Meaning
+
+“A curse on that sleep! It robbed us of our senses, and now we cannot see broad-chested, mighty-armed Rama.
+
+### Explanation
+
+They blame their own sleep for the loss of the man they meant to bring home.
+
+## 2.1868
+
+### Meaning
+
+“How could that strong-armed Rama, so true in all he does, leave people devoted to him behind and go into exile?
+
+### Explanation
+
+Rama’s success in slipping away seems hard to reconcile with the conduct they know so well.
+
+## 2.1869
+
+### Meaning
+
+“He always cared for us as a father cares for sons of his own body. How could the best of Raghu’s line go to the woods and leave us here?
+
+### Explanation
+
+The townspeople echo Rama’s own way of looking at them as his children.
+
+## 2.1870
+
+### Meaning
+
+“Let us die right here or set out on the great journey from which there is no return. What use is life to us without Rama?
+
+### Explanation
+
+The expression *mahāprasthāna* refers to a final departure in which one gives up the ties of life.
+
+## 2.1871
+
+### Meaning
+
+“There is plenty of dry wood here, great logs too. Let us light a funeral pyre with them and all enter the fire.
+
+### Explanation
+
+The speakers imagine a common death as they contemplate returning to Ayodhya without their prince.
+
+## 2.1872
+
+### Meaning
+
+“What shall we say? How can we say, ‘We brought away that mighty-armed Rama, so free of spite, so kind in speech’?
+
+### Explanation
+
+The opening verb and the end of the quoted words are damaged. The passive *nītaḥ* with “by us” points to the responsibility the speakers feel for taking him away.
+
+## 2.1873
+
+### Meaning
+
+“When that poor city sees us without Rama, all joy will leave it, women, children and old people alike.
+
+### Explanation
+
+They dread the moment the waiting families see who is missing from the procession.
+
+## 2.1874
+
+### Meaning
+
+“We came out with that hero, always master of himself. How can we face the city again without him?”
+
+### Explanation
+
+The return will make their failure to bring Rama back plain to everyone.
+
+## 2.1875
+
+### Meaning
+
+Raising their arms, the people cried out in their grief in these and many other words, like cows bereft of their calves.
+
+### Explanation
+
+The image of the bereaved cows extends to the citizens the grief felt by the palace women.
+
+## 2.1876
+
+### Meaning
+
+Then they followed the trail again for a little while. When the tracks disappeared they were overwhelmed by despair.
+
+### Explanation
+
+The townspeople can trace the chariot only part of the way.
+
+## 2.1877
+
+### Meaning
+
+With the chariot tracks lost, those high-spirited people turned back. “What is this? What shall we do? Fate has struck us down!”
+
+### Explanation
+
+The disappearance of the trail has achieved the purpose of Rama’s instructions to the driver.
+
+## 2.1878
+
+### Meaning
+
+Weary at heart, they all went back by the very road they had come to Ayodhya, where the good people of the city were in distress.
+
+### Explanation
+
+The travellers return to share the grief of the people who stayed at home.
+
+## 2.1879
+
+### Meaning
+
+At the sight of the city, their minds in turmoil over their loss, they shed fresh tears from eyes already sore with grief.
+
+### Explanation
+
+The first sight of home renews the weeping they began by the river.
+
+## 2.1880
+
+### Meaning
+
+“Without Rama the city has lost its beauty. It is like a river after Garuda has carried off the serpents from its deep pool.”
+
+### Explanation
+
+Dasharatha used the same image for the emptied palace at 2.1734. It now describes all Ayodhya.
+
+## 2.1881
+
+### Meaning
+
+Dazed, they looked at the joyless city as at a sky without a moon or an ocean without water.
+
+### Explanation
+
+Both comparisons leave a familiar expanse empty of what gives it its character.
+
+## 2.1882
+
+### Meaning
+
+Stricken with sorrow, they entered their wealthy homes in misery. All delight had left them. They looked about and could no longer tell their own kin from strangers.
+
+### Explanation
+
+The loss of recognition within the household shows how little comfort the return home brings.
+
+## 2.1883
+
+### Meaning
+
+So despondent were they, so deeply afflicted, eyes flooded with tears, grieving and longing for death,
+
+### Explanation
+
+The description of the returning people fills the whole verse before the sentence reaches its conclusion.
+
+## 2.1884
+
+### Meaning
+
+that it seemed the very life had left those broken-hearted townspeople who had followed Rama and turned back.
+
+### Explanation
+
+The body has returned to the city while the spirit seems to have gone out of it.
+
+## 2.1885
+
+### Meaning
+
+Each returned to his own house. Surrounded by wives and children, they all shed tears, their faces hidden by weeping.
+
+### Explanation
+
+The repeated “own” divides the crowd into households that share the same grief.
+
+## 2.1886
+
+### Meaning
+
+No one felt glad or took pleasure in anything. Merchants laid out no goods, the wares had lost their appeal and householders did no cooking.
+
+### Explanation
+
+Market stalls and household fires alike stand idle.
+
+## 2.1887
+
+### Meaning
+
+No one rejoiced at finding something lost or at the arrival of great wealth. No mother rejoiced at the birth of her first son.
+
+### Explanation
+
+The last line repeats the description of a mother’s joyless response at 2.1699.
+
+## 2.1888
+
+### Meaning
+
+In house after house women wept and reproached their husbands as they came home, driving their words into them like goads into elephants.
+
+### Explanation
+
+The sharpness of the women’s speech is felt through the image of a goad.
+
+## 2.1889
+
+### Meaning
+
+“What use are houses to men who cannot see Rama? What use are wives, wealth, children or even pleasures?
+
+### Explanation
+
+The women challenge the reasons their husbands might give for returning home.
+
+## 2.1890
+
+### Meaning
+
+“The one good man in the world is Lakshmana. With Sita he follows Rama of Kakutstha’s line and serves him in the forest.
+
+### Explanation
+
+They single out the brother who stayed with Rama when the citizens lost his trail.
+
+## 2.1891
+
+### Meaning
+
+“What merit those rivers, lotus pools and lakes must have earned, into whose clear water Rama will step to bathe!
+
+### Explanation
+
+The women envy even the waters that will touch the prince.
+
+## 2.1892
+
+### Meaning
+
+“The wilds with their delightful groves, the rivers with broad, wet banks and the mountains with their high ridges will set off his beauty.
+
+### Explanation
+
+The women picture Rama framed by the landscape through which he travels.
+
+## 2.1893
+
+### Meaning
+
+“Whatever forest or mountain Rama visits, how could they fail to honour him when he arrives like a welcome guest?
+
+### Explanation
+
+The duty to receive a guest extends in their imagination to the landscape itself.
+
+## 2.1894
+
+### Meaning
+
+“They wear garlands of flowers of many colours and bear clusters of blossom in abundance. Even out of season the finest flowers and fruit,
+
+### Explanation
+
+The word for flower clusters is damaged, apparently *mañjarī*. The line about flowers and fruit repeats in the next verse.
+
+## 2.1895
+
+### Meaning
+
+even out of season the mountains will offer their finest flowers and fruit out of tenderness for Rama when he comes.
+
+### Explanation
+
+The mountains are the hosts whose welcome brings even untimely flowers into bloom.
+
+## 2.1896
+
+### Meaning
+
+“The mountains will send forth pure water, revealing one lovely waterfall after another in all their variety.
+
+### Explanation
+
+The name *mahīdhara*, bearer of the earth, is used for a mountain.
+
+## 2.1897
+
+### Meaning
+
+“Trees on the mountaintops will delight Rama. Where Rama is, there is no fear. There is no defeat there.
+
+### Explanation
+
+The thought of a forest that welcomes Rama leads to confidence in the safety of those who follow him.
+
+## 2.1898
+
+### Meaning
+
+“He is a hero of mighty arms, the son of Dasharatha. Let us follow Rama before he is too far away from us.
+
+### Explanation
+
+The women want to take up the pursuit their husbands abandoned.
+
+## 2.1899
+
+### Meaning
+
+“There is comfort in the very shade of the feet of such a great-hearted master. He protects these people. He is our refuge and our final hope.
+
+### Explanation
+
+Shelter at Rama’s feet gives the image of shade the force of protection.
+
+## 2.1900
+
+### Meaning
+
+“We shall serve Sita and you shall serve Rama.” So the grieving women of the city spoke to their husbands, each with her own plea.
+
+### Explanation
+
+In the life they propose for the forest everyone in the household would have someone to serve.
+
+## 2.1901
+
+### Meaning
+
+“Rama will see to your welfare in the forest and Sita will do the same for us women.
+
+### Explanation
+
+The paired words *yoga* and *kṣema* cover obtaining what is needed and keeping it safe.
+
+## 2.1902
+
+### Meaning
+
+“Who could take pleasure in living here, in this joyless, uninviting place where everyone pines for those who have gone?
+
+### Explanation
+
+The question turns from the imagined comforts of the forest to the misery of remaining in Ayodhya.
+
+## 2.1903
+
+### Meaning
+
+“If Kaikeyi is to rule, with all the injustice of a kingdom left without a protector, what use is life to us, much less sons or wealth?
+
+### Explanation
+
+The women describe a kingdom under Kaikeyi as one without a guardian.
+
+## 2.1904
+
+### Meaning
+
+“For the sake of power she has cast off both son and husband. Whom else would Kaikeyi spare, that disgrace to her family?
+
+### Explanation
+
+The charge treats Rama as a son to Kaikeyi under the bonds of the royal household.
+
+## 2.1905
+
+### Meaning
+
+“As long as both she and we live, we shall never stay as servants in Kaikeyi’s kingdom. We swear it even by our children.
+
+### Explanation
+
+The force of the oath comes from the children the women hold dear.
+
+## 2.1906
+
+### Meaning
+
+“She has no pity. She sends the son of the greatest of kings into exile. Who could live happily under so unjust and wicked a woman?
+
+### Explanation
+
+They judge what life under Kaikeyi would mean by her treatment of the king’s son.
+
+## 2.1907
+
+### Meaning
+
+“Everything here is in distress, without support or leadership. Through Kaikeyi everything will come to ruin.
+
+### Explanation
+
+The absence of a protector now appears to threaten the whole city.
+
+## 2.1908
+
+### Meaning
+
+“The king cannot live now that Rama has gone into exile. Once Dasharatha dies, plunder will surely follow.
+
+### Explanation
+
+The women predict what they fear will happen to the city when the ruler dies.
+
+## 2.1909
+
+### Meaning
+
+“You have spent all your merit and come to a terrible pass. Mix poison and drink it, follow Rama, or go where we shall never hear of you again.
+
+### Explanation
+
+The women address the men who came back without Rama. The word *aśruti* suggests passing out of hearing or report.
+
+## 2.1910
+
+### Meaning
+
+“Rama has been wrongfully banished with his wife and Lakshmana. We have been handed over to Bharata like animals to a butcher.
+
+### Explanation
+
+The women’s fear of Bharata stands in sharp contrast to the confidence Rama expressed in him.
+
+## 2.1911
+
+### Meaning
+
+“Dark Rama, elder brother of Lakshmana, has a face like the full moon, collarbones hidden in flesh, arms reaching his knees and eyes like lotuses. He subdues his enemies.
+
+### Explanation
+
+The physical portrait recalls the strength of a warrior alongside the beauty of Rama’s face.
+
+## 2.1912
+
+### Meaning
+
+“He is the first to greet others, gentle in speech, truthful and strong. Kindly as he is, everyone loves to see him, as they love to see the moon.
+
+### Explanation
+
+Rama’s readiness to greet people first is part of what endeared him to them.
+
+## 2.1913
+
+### Meaning
+
+“Surely that tiger among men, that great chariot warrior with the stride of an elephant in rut, will grace the forests as he wanders through them.”
+
+### Explanation
+
+Earlier the women imagined the forest setting off Rama’s beauty. Here he lends his beauty to the forest.
+
+## 2.1914
+
+### Meaning
+
+As the women of the city lamented like this, they cried out in their anguish as though the terror of death had come upon them.
+
+### Explanation
+
+The sound of the lament is compared to a cry in immediate mortal danger.
+
+## 2.1915
+
+### Meaning
+
+While the women in their houses went on lamenting for Rama, the sun set and night came on.
+
+### Explanation
+
+The lament that greeted the men’s return lasts until the end of the day.
+
+## 2.1916
+
+### Meaning
+
+The glow of fires was gone, recitations and talk of worthy things had fallen silent. The city looked as though darkness had been smeared all over it.
+
+### Explanation
+
+The dusk lacks both the light of household fires and the sound of evening study.
+
+## 2.1917
+
+### Meaning
+
+With the merchants’ trade at a standstill, its joy gone and its protector lost, Ayodhya was like a sky bereft of stars.
+
+### Explanation
+
+The sky without stars carries the image of darkness into the shuttered market.
+
+## 2.1918
+
+### Meaning
+
+The women suffered for Rama as if a son or a brother had been banished. Grieving, they lamented and wept beside themselves, for he meant more to them than their own sons.
+
+### Explanation
+
+The final comparison goes beyond the ordinary bonds of a family to describe their attachment to Rama.
+
+## 2.1919
+
+### Meaning
+
+Song and festivity, dancing and music all fell still. Mirth had vanished and the shops were shut. Ayodhya was like a great ocean drained of water.
+
+### Explanation
+
+The image that struck the citizens as they returned now closes the account of the city at night.
+
+## 2.1920
+
+### Meaning
+
+Meanwhile Rama, tiger among men, mindful of his father’s command, covered a great distance in what remained of that very night.
+
+### Explanation
+
+The story returns to the night of the departure from the Tamasa after describing the citizens’ return home.
+
+## 2.1921
+
+### Meaning
+
+As he travelled on, the peaceful night passed away. He performed his morning devotions at the auspicious twilight and made his way into the border country.
+
+### Explanation
+
+The passing of night identifies this twilight observance as the one at dawn.
+
+## 2.1922
+
+### Meaning
+
+He saw villages with fields ploughed out to their boundaries and forests in bloom as the finest horses carried him swiftly past like arrows.
+
+### Explanation
+
+The cultivated edges of the villages alternate with stretches of flowering woodland.
+
+## 2.1923
+
+### Meaning
+
+He heard the people living in the villages say, “Shame on King Dasharatha, who has fallen under the sway of desire!
+
+### Explanation
+
+Beyond Ayodhya the king’s decision is already the subject of village talk.
+
+## 2.1924
+
+### Meaning
+
+“Alas, cruel Kaikeyi! That wicked woman, bent on evil, hard of heart and heedless of all bounds, is engaged today in a cruel deed,
+
+### Explanation
+
+The repeated adjective *tīkṣṇa* describes both the woman and her action.
+
+## 2.1925
+
+### Meaning
+
+sending such a son of the king away to live in the forest, a righteous man of great wisdom, compassionate and tireless.
+
+### Explanation
+
+The speakers name the qualities they stand to lose in the departing prince.
+
+## 2.1926
+
+### Meaning
+
+“How will noble Sita, the joy of Janaka, bear the hardships ahead when she has always delighted in comfort?
+
+### Explanation
+
+The people of the villages share the queens’ concern for Sita’s change of life.
+
+## 2.1927
+
+### Meaning
+
+“How little affection King Dasharatha has! He wants to cast off his own son, blameless Rama, so dear to his people.”
+
+### Explanation
+
+The form for “his own son” lacks its expected ending here. The contrast is between a father’s rejection and his subjects’ love.
+
+## 2.1928
+
+### Meaning
+
+Listening to these words of the villagers, the hero, lord of Kosala, journeyed on through the Kosala country.
+
+### Explanation
+
+The narrator still gives Rama the title of lord of the land through which he is passing.
+
+## 2.1929
+
+### Meaning
+
+Then he crossed the river called Vedashruti, bearer of auspicious waters, and set his course towards the quarter where Agastya dwelt.
+
+### Explanation
+
+The dwelling of the sage Agastya marks the direction of the journey south.
+
+## 2.1930
+
+### Meaning
+
+After travelling for a long time he crossed the cool waters of the Gomati, a river bound for the sea, with cattle in its damp meadows.
+
+### Explanation
+
+The cattle along the banks echo the river’s name, which suggests abundance of cows.
+
+## 2.1931
+
+### Meaning
+
+Beyond the Gomati, with his swift horses, Rama crossed the Syandika, a river ringing with the calls of peacocks and swans.
+
+### Explanation
+
+The sounds of birds distinguish this river from the cattle country of the Gomati.
+
+## 2.1932
+
+### Meaning
+
+Rama showed the princess of Videha the rich land, full of settled districts, that King Manu had given Ikshvaku long ago.
+
+### Explanation
+
+Rama identifies the country for Sita through the story of his ancestor’s grant.
+
+## 2.1933
+
+### Meaning
+
+Again and again that glorious man, foremost of men, addressed the driver as “Charioteer!” Then in a voice like the call of an excited swan he said,
+
+### Explanation
+
+A repeated call to Sumantra introduces the first question about the life Rama hopes to resume.
+
+## 2.1934
+
+### Meaning
+
+“When shall I come back, be reunited with my mother and father and roam about hunting in the flowering woods along the Sarayu?
+
+### Explanation
+
+The flowering forests along the way remind Rama of another river and of home.
+
+## 2.1935
+
+### Meaning
+
+“I have no overwhelming desire to hunt in the woods of the Sarayu. Yet it is a delight beyond compare in this world, approved by the company of royal sages.
+
+### Explanation
+
+Rama distinguishes his own longing from the esteem in which royal sages hold hunting.
+
+## 2.1936
+
+### Meaning
+
+“For royal sages in this world, hunting in the forest is a pleasure. Men undertake it in the proper season, and archers long for it.”
+
+### Explanation
+
+The closing participles change case. They appear to describe hunting as both seasonal and prized by bowmen.
+
+## 2.1937
+
+### Meaning
+
+So the descendant of Ikshvaku went on his way, speaking gently to the charioteer of one thing after another as it came to mind.
+
+### Explanation
+
+The words for “voice” and the first “that” run together here. The repeated expression *taṃ tam* suggests a succession of topics.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–35. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–49. The English translation follows the Devanagari text in this reader.

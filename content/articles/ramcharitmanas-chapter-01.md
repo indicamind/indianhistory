@@ -5628,7 +5628,7 @@ Sītā recalls that the last woman touched by Rāma's feet turned from stone int
 
 ### Meaning
 
-"Then, looking at Sītā, the greedy kings—cruel, wicked, foolish—grew furious in their hearts! Rising one by one, the luckless wretches strapped on armor and began bragging here and there: 'Snatch Sītā away!' shouted one; 'Seize and bind both royal boys! Merely breaking a bow does not win the prize—while we live, who else can wed the princess?! If Videha offers any resistance, defeat him in battle along with the two brothers!' Hearing their words, virtuous kings spoke up, putting that assembly of monarchs to shame: 'Your strength, glory, heroism, and greatness all went off to heaven along with the Pināka bow! Where did you suddenly get this valor now? Have you lost your wits so that Brahmā has blackened your faces?!'"
+"Then, looking at Sītā, the greedy kings—cruel, wicked, foolish—grew furious in their hearts! Rising one by one, the luckless wretches strapped on armor and began bragging here and there: 'Snatch Sītā away!' shouted one; 'Seize and bind both royal boys! Merely breaking a bow does not win the prize—while we live, who else can wed the princess?! If Videha offers any resistance, defeat him in battle along with the two brothers!' Hearing their words, upright kings spoke up. Even shame blushed for that assembly of kings: 'Your strength, glory, heroism, greatness and honour all departed with the bow Pināka! Where did you suddenly get this valor now? With such sense as yours, the Creator has smeared your faces with ink!'"
 
 ### Explanation
 
@@ -5648,11 +5648,11 @@ The noble kings warn the hotheads not to provoke Lakṣmaṇa's wrath.
 
 ### Meaning
 
-"'Just as a crow craves the sacrificial share meant for Garuḍa, or a hare desires the portion of a lion; just as an unreasonable hothead seeks peace, or an enemy of Śiva covets all prosperity; just as a greedy, lustful man craves spotless fame, or a lecher expects freedom from scandal, or one averse to Hari's feet hopes for the supreme state—such, kings, is your vain greed!' Hearing the uproar, Sītā grew frightened, and her companions escorted her back to where the queens sat. Rāma walked naturally toward his guru, praising Sītā's love inwardly. Together with the queens, Sītā worried anxiously: 'What will Fate do next?' Hearing the kings' threats, Lakṣmaṇa glanced hither and thither, unable to speak out of awe of Rāma!"
+"'Just as a crow craves the sacrificial share meant for Garuḍa, or a hare desires the portion of a lion; just as an unreasonable hothead seeks peace, or an enemy of Śiva covets all prosperity; just as a greedy, grasping man craves spotless fame, or a lecher expects freedom from scandal, or one averse to Hari's feet hopes for the supreme state—such, kings, is your vain greed!' Hearing the uproar, Sītā grew frightened, and her companions escorted her back to where the queens sat. Rāma walked naturally toward his guru, praising Sītā's love inwardly. Together with the queens, Sītā worried anxiously: 'What will Fate do next?' Hearing the kings' threats, Lakṣmaṇa glanced hither and thither, unable to speak out of awe of Rāma!"
 
 ### Explanation
 
-Sītā retires to the queens' pavilion as tension spikes—while Lakṣmaṇa silently boils, awaiting Rāma's signal, only for a far greater storm to burst through the doors!
+The kings compare their rivals to a crow claiming Garuḍa’s offering and a hare claiming the lion’s share. The lion is called the enemy of elephants. Lakṣmaṇa looks round at the speakers but holds his tongue out of deference to Rāma.
 
 ## 1.557
 
@@ -5668,11 +5668,11 @@ Just as Lakṣmaṇa looks ready to scatter the kings, Paraśurāma enters and s
 
 ### Meaning
 
-"Seeing the commotion, the women of the city grew distressed and united in cursing the kings! At that very moment, hearing of the breaking of Śiva's bow, arrived the sun to the lotus of Bhṛgu's lineage [Paraśurāma]! Seeing him, all the monarchs shrank back like quails hiding at a hawk's swoop! Upon his fair body sacred ash shone finely, and three horizontal ash-lines (*tripuṇḍa*) graced his broad forehead; matted locks crowned a lovely moon-like face, slightly reddened with wrath; knitted eyebrows and eyes crimson with anger—even when gazing naturally, he looked furious! Bull-shouldered, broad-chested, and mighty-armed, wearing a lovely sacred thread, prayer-beads, and deerskin; clad in ascetic cloth at the waist with two quivers tied, bow and arrow in hand, and a gleaming battle-axe upon his shoulder!"
+"Seeing the commotion, the women of the city grew distressed and united in cursing the kings! At that very moment, hearing of the breaking of Śiva's bow, came the sun to the lotus of Bhṛgu's lineage [Paraśurāma]! Seeing him, all the monarchs shrank back like quails hiding at a hawk's swoop! Upon his fair body sacred ash shone finely, and three horizontal ash-lines (*tripuṇḍa*) graced his broad forehead; matted locks crowned a lovely moon-like face, slightly reddened with wrath; knitted eyebrows and eyes crimson with anger—even when gazing naturally, he looked furious! Bull-shouldered, broad-chested, and mighty-armed, wearing a lovely sacred thread, prayer-beads, and deerskin; clad in ascetic cloth at the waist with two quivers tied, bow and arrow in hand, and a gleaming battle-axe upon his shoulder!"
 
 ### Explanation
 
-Paraśurāma—sage of Bhṛgu's clan, lifelong *brahmacārin*, and slayer of tyrannical Kṣatriyas—arrives in fierce splendor armed with both ascetic emblems and martial weapons.
+The kings who had threatened to fight now hide like quails. Paraśurāma carries an ascetic’s beads and a warrior’s axe together.
 
 ## 1.559
 
@@ -5688,11 +5688,11 @@ Notice the contrast with Rāma's serene entry (`1.503`): Paraśurāma is *Vīra 
 
 ### Meaning
 
-"Beholding Bhṛgupati's terrifying guise, all the kings rose in panic; reciting their own and their fathers' names, all began prostrating like staves! Whoever he glanced upon naturally out of goodwill felt as though his lifespan had just run out! Then Janaka came and bowed his head, and summoned Sītā to make obeisance; her clever companions joyfully blessed her and escorted her back to their group. Next Viśvāmitra came to meet him and placed the two brothers at his lotus feet: 'These are Rāma and Lakṣmaṇa, Daśaratha's boys!' Seeing the fine pair, he bestowed his blessing. His eyes stood transfixed gazing upon Rāma—boundless beauty, crusher of Cupid's pride!"
+"Beholding Bhṛgupati's terrifying guise, all the kings rose in panic; reciting their own and their fathers' names, all began prostrating like staves! Whoever he glanced upon naturally out of goodwill felt as though his lifespan had just run out! Then Janaka came and bowed his head, and summoned Sītā to make obeisance; he blessed her, and her clever companions rejoiced and escorted her back to their group. Next Viśvāmitra came to meet him and placed the two brothers at his lotus feet: 'These are Rāma and Lakṣmaṇa, Daśaratha's boys!' Seeing the fine pair, he bestowed his blessing. His eyes stood transfixed gazing upon Rāma—boundless beauty, crusher of Cupid's pride!"
 
 ### Explanation
 
-Even fierce Paraśurāma initially feels strangely charmed on seeing young Rāma before remembering why he came.
+Even kings whom Paraśurāma recognizes as friends think that a glance from him spells death. His own eyes come to rest on Rāma.
 
 ## 1.561
 
@@ -5702,7 +5702,7 @@ Even fierce Paraśurāma initially feels strangely charmed on seeing young Rāma
 
 ### Explanation
 
-Turning to Janaka, Paraśurāma spots the broken bow and erupts.
+Paraśurāma has heard about the bow already. He makes Janaka account for the crowd.
 
 ## 1.562
 
@@ -5748,11 +5748,11 @@ Paraśurāma bristles at Lakṣmaṇa's deliberate provocation.
 
 ### Meaning
 
-"Laughing, Lakṣmaṇa replied: 'Listen, reverend sir—in our understanding all bows are alike! What loss or gain can come from breaking an old worn-out bow? Rāma merely looked at it expecting it was new! It snapped at a touch—there is no fault even in Raghupati! Sage, why fly into wrath without cause?' Glancing toward his battle-axe, he spoke: 'Wretch, have you not heard of my temper?! Knowing you a child, I do not slay you—do you take me for an ordinary dull-witted ascetic?! I am a lifelong celibate and exceedingly wrathful, known throughout the world as the enemy of the Kṣatriya race! By the strength of my arms I stripped the earth of kings and gave it many times to Brahmins! Look well at this battle-axe, prince—the cleaver of Sahasrabāhu's thousand arms!'"
+"Laughing, Lakṣmaṇa replied: 'Listen, reverend sir—in our understanding all bows are alike! What loss or gain can come from breaking an old worn-out bow? Rāma’s eyes played him a trick when he looked at it. It snapped at a touch—there is no fault even in Raghupati! Sage, why fly into wrath without cause?' Glancing toward his battle-axe, he spoke: 'Wretch, have you not heard of my temper?! Knowing you a child, I do not slay you—Fool, do you take me for a mere ascetic? I am a lifelong celibate and exceedingly wrathful, known throughout the world as the enemy of the Kṣatriya race! By the strength of my arms I stripped the earth of kings and gave it many times to Brahmins! Look well at this battle-axe, prince—the cleaver of Sahasrabāhu's thousand arms!'"
 
 ### Explanation
 
-Lakṣmaṇa pushes harder ("Rāma thought it was new, and it snapped at a mere touch!"), goading Paraśurāma into brandishing his *paraśu* and reciting his legendary Kṣatriya-slaying exploits.
+The text here reads *nayana ke bhoreṃ*, suggesting that Rāma’s eyes deceived him. Lakṣmaṇa dismisses the break as an accident. Paraśurāma points to the axe with which he cut off Sahasrabāhu’s arms.
 
 ## 1.567
 
@@ -5772,7 +5772,7 @@ Paraśurāma invokes the terrifying Purāṇic legend of his vow against Kṣatr
 
 ### Explanation
 
-Using the folksy idiom of a baby gourd (*kumhaḍabatiyā*) shriveling if pointed at, Lakṣmaṇa draws a sharp ethical line: the Raghu clan spares Paraśurāma solely out of reverence for Brahmins, not fear of his weapons—and mocks his verbal tirades as deadlier than his axe!
+Lakṣmaṇa compares the threat to pointing at a young gourd, said to shrivel under the gesture. Paraśurāma’s weapons drew a warrior’s reply from him. The sacred thread tells him to hold back.
 
 ## 1.569
 
@@ -5792,8 +5792,7 @@ Lakṣmaṇa's mock apology inflames Paraśurāma further, turning him toward Vi
 
 ### Explanation
 
-Paraśurāma asks Viśvāmitra to warn Lakṣmaṇa; Lakṣmaṇa steals the floor again, teasing Paraśurāma for bragging endlessly about himself and lecturing him on heroic composure.
-
+Paraśurāma wants Viśvāmitra to describe his prowess to Lakṣmaṇa. Lakṣmaṇa asks who could possibly do a better job of that than Paraśurāma himself.
 
 ## 1.571
 
@@ -5819,17 +5818,17 @@ Paraśurāma cites his debt to his own guru Śiva (owner of the broken bow) as j
 
 ### Meaning
 
-"Gādhi's son [Viśvāmitra] chuckled inwardly: 'The sage sees green everywhere! He still does not know that this is iron candy, not sugarcane candy!'"
+"Gādhi’s son laughed to himself. ‘The sage sees green everywhere. Even now the fool hasn’t grasped that this sugar is made of iron, not cane!’"
 
 ### Explanation
 
-Viśvāmitra's humorous aside plays on two idioms: "seeing green" (*hariyarai sūjha*, like a blind/jaundiced eye seeing everything uniform) and *ayamaya khāṃḍa na ūKhamaya* ("a sword of iron, not sugar-candy")—meaning Paraśurāma mistakes Rāma and Lakṣmaṇa for ordinary soft youths!
+Viśvāmitra thinks Paraśurāma expects these two princes to be as easy to cut down as his earlier opponents. The word *khā̃ḍa* plays on sugar and a blade.
 
 ## 1.574
 
 ### Meaning
 
-"Lakṣmaṇa said: 'Sage, who does not know of your gentle character—it is famed throughout the world! You cleared your debt to mother and father nicely, and a guru's debt still weighed heavily on your heart—so you seem to have charged that to our account! Many days have passed, so heavy interest must have accrued! Now call a moneylender to settle the reckoning—I will open my purse and pay at once!' Hearing these biting words, he gripped his axe anew, while the whole assembly cried 'Alas, alas!' [Lakṣmaṇa:] 'O best of Bhṛgus, you keep showing me your axe, and out of regard for a Brahmin I hold back, O foe of kings! You have never encountered sturdy warriors in hard battle—a Brahmin deity, you have grown mighty only at home!' Everyone shouted 'Improper!'—and with a glance of his eye, Raghupati restrained Lakṣmaṇa."
+"Lakṣmaṇa said: 'Sage, who does not know of your gentle character—it is famed throughout the world! You cleared your debt to mother and father nicely, and a guru's debt still weighed heavily on your heart—so you seem to have charged that to our account! Many days have passed, so heavy interest must have accrued! Now call an accountant to settle the reckoning—I will open my purse and pay at once!' Hearing these biting words, he gripped his axe anew, while the whole assembly cried 'Alas, alas!' [Lakṣmaṇa:] 'O best of Bhṛgus, you keep showing me your axe, and out of regard for a Brahmin I hold back, O foe of kings! You have never encountered sturdy warriors in hard battle—a Brahmin deity, you have grown mighty only at home!' Everyone shouted 'Improper!'—and with a glance of his eye, Raghupati restrained Lakṣmaṇa."
 
 ### Explanation
 
@@ -5849,7 +5848,7 @@ Rāma steps between his fiery brother and the blazing sage with soothing diploma
 
 ### Meaning
 
-"'Lord, show tenderness toward this child! Do not be angry with a simple, milk-mouthed boy! Had he known anything of your majesty, master, would this ignorant lad have matched words with you? If children commit some mischief, guru, father, and mother fill with delight in their hearts! Be gracious, knowing him a child and your servant; you are a wise sage, equal in character and steadfastness!' Hearing Rāma's words, he cooled slightly—when Lakṣmaṇa said something and smiled again! Seeing him smile, wrath spread from head to foot: 'Rāma, your brother is a great sinner! Fair of body yet dark within—a mouth of *kālakūṭa* poison, not a mouth of milk! Naturally crooked, he does not resemble you; this wretch does not see me as Death himself!'"
+"'Lord, show tenderness toward this child! Do not be angry with a simple, milk-mouthed boy! Had he known anything of your majesty, master, would this ignorant lad have matched words with you? If children commit some mischief, guru, father, and mother fill with delight in their hearts! Be gracious, knowing him a child and your servant; you are an even-tempered, gracious, steadfast and wise sage!' Hearing Rāma's words, he cooled slightly—when Lakṣmaṇa said something and smiled again! Seeing him smile, wrath spread from head to foot: 'Rāma, your brother is a great sinner! Fair of body yet dark within—a mouth of *kālakūṭa* poison, not a mouth of milk! Naturally crooked, he does not resemble you; this wretch does not see me as Death himself!'"
 
 ### Explanation
 
@@ -5869,7 +5868,7 @@ Lakṣmaṇa delivers a quiet ethical barb straight at Paraśurāma's loss of se
 
 ### Meaning
 
-"'I am your follower, king of sages; cast aside anger and show mercy now! A broken bow will not mend through getting angry—please sit down, your feet must be aching! If it is so very dear to you, let us try some remedy: call some skilled craftsman to weld it!' Seeing Lakṣmaṇa speaking so boldly, Janaka trembled: 'Silence! Improper talk is not good!' The men and women of the city shook like leaves: 'The younger prince is a huge mischief-maker!' Hearing his fearless words over and over, Bhṛgupati's body burned with rage and his strength drained away! Appealing to Rāma, he said: 'I spare him considering him your younger brother! How dark his mind inside so fair a body—like a golden pitcher filled with poison!'"
+"'I am your follower, king of sages; cast aside anger and show mercy now! A broken bow will not mend through getting angry—please sit down, your feet must be aching! If it is so very dear to you, let us try some remedy: call some skilled craftsman to fit the pieces together!' Seeing Lakṣmaṇa speaking so boldly, Janaka trembled: 'Silence! Improper talk is not good!' The men and women of the city shook like leaves: 'The younger prince is a huge mischief-maker!' Hearing his fearless words over and over, Bhṛgupati's body burned with rage and his strength drained away! Appealing to Rāma, he said: 'I spare him considering him your younger brother! How dark his mind inside so fair a body—like a golden pitcher filled with poison!'"
 
 ### Explanation
 
@@ -5929,7 +5928,7 @@ Blocked by Lakṣmaṇa's wit and his own paralyzed axe, Paraśurāma turns dire
 
 ### Meaning
 
-"'Your brother speaks insolently with your consent, while you fold your palms in feigned humility! Satisfy me in battle—otherwise stop calling yourself "Rāma"! Casting off deceit, fight me, O enemy of Śiva, or I shall slay you together with your brother!' Holding his axe aloft, Bhṛgupati railed, while Rāma bowed his head and smiled inwardly: 'Fault belongs to Lakṣmaṇa, yet wrath falls on me! Truly, crookedness is better everywhere than straightforwardness—everyone bows to what is crooked: even Rāhu does not swallow the crescent moon!' Aloud Rāma said: 'Abandon anger, great sage! Here is the axe in your hand, and here before you is my head! Do whatever appeases your anger, Master, knowing me as your follower!'"
+"'Your brother speaks insolently with your consent, while you fold your palms in feigned humility! Satisfy me in battle—otherwise stop calling yourself "Rāma"! Casting off deceit, fight me, O enemy of Śiva, or I shall slay you together with your brother!' Holding his axe aloft, Bhṛgupati railed, while Rāma bowed his head and smiled inwardly: 'Fault belongs to Lakṣmaṇa, yet wrath falls on me! Sometimes even being straightforward brings great trouble—everyone bows to what is crooked: even Rāhu does not swallow the crescent moon!' Aloud Rāma said: 'Abandon anger, great sage! Here is the axe in your hand, and here before you is my head! Do whatever appeases your anger, Master, knowing me as your follower!'"
 
 ### Explanation
 
@@ -5959,17 +5958,17 @@ Rāma disarms Paraśurāma with masterly double entendres: *guṇa* means both a
 
 ### Meaning
 
-"Again and again the best of Brahmins heard Rāma say 'Rāma'; Bhṛgupati spoke with a wrathful laugh: 'You too are as crooked as your brother!'"
+"Again and again Rāma addressed his namesake as ‘sage’ and ‘best of Brahmins’. With an angry laugh the lord of Bhṛgu’s line replied, ‘You too are as crooked as your brother!’"
 
 ### Explanation
 
-Paraśurāma catches Rāma's subtle irony and bristles one last time before putting Rāma to the decisive test.
+The two names in *Rāma sana Rāma* bring the two men face to face. Paraśurāma takes offence at the titles of respect Rāma has just used.
 
 ## 1.588
 
 ### Meaning
 
-"'You take me for an ordinary Brahmin! Hear what sort of Brahmin I am! Know my bow as the sacrificial ladle, my arrows as oblations, and my wrath as a dreadful fire! Lovely fourfold armies are the kindling wood, and great monarchs come as sacrificial beasts! With this axe I have carved offerings and performed crores of battle-sacrifices! My majesty is unknown to you, so you speak disrespectfully taking me for a common Brahmin! Having broken the bow, your arrogance has swelled greatly—standing with pride as though you had conquered the world!' Rāma replied: 'Sage, reflect and say! Vast is your wrath, while tiny is my offense! An old Pināka bow snapped at a touch—for what reason should I feel pride?'"
+"'You take me for an ordinary Brahmin! Hear what sort of Brahmin I am! Know my bow as the sacrificial ladle, my arrows as oblations, and my wrath as a dreadful fire! Lovely fourfold armies are the kindling wood, and great monarchs come as sacrificial beasts! With this axe I cut them down and offered them up. On the battlefield I have performed sacrifices and recited prayers by the tens of millions! My majesty is unknown to you, so you speak disrespectfully taking me for a common Brahmin! Having broken the bow, your arrogance has swelled greatly—standing with pride as though you had conquered the world!' Rāma replied: 'Sage, reflect and say! Vast is your wrath, while tiny is my offense! An old Pināka bow snapped at a touch—for what reason should I feel pride?'"
 
 ### Explanation
 
@@ -6009,11 +6008,11 @@ Wrath melts instantly into ecstatic devotion as Paraśurāma recognizes the Supr
 
 ### Meaning
 
-"'Victory to the Sun to the lotus-grove of the Raghu clan! Fire burning the dense forest of the demon race! Victory to the benefactor of gods, Brahmins, and cows! Victory to the destroyer of pride, delusion, wrath, and error! Ocean of modesty, noble character, mercy, and virtue; victory to you, supremely polished in speech! Giver of joy to servants, lovely in every limb; victory to the beauty of your body shaming ten million Kāmas! How can I offer praise with a single mouth? Victory to the swan of Maheśa's Mānasa lake! In ignorance I spoke many improper words—forgive me, you two brothers, temples of forgiveness!' Crying 'Victory, victory, victory to the Banner of the Raghu clan!', Bhṛgupati departed to the forest for austerity. Out of baseless terror the crooked kings trembled, and the cowards slipped away to their own realms!"
+"'Victory to the Sun to the lotus-grove of the Raghu clan! Fire burning the dense forest of the demon race! Victory to the benefactor of gods, Brahmins, and cows! Victory to the destroyer of pride, delusion, wrath, and error! Ocean of modesty, noble character, mercy, and virtue; victory to you, supremely polished in speech! Giver of joy to servants, lovely in every limb; victory to the beauty of your body shaming ten million Kāmas! How can I offer praise with a single mouth? Victory to the swan on the lake of Maheśa’s mind! In ignorance I spoke many improper words—forgive me, you two brothers, temples of forgiveness!' Crying 'Victory, victory, victory to the Banner of the Raghu clan!', Bhṛgupati departed to the forest for austerity. Out of baseless terror the crooked kings trembled, and the cowards slipped quietly away!"
 
 ### Explanation
 
-Offering a moving hymn of surrender (*Jaya raghubaṃsa banaja bana bhānū*), Paraśurāma withdraws permanently to Mahendragiri for meditation, while the belligerent suitors flee in panic.
+Paraśurāma asks both brothers to forgive him and goes to the forest for austerities. The kings who had hoped to see Rāma punished slip away.
 
 ## 1.593
 
@@ -6049,7 +6048,7 @@ Spiritual fulfillment never bypasses social and ritual propriety (*lokācāra* a
 
 ### Meaning
 
-"'Dispatch messengers to Ayodhyā to invite and bring King Daśaratha here!' Gladly the king said, 'Very well, compassionate one!' and summoned and dispatched messengers at once. Next he summoned all the leading merchants, who came and bowed respectfully: 'Adorn the markets, streets, temples, shrines, and the entire city on all four sides!' Rejoicing, they returned to their homes. Then he sent for skilled artisans: 'Construct wondrous canopies!' They summoned varied craftsmen skilled and learned in pavilion architecture; bowing to Brahmā, they began the work, fashioning pillars of golden plantain trunks..."
+"'Dispatch messengers to Ayodhyā to invite and bring King Daśaratha here!' Gladly the king said, 'Very well, compassionate one!' and summoned and dispatched messengers at once. Next he summoned all the leading merchants, who came and bowed respectfully: 'Adorn the markets, streets, houses, shrines, and the entire city on all four sides!' Rejoicing, they returned to their homes. Then he sent for his attendants: 'Construct wondrous canopies!' They took the order to heart and went away delighted. They summoned varied craftsmen skilled and learned in pavilion architecture; bowing to Brahmā, they began the work, fashioning pillars of golden plantain trunks..."
 
 ### Explanation
 
@@ -6059,7 +6058,7 @@ Janaka sends messengers to Daśaratha and launches an artistic transformation of
 
 ### Meaning
 
-"...with leaves of green emeralds and blossoms of rubies—beholding that wondrous craftsmanship, even Brahmā's mind was enchanted!"
+"...with leaves and fruit of green gems and flowers of ruby—beholding that wondrous craftsmanship, even Brahmā's mind was enchanted!"
 
 ### Explanation
 
@@ -6069,7 +6068,7 @@ The jeweled banana-tree columns exemplify the opulent palace craft of Mithilā.
 
 ### Meaning
 
-"They made all the stems of green emeralds, so natural and jointed they could not be distinguished from real ones! They wrought lovely golden betel-vines whose leaves looked so natural none could tell! Making intricate latticework of them, they added lovely garlands of pearls in between; carving and fitting rubies, emeralds, diamonds, and turquoise, they fashioned lotus blossoms! They made bees and multicolored birds that hummed and warbled in the breeze! Figures of gods were carved upon the pillars, all standing holding auspicious offerings! They drew manifold ritual floor-patterns (*caukas*) of vermilion and jewels, naturally enchanting!"
+"They made all the bamboo poles of green emeralds, so straight and neatly jointed they could not be distinguished from real ones! They wrought lovely golden betel-vines whose leaves looked so natural none could tell! Making intricate bindings of them, they added lovely garlands of pearls in between; carving and fitting rubies, emeralds, diamonds, and turquoise, they fashioned lotus blossoms! They made bees and multicolored birds that hummed and warbled in the breeze! Figures of gods were carved upon the pillars, all standing holding auspicious offerings! They drew manifold ritual floor-patterns (*caukas*) of vermilion and jewels, naturally enchanting!"
 
 ### Explanation
 
@@ -6089,7 +6088,7 @@ Even traditional mango-leaf festoons (*bandanavāra*) are wrought in precious st
 
 ### Meaning
 
-"They fashioned lovely auspicious arches, as though Kāma had strung snares! Countless auspicious pitchers were arranged, with lovely flags, banners, cloth, and fly-whisks, and countless charming jeweled lamps—the wondrous pavilion defies description! That pavilion where Vaidehī was to be the bride—what poet has wit enough to describe it, where Rāma, ocean of beauty and virtue, was the groom? That canopy shone famous across the three worlds! Every house in the city looked as magnificent as Janaka's own palace; whoever beheld Tirhut [Mithilā] at that time thought all fourteen worlds small! The wealth shining even in the humblest homes captivated the Lord of gods when he beheld it!"
+"They fashioned lovely door festoons, as though Kāma had strung snares! Countless auspicious pitchers were arranged, with lovely flags, banners, cloth, and fly-whisks, and countless charming jeweled lamps—the wondrous pavilion defies description! That pavilion where Vaidehī was to be the bride—what poet has wit enough to describe it, where Rāma, ocean of beauty and virtue, was the groom? That canopy shone famous across the three worlds! Every house in the city looked as magnificent as Janaka's own palace; whoever beheld Tirhut [Mithilā] at that time thought all fourteen worlds small! The wealth shining even in the humblest homes captivated the Lord of gods when he beheld it!"
 
 ### Explanation
 
@@ -6109,7 +6108,7 @@ This *dohā* explains Mithilā's supernatural prosperity.
 
 ### Meaning
 
-"The messengers reached the sacred city of Rāma [Ayodhyā] and rejoiced on beholding the lovely town. They announced their news at the king's gate; hearing it, King Daśaratha sent for them. Making obeisance, they presented the letter; joyfully the monarch rose and took it. With tears in his eyes he read the lines, his body thrilling and chest swelling! Thinking in heart of Rāma and Lakṣmaṇa, the fine letter left him speechless—neither bitter nor sweet could he utter! Then, taking courage, he read the letter aloud, and the entire assembly rejoiced on hearing the true tidings! Playing nearby, Bharata got the news and arrived with his dear brother [Śatrughna]; asking with intense affection and modesty: 'Father, where has this letter come from?'"
+"The messengers reached the sacred city of Rāma [Ayodhyā] and rejoiced on beholding the lovely town. They announced their news at the king's gate; hearing it, King Daśaratha sent for them. Making obeisance, they presented the letter; joyfully the monarch rose and took it. With tears in his eyes he read the lines, his body thrilling and chest swelling! With Rāma and Lakṣmaṇa in his heart and the precious letter in his hand, he could say nothing, sour or sweet. Then, taking courage, he read the letter aloud, and the entire assembly rejoiced on hearing the true tidings! Playing nearby, Bharata got the news and arrived with his dear brother [Śatrughna]; asking with intense affection and modesty: 'Father, where has this letter come from?'"
 
 ### Explanation
 
@@ -6169,7 +6168,7 @@ The messengers deliver the thrilling climax of Rāma's feat.
 
 ### Meaning
 
-"'Hearing of it, Bhṛgunāyaka [Paraśurāma] arrived in wrath and glared fiercely in many ways; yet beholding Rāma's might, he handed over his own bow, offered many humble entreaties, and departed for the forest! King, just as Rāma is of matchless strength, so too Lakṣmaṇa is a treasury of fiery splendor—glancing at whom kings tremble like elephants eyed by a lion cub! Lord, after seeing your two boys, no one else even enters anyone's sight!' The messengers' speech—steeped in love, majesty, and heroic sentiment—charmed the assembly. Together with the court, the king felt moved by love and began showering gifts upon the messengers; declaring it improper to accept, they covered their ears—yet reflecting on courtesy [*dharma*], everyone felt pleased."
+"'Hearing of it, Bhṛgunāyaka [Paraśurāma] arrived in wrath and glared fiercely in many ways; yet beholding Rāma's might, he handed over his own bow, offered many humble entreaties, and departed for the forest! King, just as Rāma is of matchless strength, so too Lakṣmaṇa is a treasury of fiery splendor—at whose glance kings tremble like elephants eyed by a lion cub! Lord, after seeing your two boys, we have eyes for no one else!' The messengers' speech—steeped in love, majesty, and heroic sentiment—charmed the assembly. Together with the court, the king felt moved by love and began showering gifts upon the messengers; declaring it improper to accept, they covered their ears—everyone was pleased to see them observe their duty."
 
 ### Explanation
 
@@ -6209,7 +6208,7 @@ Daśaratha puts the wedding preparations into immediate motion.
 
 ### Meaning
 
-"Summoning the entire inner palace, the king read Janaka's letter aloud. Hearing the message, all the queens rejoiced, and the king recounted the rest of the story. Blossoming with love, the queens shone like peahens hearing the thunder of rainclouds! Gladly the elder women of the family gave blessings, and the mothers sank in supreme bliss. Passing the exceedingly dear letter from hand to hand, they pressed it to their hearts and cooled their breasts! Again and again the noble king described the fame and deeds of Rāma and Lakṣmaṇa. Calling it the sage's [Viśvāmitra's] blessing, he stepped out to the court; then the queens summoned Brahmins, bestowed gifts joyfully, and the noble Brahmins departed giving blessings."
+"Summoning the entire inner palace, the king read Janaka's letter aloud. Hearing the message, all the queens rejoiced, and the king recounted the rest of the story. Blossoming with love, the queens shone like peahens in the forest hearing the thunder of rainclouds! Gladly the elder women of the family gave blessings, and the mothers sank in supreme bliss. Passing the exceedingly dear letter from hand to hand, they pressed it to their hearts and cooled their breasts! Again and again the noble king described the fame and deeds of Rāma and Lakṣmaṇa. Calling it the sage's [Viśvāmitra's] blessing, he stepped out to the court; then the queens summoned Brahmins, bestowed gifts joyfully, and the noble Brahmins departed giving blessings."
 
 ### Explanation
 
@@ -6229,7 +6228,7 @@ Lavish alms accompany prayers for the princes' longevity.
 
 ### Meaning
 
-"Dressed in varied garments, they went forth proclaiming blessings, and gladly beat rich kettle-drums. All the citizens received the news, and congratulatory music began playing in every house. All fourteen worlds filled with joy at the wedding of Janaka's daughter and the Hero of the Raghus! Hearing the auspicious tidings, people thrilled with love and began adorning roads, houses, and lanes. Although Ayodhyā is ever lovely—Rāma's own purifying, auspicious city—yet love's own fondness made it fairer still: they set up auspicious decorations with great care! Banners, flags, silken cloths, and lovely fly-whisks covered the supremely wondrous market; golden pitchers, arches, jewel-festoons, and garlands of turmeric, *dūrvā* grass, curds, and unbroken rice..."
+"Dressed in varied garments, they went forth proclaiming blessings, and gladly beat rich kettle-drums. All the citizens received the news, and congratulatory music began playing in every house. All fourteen worlds filled with joy at the wedding of Janaka's daughter and the Hero of the Raghus! Hearing the auspicious tidings, people thrilled with love and began adorning roads, houses, and lanes. Although Ayodhyā is ever lovely—Rāma's own purifying, auspicious city—yet love's own fondness made it fairer still: they set up auspicious decorations with great care! Banners, flags, silken cloths, and lovely fly-whisks covered the supremely wondrous market; golden pitchers, arches, jewel-festoons, turmeric, *dūrvā* grass, curds, unbroken rice and garlands..."
 
 ### Explanation
 
@@ -6289,7 +6288,7 @@ Every mounted noble marches with a trained infantry guard.
 
 ### Meaning
 
-"Battle-hardened warriors bound on badges of honor, rode out, and formed ranks outside the city; skilled horsemen put their steeds through varied paces, rejoicing as they heard the wind-like drums! Charioteers adorned wondrous chariots, fixing flags, banners, gems, and ornaments; lovely fly-whisks and tinkling bells shone, stealing the beauty of the Sun's own chariot! Countless spirited horses were yoked to those chariots by the drivers—all handsome and richly caparisoned, charming even sages' minds as they looked, able to run over water as on dry land without sinking a hoof in sheer speed! Preparing every weapon and armory, the charioteers summoned the warriors."
+"Battle-hardened warriors bound on badges of honor, rode out, and formed ranks outside the city; skilled horsemen put their steeds through varied paces, rejoicing as they heard the wind-like drums! Charioteers adorned wondrous chariots, fixing flags, banners, gems, and ornaments; lovely fly-whisks and tinkling bells shone, stealing the beauty of the Sun's own chariot! Countless dark-eared horses were yoked to those chariots by the drivers—all handsome and richly caparisoned, charming even sages' minds as they looked, able to run over water as on dry land without sinking a hoof in sheer speed! Preparing every weapon and armory, the charioteers summoned the warriors."
 
 ### Explanation
 
@@ -6349,7 +6348,7 @@ Daśaratha honors both his family preceptor and his tutelary deities before depa
 
 ### Meaning
 
-"Together with Vasiṣṭha, how did the king shine? Like Indra accompanied by Bṛhaspati, guru of the gods! Completing family customs and Vedic rites and inspecting every arrangement thoroughly, remembering Rāma and receiving the guru's permission, the monarch set forth sounding conches! Gods rejoiced on beholding the procession and showered flowers, bestowing auspicious blessings. Clamor arose as horses and elephants trumpeted, and heavenly wedding music sounded in the sky; gods, men, and women sang festive songs while *śahnāīs* played sweet melodies! The sound of bells and little bells defies telling; footmen performed mock-combat displays and waved banners; jesters enacted varied antics, skilled in wit and sweet singing!"
+"Together with Vasiṣṭha, how did the king shine? Like Indra accompanied by Bṛhaspati, guru of the gods! Completing family customs and Vedic rites and inspecting every arrangement thoroughly, remembering Rāma and receiving the guru's permission, the monarch set forth sounding conches! Gods rejoiced on beholding the procession and showered flowers, bestowing auspicious blessings. Clamor arose as horses neighed and elephants trumpeted, and instruments sounded both in the sky and in the procession; gods, men, and women sang festive songs while *śahnāīs* played sweet melodies! The sound of bells and little bells defies telling; footmen performed mock-combat displays and waved banners; jesters enacted varied antics, skilled in wit and sweet singing!"
 
 ### Explanation
 
@@ -6363,17 +6362,17 @@ Heaven and earth mingle in joyful pageantry as sword-dancers, jesters, and *śah
 
 ### Explanation
 
-Even professional musicians marvel at the horsemen keeping exact *tāla* with their horses' hooves!
+The *naṭa*, skilled performers themselves, watch the horses keep time with the drums.
 
 ## 1.628
 
 ### Meaning
 
-"The splendor of the wedding procession defies description; lovely auspicious omens appeared: on the left a bluejay (*cāṣa*) picked its food, as though declaring every blessing; on the right a crow sat on a lovely fertile field, and everyone obtained sight of a mongoose! A cool, gentle, fragrant breeze blew favorably, and a fine woman approached carrying a full pitcher and leading a child! A fox showed itself again and again, and a cow stood facing them suckling her calf! A herd of deer crossed from left to right, as though revealing a host of auspicious blessings! A white-headed kite (*kṣemakarī*) announced supreme welfare, and on the left a *śyāmā* bird was seen perched on a fine tree; straight ahead came curds, fish, and two learned Brahmins with books in hand!"
+"The splendor of the wedding procession defies description; lovely auspicious omens appeared: on the left an Indian roller (*cāṣa*) picked its food, as though declaring every blessing; on the right a crow sat on a lovely fertile field, and everyone obtained sight of a mongoose! A cool, gentle, fragrant breeze blew favorably, and a fine woman approached with a pitcher and a child! A fox showed itself again and again, and a cow stood facing them suckling her calf! A herd of deer wheeled round to the right, as though revealing a host of auspicious blessings! A kite (*kṣemakarī*) announced supreme welfare, and on the left a *śyāmā* bird was seen perched on a fine tree; straight ahead came curds, fish, and two learned Brahmins with books in hand!"
 
 ### Explanation
 
-Tulsīdās catalogs a complete list of traditional Indian auspicious omens (*śakuna*): the bluejay on the left, crow on the right, mongoose, woman with a water-pot and child, fox, nursing cow, deer moving right, kite, *śyāmā* bird, curds, fish, and Brahmins carrying scriptures.
+The side on which a bird appears matters here. The roller feeds to the left of the travellers, the crow appears to the right, and the deer turn right. The name of the kite, *kṣemakarī*, echoes *kṣema*, well-being.
 
 ## 1.629
 
@@ -6389,11 +6388,11 @@ The omens gather not to bestow luck upon Rāma, but to validate their own reputa
 
 ### Meaning
 
-"All auspicious omens come easily to one whose handsome son is the *Saguṇa* Brahman himself—with a groom like Rāma, a bride like Sītā, and purified kinsmen by marriage like Daśaratha and Janaka! Hearing of such a wedding, all the omens danced: 'Today Brahmā has made us come true!' In this manner the wedding procession marched, horses and elephants trumpeting and drums beating. Hearing of the Solar Banner's [Daśaratha's] approach, Janaka had bridges built over rivers, and at intervals built fine resting camps endowed with wealth equal to heaven's city! Food, couches, fine garments—everyone received whatever pleased his heart! Beholding ever-fresh joy and comfort, all the wedding guests forgot their own palaces!"
+"All auspicious omens come easily to one whose handsome son is the Brahman manifest in a personal form—with a groom like Rāma, a bride like Sītā, and purified kinsmen by marriage like Daśaratha and Janaka! Hearing of such a wedding, all the omens danced: 'Today Brahmā has made us come true!' In this manner the wedding procession marched, horses neighing, elephants trumpeting and drums beating. Hearing of the Solar Banner's [Daśaratha's] approach, Janaka had bridges built over rivers, and at intervals built fine resting camps endowed with wealth equal to heaven's city! Food, couches, fine garments—everyone received whatever pleased his heart! Beholding ever-fresh joy and comfort, all the wedding guests forgot their own palaces!"
 
 ### Explanation
 
-Janaka's advance hospitality turns every camp along the route into an effortless paradise.
+Tulsīdās plays on the sound of *saguna*, an omen, and *saguṇa*, endowed with qualities. The omens dance for joy because this marriage will prove their predictions true.
 
 ## 1.631
 
@@ -6429,11 +6428,11 @@ The warm embrace of the two royal retinues mirrors two overflowing seas.
 
 ### Meaning
 
-"Showering flowers, celestial beauties sang, and delighted gods beat kettle-drums. All the gifts were placed before the king [Daśaratha], and they bowed with deep affection; lovingly the king accepted everything, and bounteous largesse was given to suppliants. Offering worship, honor, and high praise, they escorted them to the guest-lodgings (*janavāsā*); wondrous cloths were spread as carpets so that even Kubera on seeing them would shed his pride in wealth! Exceedingly handsome lodgings were provided, with every comfort in every way for all. Knowing the procession had entered the city, Sītā manifested something of her own majesty: silently remembering all the supernatural Powers [*Siddhis*], she sent them to host the king!"
+"Showering flowers, celestial beauties sang, and delighted gods beat kettle-drums. All the gifts were placed before the king [Daśaratha], and they bowed with deep affection; lovingly the king accepted everything, and bounteous largesse was given to suppliants. Offering worship, honor, and high praise, they escorted them to the guest-lodgings (*janavāsā*); wondrous cloths were spread as carpets so that even the rich on seeing them would shed his pride in wealth! Exceedingly handsome lodgings were provided, with every comfort in every way for all. Knowing the procession had entered the city, Sītā manifested something of her own majesty: silently remembering all the supernatural Powers [*Siddhis*], she sent them to host the king!"
 
 ### Explanation
 
-In a sublime quiet touch, Sītā privately dispatches the personified *Aṣṭa-Siddhis* to ensure Daśaratha and his party receive heavenly comfort.
+The wedding party can see the costly carpets and spacious lodgings. Only Rāma knows how Sītā has summoned the powers called *siddhis* to wait on his father.
 
 ## 1.635
 
@@ -6449,7 +6448,7 @@ Every guest experiences miraculous abundance without knowing Sītā's quiet hand
 
 ### Meaning
 
-"Beholding their respective quarters, the guests found every heavenly comfort readily at hand; none knew the secret of that opulence, and all praised Janaka! Knowing Sītā's majesty, the Lord of the Raghus smiled inwardly in delight, recognizing the cause! Hearing of their father's arrival, joy could not be contained in the two brothers' hearts! Out of modesty they dared not speak to the guru, though yearning for their father's sight filled their minds. Seeing their deep humility, Viśvāmitra felt supreme satisfaction; gladly he took both brothers by the heart [embraced them], his limbs thrilling and eyes glistening with tears, and walked to where Daśaratha sat at the guest-lodgings—as though thirsty men had set out toward a lake!"
+"Beholding their respective quarters, the guests found every heavenly comfort readily at hand; none knew the secret of that opulence, and all praised Janaka! Knowing Sītā's majesty, the Lord of the Raghus smiled inwardly in delight, recognizing the cause! Hearing of their father's arrival, joy could not be contained in the two brothers' hearts! Out of modesty they dared not speak to the guru, though yearning for their father's sight filled their minds. Seeing their deep humility, Viśvāmitra felt supreme satisfaction; gladly he clasped both brothers to his heart, his limbs thrilling and eyes glistening with tears, and walked to where Daśaratha sat at the guest-lodgings—as though thirsty men had set out toward a lake!"
 
 ### Explanation
 
@@ -6539,7 +6538,7 @@ News spreads among Mithilā's ladies that Daśaratha's other two sons, Bharata a
 
 ### Meaning
 
-"'Tulsīdās says: no poet or scholar can offer any simile anywhere—only these four are like themselves, oceans of strength, modesty, learning, character, and beauty!' Spreading the hems of their saris, all the city ladies prayed aloud to Brahmā: 'May all four brothers be married right here in this city, and let us sing auspicious songs!'"
+"'Tulsi, the Lord’s servant, says: no poet or scholar can offer any simile anywhere—only these four are like themselves, oceans of strength, modesty, learning, character, and beauty!' Spreading the hems of their saris, all the city ladies prayed aloud to Brahmā: 'May all four brothers be married right here in this city, and let us sing auspicious songs!'"
 
 ### Explanation
 
@@ -6559,11 +6558,11 @@ They trust Śiva to fulfill their loving wish.
 
 ### Meaning
 
-"In this manner everyone cherished fond hopes, and joy surged brimming within every heart. Those kings who had come for Sītā's *svayaṃvara* found great happiness on seeing all four brothers; reciting Rāma's pure, vast renown, the monarchs returned to their own capitals. Several days passed in this way, with townsfolk and wedding guests alike delighted. At last arrived the wedding day—root of all auspiciousness—in the winter season and the lovely month of Mārgaśīrṣa (*Agahana*). Having calculated planets, lunar day, asterism, conjunction, and noble weekday, Brahmā himself had drafted that marriage schedule and sent it through Nārada—which Janaka's astrologers now computed identically! Hearing this, everyone exclaimed: 'These astrologers are Brahmā himself!'"
+"In this manner everyone cherished fond hopes, and joy surged brimming within every heart. Those kings who had come for Sītā's *svayaṃvara* found great happiness on seeing all four brothers; reciting Rāma's pure, vast renown, the monarchs returned to their own capitals. Several days passed in this way, with townsfolk and wedding guests alike delighted. At last arrived the wedding day—root of all auspiciousness—in the winter season and the lovely month of Mārgaśīrṣa (*Agahana*). Having calculated planets, lunar day, asterism, conjunction, and noble weekday, Brahmā himself had drafted that marriage schedule and sent it through Nārada—which Janaka's astrologers now computed identically! Hearing this, everyone exclaimed: 'The Creator himself is an astrologer!'"
 
 ### Explanation
 
-Janaka's court astronomers calculate the exact *muhūrta* in Mārgaśīrṣa (*Agahana*) that Brahmā and Nārada had already fixed in heaven.
+Brahmā sends his calculation with Nārada. The people discover that Janaka’s astrologers have arrived at exactly the same hour.
 
 ## 1.648
 
@@ -6579,7 +6578,7 @@ Evening *godhūli* (when returning cattle raise golden dust) is chosen for the b
 
 ### Meaning
 
-"The king told his priest [Śatānanda]: 'What reason is there for any delay now?' Then Śatānanda summoned his attendants and brought forth all the auspicious articles: conches, kettle-drums, and tabors sounded richly; auspicious pitchers and good omens were arrayed; lovely married women (*suhāgins*) sang hymns, while pure Brahmins chanted the Vedas. Thus they set out respectfully to escort them, and arrived where the wedding guests lodged. Seeing the splendor of Kośala's king, even the King of gods seemed very small to them! 'The hour has come—let us set foot forward!' Hearing this, strokes fell upon the kettle-drums. Consulting his guru and performing family rites, King Daśaratha marched out with the assembly of sages and saints."
+"The king told his priest [Śatānanda]: 'What reason is there for any delay now?' Then Śatānanda summoned his ministers, who brought forth all the auspicious articles: conches, kettle-drums, and tabors sounded richly; auspicious pitchers and good omens were arrayed; lovely married women (*suhāgins*) sang hymns, while pure Brahmins chanted the Vedas. Thus they set out respectfully to escort them, and arrived where the wedding guests lodged. Seeing the splendor of Kośala's king, even the King of gods seemed very small to them! 'The hour has come—let us set foot forward!' Hearing this, strokes fell upon the kettle-drums. Consulting his guru and performing family rites, King Daśaratha marched out with the assembly of sages and saints."
 
 ### Explanation
 
@@ -6619,7 +6618,7 @@ Janakpur's spiritual and artistic radiance outshines heaven itself, astonishing 
 
 ### Meaning
 
-"'They merely by taking whose Name in the world all roots of inauspiciousness perish and the four aims of life lie within one's palm—they are Sītā and Rāma!' said Kāma's Foe. Having thus instructed the gods, Śambhu spurred his noble bull forward. The gods beheld Daśaratha marching on with great bliss in heart and body thrilling, attended by Brahmins with the assembly of saints, as though Penance itself had taken body to serve Happiness! Shining beside him were his four handsome sons, as though all four states of liberation (*mokṣa*) had taken form! Seeing that noble emerald-and-gold pair [dark Rāma/Bharata and fair Lakṣmaṇa/Śatrughna], the gods felt no small love; and gazing upon Rāma, they rejoiced in heart, praised the king, and rained flowers."
+"'Speak their names and every root of misfortune in the world perishes. The four aims of life lie in the palm of your hand. Such are Sītā and Rāma!' said Kāma's Foe. Having thus instructed the gods, Śambhu spurred his noble bull forward. The gods beheld Daśaratha marching on with great bliss in heart and body thrilling, attended by Brahmins with the assembly of saints, as though joys had taken bodily form to serve him! Shining beside him were his four handsome sons, as though all four states of liberation (*mokṣa*) had taken form! Seeing that noble emerald-and-gold pair [dark Rāma/Bharata and fair Lakṣmaṇa/Śatrughna], the gods felt no small love; and gazing upon Rāma, they rejoiced in heart, praised the king, and rained flowers."
 
 ### Explanation
 
@@ -6649,7 +6648,7 @@ Rāma rides out as bridegroom in dazzling wedding finery atop a matchless steed.
 
 ### Meaning
 
-"As though Kāma had taken a horse's form to look supremely handsome for Rāma's sake, enchanting the entire world with his youth, strength, beauty, virtue, and gait! Its jewel-studded saddle shone brightly, inlaid with fine pearls, gems, and rubies; beholding its bells, bridle, and lovely reins, gods, humans, and sages stood captivated!"
+"As though Kāma had taken a horse's form to look supremely handsome for Rāma's sake, enchanting the entire world with his youth, strength, beauty, virtue, and gait! Its jewel-studded saddle shone brightly, inlaid with fine pearls, gems, and rubies; beholding its fine little bells and graceful bridle, gods, humans, and sages stood captivated!"
 
 ### Explanation
 
@@ -6659,7 +6658,7 @@ This *chanda* celebrates the splendor of Rāma's wedding charger.
 
 ### Meaning
 
-"Understanding the Lord's slightest thought, the spirited steed moved gracefully—as though a noble peacock were dancing beneath a dark raincloud adorned with stars and lightning!"
+"The horse moved in perfect time with its master’s thoughts. How lovely it looked, as though a cloud decked with stars and lightning were making a splendid peacock dance!"
 
 ### Explanation
 
@@ -6679,7 +6678,7 @@ Tulsīdās plays delightfully with Hindu iconography: Śiva delights in his fift
 
 ### Meaning
 
-"Immense joy filled both royal companies as kettle-drums thundered richly; gods rained flowers gladly, crying 'Victory, victory, victory to the Jewel of the Raghu clan!' In this manner, knowing the wedding procession had arrived, varied instruments sounded; summoning married ladies, the queens arranged auspicious articles for the welcoming ritual (*parichana*)."
+"Immense joy filled both royal companies as kettle-drums thundered richly; gods rained flowers gladly, crying 'Victory, victory, victory to the Jewel of the Raghu clan!' In this manner, knowing the wedding procession had arrived, varied instruments sounded; summoning married ladies, the queen arranged auspicious articles for the welcoming ritual (*parichana*)."
 
 ### Explanation
 
@@ -6699,7 +6698,7 @@ The royal ladies step out gracefully to greet the bridegroom.
 
 ### Meaning
 
-"All moon-faced, all fawn-eyed, eclipsing Rati's pride with their bodily beauty; dressed in fine saris of many hues, adorned from head to foot with every ornament; arrayed with every auspicious mark, they sang sweet notes shaming cuckoos! Bangles, waist-bells, and anklets tinkled, and walking, they put royal elephants to shame. Varied instruments sounded, with auspicious rejoicing in sky and city. Śacī, Sarasvatī, Lakṣmī, and Bhavānī—those pure, naturally wise goddesses—assumed lovely mortal women's disguises, mingled inside the queens' inner palace, and sang sweet auspicious melodies—overcome with joy, none was recognized by anyone!"
+"All moon-faced, all fawn-eyed, eclipsing Rati's pride with their bodily beauty; dressed in fine saris of many hues, adorned from head to foot with every ornament; arrayed with every auspicious mark, they sang sweet notes shaming cuckoos! Bangles, waist-bells, and anklets tinkled, and even the elephants of the god of love were abashed at the sight of their gait. Varied instruments sounded, with auspicious rejoicing in sky and city. Śacī, Sarasvatī, Lakṣmī, and Bhavānī—those pure, naturally wise goddesses—assumed lovely mortal women's disguises, mingled inside the queens' inner palace, and sang sweet auspicious melodies—overcome with joy, none was recognized by anyone!"
 
 ### Explanation
 
@@ -6709,7 +6708,7 @@ Just as their husbands disguised themselves as Brahmins outside, Indrāṇī, Sa
 
 ### Meaning
 
-"Who knows in what bliss everyone went forth to welcome the Bridegroom who is Brahman himself! Sweet singing, melodious drums, and flowers rained by gods made a lovely scene! Beholding the Bridegroom, root of bliss, all rejoiced in heart; tears of joy welled up in lotus eyes, and thrills overspread their lovely limbs!"
+"Who could recognize whom? All were overcome with joy as they went out to welcome the bridegroom, Brahman himself. Sweet singing, melodious drums, and flowers rained by gods made a lovely scene! Beholding the Bridegroom, root of bliss, all rejoiced in heart; tears of joy welled up in lotus eyes, and thrills overspread their lovely limbs!"
 
 ### Explanation
 
@@ -6729,7 +6728,7 @@ Queen Sunayanā's maternal bliss at welcoming Rāma is declared beyond speech.
 
 ### Meaning
 
-"Holding back tears of joy knowing it auspicious [to refrain from weeping], the queens joyfully performed the *parichana*. Every Vedic injunction and family custom was observed in proper manner. Fivefold music sounded with auspicious singing, and cloths of varied kinds were spread as carpets. Waving *āratī* lamps and offering welcoming water (*arghya*), Rāma then entered the wedding pavilion. Daśaratha shone with his retinue—beholding his grandeur, world-guardians felt abashed! From time to time gods showered flowers, while Brahmins chanted fitting peace-hymns (*śānti-pāṭha*). Joyous uproar filled sky and city so no one heard another. In this manner Rāma reached the pavilion; offering *arghya*, they seated him upon a throne."
+"Mindful of the auspicious occasion, the queen checked her tears and joyfully performed the *parichana*. Every Vedic injunction and family custom was observed in proper manner. Fivefold music sounded with auspicious singing, and cloths of varied kinds were spread as carpets. They waved the lamps and offered him water in welcome (*arghya*). Rāma then went towards the wedding pavilion. Daśaratha shone with his retinue—beholding his grandeur, world-guardians felt abashed! From time to time gods showered flowers, while Brahmins chanted fitting peace-hymns (*śānti-pāṭha*). Joyous uproar filled sky and city so no one heard another. In this manner Rāma reached the pavilion; offering *arghya*, they seated him upon a throne."
 
 ### Explanation
 
@@ -6790,7 +6789,7 @@ Every visiting sage is honored before the king greets his royal *samadhī* Daśa
 
 ### Meaning
 
-"Next he worshipped the Lord of Kośala [Daśaratha], knowing him equal to the Supreme Lord with undivided devotion; joining both palms, he offered humble praise, recounting his own vast fortune and glory. He worshipped the king and every guest in the procession, honoring all alike with respect like his own kinsman; fitting seats were offered to all—how can I describe the joy with a single mouth? The entire wedding party was honored by Janaka with gifts, esteem, humility, and noble words. Brahmā, Hari, Hara, the guardians of directions, and the Sun—who knew the majesty of the Hero of the Raghus—had assumed lovely Brahmin disguises and were watching in great delight; taking them for deities, Janaka worshipped them too and gave them fine seats without recognizing them!"
+"Next he worshipped the Lord of Kośala [Daśaratha], knowing him equal to the Supreme Lord with undivided devotion; joining both palms, he offered humble praise, recounting his own vast fortune and glory. He honoured the visiting kings and all the wedding guests with the same respect he had paid the groom’s father; fitting seats were offered to all—how can I describe the joy with a single mouth? The entire wedding party was honored by Janaka with gifts, esteem, humility, and noble words. Brahmā, Hari, Hara, the guardians of directions, and the Sun—who knew the majesty of the Hero of the Raghus—had assumed lovely Brahmin disguises and were watching in great delight; Janaka honoured them as he would gods and gave them fine seats without recognizing them!"
 
 ### Explanation
 
@@ -6820,7 +6819,7 @@ The whole assembly sits enchanted before the bride's entrance.
 
 ### Meaning
 
-"Seeing the hour had arrived, Vasiṣṭha summoned Śatānanda, who respectfully came on hearing: 'Go quickly now and bring the princess!' Gladly the sage departed on receiving the command. Hearing the priest's words, the wise queen [Sunayanā] rejoiced with her companions; elder married women of Brahmin families were called, and following family custom they sang lovely auspicious hymns. Those noble goddesses disguised as women, all naturally lovely dark-hued beauties, filled the ladies with joy at first sight—dearer than life even without knowing who they were! Again and again the queen honored them, taking them to be like Umā, Ramā, and Sarasvatī! Having adorned Sītā and arrayed her company, they joyfully led her toward the pavilion."
+"Seeing the hour had arrived, Vasiṣṭha summoned Śatānanda, who respectfully came on hearing: 'Go quickly now and bring the princess!' Gladly the sage departed on receiving the command. Hearing the priest's words, the wise queen [Sunayanā] rejoiced with her companions; Brahmins’ wives and the elder women of the family were called, and following family custom they sang lovely auspicious hymns. Those noble goddesses disguised as women, all naturally lovely dark-hued beauties, filled the ladies with joy at first sight—dearer than life even without knowing who they were! Again and again the queen honored them, taking them to be like Umā, Ramā, and Sarasvatī! Having adorned Sītā and arrayed her company, they joyfully led her toward the pavilion."
 
 ### Explanation
 
@@ -6830,7 +6829,7 @@ Sunayanā unknowingly honors the disguised goddesses inside the palace as if the
 
 ### Meaning
 
-"Escorting Sītā respectfully, the auspicious lovely ladies came forth—all decked in sixteen adornments, walking with the graceful gait of lordly elephants! Hearing their sweet singing, sages abandoned meditation and love-intoxicated cuckoos grew ashamed; bangles, anklets, and lovely bracelets rang in charming rhythm!"
+"Escorting Sītā respectfully, the auspicious lovely ladies came forth—all decked in sixteen adornments, walking with the graceful gait of lordly elephants! Hearing their sweet singing, sages abandoned meditation and the cuckoos of the god of love grew ashamed; tinkling ornaments, anklets and lovely bangles rang in charming rhythm!"
 
 ### Explanation
 
@@ -6860,12 +6859,12 @@ Vasiṣṭha and Śatānanda jointly officiate the Vedic *vivāha-saṃskāra* b
 
 ### Meaning
 
-"1. Performing the rites, the gurus joyfully had Gaurī and Gaṇapati worshipped by the Brahmins; gods manifested invisibly, accepted the worship, gave blessings, and felt supreme joy! Whatever honeyed offering (*madhuparka*) or auspicious item the sages wished in mind at any moment, attendants stood ready holding all of it in golden dishes and pitchers!
-2. Reciting family customs affectionately, the Sun-lineage's preceptor [Vasiṣṭha] had everything performed reverently; thus having worshipped the gods, they offered Sītā a lovely throne. None could perceive the mutual glances and love between Sītā and Rāma—imperceptible to mind, intellect, and finest speech, how can a poet make it manifest?"
+"1. Performing the rites, the teachers and Brahmins gladly directed the worship of Gaurī and Gaṇapati. The gods appeared, accepted the worship, gave blessings, and felt supreme joy! Whatever honeyed offering (*madhuparka*) or auspicious item the sages wished in mind at any moment, attendants stood ready holding all of it in golden dishes and pitchers!
+2. The Sun lovingly explained the customs of the family. All was done with reverence; thus having worshipped the gods, they offered Sītā a lovely throne. None could perceive the mutual glances and love between Sītā and Rāma—imperceptible to mind, intellect, and finest speech, how can a poet make it manifest?"
 
 ### Explanation
 
-In two *chandas*, the *gaurī-gaṇeśa pūjā* and *madhuparka* proceed with seamless abundance, while Sītā and Rāma share silent, ineffable glances.
+The text names Ravi, the Sun, as the one who explains the customs of Rāma’s solar dynasty. The attendants know what the sages want before they ask. Even they cannot read the love in the glances Sītā and Rāma exchange.
 
 ## 1.678
 
@@ -6875,7 +6874,7 @@ In two *chandas*, the *gaurī-gaṇeśa pūjā* and *madhuparka* proceed with se
 
 ### Explanation
 
-Agni and the four Vedas themselves participate incognito to solemnize the cosmic marriage.
+Fire takes bodily form to receive the offerings, and the Vedas themselves appear as Brahmins to give directions.
 
 ## 1.679
 
@@ -6891,7 +6890,7 @@ King Janaka and Queen Sunayanā perform *pāda-prakṣālana* (washing the bride
 
 ### Meaning
 
-"1. With thrilling bodies of love they began washing his lotus feet, while singing, drums, and shouts of 'Victory!' surged through sky and city in all four directions—those very lotus feet that ever shine in the lake of Kāma's Enemy's [Śiva's] heart, and by remembering which even once with a pure mind all the impurities of Kali flee!
+"1. With thrilling bodies of love they began washing his lotus feet, while singing, drums, and shouts of 'Victory!' surged through sky and city in all four directions—those very lotus feet that ever shine in the lake of Kāma's Enemy's [Śiva's] heart, and at the very thought of which the mind grows pure and all the stains of Kali flee!
 2. Touching which the sage's wife [Ahalyā] attained liberation though sunk in sin; whose nectar-honey resting upon Śambhu's head [as Gaṅgā] the gods praise as the perfection of purity; serving which, making their minds honeybees, sages and yogis attain their desired state—that fortunate Janaka washes those very feet while all cry 'Victory, victory!'
 3. Joining the bride's and groom's hands, both family gurus recited their ancestral lineages (*śākhoccāra*); seeing the *pāṇigrahaṇa* [taking of hands], Brahmā, gods, humans, and sages filled with bliss! Gazing at the bridegroom, root of joy, the couple thrilled in body and exulted in heart; performing worldly and Vedic rites, the ornament of kings performed *kanyādāna* [giving of the bride]!
 4. Just as Himavanta gave Girijā to Maheśa and Ocean gave Lakṣmī to Hari, so Janaka offered Sītā to Rāma, spreading pure, fresh renown throughout the world! How could Videha offer humble entreaty when that dark form had made him truly bodiless? Performing the fire-offering duly, they tied the wedding knot (*gāṁṭhi*), and the marriage circuits (*bhāṁvarī*) began!"
@@ -6914,11 +6913,11 @@ Heaven joins the *bhāṁvarī* circumambulations with flowers from *Kalpavṛk�
 
 ### Meaning
 
-"Groom and bride performed the lovely marriage circuits around the fire, while everyone reverently gathered the fruit of their eyes. That enchanting pair defies description—whatever simile I utter falls short! The lovely reflections of Rāma and Sītā sparkled within the jeweled pillars, as though Kāma and Rati had assumed many forms to behold Rāma's matchless wedding! With no small eagerness for sight and shyness too, they seemed to appear and hide again and again! All onlookers grew absorbed, forgetting themselves like Janaka. Joyfully the sages guided the rounds and completed every rite with customary gifts. Rāma applied vermilion (*sendūra*) upon Sītā's head—a beauty indescribable in any way: as though a serpent, greedy for nectar, adorned the moon neatly with crimson lotus-pollen! Then Vasiṣṭha gave the word, and groom and bride sat together upon one seat."
+"Groom and bride performed the lovely marriage circuits around the fire, while everyone reverently gathered the fruit of their eyes. That enchanting pair defies description—whatever simile I utter falls short! The lovely reflections of Rāma and Sītā sparkled within the jeweled pillars, as though Kāma and Rati had assumed many forms to behold Rāma's matchless wedding! With no small eagerness for sight and shyness too, they seemed to appear and hide again and again! All onlookers grew absorbed, forgetting themselves like Janaka. Joyfully the sages guided the rounds and completed every rite with customary gifts. Rāma applied vermilion (*sendūra*) upon Sītā's head—a beauty indescribable in any way: as though a serpent longing for nectar took a lotus full of red pollen to adorn the moon! Then Vasiṣṭha gave the word, and groom and bride sat together upon one seat."
 
 ### Explanation
 
-In a striking poetic conceit (*utprekṣā*), Rāma's arm applying *sindūra* in Sītā's hair-parting resembles a serpent offering crimson pollen to the moon; and the mirrored pillars seem to hold Kāma and Rati peeking out in wonder!
+The jewelled pillars catch and lose the couple’s reflections. In the next image the lotus suggests Rāma’s hand, the serpent his arm, the red pollen the vermilion and the moon Sītā’s face. The wording around *bhūṣa ahi* is compressed, so the precise action of the serpent is uncertain.
 
 ## 1.683
 
@@ -6927,11 +6926,11 @@ In a striking poetic conceit (*utprekṣā*), Rāma's arm applying *sindūra* in
 "1. Rāma and Jānakī sat upon the noble seat, and Daśaratha rejoiced in heart, his body thrilling again and again as he beheld the fresh fruits of the wish-tree of his own good deeds! Exultation filled all worlds—everyone cried, 'Rāma's wedding has taken place!' How can a single tongue finish describing this one great festival?
 2. Then, receiving Vasiṣṭha's command and arranging wedding adornments, Janaka summoned the princesses Māṇḍavī, Śrutakīrti, and Ūrmilā! First, Kuśaketu's [Kuśadhvaja's] elder daughter [Māṇḍavī], full of virtue, character, joy, and beauty—performing every rite with love, the king wedded her and gave her to Bharata!
 3. Recognizing Jānakī's younger sister [Ūrmilā] as the crest-jewel of all beauties, he wedded and gave that daughter to Lakṣmaṇa, honoring him in every way! And she whose name was Śrutakīrti—lovely-eyed, fair-faced, foremost in all virtues—the monarch gave to Śatrughna [Ripusūdana], radiant in beauty and character!
-4. Beholding their fitting spouses, grooms and brides felt bashful and rejoiced in heart; everyone gladly praised their beauty while hosts of gods rained flowers! Ladies and handsome grooms shone together in a single pavilion—as though inside the heart of the living soul shone the four states of consciousness freed from the three *guṇas*!"
+4. Beholding their fitting spouses, grooms and brides felt bashful and rejoiced in heart; everyone gladly praised their beauty while hosts of gods rained flowers! Ladies and handsome grooms shone together in a single pavilion—as though inside the heart of the living soul shone the four states of consciousness together with their presiding lords [reading uncertain]!"
 
 ### Explanation
 
-All four brothers marry Janaka's and his brother Kuśadhvaja's daughters simultaneously—Rāma with Sītā, Bharata with Māṇḍavī, Lakṣmaṇa with Ūrmilā, and Śatrughna with Śrutakīrti—symbolizing the soul's four states (*jāgrata*, *svapna*, *suṣupti*, *turīya*) united in pure harmony.
+The four couples sit in one pavilion, as the four states of consciousness dwell in one heart. The text reads *bimuna* before ‘together with’. The rendering ‘their presiding lords’ tentatively understands *bibhuna*, a plural of *vibhu*. The identification is uncertain.
 
 ## 1.684
 
@@ -6941,13 +6940,13 @@ All four brothers marry Janaka's and his brother Kuśadhvaja's daughters simulta
 
 ### Explanation
 
-The four sons and four brides represent the four *puruṣārthas* (*dharma*, *artha*, *kāma*, *mokṣa*) alongside their supporting *kriyās*.
+Each son appears with his bride as a fruit appears with the deeds that bring it about. The text has *pāra* where the comparison seems to call for a verb of receiving. ‘Had gathered’ gives the likely sense.
 
 ## 1.685
 
 ### Meaning
 
-"Just as the wedding rites for the Hero of the Raghus were described, all the princes were married in that exact manner! The immense dowry defies telling—the golden, jeweled pavilion was completely filled! Blankets, garments, wondrous silks of varied kinds beyond small price; elephants, chariots, horses, manservants, maidservants, and adorned cows like wish-cows; countless articles—how can one tally them? Words fail; only those who saw it know! Even world-guardians envied it as Ayodhyā's lord accepted everything gladly, gave suppliants whatever pleased each, and what remained went to the guest-lodgings. Then, joining both palms, Janaka spoke gentle words, honoring the entire wedding procession:"
+"Just as the wedding rites for the Hero of the Raghus were described, all the princes were married in that exact manner! The immense dowry defies telling—gold and gems filled the pavilion! Blankets, garments, wondrous silks of varied kinds beyond small price; elephants, chariots, horses, manservants, maidservants, and adorned cows like wish-cows; countless articles—how can one tally them? Words fail; only those who saw it know! Even world-guardians envied it as Ayodhyā's lord accepted everything gladly, gave suppliants whatever pleased each, and what remained went to the guest-lodgings. Then, joining both palms, Janaka spoke gentle words, honoring the entire wedding procession:"
 
 ### Explanation
 
@@ -6958,7 +6957,7 @@ With all four weddings solemnized and lavish gifts distributed, Janaka addresses
 ### Meaning
 
 "1. Honoring the entire wedding party with respect, gifts, humility, and praise, he bowed gladly to the great host of sages, worshipping them with tender love; bowing his head and invoking the gods, with palms cupped together he addressed everyone: 'Gods and saints seek sincere feeling—can a handful of water ever satisfy the ocean?!'
-2. Joining his palms again to Kośala's king and his brother, Videha spoke charming words steeped in love, courtesy, and natural goodness: 'King, through kinship with you I have become great in every way! Know me, along with this entire royal equipage, as your unpurchased servants!
+2. Joining his palms again Janaka, accompanied by his brother, addressed Kośala’s king and spoke charming words steeped in love, courtesy, and natural goodness: 'King, through kinship with you I have become great in every way! Count us and all the resources of this kingdom at your service, without payment!
 3. Regard these girls as handmaids and cherish them with ever-fresh compassion! Forgive our offenses—I acted very boldly in summoning you here!' Again the Ornament of the Solar Race showed every honor to his kinsman; the mutual humility cannot be told, with hearts brimming over with love!
 4. Hosts of gods showered flowers as the king departed for the guest-lodgings; kettle-drums, victory shouts, and Vedic chanting made fine revelry in sky and city. Then, singing auspicious songs and receiving the great sages' permission, lovely companions escorted the grooms and brides to the *kohabara* [bridal chamber]!"
 
@@ -6980,7 +6979,7 @@ Inside the intimate *kohabara*, Sītā steals fond glances at her new husband.
 
 ### Meaning
 
-"His dark body was naturally charming, putting ten million Kāmas to shame in splendor; lovely lotus feet tinged with red lac, shaded by the bees of sages' minds! Pure, charming yellow *dhotī* stealing the brilliance of the morning sun and lightning; lovely waist-girdle of little bells, mighty arms with handsome ornaments, yellow sacred thread shedding great splendor, and finger-rings stealing the heart! Arrayed in full wedding attire, he shone with jewel-ornaments upon his broad chest; a yellow scarf tied in a knot with pearls and gems dangling from both ends; lotus eyes, handsome ear-ornaments, and a face the treasury of all loveliness; fine eyebrows, charming nose, *tilaka* on his brow the abode of beauty, and on his head shone the lovely marriage crown (*maura*), strung auspiciously with pearls and gems!"
+"His dark body was naturally charming, putting ten million Kāmas to shame in splendor; lovely lotus feet tinged with red lac, over which the minds of sages hover like bees! Pure, charming yellow *dhotī* stealing the brilliance of the morning sun and lightning; lovely waist-girdle of little bells, mighty arms with handsome ornaments, yellow sacred thread shedding great splendor, and finger-rings stealing the heart! Arrayed in full wedding attire, he shone with jewel-ornaments upon his broad chest; a yellow upper cloth tucked under his arm with pearls and gems dangling from both ends; lotus eyes, handsome ear-ornaments, and a face the treasury of all loveliness; fine eyebrows, charming nose, *tilaka* on his brow the abode of beauty, and on his head shone the lovely marriage crown (*maura*), strung auspiciously with pearls and gems!"
 
 ### Explanation
 
@@ -6990,9 +6989,9 @@ Tulsīdās paints a detailed portrait of Rāma seated in the *kohabara* wearing 
 
 ### Meaning
 
-"1. The lovely marriage crown strung with great gems and all his limbs stole every heart; city women and celestial beauties alike snapped twigs on beholding the groom! Waving gems, garments, and ornaments, they performed *āratī* and sang festive songs, while gods rained flowers and bards proclaimed pure renown.
+"1. The lovely marriage crown strung with great gems and all his limbs stole every heart; city women and celestial beauties alike broke straws on beholding the groom! Waving gems, garments, and ornaments, they performed *āratī* and sang festive songs, while gods rained flowers and bards proclaimed pure renown.
 2. Joyfully the married ladies escorted the princes and princesses into the *kohabara*, and affectionately began performing folk customs while singing auspicious songs! Gaurī [in disguise] taught Rāma the *lahakauri* custom [feeding sweet morsels to the bride], while Sarasvatī prompted Sītā! Overwhelmed with laughter and playful delight, the entire inner palace reaped the true fruit of birth!
-3. Within the mirror-ring upon her own hand, Sītā beheld the image of that treasury of beauty—unwilling to stir her delicate arm or blink out of fear of losing sight of him! The jokes, fun, joy, and love defy telling—only her companions know! At last the attendants escorted the four lovely grooms back to the guest-lodgings.
+3. In the jewel on her own hand, Sītā beheld the image of that treasury of beauty—unwilling to stir her delicate arm out of fear of losing sight of him! The jokes, fun, joy, and love defy telling—only her companions know! At last the attendants escorted the lovely brides and grooms back to the guest-lodgings.
 4. Everywhere in city and sky blessings resounded in great joy: 'Long live all four lovely couples!'—everyone spoke with glad hearts! Beholding the Lord, masters of yoga, adepts, great sages, and gods beat kettle-drums, showered flowers, and returned joyfully to their respective realms crying 'Victory, victory, victory!'"
 
 ### Explanation
@@ -7023,7 +7022,7 @@ Before serving the wedding feast (*jevanāra*), Janaka personally washes the fee
 
 ### Meaning
 
-"Lentils, rice, clarified butter from wish-cows—lovely, delicious, and pure—in an instant the clever, modest cooks served everyone!"
+"Lentils, rice, cow’s ghee—lovely, delicious, and pure—in an instant the clever, modest cooks served everyone!"
 
 ### Explanation
 
@@ -7113,7 +7112,7 @@ A quiet hush of parting falls across Janaka's court and palace.
 
 ### Meaning
 
-"Hearing that the wedding party was about to leave, the townsfolk grew distressed and questioned one another; learning the departure was real, everyone wilted like lotuses closing at dusk! At every camp where the guests had stayed on the way, vast provisions of every kind were dispatched; dried fruits and sweets of varied kinds—food supplies defied description! Filling countless shoulder-poles, Janaka sent them on oxen and with porters, along with many skilled cooks, a hundred thousand horses, twenty-five thousand chariots adorned from wheel to crest, ten thousand caparisoned elephants putting the directional elephants to shame, and wagons heaped with gold, garments, and jewels, buffaloes, cows, and diverse wares!"
+"Hearing that the wedding party was about to leave, the townsfolk grew distressed and questioned one another; learning the departure was real, everyone wilted like lotuses closing at dusk! At every camp where the guests had stayed on the way, vast provisions of every kind were dispatched; dried fruits and sweets of varied kinds—food supplies defied description! Janaka sent load after load of provisions on oxen and with countless porters, along with many fine gifts, a hundred thousand horses, twenty-five thousand chariots adorned from wheel to crest, ten thousand caparisoned elephants in rut putting the directional elephants to shame, and wagons heaped with gold, garments, and jewels, buffaloes, cows, and diverse wares!"
 
 ### Explanation
 
@@ -7133,7 +7132,7 @@ This *dohā* underlines Janaka's unstinting generosity.
 
 ### Meaning
 
-"Arranging the entire train in this manner, Janaka sent it off toward Ayodhyā. Hearing the wedding party would leave, all the queens grew distraught like fish in shallow water! Again and again they clasped Sītā to their laps, bestowing blessings and loving counsel: 'Ever be dear to your husband—may your married life endure forever, this is our blessing! Serve mother-in-law, father-in-law, and guru; reading your husband's wish, follow his command!' Overcome with deep affection, wise attendants gently taught the duties of a wife (*nārī-dharma*). Reverently counseling all the princesses, the queens clasped them repeatedly to their breasts; embracing again and again, the mothers lamented: 'Why did Brahmā create women?!'"
+"Arranging the entire train in this manner, Janaka sent it off toward Ayodhyā. Hearing the wedding party would leave, all the queens grew distraught like fish in shallow water! Again and again they clasped Sītā to their laps, bestowing blessings and loving counsel: 'Ever be dear to your husband—may your husband live long, this is our blessing! Serve mother-in-law, father-in-law, and guru; reading your husband's wish, follow his command!' Overcome with deep affection, wise attendants gently taught the duties of a wife (*nārī-dharma*). Reverently counseling all the princesses, the queens clasped them repeatedly to their breasts; embracing again and again, the mothers lamented: 'Why did Brahmā create women?!'"
 
 ### Explanation
 
@@ -7153,7 +7152,7 @@ The four grooms come to bid farewell to their mothers-in-law.
 
 ### Meaning
 
-"Naturally charming were all four brothers—the women and men of the city ran to look! Someone cried, 'They plan to leave today—Videha has made farewell preparations!' 'Feast your eyes upon the beauty of those four dear guests, the king's four sons! Who knows by what past merit, wise friend, Brahmā brought them as guests to our eyes! Just as a dying man gains nectar, or a lifelong pauper finds heaven's wish-tree, or a denizen of hell attains Hari's abode—such is their sight to us! Holding Rāma's beauty in your heart, turn your mind into a serpent guarding that crest-jewel!' Thus giving everyone the fruit of their eyes, all four princes entered the royal palace."
+"Naturally charming were all four brothers—the women and men of the city ran to look! Someone cried, 'They plan to leave today—Videha has made farewell preparations!' 'Feast your eyes upon the beauty of those four dear guests, the king's four sons! Who knows by what past merit, wise friend, Brahmā brought them as guests to our eyes! Just as a dying man gains nectar, or someone hungry since birth finds heaven's wish-tree, or a denizen of hell attains Hari's abode—such is their sight to us! Gaze on Rāma’s beauty and keep it in your heart. Make your mind a serpent and his form its jewel!' Thus giving everyone the fruit of their eyes, all four princes entered the royal palace."
 
 ### Explanation
 
@@ -7203,7 +7202,7 @@ This *soraṭhā* completes Sunayanā's prayer of surrender.
 
 ### Meaning
 
-"Saying this, the queen remained clasping his feet, as though speech had sunk in the mire of love! Hearing those noble words steeped in affection, Rāma honored his mother-in-law in many ways. Asking leave with joined palms, Rāma bowed again and again; receiving blessings and bowing once more, the Hero of the Raghus departed with his brothers. Holding his sweet, lovely image in their hearts, all the queens grew faint with love. Then summoning courage, they called the princesses, and the mothers embraced them repeatedly; escorting them partway and turning back to embrace again, mutual love swelled endlessly—again and again embracing until attendants separated them, like a cow torn from her newborn calf!"
+"Saying this, the queen remained clasping his feet, as though speech had sunk in the mire of love! Hearing those noble words steeped in affection, Rāma honored his mother-in-law in many ways. Asking leave with joined palms, Rāma bowed again and again; receiving blessings and bowing once more, the Hero of the Raghus departed with his brothers. Holding his sweet, lovely image in their hearts, all the queens grew faint with love. Then summoning courage, they called the princesses, and the mothers embraced them repeatedly; escorting them partway and turning back to embrace again, mutual love swelled endlessly—again and again embracing until attendants separated them, as one parts a newly calved cow from her calf!"
 
 ### Explanation
 
@@ -7223,11 +7222,11 @@ The *dohā* turns Janakpur into a living portrait of *karuṇa* and *viraha*.
 
 ### Meaning
 
-"The parrots and mynas Jānakī had raised and taught in golden cages cried out anxiously, 'Where is Vaidehī?'—hearing which, no one could keep composure! When even birds and deer grew so distressed, how can human plight be described? Then Janaka arrived with his brother [Kuśadhvaja], love surging and tears filling his eyes; on seeing Sītā, composure fled from him who was famed as the supreme detached sage! Clasping Jānakī to his breast, the great boundary of Stoic wisdom dissolved! Wise ministers offered counsel, and perceiving the proper hour he collected himself; embracing his daughters repeatedly, he sent for lovely decorated palanquins."
+"The parrots and mynas Jānakī had raised and taught in golden cages cried out anxiously, 'Where is Vaidehī?'—hearing which, no one could keep composure! When even birds and deer grew so distressed, how can human plight be described? Then Janaka arrived with his brother [Kuśadhvaja], love surging and tears filling his eyes; on seeing Sītā, composure fled from him who was famed as the supreme detached sage! The king clasped Jānakī to his breast. The great dam of his knowledge gave way. Wise ministers offered counsel, and he reflected that this was no time to delay; embracing his daughters repeatedly, he sent for lovely decorated palanquins."
 
 ### Explanation
 
-Even Janaka—the legendary *Videha* sage who remained unmoved amidst royal luxury—breaks down weeping at Sītā's palanquin, reminded of his duty only by his ministers.
+Janaka is renowned for detachment. Embracing his daughter, he can hold back the flood of love no longer. The phrasing about the ministers’ intervention is compressed. Their advice leads him to call for the palanquins.
 
 ## 1.713
 
@@ -7263,7 +7262,7 @@ Heaven celebrates the return of the four couples to Kośala.
 
 ### Meaning
 
-"With polite entreaty the king [Daśaratha] bade the merchants turn back, and respectfully summoned all suppliants, giving them ornaments, garments, horses, and elephants, satisfying and establishing everyone in love; repeating panegyrics again and again, all returned keeping Rāma in their hearts. Again and again the Lord of Kośala urged, yet out of love Janaka did not wish to turn back! Again the king spoke lovely words: 'Turn back, great monarch—you have come a very long way!' Then the king [Daśaratha] alighted and stood; streams of love overflowed his eyes! Joining his palms, Videha spoke words steeped, as it were, in the nectar of love: 'In what manner can I offer humble thanks, great king? You have bestowed supreme greatness upon me!'"
+"With polite entreaty the king [Daśaratha] bade the leading citizens turn back, and respectfully summoned all suppliants, giving them ornaments, garments, horses, and elephants, tending to them with affection and persuading them all to stop there; repeating panegyrics again and again, all returned keeping Rāma in their hearts. Again and again the Lord of Kośala urged, yet out of love Janaka did not wish to turn back! Again the king spoke lovely words: 'Turn back, great monarch—you have come a very long way!' Then the king [Daśaratha] alighted and stood; streams of love overflowed his eyes! Joining his palms, Videha spoke words steeped, as it were, in the nectar of love: 'In what manner can I offer humble thanks, great king? You have bestowed supreme greatness upon me!'"
 
 ### Explanation
 
@@ -7303,7 +7302,7 @@ Janaka marvels that the transcendent Absolute has become visible to his own phys
 
 ### Meaning
 
-"'In every way you have conferred greatness upon me and adopted me, knowing me as your own servant! Even if ten thousand Sarasvatīs and Śeṣas kept tally for ten million *kalpas*, my good fortune and your tale of virtues, listen Raghunātha, could never be exhausted! I make one request solely on my own strength—you are pleased with even very slight affection! Again and again I beg with joined palms: may my mind never forsake your feet even by mistake!' Hearing those noble words nourished by love, Rāma, whose desires are all fulfilled, was deeply pleased; with utmost courtesy he honored his father-in-law, treating him like his own father, Kauśika, or Vasiṣṭha. Then Janaka made respectful greetings to Bharata, embraced him lovingly, and gave his blessing."
+"'In every way you have conferred greatness upon me and adopted me, knowing me as your own servant! Even if ten thousand Sarasvatīs and Śeṣas kept tally for ten million *kalpas*, my good fortune and your tale of virtues, listen Raghunātha, could never be exhausted! One thing gives me the confidence to speak. Even the slightest affection pleases you. Again and again I beg with joined palms: may my mind never forsake your feet even by mistake!' Hearing those noble words nourished by love, Rāma, whose desires are all fulfilled, was deeply pleased; with utmost courtesy he honored his father-in-law, treating him like his own father, Kauśika, or Vasiṣṭha. Then Janaka made respectful greetings to Bharata, embraced him lovingly, and gave his blessing."
 
 ### Explanation
 
@@ -7323,7 +7322,7 @@ Janaka bids an affectionate farewell to all four brothers.
 
 ### Meaning
 
-"Repeating humble courtesies again and again, the Lord of the Raghus set out with all his brothers. Janaka went and clasped Kauśika's feet, touching the dust of his feet to his head and eyes: 'Listen, great sage—through your noble sight, nothing is unattainable, such is my heart's conviction! That happiness and pure fame which world-guardians crave and hesitate even to aspire to—that happiness and fame have become easy for me, Master; every perfection follows your vision!' Bowing his head again and again in entreaty, the king turned back after receiving blessings. The wedding procession marched on beating kettle-drums, young and old alike delighted; beholding Rāma, village men and women gained the fruit of their eyes and became happy."
+"Repeating humble courtesies again and again, the Lord of the Raghus set out with all his brothers. Janaka went and clasped Kauśika's feet, touching the dust of his feet to his head and eyes: 'Listen, great sage—by the blessing of seeing you, nothing is unattainable, such is my heart's conviction! That happiness and pure fame which world-guardians crave and hesitate even to aspire to—that happiness and fame have become easy for me, Master; every accomplishment comes with the sight of you!' Bowing his head again and again in entreaty, the king turned back after receiving blessings. The wedding procession marched on beating kettle-drums, young and old alike delighted; beholding Rāma, village men and women gained the fruit of their eyes and became happy."
 
 ### Explanation
 
@@ -7343,7 +7342,7 @@ The royal procession arrives at the outskirts of Ayodhyā on an auspicious day.
 
 ### Meaning
 
-"Kettle-drums and tabors sounded richly; conches, battle-horns, horses, and elephants raised a mighty din; cymbals, clarions, small drums, and *śahnāīs* played in sweet melodies. Hearing the wedding party approach, the townsfolk rejoiced, every hair on their bodies thrilling! Everyone decorated their lovely homes, markets, lanes, crossroads, and city gates; all streets were sprinkled with fragrant *aragajā* perfume, and charming *caukas* were drawn everywhere. The market's decoration defies description—arches, flags, banners, and canopies! Fruiting areca-palms, plantains, and mango trees were planted alongside *bakula*, *kadamba*, and *tamāla* trees; lovely trees touched the earth [with fruit], set in charming jeweled basins!"
+"Kettle-drums and tabors sounded richly; conches and great drums, horses, and elephants raised a mighty din; cymbals rang out and small drums, and *śahnāīs* played in sweet melodies. Hearing the wedding party approach, the townsfolk rejoiced, every hair on their bodies thrilling! Everyone decorated their lovely homes, markets, lanes, crossroads, and city gates; all streets were sprinkled with fragrant *aragajā* perfume, and charming *caukas* were drawn everywhere. The market's decoration defies description—arches, flags, banners, and canopies! Fruiting areca-palms, plantains, and mango trees were planted alongside *bakula*, *kadamba*, and *tamāla* trees; lovely trees touched the earth [with fruit], set in charming jeweled basins!"
 
 ### Explanation
 
@@ -7363,11 +7362,11 @@ Even heavenly spectators admire Ayodhyā's festive splendor.
 
 ### Meaning
 
-"How the king's palace shone on that occasion—seeing its adornment, Kāma's mind was captivated! Auspicious omens, beauty, prosperity, perfection, happiness, and wealth shone bright, as though every natural joy and delight had assumed bodily form to fill Daśaratha's palace! Tell me, who did not feel intense longing to behold Rāma and Vaidehī? Gathering in groups, married ladies stepped out, putting Kāma's beauties to shame by their own charm; arrayed with all auspicious items for *āratī*, they sang as though Sarasvatī herself appeared in many forms! Joyous tumult filled the king's palace—words cannot describe that hour of bliss; Kauśalyā and Rāma's mothers forgot awareness of their bodies in overwhelming love!"
+"How the king's palace shone on that occasion—seeing its adornment, Kāma's mind was captivated! Auspicious omens, beauty, prosperity, perfection, happiness, and wealth shone bright, as though every natural joy and delight had assumed bodily form to fill Daśaratha's palace! Tell me, who did not feel intense longing to behold Rāma and Vaidehī? Gathering in groups, married ladies stepped out, putting the consort of Kāma to shame by their own charm; arrayed with all auspicious items for *āratī*, they sang as though Sarasvatī herself appeared in many forms! Joyous tumult filled the king's palace—words cannot describe that hour of bliss; Kauśalyā and Rāma's mothers forgot awareness of their bodies in overwhelming love!"
 
 ### Explanation
 
-Inside Daśaratha's palace, Kauśalyā, Kaikeyī, and Sumitrā stand breathless with excitement awaiting the procession.
+The joys of the celebration seem to take bodies of their own, while the mothers forget their bodies altogether. The supplied line repeats Daśaratha’s name.
 
 ## 1.727
 
@@ -7407,7 +7406,7 @@ The three queens step out to welcome the four newlywed couples at the palace thr
 
 ### Explanation
 
-Tulsīdās crafts a vivid monsoon metaphor (*sāṅga-rūpaka*) around the grand entry: incense smoke = rainclouds, white flower-garlands = flying cranes, jeweled arches = rainbows, balcony ladies = lightning, drums = thunder, and begging bards = thirsty *cātakas*!
+The poet turns the return into the coming of the rains. Incense clouds the sky, the festoons become rainbows, and the women at the windows flash like lightning. The comparison suggests crops in the line about the townspeople, though the text spells the word *sasi*.
 
 ## 1.731
 
@@ -7544,7 +7543,7 @@ The celestials depart heavenward still glowing with memories of the wedding.
 
 ### Meaning
 
-"Having honored everyone in every way, the king's heart swelled brimming with joy. Proceeding into the inner palace, he gazed upon his sons together with their brides! Taking them in his lap with delight, who can tell how much happiness arose? Affectionately he seated his daughters-in-law in his lap, fondling them again and again with glad heart! Beholding the family gathering, the inner palace rejoiced, and bliss took up residence in every heart. The king narrated how the wedding had taken place, and everyone felt delighted on hearing it; like a bard, the monarch praised in manifold ways King Janaka's virtues, character, greatness, love, courtesy, and lovely wealth—hearing whose deeds, all the queens felt thrilled with joy!"
+"Once the king had taken leave of everyone with every courtesy, his heart overflowed with joy. Proceeding into the inner palace, he gazed upon his sons together with their brides! Taking them in his lap with delight, who can tell how much happiness arose? Affectionately he seated his daughters-in-law in his lap, showing them his affection again and again! Beholding the family gathering, the inner palace rejoiced, and bliss took up residence in every heart. The king narrated how the wedding had taken place, and everyone felt delighted on hearing it; like a bard, the monarch praised in manifold ways King Janaka's virtues, character, greatness, love, courtesy, and lovely wealth—hearing whose deeds, all the queens felt thrilled with joy!"
 
 ### Explanation
 
@@ -7564,11 +7563,11 @@ A quiet family dinner brings the long wedding day to a close.
 
 ### Meaning
 
-"Lovely ladies sang auspicious songs, and the charming night became a root of happiness. Everyone received water to rinse and betel, shining with garlands and fragrant adornments; gazing upon Rāma and receiving leave, each bowed and went to his own quarters. That love, delight, merriment, greatness, occasion, gathering, and charm—even a hundred Sarasvatīs and Śeṣas, Vedas, Brahmā, Maheśa, and Gaṇeśa could not tell; how then can I describe it? Can an earth-serpent hold up the earth upon its head?! Having honored everyone in every way, the king spoke gentle words calling the queens: 'These young brides have come from another home—cherish them like your own eyelids!'"
+"Lovely ladies sang auspicious songs, and the charming night became a root of happiness. Everyone received water to rinse and betel, shining with garlands and fragrant adornments; gazing upon Rāma and receiving leave, each bowed and went to his own quarters. That love, delight, merriment, greatness, occasion, gathering, and charm—even a hundred Sarasvatīs and Śeṣas, Vedas, Brahmā, Maheśa, and Gaṇeśa could not tell; how then can I describe it? Can an earth-serpent hold up the earth upon its head?! Having honored everyone in every way, the king spoke gentle words calling the queens: 'These brides are young girls in a strange house. Guard them as the eyelids guard the eyes.'"
 
 ### Explanation
 
-Before retiring, Daśaratha gently charges his queens to protect and love their four young daughters-in-law like their own eyelids (*nayana palaka kī nāīṃ*).
+Daśaratha asks his queens to watch over their daughters-in-law with the instinctive care with which the eyelids protect the eyes.
 
 ## 1.747
 
@@ -7584,7 +7583,7 @@ Even in his royal bedroom, Daśaratha anchors his thoughts on Rāma's lotus feet
 
 ### Meaning
 
-"Hearing the king's naturally charming words, couches inlaid with gold and jewels were spread; lovely quilts soft and white as cow's milk-foam, varied charming coverlets, and indescribable bolsters graced the jeweled chambers, along with lovely jeweled lamps and enchanting canopies—beyond telling, known only to whoever beheld them! Arranging lovely beds, they lifted Rāma and lovingly laid him upon the couch. Repeatedly he bade his brothers rest, and they lay down each on his own bed. Gazing at his dark, tender, lovely limbs, all the mothers spoke affectionate words: 'Going along that exceedingly dreadful road, how, dear son, did you slay Tāṭakā?!'"
+"Hearing the king's naturally charming words, couches inlaid with gold and jewels were spread; lovely quilts soft and white as cow's milk-foam, varied charming coverlets, and indescribable bolsters graced the jeweled chambers, along with garlands, perfumes, lovely jeweled lamps and enchanting canopies—beyond telling, known only to whoever beheld them! Arranging lovely beds, they lifted Rāma and lovingly laid him upon the couch. Repeatedly he bade his brothers rest, and they lay down each on his own bed. Gazing at his dark, tender, lovely limbs, all the mothers spoke affectionate words: 'Dear son, how did you kill the terrifying Tāṭakā on the road?'"
 
 ### Explanation
 
@@ -7594,21 +7593,21 @@ Sitting beside Rāma's bed like protective mothers, Kauśalyā and the queens as
 
 ### Meaning
 
-"'Fierce night-rovers, dreadful warriors who count no one in battle—how did you slay wicked Mārīca and Subāhu with their helpers?!'"
+"'Fierce night-rovers, dreadful warriors who count no one in battle—how did you strike down wicked Mārīca and Subāhu with their helpers?!'"
 
 ### Explanation
 
-The queens marvel at the contrast between Rāma's tender form and his legendary battles.
+The mothers ask about two different blows. In 1.440 Rāma sends Mārīca flying across the sea with a shaft without a head. He kills Subāhu with a fiery arrow.
 
 ## 1.750
 
 ### Meaning
 
-"'It was all by the sage's grace, my darling—God averted many perils! Protecting the sacrifice, both brothers won all knowledge by the guru's favor! The sage's wife [Ahalyā] was redeemed at the touch of your foot-dust, and your fame has filled the whole world! Harder than Tortoise's shell or thunderbolt's peak was Śiva's bow—and you broke it right in the royal assembly! Winning world-conquering fame and Jānakī, all brothers came home married! All your superhuman deeds were set right solely by Kauśika's grace! Today our birth in the world has borne fruit, dear son, beholding your moon-like face! The days that passed without seeing you—may Brahmā never count them in our lifespan!'"
+"'It was all by the sage's grace, my child, I would give my life for you! God averted many perils! Protecting the sacrifice, both brothers won all knowledge by the guru's favor! The sage's wife [Ahalyā] was redeemed at the touch of your foot-dust, and your fame has filled the whole world! Hard as a tortoise’s shell or a mass of thunderbolts was Śiva's bow—and you broke it right in the royal assembly! Winning world-conquering fame and Jānakī, all brothers came home married! All your superhuman deeds were set right solely by Kauśika's grace! Today our birth in the world has borne fruit, dear son, beholding your moon-like face! The days that passed without seeing you—may Brahmā never count them in our lifespan!'"
 
 ### Explanation
 
-The mothers attribute every miracle—even breaking Śiva's bow—to Guru Viśvāmitra's blessing, and declare that life counted only from the moment Rāma returned safely to their sight.
+The mothers credit Viśvāmitra for their sons’ achievements. They ask the Creator to leave the days of separation out of the reckoning of their lives.
 
 ## 1.751
 
@@ -7634,7 +7633,7 @@ The mothers guard the young brides affectionately through the night, and at dawn
 
 ### Meaning
 
-"Naturally pure, all performed morning purifications and bathed in the purifying Sarayū; completing daily devotions, all four brothers came to their father."
+"Naturally pure, all performed morning purifications and bathed in the holy river; completing daily devotions, all four brothers came to their father."
 
 ### Explanation
 
@@ -7664,7 +7663,7 @@ Ayodhyā settles into an ongoing festival of quiet happiness.
 
 ### Meaning
 
-"Calculating an auspicious day, the lovely wedding wrist-cords [*kaṅkaṇa*] were untied amidst no small auspiciousness, joy, and merriment. Seeing ever-fresh happiness, even gods grew envious and begged Brahmā for birth in Ayodhyā! Every day Viśvāmitra wished to depart, yet stayed out of Rāma's loving entreaty; seeing the king's devotion grow hundredfold each day, the great king of sages praised him. Asking leave at last, the king stood humbly before him with his sons: 'Lord, all my wealth is yours—I am your servant with my sons and wives! Ever keep tenderness toward these boys, and keep granting me sight of you, sage!' So saying, the king together with sons and queens fell at his feet, speechless with emotion! Giving blessings of many kinds, the Brahmin departed—the manner of their love defies telling; Rāma affectionately went with all his brothers to escort him, and turned back upon his command."
+"Calculating an auspicious day, the lovely wedding wrist-cords [*kaṅkaṇa*] were untied amidst no small auspiciousness, joy, and merriment. Seeing ever-fresh happiness, even gods grew envious and begged Brahmā for birth in Ayodhyā! Every day Viśvāmitra wished to depart, yet stayed out of Rāma's loving entreaty; seeing the king's devotion grow hundredfold each day, the great king of sages praised him. When the sage finally asked leave, the king stood before him, moved by love, with his sons: 'Lord, all my wealth is yours—I am your servant with my sons and wives! Ever keep tenderness toward these boys, and keep granting me sight of you, sage!' So saying, the king together with sons and queens fell at his feet, speechless with emotion! Giving blessings of many kinds, the Brahmin departed—the manner of their love defies telling; Rāma affectionately went with all his brothers to escort him, and turned back upon his command."
 
 ### Explanation
 
@@ -7684,11 +7683,11 @@ Viśvāmitra journeys back to his hermitage reflecting joyfully on all he has wi
 
 ### Meaning
 
-"Vāmadeva, the wise guru of the Raghu clan, then narrated Gādhi's son's story in full; hearing the sage's noble renown, the king praised the fruit of his own merit inwardly. The assembled guests returned home by royal leave, and the king went inside with his sons. Everywhere everyone sang Rāma's marriage, and its purifying renown spread across all three worlds! From the day Rāma came home married, bliss dwelt in all of Ayodhyā! The joy that arose at the Lord's wedding cannot be described even by Sarasvatī or the Serpent-king [Śeṣa]. Knowing the renown of Rāma and Sītā to be a mine of auspiciousness and the purifying life of the poet-lineage, I have told something of it in full for the purpose of purifying my own speech!"
+"Vāmadeva and the wise teacher of Raghu’s line again told the story of Gādhi’s son; hearing the sage's noble renown, the king praised the fruit of his own merit inwardly. The assembled guests returned home by royal leave, and the king went inside with his sons. Everywhere everyone sang Rāma's marriage, and its purifying renown spread across all three worlds! From the day Rāma came home married, bliss dwelt in all of Ayodhyā! The joy that arose at the Lord's wedding cannot be described even by Sarasvatī or the Serpent-king [Śeṣa]. Knowing the renown of Rāma and Sītā to be a mine of auspiciousness and the purifying life of the poet-lineage, I have told a little of it to purify my own speech!"
 
 ### Explanation
 
-Tulsīdās steps back into the frame to close the *Bālakāṇḍa*, reiterating the deeply personal devotional motive stated in the opening śloka (`1.1`): he tells Rāma's story to purify his own speech and heart.
+The poet began this book by invoking the powers of speech. Now he tells us what he seeks by singing of Sītā and Rāma. He wants the very act of telling their story to purify his words.
 
 ## 1.759
 

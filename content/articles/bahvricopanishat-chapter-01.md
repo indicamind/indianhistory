@@ -72,11 +72,11 @@ Deliberately echoing Vedic creation hymns (*ātma vā idam eka evāgra āsīt*),
 
 ### Meaning
 
-From Her alone Brahmā was born; Viṣṇu was born; Rudra was born; all the Marut hosts were born; Gandharvas, Apsarasas, Kinnaras, and players of musical instruments were born on every side. All objects of experience were born; everything was born; everything endowed with *Śakti* was born—egg-born, sweat-born, sprout-born, and womb-born, whatever living creature exists, immovable or moving, and humanity—all were born. (2)
+From her alone came Brahmā. She brought forth Viṣṇu, Rudra and all the hosts of the Maruts. On every side she brought forth Gandharvas, Apsarases, Kinnaras and players of instruments. She brought forth everything that can be enjoyed. She brought forth everything, all that belongs to Śakti. She brought forth all living things, whether born from eggs, from moisture, by sprouting or from the womb, whether fixed in place or moving about, and humankind. (2)
 
 ### Explanation
 
-Even the Trimūrti deities (Brahmā, Viṣṇu, Rudra) and all four classical Indian biological classes (*aṇḍaja*, *svedaja*, *udbhijja*, *jarāyuja*) are brought forth from *Devī* alone, establishing Her supremacy over all emanation.
+The repeated verb *ajījanat* means ‘brought forth’. The opening names stand in the nominative, so the construction moves between naming those who came from the Goddess and naming what she produced.
 
 ## 1.7
 
@@ -86,7 +86,7 @@ She is the Supreme Power (*Parā Śakti*). She is *Śāmbhavī-vidyā*—known a
 
 ### Explanation
 
-Here *Devī* is identified with the classical *Śrīvidyā* mantra lineages—*Kādi* (beginning with *ka*, associated with Kāmarāja/Lopāmudrā), *Hādi* (beginning with *ha*, associated with Lopāmudrā/Agastya variants), and *Sādi*—and rooted in the sonic essence of *Oṃ* as *Parā Vāc*.
+Each of the three names identifies a teaching by the syllable with which it begins, *ka*, *ha* or *sa*. The passage then turns to the repeated sound of Om.
 
 ## 1.8
 
@@ -102,21 +102,21 @@ The title *Tripurasundarī* ("Beauty of the Three Cities") is given a Vedāntic-
 
 ### Meaning
 
-She alone is the Self (*Ātman*); whatever is other than Her is unreal and non-Self (*anātmā*). Therefore She is Brahman-awareness (*brahma-saṃvitti*), wholly free from any fraction of existence or non-existence—Consciousness-knowledge (*cidvidyā*), non-dual Brahman-awareness, the wave of Existence-Consciousness-Bliss (*Saccidānanda-laharī*). Mahātripurasundarī, entering within and without, shines alone by Herself. What exists is pure Being (*sanmātram*); what shines is pure Consciousness (*cinmātram*); what is dear is Bliss (*ānandam*)—that is this Mahātripurasundarī in Her primordial form. You, and I, and the entire universe, and all the deities, and everything else—all is Mahātripurasundarī. One alone is the real Reality named Lalitā; That is the non-dual, indivisible Supreme Brahman. (5)
+She alone is the Self (*Ātman*); whatever is other than Her is unreal and non-Self (*anātmā*). Therefore She is Brahman-awareness (*brahma-saṃvitti*), wholly free from any fraction of existence or non-existence—Consciousness-knowledge (*cidvidyā*), non-dual Brahman-awareness, the wave of Existence-Consciousness-Bliss (*Saccidānanda-laharī*). Mahātripurasundarī, entering within and without, shines alone by Herself. What exists is pure Being (*sanmātram*); what shines is pure Consciousness (*cinmātram*); what is dear is Bliss (*ānandam*)—that is this Mahātripurasundarī in Her primordial form. You, and I, and the entire universe, and all the deities, and everything else—all is Mahātripurasundarī. There is one reality, called Lalitā. That is the supreme Brahman, indivisible and without a second. (5)
 
 ### Explanation
 
-This core Advaita-Śākta declaration equates *Lalitā* / *Mahātripurasundarī* with the classic Vedāntic *Saccidānanda* (*sat*, *cit*, *ānanda* as the three aspects of *asti-bhāti-priyam*) and *akhaṇḍārtha* non-dual Brahman.
+The text identifies the Goddess with what exists, what shines and what is loved. The forms *brahmāsaṃvittiḥ* and *bhāvabhāva* are difficult here. The translation tentatively reads ‘awareness of Brahman’ in light of the following compound and takes the second expression as the pair ‘being and non-being’.
 
 ## 1.10
 
 ### Meaning
 
-By renouncing the fivefold appearances and abandoning every superimposed form, the supreme Reality alone, the great *Sat* (Being), remains as the substratum (*adhiṣṭhāna*). Thus. (6)
+When the five forms have been laid aside and all form relinquished, the ground alone remains, the one supreme reality, great Being. Thus it is said. (6)
 
 ### Explanation
 
-Through *neti-neti* negation of the five elements or five sheaths (*pañca-rūpa*) and all phenomenal names and forms (*sarvarūpa*), only the non-dual *adhiṣṭhāna* (substratum) remains.
+The supplied text has *darvarūpa*, which is unclear. The translation tentatively reads *sarvarūpa*, ‘all form’. The verse does not specify which five forms it means.
 
 ## 1.11
 
@@ -126,17 +126,17 @@ It is spoken of as "Consciousness is Brahman" (*prajñānaṃ brahma*) or "I am 
 
 ### Explanation
 
-The text explicitly cites the four Vedic *Mahāvākyas* (*Aitareya*, *Bṛhadāraṇyaka*, *Chāndogya*, and *Māṇḍūkya*), establishing complete identity between *Śrīvidyā* realization and Advaita Vedānta.
+The sayings move between ‘I’, ‘you’ and ‘this Self’. The last saying repeats the identity of the speaker with Brahman, adding *eva* for emphasis.
 
 ## 1.12
 
 ### Meaning
 
-She who is contemplated as "I am That" (*yo'ham asmi*), "I am He" (*so'ham asmi*), or "What He is, that I am" (*yo'sau so'ham asmi*)—She is this *Ṣoḍaśī* *Śrīvidyā* of fifteen syllables (*Pañcadaśākṣarī*), Śrī Mahātripurasundarī—whether as Bālāmbikā, Bagalā, Mātaṅgī, Svayaṃvarakalyāṇī, Bhuvaneśvarī, Cāmuṇḍā, Caṇḍā, Vārāhī, Tiraskariṇī, Rājamātaṅgī, Śukaśyāmalā, Laghuśyāmalā, Aśvārūḍhā, Pratyaṅgirā, Dhūmāvatī, Sāvitrī, Gāyatrī, Sarasvatī, or Brahmānandakalā. (8)
+She who is contemplated as "Who I am" (*yo'ham asmi*), "I am He" (*so'ham asmi*), or "What He is, that I am" (*yo'sau so'ham asmi*)—She is Ṣoḍaśī, Śrīvidyā, the fifteen-syllabled one (*Pañcadaśākṣarī*), Śrī Mahātripurasundarī—whether as Bālāmbikā, Bagalā, Mātaṅgī, Svayaṃvarakalyāṇī, Bhuvaneśvarī, Cāmuṇḍā, Caṇḍā, Vārāhī, Tiraskariṇī, Rājamātaṅgī, Śukaśyāmalā, Laghuśyāmalā, Aśvārūḍhā, Pratyaṅgirā, Dhūmāvatī, Sāvitrī, Gāyatrī, Sarasvatī, or Brahmānandakalā. (8)
 
 ### Explanation
 
-Every major Tantric, Mahāvidyā, and Vedic form of the Goddess—from the fifteen-syllable *Pañcadaśī* and sixteen-syllable *Ṣoḍaśī* mantras to Bagalā, Mātaṅgī, Vārāhī, Dhūmāvatī, and Gāyatrī—is unified as expressions of the single *Brahmānandakalā*.
+The text places Ṣoḍaśī, a name referring to sixteen, alongside *pañcadaśākṣarī*, ‘of fifteen syllables’. The many names that follow refer back to a single subject, ‘she who is contemplated’.
 
 ## 1.13
 

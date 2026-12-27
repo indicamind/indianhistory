@@ -27,7 +27,7 @@ Prapāṭhaka 01: Brāhmaṇa on the Piling of the Fire Altar (*Agniciti-Brāhma
 
 ### Explanation
 
-This *prapāṭhaka* begins the prose *brāhmaṇa* commentary on the *Agnicayana* whose mantras appeared in Kāṇḍa 2. The parenthetical title *Juhūmagrīyaḥ* derives from the opening words (*pratīka*) of the section, which expound the symbolism of the *ukhā* fire-pan, the clay, and the animal victims used at the outset of the rite.
+This *prapāṭhaka* begins the prose *brāhmaṇa* commentary on the *Agnicayana* whose mantras appeared in Kāṇḍa 2. The title *Juhūmagrīyaḥ* recalls the opening words of 3.1.1 (reader entry 3.17), “He wipes the Juhū ladle first.” The text calls the ladle the mouth of the sacrifice and says that the gods used it to summon Virāj.
 
 ## 3.2
 

@@ -4,14 +4,14 @@ excerpt: >-
   Agni rises before the dawns. The poets ask him to carry their offerings, call on the waters to heal them and give voice to the dispute between the twins Yama and Yamī.
 scriptureChapterFor: rigveda-samhita
 chapter: 10
-publishedThroughVerse: 81
+publishedThroughVerse: 194
 tags:
   - Scriptures
   - Rigveda Samhita
 textSourceHash: "e444b940e25e13f3b9398951be17a609cb929b3309974ad720f08a2e468e3095"
 ---
 
-The tenth maṇḍala opens with Agni rising before the dawns. The English follows the Sanskrit through hymn 10.10. In the first hymns the fire is a child born in wood, a guest at the hearth and a priest who knows the ways of the gods. The ninth hymn asks the waters for nourishment and healing. In the tenth, the twins Yama and Yamī argue about desire, kinship and the limits of what the gods permit.
+The tenth maṇḍala opens with Agni rising before the dawns. The English follows the Sanskrit through hymn 10.20. In the first hymns the fire is a child born in wood, a guest at the hearth and a priest who knows the ways of the gods. The ninth hymn asks the waters for nourishment and healing. In the tenth, the twins Yama and Yamī argue about desire, kinship and the limits of what the gods permit. In the funeral hymns Yama knows the way to the fathers. Agni carries the dead to them, and those who remain turn back towards life.
 
 The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
@@ -824,6 +824,1136 @@ Yama said, “Clasp another, Yamī. Let another clasp you as a creeper clasps a 
 ### Explanation
 
 Yama gives the image of the creeper back to his sister. His last wish is for her to find a partner who returns her desire.
+
+## 10.82
+
+### Meaning
+
+The mighty bull, beyond harm, has milked the milk of heaven, of Aditi, for the bull. Like Varuṇa he knows everything by thought. Worthy of worship, let him sacrifice at the times appointed for worship.
+
+### Explanation
+
+The bull does the milking for another bull. The poem gives him the priest’s task of recognising the right moment for sacrifice.
+
+## 10.83
+
+### Meaning
+
+Let the Gandharva woman of the waters whisper and guard my mind amid the roar of the river. May Aditi place us in the midst of what has been offered. Our eldest brother shall speak out first.
+
+### Explanation
+
+The quiet voice is heard against the loud sound of flowing water. The singer leaves his eldest brother unnamed.
+
+## 10.84
+
+### Meaning
+
+That auspicious Dawn has broken for Manu, rich in food and fame, bringing sunlight, when they brought eager Agni to birth for the assembly as offering priest, in accord with the will of those who longed for him.
+
+### Explanation
+
+The worshippers’ longing is answered by the eagerness of the priest they kindle.
+
+## 10.85
+
+### Meaning
+
+Then at the rite the bird, the hawk sent on its way, brought that far-ranging, keen-eyed drop. When the Aryan clans chose wondrous Agni as priest, then inspired thought was born.
+
+### Explanation
+
+The hawk brings a drop of Soma. The birth that follows the choice of Agni is the birth of the thought behind the hymn.
+
+## 10.86
+
+### Meaning
+
+You are always a delight, Agni, like pasture to one who feeds on it, conducting the rite well with Manu’s offerings. Or when you labour for the poet and win a prize worth singing of, you come near with abundant gifts.
+
+### Explanation
+
+The comparison begins with the satisfaction of feeding well and ends with the reward a poet can celebrate.
+
+## 10.87
+
+### Meaning
+
+Rouse both parents, lover. The desirable one would offer a share. Your heart impels you. The bearer speaks out and seeks to do his work well. The rite grows powerful. The lord trembles with thought.
+
+### Explanation
+
+The phrases come in quick succession. The lover, the bearer and the lord may be different names for the same fire. The wording around *bhaga* may also refer to the god Bhaga.
+
+## 10.88
+
+### Meaning
+
+Agni, son of strength, the mortal who has gained your favour wins fame far beyond others. Bringing food and riding with horses, radiant and strong, he adorns the days.
+
+### Explanation
+
+The singer imagines the public arrival of a man whose gifts show the favour he has won.
+
+## 10.89
+
+### Meaning
+
+When this divine gathering worthy of worship meets among the gods, worshipful Agni, when you divide the treasures, lord of your own power, see to it that our share there is rich in goods.
+
+### Explanation
+
+Agni knows the gathering where shares are assigned and can act there for the singers.
+
+## 10.90
+
+### Meaning
+
+Hear us, Agni, in the dwelling where we meet. Harness the immortal’s swift chariot. Bring us Heaven and Earth, mothers of the gods. Do not leave the gods. Stay here.
+
+### Explanation
+
+The singer wants the messenger to bring the whole divine company and then remain with it at the gathering.
+
+## 10.91
+
+### Meaning
+
+Heaven and Earth, the first pair, speak truly and give ear in keeping with order when the divine priest prepares mortals for sacrifice and sits facing us, drawing near his own life breath.
+
+### Explanation
+
+The priest faces the human participants while the two worlds listen. The last reference to his own breath is difficult.
+
+## 10.92
+
+### Meaning
+
+God who encompasses the gods by truth, carry our offering, foremost in knowledge. Smoke is your banner and the kindling gives you a straight shaft of light. Joyful, constant priest, you excel in worship through speech.
+
+### Explanation
+
+The straight beam and the smoke rising over it mark the place from which Agni carries the offering.
+
+## 10.93
+
+### Meaning
+
+When the deathless gift of the god, the yield of the cow, turned towards its own, those born from it sustained the two wide worlds. All the gods followed your sacrificial formula when the dappled cow yielded heavenly ghee, water.
+
+### Explanation
+
+The opening is obscure, especially the word *svāvṛk*. The closing image identifies the cow’s rich yield with water from heaven.
+
+## 10.94
+
+### Meaning
+
+I sing for your growth, you two dripping with ghee, and for the waters. Heaven and Earth, both worlds, hear me. When the days and the heavens went to the guide of life, may the two parents sharpen our powers here with sweetness.
+
+### Explanation
+
+The first line can also be read as a direct call to the waters. The name Asunīti evokes the leading away of the life breath.
+
+## 10.95
+
+### Meaning
+
+What has the king seized from us? Which rule of his have we broken? Who can tell? Even Mitra, turning aside from the gods, has a prize in the going, like a call of praise.
+
+### Explanation
+
+The opening fears an unknown breach of the king’s law. The relation between Mitra, the call and the prize in the second half is uncertain.
+
+## 10.96
+
+### Meaning
+
+Hard to fathom here is the name of the immortal when she who shares his mark takes a different form. Lofty Agni, guard without fail the man who thinks of Yama’s good counsel.
+
+### Explanation
+
+The line about the shared mark repeats words from Yama’s answer to Yamī in hymn 10.10. The two kinds of thought, difficult and good, echo one another.
+
+## 10.97
+
+### Meaning
+
+At the assembly where the gods rejoice they take their places in the dwelling of Vivasvat. They placed light in the sun and nights in the moon. The two go ceaselessly round the shining one.
+
+### Explanation
+
+The two travellers appear to be sun and moon. The feminine light around which they move is left unnamed.
+
+## 10.98
+
+### Meaning
+
+We know nothing of the hidden thought in which the gods move together. May Mitra, Aditi and the god Savitṛ speak for us there to Varuṇa and declare us innocent.
+
+### Explanation
+
+The singers seek advocates before Varuṇa precisely because they cannot know what is being discussed.
+
+## 10.99
+
+### Meaning
+
+Hear us, Agni, in the dwelling where we meet. Harness the immortal’s swift chariot. Bring us Heaven and Earth, mothers of the gods. Do not leave the gods. Stay here.
+
+### Explanation
+
+This hymn closes with the same appeal as 10.11.9. Heaven and Earth, who gave ear at the beginning, are asked to come in person.
+
+## 10.100
+
+### Meaning
+
+With homage I yoke the ancient prayer for you two. Let the song go abroad like the path of a patron. Let all the children of immortality hear it, those who have taken their places in heaven.
+
+### Explanation
+
+The two addressed are not named. The verb of yoking and the mention of a place for Soma in the next verse suggest the two carts of the offering.
+
+## 10.101
+
+### Meaning
+
+When you came striving like twins, men seeking the gods brought you forward. Take your own place, both of you, in agreement. Make a good resting place for our drop of Soma.
+
+### Explanation
+
+The twin pair have a place assigned to them and in turn provide one for the drink.
+
+## 10.102
+
+### Meaning
+
+I climbed the five steps of the form. By observance I follow her who has four feet. I measure her against the syllable. At the navel of truth I cleanse her thoroughly.
+
+### Explanation
+
+Steps and feet can be units of a verse. The reading of *rupo* as “of the form” and the identity of the four-footed figure are uncertain.
+
+## 10.103
+
+### Meaning
+
+For the gods’ sake he chose death. For the sake of offspring he did not choose immortality. They made the seer Bṛhaspati the sacrifice. Yama gave up his dear body.
+
+### Explanation
+
+Yama’s name comes only in the last line. The opening choice of death can be read in its light.
+
+## 10.104
+
+### Meaning
+
+Seven streams flow for the child accompanied by Maruts. The sons have quickened truth for the father. Both rule over this twofold realm, both strive and both foster its two parts.
+
+### Explanation
+
+The verse leaves the seven and the ruling pair unnamed. The pair may recall the twins who were given a place at the rite.
+
+## 10.105
+
+### Meaning
+
+Honour King Yama with an offering, the son of Vivasvat, the meeting place of peoples. He went on ahead along the great slopes, scouting out a path for many.
+
+### Explanation
+
+In the preceding hymn Yama gave up his body. Here the first traveller discovers the road that others will take.
+
+## 10.106
+
+### Meaning
+
+Yama was the first to find us a way through. This pasture cannot be taken from us. Where our fathers of old went on ahead, those born since follow by paths of their own.
+
+### Explanation
+
+The open pasture offers room for those who come later as well as for the first travellers.
+
+## 10.107
+
+### Meaning
+
+Mātali grew strong with the Kavyas, Yama with the Aṅgirases, Bṛhaspati with the singers of verses. Those whom the gods strengthened and those who strengthened the gods rejoice, some at Svāhā and others at Svadhā.
+
+### Explanation
+
+The two ritual calls distinguish gifts made to the gods from the portion offered to the fathers.
+
+## 10.108
+
+### Meaning
+
+Yama, sit here on this spread of grass in accord with the Aṅgirases, our fathers. Let the words recited by poets carry you here. King, rejoice in this offering.
+
+### Explanation
+
+The poets’ words serve as the vehicle for the king whom they ask to take a seat.
+
+## 10.109
+
+### Meaning
+
+Come here with the Aṅgirases worthy of sacrifice, Yama. Rejoice here with the Vairūpas. Seated on the sacred grass at this sacrifice, I call Vivasvat, your father.
+
+### Explanation
+
+The invitation reaches two groups of ancestors and then goes back one generation beyond Yama himself.
+
+## 10.110
+
+### Meaning
+
+The Aṅgirases, our fathers, the Navagvas, Atharvans and Bhṛgus, all worthy of Soma, may we enjoy the favour and gracious goodwill of those who deserve our offerings.
+
+### Explanation
+
+The singer seeks a place within the favour of several named lines of ancestors.
+
+## 10.111
+
+### Meaning
+
+Go on, go on by the ancient paths where our fathers went before us. You shall see both kings delighting in their own portion, Yama and the god Varuṇa.
+
+### Explanation
+
+For the first time in this hymn the speaker sends the dead person directly on the road to the fathers.
+
+## 10.112
+
+### Meaning
+
+Join the fathers, join Yama in the highest heaven with what you have offered and given. Leave your faults behind and come home again. Reunite with your body in full splendour.
+
+### Explanation
+
+The two parts of *iṣṭāpūrta* bring together sacrificial offerings and other gifts or works of generosity. The promise of a body follows the release from fault.
+
+## 10.113
+
+### Meaning
+
+Go away, be gone, slip away from here! The fathers have made this place for him. Yama gives him a resting place marked out by days, waters and nights.
+
+### Explanation
+
+The commands are plural. Whoever occupies the place must make room for the man whom the fathers welcome.
+
+## 10.114
+
+### Meaning
+
+Run past Saramā’s two sons, the two mottled, four-eyed dogs, by the good path. Then go up to the generous fathers who rejoice together at Yama’s feast.
+
+### Explanation
+
+The two dogs stand between the traveller and the company of the fathers. The next verse asks them to guard him.
+
+## 10.115
+
+### Meaning
+
+Yama, your two guardian dogs, four-eyed, watching men and guarding the path, to those two entrust this man, king. Grant him well-being and freedom from sickness.
+
+### Explanation
+
+The traveller runs past the dogs but remains under their protection.
+
+## 10.116
+
+### Meaning
+
+Broad-nosed, feeding on life, the two dusky messengers of Yama go among the people. May they give us back good life here today, that we may see the sun.
+
+### Explanation
+
+The living ask the dogs to spare them. The exact sense of the dogs’ epithet *udumbala* is uncertain, possibly a colour.
+
+## 10.117
+
+### Meaning
+
+Press Soma for Yama. Pour the offering for Yama. The sacrifice, made ready with Agni as its messenger, goes to Yama.
+
+### Explanation
+
+The three directions to Yama lead from pressing to pouring and then to the arrival of the offering.
+
+## 10.118
+
+### Meaning
+
+Pour an offering rich in ghee for Yama and step forward. May he grant us among the gods a long span of life to live out.
+
+### Explanation
+
+The request made to the king of the dead concerns the years still to be lived.
+
+## 10.119
+
+### Meaning
+
+Pour the sweetest offering for King Yama. This homage is for the seers born before us, the ancients who made the path.
+
+### Explanation
+
+The path first found by Yama is credited also to the seers who went before the present generation.
+
+## 10.120
+
+### Meaning
+
+He flies with the three Soma pressings. Six broad regions, the one great Bṛhat, Triṣṭubh and Gāyatrī, all those metres are set in Yama.
+
+### Explanation
+
+The opening may refer to three days of pressing. The short list sets the measures of sacred song alongside the divisions of space.
+
+## 10.121
+
+### Meaning
+
+Let the later fathers rise, the earlier rise and those between them rise, all worthy of Soma. May those fathers who went to the life breath, harmless and knowing truth, help us when we call.
+
+### Explanation
+
+The first line can arrange the fathers by generation or by their place above or below. No group is left out of the call.
+
+## 10.122
+
+### Meaning
+
+Today let this homage be for the fathers, those who went earlier and those who went later, those settled in the earthly expanse and those now among clans with good enclosures.
+
+### Explanation
+
+The earlier and later generations are joined by fathers associated with particular places and communities.
+
+## 10.123
+
+### Meaning
+
+I have found the generous fathers, the descendant and the stride of Viṣṇu. Those seated on the sacred grass who shared in the pressed draught as their own portion are the most ready to come here.
+
+### Explanation
+
+The descendant is mentioned beside Viṣṇu’s stride without further identification. The seat on the grass is a place prepared for the invited dead.
+
+## 10.124
+
+### Meaning
+
+Fathers seated on the grass, come here to help. We have made these offerings for you. Welcome them. Come with the most kindly aid and grant us well-being, relief and freedom from harm.
+
+### Explanation
+
+The hosts have prepared the gifts and ask for the visitors’ protection in return.
+
+## 10.125
+
+### Meaning
+
+The fathers worthy of Soma are invited to these dear stores on the sacred grass. Let them come, let them hear us here, let them speak on our behalf and protect us.
+
+### Explanation
+
+The four wishes move from the fathers’ arrival to their intervention for the living.
+
+## 10.126
+
+### Meaning
+
+Bend the knee and sit down on the south side. All of you acclaim this sacrifice. Fathers, do us no harm for any offence we may commit against you in our human frailty.
+
+### Explanation
+
+The invitation specifies the southern side of the rite and acknowledges the possibility of human error.
+
+## 10.127
+
+### Meaning
+
+Seated in the lap of the ruddy ones, grant wealth to the mortal who offers. Fathers, give your riches to his sons. Give nourishment here.
+
+### Explanation
+
+The ruddy figures who seat the fathers may be dawns. The gift requested for the giver extends to his children.
+
+## 10.128
+
+### Meaning
+
+Our fathers of old, the Vasiṣṭhas worthy of Soma, came in turn to drink Soma. Let Yama share with them and eat the offerings to his heart’s content, eager among the eager.
+
+### Explanation
+
+One line of fathers is now named. Yama’s appetite matches that of his guests.
+
+## 10.129
+
+### Meaning
+
+Those who thirsted as they pressed on among the gods, skilled in offerings and shaped by the praise of songs, come this way with them, Agni, with the generous, true Kavyas, the fathers seated at the hot offering.
+
+### Explanation
+
+The phrase “shaped by praise” gives the songs a craftsman’s part in making these ancestors present.
+
+## 10.130
+
+### Meaning
+
+Those true ones who eat and drink the offerings, riding one chariot with Indra and the gods, come with them, Agni, with a thousand distant and ancient fathers seated at the hot offering and honouring the gods.
+
+### Explanation
+
+The group that shares the gods’ chariot gathers by the thousand at the offering.
+
+## 10.131
+
+### Meaning
+
+Fathers who have tasted fire, come here. Take each seat in turn, good guides. Eat the offerings set out on the grass. Then grant us wealth with all our men intact.
+
+### Explanation
+
+The fathers are addressed as Agniṣvāttas. The name connects them to fire and to the tasting of an offering.
+
+## 10.132
+
+### Meaning
+
+Praised Agni, Jātavedas, you carried the offerings after making them fragrant. You handed them to the fathers with their portion. They ate. Now you too, god, eat the offerings presented here.
+
+### Explanation
+
+Agni’s work as bearer is complete when the fathers have eaten. He is then invited to eat himself.
+
+## 10.133
+
+### Meaning
+
+Those fathers who are here and those who are absent, those we know and those we do not know, you know how many they are, Jātavedas. Welcome the well-made sacrifice with the portions for the fathers.
+
+### Explanation
+
+Agni can include in the gift even ancestors whose names have been lost to the living.
+
+## 10.134
+
+### Meaning
+
+Those burnt by fire and those never burnt by fire rejoice in the middle of heaven in their own portion. With them, sovereign one, fashion this body as you wish for the leading of life.
+
+### Explanation
+
+Both forms of treatment of the dead are embraced. The difficult *asunīti* may name a power that guides the departing life breath.
+
+## 10.135
+
+### Meaning
+
+Agni, do not burn him to pieces or scorch him all over. Do not cast away his skin or his body. When you have cooked him through, Jātavedas, send him on to the fathers.
+
+### Explanation
+
+The speaker asks the fire of the funeral pyre to cook the dead man with the care given to an offering and to preserve him for his journey.
+
+## 10.136
+
+### Meaning
+
+When you have cooked him through, Jātavedas, hand him over to the fathers. When he goes to this guide of life, he will then follow the will of the gods.
+
+### Explanation
+
+The guide is Asunīti, the leading of the life breath. The rare word *vaśanī* seems to connect the dead man’s further course with the gods’ will.
+
+## 10.137
+
+### Meaning
+
+Let your eye go to the sun and your breath to the wind. Go to heaven and earth as the order requires. Or go to the waters if that is your appointed place. Take your stand among the plants with the parts of your body.
+
+### Explanation
+
+The address turns from the fire to the dead man. Eye, breath and bodily remains are given distinct destinations.
+
+## 10.138
+
+### Meaning
+
+The goat is your portion. Heat it with your heat. Let your blaze heat it and your flame too. With your kindly forms, Jātavedas, carry this man to the world of those who have done good.
+
+### Explanation
+
+The fire’s fierce heat is directed towards its own portion. The man is entrusted to the gentler forms of the same god.
+
+## 10.139
+
+### Meaning
+
+Agni, release to the fathers again the one offered to you who moves with the ancestral portions. Let what remains come near clothed in life. Let it join with a body, Jātavedas.
+
+### Explanation
+
+The word *śeṣa* can mean a remainder or a surviving descendant. The return to a body recalls the words of 10.14.8.
+
+## 10.140
+
+### Meaning
+
+Whatever a black bird has pecked on you, or an ant, a snake or a wild beast has bitten, may Agni who eats all make it whole, and Soma who has entered the Brahmins.
+
+### Explanation
+
+The appeal to restore the body includes damage it may have suffered before cremation.
+
+## 10.141
+
+### Meaning
+
+Wrap yourself in armour against Agni made from the cow. Cover yourself well with fat and suet, lest the bold one, exulting in his heat, fiercely intent on burning, clasp you all around.
+
+### Explanation
+
+The protective layer is named directly as animal fat. The text pictures the fire reaching around the body.
+
+## 10.142
+
+### Meaning
+
+Agni, do not warp this cup. It is dear to the gods and to those worthy of Soma. Here is the cup from which the gods drink. In it the immortal gods take delight.
+
+### Explanation
+
+The speaker singles out the drinking vessel and asks the fire to leave its shape intact.
+
+## 10.143
+
+### Meaning
+
+I send the flesh-eating fire far away. Let him go to those whose king is Yama, carrying the stain away. Let this other Jātavedas stay right here and knowingly carry the offering to the gods.
+
+### Explanation
+
+The speaker separates the fire that consumes flesh from the one that will continue to receive offerings among the living.
+
+## 10.144
+
+### Meaning
+
+The flesh-eating fire that entered your house and saw this other Jātavedas, that god I carry away for the sacrifice to the fathers. Let him quicken the hot offering at the highest meeting place.
+
+### Explanation
+
+The two fires meet in the house before the one belonging to the fathers is taken away.
+
+## 10.145
+
+### Meaning
+
+Let the fire who carries flesh worship the fathers who strengthen truth. He will announce the offerings both to the gods and to the fathers.
+
+### Explanation
+
+The same fire who ate flesh is now called its bearer and entrusted with a message to both companies.
+
+## 10.146
+
+### Meaning
+
+With longing we set you down. With longing we kindle you. Longing yourself, bring the fathers who long to come and eat the offering.
+
+### Explanation
+
+Four forms of the word for desire give those kindling the fire, the fire itself and the fathers the same wish.
+
+## 10.147
+
+### Meaning
+
+Agni, cool again the one you have burnt. Let kiyāmbu grow here, tender dūrvā and spreading grass.
+
+### Explanation
+
+The prayer turns to the return of vegetation on the burnt ground. The precise identity of the plants named at the end is uncertain.
+
+## 10.148
+
+### Meaning
+
+Cool one, rich in coolness, refreshing one, rich in refreshment, join gladly with the female frog. Gladden this fire.
+
+### Explanation
+
+Moisture and the frog follow the appeal for new growth. The paired names may themselves refer to cooling plants.
+
+## 10.149
+
+### Meaning
+
+“Tvaṣṭṛ is arranging the wedding procession for his daughter.” At the news this whole world comes together. Yama’s mother, the wife of mighty Vivasvat, vanished as she was being led about in marriage.
+
+### Explanation
+
+The hymn opens with a wedding announcement. The bride is identified first by her son and her husband, then by name in the next verse.
+
+## 10.150
+
+### Meaning
+
+They hid the immortal woman from mortals. Having made another of the same appearance, they gave her to Vivasvat. She also bore the two Aśvins. When this happened, Saraṇyū left behind two pairs of twins.
+
+### Explanation
+
+The verse names Saraṇyū and speaks of a woman made in her likeness. The subject of the verb “bore” is not separately named.
+
+## 10.151
+
+### Meaning
+
+May Pūṣan, who knows the way ahead, lead you from here, the world’s herdsman who loses no animal. Let him entrust you to these fathers and Agni to the bountiful gods.
+
+### Explanation
+
+The hymn moves from Yama’s family to a departure under the care of the divine herdsman.
+
+## 10.152
+
+### Meaning
+
+May Life, the life of all, guard you about. May Pūṣan guard you in front on the high road. Where the doers of good sit, where they have gone, there may the god Savitṛ place you.
+
+### Explanation
+
+The protectors surround the traveller and go before him until Savitṛ gives him a place among those who have done good.
+
+## 10.153
+
+### Meaning
+
+Pūṣan knows all these quarters well. May he lead us by the safest way. Giver of well-being, radiant, master of an undiminished company, let him go before us, alert and knowing the way.
+
+### Explanation
+
+The singular traveller of the preceding verse is joined by all who say “us”. The guide is asked to keep the whole company together.
+
+## 10.154
+
+### Meaning
+
+Pūṣan was born on the finest of paths, on the high road of heaven and the high road of earth. Knowing his way to both beloved meeting places, he travels here and away again.
+
+### Explanation
+
+Heaven and earth each have a place where travellers gather. Pūṣan moves freely between them.
+
+## 10.155
+
+### Meaning
+
+Those seeking the gods call Sarasvatī, Sarasvatī as the rite is stretched out. Those who did good called Sarasvatī. Sarasvatī gave the giver what he desired.
+
+### Explanation
+
+The four repetitions of the name lead from a present invocation to the memory of an earlier gift.
+
+## 10.156
+
+### Meaning
+
+Sarasvatī, you came on one chariot with the fathers, rejoicing in their portions. Goddess, sit on this sacred grass and take delight. Give us food that keeps sickness away.
+
+### Explanation
+
+Sarasvatī shares the ancestors’ ride and is asked to join them at their seat.
+
+## 10.157
+
+### Meaning
+
+The fathers call Sarasvatī as they approach the sacrifice from the south. Give the sacrificers here a share of refreshment worth a thousand, an increase of wealth.
+
+### Explanation
+
+The first line speaks about the goddess. In the next the singer addresses her directly.
+
+## 10.158
+
+### Meaning
+
+May the waters, our mothers, cleanse us. May they who purify with ghee purify us with ghee. The goddesses carry away every stain. I come up out of them clean and pure.
+
+### Explanation
+
+The speaker emerges from the very waters he called mothers. The common prayer becomes a personal account of cleansing.
+
+## 10.159
+
+### Meaning
+
+A drop spilled along the earliest days, into this resting place and the one before it. I offer the drop that travels to a common resting place, following the seven priestly offices.
+
+### Explanation
+
+The drop that escapes the pressing is traced back to an earlier course and included in the offering.
+
+## 10.160
+
+### Meaning
+
+Whatever drop of yours spills, whatever stalk of yours slips from the arms, from the lap of the pressing board, from the Adhvaryu or from the filter, I offer it for you, uttering Vaṣaṭ in thought.
+
+### Explanation
+
+Even what falls by accident receives a formal offering call, voiced here in the mind. The word *dhiṣaṇā* appears to name a surface used in the pressing.
+
+## 10.161
+
+### Meaning
+
+Whatever drop of yours has spilled, whatever stalk of yours has fallen on this side of the ladle or beyond it, may this god Bṛhaspati pour it all together for our prosperity.
+
+### Explanation
+
+The two sides of the ladle complete the list of places where part of the offering might be lost.
+
+## 10.162
+
+### Meaning
+
+The plants are rich in milk. My speech is rich in milk. Full of milk indeed is the milk of the waters. With that cleanse me as well.
+
+### Explanation
+
+The repeated word for milk brings the sap of plants, the richness of speech and the cleansing power of water together.
+
+## 10.163
+
+### Meaning
+
+Death, go far away along the path that is yours, different from the way of the gods. You have eyes and you can hear. I say to you, spare our children and our men.
+
+### Explanation
+
+Death is sent down a road of his own while the speaker stands with those still living.
+
+## 10.164
+
+### Meaning
+
+You have come wiping away Death’s footprint and extending your span of life still further. Grow rich in children and wealth. Be clean, purified and worthy of sacrifice.
+
+### Explanation
+
+The address is now to the living. Erasing the footprint breaks the trail that Death might follow back to them.
+
+## 10.165
+
+### Meaning
+
+These living people have turned away from the dead. Our call to the gods has gone well today. We went forward to dance and laugh, extending our span of life still further.
+
+### Explanation
+
+The repeated words about a longer life now belong to the speakers themselves. They name dancing and laughter as its uses.
+
+## 10.166
+
+### Meaning
+
+I place this barrier for the living. Let no other among them now go to this same end. Let them live through a full hundred autumns. Let them put a mountain between themselves and Death.
+
+### Explanation
+
+The speaker marks a boundary and asks that it hold like a mountain for the length of a human life.
+
+## 10.167
+
+### Meaning
+
+As days come in order, as seasons duly follow seasons, as the later never abandons the earlier, so, Ordainer, arrange the lifetimes of these people.
+
+### Explanation
+
+The singer wants one human generation to follow another with the regularity of the seasons.
+
+## 10.168
+
+### Meaning
+
+Climb towards life, choosing old age, striving in order, as many as you are. Here may Tvaṣṭṛ, giver of good births, in accord with you, make your lives long to live out.
+
+### Explanation
+
+Old age is a desired destination for the living. The call is addressed to every member of the company.
+
+## 10.169
+
+### Meaning
+
+Let these women whose husbands live, women with good husbands, come in together with ointment and ghee. Free from tears and sickness, finely adorned, let the wives go up first to their place.
+
+### Explanation
+
+The word *agre* puts these women first. The place they approach is called a *yoni*, a seat or resting place. The next verse addresses one woman separately.
+
+## 10.170
+
+### Meaning
+
+Rise, woman, towards the world of the living. You lie beside this man whose breath is gone. Come here. Your time as wife of the husband who took your hand and desired you has come to fulfilment.
+
+### Explanation
+
+The command calls the woman away from the body. The taking of her hand recalls her marriage. The precise sense of *didhiṣu* is debated, here read as one who desired her.
+
+## 10.171
+
+### Meaning
+
+I take the bow from the hand of the dead man for our rule, our splendour and our strength. You stay there and we stay here. With strong men may we overcome every rivalry and attack.
+
+### Explanation
+
+The bow passes to the living with the power it represents. The speaker marks out a separate place for each side.
+
+## 10.172
+
+### Meaning
+
+Draw near this mother, the wide and kindly earth, with room to spare. Soft as wool for the giver of gifts, may this young woman guard you from the lap of destruction.
+
+### Explanation
+
+The earth who receives the dead man is called both mother and young woman. Her softness is a protection.
+
+## 10.173
+
+### Meaning
+
+Arch up, Earth. Do not press him down. Be easy for him to enter and easy to lie in. Cover him, Earth, as a mother covers her son with the edge of her garment.
+
+### Explanation
+
+The earth is asked to keep the weight of the covering off the person beneath it.
+
+## 10.174
+
+### Meaning
+
+Let earth stand firm as she arches up. Let a thousand supports be set against her. Let those dwellings drip with ghee. Let them always give him shelter here.
+
+### Explanation
+
+The supports beneath the raised earth turn the place of burial into an enduring house. The form *mita* may refer to posts set up there.
+
+## 10.175
+
+### Meaning
+
+I prop the earth up for you. May I come to no harm as I put this clod down around you. Let the fathers hold up this post for you here. Let Yama measure out seats for you.
+
+### Explanation
+
+The post makes the earlier wish for supports concrete. The word *loga* is unusual, here understood as a lump of earth.
+
+## 10.176
+
+### Meaning
+
+They placed me in the returning day like a feather on an arrow. I grasped the word that turned towards me as one catches a horse by the rein.
+
+### Explanation
+
+The turn of the day and the turn of speech echo one another. The division of the words for day and arrow is uncertain.
+
+## 10.177
+
+### Meaning
+
+Turn back, do not go on after them. Stay with us, bearers of wealth. Agni and Soma, restorers of riches, keep wealth among us.
+
+### Explanation
+
+The speakers address a group in the feminine. The later verses identify the wandering company as cattle.
+
+## 10.178
+
+### Meaning
+
+Turn them back again. Bring them home again. Let Indra restrain them. Let Agni drive them near.
+
+### Explanation
+
+The two gods work from different positions, one checking the cattle and the other driving them home.
+
+## 10.179
+
+### Meaning
+
+Let them turn back and thrive with this owner of the herd. Keep them right here, Agni. Let the wealth we have stay here.
+
+### Explanation
+
+The return is complete only when the herd prospers with its keeper.
+
+## 10.180
+
+### Meaning
+
+The path down, the way in, the meeting place, the way out, the turn towards us and the turn back, I call also on the guardian of all these.
+
+### Explanation
+
+The route is traced in a series of nouns. Only at the end do we hear whom the singer is calling.
+
+## 10.181
+
+### Meaning
+
+The herdsman who reached the parting of the paths, who reached the way out, the turning point and the way back, let him too return.
+
+### Explanation
+
+Each turn the cattle took has to be followed by their keeper.
+
+## 10.182
+
+### Meaning
+
+Come back, turn them back, give us back our cows, Indra. Let us enjoy their bounty while they live.
+
+### Explanation
+
+The feminine plural in the last line brings the wish for life back to the cows themselves.
+
+## 10.183
+
+### Meaning
+
+I surround you on every side with nourishment, ghee and milk. May all the gods worthy of sacrifice join us with wealth.
+
+### Explanation
+
+The keeper surrounds the cows with the very foods that a thriving herd provides.
+
+## 10.184
+
+### Meaning
+
+You who bring them back, turn them this way. You who bring them back, turn them home. From the four quarters of the earth turn them back.
+
+### Explanation
+
+The repeated name Nivartana addresses the power of return itself. The last command reaches every direction in which the herd could have gone.
+
+## 10.185
+
+### Meaning
+
+Breathe a kindly thought into us.
+
+### Explanation
+
+This short appeal stands on its own before the praise of Agni begins.
+
+## 10.186
+
+### Meaning
+
+I praise Agni, youngest of protectors, a friend whose command is hard to resist. Under his ordinance the dappled ones of heaven tend the mother’s udder.
+
+### Explanation
+
+The dappled females may be cows in the sky. The connection of *svar*, heavenly light, with them is uncertain.
+
+## 10.187
+
+### Meaning
+
+With their mouths they make him grow, the one whose nest is beauty and whose sign is light. He shines with teeth in a row.
+
+### Explanation
+
+The teeth suggest a row of flames. The compound *kṛpanīḷa*, here understood as having beauty for a nest, is difficult.
+
+## 10.188
+
+### Meaning
+
+The lord goes forth, the way of the clans, when he reaches the ends of heaven, a poet lighting up the cloud.
+
+### Explanation
+
+The fire that shows human communities a path reaches as high as the clouds.
+
+## 10.189
+
+### Meaning
+
+May the skilful one welcome a mortal’s offerings. He stood upright at the sacrifice. Setting up a dwelling, he goes in front.
+
+### Explanation
+
+The upright flame marks a place to stay and then leads the way onwards.
+
+## 10.190
+
+### Meaning
+
+He is security, the offering and the sacrifice. His path opens at once. The gods go to Agni who bears the axe.
+
+### Explanation
+
+The last line has no expressed verb. The motion of going carries over from the preceding line. The axe recalls the cutting power of fire.
+
+## 10.191
+
+### Meaning
+
+I seek to serve Agni who prevails at the sacrifice, for the sake of the ancient blessing. They call him Āyu, son of the stone.
+
+### Explanation
+
+The connection of the words for service and blessing is compressed. Fire struck from stone may explain the final name.
+
+## 10.192
+
+### Meaning
+
+Whatever men are among us, may they all have a share in what is good as they strengthen Agni with an offering.
+
+### Explanation
+
+The singer includes every man among his people who helps feed the fire.
+
+## 10.193
+
+### Meaning
+
+His course is black, white and ruddy, tawny, shining, crimson and glorious. The begetter gave birth to one of golden form.
+
+### Explanation
+
+The course of fire shows many colours. The last line singles out gold for the form of the one born.
+
+## 10.194
+
+### Meaning
+
+So Vimada, in accord with the immortals, has brought you his thought and his songs, Agni, child of strength, seeking your goodwill. You have lit up food, vigour, good dwellings, everything.
+
+### Explanation
+
+The poet gives his name as he offers his thought. The last line gathers the goods of a household into the light of Agni.
 
 ## Sources
 

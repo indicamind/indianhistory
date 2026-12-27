@@ -1,9 +1,7 @@
 ---
 title: "Hamsa Upanishad — Chapter 1"
 excerpt: >-
-  An original English meaning and philosophical explanation of every verse in the
-  Hamsa Upanishad, a Śukla Yajurveda Yoga Upanishad teaching the dialogue of Gautama
-  and Sanatkumāra on Haṃsa-vidyā, the eight-petaled heart lotus, and the ten inner nāda sounds.
+  Gautama asks how knowledge of Brahman awakens. Sanatkumāra answers with the image of a swan, a lotus in the heart and ten sounds that end in thunder.
 scriptureChapterFor: hamsopanishad
 chapter: 1
 tags:
@@ -12,9 +10,9 @@ tags:
 textSourceHash: "286f88769aa0ace8055b50b9befd65c2c26b75e2605b4f9353ea5c9fb0bda4bc"
 ---
 
-The Hamsa Upanishad (*Haṃsopaniṣad*) is a classical *Yoga* Upanishad associated with the *Śukla Yajurveda* and included in the *Muktika* canon of 108 Upanishads. Presented as a dialogue in which the sage Gautama questions Sanatkumāra—who in turn transmits a secret doctrine imparted by Śiva (*Pinākin*) to Pārvatī—it teaches the contemplation of *Haṃsa* (the natural unvoiced breath-mantra *haṃ-sa* / *so'ham*), maps the psychological tendencies and states of consciousness onto an eight-petaled lotus in the heart, details the *mantra-viniyoga* of the 21,600 daily breaths, and culminates in the ten progressive inner sounds (*nāda*) leading to dissolution of the mind in Sadāśiva.
+Sanatkumāra tells Gautama that Haṃsa is present in every body as oil is present in sesame seeds. In the contemplation he describes, the swan has Agni and Soma for its wings and the sound Om for its head.
 
-Each **Meaning** translates the corresponding entry in the Sanskrit source directly into English, preserving the title line, *Śukla Yajurveda* peace invocations, all numbered prose and verse sections, and colophon in exact order. Each **Explanation** clarifies the text's *laya-yoga* physiology, *ajapā-gāyatrī* breath-counting, and *nādānusandhāna* stages without softening or anachronism. [1]
+Each of the eight petals of a lotus in the heart has its own tendency, from sleep and indolence to the desire to travel. At the centre is dispassion. The last part of the teaching follows ten inner sounds from a faint ringing to the rumble of a cloud. [1]
 
 ## 1.1
 
@@ -50,51 +48,51 @@ The threefold repetition of *śānti* seals the opening peace invocation.
 
 ### Meaning
 
-Gautama said: "Venerable Lord, knower of all *dharmas* and expert in all scriptures, by what means does the awakening of the knowledge of *Brahman* (*brahmavidyā*) arise?"
+Gautama said, “Venerable sir, you know every duty and are versed in all the scriptures. How does knowledge of Brahman awaken?”
 
 ### Explanation
 
-Verse 1 opens the frame dialogue with Gautama asking the eternal sage Sanatkumāra for the practical method (*upāya*) by which theoretical scripture turns into direct realization of *Brahman*.
+Gautama asks for the means by which knowledge arises. His word *prabodha* suggests waking up.
 
 ## 1.5
 
 ### Meaning
 
-Sanatkumāra said: "Having deliberated across all the Vedas and having ascertained the doctrine of Pinākin [Śiva] spoken to Pārvatī—hear, O Gautama, that essential truth from me."
+Sanatkumāra said, “I have reflected on all the Vedas and learned the teaching of Pinākin. Hear from me, Gautama, the truth spoken by Pārvatī.”
 
 ### Explanation
 
-Verse 2 traces the lineage of *Haṃsa-vidyā* through Śiva (*Pinākin*, "wielder of the Pināka bow") and Pārvatī, linking Vedic inquiry with Āgamic-yogic revelation.
+Pinākin is Śiva, bearer of the bow Pināka. In the supplied text *pārvatyā* names the person who spoke. The teaching is attributed to Śiva and the telling to Pārvatī.
 
 ## 1.6
 
 ### Meaning
 
-"This secret, not to be divulged carelessly, is like a treasure-house of yogins—the full exposition of the form of *Haṃsa*, bestowing the fruits of both worldly fulfillment (*bhukti*) and liberation (*mukti*)."
+This secret must not be disclosed. It is like a treasury for yogins. It gives a full account of the form of Haṃsa and yields the fruits of enjoyment and liberation.
 
 ### Explanation
 
-Verse 3 marks the teaching as esoteric (*guhya*) and suitable only for qualified practitioners, promising both spiritual mastery (*bhukti*) and ultimate release (*mukti*).
+The two fruits are named together, *bhukti*, enjoyment, and *mukti*, release. The next passage describes the student who may hear the secret.
 
 ## 1.7
 
 ### Meaning
 
-"Now we shall expound the ascertainment of *Haṃsa* and *Paramahaṃsa*—for a celibate student (*brahmacārin*) who is tranquil, self-controlled, and devoted to the guru, ever meditating 'Haṃsa, Haṃsa.'"
+Now we shall explain how to distinguish Haṃsa and Paramahaṃsa, for the celibate student who is tranquil, self-controlled and devoted to the teacher. Ever meditating “Haṃsa, Haṃsa”…
 
 ### Explanation
 
-Verse 4 states the ethical prerequisites (*śama*, *dama*, *brahmacarya*, and *gurubhakti*) for practicing continuous contemplation of the *Haṃsa* mantra.
+The participle *dhyāyan*, “meditating,” stands at the end without an explicit subject. The following lines describe what the student contemplates.
 
 ## 1.8
 
 ### Meaning
 
-"It abides pervading all bodies; just as fire [abides] in firewood and oil in sesame seeds, knowing it one crosses beyond death."
+Haṃsa pervades every body as fire lies in wood and oil in sesame seeds. One who knows him passes beyond death.
 
 ### Explanation
 
-Verse 5 echoes *Śvetāśvatara Upaniṣad* 1.15 and 3.8: the *Haṃsa*-Self is already immanent within every physical body, and direct recognition of it overcomes mortality.
+The two comparisons put something hidden in a familiar substance. A piece of wood holds fire and a sesame seed holds oil before either is drawn out.
 
 ## 1.9
 
@@ -130,41 +128,41 @@ Verse 8 maps human psychology and consciousness onto the eight-petaled heart lot
 
 ### Meaning
 
-Now, the inner sound (*nāda*) extending from the *ādhāra* to the *brahmarandhra* resembles pure crystal; that indeed is called *Brahman*, the Supreme Self (*Paramātman*).
+Then there is sound from the base to the opening at the crown. He resembles pure crystal. He is called Brahman, the supreme Self.
 
 ### Explanation
 
-This section (numbered `1` in the Wikisource text) identifies the luminous thread of *nāda* rising along the central axis with crystal-clear *Brahman*.
+The text shifts from *nādam*, “sound,” to a masculine subject compared to crystal. Whether this refers to Haṃsa or to the sound just mentioned is uncertain.
 
 ## 1.13
 
 ### Meaning
 
-Now, *Haṃsa* is the seer (*ṛṣi*); *Avyakta-gāyatrī* is the meter (*chandas*); *Paramahaṃsa* is the deity (*devatā*); *Haṃ* is the seed (*bīja*); *Saḥ* is the power (*śakti*); *So'ham* ("I am That") is the linchpin (*kīlaka*).
+Haṃsa is the seer, the unmanifest Gāyatrī the metre and Paramahaṃsa the deity. “Haṃ” is the seed, “Sa” the power and “So ’ham” the fastening pin.
 
 ### Explanation
 
-Verse 10 provides the standard tantric *viniyoga* (mantric specification) for *Haṃsa* as *Ajapā-gāyatrī*, pairing its syllables *haṃ* and *saḥ* into the non-dual affirmation *so'ham*.
+The last three names tell what holds the recitation together. The words *so ’ham* can be unfolded as *saḥ aham*, “I am he.”
 
 ## 1.14
 
 ### Meaning
 
-By six [hundred] in number—in a day and night (*ahorātra*) there are twenty-one thousand six hundred [breaths]. "To Sūrya, to Soma, to the Stainless, to the Formless, may it impel the subtle body."
+Six in number. In a day and a night there are twenty-one thousand and six hundred more. “To the sun, to Soma, to the stainless one, to the one beyond appearances. May it impel the subtle body.”
 
 ### Explanation
 
-Verse 11 records the traditional yogic calculation of 21,600 inhalations and exhalations per 24-hour cycle (15 breaths per minute × 60 minutes × 24 hours), consecrated as an unconscious *ajapā* recitation offered to Sun, Moon, and the stainless Supreme.
+The count of 21,600 is understood here as the breaths that carry the unspoken recitation. The connection of the opening “six” to the preceding words is uncertain, as is the division of *tanusūkṣmam* in the closing formula.
 
 ## 1.15
 
 ### Meaning
 
-With "*Agnīṣomābhyāṃ vauṣaṭ*," the ritual placements on the limbs (*aṅganyāsa*, beginning with the heart) and on the hands (*karanyāsa*) are performed.
+“To Agni and Soma, vauṣaṭ!” With this cry the two placements are made, one on the limbs beginning with the heart, the other on the hands.
 
 ### Explanation
 
-Verse 12 prescribes *nyāsa* (ritual placement of the mantra onto the hands and torso) using the dual Vedic polarity of *Agni* (fire/sun/exhalation) and *Soma* (moon/water/inhalation).
+The word *nyāsa* denotes placing a sacred formula on the body. The text distinguishes the hands from the series of places beginning at the heart.
 
 ## 1.16
 
@@ -180,71 +178,71 @@ Verse 13 directs the practitioner from preliminary *nyāsa* back into inward vis
 
 ### Meaning
 
-Agni and Soma are the two wings; *Oṃkāra* is the head; *Ukāra* [with] *Bindu* [and] the Three-eyed One are the face; Rudra and Rudrāṇī are the two feet. One should perform it twofold from the throat; thus [arises] *unmanā* (trans-mental awareness)—this is called the dissolution/summary of *ajapā* (*ajapopasaṃhāra*).
+Agni and Soma are the wings. Om is the head. The sound U and the point form the three-eyed face. Rudra and Rudrāṇī are the feet. One should perform it in two ways from the throat. Thus one goes beyond the mind. This is called the conclusion of the unspoken recitation.
 
 ### Explanation
 
-Verse 14 visualizes the *Haṃsa* ("swan") iconographically as a cosmic bird whose wings, head, face, and feet are formed from Vedic-Śaiva syllables and deities, leading the mind into the *unmanā* state above thought.
+The two wings and two feet each unite a pair of deities. This reading joins the stray *s* at the beginning of *strinetram* to the preceding *bindu*, “point.” The text leaves the two actions at the throat unspecified.
 
 ## 1.18
 
 ### Meaning
 
-Thus, through mastery over *Haṃsa*, the mind is contemplated as *Haṃsa*.
+Thus, through the power of Haṃsa, the mind itself is contemplated as Haṃsa.
 
 ### Explanation
 
-Verse 15 summarizes the convergence of breath and mind: stabilizing *Haṃsa* brings mental fluctuations under control.
+The same name describes the power by which contemplation occurs and what the practitioner recognizes in the mind.
 
 ## 1.19
 
 ### Meaning
 
-Upon ten million repetitions (*japakoṭi*) of this very [mantra], one experiences the inner sound (*nāda*). Thus through *Haṃsa*, *nāda* arises in ten varieties: the first is *ciṇī*; the second is *ciñciṇī*; the third is the sound of a bell (*ghaṇṭānāda*); the fourth is the sound of a conch (*śaṅkhanāda*); the fifth is the sound of a stringed lute (*tantrīnāda*); the sixth is the sound of cymbals (*tālanāda*); the seventh is the sound of a flute (*veṇunāda*); the eighth is the sound of a *mṛdaṅga* drum; the ninth is the sound of a kettledrum (*bherīnāda*); and the tenth is the sound of thunderclouds (*meghanāda*).
+At ten million repetitions of this formula one experiences sound. Through the power of Haṃsa the sound arises in ten forms. The first is “ciṇī,” the second “ciñciṇī.” The third is a bell, the fourth a conch, the fifth a string, the sixth cymbals, the seventh a flute, the eighth a mṛdaṅga drum, the ninth a kettledrum and the tenth a thundercloud.
 
 ### Explanation
 
-Verse 16 presents the classic tenfold *nāda* progression of *laya-yoga* (also echoed in *Nādabindu Upaniṣad*), moving from subtle cricket-like chirps (*ciṇī*, *ciñciṇī*) through resonant instruments to deep thunder (*meghanāda*).
+The first two names imitate a sound. The rest name things that make it. The opening *asyeva* is irregular if read as *asya eva*, “of this very formula.”
 
 ## 1.20
 
 ### Meaning
 
-Leaving behind the [first] nine, one should cultivate the tenth alone.
+Leaving the ninth aside, one should practise the tenth alone.
 
 ### Explanation
 
-Verse 17 advises passing beyond the preliminary nine sounds—without getting attached to subtle sensory phenomena—to rest solely in the tenth, deep thunder-like *meghanāda*.
+The singular *navamam* points to the sound of the kettledrum. The sound chosen for practice is the thundercloud.
 
 ## 1.21
 
 ### Meaning
 
-At the first [sound], the body tingles (*ciñciṇīgātra*); at the second, there is a breaking/shaking of the limbs; at the third, one feels piercing/weariness; at the fourth, the head trembles.
+At the first the body tingles. At the second the limbs feel as though they are breaking. At the third one grows weary. At the fourth the head trembles.
 
 ### Explanation
 
-Verse 18 begins cataloguing the somatic and subtle correlates of the ten *nāda* stages, noting involuntary physical tremors and sensations during early absorption.
+The tingling in the body echoes the syllables used to imitate the first two sounds. The text now counts through the sounds again by their effects.
 
 ## 1.22
 
 ### Meaning
 
-At the fifth, the palate drips [nectar]; at the sixth, there is drinking of the ambrosia (*amṛta*); at the seventh, hidden knowledge (*gūḍhavijñāna*) [arises]; and at the eighth, supreme speech (*parā vāc*).
+At the fifth the palate drips. At the sixth one drinks nectar. At the seventh comes hidden knowledge, at the eighth supreme speech.
 
 ### Explanation
 
-Verse 19 continues the progression into advanced *khecarī*-like secretion of *amṛta* at the soft palate, esoteric insight, and access to *parā vāc* (transcendent speech).
+The name of the liquid comes at the sixth stage, after the mention of the palate at the fifth. The seventh and eighth move from knowing to speaking.
 
 ## 1.23
 
 ### Meaning
 
-At the ninth, the body becomes invisible and one gains the pure divine eye; at the tenth, one becomes the Supreme *Brahman* in the presence of *Brahmātman*.
+At the ninth the body becomes invisible and the divine eye is spotless. At the tenth, in the presence of Brahman as the Self, one becomes supreme Brahman.
 
 ### Explanation
 
-Verse 20 completes the ten stages with yogic invisibility/clairvoyance (*divyacakṣu*) at the ninth stage and non-dual identity with *Parabrahman* at the tenth.
+The ninth stage pairs an unseen body with an eye that sees. The tenth describes the knower becoming what is known.
 
 ## 1.24
 

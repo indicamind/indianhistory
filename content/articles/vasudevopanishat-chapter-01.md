@@ -14,7 +14,7 @@ tags:
 textSourceHash: "b0ed48fea2e1cf6ce86f0dde3a9c1e6bd47b7879b7f7475a717dccad4aaca462"
 ---
 
-The Vasudeva Upanishad (*Vāsudevopaniṣat*) is a classical Vaiṣṇava Upaniṣad affiliated with the *Sāmaveda* and numbered fifty-sixth in the 108-text *Muktika* canon. Cast as a dialogue between the sage Nārada and Lord Vāsudeva, it stands as the Vaiṣṇava counterpart to Śaiva *bhasma* texts like the *Bhasmajābāla Upaniṣad*: Nārada asks for the material, mantras, and anatomical places of the vertical *ūrdhvapuṇḍra* mark, and Vāsudeva explains the sacred origin of yellow *gopīcandana* clay (from Dvārakā's *Cakratīrtha*, washed from His limbs by the *gopīs*), the mantras for applying it across the four *āśramas*, and the option of using *tulasī*-root earth or *atirātra-agnihotra* ash when *gopīcandana* is unavailable.
+The Vasudeva Upanishad (*Vāsudevopaniṣat*) is a classical Vaiṣṇava Upaniṣad affiliated with the *Sāmaveda* and numbered fifty-sixth in the 108-text *Muktika* canon. Cast as a dialogue between the sage Nārada and Lord Vāsudeva, it stands as the Vaiṣṇava counterpart to Śaiva *bhasma* texts like the *Bhasmajābāla Upaniṣad*: Nārada asks for the material, mantras, and anatomical places of the vertical *ūrdhvapuṇḍra* mark, and Vāsudeva explains the sacred origin of yellow *gopīcandana* clay (from Dvārakā's *Cakratīrtha*, washed from His limbs by the *gopīs*), the mantras for applying it across the four *āśramas*, the use of soil from the root of a *tulasī* plant if *gopīcandana* is unavailable, and the rite of dusting with sacrificial ash.
 
 Beyond outer ritual, the text decodes the *ūrdhvapuṇḍra* symbolically as the *Praṇava* (*Oṃ*—three vertical lines for *akāra*, *ukāra*, and *makāra*, raising consciousness upward) and culminates in contemplative Advaita-*bhakti*: beholding the non-dual Hari shining like a lightning-flame inside the heart-lotus and permeating all beings like oil in sesame seeds or scent in flowers. In this Sanskrit Wikisource edition, Chapter 1 comprises six entries (`1.1` through `1.6`). [1]
 
@@ -32,11 +32,11 @@ This opening header names the text *Vāsudevopaniṣat*, centered on the worship
 
 ### Meaning
 
-I worship the feet/abode of Vāsudeva, which is the dwelling-place in the heart of all, in which everything is established, and which in truth is supportless (*nirādhāram*).
+I worship the abode of Vāsudeva, the dwelling in the heart of all, where everything rests, though it rests on nothing else.
 
 ### Explanation
 
-This opening benedictory stanza (*maṅgalācaraṇa*) combines devotional surrender to Vāsudeva with Advaitic insight into the heart-dwelling, supportless Ground of all existence.
+The verse calls Vāsudeva’s abode *nirādhāra*, without a support of its own, after saying that it supports everything.
 
 ## 1.3
 
@@ -58,25 +58,25 @@ The Blessed Lord Vāsudeva said to him: "That Viṣṇu-sandal (*Viṣṇucandan
 
 "Now, having bowed to the *gopīcandana* and taken it up [with the verse]:
 'O *gopīcandana*, destroyer of sin, born from the body of Viṣṇu, marked with the discus, obeisance to you; by wearing you, become the giver of liberation.'
-Taking water with the mantra *Imaṃ me Gaṅge*, one should rub/mix it with *Viṣṇor nu kam*, and with the mantras *Ato devā avantu naḥ*, the *Viṣṇu Gāyatrī*, or the names beginning with Keśava, one should wear it. A *brahmacārin* or *vānaprastha* should wear it on the forehead, heart, throat, and roots of the arms with the *Vaiṣṇava Gāyatrī* or the names beginning with Kṛṣṇa. Having consecrated it three times and meditated:
+Taking water with the mantra *Imaṃ me Gaṅge*, one should rub the clay while reciting *Viṣṇor nu kam*, and with the mantras *Ato devā avantu naḥ*, the *Viṣṇu Gāyatrī*, or the names beginning with Keśava, one should wear it. A *brahmacārin* or *vānaprastha* should wear it on the forehead, heart, throat, and roots of the arms with the *Vaiṣṇava Gāyatrī* or the names beginning with Kṛṣṇa. Having consecrated it three times and meditated:
 'O bearer of conch, discus, and mace, dweller of Dvārakā, Acyuta, Govinda, Lotus-eyed One, protect me who have sought refuge!'—
 a householder should wear it with the ring finger on the twelve places beginning with the forehead using the *Vaiṣṇava Gāyatrī* or the names beginning with Keśava; a *brahmacārin* or householder [may wear it] on forehead, heart, throat, and arm-roots with the *Vaiṣṇava Gāyatrī* or Kṛṣṇa's names; and an ascetic (*yati*) should wear it with the index finger on the crown, forehead, and heart with the *Praṇava* (*Oṃ*) alone.
 
-"The three forms beginning with Brahmā, the three *vyāhṛtis*, the three meters, the three luminous fires, the three times, the three states, and the three *ātmans*—these three upright *puṇḍras* are *akāra*, *ukāra*, and *makāra*; these upright marks consisting of the *Praṇava* are That Self, *Sat*, That, *Oṃ*. Those became unified as one. Because it lifts upward (*ūrdhvam unnamayati*), one is entitled to *Oṃkāra*; therefore one should wear the *ūrdhvapuṇḍra*. Or a *paramahaṃsa* may wear a single vertical mark on the forehead with the *Praṇava*.
+"The three forms beginning with Brahmā, the three sacred utterances, the three meters, the three blazing fires, the three times, the three states and the three selves correspond to the three upright marks, the sounds *a*, *u* and *m*. These upright marks embody the *Praṇava*. That Self is being. This is *Oṃ*. They came together as one. One who raises them upward is entitled to the syllable *Oṃ*. Therefore one should wear the *ūrdhvapuṇḍra*. Or a *paramahaṃsa* may wear a single vertical mark on the forehead with the *Praṇava*.
 
 "Beholding his own Self shining like the lamp of Truth, the yogin attains union (*sāyujya*) with Me—either within the *puṇḍra* placed over the heart, or within the lotus of the heart:
-'In the midst of that stands a tiny upward-pointing flame of fire, blazing like a streak of lightning in the heart of a dark rain-cloud; slender as the awn of wild rice (*nīvāra-śūka*), the Supreme Self (*Paramātman*) abides.'
+'In the midst of that stands a tiny upward-pointing flame of fire, blazing like a streak of lightning in the heart of a dark rain-cloud; slender as the awn of wild rice (*nīvāra-śūka*). There the Supreme Self (*Paramātman*) abides.'
 Therefore one should meditate upon Him abiding in the mark within the lotus of the heart, and thus gradually contemplate one's own Self as Me, the Supreme Hari. Whoever with one-pointed mind meditates upon Me, the imperishable Hari, and upon his own Self in the heart-lotus, is liberated—there is no doubt! Through devotion he knows My form as the non-dual Brahman, devoid of beginning, middle, and end, self-luminous, Existence-Consciousness-Bliss, imperishable.
 
-"The one Viṣṇu abides as the Self woven through the many moving and unmoving beings; I abide in all creatures. Just as oil in sesame seeds, fire in wood, ghee in milk, and fragrance in flowers, so indeed do I abide as the Self in all beings. Having applied *gopīcandana* at the *brahmarandhra*, between the eyebrows, and at the heart, and meditating there upon Hari, the Sun of Consciousness (*cidravi*), one attains the Supreme. Bearing the upright staff (*ūrdhvadaṇḍa*), upward-drawn seed (*ūrdhvaretas*), upright mark (*ūrdhvapuṇḍra*), and supreme yoga (*ūrdhvayoga*), the ascetic endowed with the fourfold 'upwardness' attains the supreme abode. This certain knowledge succeeds of itself through devotion to Me; constant one-pointed devotion arises from wearing *gopīcandana*.
+"The one Viṣṇu abides as the Self woven through the many moving and unmoving beings; I abide in all creatures. Just as oil in sesame seeds, fire in wood, ghee in milk, and fragrance in flowers, so indeed do I abide as the Self in all beings. Having applied *gopīcandana* at the *brahmarandhra*, between the eyebrows, and at the heart, and meditating there upon Hari, the Sun of Consciousness (*cidravi*), one attains the Supreme. Bearing the upright staff (*ūrdhvadaṇḍa*), upward-drawn seed (*ūrdhvaretas*), upright mark (*ūrdhvapuṇḍra*), and upward-directed yoga (*ūrdhvayoga*), the ascetic endowed with the fourfold 'upwardness' attains the supreme abode. This certain knowledge succeeds of itself through devotion to Me; constant one-pointed devotion arises from wearing *gopīcandana*.
 
-"For all Vedic Brāhmaṇas, the *ūrdhvapuṇḍra* made with *gopīcandana* and water is unsurpassed. In the absence of *gopīcandana*, a seeker of liberation should daily wear earth from the root of a *tulasī* plant for direct Self-realization; or with ash from an *atirātra-agnihotra* sacrifice, using the mantras *Agner bhasitam* and *Idaṃ Viṣṇuḥ* (*trīṇi padā*), the *Vaiṣṇava Gāyatrī*, and the *Praṇava*, one should perform smearing (*uddhūlana*). And in this manner one should also wear *gopīcandana*.
+"For all Brāhmaṇas versed in the Veda, the upright mark made with *gopīcandana* and water is prescribed as unsurpassed. In the absence of *gopīcandana*, a seeker of liberation should wear earth from the root of a *tulasī* plant daily for direct realization of the Self. One should dust oneself with ash from the *Atirātra* and *Agnihotra* rites, using the mantras indicated by *Agner bhasitam*, *Idaṃ Viṣṇuḥ* and *Trīṇi padā*, the *Vaiṣṇava Gāyatrī* and the *Praṇava*. One should also wear *gopīcandana* according to this rule.
 
-"Whoever studies this is purified from all sins; sinful thought does not arise in him; he becomes as though bathed in all sacred rivers; he becomes as though having sacrificed with all Vedic rites; he becomes worthy of worship by all the gods; unshakable devotion to Me, Śrīmannārāyaṇa, arises in him; and having obtained right knowledge, he attains union (*sāyujya*) with Viṣṇu and does not return again, does not return again." Thus spoke the Blessed Lord Vāsudeva. Whoever studies this also becomes just so. Oṃ, truth—thus ends the Upaniṣad.
+"Whoever studies this is purified of all sins. No sinful thought arises in him. He has bathed at all the sacred bathing places and had all the sacrifices performed for him. He is worthy of worship by all the gods. Devotion to Me, glorious Nārāyaṇa, becomes unshakable in him. Gaining right knowledge, he attains union with Viṣṇu and does not return again, does not return again." Thus spoke the Blessed Lord Vāsudeva. Whoever studies this also becomes just so. Oṃ, truth—thus ends the Upaniṣad.
 
 ### Explanation
 
-The *Vāsudevopaniṣat* seamlessly unites Vaiṣṇava *tilaka* ritual with Vedic *mantras* (*Ṛgveda* 1.22.17 *Idaṃ Viṣṇuḥ*, *Viṣṇor nu kam*, *Imaṃ me Gaṅge*), *Mahānārāyaṇa Upaniṣad* heart-flame imagery (*nīvāraśūkavat tanvī*), and classical Advaita-Sāṃkhya similes (oil in sesame, fire in wood, scent in flowers). Notice the fourfold wordplay on *ūrdhva* ("upward"): *ūrdhvadaṇḍa*, *ūrdhvaretas*, *ūrdhvapuṇḍra*, and *ūrdhvayoga*.
+Vāsudeva gives two placements for the householder, one at twelve sites and one shared with the student. The three upright marks correspond to the three sounds of *Oṃ*. The compressed phrase *ūrdhvam unnamayata* appears to refer to raising the marks, though the grammatical connection is uncertain. The image of the fine, upward flame carries the meditation inside the heart. *Ūrdhva*, upward, recurs in the description of the ascetic’s staff, seed, mark and yoga. The words for the ash rites and mantra openings run together in the Sanskrit. The divisions given here are tentative.
 
 ## 1.5
 
@@ -86,7 +86,7 @@ Om. May my limbs, speech, vital breath, eye, ear, and also strength and all the 
 
 ### Explanation
 
-This repeats the *Sāmaveda* *Śāntipāṭha* from `1.3` to conclude the recitation.
+The closing prayer repeats the opening invocation. The shortened forms *idriyāṇi* and *anirākaṇam* are understood from the fuller *indriyāṇi*, senses, and *anirākaraṇam*, absence of rejection, in 1.3.
 
 ## 1.6
 

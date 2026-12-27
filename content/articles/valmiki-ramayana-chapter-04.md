@@ -1,9 +1,9 @@
 ---
 title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Pact with Sugriva and the Fall of Vali"
-excerpt: "Rama promises Sugriva he will kill Vali. The first time the brothers fight he cannot tell them apart. At their next encounter Rama shoots, and Tara comes looking for her husband."
+excerpt: "Rama promises Sugriva he will kill Vali. In his last moments Vali entrusts his son to his brother. Tara mourns and the vanaras prepare the funeral."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 871
+publishedThroughVerse: 1031
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
@@ -16,7 +16,9 @@ Vali had taken the kingdom and Sugriva’s wife. Rama offers to kill him, but Su
 
 At their first fight Rama cannot tell Vali and Sugriva apart. Lakshmana gives Sugriva a flowering vine to wear into battle. Tara hears the new challenge and begs Vali to stay. When Rama’s arrow strikes him, Vali demands to know by what right Rama has shot him while he fought another man. [1]
 
-As the vanaras flee, Tara takes Angada out to the battlefield. They find Vali on the ground. Hanuman urges Tara to look to her son’s future. This translation covers Kishkindha Kanda 4.1.1–4.21.16, entries 4.1–4.871 in this reader. [1]
+As the vanaras flee, Tara takes Angada out to the battlefield. They find Vali on the ground. Hanuman urges Tara to look to her son’s future. [1]
+
+Vali calls Sugriva to his side. He gives his brother the golden necklace and asks him to look after Angada. Tara mourns, Sugriva regrets the price of victory, and the vanaras carry their king to the river for his funeral. This translation covers Kishkindha Kanda 4.1.1–4.25.54, entries 4.1–4.1031 in this reader. [1]
 
 ## 4.1
 
@@ -8728,6 +8730,1606 @@ Tara gives her own view of the family tie that determines who can act for Angada
 
 The bed is the battlefield itself. Tara now chooses the ground she said was no place for a king to sleep.
 
+## 4.872
+
+### Meaning
+
+With little life left in him, breathing faintly, Vali looked around. The first person he saw in front of him was Sugriva, his younger brother.
+
+### Explanation
+
+The king has strength enough to speak to his brother before he dies.
+
+## 4.873
+
+### Meaning
+
+Vali addressed the victorious Sugriva, lord of the vanaras, and spoke to him with affection in a clear voice.
+
+### Explanation
+
+Vali speaks to the victor as the new lord of the vanaras.
+
+## 4.874
+
+### Meaning
+
+“Sugriva, do not hold my offence against me. What was to come took hold of me and dragged me along by force, bewildering my judgment.
+
+### Explanation
+
+Vali asks his brother to look back on their quarrel in light of what fate had in store.
+
+## 4.875
+
+### Meaning
+
+“I think, my dear, that happiness was never decreed for both of us at once. The affection proper to brothers turned into something quite different between us.
+
+### Explanation
+
+Each brother gained the kingdom at the cost of the other’s happiness.
+
+## 4.876
+
+### Meaning
+
+“Take up the kingship of these forest dwellers this very day. Know that this very day I too am going to the home of Yama, son of the Sun.
+
+### Explanation
+
+Vali sets the hour of his brother’s accession alongside that of his own departure.
+
+## 4.877
+
+### Meaning
+
+“Here I am, about to relinquish my life, my kingdom, this great wealth of mine and my untarnished fame.
+
+### Explanation
+
+The king names what death will take from him along with his life.
+
+## 4.878
+
+### Meaning
+
+“Hero, what I tell you now in this condition of mine, you must do, O king, even if it proves difficult.
+
+### Explanation
+
+Vali addresses Sugriva as king before laying his requests before him.
+
+## 4.879
+
+### Meaning
+
+“Look at Angada lying on the ground, his face wet with tears. He deserves comfort and has grown up in comfort. A child still, yet no fool.
+
+### Explanation
+
+The play between *bāla*, a child, and *abāliśa*, no simpleton, draws attention to Angada’s good sense.
+
+## 4.880
+
+### Meaning
+
+“Guard my son, dearer to me than life, in every way as you would a son of your own body. Though he has lost me, let him lack nothing.
+
+### Explanation
+
+Vali asks Sugriva to see that the child’s loss of his father brings no further deprivation.
+
+## 4.881
+
+### Meaning
+
+“Lord of vanaras, be to him what I was, a father, a provider, a protector on every side, a giver of safety in times of fear.
+
+### Explanation
+
+Vali spells out the duties he asks Sugriva to assume.
+
+## 4.882
+
+### Meaning
+
+“This splendid son of Tara matches you in prowess. He will be in the front ranks ahead of you when you kill those rakshasas.
+
+### Explanation
+
+Vali looks ahead to the fighting that awaits the vanaras in Rama’s service.
+
+## 4.883
+
+### Meaning
+
+“Strong and swift, this young Angada, Tara’s son, will fight boldly in battle and perform deeds worthy of him.
+
+### Explanation
+
+Vali expects his son’s deeds to match the strength he has just praised.
+
+## 4.884
+
+### Meaning
+
+“And here is Sushena’s daughter. She is thoroughly skilled in deciding subtle questions of policy and interpreting all kinds of portents.
+
+### Explanation
+
+Vali commends Tara to the next king as a counsellor.
+
+## 4.885
+
+### Meaning
+
+“Whatever she says is good, do it without a doubt. Nothing ever turns out differently from what Tara has judged.
+
+### Explanation
+
+Vali now recommends the very trust in Tara’s judgment that he failed to show before the duel.
+
+## 4.886
+
+### Meaning
+
+“You must carry out Raghava’s business without hesitation. To leave it undone would be wrong, and slighted, he might strike you down.
+
+### Explanation
+
+The duty to help Rama also carries the risk of angering a powerful ally.
+
+## 4.887
+
+### Meaning
+
+“Sugriva, put on this divine necklace of gold. The great splendour that dwells in it would depart at my death.”
+
+### Explanation
+
+The transfer has to take place while Vali is alive if the necklace is to retain its power.
+
+## 4.888
+
+### Meaning
+
+When Vali spoke to him so out of brotherly affection, Sugriva lost his joy. He grew despondent again, like the moon in the grip of an eclipse.
+
+### Explanation
+
+The king of the stars is the moon, seized here by the heavenly body that eclipses it.
+
+## 4.889
+
+### Meaning
+
+Calmed by Vali’s words, Sugriva did what was fitting without delay. With his brother’s permission he took the golden necklace.
+
+### Explanation
+
+The gift changes hands by the express wish of its wearer.
+
+## 4.890
+
+### Meaning
+
+Having given him the golden necklace, Vali saw his son standing there. Ready now for the life to come, he spoke lovingly to Angada.
+
+### Explanation
+
+Vali turns from the new king to the child whose future they have been discussing.
+
+## 4.891
+
+### Meaning
+
+“From now on take account of place and time. Bear with what pleases and displeases you, endure happiness and suffering as they come and obey Sugriva.
+
+### Explanation
+
+Vali tells Angada to adapt his conduct to changing circumstances.
+
+## 4.892
+
+### Meaning
+
+“Mighty-armed boy, I have always indulged you. If you go on behaving as you did with me, Sugriva will have little regard for you.
+
+### Explanation
+
+The new guardian may expect more restraint than Angada’s father did.
+
+## 4.893
+
+### Meaning
+
+“Conqueror of foes, do not follow the path of his adversaries or go about with his enemies. Keep yourself in hand, put your lord’s interests first and obey Sugriva.
+
+### Explanation
+
+Vali warns the prince against joining opponents of the new king.
+
+## 4.894
+
+### Meaning
+
+“You must avoid both excessive familiarity and a lack of affection. Both are great faults. Learn to see the middle way between them.”
+
+### Explanation
+
+The last advice Vali gives his son concerns the distance to keep from a ruler who is also his uncle.
+
+## 4.895
+
+### Meaning
+
+As he finished speaking, his eyes rolled back under the terrible pain of the arrow. His fearsome teeth lay bare and his life went out of him.
+
+### Explanation
+
+The last movement of Vali’s face marks his death.
+
+## 4.896
+
+### Meaning
+
+Then the vanaras who had lost their leader cried aloud there, all those foremost among the leapers lamenting,
+
+### Explanation
+
+The vanaras now mourn the king in a single voice.
+
+## 4.897
+
+### Meaning
+
+“Now that the lord of vanaras has gone to heaven, Kishkindha is empty. Empty too are its gardens, the mountains and the woods.
+
+### Explanation
+
+The loss of one inhabitant has emptied the landscape for those left behind.
+
+## 4.898
+
+### Meaning
+
+“With that tiger among vanaras slain, the vanaras have lost their lustre. Such was the force of his passage through the groves and forests
+
+### Explanation
+
+The lament recalls the king in motion through the trees.
+
+## 4.899
+
+### Meaning
+
+“that streams of blossoms followed in his wake. Who will do that now? It was he who fought the great battle against the mighty Gandharva
+
+### Explanation
+
+The flowers shaken loose by Vali’s speed give way to the memory of a prolonged duel.
+
+## 4.900
+
+### Meaning
+
+“Golabha for ten years and five. Mighty were Vali’s arms. That battle never let up, night or day.
+
+### Explanation
+
+The two numbers together give fifteen years of continuous fighting.
+
+## 4.901
+
+### Meaning
+
+“Then in the sixteenth year Golabha was struck down. Once Vali with his fearsome fangs had killed that unruly foe, he gave us all safety. How has he himself been struck down?”
+
+### Explanation
+
+The same verb describes the fall of Golabha and that of his conqueror.
+
+## 4.902
+
+### Meaning
+
+When the heroic lord of vanaras was killed, the vanaras there could find no peace. They were like cattle roaming a great forest full of lions after the bull that led the herd had been killed.
+
+### Explanation
+
+The bull had stood between the herd and the lions around it.
+
+## 4.903
+
+### Meaning
+
+Then Tara, overwhelmed by a sea of grief, looked at her dead husband’s face. She clasped Vali and fell to the ground like a vine clinging to a great tree as it is cut down.
+
+### Explanation
+
+Tara falls still holding the body that had been her support.
+
+## 4.904
+
+### Meaning
+
+Then Tara, famed throughout the world, pressed her face to the face of the monkey king, breathing in his scent, and spoke to her dead husband.
+
+### Explanation
+
+The verb of smelling describes an intimate gesture of affection.
+
+## 4.905
+
+### Meaning
+
+“You would not do as I said, hero, and now you lie in pain on the hard, uneven ground strewn with stones.
+
+### Explanation
+
+The stones beneath Vali remind Tara of the warning he ignored.
+
+## 4.906
+
+### Meaning
+
+“King of vanaras, the earth must be dearer to you than I am. You lie with your arms around her and have no word for me.
+
+### Explanation
+
+Tara returns to the image of the earth as the woman Vali embraces in her place.
+
+## 4.907
+
+### Meaning
+
+“You have fallen into Sugriva’s power. Ah, so this is what fate brings! It is Sugriva who has proved his valour, my hero, lover of daring deeds.
+
+### Explanation
+
+The bitter praise of Sugriva plays on Vali’s own delight in a daring exploit.
+
+## 4.908
+
+### Meaning
+
+“The chiefs of bears and vanaras gather round you, mighty one. You hear their anguished lament, the cries of grieving Angada
+
+### Explanation
+
+The circle of mourners includes the leaders who once attended Vali as king.
+
+## 4.909
+
+### Meaning
+
+“and these words of mine. Why do you not wake up? Here is the warrior’s bed. Slain in battle you lie there,
+
+### Explanation
+
+Tara addresses the dead as a sleeper who might yet wake to familiar voices.
+
+## 4.910
+
+### Meaning
+
+“where once you laid your enemies to sleep when you had killed them yourself. My beloved, pure in spirit and in birth, so fond of battle,
+
+### Explanation
+
+The warrior’s bed is the very ground on which Vali’s enemies once fell.
+
+## 4.911
+
+### Meaning
+
+“giver of honour, you have gone and left me alone and defenceless. A wise man should never give his daughter to a hero.
+
+### Explanation
+
+Her own marriage leads Tara to warn a father of what marrying a warrior can cost a daughter.
+
+## 4.912
+
+### Meaning
+
+“Look at me, a hero’s wife, ruined, made a widow in an instant! My pride is broken, my lifelong refuge shattered.
+
+### Explanation
+
+The loss of her husband has altered Tara’s standing in a single moment.
+
+## 4.913
+
+### Meaning
+
+“I have sunk into a vast unfathomable sea of grief. This hard heart of mine must be made of the very core of rock,
+
+### Explanation
+
+Tara moves from the limitless sea to the hardness of a single stone.
+
+## 4.914
+
+### Meaning
+
+“since even now, at the sight of my husband slain, it has not broken into a hundred pieces. He was my friend as well as my husband, dear to me by his very nature,
+
+### Explanation
+
+She names friendship as a bond she has lost along with marriage.
+
+## 4.915
+
+### Meaning
+
+“a brave man, mighty in striking, now returned to the five elements. A woman without her husband may have sons,
+
+### Explanation
+
+From the death of one man Tara turns to the name society gives his widow.
+
+## 4.916
+
+### Meaning
+
+“she may be rich in gold and grain, yet people call her a widow. Hero, you lie in a pool of blood from your own limbs
+
+### Explanation
+
+Neither children nor the wealth of a household alters that name.
+
+## 4.917
+
+### Meaning
+
+“as on your own bed under a crimson coverlet. Your body is covered all over with dust and blood.
+
+### Explanation
+
+The red dye of the royal bedspread, a colour obtained from insects, is now the colour of Vali’s blood.
+
+## 4.918
+
+### Meaning
+
+“I cannot put my arms around you, bull among vanaras. Today Sugriva has gained his end in this terrible feud.
+
+### Explanation
+
+Tara will shortly name the obstacle between her arms and Vali’s body.
+
+## 4.919
+
+### Meaning
+
+“A single arrow loosed by Rama has taken away his fear. That shaft lodged in your heart keeps me from touching your body,
+
+### Explanation
+
+The same arrow frees Sugriva from fear and keeps Tara apart from her husband.
+
+## 4.920
+
+### Meaning
+
+“though I look at you now that you have gone back to the five elements.” Then Nila pulled the arrow out of Vali’s body,
+
+### Explanation
+
+The verb of being held back completes Tara’s complaint about the arrow that Nila now removes.
+
+## 4.921
+
+### Meaning
+
+like a fiery venomous snake curled deep in a mountain cave. As the arrow was being drawn out its light appeared
+
+### Explanation
+
+The shaft lodged in the wound is first imagined as a serpent in a rocky hollow.
+
+## 4.922
+
+### Meaning
+
+like a sunbeam caught on the summit of the mountain of sunset. Streams of blood fell from his wounds on every side,
+
+### Explanation
+
+The shaft catches the light for an instant as it emerges.
+
+## 4.923
+
+### Meaning
+
+like streams tinged with copper-red ochre running down a mountain. Brushing off her husband’s body, covered in the dust of battle,
+
+### Explanation
+
+The mountain image continues as the colour of the wound passes into the streams.
+
+## 4.924
+
+### Meaning
+
+she bathed the stricken hero with tears from her eyes. Seeing her dead husband drenched in blood from head to foot,
+
+### Explanation
+
+The flow of tears over the body follows the streams of blood.
+
+## 4.925
+
+### Meaning
+
+Tara spoke to her tawny-eyed son Angada, “Son, look at the terrible state your father has come to at the end.
+
+### Explanation
+
+Tara calls Angada close for a last act of respect.
+
+## 4.926
+
+### Meaning
+
+“Their long feud has come to an end through an evil deed. His body bright as the young sun, he has gone to the house of Yama.
+
+### Explanation
+
+In Tara’s lament the brightness of Vali’s body remains even after his death.
+
+## 4.927
+
+### Meaning
+
+“Son, salute the king, your father, who gave honour to others.” At her words he rose and clasped his father’s feet
+
+### Explanation
+
+Angada obeys his mother and approaches Vali as both father and king.
+
+## 4.928
+
+### Meaning
+
+with both his strong round arms, saying, “It is I, Angada.” Tara said, “Angada is saluting you. Why do you not speak to him as you used to,
+
+### Explanation
+
+Angada announces his name as he bows. Tara waits for the blessing that once answered him.
+
+## 4.929
+
+### Meaning
+
+“and say, ‘Long life to you, my son’? With my son beside me I attend you as you lie senseless, like a cow with her calf beside a bull just felled by a lion.
+
+### Explanation
+
+Mother and child stand by the fallen head of the family as the cow and calf stand by the bull.
+
+## 4.930
+
+### Meaning
+
+“You offered battle as a sacrifice. How could you take this final bath without me, your wife, in the water that flowed from Rama’s weapon?
+
+### Explanation
+
+The final bath of a sacrifice is the *avabhṛtha*. Tara pictures the blood from the wound as its water and claims her place beside her husband.
+
+## 4.931
+
+### Meaning
+
+“Where is the dear necklace of gold the king of the gods gave you in his delight at you in battle? Why do I not see it here?
+
+### Explanation
+
+Tara searches for the necklace Vali gave to Sugriva before he died.
+
+## 4.932
+
+### Meaning
+
+“Giver of honour, royal splendour does not leave you even when your life has gone, as the light of the departing sun lingers on the king of mountains.
+
+### Explanation
+
+The necklace has passed to another king, yet Tara still sees royalty in Vali’s body.
+
+## 4.933
+
+### Meaning
+
+“You did not take the good advice I gave you. I had no power to stop you. Slain in battle, you have killed me too and my son. With you, good fortune leaves me as well.”
+
+### Explanation
+
+Tara uses *śrī* twice in two different ways. The splendour that clings to Vali is the good fortune she herself has lost.
+
+## 4.934
+
+### Meaning
+
+Seeing Tara engulfed in a great sea of grief whose sudden rush none could withstand, swift Sugriva, Vali’s younger brother, burned with anguish at the enormity of his brother’s killing.
+
+### Explanation
+
+Tara had described herself as sinking in a sea of grief. Sugriva now sees her in its grip.
+
+## 4.935
+
+### Meaning
+
+Tears covered his face as he watched. In a moment that high-spirited man had lost heart. Surrounded by his attendants, deeply distressed, he went slowly up to Rama.
+
+### Explanation
+
+The approach is slow though the change in Sugriva’s feelings has been swift.
+
+## 4.936
+
+### Meaning
+
+He came to where noble Raghava stood with bow in hand, his arrows like venomous snakes, his limbs marked with the signs of greatness. To that renowned man he said,
+
+### Explanation
+
+The bow that brought Sugriva victory is still in Rama’s hand.
+
+## 4.937
+
+### Meaning
+
+“King, you have done as you promised. The result lies before our eyes. But now, prince, the loss of that life has turned my thoughts away from every pleasure.
+
+### Explanation
+
+Sugriva acknowledges Rama’s fulfilment of the pact before describing his own change of heart.
+
+## 4.938
+
+### Meaning
+
+“The queen is weeping bitterly, the city cries aloud in its agony, the king is dead and Angada’s future in doubt. Rama, the kingdom gives me no joy.
+
+### Explanation
+
+Sugriva surveys the effects of his victory on the family and the city.
+
+## 4.939
+
+### Meaning
+
+“Anger, resentment and the terrible indignities I had suffered made me consent to my brother’s death. Now, best of the Ikshvakus, with this vanara chief slain, I shall suffer bitter remorse.
+
+### Explanation
+
+The feelings that once drove Sugriva to seek the killing have given way to regret.
+
+## 4.940
+
+### Meaning
+
+“Now I would rather live out my days on that great mountain Rishyamuka, scraping by however I could under my own power, than win even heaven by killing him.
+
+### Explanation
+
+The refuge Sugriva longed to leave now seems a better reward than heaven.
+
+## 4.941
+
+### Meaning
+
+“‘I have no wish to kill you. Go your way.’ Those words were worthy of the wise and generous man who spoke them to me, Rama. These words and this deed are worthy of me.
+
+### Explanation
+
+Sugriva measures himself against the brother who once spared his life.
+
+## 4.942
+
+### Meaning
+
+“How could a brother ever welcome the killing of a brother so rich in virtues, Rama, even driven by desire, if he weighed what kingship and suffering really amount to, my hero?
+
+### Explanation
+
+In the balance Sugriva imagines, the value of the kingdom must be weighed against the grief it has cost.
+
+## 4.943
+
+### Meaning
+
+“Faithful to his own nobility, he never wanted me dead. In the baseness of my heart I planned a transgression that would take his life.
+
+### Explanation
+
+The same boundary of conduct that Vali observed is the one Sugriva says he crossed.
+
+## 4.944
+
+### Meaning
+
+“When a blow from a branch laid me low and I lay groaning for a while, he comforted me and said, ‘You must never do that again.’
+
+### Explanation
+
+The remembered words sound like the rebuke of an elder brother to a child.
+
+## 4.945
+
+### Meaning
+
+“He upheld brotherhood, nobility and duty. I displayed anger, desire and the nature of a monkey.
+
+### Explanation
+
+Sugriva calls his own worst behaviour *kapitva*, being a monkey.
+
+## 4.946
+
+### Meaning
+
+“My friend, in killing my brother I have incurred guilt like Indra’s when he killed the son of Tvastri. Such a thing should never be thought of, should be shunned, never wished for, never sought.
+
+### Explanation
+
+Sugriva invokes the guilt of Indra after killing Tvastri’s son to ask who might share his own burden.
+
+## 4.947
+
+### Meaning
+
+“Earth, water, trees and women willingly took on Indra’s guilt. Who could bear this guilt of a beast of the branches? Who would wish to take it on?
+
+### Explanation
+
+The four recipients of Indra’s guilt are named, but Sugriva cannot think of one for himself.
+
+## 4.948
+
+### Meaning
+
+“I deserve no such honour from the people, no place as heir apparent, much less the throne, Raghava, after a deed like this, so bound up with injustice and the ruin of my house.
+
+### Explanation
+
+Sugriva now disclaims both the kingship and the lesser office Tara once proposed for him.
+
+## 4.949
+
+### Meaning
+
+“I have committed a sin the world condemns, a mean act that has injured others. Great grief pours in on me as a torrent of rainwater rushes into low ground.
+
+### Explanation
+
+The flood of sorrow Sugriva saw overwhelm Tara now reaches him.
+
+## 4.950
+
+### Meaning
+
+“An elephant made of guilt assails me. The killing of my own brother forms its hindquarters and tail, anguish its trunk, eyes, head and tusks. Huge and wild with pride, it batters me as an elephant batters a riverbank.
+
+### Explanation
+
+The deed and the torment that follows it together make up the animal that attacks him.
+
+## 4.951
+
+### Meaning
+
+“Alas, best of men, this sin is unbearable. Good conduct withdraws from my heart, Raghava, as gold heated in the fire parts from discoloured dross.
+
+### Explanation
+
+The construction of the comparison is difficult. The image is of two things coming apart as gold separates from the waste in the fire.
+
+## 4.952
+
+### Meaning
+
+“Raghava, because of me, and because of the burning grief of this boy Angada, I think this house of mighty vanara chiefs has barely a breath of life left.
+
+### Explanation
+
+The unusual *artha sthita prāṇam* is understood here in the sense of *ardha*, half, suggesting a family only half alive.
+
+## 4.953
+
+### Meaning
+
+“One may readily have a good, obedient son. But where will one find a son like Angada? And hero, where is there a place where I could be close to my own brother again?
+
+### Explanation
+
+The prince is irreplaceable and the chance of life together with Vali is gone.
+
+## 4.954
+
+### Meaning
+
+“Angada, best of heroes, may not survive this day. He might live to look after his mother. But I am certain that without her son she would die in the misery of her grief.
+
+### Explanation
+
+Sugriva sees each life as bound up with the survival of the other.
+
+## 4.955
+
+### Meaning
+
+“I will enter a blazing fire, for I long for the company of my brother and his son. These vanara champions will follow your orders and search for Sita.
+
+### Explanation
+
+Sugriva still counts the living Angada among those he expects to lose. He believes the search can go on without him.
+
+## 4.956
+
+### Meaning
+
+“Prince, even when I am gone, your whole purpose will be achieved. Rama, give me leave. I have sinned. I have destroyed my family and do not deserve to live.”
+
+### Explanation
+
+The permission Sugriva asks is leave to carry out the intention he has just declared.
+
+## 4.957
+
+### Meaning
+
+The foremost of the Raghus, who struck down enemy heroes, heard these words of Vali’s anguished younger brother. Tears welled up in Rama’s eyes and for a moment his heart sank.
+
+### Explanation
+
+The warrior who carried out the promise now hears what victory has meant to his friend.
+
+## 4.958
+
+### Meaning
+
+At that moment Rama, protector of the world, patient as the earth, kept looking about him anxiously. Then he saw Tara weeping, sunk in distress.
+
+### Explanation
+
+Rama’s attention shifts from Sugriva to the widow beside the fallen king.
+
+## 4.959
+
+### Meaning
+
+The chief ministers raised the lovely-eyed queen who lay clasping her husband, that lion among monkeys. Even so, her spirit was unbroken.
+
+### Explanation
+
+The woman who has to be lifted from the ground is still described as strong of spirit.
+
+## 4.960
+
+### Meaning
+
+She struggled as they held her and led her away from her husband’s side. Then she saw Rama with bow and arrow in hand, blazing like the sun with his own light.
+
+### Explanation
+
+Tara catches sight of the weapons that brought Vali down.
+
+## 4.961
+
+### Meaning
+
+By the full array of royal marks upon that foremost of men with his beautiful eyes, the fawn-eyed woman recognised him though she had never seen him before. “This is Kakutstha.”
+
+### Explanation
+
+Here Tara recognises Rama by his appearance. The earlier account at 4.826 already describes her seeing him on her way to Vali.
+
+## 4.962
+
+### Meaning
+
+Distraught, overtaken by calamity, noble Tara hurried in anguish to the side of that mighty man, unapproachable as Indra.
+
+### Explanation
+
+Tara goes straight to the man the poet describes as hard to approach.
+
+## 4.963
+
+### Meaning
+
+Resolute Tara went up to Rama, pure of spirit, whose prowess in battle had found its mark. Though grief shook her in body and mind, she spoke to him,
+
+### Explanation
+
+The bowman’s skill has a terrible significance for the speaker.
+
+## 4.964
+
+### Meaning
+
+“You are beyond measure and hard to approach. You have mastered your senses and follow the highest law. Your fame never fades. You are discerning, patient as the earth, your eyes as red as blood.
+
+### Explanation
+
+Tara opens by naming both Rama’s virtues and his visible signs of power.
+
+## 4.965
+
+### Meaning
+
+“With bow drawn and arrow in hand, immensely powerful and perfectly built, you have passed beyond the majesty of a human form and possess the majesty of a divine one.
+
+### Explanation
+
+To Tara the figure before her exceeds the bounds of human beauty and strength.
+
+## 4.966
+
+### Meaning
+
+“Kill me with the very arrow that killed my beloved. In death I shall go to his side. Without me, hero, Vali would know no joy.
+
+### Explanation
+
+Tara asks Rama to use the same weapon a second time so that she can follow Vali.
+
+## 4.967
+
+### Meaning
+
+“You whose eyes are like spotless lotus petals, even in heaven, if he looked around on arrival and did not see me, he would never seek the company of the apsarases in their varied dress and high and low copper-red crests.
+
+### Explanation
+
+The heavenly women whose hearts Tara once imagined Vali winning could offer him no consolation in her absence.
+
+## 4.968
+
+### Meaning
+
+“Even in heaven, hero, Vali will grieve and lose his colour without me, just as you do on this lovely mountainside without the princess of Videha.
+
+### Explanation
+
+Tara appeals to Rama’s separation from Sita. The printed *arahito* would normally mean the reverse. The parallel with *mayā vinā*, without me, suggests *rahita*, deprived of.
+
+## 4.969
+
+### Meaning
+
+“You know the pain a young man suffers when he is parted from his wife. Knowing it, kill me so that Vali need never suffer the pain of missing me.
+
+### Explanation
+
+The death Tara seeks is presented as a way of sparing her husband the distress Rama knows.
+
+## 4.970
+
+### Meaning
+
+“Great soul, perhaps you think, ‘I must not incur the guilt of killing a woman.’ Kill me in the knowledge that I am his very self. It would be no killing of a woman, prince.
+
+### Explanation
+
+Tara anticipates a religious objection and offers her own argument for overcoming it.
+
+## 4.971
+
+### Meaning
+
+“By the applications of sacred teaching and by the Veda, a man’s wives, however many, are of one nature with him. Among those who know, no other gift in the world compares with giving a wife.
+
+### Explanation
+
+Tara draws on the unity of husband and wife to recast what she asks as a gift.
+
+## 4.972
+
+### Meaning
+
+“Consider what is right, hero, and give me to my beloved. By making that gift you will incur no stain of wrongdoing through killing me.
+
+### Explanation
+
+The proposed recipient of the gift is Vali himself.
+
+## 4.973
+
+### Meaning
+
+“I am in agony, defenceless, being dragged away from him. You cannot leave me alive in this condition. King, I cannot live long without the wise bull of the vanaras, worthy of the best, wearer of the finest gold necklace, who walked with an elephant’s easy grace.”
+
+### Explanation
+
+The double negative gives Tara’s demand its urgency. She says it would be wrong for Rama to refrain from killing her.
+
+## 4.974
+
+### Meaning
+
+Addressed in this way, the great-hearted lord comforted Tara and spoke for her good. “Hero’s wife, do not let your judgment go astray. The Ordainer has disposed the whole world.
+
+### Explanation
+
+Rama responds to Tara’s plea by turning her attention to the limits of human choice.
+
+## 4.975
+
+### Meaning
+
+“People say that all the happiness and sorrow that come our way are the work of that Ordainer. Even the three worlds cannot overstep what he has ordained, for they are under his sway.
+
+### Explanation
+
+Rama includes the whole of creation in the rule he asks Tara to accept.
+
+## 4.976
+
+### Meaning
+
+“You will find that great joy again and your son will have the office of heir apparent. The Maker has ordained it so. Heroes’ wives do not lament.”
+
+### Explanation
+
+Rama predicts the office of heir for Angada, whereas Hanuman had urged that he be made king.
+
+## 4.977
+
+### Meaning
+
+Comforted by that powerful, great-hearted scourge of foes, the hero’s wife Tara, beautiful in dress and form, fell silent with the sound of mourning still on her lips.
+
+### Explanation
+
+The last line catches the moment when the sound of Tara’s lament dies away.
+
+## 4.978
+
+### Meaning
+
+Kakutstha shared their grief. With Lakshmana beside him he spoke these words of comfort to Sugriva and Tara with Angada,
+
+### Explanation
+
+Rama turns from consoling each mourner in turn to addressing the family together.
+
+## 4.979
+
+### Meaning
+
+“The torment of grief brings no benefit to the dead. Give your attention to what must be done here next.
+
+### Explanation
+
+Rama asks the mourners to consider what can still be done for Vali.
+
+## 4.980
+
+### Meaning
+
+“You must observe the customs of the world. You have shed your tears. No act can be performed once its proper time has passed.
+
+### Explanation
+
+Weeping has had its place. The time for the funeral rites has come.
+
+## 4.981
+
+### Meaning
+
+“Destiny is the cause in this world. Destiny is the means by which action comes to fruition. Destiny determines the tasks allotted to all beings here.
+
+### Explanation
+
+Rama repeats *niyati*, the order that assigns each being its part, three times.
+
+## 4.982
+
+### Meaning
+
+“No one acts for another. No one has the power to assign another his course. The world follows its own nature and time is its final resort.
+
+### Explanation
+
+The passage relates the course of each life to its own nature and to time.
+
+## 4.983
+
+### Meaning
+
+“Time never outruns its hour and time never falls behind. Once a being has taken on its nature, no one can step beyond it.
+
+### Explanation
+
+The same word *kāla* names time itself and the proper moment for an event.
+
+## 4.984
+
+### Meaning
+
+“Time knows no kinship. Neither argument nor force avails with it. Friendship and family ties carry no weight, and one has no power of one’s own over it.
+
+### Explanation
+
+No claim of affection or power can move the appointed hour.
+
+## 4.985
+
+### Meaning
+
+“One who sees clearly must attend to the changes time brings. Duty, gain and desire all have their place in the succession of time.
+
+### Explanation
+
+Rama places each of the three human aims within the sequence of occasions for acting.
+
+## 4.986
+
+### Meaning
+
+“Lord of vanaras, Vali has left this place and returned to his own nature. He has received the pure fruit of his actions through conciliation, generosity and the pursuit of his aims.
+
+### Explanation
+
+Rama recalls the practices of a ruler in accounting for what Vali has gained.
+
+## 4.987
+
+### Meaning
+
+“By holding to his own duty without trying to save his life, that great man has won heaven and taken possession of it.
+
+### Explanation
+
+Rama counts Vali’s willingness to risk his life in battle as fidelity to a warrior’s calling.
+
+## 4.988
+
+### Meaning
+
+“The destiny the vanara chief has reached is the very best. Enough of anguish, then. Attend to the duty whose time has come.”
+
+### Explanation
+
+Rama ends where he began, with what the family can do for Vali now.
+
+## 4.989
+
+### Meaning
+
+When Rama had finished, Lakshmana, slayer of enemy heroes, spoke respectfully to the stunned Sugriva,
+
+### Explanation
+
+Lakshmana gives practical form to the duty Rama has just described.
+
+## 4.990
+
+### Meaning
+
+“Sugriva, carry out the next rites for the dead. With Tara and Angada make ready for Vali’s cremation.
+
+### Explanation
+
+The widow, son and younger brother have a common task.
+
+## 4.991
+
+### Meaning
+
+“Give orders for plenty of dry wood and the finest sandalwood for Vali’s funeral.
+
+### Explanation
+
+The pyre will need ordinary dry fuel as well as fragrant wood.
+
+## 4.992
+
+### Meaning
+
+“Comfort poor Angada in his dejection. You must not think like a child. The city depends on you.
+
+### Explanation
+
+Sugriva is to care for the grieving boy while accepting his own responsibilities as an adult ruler.
+
+## 4.993
+
+### Meaning
+
+“Let Angada bring garlands and clothes of various kinds, ghee, oil, perfumes and whatever else comes next in the rite.
+
+### Explanation
+
+Angada has his own share in the preparations for his father.
+
+## 4.994
+
+### Meaning
+
+“Tara, hurry and bring the litter at once. Speed is a virtue especially fitting at a time like this.
+
+### Explanation
+
+The name here is masculine *Tāra*, the vanara leader, distinct from Vali’s wife *Tārā*.
+
+## 4.995
+
+### Meaning
+
+“Let the vanaras used to carrying a litter get ready. Strong and capable men will bear Vali out.”
+
+### Explanation
+
+The bearers are chosen for both their strength and their experience.
+
+## 4.996
+
+### Meaning
+
+Having spoken thus to Sugriva, Lakshmana, joy of Sumitra and slayer of enemy heroes, took his stand beside his brother.
+
+### Explanation
+
+After giving directions for the funeral, Lakshmana steps back to stand with Rama.
+
+## 4.997
+
+### Meaning
+
+At Lakshmana’s words Tara hurried into the cave in agitation, his thoughts fixed on the litter.
+
+### Explanation
+
+The vanara captain goes straight back into the mountain city.
+
+## 4.998
+
+### Meaning
+
+Tara fetched the litter and brought it back, borne by brave vanaras accustomed to bearing such loads.
+
+### Explanation
+
+Tara returns with the bearers Lakshmana requested.
+
+## 4.999
+
+### Meaning
+
+It was a splendid litter like a chariot, fitted with a seat of honour, patterned with figures of birds and decorated with designs of trees.
+
+### Explanation
+
+The craftsmanship brings the life of the forest onto the panels of the royal litter.
+
+## 4.1000
+
+### Meaning
+
+Inlaid all round with bright strips carefully set in place, it had latticed windows like an aerial car of the Siddhas.
+
+### Explanation
+
+The patterned openings for air suggest the vehicle of heavenly beings.
+
+## 4.1001
+
+### Meaning
+
+Broad and finely made, the work of skilled craftsmen, it bore little mountains of wood and was finished with lovely workmanship.
+
+### Explanation
+
+The miniature wooden mountains join the birds and trees of the earlier designs.
+
+## 4.1002
+
+### Meaning
+
+Chains of choice ornaments and garlands of many colours graced it. Its recesses were screened and it was adorned with red sandalwood.
+
+### Explanation
+
+The phrase *guhāgahana* suggests deep recesses in the richly worked litter.
+
+## 4.1003
+
+### Meaning
+
+Flowers lay thick upon it. Garlands of lotuses, shining the colour of the rising sun, covered it all round.
+
+### Explanation
+
+The lotus garlands add the colour of dawn to the red sandalwood.
+
+## 4.1004
+
+### Meaning
+
+Seeing the litter, Rama said to Lakshmana, “Have Vali carried away quickly. Let the rites for the dead be performed.”
+
+### Explanation
+
+With the litter ready, Rama gives the order for the procession.
+
+## 4.1005
+
+### Meaning
+
+Then Sugriva, crying aloud, lifted Vali with Angada’s help and laid him on the litter.
+
+### Explanation
+
+Uncle and nephew together carry out the first of their duties to Vali.
+
+## 4.1006
+
+### Meaning
+
+After laying the lifeless Vali on the litter, adorned with ornaments of many kinds, garlands and clothing,
+
+### Explanation
+
+The dead king wears the finery that matches the splendour of his litter.
+
+## 4.1007
+
+### Meaning
+
+King Sugriva, lord of vanaras, gave the order, “Let the rites for my honoured elder be performed as befits him.
+
+### Explanation
+
+Sugriva’s first royal command here concerns the honours due to the brother he has succeeded.
+
+## 4.1008
+
+### Meaning
+
+“Let vanaras go ahead distributing jewels in great numbers and of many kinds. Let the litter follow immediately behind.
+
+### Explanation
+
+The gifts of jewels are to be made along the route of the procession.
+
+## 4.1009
+
+### Meaning
+
+“With all the special magnificence the world sees at the funerals of kings, let the vanaras here pay my brother his last honours.”
+
+### Explanation
+
+Sugriva wants the full ceremony due to a king on earth.
+
+## 4.1010
+
+### Meaning
+
+They quickly set about such rites for Vali. Tara and the others at once took Angada in their arms,
+
+### Explanation
+
+The name Tara here is that of the captain who brought the litter.
+
+## 4.1011
+
+### Meaning
+
+and all the vanaras who had lost their kinsman went on their way crying aloud. Then all the vanara women devoted to Vali and obedient to his wishes
+
+### Explanation
+
+The voices of the men give way to those of the women in the funeral train.
+
+## 4.1012
+
+### Meaning
+
+cried, “Hero! Hero!” calling again and again to their beloved. Tara and all the other vanara women, bereft of their kinsman,
+
+### Explanation
+
+This time the name is feminine and refers to Vali’s queen at the head of the women.
+
+## 4.1013
+
+### Meaning
+
+followed their husband, crying in pitiful voices. At the sound of the vanara women weeping in the depths of the forest,
+
+### Explanation
+
+The sound of the procession carries into the surrounding countryside.
+
+## 4.1014
+
+### Meaning
+
+the woods and hills seemed to cry out on every side. On a lonely sandbank of a mountain stream, with water all around,
+
+### Explanation
+
+The account of the echoing cries gives way to a description of the place chosen for the pyre.
+
+## 4.1015
+
+### Meaning
+
+great numbers of forest-ranging vanaras built a pyre. Then the foremost vanaras lowered the litter from their shoulders
+
+### Explanation
+
+A large company builds the pyre while the bearers attend to the litter.
+
+## 4.1016
+
+### Meaning
+
+and all stood to one side, given over to grief. When Tara saw her husband lying on the bed of the litter,
+
+### Explanation
+
+The withdrawal of the bearers leaves Tara room for a final farewell.
+
+## 4.1017
+
+### Meaning
+
+she lifted his head into her lap and cried out in anguish, “Ah, great king of vanaras! Ah, my lord, so loving towards me!
+
+### Explanation
+
+The public title of the king and the private address of his wife stand side by side.
+
+## 4.1018
+
+### Meaning
+
+“Ah, mighty-armed one, worthy of all honour! My beloved, look at me! Why will you not look at this person here crushed by sorrow?
+
+### Explanation
+
+Tara speaks of herself as the grief-stricken person before Vali’s eyes.
+
+## 4.1019
+
+### Meaning
+
+“Giver of honour, even with your life gone your face looks as glad as it did when you were alive, the colour of the setting sun.
+
+### Explanation
+
+The colour of sunset recalls the last beam of light Tara saw as the arrow came out.
+
+## 4.1020
+
+### Meaning
+
+“Vanara, here is Death in the form of Rama dragging you away. With a single arrow in battle he made widows of us all.
+
+### Explanation
+
+The words about Death in Rama’s form echo the warning Tara heard from the fleeing vanaras.
+
+## 4.1021
+
+### Meaning
+
+“King of kings, here are your vanara women. They have come a long way on foot without a leap. Why do you take no notice?
+
+### Explanation
+
+The unusual *aplavagāḥ* follows a name for vanara women. Their coming on foot suggests the sense “without leaping.”
+
+## 4.1022
+
+### Meaning
+
+“Surely these moon-faced wives of yours were dear to you? Why do you not look now at Sugriva, lord of vanaras?
+
+### Explanation
+
+The grieving queen turns Vali’s attention from his wives to his successor.
+
+## 4.1023
+
+### Meaning
+
+“King, here are your ministers, Tara and the others, and here are the people of the city standing around you grieving.
+
+### Explanation
+
+Tara names each group gathered about the litter as if presenting them at court.
+
+## 4.1024
+
+### Meaning
+
+“Dismiss these ministers as you always do, conqueror of foes. Then all of us, wild with desire, will play together in the woods.”
+
+### Explanation
+
+She imagines the ordinary end of a royal audience and a return to their pleasures in the forest.
+
+## 4.1025
+
+### Meaning
+
+As Tara lamented in this way, overwhelmed with grief for her husband, the vanara women, wasted with sorrow themselves, lifted her up.
+
+### Explanation
+
+The women who have shared her lament now help her rise from the litter.
+
+## 4.1026
+
+### Meaning
+
+Then Angada, weeping, his senses overwhelmed with grief, lifted his father onto the pyre with Sugriva’s help.
+
+### Explanation
+
+The two who placed Vali on the litter now lift him onto the pyre.
+
+## 4.1027
+
+### Meaning
+
+After lighting the fire as prescribed, Angada walked round his father keeping him on his left, his senses in turmoil as Vali set out on his long journey.
+
+### Explanation
+
+The leftward funeral circuit reverses the way Tara walked round Vali when she blessed him before the fight.
+
+## 4.1028
+
+### Meaning
+
+Having performed Vali’s funeral according to rule, the foremost vanaras came to the auspicious river with its pure waters to make the offering of water.
+
+### Explanation
+
+The rites continue at the river after the lighting of the pyre.
+
+## 4.1029
+
+### Meaning
+
+There the vanaras, gathered together with Sugriva and Tara, placed Angada at their head and poured out the water.
+
+### Explanation
+
+The son of the dead king leads the offering, as he led the rites at the pyre.
+
+## 4.1030
+
+### Meaning
+
+Mighty Kakutstha grieved with the grieving Sugriva. Sharing his sorrow, he saw to it that the rites for the dead were performed.
+
+### Explanation
+
+Rama shares the bereavement of the ally for whom he shot Vali.
+
+## 4.1031
+
+### Meaning
+
+Then, having set the fire for Vali, that illustrious king of matchless courage and the vigour of blazing flame, struck down by the best of the Ikshvakus with an arrow, Sugriva went up to Rama and Lakshmana.
+
+### Explanation
+
+The closing verse recalls the brilliance of the dead king before bringing Sugriva back to the two brothers.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–21. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–25. The English translation follows the Devanagari text in this reader.

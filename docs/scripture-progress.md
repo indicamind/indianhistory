@@ -1,22 +1,22 @@
 # Scripture translation progress
 
-Snapshot for 27 December 2026 through Atharvaveda Book 18, Valmiki Ramayana 4.1443, Mahabharata 1.227.109 and Rigveda 10.502. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 27 December 2026 through Atharvaveda Book 19, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.607. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
-| English readings | 356,417 | 68,997 | 287,420 | 19.36% |
-| Passage-specific word meanings | 354,932 | 41,631 | 313,301 | 11.73% |
+| English readings | 356,417 | 69,766 | 286,651 | 19.57% |
+| Passage-specific word meanings | 354,932 | 42,421 | 312,511 | 11.95% |
 
-The two readers share 698,728 individual meanings for 569,698 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,524 passages. Those passages still need a review of each word in context.
+The two readers share 710,561 individual meanings for 578,877 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,522 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (25)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | Agni Purana | 7,982 | 0 | 7,982 | 0 | 7,981 | 1 | 1.1 | 1.1 |
-| Atharvaveda Samhita | 5,930 | 4,517 | 1,413 | 4,517 | 1,413 | 0 | 19.1 | 19.1 |
+| Atharvaveda Samhita | 5,930 | 4,970 | 960 | 4,970 | 960 | 0 | 20.1 | 20.1 |
 | Bhagavata Purana | 12,682 | 0 | 12,682 | 0 | 12,577 | 105 | 1.1 | 1.1 |
 | Brahma Purana | 14,511 | 0 | 14,511 | 0 | 14,510 | 1 | 1.1 | 1.1 |
 | Brahmanda Purana | 10,017 | 0 | 10,017 | 0 | 10,016 | 1 | 1.1 | 1.1 |
@@ -27,21 +27,21 @@ The two readers share 698,728 individual meanings for 569,698 written forms. A s
 | Kalki Purana | 9,546 | 0 | 9,546 | 0 | 9,530 | 16 | 1.1 | 1.1 |
 | Kathaka Samhita | 2,686 | 679 | 2,007 | 0 | 2,659 | 27 | 10.1 | 1.1 |
 | Kurma Purana | 6,038 | 0 | 6,038 | 0 | 6,038 | 0 | 1.1 | 1.1 |
-| Mahabharata | 96,304 | 9,773 | 86,531 | 9,773 | 86,531 | 0 | 1.228.1 | 1.228.1 |
+| Mahabharata | 96,304 | 9,885 | 86,419 | 9,885 | 86,419 | 0 | 1.231.1 | 1.231.1 |
 | Maitrayani Samhita | 708 | 70 | 638 | 0 | 708 | 0 | 1.28 | 1.1 |
 | Markandeya Purana | 7,735 | 0 | 7,735 | 0 | 7,703 | 32 | 1.1 | 1.1 |
 | Matsya Purana | 12,367 | 0 | 12,367 | 0 | 12,366 | 1 | 1.1 | 1.1 |
 | Narada Purana | 20,949 | 0 | 20,949 | 0 | 20,944 | 5 | 1.1 | 1.1 |
 | Natyashastra | 4,060 | 0 | 4,060 | 0 | 4,051 | 9 | 1.1 | 1.1 |
-| Rigveda Samhita | 10,552 | 9,300 | 1,252 | 9,300 | 1,252 | 0 | 10.503 | 10.503 |
+| Rigveda Samhita | 10,552 | 9,405 | 1,147 | 9,405 | 1,147 | 0 | 10.608 | 10.608 |
 | Shatapatha Brahmana | 7,722 | 158 | 7,564 | 0 | 7,722 | 0 | 1.68 | 1.1 |
 | Sushruta Samhita | 8,527 | 0 | 8,527 | 0 | 8,512 | 15 | 1.1 | 1.1 |
-| Valmiki Ramayana | 23,592 | 10,462 | 13,130 | 10,462 | 13,130 | 0 | 4.1444 | 4.1444 |
+| Valmiki Ramayana | 23,592 | 10,561 | 13,031 | 10,561 | 13,031 | 0 | 4.1543 | 4.1543 |
 | Vamana Purana | 4,342 | 0 | 4,342 | 0 | 4,338 | 4 | 1.1 | 1.1 |
 | Varaha Purana | 17,706 | 0 | 17,706 | 0 | 17,705 | 1 | 1.1 | 1.1 |
 | Vishnu Purana | 4,862 | 0 | 4,862 | 0 | 4,857 | 5 | 1.1 | 1.1 |
 
-## English readings complete with word meanings in progress (77)
+## English readings complete with word meanings in progress (76)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -63,7 +63,6 @@ The two readers share 698,728 individual meanings for 569,698 written forms. A s
 | Darshana Upanishad | 401 | 401 | 0 | 0 | 397 | 4 | — | 1.1 |
 | Dattatreya Upanishad | 1 | 1 | 0 | 0 | 1 | 0 | — | 1.1 |
 | Dhanurveda | 455 | 455 | 0 | 0 | 455 | 0 | — | 1.1 |
-| Ganapati Atharvashirsha Upanishad | 21 | 21 | 0 | 0 | 21 | 0 | — | 1.1 |
 | Garuda Upanishad | 38 | 38 | 0 | 0 | 38 | 0 | — | 1.1 |
 | Gopala Tapani Upanishad | 107 | 107 | 0 | 0 | 106 | 1 | — | 1.1 |
 | Gopatha Brahmana | 257 | 257 | 0 | 0 | 257 | 0 | — | 1.1 |
@@ -123,7 +122,7 @@ The two readers share 698,728 individual meanings for 569,698 written forms. A s
 | Yogashikha Upanishad | 396 | 396 | 0 | 1 | 395 | 0 | — | 1.1 |
 | Yogatattva Upanishad | 149 | 149 | 0 | 0 | 149 | 0 | — | 1.1 |
 
-## Both complete for the indexed passages (69)
+## Both complete for the indexed passages (70)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -150,6 +149,7 @@ The two readers share 698,728 individual meanings for 569,698 written forms. A s
 | Dakshinamurti Upanishad | 38 | 38 | 0 | 38 | 0 | 0 | — | — |
 | Devi Upanishad | 42 | 42 | 0 | 42 | 0 | 0 | — | — |
 | Ekakshara Upanishad | 18 | 18 | 0 | 18 | 0 | 0 | — | — |
+| Ganapati Atharvashirsha Upanishad | 21 | 21 | 0 | 21 | 0 | 0 | — | — |
 | Garbha Upanishad | 12 | 12 | 0 | 12 | 0 | 0 | — | — |
 | Hamsa Upanishad | 27 | 27 | 0 | 27 | 0 | 0 | — | — |
 | Hayagriva Upanishad | 20 | 20 | 0 | 20 | 0 | 0 | — | — |

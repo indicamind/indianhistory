@@ -1,10 +1,7 @@
 ---
 title: "Ganapati Atharvashirsha Upanishad — Chapter 1"
 excerpt: >-
-  An original English translation and philosophical explanation of every verse in
-  the Ganapati Atharvashirsha Upanishad, celebrating Gaṇapati as visible
-  Brahman, the source of the elements and four levels of speech, the coded
-  Gaṇeśavidyā mantra, and the Gaṇeśa Gāyatrī.
+  The worshipper names Gaṇapati as the reality before his eyes, builds the syllable gaṃ sound by sound and pictures the god with a noose, a goad and a tusk.
 scriptureChapterFor: ganapatyatharvashirshopanishat
 chapter: 1
 tags:
@@ -13,219 +10,219 @@ tags:
 textSourceHash: "0ebf075e1016c81000e89381a28fc1a18b67fb439d013bad40e7743b9f94abff"
 ---
 
-The Ganapati Atharvashirsha Upanishad (*Gaṇapatyatharvaśīrṣopaniṣat*, also known simply as the *Gaṇapati Atharvaśīrṣa* or *Gaṇeśopaniṣad*) is the principal Gāṇapatya Upanishad of the *Atharvaveda*, counted eighty-ninth in the 108-text *Muktika* canon and among the most widely recited liturgical texts in Hindu tradition. Combining Vedic invocation with Advaitic non-dualism and Tantric mantra-science, its fourteen numbered sections acclaim Gaṇapati as the visible form of *tattvam asi* and *sarvaṃ khalvidaṃ brahma*, locate him at the *mūlādhāra* center, encode the *gaṃ* *Gaṇeśavidyā* mantra, formulate the *Ekadanta Gāyatrī* and classic four-armed iconography, and conclude with detailed *phalaśruti* for recitation and worship.
+The speaker bows to Gaṇapati, then makes a claim about himself. He is the very Brahman that this teaching makes known. When he turns to the god, he asks for protection for everyone who takes part in passing on the teaching, from the speaker and the listener to the teacher and the pupil.
 
-Each **Meaning** translates the corresponding entry from the Sanskrit Wikisource text directly into English in exact order, preserving the introductory verse, *Atharvaveda* peace invocations, all fourteen numbered sections, and closing colophon. Each **Explanation** clarifies the Vedāntic identifications, mantra analysis, and ritual details without omission. [1]
+The Upanishad gives the sound of Gaṇapati’s name as much attention as the image of his body. It takes the first consonant of *gaṇa* and adds a vowel and a nasal sound. It tells the worshipper what to see in the god’s four hands, what to offer him and what to expect from reciting the text. [1]
 
 ## 1.1
 
 ### Meaning
 
-Ganapati Atharvashirsha Upanishad.
+The Gaṇapati Atharvaśīrṣa Upanishad.
 
 ### Explanation
 
-This opening header names the text *Gaṇapatyatharvaśīrṣopaniṣat* ("The Atharvan Crest Upanishad of Gaṇapati").
+The title names the deity. The opening verse calls the same teaching the Upanishad of Gaṇeśa.
 
 ## 1.2
 
 ### Meaning
 
-Bowing to whom all sages attain without obstacle that supreme state—I am that all-pervading Brahman made known by the *Ganesha Upanishad*.
+All the sages bow to him and reach that state without hindrance. I am that very Brahman, present everywhere, made known by the Upanishad of Gaṇeśa.
 
 ### Explanation
 
-This introductory *maṅgala* verse links Gaṇapati's traditional role as remover of obstacles (*nirvighna*) with non-dual Vedāntic realization (*tad brahmaivāsmi sarvagam*).
+The first half speaks of a goal the sages reach. In the second the speaker claims that reality as his own identity.
 
 ## 1.3
 
 ### Meaning
 
-Om. O gods, may we hear with our ears what is auspicious; O worthy ones of sacrifice, may we see with our eyes what is auspicious. With firm limbs and bodies, praising you, may we attain the lifespan allotted by the gods. May Indra of ancient renown bestow well-being upon us; may all-knowing Pūṣan bestow well-being upon us; may Tārkṣya of unharmed felly bestow well-being upon us; may Bṛhaspati bestow well-being upon us.
+Oṃ. Gods, may we hear good things with our ears. You who deserve worship, may we see good things with our eyes. With steady limbs and bodies, singing your praises, may we live out the span the gods have given us. May Indra of great renown grant us well-being, Pūṣan who knows all grant us well-being, Tārkṣya whose wheel rim is unbroken grant us well-being, Bṛhaspati grant us well-being.
 
 ### Explanation
 
-This is the traditional *Atharvaveda* *Śāntipāṭha* (*Ṛgveda* 1.89.8). Note that the Wikisource encoding prints `xअ` and `{\म्+}` as transcription placeholders in *cakṣubhiḥ* (`pashyemākṣabhir`), *tārkṣyo*, and *tuṣṭuvāṃsaḥ*; the translation follows the standard Vedic text.
+The prayer joins Ṛgveda 1.89.8 and 1.89.6 in that order. The Sanskrit here has breaks in the words for eyes, praising and Tārkṣya. The corresponding verses give the readings *akṣabhiḥ*, *tuṣṭuvāṃsaḥ* and *tārkṣyaḥ*.
 
 ## 1.4
 
 ### Meaning
 
-Om. Peace, peace, peace.
+Oṃ. Peace, peace, peace.
 
 ### Explanation
 
-The threefold *śānti* seals the opening invocation.
+The three calls for peace close the invocation. The same words follow the prayer at the end of the teaching.
 
 ## 1.5
 
 ### Meaning
 
-Hariḥ Om. Obeisance to You, O Gaṇapati. You alone are the visible "That thou art" (*pratyakṣaṃ tattvamasi*); You alone are the sole creator; You alone are the sole sustainer; You alone are the sole dissolver; You alone are "All this indeed is Brahman"; You are eternally the direct Self (*sākṣādātmā*). (1)
+Hari. Oṃ. Homage to you, Gaṇapati. You alone are reality directly before us. You alone make, you alone sustain, you alone take away. You alone are all this, Brahman itself. You are always the Self in person.
 
 ### Explanation
 
-Section 1 immediately fuses Gāṇapatya devotion with two great Vedāntic *mahāvākyas*—*tat tvam asi* (*Chāndogya* 6.8.7) and *sarvaṃ khalvidaṃ brahma* (*Chāndogya* 3.14.1)—addressing Gaṇapati as the immediate, perceptible embodiment of the Absolute and the sole cosmic creator, preserver, and dissolver.
+The sequence *tattvam asi* reads naturally here as “you are reality”. The same sounds also recall *tat tvam asi*, “you are that”. The three nouns for the one who makes, sustains and takes away have the same ending.
 
 ## 1.6
 
 ### Meaning
 
-I speak cosmic right (*ṛta*); I speak truth (*satya*). Protect me; protect the speaker; protect the listener. (2)
+I speak what is right. I speak the truth. Protect me. Protect the speaker. Protect the listener.
 
 ### Explanation
 
-Echoing the *Taittirīya Upaniṣad* peace invocation, the reciter affirms truthful utterance (*ṛta* and *satya*) and invokes protection for self, teacher (*vaktā*), and student (*śrotā*).
+The speaker makes two pledges about his words before asking for protection for both sides of the exchange.
 
 ## 1.7
 
 ### Meaning
 
-Protect the giver; protect the sustainer; protect the learned teacher; protect the disciple. Protect from behind; protect from before; protect from the north; protect from the south; protect from above; protect from below; protect me everywhere, on all sides! (3)
+Protect the giver. Protect the one who sustains. Protect the learned teacher and protect the pupil. Protect me from behind, from in front, from the north and south, from above and below. Guard me on every side. Guard me all around.
 
 ### Explanation
 
-This liturgical petition extends divine protection to all participants in transmission and across all six spatial directions (*paścāt, purastāt, uttarāt, dakṣiṇāt, ūrdhvāt, adharāt*).
+The appeal widens from the people who keep the teaching alive to the six directions around the speaker. The last two commands use a second verb for guarding.
 
 ## 1.8
 
 ### Meaning
 
-You are composed of speech; You are composed of consciousness; You are composed of bliss; You are composed of Brahman; You are Existence-Consciousness-Bliss without a second (*saccidānandādvitīya*); You are visible Brahman; You are composed of knowledge (*jñānamaya*) and direct realization (*vijñānamaya*). (4)
+You consist of speech. You consist of consciousness. You consist of bliss. You consist of Brahman. You are being, consciousness and bliss, without a second. You are Brahman directly perceived. You consist of knowledge and of discernment.
 
 ### Explanation
 
-Section 4 identifies Gaṇapati with *saccidānanda* Brahman, speech (*vāk*), pure consciousness (*cit*), and both scriptural knowledge (*jñāna*) and intuitive wisdom (*vijñāna*).
+The three terms for being, consciousness and bliss run together in one Sanskrit compound. The passage closes by pairing knowing with the power to distinguish.
 
 ## 1.9
 
 ### Meaning
 
-From You this entire universe is born; in You this entire universe abides; into You this entire universe will dissolve; to You this entire universe returns. You are earth, water, fire, air, and space. You are the four levels of speech (*catvāri vākpadāni*). (5)
+This whole world is born from you. This whole world stands by your power. This whole world will dissolve in you. This whole world returns to you. You are earth, water, fire, air and space. You are the four divisions of speech.
 
 ### Explanation
 
-Asserting Gaṇapati as the material and efficient cause of cosmic creation, sustenance, and dissolution (cf. *Taittirīya* 3.1.1), this section also identifies him with the five gross elements (*pañcabhūtas*) and the four Vedic/grammatical stages of speech (*parā*, *paśyantī*, *madhyamā*, *vaikharī*, cf. *Ṛgveda* 1.164.45).
+The first two statements use *tvattaḥ*, “from you”, for the source on which the world depends. The next two use *tvayi*, “in you”. The four divisions of speech are mentioned together without individual names.
 
 ## 1.10
 
 ### Meaning
 
-You are beyond the three *guṇas*; You are beyond the three states; You are beyond the three bodies; You are beyond the three times. You abide eternally at the *mūlādhāra* [center]. You are of the nature of the three powers (*śaktitrayātmaka*). Yogins meditate upon You constantly. You are Brahmā, You are Viṣṇu, You are Rudra, You are Indra, You are Agni, You are Vāyu, You are Sūrya, You are Candra, You are Brahman—*bhūr bhuvaḥ svar om*. (6)
+You are beyond the three qualities, beyond the three states, beyond the three bodies, beyond the three times. You dwell always at the root support. The three powers are your very nature. Yogins meditate on you always. You are Brahmā. You are Viṣṇu. You are Rudra. You are Indra. You are Agni. You are Vāyu. You are the sun. You are the moon. You are Brahman. Bhūr, bhuvaḥ, svar, Oṃ.
 
 ### Explanation
 
-Transcending the triads of *guṇas* (*sattva-rajas-tamas*), states (*jāgrat-svapna-suṣupti*), bodies (*sthūla-sūkṣma-kāraṇa*), and time (past, present, future), Gaṇapati is seated at the base *mūlādhāra cakra* of yogic physiology, embodies the three *śaktis* (*icchā, jñāna, kriyā*), and encompasses the entire Vedic pantheon.
+The first four triads are things Gaṇapati transcends. The fifth, the three powers, describes what he is. The word *mūlādhāra* means the support at the root. The Sanskrit distinguishes the god Brahmā in the list from Brahman at its close.
 
 ## 1.11
 
 ### Meaning
 
-Having first pronounced the initial of *gaṇa* (*g*), and thereafter the initial of the alphabet (*a*), then the *anusvāra* (*ṃ*), shining with the crescent half-moon (*ardhendu*) and enriched by the *Tāra* (*Oṃ*)—this is the form of Your mantra: the letter *g* is the prior form, the letter *a* is the middle form, the *anusvāra* is the final form, *bindu* is the upper form, *nāda* is the joining, and *saṃhitā* is the junction. Such is this *Gaṇeśa-vidyā*. Gaṇaka is the seer (*ṛṣi*); *Nicṛdgāyatrī* is the meter (*chandas*); Śrī Mahāgaṇapati is the deity (*devatā*). *Oṃ gaṃ gaṇapataye namaḥ*. (7)
+First pronounce the beginning of *gaṇa*, then the beginning of the alphabet. The nasal sound follows. Shining with the crescent moon, enriched by Oṃ, this is the very form of your mantra. The letter *g* is the first form, *a* the middle form and the nasal the last form. The dot is the upper form. Resonance joins them. Their combination is the junction. This is the knowledge of Gaṇeśa. Gaṇaka is the seer, Nicṛd Gāyatrī the metre and Śrī Mahāgaṇapati the deity. Oṃ gaṃ. Homage to Gaṇapati.
 
 ### Explanation
 
-Following the *uddhāra* encryption style seen in Tantric Upanishads and the *Taittirīya Upaniṣad* 1.3 *saṃhitā-upaniṣad* model, Section 7 constructs the *bīja* mantra *gaṃ* (*g* + *a* + *ṃ* with the nasal crescent) prefixed by *Oṃ*, then spells out the full root mantra *Oṃ gaṃ gaṇapataye namaḥ* alongside its *ṛṣi*, *chandas*, and *devatā*. (Here *ṃādaḥ* in the Wikisource text is a minor print slip for *nādaḥ*.)
+The instructions produce *gaṃ*. The nasal is heard at the end and written as a dot above. The text has a stray consonant after the word for the first letter and a damaged initial in the word read here as *nādaḥ*, resonance. The closing words supply the complete mantra.
 
 ## 1.12
 
 ### Meaning
 
-We know the Single-Tusked One (*Ekadanta*); we meditate upon the Curved-Trunked One (*Vakratuṇḍa*); may that Tusked One (*Danti*) impel us! (8)
+May we know the one with a single tusk. May we meditate on the one with a curved trunk. May that tusked one stir us to action.
 
 ### Explanation
 
-This is the classic *Gaṇeśa Gāyatrī* mantra, modeled syntactically on the *Vedic Gāyatrī* (*vidmahe / dhīmahi / pracodayāt*).
+The three lines of this Gāyatrī use three names for one god. The first two describe what the worshippers hope to do. The third asks the god to act on them.
 
 ## 1.13
 
 ### Meaning
 
-Single-tusked, four-armed, bearing the noose (*pāśa*) and elephant-goad (*aṅkuśa*), holding his [broken] tusk and the boon-granting gesture (*varada*) with his hands, having the mouse as his banner; red-hued, pot-bellied (*lambodara*), broad-eared like a winnowing fan (*śūrpakarṇaka*), clad in red garments, limbs anointed with red sandal-paste, well-worshipped with red flowers; the God compassionate toward devotees, the imperishable cause of the universe, manifested at the beginning of creation beyond *prakṛti* and *puruṣa*—he who meditates thus constantly is a yogin, foremost among yogins. (9)
+He has one tusk and four hands. He carries a noose and a goad, holds a tusk and offers a boon with his hands. A mouse is on his banner. He is red, with a hanging belly, ears like winnowing fans and red clothes. His limbs are smeared with red perfume. He is honoured with red flowers. He feels compassion for his devotees. He is the imperishable god, the cause of the world, who appeared at the beginning of creation, beyond nature and spirit. The yogin who always meditates on him in this way is the best of yogins.
 
 ### Explanation
 
-Section 9 gives the canonical *dhyāna śloka* of Mahāgaṇapati: four arms (noose, goad, broken tusk, *varada-mudrā*), red complexion and offerings, mouse emblem, *lambodara* and elephant-ears, uniting beloved Puranic iconography with supreme transcendence beyond Sāṃkhya's *prakṛti* and *puruṣa*.
+The description gives the worshipper a sequence of things to picture. Red recurs in the god’s body, clothing, fragrant ointment and flowers. The last words place him beyond both *prakṛti*, nature, and *puruṣa*, spirit.
 
 ## 1.14
 
 ### Meaning
 
-Obeisance to the Lord of hosts (*Vrātapati*); obeisance to the Lord of hosts (*Gaṇapati*); obeisance to the Lord of attendants (*Pramathapati*); obeisance to You, O Pot-bellied One (*Lambodara*), Single-Tusked One (*Ekadanta*), Destroyer of obstacles (*Vighnavināśin*), Son of Śiva (*Śivasuta*), Glorious Embodiment of Boons (*Śrīvaradamūrti*), obeisance! (10)
+Homage to the lord of bands. Homage to the lord of hosts. Homage to the lord of the Pramathas. Homage to you, great-bellied one, single-tusked one, destroyer of obstacles, son of Śiva, glorious form of the giver of boons. Homage!
 
 ### Explanation
 
-Section 10 offers a rhythmic *namaskāra* litany linking Vedic epithets (*Vrātapati*, *Gaṇapati* from *Yajurveda* / *Ṛgveda* 2.23.1) with Puranic-Śaiva attributes (*Pramathapati*, *Śivasuta*, *Vighnavināśin*).
+Three titles end in *pati*, lord. The third names the Pramathas, the attendants of Śiva. The prayer then recalls the form seen in meditation and names the god’s father.
 
 ## 1.15
 
 ### Meaning
 
-Whoever studies this *Atharvaśīrṣa* becomes fit for union with Brahman (*brahmabhūya*); he is obstructed by no obstacles whatsoever; he prospers in happiness on every side; he is released from the five great sins (*pañcamahāpātaka*). Reciting it in the evening, one destroys sins committed during the day; reciting it in the morning, one destroys sins committed during the night; practicing it evening and morning, a sinner becomes sinless; and one attains *dharma*, *artha*, *kāma*, and *mokṣa*. This *Atharvaśīrṣa* is not to be given to one who is not a disciple; if anyone gives it out of delusion, he becomes most sinful. Through a thousand repetitions, whatever desire one studies for, that very desire one accomplishes through this. (11)
+Whoever studies this Atharvaśīrṣa is ready to become Brahman. No obstacle holds him back. He grows in happiness on every side. He is freed from the five great sins. Reciting it in the evening, he destroys the sin committed by day. Reciting it in the morning, he destroys the sin committed by night. By using it evening and morning, a sinner becomes free of sin. He gains righteousness, wealth, pleasure and liberation. This Atharvaśīrṣa must not be given to anyone who is not a pupil. Whoever gives it out of delusion becomes a worse sinner. With a thousand repetitions he may fulfil through it whatever desire he has in mind when he recites it.
 
 ### Explanation
 
-The *phalaśruti* begins by pairing ultimate spiritual realization (*brahmabhūya*) and the four *puruṣārthas* with daily ritual purification and strict initiatory secrecy (*aśiṣyāya na deyam*).
+The text turns to the results it promises the reciter and places a restriction on the teacher. The warning uses a comparative, *pāpīyān*, more sinful. The last sentence pairs the desire motivating the recitation with its fulfilment.
 
 ## 1.16
 
 ### Meaning
 
-With this one performs ritual ablution (*abhiṣeka*) upon Gaṇapati: he becomes eloquent (*vāgmī*). Fasting on the fourth lunar day (*caturthī*), one recites it: he becomes possessed of learning (*vidyāvān*). Such is the saying of Atharvan: one who knows the practice beginning with Brahman never fears at any time. (12)
+A man who bathes Gaṇapati with this recitation becomes eloquent. If he repeats it while fasting on the fourth lunar day, he becomes learned. Such is the word of Atharvan. Let him know the practice beginning with Brahman. He is never afraid.
 
 ### Explanation
 
-This section preserves two celebrated ritual practices still observed in Gāṇapatya worship: chanting the *Atharvaśīrṣa* during Gaṇapati *abhiṣeka* and fasting on *Caturthī* (especially *Saṅkaṣṭa* and *Vināyaka Caturthī*).
+The first two promises correspond to different ways of reciting the text. The last line is compressed. Its compound *brahmādyācaraṇam* can also suggest a practice beginning with the utterance of a sacred formula.
 
 ## 1.17
 
 ### Meaning
 
-Whoever offers worship with *dūrvā* grass sprouts becomes equal to Kubera (*Vaiśravaṇa*); whoever offers worship with parched grain (*lāja*) becomes renowned and becomes wise; whoever offers worship with a thousand *modakas* obtains the desired fruit; whoever offers worship with kindling sticks dipped in clarified butter (*sājya samidh*) obtains everything, obtains everything. (13)
+Whoever offers shoots of dūrvā grass becomes the equal of Vaiśravaṇa. Whoever offers parched grain wins fame and intelligence. Whoever offers a thousand modaka sweets gains the result he desires. Whoever offers kindling with ghee obtains everything. He obtains everything.
 
 ### Explanation
 
-Section 13 correlates four traditional offerings to Gaṇapati—*dūrvā* grass, puffed/parched rice (*lāja*), *modaka* sweets, and ghee-soaked *samidh* fire-oblations—with specific fruits of wealth, fame, wisdom, and universal fulfillment.
+The reference to Vaiśravaṇa, lord of wealth, gives the first offering its promise. The offerings become increasingly specific, down to the number of sweets. The last promise is repeated in full.
 
 ## 1.18
 
 ### Meaning
 
-Having properly instructed eight Brahmins, one becomes radiant like the sun. Having recited it during a solar eclipse, at a great river, or in the presence of a consecrated image (*pratimāsannidhau*), one attains mantra-perfection (*siddhamantra*); one is released from great obstacles, released from great faults, released from great sins, released from great transgressions; he becomes all-knowing, he becomes all-knowing—he who knows thus. Thus ends the Upanishad. (14)
+After teaching it thoroughly to eight Brahmins, he shines like the sun. Having recited it during a solar eclipse in a great river or in the presence of an image, he gains mastery of the mantra. He is freed from a great obstacle, freed from a great fault, freed from a great sin, freed from a grave consequence. He knows everything. Whoever knows in this way knows everything. Such is the Upanishad.
 
 ### Explanation
 
-The closing section prescribes traditional venues and occasions of heightened spiritual potency (*sūryagraha* solar eclipse, great rivers, consecrated icons) for *mantra-siddhi*, culminating in omniscience (*sarvavid*).
+The eclipse gives the time for recitation. The great river and the place beside an image are read here as the two alternatives for the place. The repeated “he knows everything” ends with the condition that he know the teaching in this way.
 
 ## 1.19
 
 ### Meaning
 
-Om. O gods, may we hear with our ears what is auspicious; O worthy ones of sacrifice, may we see with our eyes what is auspicious. With firm limbs and bodies, praising you, may we attain the lifespan allotted by the gods. May Indra of ancient renown bestow well-being upon us; may all-knowing Pūṣan bestow well-being upon us; may Tārkṣya of unharmed felly bestow well-being upon us; may Bṛhaspati bestow well-being upon us.
+Oṃ. Gods, may we hear good things with our ears. You who deserve worship, may we see good things with our eyes. With steady limbs and bodies, singing your praises, may we live out the span the gods have given us. May Indra of great renown grant us well-being, Pūṣan who knows all grant us well-being, Tārkṣya whose wheel rim is unbroken grant us well-being, Bṛhaspati grant us well-being.
 
 ### Explanation
 
-The *Atharvaveda* peace invocation is repeated at the close of the Upanishad.
+The prayer for good hearing, sight and a full life returns after the account of the fruits of recitation. The breaks in the Sanskrit are the same as in 1.3.
 
 ## 1.20
 
 ### Meaning
 
-Om. Peace, peace, peace.
+Oṃ. Peace, peace, peace.
 
 ### Explanation
 
-The threefold *śānti* seals the closing invocation.
+The three calls for peace answer the three that opened the teaching in 1.4.
 
 ## 1.21
 
 ### Meaning
 
-Thus ends the Ganapati Upanishad.
+Here ends the Gaṇapati Upanishad.
 
 ### Explanation
 
-This final colophon marks the completion of the *Gaṇapatyatharvaśīrṣopaniṣat* in the Sanskrit Wikisource edition.
+The closing line uses the shorter name Gaṇapati Upanishad for the work named in full in 1.1.
 
 ## Sources
 

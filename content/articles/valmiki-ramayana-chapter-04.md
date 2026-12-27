@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and Lakshmana’s Visit"
-excerpt: "Rama restores Sugriva to his throne. As autumn sets in, he sends Lakshmana to Kishkindha to ask why the search for Sita has yet to begin."
+title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and the Summons to the Vanaras"
+excerpt: "Rama restores Sugriva to his throne. When Lakshmana asks why the search for Sita has yet to begin, Tara speaks for Sugriva and the king summons the vanaras."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 1443
+publishedThroughVerse: 1542
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
@@ -24,7 +24,9 @@ Sugriva is crowned in Kishkindha and names Angada his heir. Rama and Lakshmana s
 
 The rains end. Hanuman reminds Sugriva of his promise and the king sends for his forces. On the mountain, Rama still waits for word. He sends Lakshmana to confront Sugriva. [1]
 
-Hanuman tells Sugriva why the brothers are angry. When Lakshmana reaches the palace, Sugriva sends Tara to meet him. This translation covers Kishkindha Kanda 4.1.1–4.33.66, entries 4.1–4.1443 in this reader. [1]
+Hanuman tells Sugriva why the brothers are angry. When Lakshmana reaches the palace, Sugriva sends Tara to meet him. [1]
+
+Lakshmana accuses Sugriva of breaking his word. Tara tells him how many warriors are already on their way. Sugriva sends Hanuman to summon the vanaras from every part of the world. This translation covers Kishkindha Kanda 4.1.1–4.37.37, entries 4.1–4.1542 in this reader. [1]
 
 ## 4.1
 
@@ -14456,6 +14458,996 @@ The hero on the splendid throne, the colour of fine gold, held Ruma in a tight e
 
 The two men finally see each other face to face. The verse gives both the same broad eyes.
 
+## 4.1444
+
+### Meaning
+
+When Sugriva saw Lakshmana, that foremost of men, come in unopposed and angry, all his senses were shaken.
+
+### Explanation
+
+Tara’s intervention has brought the visitor into the room, but the king can see his anger has returned.
+
+## 4.1445
+
+### Meaning
+
+He saw Dasharatha’s son breathing hard in anger, blazing as if on fire with his own energy, tormented by his brother’s distress.
+
+### Explanation
+
+Both anger and concern for Rama show through in the way Lakshmana breathes.
+
+## 4.1446
+
+### Meaning
+
+The chief of vanaras sprang up from his golden seat like a great, richly decorated banner of Indra suddenly raised.
+
+### Explanation
+
+The image catches both the speed of Sugriva’s movement and the brilliance of his ornaments.
+
+## 4.1447
+
+### Meaning
+
+As Sugriva sprang up, Ruma and the other women rose after him like hosts of stars following the full moon into the sky.
+
+### Explanation
+
+The company rises together with the king at its centre.
+
+## 4.1448
+
+### Meaning
+
+His eyes red, the splendid king stepped forward with palms joined. He stood there like a great wish-fulfilling tree.
+
+### Explanation
+
+Sugriva greets the prince with a gesture of respect and waits for him to speak.
+
+## 4.1449
+
+### Meaning
+
+Angry Lakshmana addressed Sugriva as he stood with Ruma beside him in the midst of the women, like the moon among the stars.
+
+### Explanation
+
+The lovely sight the king presents is followed by a severe judgment on his conduct.
+
+## 4.1450
+
+### Meaning
+
+“The world honours a king of courage and good birth, compassionate, master of his senses, grateful and true to his word.
+
+### Explanation
+
+Lakshmana begins with the qualities that earn a king honour, ending with the two he thinks Sugriva lacks.
+
+## 4.1451
+
+### Meaning
+
+“But when a king sets himself against duty and makes false promises to the friends who have helped him, who is more cruel than he?
+
+### Explanation
+
+The accusation concerns a promise made to a friend whose own part of the agreement is complete.
+
+## 4.1452
+
+### Meaning
+
+“A lie about a horse kills a hundred, a lie about a cow a thousand. When a man lies about a person he kills himself and his own people.
+
+### Explanation
+
+Lakshmana leaves the victims of the first two lies unnamed. In the third case the cost falls on the liar’s entire household.
+
+## 4.1453
+
+### Meaning
+
+“Lord of the leapers, one who has his own purpose served first and gives his friends nothing in return is an ingrate whom all creatures have a right to kill.
+
+### Explanation
+
+The speaker places ingratitude beyond a private quarrel between two allies.
+
+## 4.1454
+
+### Meaning
+
+“Listen, leaper, to this verse honoured by all the world. Brahma sang it in anger when he saw an ungrateful man.
+
+### Explanation
+
+Lakshmana introduces a verse on expiation and attributes it to Brahma.
+
+## 4.1455
+
+### Meaning
+
+“‘The good have prescribed atonement for a killer of cows, a drinker of liquor, a thief and a breaker of vows. For the ungrateful there is no atonement.’
+
+### Explanation
+
+The list sets four offences for which amends can be made against one for which the verse allows none.
+
+## 4.1456
+
+### Meaning
+
+“You are an ingrate and a liar, ignoble vanara! Rama secured your purpose first and you do nothing in return for him.
+
+### Explanation
+
+The general charges of the opening now fall directly on Sugriva.
+
+## 4.1457
+
+### Meaning
+
+“Surely, vanara, once your purpose was achieved you should have made every effort to find Sita for Rama if you meant to return the service?
+
+### Explanation
+
+The concrete test of gratitude is the search for Sita.
+
+## 4.1458
+
+### Meaning
+
+“Yet here you are, sunk in vulgar pleasures, false to your promise. Rama does not recognise you for the snake that croaks like a frog.
+
+### Explanation
+
+The snake disguises its nature by making the sound of its prey. Lakshmana tells Sugriva his words have been equally deceptive.
+
+## 4.1459
+
+### Meaning
+
+“It was Rama, noble, great-hearted and alive to others’ suffering, who brought you, wicked and base at heart, to the throne of the vanaras.
+
+### Explanation
+
+The two descriptions of character frame the gift of the kingdom.
+
+## 4.1460
+
+### Meaning
+
+“If you do not acknowledge the service noble Raghava has done you, you will be killed by sharp arrows and see Vali this very day.
+
+### Explanation
+
+The threat makes the fate of the last king a warning to the present one.
+
+## 4.1461
+
+### Meaning
+
+“The road Vali took when he was killed has not narrowed. Keep your agreement, Sugriva. Do not follow Vali down that road.
+
+### Explanation
+
+Lakshmana repeats the warning Rama gave him to deliver at 4.1300.
+
+## 4.1462
+
+### Meaning
+
+“Surely you cannot see those arrows like thunderbolts flying from the bow of the best of the Ikshvakus. That is why you take your pleasure so comfortably and never give Rama’s business so much as a thought.”
+
+### Explanation
+
+Lakshmana ends by asking what might interrupt Sugriva’s ease. The joined ending *sukhina* is read as *sukhi na*, ‘at ease, you do not’.
+
+## 4.1463
+
+### Meaning
+
+As Sumitra’s son Lakshmana spoke like this, blazing with energy, Tara, her face like the moon, lord of the stars, answered him.
+
+### Explanation
+
+The poet places Tara’s name beside the word *tara*, star, as she steps in to defend her husband.
+
+## 4.1464
+
+### Meaning
+
+“Lakshmana, you must not speak to him like this. The lord of the vanaras does not deserve to hear harsh words, least of all from your lips.
+
+### Explanation
+
+Tara appeals to the special bond between Sugriva and the brothers.
+
+## 4.1465
+
+### Meaning
+
+“Sugriva is certainly no ingrate, no cheat and no cruel man. Hero, the lord of the vanaras tells no lies and practises no deceit.
+
+### Explanation
+
+Tara denies each charge she has just heard before explaining the delay.
+
+## 4.1466
+
+### Meaning
+
+“Nor has brave Sugriva forgotten the service Rama did him in battle, hero, a deed hard for others to accomplish.
+
+### Explanation
+
+The deed Tara means is the killing of Vali.
+
+## 4.1467
+
+### Meaning
+
+“Through Rama’s favour Sugriva has gained fame, secure rule over the vanaras, Ruma and me, scourge of enemies.
+
+### Explanation
+
+Tara includes herself among all that Rama’s intervention has given Sugriva.
+
+## 4.1468
+
+### Meaning
+
+“He used to lie down in utter misery. Now that he has won such happiness he has lost all sense of the time that has come, just as the sage Vishvamitra did.
+
+### Explanation
+
+Tara grants the loss of time and begins an example of the same lapse in a great sage.
+
+## 4.1469
+
+### Meaning
+
+“They say, Lakshmana, that righteous Vishvamitra, the great sage, was so taken with Ghritachi that he thought ten years a single day.
+
+### Explanation
+
+Tara names Ghritachi as the woman in her account of the sage’s absorption in love.
+
+## 4.1470
+
+### Meaning
+
+“If mighty Vishvamitra, best of those who know the right time, could fail to recognise the hour when it came, what of an ordinary person?
+
+### Explanation
+
+Tara chooses an authority on timing to show how far desire can upset good judgment.
+
+## 4.1471
+
+### Meaning
+
+“Lakshmana, Rama should pardon him in this matter. He is exhausted, subject to the needs of the body and still unsatisfied in his pleasures.
+
+### Explanation
+
+Tara connects the king’s present hunger for pleasure with his earlier hardships.
+
+## 4.1472
+
+### Meaning
+
+“And you, dear Lakshmana, must not rush into anger like a common man without knowing how matters actually stand.
+
+### Explanation
+
+Tara hints that Lakshmana has yet to hear what Sugriva has already done.
+
+## 4.1473
+
+### Meaning
+
+“Men of character like you, best of men, do not give way to anger on impulse without first considering the matter.
+
+### Explanation
+
+The compliment asks Lakshmana to live up to his own reputation for restraint.
+
+## 4.1474
+
+### Meaning
+
+“You know duty. I appeal to you in all earnestness on Sugriva’s behalf. Put away this great fury born of anger.
+
+### Explanation
+
+Tara addresses the very knowledge of duty that Lakshmana brought to his accusation.
+
+## 4.1475
+
+### Meaning
+
+“I believe Sugriva would give up Ruma, me, Angada, the kingdom, his wealth, grain and animals for Rama’s sake.
+
+### Explanation
+
+Her list of what Sugriva would sacrifice includes the people and possessions Lakshmana saw on his way through the palace.
+
+## 4.1476
+
+### Meaning
+
+“Sugriva will kill that lowest of rakshasas and bring Raghava and Sita together like the moon and Rohini.
+
+### Explanation
+
+The moon’s meeting with the star Rohini offers a picture of the reunion Tara promises.
+
+## 4.1477
+
+### Meaning
+
+“They say Lanka holds hundreds of thousands of crores of rakshasas, with thirty-six times ten thousand besides, and thousands and hundreds more.
+
+### Explanation
+
+Tara gives a sprawling series of large numbers. The translation takes thirty-six with the preceding unit of ten thousand, though its place in the count is uncertain. A crore is ten million.
+
+## 4.1478
+
+### Meaning
+
+“Until those formidable rakshasas who can change shape at will are killed, no one can kill Ravana, who stole the princess of Mithila.
+
+### Explanation
+
+The first obstacle is the host around Ravana. The form *tam* is understood with the following plural ‘rakshasas’.
+
+## 4.1479
+
+### Meaning
+
+“No one can kill them unaided in battle, Lakshmana, or kill cruel Ravana. Least of all could Sugriva do it alone.
+
+### Explanation
+
+The need for reinforcements is central to Tara’s explanation of the delay.
+
+## 4.1480
+
+### Meaning
+
+“This is what Vali told me. As lord of the vanaras he knew. I have no clear knowledge of his source. I am telling you what I heard from him.
+
+### Explanation
+
+Tara distinguishes Vali’s report from anything she can confirm independently.
+
+## 4.1481
+
+### Meaning
+
+“The leading vanaras have been sent out precisely to help you, to bring in great numbers of vanaras, the foremost of their kind in battle.
+
+### Explanation
+
+The mission given to the chiefs answers Lakshmana’s charge that no preparations have been made.
+
+## 4.1482
+
+### Meaning
+
+“The lord of the vanaras has yet to set out because he is waiting for those warriors of immense strength to accomplish Raghava’s purpose.
+
+### Explanation
+
+Sugriva’s presence in the palace has concealed the movement of troops elsewhere.
+
+## 4.1483
+
+### Meaning
+
+“Son of Sumitra, under the arrangements Sugriva made earlier, all those powerful vanaras are due to arrive today.
+
+### Explanation
+
+Tara gives Lakshmana a date on which he can judge for himself whether the summons went out.
+
+## 4.1484
+
+### Meaning
+
+“Thousands of crores of bears and hundreds of long-tailed monkeys will come to you today, and many crores of vanaras blazing with energy, Kakutstha. Put away your anger, subduer of enemies.
+
+### Explanation
+
+The reinforcements include bears and the monkeys whose long tails are compared to those of cattle.
+
+## 4.1485
+
+### Meaning
+
+“When the wives of the vanara chiefs look at your face and see your eyes red as blood with anger, they cannot find peace. We are all afraid that the old terror will return.”
+
+### Explanation
+
+Tara speaks for the women of the palace. Their fear recalls the last time the brothers’ intervention cost Kishkindha its king.
+
+## 4.1486
+
+### Meaning
+
+When Tara had spoken these modest words in keeping with duty, Sumitra’s gentle son accepted what she said.
+
+### Explanation
+
+His natural gentleness returns once he has heard Tara’s explanation.
+
+## 4.1487
+
+### Meaning
+
+Once her words had been accepted, the lord of the vanara hosts cast off his great dread of Lakshmana like a wet garment.
+
+### Explanation
+
+The fear that had weighed on the king falls away in a moment.
+
+## 4.1488
+
+### Meaning
+
+Then Sugriva, lord of the vanaras, tore off the great many-stranded garland of brilliant colours about his neck and came to his senses, free of drink’s effects.
+
+### Explanation
+
+The king strips off the sign of his revelry as he recovers his composure.
+
+## 4.1489
+
+### Meaning
+
+Sugriva, foremost of all the vanaras, spoke humbly to Lakshmana of formidable strength, giving him joy.
+
+### Explanation
+
+The king can now address the prince directly.
+
+## 4.1490
+
+### Meaning
+
+“Son of Sumitra, by Rama’s favour I have recovered the prosperity and fame I lost, and this lasting kingdom of the vanaras.
+
+### Explanation
+
+Sugriva opens by acknowledging his debt, the very thing Lakshmana had accused him of forgetting.
+
+## 4.1491
+
+### Meaning
+
+“What man could repay even a fraction of such a service to that god whose own deeds have made him famous, prince?
+
+### Explanation
+
+The king’s question expresses the scale of his debt to Rama.
+
+## 4.1492
+
+### Meaning
+
+“Righteous Raghava will recover Sita and kill Ravana by his own strength, with me merely at his side as an ally.
+
+### Explanation
+
+Sugriva gives Rama the credit for the victory he expects.
+
+## 4.1493
+
+### Meaning
+
+“What need has he of help when he pierced seven great trees, a mountain and the earth itself with a single arrow?
+
+### Explanation
+
+The king recalls the proof of strength he asked of Rama before agreeing to fight Vali.
+
+## 4.1494
+
+### Meaning
+
+“Lakshmana, when he draws his bow the sound shakes the earth and all its mountains. What can allies do for him?
+
+### Explanation
+
+Even the sound of the bow before the arrow flies measures Rama’s power.
+
+## 4.1495
+
+### Meaning
+
+“Best of men, I shall march behind the lord of men when he sets out to kill his enemy Ravana and all who go before him.
+
+### Explanation
+
+Sugriva promises to accompany Rama even though Rama can win by his own strength.
+
+## 4.1496
+
+### Meaning
+
+“If I, your servant, have overstepped in any way through trust or familiarity, forgive me. There is no one who never gives offence.”
+
+### Explanation
+
+Sugriva seeks forgiveness as a servant while speaking of the closeness of friends.
+
+## 4.1497
+
+### Meaning
+
+As noble Sugriva spoke, Lakshmana grew pleased and answered him with affection,
+
+### Explanation
+
+The prince’s second speech to Sugriva begins in a very different mood from his first.
+
+## 4.1498
+
+### Meaning
+
+“Sugriva, lord of the vanaras, my brother has someone to look after him in every way with you as his protector, above all because you are so courteous.
+
+### Explanation
+
+Lakshmana welcomes the king’s humility as a particular strength in an ally.
+
+## 4.1499
+
+### Meaning
+
+“With such power as yours, Sugriva, and such purity of purpose, you deserve to enjoy the matchless splendour of the vanara kingdom.
+
+### Explanation
+
+The pronoun written *tam* is taken as *tvam*, ‘you’, with ‘deserving’.
+
+## 4.1500
+
+### Meaning
+
+“Sugriva, with your help mighty Rama will soon kill his enemies in battle. There is no doubt about it.
+
+### Explanation
+
+Lakshmana gives Sugriva a part in the victory the king has ascribed to Rama alone.
+
+## 4.1501
+
+### Meaning
+
+“What you say, Sugriva, is just and fitting for a man who knows his duty, remembers a kindness and never turns back in battle.
+
+### Explanation
+
+Lakshmana now credits Sugriva with the gratitude he denied him at the start of their meeting.
+
+## 4.1502
+
+### Meaning
+
+“Who else, best of vanaras, with the power to act could recognise a fault and speak as you have done, apart from my elder brother and you?
+
+### Explanation
+
+He pairs the king with Rama in the ability to recognise a fault despite a position of strength.
+
+## 4.1503
+
+### Meaning
+
+“In valour and strength you are Rama’s equal, foremost of vanaras, an ally the gods have given him for years to come.
+
+### Explanation
+
+The alliance still has a future beyond the present search.
+
+## 4.1504
+
+### Meaning
+
+“But come away from here with me quickly, hero. Comfort your friend in his sorrow at the abduction of his wife.
+
+### Explanation
+
+With the quarrel settled, Lakshmana asks for the personal comfort Sugriva can bring Rama.
+
+## 4.1505
+
+### Meaning
+
+“And forgive me, friend, for the harsh things I said to you after hearing Rama speak in the grip of grief.”
+
+### Explanation
+
+Lakshmana returns Sugriva’s request for pardon with one of his own.
+
+## 4.1506
+
+### Meaning
+
+When noble Lakshmana had spoken to him in this way, Sugriva turned to Hanuman at his side and said,
+
+### Explanation
+
+The king gives further orders for the gathering of the army before going to Rama.
+
+## 4.1507
+
+### Meaning
+
+“Those who live on the peaks of Mahendra, Himavat, Vindhya and Kailasa and on pale-crested Mandara, those five mountains,
+
+### Explanation
+
+Sugriva begins the great summons by counting out five ranges. The order to bring their inhabitants comes at 4.1514.
+
+## 4.1508
+
+### Meaning
+
+those in the west, on the mountains at the ocean’s edge that always blaze with the colour of the rising sun,
+
+### Explanation
+
+Even the mountains at the western limit are compared in colour to the young sun.
+
+## 4.1509
+
+### Meaning
+
+the formidable vanara champions who haunt the forest of lotuses and palms on the mountain where the sun makes his home, a mountain like a cloud at dusk,
+
+### Explanation
+
+The sun’s dwelling is picked out by the colour of an evening cloud.
+
+## 4.1510
+
+### Meaning
+
+the leapers who live on Mount Anjana, dark as black eye pigment and rain clouds, the equals of elephants in strength,
+
+### Explanation
+
+The dark hue of the vanaras echoes the name of their mountain, which also means eye pigment.
+
+## 4.1511
+
+### Meaning
+
+the gold-bright vanaras whose homes are caves in the great mountains, those on the slopes of Meru and those who have settled on Mount Dhumra,
+
+### Explanation
+
+From the dark vanaras of Anjana the list moves to those who shine like gold.
+
+## 4.1512
+
+### Meaning
+
+those leapers of tremendous speed, the colour of the morning sun, who drink honey and maireya wine on Mount Maharuna,
+
+### Explanation
+
+The inhabitants take on the colour suggested by the name of their mountain, ‘great red’.
+
+## 4.1513
+
+### Meaning
+
+and those throughout the great, sweet-smelling, delightful forests, in woodland glades lovely with ascetics’ hermitages,
+
+### Explanation
+
+The call reaches vanaras living near the settlements of forest ascetics as well as those on remote peaks.
+
+## 4.1514
+
+### Meaning
+
+bring them all quickly, every vanara on earth. Send the swiftest vanaras and use persuasion, gifts and other suitable means.
+
+### Explanation
+
+The long series of places ends with the command and the means of carrying it out.
+
+## 4.1515
+
+### Meaning
+
+“The swift runners I ordered out first have already been sent. Now send more vanara chiefs to hurry them along.
+
+### Explanation
+
+Hanuman is to reinforce the first mission that Sugriva entrusted to Nila.
+
+## 4.1516
+
+### Meaning
+
+“As for the vanaras who cling to their pleasures and those who put things off, bring all those chiefs here at once.
+
+### Explanation
+
+The king takes particular account of chiefs liable to the very delay for which he has been reproached.
+
+## 4.1517
+
+### Meaning
+
+“Those who fail to come at my command within ten days must be killed, those wicked men who defy the king’s order.
+
+### Explanation
+
+This further summons specifies ten days. The first order at 4.1219 gave fifteen nights.
+
+## 4.1518
+
+### Meaning
+
+“Let hundreds, thousands and crores of those lions among vanaras who stand at my disposal go forth at my command.
+
+### Explanation
+
+The king counts even the messengers available to him in vast numbers.
+
+## 4.1519
+
+### Meaning
+
+“Dark as clouds and great as mountains, let those terrifying champions of the vanaras leave here at my command, as if covering the sky.
+
+### Explanation
+
+The messengers will fill the air on their way out of Kishkindha.
+
+## 4.1520
+
+### Meaning
+
+“Those vanaras know the routes. Let them all go to their destinations on earth and make haste to bring in every vanara at my command.”
+
+### Explanation
+
+The messengers’ knowledge of the ways to the distant settlements will help them meet the deadline.
+
+## 4.1521
+
+### Meaning
+
+Hearing the words of the vanara king, the Wind’s son sent valiant vanaras in every direction.
+
+### Explanation
+
+Hanuman immediately carries the command into effect.
+
+## 4.1522
+
+### Meaning
+
+In a moment the vanaras sent by the king were off on the course marked by Vishnu’s stride, travelling the road of birds and heavenly lights.
+
+### Explanation
+
+Vishnu’s great step has measured out the sky through which the messengers now go.
+
+## 4.1523
+
+### Meaning
+
+At the seas, in the mountains, in the woods and at the lakes, those vanaras urged all the others on for Rama’s sake.
+
+### Explanation
+
+The list of mountain homes now broadens to include waters and forests.
+
+## 4.1524
+
+### Meaning
+
+Hearing the order of Sugriva, king of kings, terrible as Death at the appointed hour, the vanaras came in dread of him.
+
+### Explanation
+
+The penalty the king announced gives the summons the force of a mortal threat.
+
+## 4.1525
+
+### Meaning
+
+Then thirty million swift leapers, black as eye pigment, came out from that mountain and set off for the place where Raghava was.
+
+### Explanation
+
+The three crores from Mount Anjana are the first contingent to be counted.
+
+## 4.1526
+
+### Meaning
+
+From the great mountain where the sun sets came a hundred million who loved to dwell there, gleaming the colour of heated gold.
+
+### Explanation
+
+The western mountain sends ten crores of golden vanaras.
+
+## 4.1527
+
+### Meaning
+
+From the peaks of Kailasa came thousands of crores of vanaras with the lustre of lions’ manes.
+
+### Explanation
+
+A different light identifies the vanaras of each mountain as they assemble.
+
+## 4.1528
+
+### Meaning
+
+A million crores gathered from among those who lived on Himavat and fed on fruit and roots.
+
+### Explanation
+
+The count here is a thousand times a thousand crores.
+
+## 4.1529
+
+### Meaning
+
+From Vindhya thousands of crores of fearsome vanaras, red as embers and terrible in their deeds, came rushing down.
+
+### Explanation
+
+The red glow of charcoal supplies the colour of the Vindhya companies.
+
+## 4.1530
+
+### Meaning
+
+Those who lived on the shores of the Ocean of Milk, those who dwelt in tamala woods and those who ate coconuts were beyond counting.
+
+### Explanation
+
+Even the vast multiples used for the mountain troops give way to an unnumbered host.
+
+## 4.1531
+
+### Meaning
+
+From forests, caves and rivers came the mighty vanara army, seeming to drink up the sun.
+
+### Explanation
+
+The mass of the approaching army blots out the daylight.
+
+## 4.1532
+
+### Meaning
+
+Meanwhile the heroes who had gone to hurry all the vanaras along saw that great tree on Mount Himavat.
+
+### Explanation
+
+The account turns back to the messengers and something they found on their journey.
+
+## 4.1533
+
+### Meaning
+
+Long ago on that sacred mountain a lovely sacrifice to Maheshvara had delighted the hearts of all the gods.
+
+### Explanation
+
+The memory of the sacrifice explains the remarkable food found there.
+
+## 4.1534
+
+### Meaning
+
+There the vanaras saw roots and fruits sprung from the drippings of the sacrificial food, almost as sweet as the nectar of immortality.
+
+### Explanation
+
+Even the food that spilled from the offering has yielded a crop of exceptional sweetness.
+
+## 4.1535
+
+### Meaning
+
+Whoever tastes that delicious heavenly fruit or root sprung from the food even once is satisfied for a month.
+
+### Explanation
+
+One meal of the produce of this sacrifice sustains its eater for a whole month.
+
+## 4.1536
+
+### Meaning
+
+The fruit-eating chiefs of the vanaras gathered the heavenly roots and fruits and divine herbs as well.
+
+### Explanation
+
+The messengers take some of what they have found back to court.
+
+## 4.1537
+
+### Meaning
+
+To please Sugriva the vanaras went to the place of sacrifice and brought fragrant flowers from there too.
+
+### Explanation
+
+Flowers join the roots, fruits and herbs in the gift for the king.
+
+## 4.1538
+
+### Meaning
+
+Having urged all the vanaras on earth to make haste, those champions went ahead of the troops.
+
+### Explanation
+
+The messengers return in advance of the main body of the army.
+
+## 4.1539
+
+### Meaning
+
+In that very moment the swift-moving vanaras reached Kishkindha in haste, where Sugriva was.
+
+### Explanation
+
+Their return matches the speed with which they first took to the sky.
+
+## 4.1540
+
+### Meaning
+
+Taking all the herbs, fruits and roots, the vanaras presented them to him and said,
+
+### Explanation
+
+The gifts arrive with a report that the summons has been delivered.
+
+## 4.1541
+
+### Meaning
+
+“We have been round all the mountains, rivers and forests. Every vanara on earth is coming at your command.”
+
+### Explanation
+
+The report distinguishes the completion of the messengers’ journey from the arrival of the troops still on their way.
+
+## 4.1542
+
+### Meaning
+
+Delighted at the news, Sugriva, lord of the leapers, gladly accepted everything they had brought as a gift.
+
+### Explanation
+
+The king’s acceptance of the offerings closes the messengers’ errand.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–33. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–37. The English translation follows the Devanagari text in this reader.

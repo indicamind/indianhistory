@@ -1,0 +1,26 @@
+<dl>
+  <div class="total">
+    <dt>{{ locale.translate('Total') }} · <bdi>{{ languageName }}</bdi></dt>
+    <dd>{{ counts.total | number }}</dd>
+  </div>
+  <div>
+    <dt>{{ locale.translate('Articles') }}</dt>
+    <dd>{{ counts.articles | number }}</dd>
+  </div>
+  <div>
+    <dt>{{ locale.navigation.blogs }}</dt>
+    <dd>{{ counts.blogs | number }}</dd>
+  </div>
+  <div>
+    <dt>{{ locale.translate('Scriptures') }}</dt>
+    <dd>{{ counts.scriptures | number }}</dd>
+  </div>
+  <div>
+    <dt>{{ locale.translate('Book reviews') }}</dt>
+    <dd>{{ counts.reviews | number }}</dd>
+  </div>
+  <div>
+    <dt>{{ locale.translate('Sanskrit lessons') }}</dt>
+    <dd>{{ counts.lessons | number }}</dd>
+  </div>
+</dl>

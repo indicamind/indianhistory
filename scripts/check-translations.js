@@ -15,6 +15,7 @@ const { LANGUAGES, IN_PROGRESS_LANGUAGES = new Set() } = require('./translation-
 const SOURCE_FILES = ['src/app/data/periods.ts', 'src/app/data/scriptures.ts', 'src/app/data/vedas.ts'];
 const VISIBLE_FIELDS = new Set(['name', 'range', 'shortDescription', 'description', 'date', 'title', 'summary']);
 const DYNAMIC_COPY = [
+  'Total', 'Book reviews', 'Sanskrit lessons',
   'Learn Sanskrit', 'Lesson navigation', 'Lesson {number}', 'Your practice notes',
   'Notes and study progress are saved on this device.', 'Hide answers', 'Show answers',
   'Studied', 'Mark as studied', '{count} lessons studied', 'Continue learning',

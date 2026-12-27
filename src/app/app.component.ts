@@ -3,6 +3,7 @@ import { Component, AfterViewInit, DestroyRef, computed, inject, signal } from '
 import { FormsModule } from '@angular/forms';
 import { NavigationEnd, NavigationStart, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { MustReadComponent } from './components/must-read/must-read.component';
+import { PublicationCountsComponent } from './components/publication-counts/publication-counts.component';
 import { BookSidebarComponent } from './components/book-sidebar/book-sidebar.component';
 import { ArticleService } from './services/article.service';
 import { RecommendedBook } from './models/book.model';
@@ -17,7 +18,7 @@ import { LearnSanskritService } from './services/learn-sanskrit.service';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, FormsModule, MustReadComponent, BookSidebarComponent],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, FormsModule, MustReadComponent, BookSidebarComponent, PublicationCountsComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',
 })

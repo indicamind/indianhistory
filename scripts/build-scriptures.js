@@ -182,7 +182,7 @@ function writeScriptures(root, output, { includeDrafts = true } = {}) {
         writeJson(path.join(output,'scripture-drafts',book.slug,`${chapter.number}.json`),preview);
       }
     }
-    return {slug:book.slug,originalTitle:book.originalTitle,editionNote:book.editionNote,sources:book.sources,commentaryChapters,englishCommentaryChapters,
+    return {slug:book.slug,sourceLanguage:book.sourceLanguage ?? 'sa',originalTitle:book.originalTitle,editionNote:book.editionNote,sources:book.sources,commentaryChapters,englishCommentaryChapters,
       viewCount:viewCounts[book.slug]??0,
       verseCount:book.chapters.reduce((n,c)=>n+c.verses.length,0),chapters:book.chapters.map(({verses,...c})=>({...c,verseCount:verses.length}))};
   });

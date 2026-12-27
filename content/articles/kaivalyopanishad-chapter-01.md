@@ -70,11 +70,11 @@ Brahmā (addressed as *pitāmaha*, "Grandfather" of creation) names four mutuall
 
 ### Meaning
 
-Not by ritual action (*karman*), not by progeny, nor by wealth—by renunciation (*tyāga*) alone have some attained immortality. That which shines beyond heaven, hidden in the cave [of the heart], into that the ascetics (*yatayaḥ*) enter.
+Some attained immortality through renunciation. Ritual action, children and wealth could not win it for them. The ascetics enter that which shines beyond heaven, hidden in the cave of the heart.
 
 ### Explanation
 
-This verse reproduces a famous mantra from the *Mahānārāyaṇa Upaniṣad* (12.14). It subordinates householder aims—sacrificial merit (*karman*), offspring (*prajā*), and material prosperity (*dhana*)—to *tyāga* (inward and outward renunciation) as the sole gateway to *amṛtatva* (immortality). "The cave" (*guhā*) is the traditional Upanishadic metaphor for the innermost intellect or heart.
+The joined form *tyāgenaike* separates into *tyāgena*, “by renunciation”, and *eke*, “some”. The verse contrasts renunciation with the sacrifices, offspring and wealth of a householder. What shines beyond heaven is also hidden in the inner cave.
 
 ## 1.7
 
@@ -90,7 +90,7 @@ Also shared with the *Muṇḍaka Upaniṣad* (3.2.6), this verse describes the 
 
 ### Meaning
 
-Seated in a secluded place on a comfortable posture, pure, holding the neck, head, and body aligned, established beyond the orders of life (*atyāśramastha*), having restrained all the senses, and bowing with devotion to one's own guru—
+Seated comfortably in a secluded place, pure, holding the neck, head, and body aligned, established beyond the orders of life (*atyāśramastha*), having restrained all the senses, and bowing with devotion to one's own guru—
 
 ### Explanation
 
@@ -100,11 +100,11 @@ The Upanishad transitions to practical instruction for meditation. *Atyāśramas
 
 ### Meaning
 
-Having contemplated the lotus of the heart (*hṛtpuṇḍarīka*) as stainless and utterly pure, and in its center the lucid, sorrowless, inconceivable, unmanifest, infinite-formed, auspicious (*śiva*), tranquil, immortal source of Brahman (*brahmayoni*)—
+Having contemplated the spotless, utterly pure lotus of the heart and, in its midst, the one who is clear, free from sorrow, inconceivable and unmanifest, infinite in form, auspicious, serene and immortal, the source of Brahmā—
 
 ### Explanation
 
-Visualization begins with the *hṛtpuṇḍarīka* (heart-lotus) as the seat of contemplation. Within it sits the Supreme Reality, described through apophatic and positive attributes (*acintya*, *avyakta*, *anantarūpa*, *śiva*, *praśānta*, *amṛta*) and called *brahmayoni* ("womb/origin of Brahmā or the Veda").
+The object of meditation comes into view in the heart’s lotus. The compound *brahmayoni* can refer to the source of Brahmā or of sacred knowledge. The following verse describes the Lord with Umā, and entry 1.11 identifies him with Brahmā, Śiva and other gods.
 
 ## 1.10
 
@@ -180,11 +180,11 @@ In *svapna*, the *jīva* experiences a mentally constructed world of joys and so
 
 ### Meaning
 
-And again, through connection with past-life actions (*janmāntarakarmayoga*), that same *jīva* sleeps and wakes. From that [Brahman]—in which the *jīva* sports across the three cities (*puratraya*)—all this manifold creation is born; That is the support, bliss, unbroken consciousness (*akhaṇḍabodha*), in which the three cities also reach dissolution.
+Bound up with the deeds of another birth, that same individual self sleeps and wakes again. The living self plays in the three cities. From that self the whole world in its variety is born. It is the foundation, bliss and undivided awareness, in which the three cities themselves dissolve.
 
 ### Explanation
 
-Driven by latent *karma*, the *jīva* cycles endlessly through the "three cities" (*puratraya*: waking, dream, and deep sleep). Yet all three states arise from, rest in, and dissolve back into one substratum (*ādhāra*)—*akhaṇḍabodha* (undivided consciousness) and bliss.
+The three cities are waking, dreaming and deep sleep. The Sanskrit moves from *jīva*, the individual who experiences these states, to *tataḥ*, “from that”, without expressly naming a new subject. The next verses describe this source of the world as the Self of all and identify it with the listener.
 
 ## 1.18
 
@@ -210,11 +210,11 @@ Here Brahmā delivers the culminating *mahāvākya* ("great dictum") in emphatic
 
 ### Meaning
 
-That which illuminates the entire phenomenal world of waking, dream, deep sleep, and the rest—"I am that Brahman": knowing thus, one is released from all bonds.
+One who knows “I am that Brahman which lights up the world of waking, dreaming, deep sleep and all other states” is freed from every bond.
 
 ### Explanation
 
-Direct recognition shifts from third-person instruction ("That are you") to first-person realization (*tad brahmāham*, "I am that Brahman"). Because consciousness is the unchanging illuminator (*yat prakāśate*) of all three changing states, knowing oneself as that illuminator severs all bondage.
+Direct recognition shifts from second-person instruction (“You are That”) to first-person realization (*tad brahmāham*, "I am that Brahman"). Because consciousness is the unchanging illuminator (*yat prakāśate*) of all three changing states, knowing oneself as that illuminator severs all bondage.
 
 ## 1.21
 
@@ -300,11 +300,11 @@ This structural colophon marks the end of the Upanishad's first and principal ph
 
 ### Meaning
 
-Whoever recites the *Śatarudriya* is purified by fire, purified by wind, purified in the self; purified from drinking liquor, purified from the slaying of a *brāhmaṇa*, purified from theft of gold, purified from all deeds that ought or ought not to have been done. Therefore, one should take refuge in Avimukta (the Unbound / Kāśī); an ascetic in any stage of life (*āśramī*) should recite it always, or at least once.
+Whoever recites the *Śatarudriya* is purified by fire, purified by wind and purified in the self. He is cleansed of drinking liquor, killing a brahmin, stealing gold and the consequences of deeds prescribed and forbidden. Let him therefore take refuge in Avimukta. One who belongs to an order of life should recite the litany continually or even once.
 
 ### Explanation
 
-The brief second *khaṇḍa* forms a *phalaśruti* (statement of spiritual fruit) extolling the *Śatarudriya* (the celebrated Rudra litany of the *Yajurveda*, *Taittirīya Saṃhitā* 4.5 / *Vājasaneyi Saṃhitā* 16). It lists purification from the classical grave transgressions (*mahāpātakas* such as *surāpāna*, *brahmahatyā*, and *suvarṇasteya*) and mentions *Avimukta*—both a sacred name of Vārāṇasī (Kāśī) and an epithet of the unbound Supreme Self.
+The second section opens with the benefits attributed to reciting the *Śatarudriya*, a litany to Rudra. *Avimukta* means “never forsaken” and is a name of Kashi. The verse gives the name without further explanation. *Āśramī* denotes someone who belongs to an *āśrama*, one of the recognized stages of life.
 
 ## 1.30
 

@@ -1,20 +1,22 @@
 # Scripture translation progress
 
-Snapshot for 27 December 2026 through Atharvaveda Book 7 and Valmiki Ramayana Book 3. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 27 December 2026 through Atharvaveda Book 8, Valmiki Ramayana 4.389, Mahabharata 1.199.16 and Rigveda 9.843. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 Each count is in reader entries, including headings and fragments. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
-| Coverage | Entries | Complete | Remaining |
-|---|---:|---:|---:|
-| English readings | 356,417 | 63,183 | 293,234 |
-| Passage-specific word meanings | 354,932 | 35,245 | 319,687 |
+| Coverage | Entries | Complete | Remaining | Progress |
+|---|---:|---:|---:|---:|
+| English readings | 356,417 | 64,566 | 291,851 | 18.12% |
+| Passage-specific word meanings | 354,932 | 36,715 | 318,217 | 10.34% |
+
+The two readers share 622,019 individual meanings for 510,647 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,541 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (25)
 
 | Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | Agni Purana | 7,982 | 0 | 7,982 | 0 | 7,981 | 1 | 1.1 | 1.1 |
-| Atharvaveda Samhita | 5,930 | 2,691 | 3,239 | 2,691 | 3,239 | 0 | 8.1 | 8.1 |
+| Atharvaveda Samhita | 5,930 | 2,950 | 2,980 | 2,950 | 2,980 | 0 | 9.1 | 9.1 |
 | Bhagavata Purana | 12,682 | 0 | 12,682 | 0 | 12,577 | 105 | 1.1 | 1.1 |
 | Brahma Purana | 14,511 | 0 | 14,511 | 0 | 14,510 | 1 | 1.1 | 1.1 |
 | Brahmanda Purana | 10,017 | 0 | 10,017 | 0 | 10,016 | 1 | 1.1 | 1.1 |
@@ -25,21 +27,21 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Kalki Purana | 9,546 | 0 | 9,546 | 0 | 9,530 | 16 | 1.1 | 1.1 |
 | Kathaka Samhita | 2,686 | 679 | 2,007 | 0 | 2,659 | 27 | 10.1 | 1.1 |
 | Kurma Purana | 6,038 | 0 | 6,038 | 0 | 6,038 | 0 | 1.1 | 1.1 |
-| Mahabharata | 96,304 | 8,350 | 87,954 | 8,350 | 87,954 | 0 | 1.189.1 | 1.189.1 |
+| Mahabharata | 96,304 | 8,730 | 87,574 | 8,730 | 87,574 | 0 | 1.200.1 | 1.200.1 |
 | Maitrayani Samhita | 708 | 70 | 638 | 0 | 708 | 0 | 1.28 | 1.1 |
 | Markandeya Purana | 7,735 | 0 | 7,735 | 0 | 7,703 | 32 | 1.1 | 1.1 |
 | Matsya Purana | 12,367 | 0 | 12,367 | 0 | 12,366 | 1 | 1.1 | 1.1 |
 | Narada Purana | 20,949 | 0 | 20,949 | 0 | 20,944 | 5 | 1.1 | 1.1 |
 | Natyashastra | 4,060 | 0 | 4,060 | 0 | 4,051 | 9 | 1.1 | 1.1 |
-| Rigveda Samhita | 10,552 | 8,178 | 2,374 | 8,178 | 2,374 | 0 | 9.489 | 9.489 |
+| Rigveda Samhita | 10,552 | 8,533 | 2,019 | 8,533 | 2,019 | 0 | 9.844 | 9.844 |
 | Shatapatha Brahmana | 7,722 | 158 | 7,564 | 0 | 7,722 | 0 | 1.68 | 1.1 |
 | Sushruta Samhita | 8,527 | 0 | 8,527 | 0 | 8,512 | 15 | 1.1 | 1.1 |
-| Valmiki Ramayana | 23,592 | 9,019 | 14,573 | 9,019 | 14,573 | 0 | 4.1 | 4.1 |
+| Valmiki Ramayana | 23,592 | 9,408 | 14,184 | 9,408 | 14,184 | 0 | 4.390 | 4.390 |
 | Vamana Purana | 4,342 | 0 | 4,342 | 0 | 4,338 | 4 | 1.1 | 1.1 |
 | Varaha Purana | 17,706 | 0 | 17,706 | 0 | 17,705 | 1 | 1.1 | 1.1 |
 | Vishnu Purana | 4,862 | 0 | 4,862 | 0 | 4,857 | 5 | 1.1 | 1.1 |
 
-## English readings complete with word meanings in progress (96)
+## English readings complete with word meanings in progress (93)
 
 | Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -75,9 +77,7 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Itihasa Upanishad | 81 | 81 | 0 | 0 | 81 | 0 | — | 1.1 |
 | Jabala Upanishad (Samaveda) | 28 | 28 | 0 | 0 | 28 | 0 | — | 1.1 |
 | Jabala Upanishad (Yajurveda) | 18 | 18 | 0 | 0 | 18 | 0 | — | 1.1 |
-| Kaivalya Upanishad | 34 | 34 | 0 | 0 | 34 | 0 | — | 1.1 |
 | Kaushitaki Brahmana | 560 | 560 | 0 | 0 | 560 | 0 | — | 1.1 |
-| Kshurika Upanishad | 31 | 31 | 0 | 0 | 31 | 0 | — | 1.1 |
 | Kundika Upanishad | 37 | 37 | 0 | 0 | 37 | 0 | — | 1.1 |
 | Linga Purana | 7 | 7 | 0 | 0 | 7 | 0 | — | 1.1 |
 | Maha Upanishad | 553 | 553 | 0 | 0 | 553 | 0 | — | 1.1 |
@@ -130,7 +130,6 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Taittiriya Samhita | 2,873 | 2,873 | 0 | 0 | 2,870 | 3 | — | 1.1 |
 | Tarasara Upanishad | 26 | 26 | 0 | 0 | 26 | 0 | — | 1.1 |
 | Tejobindu Upanishad | 477 | 477 | 0 | 0 | 477 | 0 | — | 1.1 |
-| Tripura Upanishad | 22 | 22 | 0 | 0 | 22 | 0 | — | 1.1 |
 | Trishikhibrahmana Upanishad | 182 | 182 | 0 | 0 | 182 | 0 | — | 1.1 |
 | Varaha Upanishad | 268 | 268 | 0 | 0 | 268 | 0 | — | 1.1 |
 | Vasudeva Upanishad | 6 | 6 | 0 | 0 | 6 | 0 | — | 1.1 |
@@ -140,7 +139,7 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Yogashikha Upanishad | 396 | 396 | 0 | 1 | 395 | 0 | — | 1.1 |
 | Yogatattva Upanishad | 149 | 149 | 0 | 0 | 149 | 0 | — | 1.1 |
 
-## Both complete for the indexed passages (50)
+## Both complete for the indexed passages (53)
 
 | Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -165,6 +164,7 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Devi Upanishad | 42 | 42 | 0 | 42 | 0 | 0 | — | — |
 | Ekakshara Upanishad | 18 | 18 | 0 | 18 | 0 | 0 | — | — |
 | Ishavasya Upanishad | 27 | 27 | 0 | 26 | 0 | 1 | — | — |
+| Kaivalya Upanishad | 34 | 34 | 0 | 34 | 0 | 0 | — | — |
 | Kalagnirudra Upanishad | 16 | 16 | 0 | 16 | 0 | 0 | — | — |
 | Kalisantarana Upanishad | 11 | 11 | 0 | 11 | 0 | 0 | — | — |
 | Katha Upanishad | 134 | 134 | 0 | 134 | 0 | 0 | — | — |
@@ -173,6 +173,7 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Kaushitaki Upanishad | 62 | 62 | 0 | 60 | 0 | 2 | — | — |
 | Kena Upanishad | 45 | 45 | 0 | 45 | 0 | 0 | — | — |
 | Krishna Upanishad | 58 | 58 | 0 | 58 | 0 | 0 | — | — |
+| Kshurika Upanishad | 31 | 31 | 0 | 31 | 0 | 0 | — | — |
 | Mahavakya Upanishad | 8 | 8 | 0 | 8 | 0 | 0 | — | — |
 | Mandukya Upanishad | 17 | 17 | 0 | 17 | 0 | 0 | — | — |
 | Mantrika Upanishad | 27 | 27 | 0 | 27 | 0 | 0 | — | — |
@@ -190,6 +191,7 @@ Each count is in reader entries, including headings and fragments. The word colu
 | Skanda Upanishad | 20 | 20 | 0 | 20 | 0 | 0 | — | — |
 | Taittiriya Upanishad | 111 | 111 | 0 | 110 | 0 | 1 | — | — |
 | Tripura Tapani Upanishad | 49 | 49 | 0 | 48 | 0 | 1 | — | — |
+| Tripura Upanishad | 22 | 22 | 0 | 22 | 0 | 0 | — | — |
 | Tulsidas Ramcharitmanas | 2,247 | 2,247 | 0 | 2,247 | 0 | 0 | — | — |
 | Turiyatita Avadhuta Upanishad | 8 | 8 | 0 | 8 | 0 | 0 | — | — |
 | Vajrasuchi Upanishad | 17 | 17 | 0 | 17 | 0 | 0 | — | — |

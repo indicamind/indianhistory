@@ -80,41 +80,41 @@ Verse 3 prescribes *pratyāhāra* (sensory withdrawal, using the *Bhagavad Gīt�
 
 ### Meaning
 
-Closing all the bodily apertures, he should fill his entire self [with breath], keeping chest, face, waist, and neck slightly raised.
+Closing every opening, he should fill his whole body [with breath]. Let the chest, face, waist and neck be slightly raised.
 
 ### Explanation
 
-Verse 4 describes inhalation (*pūraka*) and retention (*kumbhaka*) with closed bodily gates and upright posture of the torso, neck, and head.
+The preceding verse supplies the slow count with *Om*. The wording of *kiñcid bhūd ayam unnatam* is irregular. “Slightly raised” is taken to describe the posture of the parts just named.
 
 ## 1.8
 
 ### Meaning
 
-He should hold the vital breaths moving within the nostrils; having reached there and remained steady, the *prāṇa* should then slowly be released.
+He should hold there the vital breaths that move inside the nose. Once the breath has reached that point, he should slowly let it go.
 
 ### Explanation
 
-Verse 5 completes the basic breath cycle by regulating retention and gradual exhalation (*recaka*) through the nasal passages.
+The Sanskrit shifts from the plural “breaths” to a single *prāṇa* as it describes the release.
 
 ## 1.9
 
 ### Meaning
 
-Making the *mātrā*-count firm and steady, concentrated with [concentration beginning at] the big toe: he should apply two [*mātrās*] at the ankles, and three and three at the shanks—
+Keeping the count steady, he should concentrate on the big toe. He should apply two [measures] at the ankle and three at each shank.
 
 ### Explanation
 
-Verse 6 initiates a progressive bodily scan (*sthāna-dhāraṇā*) starting from the big toe and ascending upward through the lower legs, allocating specific *mātrā* durations (two at the ankles, three on each shank).
+The sequence from the foot to the knee suggests the big toe for *aṅguṣṭha*, a word that can also mean the thumb. The numbers are taken to continue the count in *mātrās*.
 
 ## 1.10
 
 ### Meaning
 
-Two at the knees and thighs, and three each at the anus and generative organ; and here he should take refuge in the seat of vital air in the region of the navel.
+Two at the knees, likewise at the thighs, three each at the anus and the penis. Here he should turn to the seat of the vital air in the region of the navel.
 
 ### Explanation
 
-Verse 7 continues the upward *dhāraṇā* through the knees, thighs, perineal/pelvic region, and up to the navel (*nābhideśa*), recognized as a primary hub of *prāṇa*.
+The count continues up the body. At the navel the text shifts from counting to locating the seat of *vāyu*, the vital air.
 
 ## 1.11
 
@@ -180,11 +180,11 @@ Verse 13 names a specific *marma* in the lower leg (*Indravajra*) and teaches it
 
 ### Meaning
 
-Fixing [attention] in the middle of the thighs on the *marma* that releases *prāṇa*, through the practice of fourfold yoga [or: skillful repeated practice] one should cut it without hesitation.
+Fixing [his attention] at the midpoint of the thighs on the vital point that releases the breath, he should cut it by fourfold practice, without hesitation.
 
 ### Explanation
 
-Verse 14 directs the same resolute meditative severance to the thigh *marma*, releasing residual *prāṇic* identification with the lower body.
+The means of cutting is concentration, as in the preceding verse. The compound *caturabhyāsayogena* may also mean “through skilful practice.” No four steps are listed here.
 
 ## 1.18
 
@@ -210,41 +210,41 @@ Verse 16 locates the three primary channels (*trivenī*): *Iḍā* (left), *Pi�
 
 ### Meaning
 
-Between those two lies the supreme seat; whoever knows it is a knower of the Veda. In each of the seventy-two thousand *nāḍīs*, [sesame-oil-like attachment/subtle fluid spreads]—
+Between the two lies the highest seat. Whoever knows it knows the Veda. In the seventy-two thousand individual channels [there is] sesame oil.
 
 ### Explanation
 
-Verse 17 identifies the central channel between *Iḍā* and *Piṅgalā* as the supreme seat and cites the standard yogic number of 72,000 subtle channels, comparing the karmic/sensory permeation in them to sesame oil (*taitila*).
+The two channels are Iḍā and Piṅgalā. The last phrase is elliptical. It names *taitila*, sesame oil, without a verb to explain its relation to the channels. Two verses later the text returns to the oil in a comparison with jasmine.
 
 ## 1.21
 
 ### Meaning
 
-[This network] is severed by *dhyāna-yoga*, while *Suṣumnā* alone is not severed—cut by the spotless edge of yoga, a razor shining like fire.
+Through meditative yoga it is cut. Suṣumnā alone remains uncut. With a razor shining like fire, with the stainless edge of yoga,
 
 ### Explanation
 
-Verse 18 delivers the central metaphor of the text: the razor of pure meditation (*yoganirmaladhāreṇa kṣureṇa*), blazing like fire, cuts away all secondary channels of distraction while leaving *Suṣumnā* intact.
+The singular “it” has no certain antecedent. The contrast with Suṣumnā suggests the network of other channels. The instruction about the razor continues into the next verse.
 
 ## 1.22
 
 ### Meaning
 
-The resolute one should sever the hundred *nāḍīs* in this very birth through [yogic] power, just as sesame oil is perfumed by contact with jasmine flowers.
+the steadfast one should by its power cut the hundred channels in this very life. Just as sesame oil takes on fragrance through contact with jasmine flowers,
 
 ### Explanation
 
-Verse 19 illustrates how meditative practice transforms the subtle system in the present lifetime, comparing the pervasive infusion of yogic realization to sesame oil absorbing the fragrance of *jātī* (jasmine) blossoms.
+The hundred channels recall the hundred and one gathered in the throat, with Suṣumnā spared. The comparison begun with *yathā*, “just as,” finds its answer in *evam*, “so,” at the start of the next verse.
 
 ## 1.23
 
 ### Meaning
 
-Thus with auspicious and inauspicious dispositions, one should contemplate that as the [supreme] *nāḍī*; steeped in that contemplation, practitioners attain [the state] free from rebirth.
+so one should contemplate that channel as imbued with good and bad dispositions. Those steeped in that contemplation attain [their goal], free from rebirth.
 
 ### Explanation
 
-Verse 20 explains that by reorienting all mental states toward the supreme channel, the practitioner becomes steeped in that awareness (*tadbhāvita*) and escapes transmigration.
+The channel takes on the character of the states associated with it as oil takes on a scent. The verse leaves the object of *prapadyante*, “they attain,” unstated.
 
 ## 1.24
 
@@ -280,11 +280,11 @@ Verse 23 uses the classical *nirvāṇa* image of an exhausted lamp going out to
 
 ### Meaning
 
-With the razor-sharp *prāṇāyāma* based on *mātrā*-measure, whetted on the whetstone of dispassion (*vairāgya*), the knower of yoga cuts that [bond] and is no longer bound.
+The knower of yoga cuts that bond with the blade made keen by breath control, edged with measured counts and ground on the stone of dispassion. He is no longer bound.
 
 ### Explanation
 
-Verse 24 integrates the entire discipline: *prāṇāyāma* is the blade, and *vairāgya* (dispassion) is the whetstone (*upala*) that keeps it sharp enough to sever bondage permanently.
+The image of the razor returns. Breath control sharpens it, and dispassion provides the whetstone. The word *mātrādhāreṇa* can also suggest a blade supported by the measured count.
 
 ## 1.28
 

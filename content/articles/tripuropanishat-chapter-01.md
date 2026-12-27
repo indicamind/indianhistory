@@ -15,7 +15,7 @@ textSourceHash: "59210662338e491fbefd31c6966e139606cb5f637c6318f63ff4a796cf642b9
 
 The Tripura Upanishad (*Tripuropaniṣat*) is a foundational Śākta Upanishad of the *Ṛgveda* (*Muktika* canon no. 82), celebrated in the *Śrīvidyā* Tantric tradition and famously glossed by the eighteenth-century polymath Bhāskararāya. Composed in sixteen archaic, cryptic Vedic-style stanzas, it encodes the geometry of the *Śrīcakra* (nine *yonis* and *cakras*, forty-three triangles, three lines), the coded fifteen-syllable *Pañcadaśī* (*Kādi-vidyā*) and sixteen-syllable *Ṣoḍaśī* mantras, the *Kāmakalā* contemplation, *Kaula* ritual offerings, and the crimson *Ādiśakti* (*Tripurasundarī*) wielding goad, noose, five flower-arrows, and bow.
 
-Each **Meaning** translates the corresponding entry from the Sanskrit Wikisource text directly into English in exact order, preserving the introductory verses, *Ṛgveda* peace invocations, all sixteen numbered stanzas (including bracketed textual variants), and closing colophon. Each **Explanation** unpacks the *Śrīvidyā* symbolism, *Pañcadaśī* coding, and Tantric-Vedic synthesis directly and without omission. [1]
+Each **Meaning** translates the corresponding entry from the Sanskrit Wikisource text directly into English in exact order, preserving the introductory verses, *Ṛgveda* peace invocations, all sixteen numbered stanzas (including bracketed textual variants), and closing colophon. The explanations distinguish the words of the verses from their interpretation in *Śrīvidyā*. Some compressed numerical expressions and spellings in this text leave more than one possible reading. [1]
 
 ## 1.1
 
@@ -51,31 +51,31 @@ This is the traditional *Ṛgveda* *Śāntipāṭha* (shared with the *Aitareya 
 
 ### Meaning
 
-Om. Three are the cities (*purāḥ*), three-pathed, all-beholding; here the *a-ka-tha* imperishable letters are set down. Presiding over these, ageless and ancient, is the greatest greatness of the deities. (1)
+Om. Three are the cities. She has three paths and sees all. Here the imperishable letters *a-ka-tha* are placed. Presiding over these, ageless and ancient, she is the surpassing majesty of the gods. (1)
 
 ### Explanation
 
-The opening *ṛc* introduces *Tripurā* ("She of the Three Cities"): the three *puras* correspond to *icchā*, *jñāna*, and *kriyā śaktis*, the three worlds, the three bodies, and the three *kūṭas* of the *Śrīvidyā* mantra. The *a-ka-tha* (*akathā*) refers to the triangular *mātṛkā* diagram arranged along the letters beginning with *a*, *ka*, and *tha*, over which the supreme *Ādiśakti* presides.
+The feminine words for the ancient, ageless one point to Tripurā. The opening also allows the three paths to be taken with the cities. In a *Śrīvidyā* reading, *akathā* names three series of letters beginning with *a*, *ka* and *tha*, arranged along the sides of a triangle.
 
 ## 1.5
 
 ### Meaning
 
-Nine *yonis* (triangles) and nine *cakras* they held; nine indeed are the *yogas*, and nine the *yoginīs*; auspicious (*syonāḥ*) are the sovereign lords of the nine *cakras*; nine are the *mudrās*, and nine the blessings of the earth (*mahīnām*). (2)
+They held the ninefold source and the nine circles. Nine indeed are the unions, nine the yoginīs. Gracious are the presiding lords of the nine circles. Nine are the ritual seals, nine the blessings of the great ones. (2)
 
 ### Explanation
 
-This verse outlines the *nava-āvaraṇa* architecture of the *Śrīcakra*: nine interlocking triangles (*navayoni*), nine concentric enclosures (*navacakra*), nine presiding *yoginīs*, nine *mudrās*, and nine *cakreśvarīs*.
+The singular *navayoniḥ* suggests a ninefold source, understood in the *Śrīcakra* as nine interlocking triangles. The nine circles are read as the nine enclosures. The feminine plural *mahīnām* can refer to great female powers or to earths. Its precise referent is uncertain.
 
 ## 1.6
 
 ### Meaning
 
-She was one; the first; she was nine; she became nineteen; she became twenty-nine; then forty-three—like eager mothers, may the kindling sticks enter me. (3)
+She was one at first. She was nine, then nineteen, then twenty-nine. After forty come three. Like eager mothers, may the kindling sticks enter me. (3)
 
 ### Explanation
 
-Encoded in this numerical progression—1, 9, 19 (*ūnaviṃśa*), 29 (*ūnatriṃśat*), and 43 (*catvāriṃśat* + 3)—is the generative counting of the *Śrīcakra* enclosures and triangles (the 43 triangles of the *Śrīcakra*, or the *mātrās* of the *Vāgbhava* and *Śrīvidyā* unfolding), closed with a Vedic prayer modeled on *Ṛgveda* 3.33.1 / 10.75.4.
+The compact sequence after nine has irregular endings. Reading the two forms beginning with *ūna* as one short of twenty and one short of thirty gives nineteen and twenty-nine. The closing forty and three are often taken together as the forty-three triangles of the *Śrīcakra*. The word for three can also qualify the kindling sticks in the prayer.
 
 ## 1.7
 
@@ -111,71 +111,71 @@ This stanza recites a litany of fifteen *Śakti* names (corresponding in Śrīvi
 
 ### Meaning
 
-Knowing her, delighting with overflowing nectar (*parisṛtā sudhā*), gratifying one's own seat (*svapīṭha*), they dwell on the summit of heaven and enter the supreme abode of Tripura (*paraṃ dhāma traipuram*). (7)
+Knowing her, rejoicing in the nectar that flows over and satisfying their own seat, they dwell on the summit of heaven and enter the supreme abode of Tripurā. (7)
 
 ### Explanation
 
-Worshipping the Goddess through the overflowing *sudhā* (whether outer ritual *amṛta* or inner *sahasrāra* nectar) satisfies the practitioner's inner seat (*svapīṭha* / *ātman*), leading to the transcendent *Traipura* state.
+The damaged word after *imām* appears to mean “having known”. The feminine forms for rejoicing and overflowing may describe the goddess herself. The plural verbs refer to the worshippers. The image of the seat, *svapīṭha*, can be read as the inner seat of worship.
 
 ## 1.11
 
 ### Meaning
 
-*Kāma* (*ka*), *Yoni* (*e*), *Kāmakalā* (*ī*), *Vrajapāṇi* (*la*), *Guhā* (*hrīṃ*), *Hasā* (*ha-sa*), *Mātariśvā* (*ka*), *Abhram* (*ha*), *Indraḥ* (*la*), again *Guhā* (*hrīṃ*), *Sakalā* (*sa-ka-la*), and *Māyā* (*hrīṃ*)—she is proclaimed the primal *vidyā*, Mother of the universe. (8)
+Desire, the womb, the creative aspect of desire, Vrajapāṇi, the cave, *ha-sa*, Mātariśvan, the cloud, Indra, the cave again, *sa-ka-la*, together with Māyā. She is proclaimed the Mother of the universe, the primal knowledge. (8)
 
 ### Explanation
 
-In classic Tantric *uddhāra* (encrypted mantra-extraction), this verse spells out the fifteen-syllable *Kādi-Pañcadaśī* mantra of *Śrīvidyā* using Vedic codewords (*ka-e-ī-la-hrīṃ / ha-sa-ka-ha-la-hrīṃ / sa-ka-la-hrīṃ*): *Kāma* = *ka*, *Yoni* = *e*, *Kāmakalā* = *ī*, *Vajrapāṇi* (here printed *vrajapāṇi*) = *la*, *Guhā* = *hrīṃ*; *Ha-sa* = *ha-sa*, *Mātariśvan* (wind) = *ka*, *Abhra* (sky/cloud) = *ha*, *Indra* = *la*, *Guhā* = *hrīṃ*; *Sakalā* = *sa-ka-la*, *Māyā* = *hrīṃ*.
+The words are read in *Śrīvidyā* as cues to the fifteen syllables of the *Kādi-Pañcadaśī*. They yield three groups, *ka e ī la hrīṃ*, *ha sa ka ha la hrīṃ* and *sa ka la hrīṃ*. The repeated “cave” (*guhā*) marks the end of the first two groups. The text prints *vrajapāṇi*, possibly for *vajrapāṇi*, “thunderbolt-bearer”. The expression before “Mother of the universe” is obscure and is taken here as an announcement of her identity.
 
 ## 1.12
 
 ### Meaning
 
-Pointing out the sixth (*sa*), the seventh (*ka*/*kāma*), and then the Charioteer of Fire (*vahnisārathi*, i.e., *vāyu* = *ya/ra* or *ka*), the three root-sequences (*mūlatrikrama*) of her [mantra]—praising the laudable Poet, Creator, and Lord of Desire, they attain immortality. (9)
+They point out the sixth, the seventh and then the charioteer of Fire in her three root steps. Having praised the seer worthy of song, the maker, Kāma the Lord, they partake of immortality. (9)
 
 ### Explanation
 
-Continuing the *uddhāra* instruction on the three *kūṭas* (*mūlatrikrama*) of the *Pañcadaśī* and related syllables, the stanza promises *amṛtatva* (immortality) to initiates who know and praise the deity behind the coded sequence.
+The verse names two positions and a figure called the charioteer of Fire. It leaves the unit of counting unstated. If the fifteen syllables above are counted continuously, the sixth and seventh are *ha* and *sa*. The wording of the three root steps is compressed and may refer to the three groups of the mantra.
 
 ## 1.13
 
 ### Meaning
 
-Three-tiered heaven, three-faced, of the World-Mother, the nine lines, the middle vowel—her I praise [var.: the city-destroying face of the World-Mother, the sun-line, the middle vowel—this she is]. The great lunar day (*bṛhat-tithi*), the fifteen-plus-one eternal (*ṣoḍaśī*), sustains the center of the city (*puramadhya*). (10)
+I praise that three-faced heaven of the World-Mother, the nine lines and the middle of the vowels. [Variant reading, in part obscure, “The city, the face of the destroyer, the World-Mother’s sun line, the middle of the vowels. That is she.”] The great lunar day, ten and five, the beginning, the eternal one. She, the sixteenth, upholds the heart of the city. (10)
 
 ### Explanation
 
-Moving from the fifteenfold *Pañcadaśī* to the sixteenfold *Ṣoḍaśī* (adding the sixteenth *bīja* / *Nityā*), the verse locates the supreme *Ṣoḍaśī* at the very center (*bindu*) of the *Śrīcakra* city. The bracketed line preserves a textual variant from the Wikisource edition.
+The variant first line has several irregular endings, especially around the words for the World-Mother and the sun. The words following “great lunar day” can be divided in several ways. Taking ten and five together recalls the fifteen lunar days before the goddess is named *Ṣoḍaśī*, “the sixteenth”. In the *Śrīcakra*, the heart of the city is its central point.
 
 ## 1.14
 
 ### Meaning
 
-Or from the solar-lunar orb, one circle of the breast (*stanabimba*), a face, and below, three secret triangle abodes (*guhā sadanāni*)—the lover, having known [var.: perceived] the *kalā* of desired form, becomes able to assume any form at will (*kāmarūpa*) and beloved [var.: *kāma*]. (11)
+Or from the circle, a single disc of the breast, a face, and below, three hidden abodes. A man who desires, knowing [variant “perceiving”] the creative portion of desirable form, can assume any form he desires and becomes desirable [variant “desire itself”]. (11)
 
 ### Explanation
 
-This verse encodes the *Kāmakalā* meditation—contemplating the creative triad of *bindus* (one above as face/solar orb, two below as breasts, and the three *guhā* lines forming the *yoni* triangle)—conferring mastery over form (*kāmarūpatva*).
+The syntax of the opening image is compressed. The *Kāmakalā* meditation interprets the circles as points representing the face and breasts and the abodes below as a triangle. The verse calls the first figure a circle without specifying a sun or moon.
 
 ## 1.15
 
 ### Meaning
 
-Overflowing fermented liquor (*parisrut*), first fish (*jhaṣam ādyam*; var.: goat *jhaṣam ājam*), fruit, cooked grains, and well-prepared *yonis*—offering these to the Great Goddess, having made good deeds one's own Self, one attains perfection (*siddhi*). (12)
+One offers fermented liquor, the foremost fish [variant “fish and goat meat”], fruit, cooked foods and well-prepared yonis to the great Goddess. When the meritorious act has become one’s own self, one attains perfection. (12)
 
 ### Explanation
 
-Explicitly reflecting *Kaula* *pañcamakāra* ritual terminology (*parisrut* = *madya*/liquor, *jhaṣa* = *matsya*/fish or *māṃsa*/meat, *bhaktāni* = *mudrā*/parched grain, *yoni* = *maithuna* / ritual partner or *Śrīcakra* worship), this stanza asserts that consecrated offering to *Mahādevī* transforms ritual elements into *siddhi*.
+Both readings contain *jhaṣam*, “fish”. The variant replaces *ādyam*, “first” or “foremost”, with *ājam*, understood here as goat meat. The plural *yonīḥ* denotes wombs or generative seats. In a Kaula ritual reading these can signify female sexual organs, while in a diagrammatic reading they can signify triangles.
 
 ## 1.16
 
 ### Meaning
 
-As with a bright goad (*sṛṇi*), the all-beholding one binds the fearless/eager one with a noose (*pāśa*); with five arrows and a bow she pierces—she, the primal power (*ādiśakti*), crimson (*aruṇā*), mother of the universe (*viśvajanyā*). (13)
+As with a bright goad, the all-seeing one binds the woman filled with desire with a noose. With five arrows and a bow she pierces. She is the crimson primal power, mother of all. (13)
 
 ### Explanation
 
-This is the classic iconographic *dhyāna* of *Lalitā Tripurasundarī*, radiant crimson (*aruṇā*) and holding her four characteristic implements: elephant-goad (*aṅkuśa*/*sṛṇi*), noose (*pāśa*), sugarcane bow (*dhanus*), and five flowery arrows (*pañcabāṇa*).
+The feminine *abhīkām* is taken here to denote someone eager or desirous. The goad, noose, bow and five arrows are familiar attributes of Lalitā Tripurasundarī. In her iconography the bow is of sugarcane and the arrows are flowers.
 
 ## 1.17
 
@@ -191,11 +191,11 @@ Rejecting any hierarchy that subordinates *Śakti* to *Śiva*, the verse declare
 
 ### Meaning
 
-Through the overflowing oblation consecrated by contemplation (*bhāvitena*), when contraction (*prasaṅkoca*) melts away, becoming beyond the ordinary mind (*vaimanaska*), Śarva—creator, sustainer, and destroyer of the entire universe—attains universal form (*viśvarūpatva*). (15)
+With fermented liquor and an oblation imbued with contemplation, when constriction melts away, Śarva, his mind transformed, attains the form of the whole universe. He is the creator, sustainer and destroyer of the entire world. (15)
 
 ### Explanation
 
-When egoic contraction (*saṅkoca*) dissolves in contemplative offering, limited mind falls away and the practitioner realizes cosmic identity with Śarva (Śiva) as creator, preserver, and dissolver.
+The instrumental *parisrutā* recalls the liquor offered in stanza 12. The difficult word *vaimanaskaḥ* suggests a changed state of mind and can also denote mental disturbance. The verse names Śarva, or Śiva, as the one who assumes all forms.
 
 ## 1.19
 

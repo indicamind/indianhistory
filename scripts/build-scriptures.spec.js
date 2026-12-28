@@ -95,6 +95,24 @@ describe('Scripture text and commentary release',()=>{
   const approved=matter.read(path.join(repo,'content/articles/mahabharata-chapter-01.md'));
   expect(compileCommentary(approved,first).verses.length).toBe(approved.data.publishedThroughVerse ?? first.verses.length);
  });
+ it('gives each repeated Samaveda chant the full reading and word meanings',()=>{
+  const chapter=readBooks(repo).find(book=>book.slug==='samaveda-samhita').chapters[5];
+  const english=compileCommentary(matter.read(path.join(repo,'content/articles/samaveda-samhita-chapter-06.md')),chapter);
+  const words=JSON.parse(fs.readFileSync(path.join(repo,'scripture-reminders/glosses/samaveda-samhita.json')));
+  // Each block repeats in the source. Reminders can open any copy in isolation.
+  for(const [start,size,copies] of [[1,17,3],[52,8,4],[84,5,2]]){
+   for(let n=start;n<start+size;n++){
+    const first=chapter.verses[n-1].id;
+    assert(words[first]?.length,first);
+    for(let copy=1;copy<copies;copy++){
+     const index=n-1+copy*size;
+     const id=chapter.verses[index].id;
+     assert.strictEqual(english.verses[index].meaningHtml,english.verses[n-1].meaningHtml,id);
+     assert.deepStrictEqual(words[id],words[first],id);
+    }
+   }
+  }
+ });
  it('keeps the Samaveda Uttararcika stanzas with their English readings',()=>{
   const chapter=readBooks(repo).find(book=>book.slug==='samaveda-samhita').chapters[4];
   const english=compileCommentary(matter.read(path.join(repo,'content/articles/samaveda-samhita-chapter-05.md')),chapter);

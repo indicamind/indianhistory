@@ -30,7 +30,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-**Daśarātraparva.** *Rathantara* chants (four). "You, O hero, without cease we call, like unmilked cows—(you who are) the lord of this moving world, looking upon the heavenly light; the lord, O Indra, of unmoved (or well-established) wealth..." (*ovā, hāuvā, śrīḥ*).
+**Daśarātraparva.** *Rathantara* chants (four). "O hero, we call out to you again and again, like unmilked cows. You rule this moving world and behold the light of heaven. O Indra, you rule what stands still." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -40,17 +40,17 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"Lord (over what is) here on earth, O Indra, well-established; none other, O heavenly one, like you has been born or will be born..." (*ovā, hāuvā, śrīḥ*).
+"O Indra, lord of what stands still, no other like you, in heaven or on earth, has been born or will be born." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
-`6.3` continues the first *Rathantara* triplet with its second verse (*īśānam asya jagataḥ... na tvāvān anyo divyaḥ*), declaring Indra unmatched in heaven and on earth.
+`6.3` continues the first *Rathantara* triplet with its second verse (*īśānam indra tasthuṣaḥ... na tvāvān anyo divyaḥ*), declaring Indra unmatched in heaven and on earth.
 
 ## 6.4
 
 ### Meaning
 
-"Nor will (such a one) be born! Desiring horses, O Maghavan, seeking prizes, seeking cattle, we invoke you (who bring) desirable gifts..." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 1).
+"None has been born or will be born. O bountiful Indra, we call on you, eager for horses, for prizes and for cattle." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 1).
 
 ### Explanation
 
@@ -60,7 +60,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"With this homage I invoke for you Agni, offspring of strength, the dear, most perceptive envoy, lord of good sacrifices, messenger of all..."
+"With this homage I call Agni here for you, the son of strength, our dear and most discerning messenger, who conducts the sacrifice well, the messenger of all…"
 
 ### Explanation
 
@@ -70,7 +70,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"...the immortal! Who yokes his ruddy (steeds), the bright messenger of all, feeding on all, swift in speed, well-offered; who is well-offered, with good *brahman*, good sacrifice, good ritual labor, (bestower) of wealth, heavenly bounty..." (*ovā, hāuvā*; *dī.* 21, *u.* 3, *mā.* 14, *gī.*; 2).
+"…the immortal one. The immortal messenger of all yokes his two ruddy horses that enjoy all things. He speeds forth, well served with offerings. His is the fine prayer and the fine sacrifice. Skilled in the rite, he is the divine bounty of the people, their wealth." (*ovā, hāuvā*; *dī.* 21, *u.* 3, *mā.* 14, *gī.*; 2).
 
 ### Explanation
 
@@ -80,7 +80,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"She has appeared coming near, shining forth, the daughter of heaven; she uncovers the darknesses with her mighty (light), making light, the fair-bountiful Dawn..." (*ovā, hāuvā, śrīḥ*).
+"We have seen her coming towards us, the daughter of heaven breaking into light. With her eye the great one draws back the darkness. The gracious lady makes light." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -90,17 +90,17 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"Making light, the fair-bountiful one, she sends forth the bright rays along with the sun; the rising star has shone like fire... The rising star with blazing (light) has come with the dawning of Dawn, along with the sun—may we partake together in the great wealth..." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 10, *dau*; 3).
+"The gracious lady makes light. The sun sends out his bright rays beside her, rising as a blazing star. O Dawn, at your breaking and the rising of the sun, may we come together with a share of the bounty." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 10, *dau*; 3).
 
 ### Explanation
 
-`6.8` chants the second and third verses of the Dawn *Rathantara* triplet (*jyotiṣ kṛṇotī sūnarī*, *udyann akṣatram*), pairing Uṣas with the rising sun and closing with melody tally 3.
+`6.8` chants the second and third verses of the Dawn *Rathantara* triplet (*jyotiṣ kṛṇotī sūnarī*, *udyan nakṣatram*), pairing Uṣas with the rising sun and closing with melody tally 3.
 
 ## 6.9
 
 ### Meaning
 
-"These daily worships call the bright Aśvins; I invoke you two for aid, O lords of power, lords of the clan—come hither!" (*ovā, hāuvā, śrīḥ*).
+"These prayers reach towards heaven and call you, radiant Aśvins. I too have called you both for help, you two rich in power, for you visit settlement after settlement." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -110,17 +110,17 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"Come to the clan, O men, you two who bestow wondrous bounty—quicken the fair-bountiful (song)!" (*ovā, hāuvā, śrīḥ*).
+"You visit settlement after settlement. You two heroes have given wondrous bounty. You spur your horses on for the generous patron." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
-`6.10` continues the Aśvins *Rathantara* triplet (*viśo-viśaṃ hi gacchatho yuvaṃ citraṃ dadathur bhojanaṃ narā*).
+`6.10` continues the Aśvins *Rathantara* triplet (*viśaṃ-viśaṃ hi gacchatho yuvaṃ citraṃ dadathur bhojanaṃ narā*).
 
 ## 6.11
 
 ### Meaning
 
-"Quicken (it) for the liberal patron! Guide your chariot hither with united mind; drink the Soma-drafts, O Maghavan! (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 4). **Bṛhatsāma:** You indeed we invoke in the winning of strength—the victor in battles, O Indra, lord of men, supreme goal of swift steeds..." (*auhauvā, uhuvā hāu vā, śrīḥ*).
+"You spur them on for the generous patron. With one mind guide your chariot this way. Both of you, drink the sweet Soma!" (*ovā, hāuvā*, *dī.* 24, *ut.* 3, *mā.* 15, *du.*, 4). **Bṛhatsāma** "It is you we singers call when we strive to win the prize. In battle we men call you, Indra, lord of the good. We call you at the finish lines of the horse race." (*auhauvā, uhuvā hāu vā, śrīḥ*).
 
 ### Explanation
 
@@ -130,7 +130,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"You, the supreme goal of swift steeds! Such as you are, come to us, O wondrous thunderbolt-bearer, with bold (might); mighty are you, O wielder of the pressing-stone/bolt!" (*auhovā, uhuvā hāu vā, śrīḥ*).
+"We call you at the finish lines of the horse race. O wondrous one, thunderbolt in hand, act boldly for us, greatly praised wielder of the stone." (*auhovā, uhuvā hāu vā, śrīḥ*).
 
 ### Explanation
 
@@ -140,7 +140,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"Mighty are you, O wielder of the bolt! Bring us a cow, a horse, a chariot, a swift prize-winner, O conqueror of all prizes, undefeated!" (*auhovā, uhuvā hāu vā*; *dī.* 26, *u.* 5, *mā.* 30, *dau.*; 5).
+"Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner of a prize." (*auhovā, uhuvā hāu vā*; *dī.* 26, *u.* 5, *mā.* 30, *dau.*; 5).
 
 ### Explanation
 
@@ -150,7 +150,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-**Antarikṣam (Air/Atmosphere chant) / Pañcanidhana Vairūpa:** "Here the Soma drops have streamed forth for the intoxicating drink, sages upon the summit of the sea, exhilarating, dripping exhilaration. Crossing the sea, the purifying wave, the divine King, the great cosmic order (*ṛta*). Pour forth by the ordinance of Mitra and Varuṇa, streaming forward, the great cosmic order; well-praising, they have roared like a foal..." (*auhauhovā, iṭ sthi iḍā*; *dī.* 70, *ut.* 21, *mā.* 17, *pe.*; 6). Five-nidhana *Vairūpa*.
+**Antarikṣam (Air/Atmosphere chant) / Pañcanidhana Vairūpa:** "The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order. The cries of praise ring out like a mare calling to her foal." (*auhauhovā, iṭ sthi iḍā*; *dī.* 70, *ut.* 21, *mā.* 17, *pe.*; 6). Five-nidhana *Vairūpa*.
 
 ### Explanation
 
@@ -160,7 +160,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-"If, O Indra, a hundred heavens and a hundred earths were yours, not a thousand suns could equal you, O thunderbolt-bearer, nor both worlds at your birth! You have filled (both worlds) with your greatness, O bounteous bull, mightiest of all with might! Grant us, O Maghavan, in the cattle-pen, O thunderbolt-bearer, with wondrous aids!" (*ovā, diśaṃ viśahaḥ, aśvaśiśumatī, iṭ sthi iḍā*; *dī.* 38, *ut.* 4, *mā.* 12, *ḍhā*; 7).
+"O Indra, even if a hundred heavens and a hundred earths were yours, a thousand suns could not match you, thunderbolt bearer. Heaven and earth together could not reach you even at birth. O bull, mightiest of all, you have filled all things with your virile greatness and your strength. Protect us in the enclosure rich in cattle, bountiful thunderbolt bearer, with your wondrous aid." (*ovā, diśaṃ viśahaḥ, aśvaśiśumatī, iṭ sthi iḍā*; *dī.* 38, *ut.* 4, *mā.* 12, *ḍhā*; 7).
 
 ### Explanation
 
@@ -170,23 +170,23 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-**Ariṣṭam:** "The strainer of the heated (pot/sun) is stretched in the footstep of heaven; its shining threads stand apart; his swift (rays) guard the purifying (sieve), the gods ascend the back (of heaven) with splendor. Dawn, dappled (cow) of Agni, has shone; the bull bellows in the worlds with vital force; the wondrous ones fashioned his magic power; the guardians of truth, the fathers, conceived the embryo." (*dī.* 17, *u.* 3, *mā.* 35, *ju.*).
+**Ariṣṭam:** "Your strainer lies spread out, O lord of prayer. With your power you pass all round the limbs. A man whose body has never felt the heat is still raw and cannot reach it. Only the ripened bearers have reached it. The strainer of the glowing one lies spread at the footstep of heaven. Its shining threads stretch apart. His swift ones guard the purifier and climb the back of heaven in splendour. Dawn’s foremost dappled one has shone forth. The bull bellows through the worlds, eager for the prize. Masters of wondrous power fashioned it by his magic. The fathers who watch over men placed the embryo within." (*dī.* 17, *u.* 3, *mā.* 35, *ju.*).
 
-**Ātharvaṇam:** "Flow onward for the gods, O purifying one, with invigorating stream, for the Maruts, O intoxicating one! Shining with the gods, O seer by whom they go forward—purifying, undeceivable light! Purifying, urged by thought, roaring into the vat by cosmic law, mounting the light!" (*dī.* 131, *ut.* 6, *mā.* 56, *dhū.*; 6).
+**Ātharvaṇam:** "Flow clear, O golden one, bringing skill to fruition, for the gods to drink. Bring exhilaration to the Maruts and Vāyu. The bull shines among the gods, a seer dear to them in his seat, Soma flowing clear, invulnerable. O Soma, set in motion by thought and roaring towards your seat, you have mounted Vāyu by the law." (*dī.* 131, *ut.* 6, *mā.* 56, *dhū.*; 6).
 
-**Mahāvairājam:** "Drink Soma, O Indra, let it exhilarate you; for you the well-pressed (juice) is squeezed by the pressing-stones, with the presser's arms, like a swift steed—come, drink, rejoice! Your exhilarating draft, which is yoked and fair, by which you slay Vṛtras, O lord of great wealth—let it exhilarate you! Give good heed, O Maghavan, to this my word; accept the praise of Vasiṣṭha, enjoy these sacred prayers at the common feast!" (*dī.* 104, *u.* 44, *mā.* 66, *dū.*; 10).
+**Mahāvairājam:** "Drink Soma, Indra. Let it exhilarate you. For you, O lord of bay horses, the stone has pressed it, guided like a racehorse by the presser’s two arms. Drink and rejoice. May your lovely draught, fit to be yoked, with which you strike down obstacles, exhilarate you, Indra, lord of ample wealth. Listen well to these words of mine, bountiful one, to the praise Vasiṣṭha sings for you. Welcome these prayers at the common feast. Listen and rejoice." (*dī.* 104, *u.* 44, *mā.* 66, *dū.*; 10).
 
-**Yaṇvam:** "Stream forth, O most brilliant Soma, roaring into the wooden vats, sitting in the womb in the waters; pure for Indra and Vāyu, for Varuṇa and the Maruts, let the drops flow to Viṣṇu; granting food and offspring to us from every side, O Soma, flow forth thousandfold!" (*dī.* 41, *ut.* 15, *mā.* 24, *ṅī*; 11).
+**Yaṇvam:** "Stream forth, most brilliant Soma, roaring into the wooden vats, settling in your place among the wooden vessels. Let the Soma drops in the waters flow for Indra and Vāyu, for Varuṇa and the Maruts, for Viṣṇu. Bringing food for our children from every side, flow clear for us, Soma, with a thousand gifts." (*dī.* 41, *ut.* 15, *mā.* 24, *ṅī*; 11).
 
-**Bārhadgiram:** "Indra we invoke for exhilaration, growth, strength, and heroic Vṛtra-slaying in great contests and small; you are worthy of invocation, giving abundantly, increaser of the small, teaching the presser abundantly; when battles arise, O bold one, bring wealth, yoke your bay steeds, bring wealth to us!" (*dī.* 22, *ut.* 3, *mā.* 25, *ju.*; 12).
+**Bārhadgiram:** "Indra, slayer of Vṛtra, has grown through men for exhilaration and for strength. In contests great and small we call him to our aid. May he help us win the prizes. You are worthy of service, hero, a lavish giver. You increase even the little that a man has. You give to the sacrificer who presses Soma. Your wealth is abundant. When contests arise, the prize is set out for the bold man. Yoke your two bay horses dripping delight. Which of us will you set amid riches? Set us amid riches, Indra." (*dī.* 22, *ut.* 3, *mā.* 25, *ju.*; 12).
 
-**Pārthuraśmam:** Repeats the *Bārhadgira* triplet (*indraṃ madāya vāvṛdhe...*) in the *Pārthuraśma* melody with the refrain *o’234vā ... athā*. (*dī.* 13, *ut.* 15, *mā.* 27, *ṇo*; 13).
+**Pārthuraśmam:** Repeats the *Bārhadgira* triplet (*indro madāya vāvṛdhe...*) in the *Pārthuraśma* melody with the refrain *o’234vā ... athā*. (*dī.* 13, *ut.* 15, *mā.* 27, *ṇo*; 13).
 
-**Rāyovājīyam:** "Thus from the sweet, all-pervading intoxicating (Soma), the *gaurī* cows drink—those who travel with Indra, rejoicing in the radiant bull; these spotted (drops) mix the Soma with the dappled (milk), the dear companions of Indra urging the *vajra* with power; these attend his ordinances with homage—the perceptive one who holds many ancient bounties—and goodly praises follow!" (*dī.* 16, *ut.* 4, *mā.* 20, *ghau.*; 14).
+**Rāyovājīyam:** "Thus the tawny cows drink of the sweet draught that spreads everywhere. Travelling with Indra, they delight in the splendour of the bull. Those dappled cows, eager for the mixture, mingle the Soma. Indra’s beloved milk cows propel his missile, the thunderbolt. With discernment they honour his strength and bow to him. They follow his many ordinances to gain the first insight, the good cows following his sovereign rule." (*dī.* 16, *ut.* 4, *mā.* 20, *ghau.*; 14).
 
-**Śākvara-ṛṣabham:** "Om, flow onward for the winning of strength, O purifying one, for Indra, Soma, and Viṣṇu, sweetest for the gods! The thoughts lick you, the golden one in the strainer, the mothers lick the newborn calf, O purifying one, by your ordinances! You have spanned heaven and the great earth; you have loosed the mantle (of cloud), O purifying one, by your greatness!" (*śaṃyoḥ*, *haviḥ*, *suvaḥ*, *jyotiḥ*; *dī.* 110, *ut.* 12, *mā.* 50, *phau.*; 15).
+**Śākvara-ṛṣabham:** "Om. Flow clear to win the prize, pressed in a stream through the strainer for Indra and Viṣṇu, O Soma, sweeter for the gods. The guileless thoughts lick you, the golden one in the strainer, as mothers lick a newborn calf, O Soma flowing clear in the established order. You whose decrees are mighty have reached beyond heaven and earth. By your greatness you have loosened your mantle, O Soma flowing clear." (*śaṃyoḥ*, *haviḥ*, *suvaḥ*, *jyotiḥ*; *dī.* 110, *ut.* 12, *mā.* 50, *phau.*; 15).
 
-**Aṣṭeḍapadastobha:** "Flow onward for the winning of strength, in the strainer in a pressed stream, for Indra, Soma, and Viṣṇu, sweetest for the gods!" (*īḍā* eightfold).
+**Aṣṭeḍapadastobha:** "Flow clear to win the prize, pressed in a stream through the strainer for Indra and Viṣṇu, O Soma, sweeter for the gods." (*īḍā* eightfold).
 
 ### Explanation
 
@@ -196,25 +196,25 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-**Aṣṭeḍapadastobha (continued):** "The thoughts lick you, the golden one in the strainer; the mothers lick the newborn calf, O purifying one, by your ordinances! You have spanned heaven and the great earth; you have loosed the mantle, O purifying one, by your greatness!" (*dī.* 84, *ut.* 4, *mā.* 7, *dhe*; 16).
+**Aṣṭeḍapadastobha (continued):** "The guileless thoughts lick you, the golden one in the strainer, as mothers lick a newborn calf, O Soma flowing clear in the established order. You whose decrees are mighty have reached beyond heaven and earth. By your greatness you have loosened your mantle, O Soma flowing clear." (*dī.* 84, *ut.* 4, *mā.* 7, *dhe*; 16).
 
-**Revatyaḥ:** "To Indra, O Indu accompanied by the Maruts, flow sweetest; sit in the womb of the chant (*arka*)! The wise, eloquent (priests) prepare you, the strong one, and adorn you, O swift steed! Let Mitra and Aryaman, let Varuṇa and the seers drink of your purifying stream, O Indra-and-Maruts!" (*dī.* 7, *ut.* 15, *mā.* 27, *je.*; 17).
+**Revatyaḥ:** "O drop, flow clear and sweetest for Indra accompanied by the Maruts, settling in the seat of the hymn. Poets skilled in speech adorn you, the upholder. Men polish you. O seer, let Mitra, Aryaman, Varuṇa and the Maruts drink your juice as you flow clear." (*dī.* 7, *ut.* 15, *mā.* 27, *je.*; 17).
 
-**Ṛṣabho Raivatam:** "The well-formed (Soma/Indra) we invoke day by day for aid, like a good-milking cow for the milker! Come to our pressings, O Soma-drinker, drink of Soma—the cow-giver's exhilarating draughts are yours! And may we know your closest (friendship) and good thoughts; do not pass us by, come hither!" (*dī.* 50, *u.* 14, *mā.* 26, *bhū.*; 15).
+**Ṛṣabho Raivatam:** "Day after day we call the maker of fair forms to our aid, as one calls a cow rich in milk for the milker. Come to our pressings, Soma drinker, and drink of Soma. The wealthy one’s exhilaration brings a gift of cows. May we know the most intimate of your kind thoughts. Do not look past us. Come here." (*dī.* 50, *u.* 14, *mā.* 26, *bhū.*; 15).
 
-**Śyenaḥ:** "When, O Indra, you stretched out both worlds like the dawn, great was your greatness among men, O strong one; you bear the long hook/goad and power, O bounteous one, as in former days you drove on the kinsmen; unshaken by the wrathful mortal's blow, you struck down the arrogant—a noble mother bore you, an auspicious mother bore you!" (*dī.* 4, *u.* 14, *mā.* 26, *dhū.*; 16).
+**Śyenaḥ:** "When you filled both worlds like Dawn, Indra, your divine mother bore you, great sovereign of great peoples. Your auspicious mother bore you. You carry a spear like a long hook, thoughtful one. With your forward foot, bountiful one, you drove a branch as a driver does. Weaken the strength of the angry mortal. Put the man who attacks us underfoot. Your divine mother bore you. Your auspicious mother bore you." (*dī.* 4, *u.* 14, *mā.* 26, *dhū.*; 16).
 
-**Bhadram:** "Now may we prosper these worlds, Indra and all the gods, our sacrifice, our body, and our progeny; may Indra with the Ādityas and with the Marut host grant us healing!" (*dī.* 15, *u.* 6, *mā.* 5, *ṭu.*; 21).
+**Bhadram:** "Now may we make these worlds prosper, Indra and all the gods together. May Indra with the Ādityas make our sacrifice, our body and our offspring prosper. May Indra with the Ādityas and his troop of Maruts prepare remedies for us." (*dī.* 15, *u.* 6, *mā.* 5, *ṭu.*; 21).
 
-**Agner arkaḥ:** "Your exhilarating draft which is choicest—with that juice flow onward, O god-loving slayer of evil-speakers! Slayer of Vṛtra, friend-bestowing, winning prizes day by day, winning cattle and horses; mingled, ruddy one, with goodly-uddered cows, sitting like a falcon on its seat—Agni became the head of heaven!" (*dī.* 16, *u.* 1, *mā.* 17, *te.*; 21).
+**Agner arkaḥ:** "Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon. Agni became the head of heaven." (*dī.* 16, *u.* 1, *mā.* 17, *te.*; 21).
 
-**Svāśirāmarkaḥ:** "This one—flow onward for the gods, O Vāyu, go to Indra with exhilarating gifts, mount the ordinance of Vāyu! Purifying, pour down wealth, O Soma, famous—enter the sea, O drop! Striking down evil powers, insight-finder, exhilarating Soma, drive away the godless foe!" (*dī.* 7, *u.* *na*, *mā.* 15, *yu*; 22).
+**Svāśirāmarkaḥ:** "This one, this one! Flow clear in due course, O god. Let your exhilaration reach Indra. Mount Vāyu by the law. O Soma flowing clear, you dispense wealth worthy of renown. Enter the ocean, O drop. You flow clear, striking foes away. Exhilarating Soma, finder of insight, drive away the godless man." (*dī.* 7, *u.* *na*, *mā.* 15, *yu*; 22).
 
-**Devasthānam:** "Pour round the pressed Soma—he is the supreme oblation, running into the vat in the waters; they have pressed Soma with stones! Flow round now through the sheep's wool, O purifying one, unharmed and most fragrant! In the pressed drink, O Soma, with waters, they mix the sweet juice with milk for the higher (offering)." (*dī.* 45, *ut.* 24, *mā.* 34, *ḍhī.*; 23).
+**Devasthānam:** "Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk." The refrain calls out “Strength, O men! Truth and vigour! Heaven and light! This stands firm.” It ends “Heaven cried out, the earth stretched out and the ocean stirred.” (*dī.* 45, *ut.* 24, *mā.* 34, *ḍhī.*; 23).
 
-**Saṅkṛti / Bhargaḥ / Yaśaḥ / Dīrghatamaso 'rkaḥ:** Three additional melodic settings of *parī to ṣiñcatā sutam* (*Saṅkṛti*, tally 24; *Bhargaḥ*, tally 25; *Yaśaḥ*, tally 26; and *Dīrghatamaso 'rkaḥ* on *suṣāvasomam adribhiḥ*, tally 27).
+**Saṅkṛti / Bhargaḥ / Yaśaḥ / Dīrghatamaso 'rkaḥ:** The first three settings repeat the preceding words, beginning with “Pour the pressed juice all around from here.” The *Yaśas* adds “May we who are yours live a hundred autumns.” The two praise songs of Dīrghatamas take up “He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant.”
 
-**Āsāvi somo aruṣo vṛṣā (repeated twice):** "The ruddy bull Soma has been pressed, like a wondrous king approaching the cows; purifying, he passes through the woolen filter, sitting like a falcon on the ghee-rich seat. Father of Parjanya, protector of great power, he makes his dwelling on the earth's navel and on the mountains; the waters follow his ordinance as cows follow the herd, and he clothes himself in songs at the sacrifice. The seer moves round the hymns of the wise one; like a swift steed groomed for the prize-race, he runs; drive away our distresses, O Soma, be gracious—you are our guardian, moving round our dwellings!" (*dī.* 28, *ut.* *na*, *mā.* 44, *rī*; 28).
+**Āsāvi somo aruṣo vṛṣā (sung twice):** "The ruddy bull Soma has been pressed, the golden one. Like a wondrous king he roared towards the cows. Flowing clear, you pass through the woollen filter. Like a falcon he settled on his seat rich in ghee. Parjanya is father of the mighty winged one. He made his home at the navel of earth, on the mountains. The sister waters surged up towards the cows. He clothes himself with the pressing stones at the welcome sacrifice. As a seer you circle the great one of the wise man. Like a groomed racehorse you speed towards the prize. Drive troubles away and be gracious to us, Soma. Wearing your robe, you go round us as our protector." (*dī.* 28, *ut.* *na*, *mā.* 44, *rī*; 28).
 
 ### Explanation
 
@@ -234,7 +234,7 @@ This opening invocation (*maṅgalācaraṇa*) introduces the *Rahasya-gāna* ("
 
 ### Meaning
 
-**Daśarātraparva.** *Rathantara* chants (four). "You, O hero, without cease we call, like unmilked cows—(you who are) the lord of this moving world, looking upon the heavenly light; the lord, O Indra, of unmoved wealth..." (*ovā, hāuvā, śrīḥ*).
+**Daśarātraparva.** *Rathantara* chants (four). "O hero, we call out to you again and again, like unmilked cows. You rule this moving world and behold the light of heaven. O Indra, you rule what stands still." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -244,7 +244,7 @@ This entry repeats `6.2` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Lord (over what is) here on earth, O Indra, well-established; none other, O heavenly one, like you has been born or will be born..." (*ovā, hāuvā, śrīḥ*).
+"O Indra, lord of what stands still, no other like you, in heaven or on earth, has been born or will be born." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -254,7 +254,7 @@ This entry repeats `6.3` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Nor will (such a one) be born! Desiring horses, O Maghavan, seeking prizes, seeking cattle, we invoke you (who bring) desirable gifts..." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 1).
+"None has been born or will be born. O bountiful Indra, we call on you, eager for horses, for prizes and for cattle." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 1).
 
 ### Explanation
 
@@ -264,7 +264,7 @@ This entry repeats `6.4` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"With this homage I invoke for you Agni, offspring of strength, the dear, most perceptive envoy, lord of good sacrifices, messenger of all..."
+"With this homage I call Agni here for you, the son of strength, our dear and most discerning messenger, who conducts the sacrifice well, the messenger of all…"
 
 ### Explanation
 
@@ -274,7 +274,7 @@ This entry repeats `6.5` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"...the immortal! Who yokes his ruddy (steeds), the bright messenger of all, feeding on all, swift in speed, well-offered; who is well-offered, with good *brahman*, good sacrifice, good ritual labor, (bestower) of wealth, heavenly bounty..." (*ovā, hāuvā*; *dī.* 21, *u.* 3, *mā.* 14, *gī.*; 2).
+"…the immortal one. The immortal messenger of all yokes his two ruddy horses that enjoy all things. He speeds forth, well served with offerings. His is the fine prayer and the fine sacrifice. Skilled in the rite, he is the divine bounty of the people, their wealth." (*ovā, hāuvā*; *dī.* 21, *u.* 3, *mā.* 14, *gī.*; 2).
 
 ### Explanation
 
@@ -284,7 +284,7 @@ This entry repeats `6.6` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"She has appeared coming near, shining forth, the daughter of heaven; she uncovers the darknesses with her mighty (light), making light, the fair-bountiful Dawn..." (*ovā, hāuvā, śrīḥ*).
+"We have seen her coming towards us, the daughter of heaven breaking into light. With her eye the great one draws back the darkness. The gracious lady makes light." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -294,7 +294,7 @@ This entry repeats `6.7` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Making light, the fair-bountiful one, she sends forth the bright rays along with the sun; the rising star has shone like fire... The rising star with blazing (light) has come with the dawning of Dawn, along with the sun—may we partake together in the great wealth..." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 10, *dau*; 3).
+"The gracious lady makes light. The sun sends out his bright rays beside her, rising as a blazing star. O Dawn, at your breaking and the rising of the sun, may we come together with a share of the bounty." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 10, *dau*; 3).
 
 ### Explanation
 
@@ -304,7 +304,7 @@ This entry repeats `6.8` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"These daily worships call the bright Aśvins; I invoke you two for aid, O lords of power, lords of the clan—come hither!" (*ovā, hāuvā, śrīḥ*).
+"These prayers reach towards heaven and call you, radiant Aśvins. I too have called you both for help, you two rich in power, for you visit settlement after settlement." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -314,7 +314,7 @@ This entry repeats `6.9` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Come to the clan, O men, you two who bestow wondrous bounty—quicken the fair-bountiful (song)!" (*ovā, hāuvā, śrīḥ*).
+"You visit settlement after settlement. You two heroes have given wondrous bounty. You spur your horses on for the generous patron." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -324,7 +324,7 @@ This entry repeats `6.10` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Quicken (it) for the liberal patron! Guide your chariot hither with united mind; drink the Soma-drafts, O Maghavan! (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 4). **Bṛhatsāma:** You indeed we invoke in the winning of strength—the victor in battles, O Indra, lord of men, supreme goal of swift steeds..." (*auhauvā, uhuvā hāu vā, śrīḥ*).
+"You spur them on for the generous patron. With one mind guide your chariot this way. Both of you, drink the sweet Soma!" (*ovā, hāuvā*, *dī.* 24, *ut.* 3, *mā.* 15, *du.*, 4). **Bṛhatsāma** "It is you we singers call when we strive to win the prize. In battle we men call you, Indra, lord of the good. We call you at the finish lines of the horse race." (*auhauvā, uhuvā hāu vā, śrīḥ*).
 
 ### Explanation
 
@@ -334,7 +334,7 @@ This entry repeats `6.11` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"You, the supreme goal of swift steeds! Such as you are, come to us, O wondrous thunderbolt-bearer, with bold (might); mighty are you, O wielder of the pressing-stone/bolt!" (*auhovā, uhuvā hāu vā, śrīḥ*).
+"We call you at the finish lines of the horse race. O wondrous one, thunderbolt in hand, act boldly for us, greatly praised wielder of the stone." (*auhovā, uhuvā hāu vā, śrīḥ*).
 
 ### Explanation
 
@@ -344,7 +344,7 @@ This entry repeats `6.12` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Mighty are you, O wielder of the bolt! Bring us a cow, a horse, a chariot, a swift prize-winner, O conqueror of all prizes, undefeated!" (*auhovā, uhuvā hāu vā*; *dī.* 26, *u.* 5, *mā.* 30, *dau.*; 5).
+"Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner of a prize." (*auhovā, uhuvā hāu vā*; *dī.* 26, *u.* 5, *mā.* 30, *dau.*; 5).
 
 ### Explanation
 
@@ -354,7 +354,7 @@ This entry repeats `6.13` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Antarikṣam / Pañcanidhana Vairūpa:** "Here the Soma drops have streamed forth for the intoxicating drink, sages upon the summit of the sea, exhilarating, dripping exhilaration. Crossing the sea, the purifying wave, the divine King, the great cosmic order (*ṛta*). Pour forth by the ordinance of Mitra and Varuṇa, streaming forward, the great cosmic order; well-praising, they have roared like a foal..." (*auhauhovā, iṭ sthi iḍā*; *dī.* 70, *ut.* 21, *mā.* 17, *pe.*; 6). Five-nidhana *Vairūpa*.
+**Antarikṣam (Air/Atmosphere chant) / Pañcanidhana Vairūpa:** "The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order. The cries of praise ring out like a mare calling to her foal." (*auhauhovā, iṭ sthi iḍā*; *dī.* 70, *ut.* 21, *mā.* 17, *pe.*; 6). Five-nidhana *Vairūpa*.
 
 ### Explanation
 
@@ -364,7 +364,7 @@ This entry repeats `6.14` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"If, O Indra, a hundred heavens and a hundred earths were yours, not a thousand suns could equal you, O thunderbolt-bearer, nor both worlds at your birth! You have filled (both worlds) with your greatness, O bounteous bull, mightiest of all with might! Grant us, O Maghavan, in the cattle-pen, O thunderbolt-bearer, with wondrous aids!" (*dī.* 38, *ut.* 4, *mā.* 12, *ḍhā*; 7).
+"O Indra, even if a hundred heavens and a hundred earths were yours, a thousand suns could not match you, thunderbolt bearer. Heaven and earth together could not reach you even at birth. O bull, mightiest of all, you have filled all things with your virile greatness and your strength. Protect us in the enclosure rich in cattle, bountiful thunderbolt bearer, with your wondrous aid." (*ovā, diśaṃ viśahaḥ, aśvaśiśumatī, iṭ sthi iḍā*; *dī.* 38, *ut.* 4, *mā.* 12, *ḍhā*; 7).
 
 ### Explanation
 
@@ -374,7 +374,23 @@ This entry repeats `6.15` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Ariṣṭam, Ātharvaṇam, Mahāvairājam, Yaṇvam, Bārhadgiram, Pārthuraśmam, Rāyovājīyam, Śākvara-ṛṣabham, and Aṣṭeḍapadastobha:** The full cycle of nine *Daśarātraparva* melodies from the heated cosmic strainer (*tapoḥ pavitram*) and Soma Pavamāna hymns to the eight-*iḍā* chant on *pavasva vājasātaye*.
+**Ariṣṭam:** "Your strainer lies spread out, O lord of prayer. With your power you pass all round the limbs. A man whose body has never felt the heat is still raw and cannot reach it. Only the ripened bearers have reached it. The strainer of the glowing one lies spread at the footstep of heaven. Its shining threads stretch apart. His swift ones guard the purifier and climb the back of heaven in splendour. Dawn’s foremost dappled one has shone forth. The bull bellows through the worlds, eager for the prize. Masters of wondrous power fashioned it by his magic. The fathers who watch over men placed the embryo within." (*dī.* 17, *u.* 3, *mā.* 35, *ju.*).
+
+**Ātharvaṇam:** "Flow clear, O golden one, bringing skill to fruition, for the gods to drink. Bring exhilaration to the Maruts and Vāyu. The bull shines among the gods, a seer dear to them in his seat, Soma flowing clear, invulnerable. O Soma, set in motion by thought and roaring towards your seat, you have mounted Vāyu by the law." (*dī.* 131, *ut.* 6, *mā.* 56, *dhū.*; 6).
+
+**Mahāvairājam:** "Drink Soma, Indra. Let it exhilarate you. For you, O lord of bay horses, the stone has pressed it, guided like a racehorse by the presser’s two arms. Drink and rejoice. May your lovely draught, fit to be yoked, with which you strike down obstacles, exhilarate you, Indra, lord of ample wealth. Listen well to these words of mine, bountiful one, to the praise Vasiṣṭha sings for you. Welcome these prayers at the common feast. Listen and rejoice." (*dī.* 104, *u.* 44, *mā.* 66, *dū.*; 10).
+
+**Yaṇvam:** "Stream forth, most brilliant Soma, roaring into the wooden vats, settling in your place among the wooden vessels. Let the Soma drops in the waters flow for Indra and Vāyu, for Varuṇa and the Maruts, for Viṣṇu. Bringing food for our children from every side, flow clear for us, Soma, with a thousand gifts." (*dī.* 41, *ut.* 15, *mā.* 24, *ṅī*; 11).
+
+**Bārhadgiram:** "Indra, slayer of Vṛtra, has grown through men for exhilaration and for strength. In contests great and small we call him to our aid. May he help us win the prizes. You are worthy of service, hero, a lavish giver. You increase even the little that a man has. You give to the sacrificer who presses Soma. Your wealth is abundant. When contests arise, the prize is set out for the bold man. Yoke your two bay horses dripping delight. Which of us will you set amid riches? Set us amid riches, Indra." (*dī.* 22, *ut.* 3, *mā.* 25, *ju.*; 12).
+
+**Pārthuraśmam:** Repeats the *Bārhadgira* triplet (*indro madāya vāvṛdhe...*) in the *Pārthuraśma* melody with the refrain *o’234vā ... athā*. (*dī.* 13, *ut.* 15, *mā.* 27, *ṇo*; 13).
+
+**Rāyovājīyam:** "Thus the tawny cows drink of the sweet draught that spreads everywhere. Travelling with Indra, they delight in the splendour of the bull. Those dappled cows, eager for the mixture, mingle the Soma. Indra’s beloved milk cows propel his missile, the thunderbolt. With discernment they honour his strength and bow to him. They follow his many ordinances to gain the first insight, the good cows following his sovereign rule." (*dī.* 16, *ut.* 4, *mā.* 20, *ghau.*; 14).
+
+**Śākvara-ṛṣabham:** "Om. Flow clear to win the prize, pressed in a stream through the strainer for Indra and Viṣṇu, O Soma, sweeter for the gods. The guileless thoughts lick you, the golden one in the strainer, as mothers lick a newborn calf, O Soma flowing clear in the established order. You whose decrees are mighty have reached beyond heaven and earth. By your greatness you have loosened your mantle, O Soma flowing clear." (*śaṃyoḥ*, *haviḥ*, *suvaḥ*, *jyotiḥ*; *dī.* 110, *ut.* 12, *mā.* 50, *phau.*; 15).
+
+**Aṣṭeḍapadastobha:** "Flow clear to win the prize, pressed in a stream through the strainer for Indra and Viṣṇu, O Soma, sweeter for the gods." (*īḍā* eightfold).
 
 ### Explanation
 
@@ -384,7 +400,25 @@ This entry repeats `6.16` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Aṣṭeḍapadastobha (continued), Revatyaḥ, Ṛṣabho Raivatam, Śyenaḥ, Bhadram, Agner arkaḥ, Svāśirāmarkaḥ, Devasthānam, Saṅkṛti, Bhargaḥ, Yaśaḥ, Dīrghatamaso 'rkaḥ, and Āsāvi somo aruṣo vṛṣā:** The full concluding cycle of *Daśarātraparva* melodies.
+**Aṣṭeḍapadastobha (continued):** "The guileless thoughts lick you, the golden one in the strainer, as mothers lick a newborn calf, O Soma flowing clear in the established order. You whose decrees are mighty have reached beyond heaven and earth. By your greatness you have loosened your mantle, O Soma flowing clear." (*dī.* 84, *ut.* 4, *mā.* 7, *dhe*; 16).
+
+**Revatyaḥ:** "O drop, flow clear and sweetest for Indra accompanied by the Maruts, settling in the seat of the hymn. Poets skilled in speech adorn you, the upholder. Men polish you. O seer, let Mitra, Aryaman, Varuṇa and the Maruts drink your juice as you flow clear." (*dī.* 7, *ut.* 15, *mā.* 27, *je.*; 17).
+
+**Ṛṣabho Raivatam:** "Day after day we call the maker of fair forms to our aid, as one calls a cow rich in milk for the milker. Come to our pressings, Soma drinker, and drink of Soma. The wealthy one’s exhilaration brings a gift of cows. May we know the most intimate of your kind thoughts. Do not look past us. Come here." (*dī.* 50, *u.* 14, *mā.* 26, *bhū.*; 15).
+
+**Śyenaḥ:** "When you filled both worlds like Dawn, Indra, your divine mother bore you, great sovereign of great peoples. Your auspicious mother bore you. You carry a spear like a long hook, thoughtful one. With your forward foot, bountiful one, you drove a branch as a driver does. Weaken the strength of the angry mortal. Put the man who attacks us underfoot. Your divine mother bore you. Your auspicious mother bore you." (*dī.* 4, *u.* 14, *mā.* 26, *dhū.*; 16).
+
+**Bhadram:** "Now may we make these worlds prosper, Indra and all the gods together. May Indra with the Ādityas make our sacrifice, our body and our offspring prosper. May Indra with the Ādityas and his troop of Maruts prepare remedies for us." (*dī.* 15, *u.* 6, *mā.* 5, *ṭu.*; 21).
+
+**Agner arkaḥ:** "Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon. Agni became the head of heaven." (*dī.* 16, *u.* 1, *mā.* 17, *te.*; 21).
+
+**Svāśirāmarkaḥ:** "This one, this one! Flow clear in due course, O god. Let your exhilaration reach Indra. Mount Vāyu by the law. O Soma flowing clear, you dispense wealth worthy of renown. Enter the ocean, O drop. You flow clear, striking foes away. Exhilarating Soma, finder of insight, drive away the godless man." (*dī.* 7, *u.* *na*, *mā.* 15, *yu*; 22).
+
+**Devasthānam:** "Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk." The refrain calls out “Strength, O men! Truth and vigour! Heaven and light! This stands firm.” It ends “Heaven cried out, the earth stretched out and the ocean stirred.” (*dī.* 45, *ut.* 24, *mā.* 34, *ḍhī.*; 23).
+
+**Saṅkṛti / Bhargaḥ / Yaśaḥ / Dīrghatamaso 'rkaḥ:** The first three settings repeat the preceding words, beginning with “Pour the pressed juice all around from here.” The *Yaśas* adds “May we who are yours live a hundred autumns.” The two praise songs of Dīrghatamas take up “He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant.”
+
+**Āsāvi somo aruṣo vṛṣā (sung twice):** "The ruddy bull Soma has been pressed, the golden one. Like a wondrous king he roared towards the cows. Flowing clear, you pass through the woollen filter. Like a falcon he settled on his seat rich in ghee. Parjanya is father of the mighty winged one. He made his home at the navel of earth, on the mountains. The sister waters surged up towards the cows. He clothes himself with the pressing stones at the welcome sacrifice. As a seer you circle the great one of the wise man. Like a groomed racehorse you speed towards the prize. Drive troubles away and be gracious to us, Soma. Wearing your robe, you go round us as our protector." (*dī.* 28, *ut.* *na*, *mā.* 44, *rī*; 28).
 
 ### Explanation
 
@@ -404,7 +438,7 @@ This entry repeats `6.18` verbatim in the Sanskrit Wikisource compilation, begin
 
 ### Meaning
 
-**Daśarātraparva.** *Rathantara* chants (four). "You, O hero, without cease we call, like unmilked cows—(you who are) the lord of this moving world, looking upon the heavenly light; the lord, O Indra, of unmoved wealth..." (*ovā, hāuvā, śrīḥ*).
+**Daśarātraparva.** *Rathantara* chants (four). "O hero, we call out to you again and again, like unmilked cows. You rule this moving world and behold the light of heaven. O Indra, you rule what stands still." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -414,7 +448,7 @@ This entry repeats `6.2` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Lord (over what is) here on earth, O Indra, well-established; none other, O heavenly one, like you has been born or will be born..." (*ovā, hāuvā, śrīḥ*).
+"O Indra, lord of what stands still, no other like you, in heaven or on earth, has been born or will be born." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -424,7 +458,7 @@ This entry repeats `6.3` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Nor will (such a one) be born! Desiring horses, O Maghavan, seeking prizes, seeking cattle, we invoke you (who bring) desirable gifts..." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 1).
+"None has been born or will be born. O bountiful Indra, we call on you, eager for horses, for prizes and for cattle." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 1).
 
 ### Explanation
 
@@ -434,7 +468,7 @@ This entry repeats `6.4` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"With this homage I invoke for you Agni, offspring of strength, the dear, most perceptive envoy, lord of good sacrifices, messenger of all..."
+"With this homage I call Agni here for you, the son of strength, our dear and most discerning messenger, who conducts the sacrifice well, the messenger of all…"
 
 ### Explanation
 
@@ -444,7 +478,7 @@ This entry repeats `6.5` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"...the immortal! Who yokes his ruddy (steeds), the bright messenger of all, feeding on all, swift in speed, well-offered; who is well-offered, with good *brahman*, good sacrifice, good ritual labor, (bestower) of wealth, heavenly bounty..." (*ovā, hāuvā*; *dī.* 21, *u.* 3, *mā.* 14, *gī.*; 2).
+"…the immortal one. The immortal messenger of all yokes his two ruddy horses that enjoy all things. He speeds forth, well served with offerings. His is the fine prayer and the fine sacrifice. Skilled in the rite, he is the divine bounty of the people, their wealth." (*ovā, hāuvā*; *dī.* 21, *u.* 3, *mā.* 14, *gī.*; 2).
 
 ### Explanation
 
@@ -454,7 +488,7 @@ This entry repeats `6.6` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"She has appeared coming near, shining forth, the daughter of heaven; she uncovers the darknesses with her mighty (light), making light, the fair-bountiful Dawn..." (*ovā, hāuvā, śrīḥ*).
+"We have seen her coming towards us, the daughter of heaven breaking into light. With her eye the great one draws back the darkness. The gracious lady makes light." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -464,7 +498,7 @@ This entry repeats `6.7` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Making light, the fair-bountiful one, she sends forth the bright rays along with the sun; the rising star has shone like fire... The rising star with blazing (light) has come with the dawning of Dawn, along with the sun—may we partake together in the great wealth..." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 10, *dau*; 3).
+"The gracious lady makes light. The sun sends out his bright rays beside her, rising as a blazing star. O Dawn, at your breaking and the rising of the sun, may we come together with a share of the bounty." (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 10, *dau*; 3).
 
 ### Explanation
 
@@ -474,7 +508,7 @@ This entry repeats `6.8` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"These daily worships call the bright Aśvins; I invoke you two for aid, O lords of power, lords of the clan—come hither!" (*ovā, hāuvā, śrīḥ*).
+"These prayers reach towards heaven and call you, radiant Aśvins. I too have called you both for help, you two rich in power, for you visit settlement after settlement." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -484,7 +518,7 @@ This entry repeats `6.9` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Come to the clan, O men, you two who bestow wondrous bounty—quicken the fair-bountiful (song)!" (*ovā, hāuvā, śrīḥ*).
+"You visit settlement after settlement. You two heroes have given wondrous bounty. You spur your horses on for the generous patron." (*ovā, hāuvā, śrīḥ*).
 
 ### Explanation
 
@@ -494,7 +528,7 @@ This entry repeats `6.10` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Quicken (it) for the liberal patron! Guide your chariot hither with united mind; drink the Soma-drafts, O Maghavan! (*ovā, hāuvā*; *dī.* 24, *ut.* 3, *mā.* 15, *du.*; 4). **Bṛhatsāma:** You indeed we invoke in the winning of strength—the victor in battles, O Indra, lord of men, supreme goal of swift steeds..." (*auhauvā, uhuvā hāu vā, śrīḥ*).
+"You spur them on for the generous patron. With one mind guide your chariot this way. Both of you, drink the sweet Soma!" (*ovā, hāuvā*, *dī.* 24, *ut.* 3, *mā.* 15, *du.*, 4). **Bṛhatsāma** "It is you we singers call when we strive to win the prize. In battle we men call you, Indra, lord of the good. We call you at the finish lines of the horse race." (*auhauvā, uhuvā hāu vā, śrīḥ*).
 
 ### Explanation
 
@@ -504,7 +538,7 @@ This entry repeats `6.11` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"You, the supreme goal of swift steeds! Such as you are, come to us, O wondrous thunderbolt-bearer, with bold (might); mighty are you, O wielder of the pressing-stone/bolt!" (*auhovā, uhuvā hāu vā, śrīḥ*).
+"We call you at the finish lines of the horse race. O wondrous one, thunderbolt in hand, act boldly for us, greatly praised wielder of the stone." (*auhovā, uhuvā hāu vā, śrīḥ*).
 
 ### Explanation
 
@@ -514,7 +548,7 @@ This entry repeats `6.12` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"Mighty are you, O wielder of the bolt! Bring us a cow, a horse, a chariot, a swift prize-winner, O conqueror of all prizes, undefeated!" (*auhovā, uhuvā hāu vā*; *dī.* 26, *u.* 5, *mā.* 30, *dau.*; 5).
+"Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner of a prize." (*auhovā, uhuvā hāu vā*; *dī.* 26, *u.* 5, *mā.* 30, *dau.*; 5).
 
 ### Explanation
 
@@ -524,7 +558,7 @@ This entry repeats `6.13` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Antarikṣam / Pañcanidhana Vairūpa:** "Here the Soma drops have streamed forth for the intoxicating drink, sages upon the summit of the sea, exhilarating, dripping exhilaration. Crossing the sea, the purifying wave, the divine King, the great cosmic order (*ṛta*). Pour forth by the ordinance of Mitra and Varuṇa, streaming forward, the great cosmic order; well-praising, they have roared like a foal..." (*auhauhovā, iṭ sthi iḍā*; *dī.* 70, *ut.* 21, *mā.* 17, *pe.*; 6). Five-nidhana *Vairūpa*.
+**Antarikṣam (Air/Atmosphere chant) / Pañcanidhana Vairūpa:** "The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order. The cries of praise ring out like a mare calling to her foal." (*auhauhovā, iṭ sthi iḍā*; *dī.* 70, *ut.* 21, *mā.* 17, *pe.*; 6). Five-nidhana *Vairūpa*.
 
 ### Explanation
 
@@ -534,7 +568,7 @@ This entry repeats `6.14` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-"If, O Indra, a hundred heavens and a hundred earths were yours, not a thousand suns could equal you, O thunderbolt-bearer, nor both worlds at your birth! You have filled (both worlds) with your greatness, O bounteous bull, mightiest of all with might! Grant us, O Maghavan, in the cattle-pen, O thunderbolt-bearer, with wondrous aids!" (*dī.* 38, *ut.* 4, *mā.* 12, *ḍhā*; 7).
+"O Indra, even if a hundred heavens and a hundred earths were yours, a thousand suns could not match you, thunderbolt bearer. Heaven and earth together could not reach you even at birth. O bull, mightiest of all, you have filled all things with your virile greatness and your strength. Protect us in the enclosure rich in cattle, bountiful thunderbolt bearer, with your wondrous aid." (*ovā, diśaṃ viśahaḥ, aśvaśiśumatī, iṭ sthi iḍā*; *dī.* 38, *ut.* 4, *mā.* 12, *ḍhā*; 7).
 
 ### Explanation
 
@@ -544,7 +578,23 @@ This entry repeats `6.15` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Ariṣṭam, Ātharvaṇam, Mahāvairājam, Yaṇvam, Bārhadgiram, Pārthuraśmam, Rāyovājīyam, Śākvara-ṛṣabham, and Aṣṭeḍapadastobha:** The full cycle of nine *Daśarātraparva* melodies from the heated cosmic strainer (*tapoḥ pavitram*) and Soma Pavamāna hymns to the eight-*iḍā* chant on *pavasva vājasātaye*.
+**Ariṣṭam:** "Your strainer lies spread out, O lord of prayer. With your power you pass all round the limbs. A man whose body has never felt the heat is still raw and cannot reach it. Only the ripened bearers have reached it. The strainer of the glowing one lies spread at the footstep of heaven. Its shining threads stretch apart. His swift ones guard the purifier and climb the back of heaven in splendour. Dawn’s foremost dappled one has shone forth. The bull bellows through the worlds, eager for the prize. Masters of wondrous power fashioned it by his magic. The fathers who watch over men placed the embryo within." (*dī.* 17, *u.* 3, *mā.* 35, *ju.*).
+
+**Ātharvaṇam:** "Flow clear, O golden one, bringing skill to fruition, for the gods to drink. Bring exhilaration to the Maruts and Vāyu. The bull shines among the gods, a seer dear to them in his seat, Soma flowing clear, invulnerable. O Soma, set in motion by thought and roaring towards your seat, you have mounted Vāyu by the law." (*dī.* 131, *ut.* 6, *mā.* 56, *dhū.*; 6).
+
+**Mahāvairājam:** "Drink Soma, Indra. Let it exhilarate you. For you, O lord of bay horses, the stone has pressed it, guided like a racehorse by the presser’s two arms. Drink and rejoice. May your lovely draught, fit to be yoked, with which you strike down obstacles, exhilarate you, Indra, lord of ample wealth. Listen well to these words of mine, bountiful one, to the praise Vasiṣṭha sings for you. Welcome these prayers at the common feast. Listen and rejoice." (*dī.* 104, *u.* 44, *mā.* 66, *dū.*; 10).
+
+**Yaṇvam:** "Stream forth, most brilliant Soma, roaring into the wooden vats, settling in your place among the wooden vessels. Let the Soma drops in the waters flow for Indra and Vāyu, for Varuṇa and the Maruts, for Viṣṇu. Bringing food for our children from every side, flow clear for us, Soma, with a thousand gifts." (*dī.* 41, *ut.* 15, *mā.* 24, *ṅī*; 11).
+
+**Bārhadgiram:** "Indra, slayer of Vṛtra, has grown through men for exhilaration and for strength. In contests great and small we call him to our aid. May he help us win the prizes. You are worthy of service, hero, a lavish giver. You increase even the little that a man has. You give to the sacrificer who presses Soma. Your wealth is abundant. When contests arise, the prize is set out for the bold man. Yoke your two bay horses dripping delight. Which of us will you set amid riches? Set us amid riches, Indra." (*dī.* 22, *ut.* 3, *mā.* 25, *ju.*; 12).
+
+**Pārthuraśmam:** Repeats the *Bārhadgira* triplet (*indro madāya vāvṛdhe...*) in the *Pārthuraśma* melody with the refrain *o’234vā ... athā*. (*dī.* 13, *ut.* 15, *mā.* 27, *ṇo*; 13).
+
+**Rāyovājīyam:** "Thus the tawny cows drink of the sweet draught that spreads everywhere. Travelling with Indra, they delight in the splendour of the bull. Those dappled cows, eager for the mixture, mingle the Soma. Indra’s beloved milk cows propel his missile, the thunderbolt. With discernment they honour his strength and bow to him. They follow his many ordinances to gain the first insight, the good cows following his sovereign rule." (*dī.* 16, *ut.* 4, *mā.* 20, *ghau.*; 14).
+
+**Śākvara-ṛṣabham:** "Om. Flow clear to win the prize, pressed in a stream through the strainer for Indra and Viṣṇu, O Soma, sweeter for the gods. The guileless thoughts lick you, the golden one in the strainer, as mothers lick a newborn calf, O Soma flowing clear in the established order. You whose decrees are mighty have reached beyond heaven and earth. By your greatness you have loosened your mantle, O Soma flowing clear." (*śaṃyoḥ*, *haviḥ*, *suvaḥ*, *jyotiḥ*; *dī.* 110, *ut.* 12, *mā.* 50, *phau.*; 15).
+
+**Aṣṭeḍapadastobha:** "Flow clear to win the prize, pressed in a stream through the strainer for Indra and Viṣṇu, O Soma, sweeter for the gods." (*īḍā* eightfold).
 
 ### Explanation
 
@@ -554,7 +604,25 @@ This entry repeats `6.16` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Aṣṭeḍapadastobha (continued), Revatyaḥ, Ṛṣabho Raivatam, Śyenaḥ, Bhadram, Agner arkaḥ, Svāśirāmarkaḥ, Devasthānam, Saṅkṛti, Bhargaḥ, Yaśaḥ, Dīrghatamaso 'rkaḥ, and Āsāvi somo aruṣo vṛṣā:** The full concluding cycle of *Daśarātraparva* melodies.
+**Aṣṭeḍapadastobha (continued):** "The guileless thoughts lick you, the golden one in the strainer, as mothers lick a newborn calf, O Soma flowing clear in the established order. You whose decrees are mighty have reached beyond heaven and earth. By your greatness you have loosened your mantle, O Soma flowing clear." (*dī.* 84, *ut.* 4, *mā.* 7, *dhe*; 16).
+
+**Revatyaḥ:** "O drop, flow clear and sweetest for Indra accompanied by the Maruts, settling in the seat of the hymn. Poets skilled in speech adorn you, the upholder. Men polish you. O seer, let Mitra, Aryaman, Varuṇa and the Maruts drink your juice as you flow clear." (*dī.* 7, *ut.* 15, *mā.* 27, *je.*; 17).
+
+**Ṛṣabho Raivatam:** "Day after day we call the maker of fair forms to our aid, as one calls a cow rich in milk for the milker. Come to our pressings, Soma drinker, and drink of Soma. The wealthy one’s exhilaration brings a gift of cows. May we know the most intimate of your kind thoughts. Do not look past us. Come here." (*dī.* 50, *u.* 14, *mā.* 26, *bhū.*; 15).
+
+**Śyenaḥ:** "When you filled both worlds like Dawn, Indra, your divine mother bore you, great sovereign of great peoples. Your auspicious mother bore you. You carry a spear like a long hook, thoughtful one. With your forward foot, bountiful one, you drove a branch as a driver does. Weaken the strength of the angry mortal. Put the man who attacks us underfoot. Your divine mother bore you. Your auspicious mother bore you." (*dī.* 4, *u.* 14, *mā.* 26, *dhū.*; 16).
+
+**Bhadram:** "Now may we make these worlds prosper, Indra and all the gods together. May Indra with the Ādityas make our sacrifice, our body and our offspring prosper. May Indra with the Ādityas and his troop of Maruts prepare remedies for us." (*dī.* 15, *u.* 6, *mā.* 5, *ṭu.*; 21).
+
+**Agner arkaḥ:** "Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon. Agni became the head of heaven." (*dī.* 16, *u.* 1, *mā.* 17, *te.*; 21).
+
+**Svāśirāmarkaḥ:** "This one, this one! Flow clear in due course, O god. Let your exhilaration reach Indra. Mount Vāyu by the law. O Soma flowing clear, you dispense wealth worthy of renown. Enter the ocean, O drop. You flow clear, striking foes away. Exhilarating Soma, finder of insight, drive away the godless man." (*dī.* 7, *u.* *na*, *mā.* 15, *yu*; 22).
+
+**Devasthānam:** "Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk." The refrain calls out “Strength, O men! Truth and vigour! Heaven and light! This stands firm.” It ends “Heaven cried out, the earth stretched out and the ocean stirred.” (*dī.* 45, *ut.* 24, *mā.* 34, *ḍhī.*; 23).
+
+**Saṅkṛti / Bhargaḥ / Yaśaḥ / Dīrghatamaso 'rkaḥ:** The first three settings repeat the preceding words, beginning with “Pour the pressed juice all around from here.” The *Yaśas* adds “May we who are yours live a hundred autumns.” The two praise songs of Dīrghatamas take up “He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant.”
+
+**Āsāvi somo aruṣo vṛṣā (sung twice):** "The ruddy bull Soma has been pressed, the golden one. Like a wondrous king he roared towards the cows. Flowing clear, you pass through the woollen filter. Like a falcon he settled on his seat rich in ghee. Parjanya is father of the mighty winged one. He made his home at the navel of earth, on the mountains. The sister waters surged up towards the cows. He clothes himself with the pressing stones at the welcome sacrifice. As a seer you circle the great one of the wise man. Like a groomed racehorse you speed towards the prize. Drive troubles away and be gracious to us, Soma. Wearing your robe, you go round us as our protector." (*dī.* 28, *ut.* *na*, *mā.* 44, *rī*; 28).
 
 ### Explanation
 
@@ -574,19 +642,19 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Rathantaram:** "Om, being purified, O Soma, with your stream, clothing yourself in waters, you rush on, bestower of treasures, to sit in the womb of cosmic order (*ṛta*). Golden spring, god, milking the heavenly udder, dear to honey, he has sat upon his ancient seat; having sat upon his ancient seat, steadfast prop to be sought after, rushing to win, cleansed by men, far-seeing!" (*ovā, hāuvā*; *dī.* 25, *ut.* 3, *mā.* 16, *bū.*; 30).
+**Rathantaram:** "Om. O Soma, as your stream runs clear you clothe yourself in water and rush on. Giver of treasures, you sit in the womb of sacred order, a spring, a golden god. Milking the heavenly udder for its precious honey, he took his ancient seat. Cleansed by men, far-seeing prizewinner, you flow to the support to which one turns for counsel." (*ovā, hāuvā*; *dī.* 25, *ut.* 3, *mā.* 16, *bū.*; 30).
 
-**Ajjovairūpam:** "Here the Soma drops have streamed forth for the intoxicating drink, sages upon the summit of the sea, exhilarating, dripping exhilaration; crossing the sea, the purifying wave, divine King, great cosmic order (*ṛta*); pour forth by the ordinance of Mitra and Varuṇa, urging on the great cosmic order!" (*hā hā uvā, iṭ sithi iḍā*; *dī.* 20, *ut.* 3, *mā.* 34, *bī.*; 31).
+**Ajjovairūpam:** "The swift Soma drops flow clear, bringing intoxicating joy. Sages on the crest of the ocean, they exhilarate us and drip delight. The purifying one crossed the ocean on a wave, a king, a god, the great sacred order. Flow according to the ordinance of Mitra and Varuṇa, setting the great sacred order in motion!" (*hā hā uvā, iṭ sithi iḍā*; *dī.* 20, *ut.* 3, *mā.* 34, *bī.*; 31).
 
-**Ātharvaṇam:** "Pour round the pressed Soma—he is the supreme oblation, running into the vat in the waters; they have pressed Soma with stones; flow round now through the sheep's wool, unharmed and most fragrant; in the pressed drink with waters they mix the sweet juice with milk for the higher (offering)." (*dī.* 124, *ut.* 9, *mā.* 57, *dhe.*; 32).
+**Ātharvaṇam:** "Pour the pressed Soma all around. He is the highest offering, the manly one who raced amid the waters. He pressed Soma with stones. Now flow all around, unharmed and more fragrant, as the wool strains you. We delight in the drink, mixing you with milk in the waters of the pressing." (*dī.* 124, *ut.* 9, *mā.* 57, *dhe.*; 32).
 
-**Apatyam & Śākaravarṇam:** Two melodic settings of *arṣā soma dyumattamaḥ* ("Stream forth, O most brilliant Soma, roaring into the vats, sitting in the forest womb; pure for Indra, Vāyu, Varuṇa, and the Maruts, flow to Viṣṇu; granting offspring to us, flow thousandfold!"). (*dī.* 22, *ut.* 9, *mā.* 21, *jha*, 33; *dī.* 19, *ut.* 2, *mā.* 16, *ṭhū*, 34).
+**Apatyam & Śākaravarṇam:** Two melodic settings of *arṣā soma dyumattamaḥ* ("Flow, most brilliant Soma, roaring into the vats, settling in your seat among the wooden vessels. Let the watery Soma drops flow for Indra, Vāyu, Varuṇa, the Maruts and Viṣṇu. Give our children nourishment, O Soma. Flow clear for us from every side, bringing a thousandfold supply!"). (*dī.* 22, *ut.* 9, *mā.* 21, *jha*, 33; *dī.* 19, *ut.* 2, *mā.* 16, *ṭhū*, 34).
 
-**Rathantare:** (1) "At every sacrifice for Agni, with every song for vigor, let us praise our immortal Jātavedas like a dear friend—dear friend, son of strength, enduring, that he may give the great gift, aid in battles, furtherer, protector now!" (*dī.* 26, *ut.* 3, *mā.* 14, *gī.*; 3). (2) "When you were born foremost, O Maghavan, for Vṛtra-slaying, you spread out the earth and propped up the sky; then your sacrifice was born, then song and sacred chant, then you surpassed all that is born and to be born; you cooked the well-matured (milk), caused the sun to mount the sky, heat the *gharma* cauldron with well-turned praises, pleasing to the praise-loving great one!" (*dī.* 21, *ut.* 3, *mā.* 19, *go.*; 36).
+**Rathantare:** (1) "At every sacrifice for Agni, with every song for vigor, let us praise our immortal Jātavedas like a dear friend—dear friend, son of strength, who favors us. Let us give the offering. May he aid us in contests, help us grow and guard our bodies!" (*dī.* 26, *ut.* 3, *mā.* 14, *gī.*; 3). (2) "When you were born, peerless Maghavan, to slay Vṛtra, you spread out the earth and propped up heaven. Then your sacrifice was born, then the song and the acclamation. You surpass all that is born and all yet to be born. You made ripe milk flow in the unripe cows and raised the sun into the sky. With fine verses heat the great chant like the *gharma* drink, pleasing to the lover of song!" (*dī.* 21, *ut.* 3, *mā.* 19, *go.*; 36).
 
-**Bṛhatsāma:** "In the great drinking of the intoxicating (draft), as from a vessel, may the exhilarating bull, the drop, be yours, O Indra, a prize-winning steed! Ours be your exhilarating, swift, choicest drops, O powerful Indra, prize-winner, battle-conqueror! You are indeed a hero, winner, quickener of the mortal's chariot, overpowering the Dasyu's host with burning bowl!" (*dī.* 37, *ut.* 6, *mā.* 27, *jhe.*; 37).
+**Bṛhatsāma:** "Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot." (*dī.* 37, *ut.* 6, *mā.* 27, *jhe.*; 37).
 
-**Rathantaram (opening):** "To this one longing to drink, bring forward the Soma for the knowing one, the swift-going, sacrifice-attaining one—pour in, O priests! Come hither to him with Soma drafts, most Soma-drinking, with vessels of the pressed residue, Indra with the pressed drops..."
+**Rathantaram, opening.** “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops…”
 
 ### Explanation
 
@@ -596,13 +664,15 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Rathantaram (completed):** "...Yes, to him, O *adhvaryu*, bring forward the pressed juice of this Soma; surely he will overcome the arrogant and the reviler, he the self-ruler!" (*dī.* 23, *u.* *na*, *mā.* 22, *ḍā.*; 35).
+**Rathantaram (completed):** "...O officiating priest, bring the pressed juice for him, for him alone! Surely he will cry down the curse of this defiant foe whom he must conquer." (*dī.* 23, *u.*, *mā.* 22, *ḍā.*; 35).
 
-**Caturthasvare (1):** *Yaj jāyathā apūrvya...* ("When you were born foremost, O Maghavan...") chanted in the *caturtha* ("fourth") *svara* with the *stobha* refrain *au’3ho hā’2iyā au’3ho ... au’3hovāhāuvā’3*. (*dī.* 23, *ut.* *na*, *mā.* 29, *ro*; 39).
+**First chant in the fourth tone.** “When you were born, peerless and bountiful one, to slay Vṛtra, you spread the earth out and propped up the sky. Then your sacrifice was born, then the song of praise and the ritual cry. Then you mastered all that had been born and all that was yet to be. You brought ripe milk out of the unripe cows. You raised the sun into heaven. Heat the chant with well-turned verses like a vessel of hot milk, a great chant welcome to the lover of songs.” The refrain runs *au’3ho hā’2iyā au’3ho … au’3hovāhāuvā’3* (*dī.* 23, *ut.* *na*, *mā.* 29, *ro*, 39).
 
-**Caturthasvaraḥ (2):** "Stream forth the sweet juice for the pressing—mortal praises that word; drive away the niggardly wolf, strike down Makha! Moving round in the fleece, like a child on the lap of its mothers, like a lover to the maiden, it sits upon the wooden womb. Stream forth power and strength, propping up both worlds; tawny, moving in the strainer, he sits in the ordered womb—(*payaḥ*, milk)!" (*dī.* 25, *ut.* *na*, *mā.* 29, *ro*; 40).
+**Caturthasvaraḥ (2):** "A mortal desires that word for the presser of the juice. Strike away the unhelpful dog, as the Bhṛgus struck Makha! The kinsman clothed himself in a garment like a child in his parents’ embrace. He ran like a lover to a woman, like a bridegroom to take his place. That hero who brings skill to fruition and held heaven and earth apart, the tawny one, clothed himself in the filter like a wise maker taking his seat. Milk!" (*dī.* 25, *ut.* *na*, *mā.* 29, *ro*; 40).
 
-**Dvitīyasvare & Vāyuḥ:** *Matsy ā pāyi te mahaḥ...* ("In the great drinking of the intoxicating draft...") and *ayaṃ pūṣā rayir bhagaḥ* ("This Pūṣan, wealth and fortune, Soma being purified streams forth, lord of all existence; he looked forth upon both worlds!") chanted in the *dvitīya* ("second") *svara* with *hoi (triḥ) hāuhāuhāu* and *eauhovādīśāḥ*. (*dī.* 54, *ut.* 24, *mā.* 152, *dhā*; 49).
+**Second tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 54, *ut.* 24, *mā.* 152, *dhā*, 49).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain is *hoi* three times, *hāuhāuhāu*, then *eauhovādīśāḥ*.
 
 ### Explanation
 
@@ -612,7 +682,7 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Dvitīyasvare (continued):** "Together the dear (streams) have lowed like cows in exhilaration, vigorous; the Soma drops prepare the paths, purifying, surging! Bring us, O most vigorous, purifying, famous (Soma), by whom we may win wealth across the five peoples!" (*hoi [triḥ] hāuhāuhāu, eauhovādīśāḥ*).
+**Second tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hoi* three times, *hāuhāuhāu*, *eauhovādīśāḥ*).
 
 ### Explanation
 
@@ -622,7 +692,11 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Dvitīyasvare (finale) & Tṛtīyasvare:** Closes the preceding chant (*dī.* 43, *ut.* 24, *mā.* 155, *ghu.*; 42), then chants *matsy ā pāyi te mahaḥ...* and *ayaṃ pūṣā rayir bhagaḥ* in the *tṛtīya* ("third") *svara* with the *stobha* refrain *ehāu auho’2 ... hovavā’23hoi* (*dī.* 55, *ut.* 3, *mā.* 40, *bau.*; 43).
+**Close of the second tone.** “Milk!” (*dī.* 43, *ut.* 24, *mā.* 155, *ghu.*, 42).
+
+**Third tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 55, *ut.* 3, *mā.* 40, *bau.*, 43).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain runs *ehāu auho’2 … hovavā’23hoi*.
 
 ### Explanation
 
@@ -632,7 +706,7 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Tṛtīyasvare (continued):** "Together the dear (streams) have lowed... Bring us, O most vigorous, purifying, famous (Soma), by whom we may win wealth across the five peoples!" (*hovavā’23hoi, hasthiiḍāpayā’2345ḥ*; *dī.* 57, *ut.* 3, *mā.* 47, *ge ca*; 44).
+**Third tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hovavā’23hoi, hasthiiḍāpayā’2345ḥ*, *dī.* 57, *ut.* 3, *mā.* 47, *ge ca*, 44).
 
 ### Explanation
 
@@ -642,29 +716,33 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Prathamasvare:** Chants *prati yasmai pipīṣate* (three verses) and *sutāso madhumattamāḥ* ("The pressed, sweetest Somas have flowed through the strainer to Indra for exhilaration; the drop is purified for Indra—so spoke the gods; lord of speech, he strives in sacrifice, of all...") in the *prathama* ("first") *svara* with *hāu* and *eauhovādīśāḥ* (*dī.* 41, *ut.* 24, *mā.* 52, *ghā*; *dī.* 43, *ut.* 24, *mā.* 52, *ḍhā*, 45).
+**Prathamasvare.** Two chants in the first tone. “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops. Adhvaryu, bring the pressed draught to him, to him alone. May he drown out the curse of this defiant foe whom he must conquer.” (*dī.* 41, *ut.* 24, *mā.* 52, *ghā*).
 
-**Bhrāja (Asya pratnam):** "The unaging ones milked forth his ancient splendor—bright milk, the thousand-winning seer; this sunlike beacon runs to the seven streams of heaven; this one stands above all purifying beings, god Soma our sun!" (*dī.* 19, *ut.* 7, *mā.* 6, *tho.*).
+“The sweetest pressed Soma juices, gladdening Indra, have streamed through the strainer. Let your exhilaration reach the gods. ‘The drop flows clear for Indra,’ the gods said. The lord of speech takes delight in sacrifice, master of all strength. He flows clear in a thousand streams, an ocean stirring speech, lord of riches and friend of Indra day after day.” (*hāu*, *eauhovādīśāḥ*, *dī.* 43, *ut.* 24, *mā.* 52, *ḍhā*, 45).
 
-**Mahādivākīrtyāni:** "Radiant, great, let him drink the Soma-sweetness, placing unharmed lifespan in the lord of sacrifice; wind-sped, he guards by himself, nourishes offspring, and shines manifoldly. Radiant, great, well-nourished, prize-winningest, ordinance of heaven, supporter, set in truth; foe-slayer, Vṛtra-slayer, Dasyu-slayer—light was born, Asura-slayer, rival-slayer! This supreme light of lights is called all-conquering, wealth-winning, great; all-radiant, shining, mighty sun for seeing—far has his power and unshaken might spread!" (*dī.* 37, *ut.* 6, *mā.* 9, *ḍo.*; 49).
+**Bhrāja (Asya pratnam):** "Following his ancient radiance, the bold ones milked the bright milk, the seer who wins a thousand. Visible like the sun, he runs through the lakes and up the seven slopes to heaven. As he flows clear, this god Soma stands above all worlds like the sun." (*dī.* 19, *ut.* 7, *mā.* 6, *tho.*).
+
+**Mahādivākīrtyāni:** "Radiant, great, let him drink the Soma-sweetness, placing unharmed lifespan in the lord of sacrifice; wind-sped, he guards by himself, nourishes offspring, and shines manifoldly. Radiant, great, well sustained, foremost in winning prizes, ordinance of heaven, supporter, set in truth; foe-slayer, Vṛtra-slayer, Dasyu-slayer—light was born, Asura-slayer, rival-slayer! This supreme light of lights is called all-conquering, wealth-winning, great; all-radiant, shining, mighty sun for seeing—far has his power and unshaken might spread!" (*dī.* 37, *ut.* 6, *mā.* 9, *ḍo.*; 49).
 
 **Indraḥ / Baṇ mahām̐ asi:** Two triplets: (1) *tavāhaṃ soma rāraṇa* ("In your friendship, O Soma, I delight day by day; help me across the enclosures, tawny one; day and night milking from your udder, like birds we have flown past the scorching sun!"; tally 49); and (2) *baṇ mahām̐ asi sūrya* ("Truly great are you, O Sūrya, truly great, O Āditya; most praiseworthy is your greatness, great god are you; by your fame and greatness, priest of the gods, unharmed pervasive light!"; tally 50).
 
-**Indram id devatātaye:** "Indra for worship of the gods, Indra in the advancing sacrifice, Indra in battle we invoke, Indra for winning wealth; Indra by greatness spread out both worlds, Indra made the sun shine; in Indra all beings are held, in Indra the roaring drops!" (tally 51).
+**Indram id devatātaye:** "Indra for worship of the gods, Indra in the advancing sacrifice, Indra in battle we invoke, Indra for winning wealth; Indra in his greatness filled both worlds with power, Indra made the sun shine; in Indra all beings are held, in Indra the roaring drops!" (tally 51).
 
-**Śrāyanta iva sūryam:** "Like those resorting to the sun, all enjoy Indra's wealth, born by his might; we contemplate our share—praise the giver of gifts, auspicious are Indra's bounties; the mortal who fulfills his desire shines, inciting his mind to giving!" (tally 53).
+**Śrāyanta iva sūryam:** "Like those resorting to the sun, all enjoy Indra's wealth, born by his might; we contemplate our share—praise the giver of gifts, auspicious are Indra's bounties; he never thwarts the worshipper’s desire, stirring his mind to give!" (tally 53).
 
-**Vikarṇāni:** "O Indra, bring us resolve as a father to his sons; teach us in this, O much-invoked one, may we attain living light! Let not unknown, ill-minded foes or malevolent ones tread us down; with you may we cross all waters, mightier than heroes!" (tally 53).
+**Vikarṇāni:** "Indra, bring us resolve as a father does for his sons. Help us on this journey, much-invoked one. May we reach the light alive! May no unknown, ill-intentioned bands trample us. With you, O hero, we cross the slopes and the ever-flowing waters." (tally 53).
 
-**Purojitī vo andhasaḥ:** "With the foremost pressing of your juice, for the son of the intoxicating one—strike down the niggardly wolf, friends of long-lived speech; he who with purifying stream flows pressed, like a swift steed, drives away the godless, Soma all-knowing for sacrifice!" (tally 54).
+**Purojitī vo andhasaḥ.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (54).
 
-**Śrāyanta iva sūryam (second setting) & Ābhrājam:** A second melodic setting of *śrāyanta iva sūryam* (tally 55) and the *Ābhrāja* chant on *pari svāno giriṣṭhāḥ* ("Pressed round, mountain-dwelling Soma flowed in the strainer; you are sage, you are seer, sweet-born juice; in you all united gods ate the drink, all-sustaining in exhilarations!", tally 55).
+**Śrāyanta iva sūryam (second setting) & Ābhrājam:** A second melodic setting of *śrāyanta iva sūryam* (tally 55) and the *Ābhrāja* chant on *pari svāno giriṣṭhāḥ* ("Resounding all around, mountain-dwelling Soma flowed through the strainer; you are sage, you are seer, sweet-born juice; in you all the gods together found their drink. You are always present in their delights!", tally 55).
 
-**Dvitīyasyārdha-prapāṭhakaḥ — Agner vratam:** "In your high-born juice, dwelling in heaven and receiving earth, fierce shelter of great fame; gain for Indra and Vāyu, Varuṇa and the Maruts, wide-room-finder, flow forth! With this all noble glories of men, winning..." (*viśvasya jagato jyotiḥ*, tally 56).
+**Second half of the recitation. Agni’s vow.** “High in heaven your juice was born. I receive it here on earth, a mighty shelter and great renown. Finder of open space, flow round for us, for Indra who deserves worship, for Varuṇa and the Maruts. By this may we win all the noble splendours of men that we seek. Light of the whole moving world!” (56).
 
-**Bhāse:** Two triplets in the *Bhāsa* melody: *mūrdhānaṃ divo aratiṃ pṛthivyāḥ* (Vaiśvānara Agni, head of heaven and steward of earth, tally 57) and *purojitī vo andhasaḥ* (Soma, tally 58).
+**Bhāse.** “The gods brought forth Agni Vaiśvānara, head of heaven, steward of earth, born in truth, seer, sovereign and guest of the peoples, a vessel at their mouths. Immortal one, all the gods cried out to you at birth as to an infant. By your designs they attained immortality, Vaiśvānara, when you shone between your parents. They hailed the navel of sacrifices, the seat of riches, the great summons. The gods brought forth Vaiśvānara, charioteer of the rites, beacon of sacrifice.” (57).
 
-**Rathantaram (opening):** *Tavāhaṃ soma rāraṇa* ("In your friendship, O Soma, I delight...") chanted in *Rathantara* form.
+“Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (58).
+
+**Rathantaram.** “In your friendship, Soma, I delight day by day, O drop. Many things beset me, tawny one. Help me and cross those barriers. By night and by day, Soma, I draw milk at your udder, tawny one. Like birds we have flown beyond the sun that burns with heat.”
 
 ### Explanation
 
@@ -674,7 +752,25 @@ This section heading introduces the *Saṃvatsaraparva*, the second division of 
 
 ### Meaning
 
-**Rathantaram (tally), Bṛhatsāma, Rathantaram (Parīto ṣiñcatā), Revatyaḥ, Bṛhatsāma (Tvam agne), Vārkajambhādyam, Vārkajambhottaram, Rājāmam, Pañcanidhana Vāmadevyam, and two copies of Svāśirāmarka:** Completes `6.58` (`6.58` tally 56), chants *Bṛhatsāma* on *purojitī vo andhasaḥ* (tally 60), *Rathantaram* on *parīto ṣiñcatā sutam* (tally 61), *Revatyaḥ* on *revatīr naḥ sadhamāda indre santu* ("May wealthy feasts in Indra be ours, full of strength and cattle...", tally 62), *Bṛhatsāma* on *tvam agne yajñānāṃ hotā* ("You, O Agni, are the Hotṛ of sacrifices...", tally 63), *Vārkajambhādya* on *abhi somāsa āyavaḥ* (tally 64), *Vārkajambhottara* on *parīto ṣiñcatā sutam* (tally 65), *Rājāma* ("That indeed in the worlds was highest, whence the fierce, brilliant-spirited one was born...", tally 66), the five-*nidhana* *Vāmadevya* on *trikadrukeṣu mahiṣo yavāśiram* ("At the Trikadruka rites the mighty bull drank the barley-mixed Soma...", tally 67), and two copies of *Svāśirāmarka* on *pari svāno giriṣṭhāḥ* (tally 68).
+The opening tally closes the preceding *Rathantara* (56).
+
+**Bṛhatsāma.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (60).
+
+**Rathantaram.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (61).
+
+**Revatyaḥ.** “May we have rich gatherings with Indra, full of strength and food, in which we can rejoice. One such as you, harnessed by your own will, acts boldly for the singers. You set things moving like the axle of two wheels. When you answer the singers’ service and desire, O lord of a hundred powers, you set things moving by your powers like an axle.” (62).
+
+**Bṛhatsāma.** “Agni, the gods have placed you among humankind as the invoking priest of all sacrifices. With your gladdening tongues at our rite, bring the great gods here and worship them. Wise one, you know the roads and the paths straight to heaven, Agni of good counsel at the sacrifices.” (63).
+
+**First Vārkajambha.** “The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order.” (64).
+
+**Second Vārkajambha.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (65).
+
+**Rājāma.** “That was foremost among the worlds, the source from which the fierce one of blazing manhood was born. As soon as he was born he drove off his enemies. All his companions rejoice with him. Growing in strength, mighty in force, he strikes fear into the Dāsa as his foe. He has won what breathes and what does not. At your feasts they have brought their offerings together. All entrust their resolve to you when your companions gather twice and three times. Mingle the sweet with the sweet. With sweetness fight for the sweet draught.” The chant closes with the calls to speech, Iḍā, heaven and great light (66).
+
+**Vāmadevya with five endings.** “At the three Kadruka rites the mighty bull, strong in force, drank his fill of Soma mixed with barley, pressed with Viṣṇu, as he wished. It gladdened the great, far-reaching one to do a mighty deed. Born with resolve and strength, you grew in valour. You overcame foes and looked out over the peoples. You gave the singer his desired wealth. Then in battle the brilliant one overpowered Krivi by force. He filled heaven and earth with his might and grew. He took one share into his belly and left the other over. May the true god, the drop, attend the true god Indra.” The close invokes what moves and what stands still, the great and the lovely (67).
+
+**Svāśirāmarka, sung twice.** “This one, this one! Resounding all around, mountain-dwelling Soma streamed through the strainer. You are the inspired poet, you are the seer, sweetness born from the juice. In you all the gods together have found their drink. In exhilaration you sustain all.” (68).
 
 ### Explanation
 
@@ -694,7 +790,19 @@ This entry repeats `6.52` verbatim in the Sanskrit Wikisource compilation, begin
 
 ### Meaning
 
-**Rathantaram, Ajjovairūpam, Ātharvaṇam, Apatyam, Śākaravarṇam, two Rathantaras, Bṛhatsāma, and Rathantaram opening:** Identical to `6.53`.
+**Rathantaram:** "Om. O Soma, as your stream runs clear you clothe yourself in water and rush on. Giver of treasures, you sit in the womb of sacred order, a spring, a golden god. Milking the heavenly udder for its precious honey, he took his ancient seat. Cleansed by men, far-seeing prizewinner, you flow to the support to which one turns for counsel." (*ovā, hāuvā*; *dī.* 25, *ut.* 3, *mā.* 16, *bū.*; 30).
+
+**Ajjovairūpam:** "The swift Soma drops flow clear, bringing intoxicating joy. Sages on the crest of the ocean, they exhilarate us and drip delight. The purifying one crossed the ocean on a wave, a king, a god, the great sacred order. Flow according to the ordinance of Mitra and Varuṇa, setting the great sacred order in motion!" (*hā hā uvā, iṭ sithi iḍā*; *dī.* 20, *ut.* 3, *mā.* 34, *bī.*; 31).
+
+**Ātharvaṇam:** "Pour the pressed Soma all around. He is the highest offering, the manly one who raced amid the waters. He pressed Soma with stones. Now flow all around, unharmed and more fragrant, as the wool strains you. We delight in the drink, mixing you with milk in the waters of the pressing." (*dī.* 124, *ut.* 9, *mā.* 57, *dhe.*; 32).
+
+**Apatyam & Śākaravarṇam:** Two melodic settings of *arṣā soma dyumattamaḥ* ("Flow, most brilliant Soma, roaring into the vats, settling in your seat among the wooden vessels. Let the watery Soma drops flow for Indra, Vāyu, Varuṇa, the Maruts and Viṣṇu. Give our children nourishment, O Soma. Flow clear for us from every side, bringing a thousandfold supply!"). (*dī.* 22, *ut.* 9, *mā.* 21, *jha*, 33; *dī.* 19, *ut.* 2, *mā.* 16, *ṭhū*, 34).
+
+**Rathantare:** (1) "At every sacrifice for Agni, with every song for vigor, let us praise our immortal Jātavedas like a dear friend—dear friend, son of strength, who favors us. Let us give the offering. May he aid us in contests, help us grow and guard our bodies!" (*dī.* 26, *ut.* 3, *mā.* 14, *gī.*; 3). (2) "When you were born, peerless Maghavan, to slay Vṛtra, you spread out the earth and propped up heaven. Then your sacrifice was born, then the song and the acclamation. You surpass all that is born and all yet to be born. You made ripe milk flow in the unripe cows and raised the sun into the sky. With fine verses heat the great chant like the *gharma* drink, pleasing to the lover of song!" (*dī.* 21, *ut.* 3, *mā.* 19, *go.*; 36).
+
+**Bṛhatsāma:** "Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot." (*dī.* 37, *ut.* 6, *mā.* 27, *jhe.*; 37).
+
+**Rathantaram, opening.** “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops…”
 
 ### Explanation
 
@@ -704,7 +812,15 @@ This entry repeats `6.53` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Rathantaram (completed), two Caturthasvara chants, Dvitīyasvare & Vāyuḥ:** Identical to `6.54`.
+**Rathantaram (completed):** "...O officiating priest, bring the pressed juice for him, for him alone! Surely he will cry down the curse of this defiant foe whom he must conquer." (*dī.* 23, *u.*, *mā.* 22, *ḍā.*; 35).
+
+**First chant in the fourth tone.** “When you were born, peerless and bountiful one, to slay Vṛtra, you spread the earth out and propped up the sky. Then your sacrifice was born, then the song of praise and the ritual cry. Then you mastered all that had been born and all that was yet to be. You brought ripe milk out of the unripe cows. You raised the sun into heaven. Heat the chant with well-turned verses like a vessel of hot milk, a great chant welcome to the lover of songs.” The refrain runs *au’3ho hā’2iyā au’3ho … au’3hovāhāuvā’3* (*dī.* 23, *ut.* *na*, *mā.* 29, *ro*, 39).
+
+**Caturthasvaraḥ (2):** "A mortal desires that word for the presser of the juice. Strike away the unhelpful dog, as the Bhṛgus struck Makha! The kinsman clothed himself in a garment like a child in his parents’ embrace. He ran like a lover to a woman, like a bridegroom to take his place. That hero who brings skill to fruition and held heaven and earth apart, the tawny one, clothed himself in the filter like a wise maker taking his seat. Milk!" (*dī.* 25, *ut.* *na*, *mā.* 29, *ro*; 40).
+
+**Second tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 54, *ut.* 24, *mā.* 152, *dhā*, 49).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain is *hoi* three times, *hāuhāuhāu*, then *eauhovādīśāḥ*.
 
 ### Explanation
 
@@ -714,7 +830,7 @@ This entry repeats `6.54` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dvitīyasvare (continued):** Identical to `6.55`.
+**Second tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hoi* three times, *hāuhāuhāu*, *eauhovādīśāḥ*).
 
 ### Explanation
 
@@ -724,7 +840,11 @@ This entry repeats `6.55` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dvitīyasvare (finale) & Tṛtīyasvare:** Identical to `6.56`.
+**Close of the second tone.** “Milk!” (*dī.* 43, *ut.* 24, *mā.* 155, *ghu.*, 42).
+
+**Third tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 55, *ut.* 3, *mā.* 40, *bau.*, 43).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain runs *ehāu auho’2 … hovavā’23hoi*.
 
 ### Explanation
 
@@ -734,7 +854,7 @@ This entry repeats `6.56` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Tṛtīyasvare (continued):** Identical to `6.57`.
+**Third tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hovavā’23hoi, hasthiiḍāpayā’2345ḥ*, *dī.* 57, *ut.* 3, *mā.* 47, *ge ca*, 44).
 
 ### Explanation
 
@@ -744,7 +864,33 @@ This entry repeats `6.57` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Prathamasvare, Bhrāja, Mahādivākīrtyāni, Indra/Baṇ mahām̐ asi, Indram id devatātaye, Śrāyanta iva sūryam, Vikarṇāni, Purojitī vo andhasaḥ, Ābhrājam, Agner vratam, Bhāse, and Rathantaram opening:** Identical to `6.58`.
+**Prathamasvare.** Two chants in the first tone. “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops. Adhvaryu, bring the pressed draught to him, to him alone. May he drown out the curse of this defiant foe whom he must conquer.” (*dī.* 41, *ut.* 24, *mā.* 52, *ghā*).
+
+“The sweetest pressed Soma juices, gladdening Indra, have streamed through the strainer. Let your exhilaration reach the gods. ‘The drop flows clear for Indra,’ the gods said. The lord of speech takes delight in sacrifice, master of all strength. He flows clear in a thousand streams, an ocean stirring speech, lord of riches and friend of Indra day after day.” (*hāu*, *eauhovādīśāḥ*, *dī.* 43, *ut.* 24, *mā.* 52, *ḍhā*, 45).
+
+**Bhrāja (Asya pratnam):** "Following his ancient radiance, the bold ones milked the bright milk, the seer who wins a thousand. Visible like the sun, he runs through the lakes and up the seven slopes to heaven. As he flows clear, this god Soma stands above all worlds like the sun." (*dī.* 19, *ut.* 7, *mā.* 6, *tho.*).
+
+**Mahādivākīrtyāni:** "Radiant, great, let him drink the Soma-sweetness, placing unharmed lifespan in the lord of sacrifice; wind-sped, he guards by himself, nourishes offspring, and shines manifoldly. Radiant, great, well sustained, foremost in winning prizes, ordinance of heaven, supporter, set in truth; foe-slayer, Vṛtra-slayer, Dasyu-slayer—light was born, Asura-slayer, rival-slayer! This supreme light of lights is called all-conquering, wealth-winning, great; all-radiant, shining, mighty sun for seeing—far has his power and unshaken might spread!" (*dī.* 37, *ut.* 6, *mā.* 9, *ḍo.*; 49).
+
+**Indraḥ / Baṇ mahām̐ asi:** Two triplets: (1) *tavāhaṃ soma rāraṇa* ("In your friendship, O Soma, I delight day by day; help me across the enclosures, tawny one; day and night milking from your udder, like birds we have flown past the scorching sun!"; tally 49); and (2) *baṇ mahām̐ asi sūrya* ("Truly great are you, O Sūrya, truly great, O Āditya; most praiseworthy is your greatness, great god are you; by your fame and greatness, priest of the gods, unharmed pervasive light!"; tally 50).
+
+**Indram id devatātaye:** "Indra for worship of the gods, Indra in the advancing sacrifice, Indra in battle we invoke, Indra for winning wealth; Indra in his greatness filled both worlds with power, Indra made the sun shine; in Indra all beings are held, in Indra the roaring drops!" (tally 51).
+
+**Śrāyanta iva sūryam:** "Like those resorting to the sun, all enjoy Indra's wealth, born by his might; we contemplate our share—praise the giver of gifts, auspicious are Indra's bounties; he never thwarts the worshipper’s desire, stirring his mind to give!" (tally 53).
+
+**Vikarṇāni:** "Indra, bring us resolve as a father does for his sons. Help us on this journey, much-invoked one. May we reach the light alive! May no unknown, ill-intentioned bands trample us. With you, O hero, we cross the slopes and the ever-flowing waters." (tally 53).
+
+**Purojitī vo andhasaḥ.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (54).
+
+**Śrāyanta iva sūryam (second setting) & Ābhrājam:** A second melodic setting of *śrāyanta iva sūryam* (tally 55) and the *Ābhrāja* chant on *pari svāno giriṣṭhāḥ* ("Resounding all around, mountain-dwelling Soma flowed through the strainer; you are sage, you are seer, sweet-born juice; in you all the gods together found their drink. You are always present in their delights!", tally 55).
+
+**Second half of the recitation. Agni’s vow.** “High in heaven your juice was born. I receive it here on earth, a mighty shelter and great renown. Finder of open space, flow round for us, for Indra who deserves worship, for Varuṇa and the Maruts. By this may we win all the noble splendours of men that we seek. Light of the whole moving world!” (56).
+
+**Bhāse.** “The gods brought forth Agni Vaiśvānara, head of heaven, steward of earth, born in truth, seer, sovereign and guest of the peoples, a vessel at their mouths. Immortal one, all the gods cried out to you at birth as to an infant. By your designs they attained immortality, Vaiśvānara, when you shone between your parents. They hailed the navel of sacrifices, the seat of riches, the great summons. The gods brought forth Vaiśvānara, charioteer of the rites, beacon of sacrifice.” (57).
+
+“Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (58).
+
+**Rathantaram.** “In your friendship, Soma, I delight day by day, O drop. Many things beset me, tawny one. Help me and cross those barriers. By night and by day, Soma, I draw milk at your udder, tawny one. Like birds we have flown beyond the sun that burns with heat.”
 
 ### Explanation
 
@@ -754,7 +900,25 @@ This entry repeats `6.58` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Rathantaram (tally), Bṛhatsāma, Rathantaram, Revatyaḥ, Bṛhatsāma (Tvam agne), Vārkajambhādyam, Vārkajambhottaram, Rājāmam, Pañcanidhana Vāmadevyam, and two copies of Svāśirāmarka:** Identical to `6.59`.
+The opening tally closes the preceding *Rathantara* (56).
+
+**Bṛhatsāma.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (60).
+
+**Rathantaram.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (61).
+
+**Revatyaḥ.** “May we have rich gatherings with Indra, full of strength and food, in which we can rejoice. One such as you, harnessed by your own will, acts boldly for the singers. You set things moving like the axle of two wheels. When you answer the singers’ service and desire, O lord of a hundred powers, you set things moving by your powers like an axle.” (62).
+
+**Bṛhatsāma.** “Agni, the gods have placed you among humankind as the invoking priest of all sacrifices. With your gladdening tongues at our rite, bring the great gods here and worship them. Wise one, you know the roads and the paths straight to heaven, Agni of good counsel at the sacrifices.” (63).
+
+**First Vārkajambha.** “The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order.” (64).
+
+**Second Vārkajambha.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (65).
+
+**Rājāma.** “That was foremost among the worlds, the source from which the fierce one of blazing manhood was born. As soon as he was born he drove off his enemies. All his companions rejoice with him. Growing in strength, mighty in force, he strikes fear into the Dāsa as his foe. He has won what breathes and what does not. At your feasts they have brought their offerings together. All entrust their resolve to you when your companions gather twice and three times. Mingle the sweet with the sweet. With sweetness fight for the sweet draught.” The chant closes with the calls to speech, Iḍā, heaven and great light (66).
+
+**Vāmadevya with five endings.** “At the three Kadruka rites the mighty bull, strong in force, drank his fill of Soma mixed with barley, pressed with Viṣṇu, as he wished. It gladdened the great, far-reaching one to do a mighty deed. Born with resolve and strength, you grew in valour. You overcame foes and looked out over the peoples. You gave the singer his desired wealth. Then in battle the brilliant one overpowered Krivi by force. He filled heaven and earth with his might and grew. He took one share into his belly and left the other over. May the true god, the drop, attend the true god Indra.” The close invokes what moves and what stands still, the great and the lovely (67).
+
+**Svāśirāmarka, sung twice.** “This one, this one! Resounding all around, mountain-dwelling Soma streamed through the strainer. You are the inspired poet, you are the seer, sweetness born from the juice. In you all the gods together have found their drink. In exhilaration you sustain all.” (68).
 
 ### Explanation
 
@@ -774,7 +938,19 @@ This entry repeats `6.52` verbatim in the Sanskrit Wikisource compilation, begin
 
 ### Meaning
 
-**Rathantaram, Ajjovairūpam, Ātharvaṇam, Apatyam, Śākaravarṇam, two Rathantaras, Bṛhatsāma, and Rathantaram opening:** Identical to `6.53`.
+**Rathantaram:** "Om. O Soma, as your stream runs clear you clothe yourself in water and rush on. Giver of treasures, you sit in the womb of sacred order, a spring, a golden god. Milking the heavenly udder for its precious honey, he took his ancient seat. Cleansed by men, far-seeing prizewinner, you flow to the support to which one turns for counsel." (*ovā, hāuvā*; *dī.* 25, *ut.* 3, *mā.* 16, *bū.*; 30).
+
+**Ajjovairūpam:** "The swift Soma drops flow clear, bringing intoxicating joy. Sages on the crest of the ocean, they exhilarate us and drip delight. The purifying one crossed the ocean on a wave, a king, a god, the great sacred order. Flow according to the ordinance of Mitra and Varuṇa, setting the great sacred order in motion!" (*hā hā uvā, iṭ sithi iḍā*; *dī.* 20, *ut.* 3, *mā.* 34, *bī.*; 31).
+
+**Ātharvaṇam:** "Pour the pressed Soma all around. He is the highest offering, the manly one who raced amid the waters. He pressed Soma with stones. Now flow all around, unharmed and more fragrant, as the wool strains you. We delight in the drink, mixing you with milk in the waters of the pressing." (*dī.* 124, *ut.* 9, *mā.* 57, *dhe.*; 32).
+
+**Apatyam & Śākaravarṇam:** Two melodic settings of *arṣā soma dyumattamaḥ* ("Flow, most brilliant Soma, roaring into the vats, settling in your seat among the wooden vessels. Let the watery Soma drops flow for Indra, Vāyu, Varuṇa, the Maruts and Viṣṇu. Give our children nourishment, O Soma. Flow clear for us from every side, bringing a thousandfold supply!"). (*dī.* 22, *ut.* 9, *mā.* 21, *jha*, 33; *dī.* 19, *ut.* 2, *mā.* 16, *ṭhū*, 34).
+
+**Rathantare:** (1) "At every sacrifice for Agni, with every song for vigor, let us praise our immortal Jātavedas like a dear friend—dear friend, son of strength, who favors us. Let us give the offering. May he aid us in contests, help us grow and guard our bodies!" (*dī.* 26, *ut.* 3, *mā.* 14, *gī.*; 3). (2) "When you were born, peerless Maghavan, to slay Vṛtra, you spread out the earth and propped up heaven. Then your sacrifice was born, then the song and the acclamation. You surpass all that is born and all yet to be born. You made ripe milk flow in the unripe cows and raised the sun into the sky. With fine verses heat the great chant like the *gharma* drink, pleasing to the lover of song!" (*dī.* 21, *ut.* 3, *mā.* 19, *go.*; 36).
+
+**Bṛhatsāma:** "Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot." (*dī.* 37, *ut.* 6, *mā.* 27, *jhe.*; 37).
+
+**Rathantaram, opening.** “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops…”
 
 ### Explanation
 
@@ -784,7 +960,15 @@ This entry repeats `6.53` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Rathantaram (completed), two Caturthasvara chants, Dvitīyasvare & Vāyuḥ:** Identical to `6.54`.
+**Rathantaram (completed):** "...O officiating priest, bring the pressed juice for him, for him alone! Surely he will cry down the curse of this defiant foe whom he must conquer." (*dī.* 23, *u.*, *mā.* 22, *ḍā.*; 35).
+
+**First chant in the fourth tone.** “When you were born, peerless and bountiful one, to slay Vṛtra, you spread the earth out and propped up the sky. Then your sacrifice was born, then the song of praise and the ritual cry. Then you mastered all that had been born and all that was yet to be. You brought ripe milk out of the unripe cows. You raised the sun into heaven. Heat the chant with well-turned verses like a vessel of hot milk, a great chant welcome to the lover of songs.” The refrain runs *au’3ho hā’2iyā au’3ho … au’3hovāhāuvā’3* (*dī.* 23, *ut.* *na*, *mā.* 29, *ro*, 39).
+
+**Caturthasvaraḥ (2):** "A mortal desires that word for the presser of the juice. Strike away the unhelpful dog, as the Bhṛgus struck Makha! The kinsman clothed himself in a garment like a child in his parents’ embrace. He ran like a lover to a woman, like a bridegroom to take his place. That hero who brings skill to fruition and held heaven and earth apart, the tawny one, clothed himself in the filter like a wise maker taking his seat. Milk!" (*dī.* 25, *ut.* *na*, *mā.* 29, *ro*; 40).
+
+**Second tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 54, *ut.* 24, *mā.* 152, *dhā*, 49).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain is *hoi* three times, *hāuhāuhāu*, then *eauhovādīśāḥ*.
 
 ### Explanation
 
@@ -794,7 +978,7 @@ This entry repeats `6.54` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dvitīyasvare (continued):** Identical to `6.55`.
+**Second tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hoi* three times, *hāuhāuhāu*, *eauhovādīśāḥ*).
 
 ### Explanation
 
@@ -804,7 +988,11 @@ This entry repeats `6.55` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dvitīyasvare (finale) & Tṛtīyasvare:** Identical to `6.56`.
+**Close of the second tone.** “Milk!” (*dī.* 43, *ut.* 24, *mā.* 155, *ghu.*, 42).
+
+**Third tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 55, *ut.* 3, *mā.* 40, *bau.*, 43).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain runs *ehāu auho’2 … hovavā’23hoi*.
 
 ### Explanation
 
@@ -814,7 +1002,7 @@ This entry repeats `6.56` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Tṛtīyasvare (continued):** Identical to `6.57`.
+**Third tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hovavā’23hoi, hasthiiḍāpayā’2345ḥ*, *dī.* 57, *ut.* 3, *mā.* 47, *ge ca*, 44).
 
 ### Explanation
 
@@ -824,7 +1012,33 @@ This entry repeats `6.57` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Prathamasvare, Bhrāja, Mahādivākīrtyāni, Indra/Baṇ mahām̐ asi, Indram id devatātaye, Śrāyanta iva sūryam, Vikarṇāni, Purojitī vo andhasaḥ, Ābhrājam, Agner vratam, Bhāse, and Rathantaram opening:** Identical to `6.58`.
+**Prathamasvare.** Two chants in the first tone. “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops. Adhvaryu, bring the pressed draught to him, to him alone. May he drown out the curse of this defiant foe whom he must conquer.” (*dī.* 41, *ut.* 24, *mā.* 52, *ghā*).
+
+“The sweetest pressed Soma juices, gladdening Indra, have streamed through the strainer. Let your exhilaration reach the gods. ‘The drop flows clear for Indra,’ the gods said. The lord of speech takes delight in sacrifice, master of all strength. He flows clear in a thousand streams, an ocean stirring speech, lord of riches and friend of Indra day after day.” (*hāu*, *eauhovādīśāḥ*, *dī.* 43, *ut.* 24, *mā.* 52, *ḍhā*, 45).
+
+**Bhrāja (Asya pratnam):** "Following his ancient radiance, the bold ones milked the bright milk, the seer who wins a thousand. Visible like the sun, he runs through the lakes and up the seven slopes to heaven. As he flows clear, this god Soma stands above all worlds like the sun." (*dī.* 19, *ut.* 7, *mā.* 6, *tho.*).
+
+**Mahādivākīrtyāni:** "Radiant, great, let him drink the Soma-sweetness, placing unharmed lifespan in the lord of sacrifice; wind-sped, he guards by himself, nourishes offspring, and shines manifoldly. Radiant, great, well sustained, foremost in winning prizes, ordinance of heaven, supporter, set in truth; foe-slayer, Vṛtra-slayer, Dasyu-slayer—light was born, Asura-slayer, rival-slayer! This supreme light of lights is called all-conquering, wealth-winning, great; all-radiant, shining, mighty sun for seeing—far has his power and unshaken might spread!" (*dī.* 37, *ut.* 6, *mā.* 9, *ḍo.*; 49).
+
+**Indraḥ / Baṇ mahām̐ asi:** Two triplets: (1) *tavāhaṃ soma rāraṇa* ("In your friendship, O Soma, I delight day by day; help me across the enclosures, tawny one; day and night milking from your udder, like birds we have flown past the scorching sun!"; tally 49); and (2) *baṇ mahām̐ asi sūrya* ("Truly great are you, O Sūrya, truly great, O Āditya; most praiseworthy is your greatness, great god are you; by your fame and greatness, priest of the gods, unharmed pervasive light!"; tally 50).
+
+**Indram id devatātaye:** "Indra for worship of the gods, Indra in the advancing sacrifice, Indra in battle we invoke, Indra for winning wealth; Indra in his greatness filled both worlds with power, Indra made the sun shine; in Indra all beings are held, in Indra the roaring drops!" (tally 51).
+
+**Śrāyanta iva sūryam:** "Like those resorting to the sun, all enjoy Indra's wealth, born by his might; we contemplate our share—praise the giver of gifts, auspicious are Indra's bounties; he never thwarts the worshipper’s desire, stirring his mind to give!" (tally 53).
+
+**Vikarṇāni:** "Indra, bring us resolve as a father does for his sons. Help us on this journey, much-invoked one. May we reach the light alive! May no unknown, ill-intentioned bands trample us. With you, O hero, we cross the slopes and the ever-flowing waters." (tally 53).
+
+**Purojitī vo andhasaḥ.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (54).
+
+**Śrāyanta iva sūryam (second setting) & Ābhrājam:** A second melodic setting of *śrāyanta iva sūryam* (tally 55) and the *Ābhrāja* chant on *pari svāno giriṣṭhāḥ* ("Resounding all around, mountain-dwelling Soma flowed through the strainer; you are sage, you are seer, sweet-born juice; in you all the gods together found their drink. You are always present in their delights!", tally 55).
+
+**Second half of the recitation. Agni’s vow.** “High in heaven your juice was born. I receive it here on earth, a mighty shelter and great renown. Finder of open space, flow round for us, for Indra who deserves worship, for Varuṇa and the Maruts. By this may we win all the noble splendours of men that we seek. Light of the whole moving world!” (56).
+
+**Bhāse.** “The gods brought forth Agni Vaiśvānara, head of heaven, steward of earth, born in truth, seer, sovereign and guest of the peoples, a vessel at their mouths. Immortal one, all the gods cried out to you at birth as to an infant. By your designs they attained immortality, Vaiśvānara, when you shone between your parents. They hailed the navel of sacrifices, the seat of riches, the great summons. The gods brought forth Vaiśvānara, charioteer of the rites, beacon of sacrifice.” (57).
+
+“Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (58).
+
+**Rathantaram.** “In your friendship, Soma, I delight day by day, O drop. Many things beset me, tawny one. Help me and cross those barriers. By night and by day, Soma, I draw milk at your udder, tawny one. Like birds we have flown beyond the sun that burns with heat.”
 
 ### Explanation
 
@@ -834,7 +1048,25 @@ This entry repeats `6.58` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Rathantaram (tally), Bṛhatsāma, Rathantaram, Revatyaḥ, Bṛhatsāma (Tvam agne), Vārkajambhādyam, Vārkajambhottaram, Rājāmam, Pañcanidhana Vāmadevyam, and two copies of Svāśirāmarka:** Identical to `6.59`.
+The opening tally closes the preceding *Rathantara* (56).
+
+**Bṛhatsāma.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (60).
+
+**Rathantaram.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (61).
+
+**Revatyaḥ.** “May we have rich gatherings with Indra, full of strength and food, in which we can rejoice. One such as you, harnessed by your own will, acts boldly for the singers. You set things moving like the axle of two wheels. When you answer the singers’ service and desire, O lord of a hundred powers, you set things moving by your powers like an axle.” (62).
+
+**Bṛhatsāma.** “Agni, the gods have placed you among humankind as the invoking priest of all sacrifices. With your gladdening tongues at our rite, bring the great gods here and worship them. Wise one, you know the roads and the paths straight to heaven, Agni of good counsel at the sacrifices.” (63).
+
+**First Vārkajambha.** “The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order.” (64).
+
+**Second Vārkajambha.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (65).
+
+**Rājāma.** “That was foremost among the worlds, the source from which the fierce one of blazing manhood was born. As soon as he was born he drove off his enemies. All his companions rejoice with him. Growing in strength, mighty in force, he strikes fear into the Dāsa as his foe. He has won what breathes and what does not. At your feasts they have brought their offerings together. All entrust their resolve to you when your companions gather twice and three times. Mingle the sweet with the sweet. With sweetness fight for the sweet draught.” The chant closes with the calls to speech, Iḍā, heaven and great light (66).
+
+**Vāmadevya with five endings.** “At the three Kadruka rites the mighty bull, strong in force, drank his fill of Soma mixed with barley, pressed with Viṣṇu, as he wished. It gladdened the great, far-reaching one to do a mighty deed. Born with resolve and strength, you grew in valour. You overcame foes and looked out over the peoples. You gave the singer his desired wealth. Then in battle the brilliant one overpowered Krivi by force. He filled heaven and earth with his might and grew. He took one share into his belly and left the other over. May the true god, the drop, attend the true god Indra.” The close invokes what moves and what stands still, the great and the lovely (67).
+
+**Svāśirāmarka, sung twice.** “This one, this one! Resounding all around, mountain-dwelling Soma streamed through the strainer. You are the inspired poet, you are the seer, sweetness born from the juice. In you all the gods together have found their drink. In exhilaration you sustain all.” (68).
 
 ### Explanation
 
@@ -854,7 +1086,19 @@ This entry repeats `6.52` verbatim in the Sanskrit Wikisource compilation, begin
 
 ### Meaning
 
-**Rathantaram, Ajjovairūpam, Ātharvaṇam, Apatyam, Śākaravarṇam, two Rathantaras, Bṛhatsāma, and Rathantaram opening:** Identical to `6.53`.
+**Rathantaram:** "Om. O Soma, as your stream runs clear you clothe yourself in water and rush on. Giver of treasures, you sit in the womb of sacred order, a spring, a golden god. Milking the heavenly udder for its precious honey, he took his ancient seat. Cleansed by men, far-seeing prizewinner, you flow to the support to which one turns for counsel." (*ovā, hāuvā*; *dī.* 25, *ut.* 3, *mā.* 16, *bū.*; 30).
+
+**Ajjovairūpam:** "The swift Soma drops flow clear, bringing intoxicating joy. Sages on the crest of the ocean, they exhilarate us and drip delight. The purifying one crossed the ocean on a wave, a king, a god, the great sacred order. Flow according to the ordinance of Mitra and Varuṇa, setting the great sacred order in motion!" (*hā hā uvā, iṭ sithi iḍā*; *dī.* 20, *ut.* 3, *mā.* 34, *bī.*; 31).
+
+**Ātharvaṇam:** "Pour the pressed Soma all around. He is the highest offering, the manly one who raced amid the waters. He pressed Soma with stones. Now flow all around, unharmed and more fragrant, as the wool strains you. We delight in the drink, mixing you with milk in the waters of the pressing." (*dī.* 124, *ut.* 9, *mā.* 57, *dhe.*; 32).
+
+**Apatyam & Śākaravarṇam:** Two melodic settings of *arṣā soma dyumattamaḥ* ("Flow, most brilliant Soma, roaring into the vats, settling in your seat among the wooden vessels. Let the watery Soma drops flow for Indra, Vāyu, Varuṇa, the Maruts and Viṣṇu. Give our children nourishment, O Soma. Flow clear for us from every side, bringing a thousandfold supply!"). (*dī.* 22, *ut.* 9, *mā.* 21, *jha*, 33; *dī.* 19, *ut.* 2, *mā.* 16, *ṭhū*, 34).
+
+**Rathantare:** (1) "At every sacrifice for Agni, with every song for vigor, let us praise our immortal Jātavedas like a dear friend—dear friend, son of strength, who favors us. Let us give the offering. May he aid us in contests, help us grow and guard our bodies!" (*dī.* 26, *ut.* 3, *mā.* 14, *gī.*; 3). (2) "When you were born, peerless Maghavan, to slay Vṛtra, you spread out the earth and propped up heaven. Then your sacrifice was born, then the song and the acclamation. You surpass all that is born and all yet to be born. You made ripe milk flow in the unripe cows and raised the sun into the sky. With fine verses heat the great chant like the *gharma* drink, pleasing to the lover of song!" (*dī.* 21, *ut.* 3, *mā.* 19, *go.*; 36).
+
+**Bṛhatsāma:** "Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot." (*dī.* 37, *ut.* 6, *mā.* 27, *jhe.*; 37).
+
+**Rathantaram, opening.** “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops…”
 
 ### Explanation
 
@@ -864,7 +1108,15 @@ This entry repeats `6.53` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Rathantaram (completed), two Caturthasvara chants, Dvitīyasvare & Vāyuḥ:** Identical to `6.54`.
+**Rathantaram (completed):** "...O officiating priest, bring the pressed juice for him, for him alone! Surely he will cry down the curse of this defiant foe whom he must conquer." (*dī.* 23, *u.*, *mā.* 22, *ḍā.*; 35).
+
+**First chant in the fourth tone.** “When you were born, peerless and bountiful one, to slay Vṛtra, you spread the earth out and propped up the sky. Then your sacrifice was born, then the song of praise and the ritual cry. Then you mastered all that had been born and all that was yet to be. You brought ripe milk out of the unripe cows. You raised the sun into heaven. Heat the chant with well-turned verses like a vessel of hot milk, a great chant welcome to the lover of songs.” The refrain runs *au’3ho hā’2iyā au’3ho … au’3hovāhāuvā’3* (*dī.* 23, *ut.* *na*, *mā.* 29, *ro*, 39).
+
+**Caturthasvaraḥ (2):** "A mortal desires that word for the presser of the juice. Strike away the unhelpful dog, as the Bhṛgus struck Makha! The kinsman clothed himself in a garment like a child in his parents’ embrace. He ran like a lover to a woman, like a bridegroom to take his place. That hero who brings skill to fruition and held heaven and earth apart, the tawny one, clothed himself in the filter like a wise maker taking his seat. Milk!" (*dī.* 25, *ut.* *na*, *mā.* 29, *ro*; 40).
+
+**Second tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 54, *ut.* 24, *mā.* 152, *dhā*, 49).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain is *hoi* three times, *hāuhāuhāu*, then *eauhovādīśāḥ*.
 
 ### Explanation
 
@@ -874,7 +1126,7 @@ This entry repeats `6.54` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dvitīyasvare (continued):** Identical to `6.55`.
+**Second tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hoi* three times, *hāuhāuhāu*, *eauhovādīśāḥ*).
 
 ### Explanation
 
@@ -884,7 +1136,11 @@ This entry repeats `6.55` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dvitīyasvare (finale) & Tṛtīyasvare:** Identical to `6.56`.
+**Close of the second tone.** “Milk!” (*dī.* 43, *ut.* 24, *mā.* 155, *ghu.*, 42).
+
+**Third tone.** “Rejoice, lord of the bay steeds! Your great, exhilarating draught has been drunk as from a cup. Yours, O bull, is the mighty Soma drop, a racehorse foremost in winning thousands. Let your choice, exhilarating draught come to us, O Indra, mighty, victorious in battle, immortal. You are a hero and a winner. You spurred on the chariot of man. Mighty one, you burned the lawless Dasyu with your flame as one fires a pot.” (*dī.* 55, *ut.* 3, *mā.* 40, *bau.*, 43).
+
+**Vāyu.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds.” The refrain runs *ehāu auho’2 … hovavā’23hoi*.
 
 ### Explanation
 
@@ -894,7 +1150,7 @@ This entry repeats `6.56` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Tṛtīyasvare (continued):** Identical to `6.57`.
+**Third tone, continued.** “The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*hovavā’23hoi, hasthiiḍāpayā’2345ḥ*, *dī.* 57, *ut.* 3, *mā.* 47, *ge ca*, 44).
 
 ### Explanation
 
@@ -904,7 +1160,33 @@ This entry repeats `6.57` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Prathamasvare, Bhrāja, Mahādivākīrtyāni, Indra/Baṇ mahām̐ asi, Indram id devatātaye, Śrāyanta iva sūryam, Vikarṇāni, Purojitī vo andhasaḥ, Ābhrājam, Agner vratam, Bhāse, and Rathantaram opening:** Identical to `6.58`.
+**Prathamasvare.** Two chants in the first tone. “Bring the drink to him who thirsts and knows all things, who comes readily and never lags on the road. Men, go to meet him with Soma, meet Indra, the greatest Soma drinker, with vessels of the pressed juice, with the pressed drops. Adhvaryu, bring the pressed draught to him, to him alone. May he drown out the curse of this defiant foe whom he must conquer.” (*dī.* 41, *ut.* 24, *mā.* 52, *ghā*).
+
+“The sweetest pressed Soma juices, gladdening Indra, have streamed through the strainer. Let your exhilaration reach the gods. ‘The drop flows clear for Indra,’ the gods said. The lord of speech takes delight in sacrifice, master of all strength. He flows clear in a thousand streams, an ocean stirring speech, lord of riches and friend of Indra day after day.” (*hāu*, *eauhovādīśāḥ*, *dī.* 43, *ut.* 24, *mā.* 52, *ḍhā*, 45).
+
+**Bhrāja (Asya pratnam):** "Following his ancient radiance, the bold ones milked the bright milk, the seer who wins a thousand. Visible like the sun, he runs through the lakes and up the seven slopes to heaven. As he flows clear, this god Soma stands above all worlds like the sun." (*dī.* 19, *ut.* 7, *mā.* 6, *tho.*).
+
+**Mahādivākīrtyāni:** "Radiant, great, let him drink the Soma-sweetness, placing unharmed lifespan in the lord of sacrifice; wind-sped, he guards by himself, nourishes offspring, and shines manifoldly. Radiant, great, well sustained, foremost in winning prizes, ordinance of heaven, supporter, set in truth; foe-slayer, Vṛtra-slayer, Dasyu-slayer—light was born, Asura-slayer, rival-slayer! This supreme light of lights is called all-conquering, wealth-winning, great; all-radiant, shining, mighty sun for seeing—far has his power and unshaken might spread!" (*dī.* 37, *ut.* 6, *mā.* 9, *ḍo.*; 49).
+
+**Indraḥ / Baṇ mahām̐ asi:** Two triplets: (1) *tavāhaṃ soma rāraṇa* ("In your friendship, O Soma, I delight day by day; help me across the enclosures, tawny one; day and night milking from your udder, like birds we have flown past the scorching sun!"; tally 49); and (2) *baṇ mahām̐ asi sūrya* ("Truly great are you, O Sūrya, truly great, O Āditya; most praiseworthy is your greatness, great god are you; by your fame and greatness, priest of the gods, unharmed pervasive light!"; tally 50).
+
+**Indram id devatātaye:** "Indra for worship of the gods, Indra in the advancing sacrifice, Indra in battle we invoke, Indra for winning wealth; Indra in his greatness filled both worlds with power, Indra made the sun shine; in Indra all beings are held, in Indra the roaring drops!" (tally 51).
+
+**Śrāyanta iva sūryam:** "Like those resorting to the sun, all enjoy Indra's wealth, born by his might; we contemplate our share—praise the giver of gifts, auspicious are Indra's bounties; he never thwarts the worshipper’s desire, stirring his mind to give!" (tally 53).
+
+**Vikarṇāni:** "Indra, bring us resolve as a father does for his sons. Help us on this journey, much-invoked one. May we reach the light alive! May no unknown, ill-intentioned bands trample us. With you, O hero, we cross the slopes and the ever-flowing waters." (tally 53).
+
+**Purojitī vo andhasaḥ.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (54).
+
+**Śrāyanta iva sūryam (second setting) & Ābhrājam:** A second melodic setting of *śrāyanta iva sūryam* (tally 55) and the *Ābhrāja* chant on *pari svāno giriṣṭhāḥ* ("Resounding all around, mountain-dwelling Soma flowed through the strainer; you are sage, you are seer, sweet-born juice; in you all the gods together found their drink. You are always present in their delights!", tally 55).
+
+**Second half of the recitation. Agni’s vow.** “High in heaven your juice was born. I receive it here on earth, a mighty shelter and great renown. Finder of open space, flow round for us, for Indra who deserves worship, for Varuṇa and the Maruts. By this may we win all the noble splendours of men that we seek. Light of the whole moving world!” (56).
+
+**Bhāse.** “The gods brought forth Agni Vaiśvānara, head of heaven, steward of earth, born in truth, seer, sovereign and guest of the peoples, a vessel at their mouths. Immortal one, all the gods cried out to you at birth as to an infant. By your designs they attained immortality, Vaiśvānara, when you shone between your parents. They hailed the navel of sacrifices, the seat of riches, the great summons. The gods brought forth Vaiśvānara, charioteer of the rites, beacon of sacrifice.” (57).
+
+“Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (58).
+
+**Rathantaram.** “In your friendship, Soma, I delight day by day, O drop. Many things beset me, tawny one. Help me and cross those barriers. By night and by day, Soma, I draw milk at your udder, tawny one. Like birds we have flown beyond the sun that burns with heat.”
 
 ### Explanation
 
@@ -914,7 +1196,25 @@ This entry repeats `6.58` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Rathantaram (tally), Bṛhatsāma, Rathantaram, Revatyaḥ, Bṛhatsāma (Tvam agne), Vārkajambhādyam, Vārkajambhottaram, Rājāmam, Pañcanidhana Vāmadevyam, and two copies of Svāśirāmarka:** Identical to `6.59`.
+The opening tally closes the preceding *Rathantara* (56).
+
+**Bṛhatsāma.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (60).
+
+**Rathantaram.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (61).
+
+**Revatyaḥ.** “May we have rich gatherings with Indra, full of strength and food, in which we can rejoice. One such as you, harnessed by your own will, acts boldly for the singers. You set things moving like the axle of two wheels. When you answer the singers’ service and desire, O lord of a hundred powers, you set things moving by your powers like an axle.” (62).
+
+**Bṛhatsāma.** “Agni, the gods have placed you among humankind as the invoking priest of all sacrifices. With your gladdening tongues at our rite, bring the great gods here and worship them. Wise one, you know the roads and the paths straight to heaven, Agni of good counsel at the sacrifices.” (63).
+
+**First Vārkajambha.** “The swift Soma drops flow clear into an intoxicating draught. Sages on the crest of the ocean, they exhilarate us and drip delight. With his wave Soma flowing clear crossed the ocean, the divine king, the great cosmic order. Flow by the law of Mitra and Varuṇa, urged onward, the great cosmic order.” (64).
+
+**Second Vārkajambha.** “Pour the pressed juice all around from here. Soma is the highest offering. The manly one has rushed forth amid the waters. He pressed Soma with stones. Now flow round through the sheep’s wool, clear, unharmed and more fragrant. At the pressing, in the waters, we rejoice in the juice as we mix the higher portion with milk.” (65).
+
+**Rājāma.** “That was foremost among the worlds, the source from which the fierce one of blazing manhood was born. As soon as he was born he drove off his enemies. All his companions rejoice with him. Growing in strength, mighty in force, he strikes fear into the Dāsa as his foe. He has won what breathes and what does not. At your feasts they have brought their offerings together. All entrust their resolve to you when your companions gather twice and three times. Mingle the sweet with the sweet. With sweetness fight for the sweet draught.” The chant closes with the calls to speech, Iḍā, heaven and great light (66).
+
+**Vāmadevya with five endings.** “At the three Kadruka rites the mighty bull, strong in force, drank his fill of Soma mixed with barley, pressed with Viṣṇu, as he wished. It gladdened the great, far-reaching one to do a mighty deed. Born with resolve and strength, you grew in valour. You overcame foes and looked out over the peoples. You gave the singer his desired wealth. Then in battle the brilliant one overpowered Krivi by force. He filled heaven and earth with his might and grew. He took one share into his belly and left the other over. May the true god, the drop, attend the true god Indra.” The close invokes what moves and what stands still, the great and the lovely (67).
+
+**Svāśirāmarka, sung twice.** “This one, this one! Resounding all around, mountain-dwelling Soma streamed through the strainer. You are the inspired poet, you are the seer, sweetness born from the juice. In you all the gods together have found their drink. In exhilaration you sustain all.” (68).
 
 ### Explanation
 
@@ -934,17 +1234,25 @@ This section heading introduces the *Ekāhaparva*, the third division of the *Ra
 
 ### Meaning
 
-**Ātharvaṇam:** *Purojitī vo andhasaḥ* ("With the foremost pressing of your juice...") chanted in the *Ātharvaṇa* melody with *uhuvāohā / auhovā / āvat / sūvaḥ / jyotiḥ* *stobhas* (*dī.* 134, *ut.* 9, *mā.* 57, *dhe.*; 70).
+**Ātharvaṇam.** “Om. Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” The chant interweaves *uhuvāohā*, *auhovā*, *āvat*, *sūvaḥ* and *jyotiḥ* (*dī.* 134, *ut.* 9, *mā.* 57, *dhe.*, 70).
 
 **Svāśirāmarkaḥ:** "Flow onward with sweetest, most exhilarating stream, O Soma, pressed for Indra to drink; slayer of demons, all-seeing, he came into the womb, sitting upon his seat in the vat; most wealth-giving, most bounteous, Vṛtra-slayer, bring us across to the wealth of the patrons!" (*dī.* 11, *ut.* *na*, *mā.* 14, *hī.*; 71).
 
-**Vārṣāhāram & Yastemado:** Two settings of Soma *Pavamāna* and Indra verses: *arṣā soma dyumattamaḥ* (tally 72) and *yas te mado vareṇyas tenā pavasva* ("Your exhilarating draft which is choicest—with that flow onward, slayer of evil-speakers, Vṛtra-slayer, winning prizes, sitting like a falcon on its seat—crushing our haters!", tally 73).
+**Vārṣāhāra.** “Stream forth, most brilliant Soma, roaring into the vats and settling in your place among the wooden vessels. Let the Soma drops in the waters flow for Indra and Vāyu, for Varuṇa and the Maruts, for Viṣṇu. Bringing food for our children from every side, flow clear for us, Soma, with a thousand gifts.” (72).
 
-**Parācīṣu Rathantaram & Parācīṣu Bṛhat:** The opening *abhi tvā śūra nonumaḥ* in *Rathantara* (tally 74) and *tvām id dhi havāmahe* in *Bṛhat* (tally 75) in forward (*parācīṣu*, non-alternating) sequence.
+**Yas te madaḥ.** “Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon. Thunder against those who hate us!” (73).
 
-**Marutāsa Stomau:** "Stream forth swiftly for the winning of strength, conquering foes, bestowing light, O purifying Soma; we rejoice in your pressed draft, O Soma, conquering in battles; like a bellowing bull among cows, lowing among the milch-cows, flow to every one!" (*dī.* 8, *ut.* 4, *mā.* 16, *ḍū.*; 77).
+**Rathantara in forward order.** “Hero, we call to you again and again like unmilked cows. You rule this moving world, you who see the light of heaven, and you rule what stands still, Indra. No one else like you in heaven or on earth has been born or will be born. Eager for horses, prizes and cattle, we call you, bountiful Indra.” (74).
 
-**Saptaham & Dīrghatamaso 'rkaḥ (opening):** A *Saptaha* chant on *punānaḥ soma dhārayā* (tally 78), followed by *Dīrghatamaso 'rkaḥ* on *dhartā divaḥ pavate kṛtvyaḥ* ("Supporter of heaven, the active one is purified, juice, vigor, gladdening the gods by men; like a swift steed sent forth, he creates shining forms on the rivers; heroes seize weapons in their hands; Indra's vigor—driving forward by wisdom...").
+**Bṛhat in forward order.** “We singers call on you alone to win the prize. In battles men call on you, Indra, lord of the good, and at the finish lines of the horse race. Wondrous one, thunderbolt in hand, act boldly for us. Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner with the prize.” (75).
+
+**Two songs of the Maruts.** “Race all around to win the prize, overcoming obstacles and enemies, paying the debt through insight. You have brought forth the sun, flowing Soma. By your power you sustain the milk, swift in action and generous in abundance. We rejoice in you, pressed Soma. You plunge into the prizes in the great contest for kingship.”
+
+“Maruts, I seek for you the bellowing bull of the lowing cows, the bull of the young females, the lord of the milch cows that must not be slain, for the sake of all.” (*dī.* 8, *ut.* 4, *mā.* 16, *ḍū.*, 77).
+
+**Saptaham.** “Clothed in waters, Soma flows clear in a stream. Bestower of treasures, you sit in the womb of truth, a golden spring, a god.” The chant closes with the call for a threefold repetition (78).
+
+**Song of Dīrghatamas.** “The supporter of heaven flows clear, fit for the rite, the juice, the power in which the gods rejoice through men. Golden one, sent forth like a horse by the strong, you freely make bright forms in the rivers. Like a hero he takes weapons in his two hands, a chariot fighter eager to win the sunlight in the struggles for cattle. Stirring Indra’s strength with those who do the work, the drop is urged on and anointed by the wise.”
 
 ### Explanation
 
@@ -954,9 +1262,9 @@ This section heading introduces the *Ekāhaparva*, the third division of the *Ra
 
 ### Meaning
 
-**Dīrghatamaso 'rkaḥ (completed):** "...by wisdom; Soma Pavamāna, enter into Indra's belly—lightning in the cloud, granting abundant food! Establish among us, O Soma, eternal prizes!" (*dī.* 31, *ut.* *na*, *mā.* 45, *hu.*; 76).
+**Song of Dīrghatamas, continued.** “Flowing Soma, swelling with your wave, enter Indra’s belly. Make heaven and earth swell for us as lightning in the cloud. Grant us prizes, Soma, great and lasting.” (*dī.* 31, *ut.* *na*, *mā.* 45, *hu.*, 76).
 
-**Bhargaḥ:** *Ayaṃ pūṣā rayir bhagaḥ* ("This Pūṣan, wealth and fortune...") chanted in the *Bharga* melody (*dī.* 17, *ut.* *na*, *ma.* 23, *yi.*; 80).
+**Bharga.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds. The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*dī.* 17, *ut.* *na*, *mā.* 23, *yi.*, 80).
 
 **Nityavatsaḥ (opening):** "Coming with golden sheen, purifying, crossing over hostilities with his comrades like the sun; his stream shines upon the back (of heaven); purifying ruddy bay, traversing all forms with seven mouths—forward along the eastern direction, shining with his rays, his wondrous chariot strives..."
 
@@ -968,7 +1276,7 @@ This section heading introduces the *Ekāhaparva*, the third division of the *Ra
 
 ### Meaning
 
-**Nityavatsaḥ (continued) / Āgman:** "...his divine wondrous chariot! **Āgman:** The praises have come, the *pauṃsya* (manly) hymns! When Indra's thunderbolt becomes unshakable in battles for victory; he slays the hoard of the Paṇis, finder of wealth, adorned by the mothers in his own house with the thoughts of cosmic truth (*ṛta*)..."
+**Nityavatsaḥ (continued) / Āgman:** "...his beautiful, divine chariot! The hymns of manly strength have come, stirring Indra to victory. You and the thunderbolt stand unshaken in battles. You found that wealth of the Paṇis. With the mothers you cleanse yourself in your own house, in the house of sacred order, with inspired thoughts..."
 
 ### Explanation
 
@@ -978,15 +1286,25 @@ This section heading introduces the *Ekāhaparva*, the third division of the *Ra
 
 ### Meaning
 
-**Nityavatsaḥ / Āgman (completed):** "...across from the farthest (distance), where the thoughts rejoice with the three-fold ruddy ones, bestowing vitality, shining!" (*dī.* 42, *ut.* 14, *mā.* 36, *jhū*; 81).
+**Nityavatsaḥ / Āgman (completed):** "...like a chant from afar, where inspired thoughts resound. With the threefold ruddy ones he took on vital strength. Shining, he took on vital strength." (*dī.* 42, *ut.* 14, *mā.* 36, *jhū*; 81).
 
-**Bṛhatsāma (Vājapeyasāma):** "May we not fear or grow weary, O friends of the fierce one, as we look upon the mighty bull; may we behold the two-sided (sky/earth), and from below the bounteous rain-cloud, pressing out the sweetness, rich cows, swift steeds!" (*dī.* 33, *ut.* 9, *mā.* 36, *ḍhī.*; 82).
+**Bṛhatsāma for the Vājapeya.** “May we never fear or tire in your friendship, fierce one. Great is the deed of yours we behold, O bull. May we see Turvaśa and Yadu! The bull has roared along his left flank. The giver is not angry with him. The cows’ milk is mixed with the honey of bees. Come quickly, run and drink!” (*dī.* 33, *ut.* 9, *mā.* 36, *ḍhī.*, 82).
 
-**Svāśirāmarkaḥ:** *Yas te mado vareṇyaḥ...* ("Your exhilarating draft which is choicest...") chanted in *Svāśirāmarka* (*dī.* 15, *ut.* *na*, *mā.* 20, *vau.*; 83).
+**Svāśirāmarka.** “This one, this one! Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon.” (*dī.* 15, *ut.* *na*, *mā.* 20, *vau.*, 83).
 
-**Bṛhatsāma (Vājapeyasāma on Viṣṇu Śipiviṣṭa):** "What fault of yours, O Viṣṇu, is there to censure when you declare 'I am Śipiviṣṭa'? Do not hide that form from us when you take on another shape in battle! Today I, knowing the sacred rules, praise that name of yours, O Śipiviṣṭa—though I am weak, I praise you who dwell beyond this realm! I utter *vaṣaṭ* to you, O Viṣṇu; accept my oblation, O Śipiviṣṭa; let my well-spoken songs magnify you—protect us ever with blessings!" (*dī.* 38, *ut.* 6, *mā.* 30, *ṭau.*; 84).
+**Bṛhatsāma (Vājapeyasāma on Viṣṇu Śipiviṣṭa):** "Why should I fault your name, O Viṣṇu, when you proclaim ‘I am Śipiviṣṭa’? Do not hide that form from us when you take on another shape in battle! Today I, knowing the sacred rules, praise that name of yours, O Śipiviṣṭa—though I am weak, I praise you who dwell beyond this realm! I utter *vaṣaṭ* to you, O Viṣṇu; accept my oblation, O Śipiviṣṭa; let my well-spoken songs magnify you—protect us ever with blessings!" (*dī.* 38, *ut.* 6, *mā.* 30, *ṭau.*; 84).
 
-**Udbhit, Balabhit, Yaśaḥ, Bhargaḥ, Devasthānam, and two copies of Saptaham:** Seven concluding *Ekāha* chants: *Udbhit* ("The bay-steed purifier leaps over crooked paths, streaming food and fame to the singers," tally 85); *Balabhit* (*yas te mado vareṇyaḥ*, tally 86); *Yaśaḥ* ("You, O Indra, are fame, Soma-lord, lord of power; you slay all foes without rival, undaunted upholder of peoples! Like a share of wealth we seek you, may your favors reach us, may we live a hundred autumns!", tally 57); *Bhargaḥ* (*purojitī vo andhasaḥ*, tally 88); *Devasthānam* (*punānaḥ soma dhārayā*, tally 89); and *Saptaham* (repeated twice, on *tvām id dhi havāmahe*, tally 90).
+**Udbhit.** “The desirable golden one flows clear, speeding over the crooked paths. Stream forth for the singers with fame rich in heroes.” (85).
+
+**Balabhit.** “Flow clear with your choicest exhilarating juice, you who favour the gods and slay evil speakers.” (86).
+
+**Yaśaḥ.** “You are fame, Indra, lord of strength, you who have the pressed Soma. Alone you strike down many matchless foes, unshaken supporter of the peoples. We now ask you, discerning lord, for a gift like a share of wealth. Your shelter is like a great hide, Indra. May your favours reach us. May we who are yours live a hundred autumns.” (The source gives 57.)
+
+**Bharga.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (88).
+
+**Devasthāna.** “Clothed in waters, Soma, you flow clear in a stream. Bestower of treasures, you sit in the womb of truth, a golden spring, a god. Milking the heavenly udder of its dear sweetness, he has taken his ancient seat. Washed by men, far-seeing racer, you flow to the support that all seek.” The refrain calls out “Strength, O men! Truth and vigour! Heaven and light! This stands firm.” It closes with “Heaven cried out, the earth stretched out and the ocean stirred.” (89).
+
+**Saptaham, sung twice.** “We singers call on you alone to win the prize. In battles men call on you, Indra, lord of the good, and at the finish lines of the horse race. Wondrous one, thunderbolt in hand, act boldly for us. Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner with the prize.” Each setting ends with the call for threefold repetition (90).
 
 ### Explanation
 
@@ -1006,7 +1324,25 @@ This entry repeats `6.84` verbatim in the Sanskrit Wikisource compilation, begin
 
 ### Meaning
 
-**Ātharvaṇam, Svāśirāmarkaḥ, Vārṣāhāram, Parācīṣu Rathantaram, Parācīṣu Bṛhat, Marutāsa Stomau, Saptaham, and Dīrghatamaso 'rkaḥ (opening):** Identical to `6.85`.
+**Ātharvaṇam.** “Om. Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” The chant interweaves *uhuvāohā*, *auhovā*, *āvat*, *sūvaḥ* and *jyotiḥ* (*dī.* 134, *ut.* 9, *mā.* 57, *dhe.*, 70).
+
+**Svāśirāmarkaḥ:** "Flow onward with sweetest, most exhilarating stream, O Soma, pressed for Indra to drink; slayer of demons, all-seeing, he came into the womb, sitting upon his seat in the vat; most wealth-giving, most bounteous, Vṛtra-slayer, bring us across to the wealth of the patrons!" (*dī.* 11, *ut.* *na*, *mā.* 14, *hī.*; 71).
+
+**Vārṣāhāra.** “Stream forth, most brilliant Soma, roaring into the vats and settling in your place among the wooden vessels. Let the Soma drops in the waters flow for Indra and Vāyu, for Varuṇa and the Maruts, for Viṣṇu. Bringing food for our children from every side, flow clear for us, Soma, with a thousand gifts.” (72).
+
+**Yas te madaḥ.** “Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon. Thunder against those who hate us!” (73).
+
+**Rathantara in forward order.** “Hero, we call to you again and again like unmilked cows. You rule this moving world, you who see the light of heaven, and you rule what stands still, Indra. No one else like you in heaven or on earth has been born or will be born. Eager for horses, prizes and cattle, we call you, bountiful Indra.” (74).
+
+**Bṛhat in forward order.** “We singers call on you alone to win the prize. In battles men call on you, Indra, lord of the good, and at the finish lines of the horse race. Wondrous one, thunderbolt in hand, act boldly for us. Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner with the prize.” (75).
+
+**Two songs of the Maruts.** “Race all around to win the prize, overcoming obstacles and enemies, paying the debt through insight. You have brought forth the sun, flowing Soma. By your power you sustain the milk, swift in action and generous in abundance. We rejoice in you, pressed Soma. You plunge into the prizes in the great contest for kingship.”
+
+“Maruts, I seek for you the bellowing bull of the lowing cows, the bull of the young females, the lord of the milch cows that must not be slain, for the sake of all.” (*dī.* 8, *ut.* 4, *mā.* 16, *ḍū.*, 77).
+
+**Saptaham.** “Clothed in waters, Soma flows clear in a stream. Bestower of treasures, you sit in the womb of truth, a golden spring, a god.” The chant closes with the call for a threefold repetition (78).
+
+**Song of Dīrghatamas.** “The supporter of heaven flows clear, fit for the rite, the juice, the power in which the gods rejoice through men. Golden one, sent forth like a horse by the strong, you freely make bright forms in the rivers. Like a hero he takes weapons in his two hands, a chariot fighter eager to win the sunlight in the struggles for cattle. Stirring Indra’s strength with those who do the work, the drop is urged on and anointed by the wise.”
 
 ### Explanation
 
@@ -1016,7 +1352,11 @@ This entry repeats `6.85` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Dīrghatamaso 'rkaḥ (completed), Bhargaḥ, and Nityavatsaḥ (opening):** Identical to `6.86`.
+**Song of Dīrghatamas, continued.** “Flowing Soma, swelling with your wave, enter Indra’s belly. Make heaven and earth swell for us as lightning in the cloud. Grant us prizes, Soma, great and lasting.” (*dī.* 31, *ut.* *na*, *mā.* 45, *hu.*, 76).
+
+**Bharga.** “This is Pūṣan, wealth and good fortune. Soma streams forth, flowing clear. Lord of all that exists, he has looked out on both worlds. The dear cows have lowed together for the heady draught. The Soma drops make paths as they flow clear. Bring the strongest one, O flowing Soma, to win renown, the one who reaches the five peoples, through whom we may win wealth.” (*dī.* 17, *ut.* *na*, *mā.* 23, *yi.*, 80).
+
+**Nityavatsaḥ (opening):** "Coming with golden sheen, purifying, crossing over hostilities with his comrades like the sun; his stream shines upon the back (of heaven); purifying ruddy bay, traversing all forms with seven mouths—forward along the eastern direction, shining with his rays, his wondrous chariot strives..."
 
 ### Explanation
 
@@ -1026,7 +1366,7 @@ This entry repeats `6.86` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Nityavatsaḥ (continued) / Āgman:** Identical to `6.87`.
+**Nityavatsaḥ (continued) / Āgman:** "...his beautiful, divine chariot! The hymns of manly strength have come, stirring Indra to victory. You and the thunderbolt stand unshaken in battles. You found that wealth of the Paṇis. With the mothers you cleanse yourself in your own house, in the house of sacred order, with inspired thoughts..."
 
 ### Explanation
 
@@ -1036,7 +1376,25 @@ This entry repeats `6.87` verbatim in the Sanskrit Wikisource compilation.
 
 ### Meaning
 
-**Nityavatsaḥ / Āgman (completed), Bṛhatsāma (Vājapeyasāma), Svāśirāmarkaḥ, Vājapeyasāma on Viṣṇu Śipiviṣṭa, Udbhit, Balabhit, Yaśaḥ, Bhargaḥ, Devasthānam, and Saptaham:** Identical to `6.88`.
+**Nityavatsaḥ / Āgman (completed):** "...like a chant from afar, where inspired thoughts resound. With the threefold ruddy ones he took on vital strength. Shining, he took on vital strength." (*dī.* 42, *ut.* 14, *mā.* 36, *jhū*; 81).
+
+**Bṛhatsāma for the Vājapeya.** “May we never fear or tire in your friendship, fierce one. Great is the deed of yours we behold, O bull. May we see Turvaśa and Yadu! The bull has roared along his left flank. The giver is not angry with him. The cows’ milk is mixed with the honey of bees. Come quickly, run and drink!” (*dī.* 33, *ut.* 9, *mā.* 36, *ḍhī.*, 82).
+
+**Svāśirāmarka.** “This one, this one! Flow clear with that juice of yours that gives the choicest exhilaration, you who favour the gods and slay evil speakers. You have struck down hostile Vṛtra. You win the prize day after day. You win cattle and horses. Ruddy one, you mingle with the milk of cows with fine udders and settle in your place like a falcon.” (*dī.* 15, *ut.* *na*, *mā.* 20, *vau.*, 83).
+
+**Bṛhatsāma (Vājapeyasāma on Viṣṇu Śipiviṣṭa):** "Why should I fault your name, O Viṣṇu, when you proclaim ‘I am Śipiviṣṭa’? Do not hide that form from us when you take on another shape in battle! Today I, knowing the sacred rules, praise that name of yours, O Śipiviṣṭa—though I am weak, I praise you who dwell beyond this realm! I utter *vaṣaṭ* to you, O Viṣṇu; accept my oblation, O Śipiviṣṭa; let my well-spoken songs magnify you—protect us ever with blessings!" (*dī.* 38, *ut.* 6, *mā.* 30, *ṭau.*; 84).
+
+**Udbhit.** “The desirable golden one flows clear, speeding over the crooked paths. Stream forth for the singers with fame rich in heroes.” (85).
+
+**Balabhit.** “Flow clear with your choicest exhilarating juice, you who favour the gods and slay evil speakers.” (86).
+
+**Yaśaḥ.** “You are fame, Indra, lord of strength, you who have the pressed Soma. Alone you strike down many matchless foes, unshaken supporter of the peoples. We now ask you, discerning lord, for a gift like a share of wealth. Your shelter is like a great hide, Indra. May your favours reach us. May we who are yours live a hundred autumns.” (The source gives 57.)
+
+**Bharga.** “Friends, to win first place for your exhilarating pressed juice, beat off the long-tongued dog. The pressed Soma drop streams round in a cleansing current like a horse fit for the task. Men, turn all your thought to that irresistible Soma. Let the stones be ready for the sacrifice.” (88).
+
+**Devasthāna.** “Clothed in waters, Soma, you flow clear in a stream. Bestower of treasures, you sit in the womb of truth, a golden spring, a god. Milking the heavenly udder of its dear sweetness, he has taken his ancient seat. Washed by men, far-seeing racer, you flow to the support that all seek.” The refrain calls out “Strength, O men! Truth and vigour! Heaven and light! This stands firm.” It closes with “Heaven cried out, the earth stretched out and the ocean stirred.” (89).
+
+**Saptaham, sung twice.** “We singers call on you alone to win the prize. In battles men call on you, Indra, lord of the good, and at the finish lines of the horse race. Wondrous one, thunderbolt in hand, act boldly for us. Greatly praised wielder of the stone, shower us with cattle and horses fit for chariots, Indra, as you would reward the winner with the prize.” Each setting ends with the call for threefold repetition (90).
 
 ### Explanation
 

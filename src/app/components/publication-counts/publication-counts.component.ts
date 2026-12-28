@@ -1,5 +1,5 @@
 import { DecimalPipe } from '@angular/common';
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { PUBLICATION_COUNTS } from '../../data/publication-counts.generated';
 import { LocaleService } from '../../i18n/locale.service';
 
@@ -11,6 +11,18 @@ import { LocaleService } from '../../i18n/locale.service';
 })
 export class PublicationCountsComponent {
   readonly locale = inject(LocaleService);
-  readonly counts = PUBLICATION_COUNTS[this.locale.language];
-  readonly languageName = this.locale.languages.find(entry => entry.code === this.locale.language)?.name;
+  readonly expanded = signal(false);
+  readonly languages = this.locale.languages.map(language => ({
+    ...language,
+    counts: PUBLICATION_COUNTS[language.code],
+  }));
+  readonly current = this.languages.find(language => language.code === this.locale.language) ?? this.languages[0];
+  readonly columns = [
+    { key: 'total', label: this.locale.translate('Total') },
+    { key: 'articles', label: this.locale.translate('Articles') },
+    { key: 'blogs', label: this.locale.navigation.blogs },
+    { key: 'scriptures', label: this.locale.translate('Scriptures') },
+    { key: 'reviews', label: this.locale.translate('Book reviews') },
+    { key: 'lessons', label: this.locale.translate('Sanskrit lessons') },
+  ] as const;
 }

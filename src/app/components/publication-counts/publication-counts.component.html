@@ -1,26 +1,51 @@
-<dl>
-  <div class="total">
-    <dt>{{ locale.translate('Total') }} · <bdi>{{ languageName }}</bdi></dt>
-    <dd>{{ counts.total | number }}</dd>
-  </div>
-  <div>
-    <dt>{{ locale.translate('Articles') }}</dt>
-    <dd>{{ counts.articles | number }}</dd>
-  </div>
-  <div>
-    <dt>{{ locale.navigation.blogs }}</dt>
-    <dd>{{ counts.blogs | number }}</dd>
-  </div>
-  <div>
-    <dt>{{ locale.translate('Scriptures') }}</dt>
-    <dd>{{ counts.scriptures | number }}</dd>
-  </div>
-  <div>
-    <dt>{{ locale.translate('Book reviews') }}</dt>
-    <dd>{{ counts.reviews | number }}</dd>
-  </div>
-  <div>
-    <dt>{{ locale.translate('Sanskrit lessons') }}</dt>
-    <dd>{{ counts.lessons | number }}</dd>
-  </div>
-</dl>
+<div class="strip">
+  <dl>
+    @for (column of columns; track column.key) {
+      <div>
+        <dt>
+          {{ column.label }}
+          @if (column.key === 'total') {
+            · <bdi [attr.lang]="current.code" translate="no">{{ current.name }}</bdi>
+          }
+        </dt>
+        <dd>{{ current.counts[column.key] | number }}</dd>
+      </div>
+    }
+  </dl>
+  <button #toggle type="button" aria-controls="language-counts" [attr.title]="locale.navigation.language" [attr.aria-expanded]="expanded()"
+          (click)="expanded.set(!expanded())">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="12" cy="12" r="10"/>
+      <ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+      <path d="M2 12h20"/>
+    </svg>
+    <span>{{ locale.translate(expanded() ? 'Show fewer' : 'Show all') }} @if (!expanded()) { ({{ languages.length | number }}) }</span>
+  </button>
+</div>
+<div id="language-counts" [hidden]="!expanded()" tabindex="0" role="region"
+     [attr.aria-label]="locale.navigation.language" (keydown.escape)="expanded.set(false); toggle.focus()">
+  @if (expanded()) {
+    <table [attr.aria-label]="locale.navigation.language">
+      <thead>
+        <tr>
+          <th scope="col">{{ locale.navigation.language }}</th>
+          @for (column of columns; track column.key) {
+            <th scope="col">{{ column.label }}</th>
+          }
+        </tr>
+      </thead>
+      <tbody>
+        @for (language of languages; track language.code) {
+          <tr [class.current]="language === current">
+            <th scope="row" [attr.aria-current]="language === current ? 'true' : null">
+              <bdi [attr.lang]="language.code" translate="no">{{ language.name }}</bdi>
+            </th>
+            @for (column of columns; track column.key) {
+              <td>{{ language.counts[column.key] | number }}</td>
+            }
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>

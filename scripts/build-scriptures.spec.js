@@ -29,6 +29,13 @@ describe('Scripture text and commentary release',()=>{
   closingRites.forEach((verse,i)=>expect(verse.transliteration).toContain(`|| 12.9.3.${i+1} ||`));
   expect(closingRites[13].sanskrit).toContain('उत्तरेऽग्नौ पशुभिः');
   expect(closingRites[14].sanskrit).toContain('दक्षिणेऽग्नौ सुराग्रहान्');
+  // Sanskrit Wikisource revision 403948 encloses the quoted mantras in angle brackets.
+  const gopatha=books.find(b=>b.slug==='gopatha-brahmana').chapters;
+  const quotations=gopatha.flatMap(c=>c.verses.map(v=>v.sanskrit.match(/“[^”]+”/g)||[])).filter(q=>q.length);
+  expect(quotations.length).toBe(53);
+  expect(quotations.flat().length).toBe(245);
+  expect(gopatha[0].verses[39].sanskrit).toContain('“तस्मिन्देवाः संमनसो भवन्ति”');
+  expect(gopatha[1].verses[193].sanskrit).toContain('“अव द्रप्सो अंशुमतीं अतिष्ठत्”');
   for(const chapter of book.chapters)for(const verse of chapter.verses)expect(verse.transliteration).toBe(toIAST(verse.sanskrit));
   expect(book.chapters[0].verses[20].sanskrit.indexOf('अर्जुन उवाच')).toBeGreaterThan(book.chapters[0].verses[20].sanskrit.indexOf('हृषीकेशं'));
  });

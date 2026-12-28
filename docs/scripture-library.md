@@ -10,14 +10,14 @@ A **source entry** is one numbered item in the reader. It can be a verse, a pros
 | [Fables and court poetry](#fables-and-court-poetry) | 2 | 3,701 |
 | [Mathematics and astronomy](#mathematics-and-astronomy) | 2 | 1,126 |
 | [Rigveda](#rigveda) | 6 | 11,760 |
-| [Yajurveda](#yajurveda) | 13 | 25,100 |
+| [Yajurveda](#yajurveda) | 13 | 25,101 |
 | [Samaveda](#samaveda) | 6 | 2,631 |
 | [Atharvaveda](#atharvaveda) | 5 | 6,410 |
 | [Vedangas](#vedangas) | 8 | 1,986 |
 | [Upavedas](#upavedas) | 5 | 17,119 |
 | [Additional Upanishads](#additional-upanishads) | 104 | 7,704 |
 | [Puranas](#puranas) | 24 | 156,036 |
-| **Total** | **179** | **356,417** |
+| **Total** | **179** | **356,418** |
 
 ## Epics and the Bhagavad Gita
 
@@ -61,7 +61,7 @@ A **source entry** is one numbered item in the reader. It can be a verse, a pros
 | 16 | [Taittiriya Samhita](../content/scriptures/taittiriya-samhita.json) | तैत्तिरीयसंहिता | 2,873 |
 | 17 | [Maitrayani Samhita](../content/scriptures/maitrayani-samhita.json) | मैत्रायणीसंहिता | 708 |
 | 18 | [Kathaka Samhita](../content/scriptures/kathaka-samhita.json) | काठकसंहिता | 2,686 |
-| 19 | [Shatapatha Brahmana](../content/scriptures/shatapatha-brahmana.json) | शतपथब्राह्मणम् | 7,722 |
+| 19 | [Shatapatha Brahmana](../content/scriptures/shatapatha-brahmana.json) | शतपथब्राह्मणम् | 7,723 |
 | 20 | [Taittiriya Brahmana](../content/scriptures/taittiriya-brahmana.json) | तैत्तिरीयब्राह्मणम् | 1,995 |
 | 21 | [Taittiriya Aranyaka](../content/scriptures/taittiriya-aranyaka.json) | तैत्तिरीयारण्यकम् | 687 |
 | 22 | [Ishavasya Upanishad](../content/scriptures/ishavasya-upanishad.json) | ईशावास्योपनिषद् | 27 |

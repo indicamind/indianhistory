@@ -72,7 +72,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 36,034 have complete passage-specific word meanings and 8,901 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 36,392 have complete passage-specific word meanings and 8,543 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Coverage and notes |
 | --- | ---: | --- |
@@ -84,11 +84,11 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-14.md) | 7,723 of 7,723 | All fourteen books, including the chapter headings and the closing colophon at 14.806, have English readings, explanations and individual word meanings. See the notes on the Vasus at 14.520 and the variant on good and evil at 14.597. |
 | Other 24 works | 12,532 of 12,532 | Check source completeness before describing any edition as a complete Sanskrit text. |
 
-The remaining word meanings are spread across eight works. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
+The remaining word meanings are spread across seven works. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
 
 | Collection | Works with word meanings pending | Passages left |
 | --- | --- | ---: |
-| Ṛgveda | Aitareya Brāhmaṇa (358), Kauṣītaki Brāhmaṇa (560) | 918 |
+| Ṛgveda | Kauṣītaki Brāhmaṇa (560) | 560 |
 | Yajurveda | Śukla Yajurveda Saṃhitā (2,028), Taittirīya Saṃhitā (2,870), Taittirīya Brāhmaṇa (1,995), Taittirīya Āraṇyaka (606), Maitrāyaṇī Upaniṣad (227) | 7,726 |
 | Sāmaveda | All six works complete | 0 |
 | Atharvaveda | Gopatha Brāhmaṇa (257) | 257 |
@@ -102,6 +102,7 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 - [x] Translate and gloss all 7,723 entries of the Śatapatha Brāhmaṇa directly from Sanskrit.
 - [x] Gloss every indexed passage with words in the Aitareya Āraṇyaka (78), Ṣaḍviṃśa Brāhmaṇa (83) and Sāmavidhāna Brāhmaṇa (75). The Aitareya Āraṇyaka also has 42 entries without words.
 - [x] All 1,604 entries of the [Sāmaveda Saṃhitā](/scriptures/samaveda-samhita/6?lang=en#verse-6-1) have individual meanings. Chapter 6 identifies chant syllables and gives the complete reading at each repetition. Chapters 7–10 include names and abbreviated verse openings. Chapter 5 groups many verses into single entries. Preserve the divisions of the Sanskrit when editing the English. See 5.325 and 5.762 for the variant invocation, 5.370 for the reading “name” and 5.764 for uncertain names.
+- [x] Complete the [Aitareya Brāhmaṇa](/scriptures/aitareya-brahmana/8?lang=en#verse-8-28). All 360 entries containing words across eight chapters have individual meanings. The other 63 entries are numerical markers. The notes at 8.23–24 trace how three prayers interrupt the words of Ṛgveda 9.110.1–3. At 8.28 the priest states the terms of the oath and the king answers him.
 - [x] Complete the [Pañcaviṃśa Brāhmaṇa](/scriptures/panchavimsha-brahmana/25?lang=en#verse-25-19). All 700 entries containing words across 25 chapters have individual meanings. The other 19 entries are numerical markers. In 10.3 the Sanskrit calls the initiate the fifteenth but lists groups totalling twenty-five. Both readings (10.1 and 10.4 in the reader) preserve the wording and explain the discrepancy.
 - [ ] Complete the remaining Vedic word meanings in the [passage tracker](scripture-progress.md).
 

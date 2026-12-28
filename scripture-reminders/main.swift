@@ -566,6 +566,187 @@ struct ReaderView: View {
     }
 }
 
+// Paginate on measured line boundaries so even a long passage stays still
+// while the word list scrolls. A page change never advances the bookmark.
+private struct PassagePages {
+    let text: NSAttributedString
+    let lines: [CGRect]
+    let pages: [Range<Int>]
+
+    init(verse: Verse, prefs: Preferences, credit: String?, area: CGSize) {
+        let size = CGFloat(prefs.size)
+        let content = NSMutableAttributedString()
+        func append(_ value: String, _ font: NSFont, secondary: Bool = false, spacing: CGFloat = 0) {
+            guard !value.isEmpty else { return }
+            let style = NSMutableParagraphStyle()
+            style.lineSpacing = spacing
+            style.paragraphSpacing = 10
+            if content.length > 0 {
+                content.append(NSAttributedString(string: "\n", attributes: content.attributes(at: content.length-1, effectiveRange: nil)))
+            }
+            content.append(NSAttributedString(string: value, attributes: [
+                .font: font, .paragraphStyle: style,
+                .foregroundColor: secondary ? NSColor.secondaryLabelColor : NSColor.labelColor
+            ]))
+        }
+        func serif(_ points: CGFloat) -> NSFont {
+            let font = NSFont.systemFont(ofSize: points)
+            guard let descriptor = font.fontDescriptor.withDesign(.serif) else { return font }
+            return NSFont(descriptor: descriptor, size: points) ?? font
+        }
+        append(verse.text, .systemFont(ofSize: size), spacing: 5)
+        if prefs.roman {
+            append(verse.roman, NSFontManager.shared.convert(serif(size * 0.82), toHaveTrait: .italicFontMask), secondary: true)
+        }
+        if prefs.english, let meaning = verse.meaning {
+            append(meaning, serif(size * 0.86), spacing: 4)
+        }
+        if prefs.notes, let note = verse.explanation {
+            append(note, .systemFont(ofSize: size * 0.75), secondary: true, spacing: 3)
+        }
+        if (prefs.english || prefs.notes) && verse.meaning == nil {
+            append(label("No English translation yet"), .systemFont(ofSize: 13), secondary: true)
+        }
+        if let credit { append(credit, .systemFont(ofSize: 11), secondary: true) }
+        text = content
+
+        let storage = NSTextStorage(attributedString: content)
+        let layout = NSLayoutManager()
+        let container = NSTextContainer(containerSize: CGSize(width: max(1, area.width), height: CGFloat.greatestFiniteMagnitude))
+        container.lineFragmentPadding = 0
+        layout.addTextContainer(container)
+        storage.addLayoutManager(layout)
+        var rects = [CGRect]()
+        layout.enumerateLineFragments(forGlyphRange: layout.glyphRange(for: container)) { _, rect, _, _, _ in
+            rects.append(rect)
+        }
+        lines = rects
+        pages = PanelLayout.pages(for: rects, height: area.height)
+    }
+}
+
+// A plain, selectable text view with no enclosing scroll view. The page
+// viewport clips at the last complete line, even between two paragraphs.
+private struct FixedPassage: NSViewRepresentable {
+    let text: NSAttributedString
+    let top: CGFloat
+    let fullHeight: CGFloat
+
+    final class Viewport: NSView {
+        let body = NSTextView()
+        var top: CGFloat = 0
+        var fullHeight: CGFloat = 0
+        override var isFlipped: Bool { true }
+        override func layout() {
+            super.layout()
+            body.frame = CGRect(x: 0, y: -top, width: bounds.width, height: fullHeight)
+        }
+    }
+    func makeNSView(context: Context) -> Viewport {
+        let view = Viewport()
+        view.wantsLayer = true
+        view.layer?.masksToBounds = true
+        let body = view.body
+        body.isEditable = false
+        body.isSelectable = true
+        body.drawsBackground = false
+        body.isVerticallyResizable = false
+        body.textContainerInset = .zero
+        body.textContainer?.lineFragmentPadding = 0
+        body.textContainer?.widthTracksTextView = true
+        body.textContainer?.heightTracksTextView = false
+        view.addSubview(body)
+        return view
+    }
+    func updateNSView(_ view: Viewport, context: Context) {
+        if view.body.attributedString() != text { view.body.textStorage?.setAttributedString(text) }
+        view.top = top
+        view.fullHeight = fullHeight
+        view.needsLayout = true
+    }
+}
+
+private struct ReadingContent: View {
+    let verse: Verse
+    let prefs: Preferences
+    let credit: String?
+    let matches: (words: [WordMeaning], matched: Int, total: Int)
+    @State private var firstLine = 0
+
+    var body: some View {
+        GeometryReader { area in
+            let width = max(1, area.size.width - 40)
+            let height = PanelLayout.passageHeight(area.size.height, showWords: prefs.showWords,
+                                                   hasMatches: !matches.words.isEmpty)
+            let layout = PassagePages(verse: verse, prefs: prefs, credit: credit,
+                                      area: CGSize(width: width, height: height))
+            VStack(spacing: 0) {
+                if let last = layout.lines.last {
+                    let page = layout.pages.lastIndex { $0.lowerBound <= firstLine } ?? 0
+                    let range = layout.pages[page]
+                    let top = layout.lines[range.lowerBound].minY
+                    let bottom = layout.lines[range.upperBound-1].maxY
+                    FixedPassage(text: layout.text, top: top, fullHeight: ceil(last.maxY) + 12)
+                        .frame(width: width, height: ceil(bottom-top))
+                        .overlay(DragSpace(lines: layout.lines[range].map {
+                            $0.offsetBy(dx: 0, dy: -top).insetBy(dx: -2, dy: -1)
+                        }))
+                    if layout.pages.count > 1 {
+                        DragSpace().frame(height: max(0, height - PanelLayout.pagerHeight - ceil(bottom-top)))
+                        HStack(spacing: 10) {
+                            Button { firstLine = layout.pages[page-1].lowerBound } label: {
+                                Image(systemName: "chevron.up").frame(width: 24, height: 22).contentShape(Rectangle())
+                            }.disabled(page == 0).accessibilityLabel(label("Previous"))
+                            Text("\(page+1) / \(layout.pages.count)").monospacedDigit()
+                            Button { firstLine = layout.pages[page+1].lowerBound } label: {
+                                Image(systemName: "chevron.down").frame(width: 24, height: 22).contentShape(Rectangle())
+                            }.disabled(page+1 == layout.pages.count).accessibilityLabel(label("Next"))
+                        }.buttonStyle(.plain).font(.caption.bold()).frame(height: PanelLayout.pagerHeight)
+                    }
+                }
+                if prefs.showWords {
+                    Divider().padding(.horizontal, 20).padding(.top, 5)
+                    HStack {
+                        Text(label("Word meanings")).bold()
+                        Spacer()
+                        Text(label("Words matched") + " · \(matches.matched) / \(matches.total)")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }.lineLimit(1).minimumScaleFactor(0.7)
+                        .padding(.horizontal, 20).frame(height: 28).draggableGaps()
+                    if !matches.words.isEmpty {
+                        PanelScroll {
+                            LazyVStack(alignment: .leading, spacing: 8) {
+                                ForEach(matches.words.indices, id: \.self) { i in
+                                    wordRow(matches.words[i])
+                                }
+                            }.padding(.horizontal, 5).padding(.bottom, 12)
+                        }
+                    }
+                }
+                if !prefs.showWords || matches.words.isEmpty {
+                    Spacer(minLength: 0).frame(maxWidth: .infinity).overlay(DragSpace())
+                }
+            }
+        }
+    }
+
+    private func wordRow(_ word: WordMeaning) -> some View {
+        let size = CGFloat(prefs.size)
+        return HStack(alignment: .firstTextBaseline, spacing: 12) {
+            VStack(alignment: .leading) {
+                Text(word.text).font(.system(size: size * 0.9))
+                if prefs.roman {
+                    Text(word.roman).italic().foregroundStyle(.secondary)
+                }
+            }.frame(maxWidth: .infinity, alignment: .leading)
+            Text(word.meaning).frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .font(.system(size: size * 0.8)).lineLimit(nil)
+        .fixedSize(horizontal: false, vertical: true).textSelection(.enabled).draggableGaps()
+    }
+}
+
+
 struct PassageView: View {
     @ObservedObject var reader: Reader
     let verse: Verse
@@ -573,77 +754,37 @@ struct PassageView: View {
         let b = reader.book
         let p = reader.position
         let prefs = reader.prefs
-        let size = CGFloat(prefs.size)
-        VStack(alignment: .leading, spacing: 8) {
-            Text(b.name).font(.system(size: 23, weight: .semibold, design: .serif)).lineLimit(2)
-            Text(b.chapters[p.chapter].title).lineLimit(2).foregroundStyle(.secondary)
-            HStack {
-                Text(verse.id).bold()
-                Spacer().frame(height: 16).overlay {
-                    if #unavailable(macOS 14) { DragSpace() }
-                }
-                Text("\(b.offset(p) + 1) / \(b.total)").monospacedDigit()
-            }.font(.callout)
-        }
-        .padding([.horizontal, .top], 18).padding(.bottom, 8)
-        .draggableGaps()
-        .overlay(alignment: .top) {
-            if #unavailable(macOS 14) { DragSpace().frame(height: 16) }
-        }
-        ProgressView(value: Double(b.offset(p) + 1), total: Double(b.total))
-            .padding(.horizontal, 18)
-        DragSpace().frame(height: 18)
-        PanelScroll {
-            VStack(alignment: .leading, spacing: 16) {
-                Text(verse.text).font(.system(size: size)).lineSpacing(6)
-                if prefs.roman {
-                    Text(verse.roman).font(.system(size: size * 0.82, design: .serif)).italic()
-                }
-                if prefs.english, let meaning = verse.meaning {
-                    Divider()
-                    Text(meaning).font(.system(size: size * 0.86, design: .serif)).lineSpacing(4)
-                }
-                if prefs.showWords {
-                    let matches = reader.library.glossary.lookup(verse, book: b.slug)
-                    Divider()
+        GeometryReader { area in
+            let short = area.size.height < 400
+            VStack(spacing: 0) {
+                VStack(alignment: .leading, spacing: short ? 2 : 8) {
+                    Text(b.name).font(.system(size: short ? 16 : 23, weight: .semibold, design: .serif)).lineLimit(short ? 1 : 2)
+                    Text(b.chapters[p.chapter].title).lineLimit(short ? 1 : 2).foregroundStyle(.secondary)
                     HStack {
-                        Text(label("Word meanings")).bold()
-                        Spacer()
-                        Text(label("Words matched") + " · \(matches.matched) / \(matches.total)")
-                            .font(.caption).foregroundStyle(.secondary)
-                    }
-                    LazyVStack(alignment: .leading, spacing: 8) {
-                        ForEach(matches.words.indices, id: \.self) { i in
-                            let word = matches.words[i]
-                            HStack(alignment: .firstTextBaseline, spacing: 12) {
-                                VStack(alignment: .leading) {
-                                    Text(word.text).font(.system(size: size * 0.9))
-                                    if prefs.roman {
-                                        Text(word.roman).italic().foregroundStyle(.secondary)
-                                    }
-                                }.frame(maxWidth: .infinity, alignment: .leading)
-                                Text(word.meaning).frame(maxWidth: .infinity, alignment: .leading)
-                            }.font(.system(size: size * 0.8))
+                        Text(verse.id).bold()
+                        if short {
+                            ProgressView(value: Double(b.offset(p) + 1), total: Double(b.total))
+                        } else {
+                            Spacer().frame(height: 16).overlay {
+                                if #unavailable(macOS 14) { DragSpace() }
+                            }
                         }
-                    }
+                        Text("\(b.offset(p) + 1) / \(b.total)").monospacedDigit()
+                    }.font(.callout)
                 }
-                if prefs.notes, let note = verse.explanation {
-                    Text(note).font(.system(size: size * 0.75)).foregroundStyle(.secondary).lineSpacing(3)
+                .padding(.horizontal, 18).padding(.vertical, short ? 4 : 10)
+                .draggableGaps()
+                .overlay(alignment: .top) {
+                    if #unavailable(macOS 14) { DragSpace().frame(height: 16) }
                 }
-                if (prefs.english || prefs.notes) && verse.meaning == nil {
-                    Text(label("No English translation yet")).font(.callout).foregroundStyle(.secondary)
+                if !short {
+                    ProgressView(value: Double(b.offset(p) + 1), total: Double(b.total))
+                        .padding(.horizontal, 18)
                 }
-                if let credit = b.attribution, !credit.isEmpty {
-                    Text(credit).font(.caption).foregroundStyle(.secondary)
-                }
+                DragSpace().frame(height: short ? 5 : 14)
+                ReadingContent(verse: verse, prefs: prefs, credit: b.attribution,
+                               matches: prefs.showWords ? reader.library.glossary.lookup(verse, book: b.slug) : ([], 0, 0))
             }
-            // Let the scroll view handle overflow instead of compressing
-            // wrapped lines to make room for the glossary.
-            .lineLimit(nil)
-            .fixedSize(horizontal: false, vertical: true)
-            .textSelection(.enabled).frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal, 5).padding(.bottom, 16)
-            .draggableGaps()
         }
         Divider()
         HStack {
@@ -658,7 +799,7 @@ struct PassageView: View {
             Button(b.next(p) == nil && !prefs.repeatBook ? label("Finish") : label("Next")) {
                 reader.advance(immediate: true)
             }.buttonStyle(.borderedProminent)
-        }.padding(16)
+        }.padding(.horizontal, 16).padding(.vertical, 8)
     }
 }
 

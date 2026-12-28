@@ -19,7 +19,19 @@ enum ReadingTests {
         let smaller = corner.target(CGPoint(x: -100, y: 800), in: screen)
         precondition(smaller.size == PanelLayout.minimum && smaller.maxX == frame.maxX && smaller.maxY == frame.maxY)
 
-        // A scrolled passage with a wrapped line and a two-column glossary.
+        // Long passages turn at line boundaries without hiding the glossary.
+        let textLines = (0..<9).map { CGRect(x: 0, y: $0 * 20, width: 350, height: 20) }
+        let withWords = PanelLayout.passageHeight(200, showWords: true, hasMatches: true)
+        precondition(PanelLayout.pages(for: textLines, height: withWords) == [0..<4, 4..<8, 8..<9])
+        let withoutWords = PanelLayout.passageHeight(200, showWords: false, hasMatches: false)
+        precondition(PanelLayout.pages(for: textLines, height: withoutWords) == [0..<9])
+        precondition(PanelLayout.passageHeight(200, showWords: true, hasMatches: false) == 166)
+        let largeLines = (0..<3).map { CGRect(x: 0, y: $0 * 60, width: 350, height: 60) }
+        let smallArea = PanelLayout.passageHeight(178, showWords: true, hasMatches: true)
+        precondition(PanelLayout.pages(for: largeLines, height: smallArea) == [0..<1, 1..<2, 2..<3])
+        precondition(PanelLayout.pages(for: [], height: 0).isEmpty)
+
+        // A scrolled word list with a wrapped line and two columns.
         let viewport = CGRect(x: 0, y: 120, width: 400, height: 180)
         let lines = [CGRect(x: 0, y: 110, width: 380, height: 25),
                      CGRect(x: 0, y: 135, width: 160, height: 25),

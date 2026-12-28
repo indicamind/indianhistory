@@ -1,6 +1,6 @@
 # Scripture Reminders
 
-This macOS menu-bar app reads the scriptures in this repository. It shows a floating, scrollable panel and works offline. It needs Node.js, the project dependencies installed with `npm ci`, and the Apple Command Line Tools with Swift. It does not install a login item or require notification permissions.
+This macOS menu-bar app reads the scriptures in this repository. It shows a floating panel and works offline. It needs Node.js, the project dependencies installed with `npm ci`, and the Apple Command Line Tools with Swift. It does not install a login item or require notification permissions.
 
 ## Start reading
 
@@ -32,7 +32,9 @@ Elsewhere the reader looks up each written form in a shared offline glossary. Th
 | Snooze | Show the same pending passage after 5, 10, 15, 30 or 60 active minutes. |
 | Repeat book | Restart at the beginning after the final passage. With repeat disabled, reminders stop at the end of the book. |
 
-Drag an edge or corner to resize the panel. To move it, drag an empty space such as the gap between the title and the buttons. The pointer changes to an open hand over a movable area. Drag directly over the passage to select text. Scroll with the trackpad or mouse wheel.
+On the reading screen, only the word list scrolls. The passage, word list heading, match count and controls stay in place. For a long passage, use the up and down chevrons below the text to turn pages within that passage. Turning a page leaves your bookmark and the position in the word list unchanged.
+
+Drag an edge or corner to resize the panel. To move it, drag an empty space such as the gap between the title and the buttons. The pointer changes to an open hand over a movable area. Drag directly over the passage to select text.
 
 On macOS 14 and later you can also drag beside the book and chapter titles, after the end of a line, between passage sections, and between the word and meaning columns. These spaces follow the text as you scroll or resize the panel.
 

@@ -7,6 +7,32 @@ struct PanelLayout {
     static let minimum = CGSize(width: 400, height: 340)
     static let border: CGFloat = 7
 
+    static let pagerHeight: CGFloat = 26
+
+    static func passageHeight(_ height: CGFloat, showWords: Bool, hasMatches: Bool) -> CGFloat {
+        guard showWords else { return height }
+        // The fixed heading needs 34 points. Leave at least one large
+        // Devanagari line below it when there are matches to scroll.
+        return height - (hasMatches ? min(150, max(88, height * 0.30)) : 34)
+    }
+
+    static func pages(for lines: [CGRect], height: CGFloat) -> [Range<Int>] {
+        guard let last = lines.last else { return [] }
+        if last.maxY <= height { return [lines.indices] }
+        let pageHeight = height - pagerHeight
+        var pages = [Range<Int>]()
+        var start = 0
+        for i in lines.indices.dropFirst() {
+            if lines[i].maxY - lines[start].minY > pageHeight {
+                pages.append(start..<i)
+                start = i
+            }
+        }
+        pages.append(start..<lines.count)
+        return pages
+    }
+
+
     // Split the visible area around text lines so the open-hand cursor and
     // the draggable regions stay out of both columns of the glossary.
     static func gaps(in area: CGRect, excluding lines: [CGRect]) -> [CGRect] {

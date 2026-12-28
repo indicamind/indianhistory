@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 28 December 2026 through both chapters of the Gopatha Brahmana, all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 28 December 2026 through all three versions of the Maitrayani Upanishad, both chapters of the Gopatha Brahmana, all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
 | English readings | 356,418 | 87,208 | 269,210 | 24.47% |
-| Passage-specific word meanings | 354,933 | 64,373 | 290,560 | 18.14% |
+| Passage-specific word meanings | 354,933 | 64,600 | 290,333 | 18.20% |
 
-The two readers share 1,634,833 individual meanings for 1,224,112 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,227 passages. Those passages still need a review of each word in context.
+The two readers share 1,656,544 individual meanings for 1,235,386 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,227 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (19)
 
@@ -35,7 +35,7 @@ The two readers share 1,634,833 individual meanings for 1,224,112 written forms.
 | Varaha Purana | 17,706 | 0 | 17,706 | 0 | 17,705 | 1 | 1.1 | 1.1 |
 | Vishnu Purana | 4,862 | 0 | 4,862 | 0 | 4,857 | 5 | 1.1 | 1.1 |
 
-## English readings complete with word meanings in progress (68)
+## English readings complete with word meanings in progress (67)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -62,7 +62,6 @@ The two readers share 1,634,833 individual meanings for 1,224,112 written forms.
 | Linga Purana | 7 | 7 | 0 | 0 | 7 | 0 | — | 1.1 |
 | Maha Upanishad | 553 | 553 | 0 | 0 | 553 | 0 | — | 1.1 |
 | Mahanarayana Upanishad | 403 | 403 | 0 | 0 | 390 | 13 | — | 1.1 |
-| Maitrayani Upanishad | 232 | 232 | 0 | 0 | 227 | 5 | — | 1.1 |
 | Maitreyi Upanishad | 84 | 84 | 0 | 0 | 84 | 0 | — | 1.1 |
 | Mandalabrahmana Upanishad | 101 | 101 | 0 | 0 | 101 | 0 | — | 1.1 |
 | Mudgala Upanishad | 39 | 39 | 0 | 0 | 39 | 0 | — | 1.1 |
@@ -108,7 +107,7 @@ The two readers share 1,634,833 individual meanings for 1,224,112 written forms.
 | Yogashikha Upanishad | 396 | 396 | 0 | 1 | 395 | 0 | — | 1.1 |
 | Yogatattva Upanishad | 149 | 149 | 0 | 0 | 149 | 0 | — | 1.1 |
 
-## Both complete for the indexed passages (84)
+## Both complete for the indexed passages (85)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -162,6 +161,7 @@ The two readers share 1,634,833 individual meanings for 1,224,112 written forms.
 | Kundika Upanishad | 37 | 37 | 0 | 37 | 0 | 0 | — | — |
 | Mahavakya Upanishad | 8 | 8 | 0 | 8 | 0 | 0 | — | — |
 | Maitrayani Samhita | 708 | 708 | 0 | 708 | 0 | 0 | — | — |
+| Maitrayani Upanishad | 232 | 232 | 0 | 227 | 0 | 5 | — | — |
 | Mandukya Upanishad | 17 | 17 | 0 | 17 | 0 | 0 | — | — |
 | Mantrika Upanishad | 27 | 27 | 0 | 27 | 0 | 0 | — | — |
 | Mundaka Upanishad | 86 | 86 | 0 | 86 | 0 | 0 | — | — |

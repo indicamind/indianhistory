@@ -14,9 +14,9 @@ tags:
 textSourceHash: "9247c35227473985fe7c41ccab13e67e7e34c605038562d2b798673175da7f91"
 ---
 
-The *Maitrāyaṇī Upaniṣad* (also known as the *Maitrī* or *Maitrāyaṇīya Upaniṣad*) is a major prose-and-verse Upaniṣad traditionally associated with the Maitrāyaṇīya *śākhā* of the Kṛṣṇa Yajurveda, though in the *Muktika* Upaniṣadic canon (as reflected in the opening invocations here) it is also classified among the *Sāmaveda* Upaniṣads. Framed around King Bṛhadratha of the Ikṣvāku lineage—who abdicates his throne in disgust at bodily and cosmic impermanence and receives instruction in the forest from the sage Śākāyanya, transmitting the teaching of Maitreya and Prajāpati—the text synthesizes early Sāṅkhya categories (the three *guṇas*, *puruṣa*, *prakṛti*, and the twenty-four or fourteenfold cosmic evolution), Vedāntic non-duality, solar and fire symbolism, the meditation on *Om*, and a structured six-limbed (*ṣaḍaṅga*) *Yoga*.
+King Bṛhadratha hands the throne to his eldest son and goes into the forest. When the sage Śākāyanya offers him a boon, the king asks to learn about the Self. Their conversation turns to what gives the body life, who suffers when it suffers, and how to still the mind. The teaching connects the sun to the breath and the fire on the altar to the fire that digests a meal.
 
-In the Sanskrit Wikisource edition compiled here, the text appears as 232 numbered segments comprising three sequential textual witnesses across seven *Prapāṭhakas* (sections 1.1–1.56, 1.57–1.118, and 1.119–1.232), with differences in chapter-and-verse segmentation, occasional standalone verse-number markers, and minor textual variants. Each **Meaning** below translates the Sanskrit of the corresponding segment directly into English without softening its ascetic, cosmological, or polemical claims, and each **Explanation** clarifies its philosophical terms, ritual imagery, and textual structure. [1]
+The Sanskrit edition presents the text three times, at entries 1.1–56, 1.57–118 and 1.119–232. The versions differ in wording and in where they divide the seven lessons. The translation follows each in turn. Five entries contain only section numbers. The work belongs to the Maitrāyaṇī school of the Kṛṣṇa Yajurveda, though the headings preserved here list it with the Sāmaveda. [1]
 
 ## 1.1
 
@@ -26,93 +26,93 @@ The Maitrāyaṇī Upaniṣad.
 
 ### Explanation
 
-This opening title announces the *Maitrāyaṇī Upaniṣad* (*Maitrāyaṇyupaniṣat*), named after the Maitrāyaṇīya Vedic school and the sage Maitreya cited later in the dialogue as the original preceptor of the teaching.
+The title gives the name of the Upaniṣad. It shares its name with the Maitrāyaṇī school.
 
 ## 1.2
 
 ### Meaning
 
-Now begins the Maitrāyaṇī Upaniṣad, a general Upaniṣad of the Sāmaveda. Through awakening solely to Brahman, joined with devotion born of dispassion (*vairāgya*), the threefold splendor (*mahaḥ*)—that state to which the sages go—am I. Om. May my limbs, speech, vital breath (*prāṇa*), eye, ear, and also strength and all the senses grow vigorous. All is the Brahman of the Upaniṣads. May I not deny Brahman; may Brahman not deny me. Let there be no denial; let there be no denial on my part. When I am devoted to that Self, may those virtues (*dharmas*) taught in the Upaniṣads abide in me; may they abide in me! Om. Peace, peace, peace.
+Now begins the Maitrāyaṇī Upaniṣad. A general Upaniṣad of the Sāmaveda. I am that threefold radiance, the goal the sages reach through awakening to Brahman alone, with devotion born of dispassion. Om. May my limbs grow strong, and my speech, breath, sight, hearing, strength and all my senses. All is Brahman as taught in the Upaniṣads. May I never reject Brahman. May Brahman never reject me. Let there be no rejection. Let there be none on my part. May the virtues taught in the Upaniṣads abide in me as I devote myself to that Self. May they abide in me. Om. Peace, peace, peace.
 
 ### Explanation
 
-This opening combines the *Muktika* canon's classification of the text as a *Sāmavedic* general (*sāmānya*) Upaniṣad, a benedictory stanza (*maṅgalācaraṇa*) identifying the speaker with the threefold radiance (*traipada mahaḥ*) attained through dispassion and *bhakti* to *Brahman*, and the standard *Sāmavedic* peace invocation (*Śāntipāṭha*, shared with the *Kena* and *Chāndogya* Upaniṣads) asking for bodily vitality, mutual non-rejection with *Brahman*, and threefold peace.
+This heading places the work among the general Upaniṣads of the Sāmaveda. The invocation asks for health and for a lasting bond between the speaker and Brahman.
 
 ## 1.3
 
 ### Meaning
 
-Maitrāyaṇī, Kauṣītaki, Bṛhajjābāla, Tāpanī, Kālāgnirudra, Maitreyī, Subāla, Kṣurikā, Mantrikā. Om. A king named Bṛhadratha, having established his eldest son in the kingdom and considering this body to be impermanent, attained dispassion and went forth into the forest. There, undertaking supreme austerity (*tapas*), he stood with raised arms gazing at the sun. At the end of a thousand [days], the knower of the Self, the Venerable Śākāyanya, came near him like a smokeless fire burning as it were with radiance, and said to the king: "Arise, arise, choose a boon!" Bowing to him, the king spoke: "Venerable Sir, I am not a knower of the Self; you are a knower of reality. We hear [that you are so]; therefore tell it to us." [Śākāyanya replied:] "This was formerly set forth as impossible [to grant lightly]; O descendant of Ikṣvāku, do not ask this question—choose other desired things!" Touching the feet of Śākāyanya, the king uttered this verse (*gāthā*): (1) "Venerable Sir, in this foul-smelling, pithless body, a mere conglomerate of feces, urine, wind, bile, and phlegm, defiled by bone, skin, sinew, marrow, flesh, semen, blood, mucus, and tears—what use are the enjoyments of desire? (2) In this body, struck down by lust, anger, greed, fear, despondency, envy, separation from the beloved, union with the unpleasant, hunger, thirst, old age, death, disease, sorrow, and the like—what use are the enjoyments of desire?" (3)
+Maitrāyaṇī, Kauṣitakī, Bṛhajjābāla, Tāpanī, Kālāgnirudra, Maitreyī, Subāla, Kṣura and Mantrikā. Om. A king named Bṛhadratha installed his eldest son on the throne. Seeing that this body does not last, he lost his taste for worldly life and went into the forest. There he undertook severe austerity, standing with arms raised and gazing at the sun. At the end of a thousand, a sage came up to him, blazing with light like a smokeless fire. It was the venerable Śākāyanya, a knower of the Self. He told the king, “Rise, rise! Choose a boon.” The king bowed and replied, “Venerable sir, I do not know the Self. We hear that you know the truth. Tell us.” “You have already made your choice. It is impossible. Descendant of Ikṣvāku, do not ask this question. Choose something else you desire.” Touching Śākāyanya’s feet, the king recited this stanza. (1) “Venerable sir, what use is the gratification of desire in this foul-smelling, insubstantial body? Bone, skin, sinew, marrow, flesh, semen, blood, mucus and tears defile it. It is a mass of excrement, urine, wind, bile and phlegm.” (2) “What use is the gratification of desire in this body, stricken by lust, anger, greed, fear, despair, envy, separation from what one loves, contact with what one hates, hunger, thirst, old age, death, disease, grief and the like?” (3)
 
 ### Explanation
 
-The opening mnemonic verse lists nine Upaniṣads from the *Muktika* catalogue (*Maitrāyaṇī* through *Mantrikā*) before introducing the frame narrative of King Bṛhadratha. Practicing severe solar austerity (*ūrdhvabāhu*, standing with uplifted arms gazing at the sun), Bṛhadratha rejects Śākāyanya's offer of ordinary boons and delivers a stark, unsparing inventory of bodily impurities (the physical constituents and *tridoṣa* humors—*vāta*, *pitta*, *kapha*) and psychological afflictions to justify his renunciation of sensual pleasure.
+The list of Upaniṣads ends with Subāla, Kṣura and Mantrikā. Bṛhadratha wants knowledge of the Self, and his account of the body and its afflictions explains his refusal of other boons. The text says “at the end of a thousand” without specifying a unit of time.
 
 ## 1.4
 
 ### Meaning
 
-"And we see all this as perishable, like these gnats, mosquitoes, and the like, and like grass that springs up only to perish. (4) And what of these? Even others—great bowmen and universal monarchs such as Sudyumna, Bhūridyumna, Indradyumna, Kuvalayāśva, Yauvanāśva, Vadhryaśva, Aśvapati, Śaśabindu, Hariścandra, Ambarīṣa, Nanaktu, Saryāti, Yayāti, Anaraṇya, Ukṣasena, Uttama, Marutta, Bharata, and other kings—before the very eyes of their kinsmen abandon their vast royal fortune and depart from this world to the next. (5) And what of these? Even others—gandharvas, asuras, yakṣas, rākṣasas, hosts of bhūtas, piśācas, serpents, planetary spirits, and the like—we see their destruction! (6) And what of these? Even more: the drying up of great oceans, the collapsing of mountain peaks, the wavering of the pole star, the uprooting or sinking of trees, the shifting of the earth from its place, and the downfall of the gods! In such a round of existence (*saṃsāra*) as this—where I think 'I am this' and 'that is mine'—what use are the enjoyments of desire, by which one who relies on them is seen returning here again and again? You ought to rescue me! In this *saṃsāra* I am like a frog in a blind well; O Lord, you are our refuge, you are our refuge!" (7) Thus ends the First Prapāṭhaka.
+“We see that all this will perish. Biting flies, mosquitoes and the like spring up only to die, like grass.” (4) “But why speak of these? Consider others, great archers and universal rulers. Sudyumna, Bhūridyumna, Indradyumna, Kuvalayāśva, Yauvanāśva, Vaddhiyāśva, Aśvapati, Śaśabindu, Hāriścandra, Ambarīṣa, Nanūkta, Svayāti, Yayāti, Anaraṇya, Ukṣasena, Uttha, Marutta, Bharata and other kings leave their great wealth behind and depart from this world to the next as their kinsmen look on.” (5) “But why speak of these? We see others come to an end too, the gandharvas, asuras, yakṣas, rākṣasas, hosts of spirits, piśācas, serpents, possessing powers and others.” (6) “But why speak of these? Consider still others. The great oceans dry up, mountains fall, the pole star moves, trees stand, the earth sinks and the gods leave their stations. Here am I in such a round of rebirth. What use is the gratification of desire when we see those who depend on it return here again and again? You must lift me out. In this round of rebirth I am like a frog in a dark well. Venerable sir, you are our refuge, you are our refuge!” (7) Thus ends the First Prapāṭhaka.
 
 ### Explanation
 
-Bṛhadratha extends his critique of impermanence from the human body to insects, legendary *cakravartin* kings, superhuman beings, and cosmic landmarks themselves—even the pole star (*dhruva*) and the gods (*suras*). The phrase *so 'ham* ("I am that [body/world]") diagnoses egoic identification as the root of *saṃsāra*. The simile of a frog trapped in an *andhodapāna* (a dark, abandoned well) underscores the king's plea for soteriological rescue and closes the First *Prapāṭhaka*.
+The king proceeds from insects to rulers, supernatural beings and even the pole star. Several names in the royal list are uncertain, particularly Vaddhiyāśva and the sequence from Nanūkta to Uttha. The surviving phrase about the trees says “standing”. The next phrase describes the sinking of the earth. The image of a frog in a dark well turns the catalogue of decay into a plea for rescue.
 
 ## 1.5
 
 ### Meaning
 
-Then the Venerable Śākāyanya, well pleased, said to the king: "Great King Bṛhadratha, foremost banner of the Ikṣvāku race, your purpose is accomplished; you are renowned by the name Marut. Indeed, this is your Self." "Which one, Venerable Sir, is to be described?" To him he spoke thus: (1) "He who, rising upward without external support, trembling yet untrembling, drives away darkness—he is the Self," said the Venerable One. "And that serene clarity (*samprasāda*) which, rising up from this body and attaining the supreme light, manifests in its own form—this is the Self," he said; "this is the immortal, the fearless, this is Brahman." (2) "Now indeed, O King, this knowledge of Brahman—or knowledge of all the Upaniṣads—was expounded to us by the Venerable Maitreya; I shall tell it to you. It is heard of the Vālakhilyas, free from evil, of fierce radiance, and chaste (*ūrdhvaretas*), that they asked Prajāpati: 'Venerable Sir, this body is unconscious like a cart. Whose is this greatness, transcending the senses, by which such a thing as this has been established as if conscious, and who is its impeller? Venerable Sir, tell us this.'" To them he spoke: (3)
+Śākāyanya was delighted. He said to the king, “Great King Bṛhadratha, son of one who stood at the head of Ikṣvāku’s line like a banner, you have done what you had to do. You are renowned by the name Marut. This indeed is your Self.” “Which one, venerable sir, will you describe?” He answered him. (1) “The one who rises on an external support, trembling yet unshaken, and drives away darkness is the Self,” the sage said. “And the serene one who rises from this body, reaches the highest light and manifests in his own form is the Self. This is immortal, free from fear. This is Brahman.” (2) “O king, the venerable Maitreya explained this knowledge of Brahman, the knowledge of all the Upaniṣads, to us. I shall pass it on to you. We hear of the Vālakhilyas, free from evil, fierce in radiance, who held their seed upward. They said to Prajāpati, ‘Venerable sir, this body has no more awareness than a cart. What being beyond the senses has such power that he has made this body seem conscious? Who sets it in motion? Tell us, venerable sir.’ He answered them.” (3)
 
 ### Explanation
 
-Prapāṭhaka 2 opens with Śākāyanya praising Bṛhadratha (addressing him by the honorific *Marut*) and giving a twofold characterization of the Self (*ātman*): as the inner light/vital principle dispelling darkness, and as *samprasāda* ("supreme serenity," recalling *Chāndogya Upaniṣad* 8.12.3), the liberated consciousness emerging from the body into its own true form as *Brahman*. Śākāyanya then traces his lineage of instruction to Maitreya and introduces an embedded dialogue between the ascetic Vālakhilyas and Prajāpati regarding what animates the inert body (*śakaṭam ivācetanam*).
+The epithet linking the king’s descent with the banner of Ikṣvāku is compressed and its precise construction uncertain. The phrase *bāhyāvaṣṭambhanena* indicates an external support. Śākāyanya then describes the serene Self and introduces Maitreya’s account of the Vālakhilyas asking what moves the unconscious body.
 
 ## 1.6
 
 ### Meaning
 
-"He who is indeed heard of in scripture as standing above speech—this very one is pure, cleansed, void, tranquil, breathless, without an overlord (or selfless), endless, imperishable, firm, eternal, unborn, independent, abiding in his own greatness; by him this body has been established as if conscious, and he is its impeller." They said: "Venerable Sir, how has such a thing as this been established as if conscious, and how is he its impeller, when he is without desire?" To them he spoke: (4) "This subtle, ungraspable, unseen one, known as *Puruṣa*, enters here intentionally with a portion (*aṃśa*), just as one awakens a sleeping person intentionally. Now, that which is indeed his portion is this mere consciousness (*cetanamātra*), the knower of the field (*kṣetrajña*) in every person, characterized by intention (*saṅkalpa*), determination (*adhyavasāya*), and ego-sense (*abhimāna*), Prajāpati, the all-pervading (*viśvākṣa*). By that conscious one this body is established as if conscious, and he is its impeller." They said: "Venerable Sir, how does one such as him act through a portion?" To them he spoke: (5)
+“The very one we hear of as standing above speech is pure, cleansed, empty and tranquil. He is the life breath, subject to no master, boundless, imperishable, steadfast, eternal, unborn and independent. He rests in his own greatness. He has made this body seem conscious and sets it in motion.” They asked, “Venerable sir, how can one who desires nothing make this body seem conscious and set it in motion? How?” He answered them. (4) “This subtle, imperceptible, invisible one called Puruṣa acts here by design through a portion of himself, just as one deliberately wakes someone fast asleep. This portion is consciousness alone, the knower of the field in each person. His marks are intention, resolve and the sense of ‘I’. He is Prajāpati, the all-seeing. This conscious one has made the body seem conscious and sets it in motion.” They asked, “Venerable sir, how does such a being act through a portion?” He answered them. (5)
 
 ### Explanation
 
-This passage articulates the problem of how an unconditioned, desireless (*aniccha*), transcendent *Puruṣa* animates insentient matter. Prajāpati resolves it through the concept of a partial descent (*aṃśa*): *cetanamātra* ("pure consciousness") becomes the individual *kṣetrajña* ("knower of the field"), marked by the three psychic functions (*saṅkalpa*, *adhyavasāya*, *abhimāna*) associated in Sāṅkhya with *manas*, *buddhi*, and *ahaṅkāra*. The reading *anīśātmā* (sometimes read *niḥsattvātmā* or *nirātmā* elsewhere in the text) emphasizes that the supreme *Puruṣa* has no master above him and stands beyond empirical selfhood.
+The text reads *prāṇa*, life breath. The following form *anīśatmā* is irregular. “Subject to no master” takes it with the description of the Self as independent. The epithet *viśvakṣa* is also uncertain. The answer distinguishes the desireless Person from the portion active in each individual, marked by intention, resolve and self-identification.
 
 ## 1.7
 
 ### Meaning
 
-"Prajāpati indeed stood alone in the beginning. Alone, he did not delight. Reflecting on himself, he created many creatures. He saw them standing inert like posts, awakened only to his own being yet without breath (*aprāṇāḥ*). He did not delight. He thought: 'Let me enter within them to awaken them.' Making himself like wind, he entered within. Being one, he did not enter [as one]; dividing himself fivefold, he is called *prāṇa*, *apāna*, *samāna*, *udāna*, and *vyāna*. (6) Now, that which moves upward is indeed *prāṇa*; that which moves downward is *apāna*; that which deposits the coarsest essence of food into *apāna* and conducts the subtlest equally into every limb is *samāna*; that which belches forth and swallows down what is drunk and eaten is *udāna*; and that by which these channels (*śirāḥ*) are pervaded is *vyāna*. (7) Now *upāṃśu* surpasses *antaryāma*, and *antaryāma* surpasses *upāṃśu*; in the interval between these two is heat, like the heat of a month (or as of a fire/vessel); that is *Puruṣa*. And he who is *Puruṣa* is *Agni Vaiśvānara*. Elsewhere also it is said: 'This *Agni Vaiśvānara* is the inner *Puruṣa* by whom this food that is eaten is digested; of him there is this sound which one hears upon covering the two ears; when he is about to depart, one does not hear this sound.'" (8)
+“In the beginning Prajāpati stood alone. Alone he found no joy. He contemplated himself and created many creatures. He saw them standing like posts, awakened only to his own self and without breath. He found no joy. He thought, ‘Let me enter them to wake them.’ He made himself like wind and entered them. He did not enter as one. He divided himself into five and is called prāṇa, apāna, samāna, udāna and vyāna.” (6) “The breath that rises is prāṇa. The one that moves downward is apāna. The one that deposits the coarsest part of the food in apāna and distributes the finest evenly to every limb is samāna. The one that brings up and swallows what one has drunk and eaten is udāna. The one that fills these channels is vyāna.” (7) “Upāṃśu overcomes Antaryāma, and Antaryāma overcomes Upāṃśu. Between the two is heat, heat like that of a month. That is the Person. The Person is the fire Vaiśvānara. Elsewhere too it is said, ‘This fire Vaiśvānara is the boundless Person who digests the food one eats. His is the sound one hears on closing both ears. When he is about to depart, one no longer hears the sound.’” (8)
 
 ### Explanation
 
-Drawing on Vedic cosmogony (*Bṛhadāraṇyaka* 1.4) and the Soma-ritual symbolism of the *upāṃśu* and *antaryāma* cups (representing inhalation and exhalation), Prajāpati enters his inert creatures as wind (*vāyu*) and differentiates into the five physiological *prāṇas*. The identification of the digestive fire (*Agni Vaiśvānara*) with the inner *Puruṣa*—explicitly citing *Bṛhadāraṇyaka Upaniṣad* 5.9.1 ("when one closes the ears, one hears its roaring sound")—connects cosmic vital energy with bodily metabolism and the threshold of death.
+The names Upāṃśu and Antaryāma recall two Soma cups. The verb describing their relation is irregular here. “Like that of a month” follows *māsavat*, though the force of the comparison is unclear. The text identifies the heat between them with the Person and the fire that digests food. It gives the sound heard with closed ears as a sign of that fire.
 
 ## 1.8
 
 ### Meaning
 
-"He, having divided himself fivefold, is placed in the secret cave [of the heart], consisting of mind, having *prāṇa* as his body, of manifold forms, of true resolve, the Self. Standing within the heart of this [creature] and feeling unfulfilled, he thought: 'Let me enjoy objects.' Having pierced these openings [of the senses], he rose up and enjoys objects through five rays—the organs of perception (*buddhīndriyas*). These are his rays; the organs of action (*karmendriyas*) are his horses; the body is the chariot; the mind (*manas*) is the charioteer; the whip consists of *prakṛti*. Driven indeed by that whip, this body revolves like a potter's wheel; and at death this body is not established as conscious—he is its impeller. (9) This Self, as though brought under control, as though overcome by bright and dark fruits of action (*karma*), wanders through body after body; being unmanifest, subtle, invisible, ungraspable, and free from possessiveness (*nirmama*), though unstable in appearance and a non-doer (*akartā*), he abides as if a doer. (10) He is pure, firm, unmoving, untainted, unagitated, desireless, abiding like a spectator (*prekṣakavat*), enjoying his own deeds (or abiding in himself), having veiled himself with a garment made of the *guṇas*—so he abides, so he abides." (11) Thus ends the Second Prapāṭhaka.
+“Having divided himself fivefold, he lies hidden in the cave. Mind is his substance, breath his body. He has many forms and his resolve comes true. He is the Self. Standing within the heart of this creature, he felt his purpose was still unfulfilled. He thought, ‘Let me enjoy objects.’ He pierced these openings of his own, rose up and consumed the objects of sense through five rays. These organs of perception are his reins. The organs of action are his horses, the body his chariot, the mind his driver and primal nature his whip. Driven by it the body turns like a wheel. At death this body no longer appears conscious. He is the one who moves it.” (9) “This Self moves from body to body as though under another’s control, as though overcome by the bright and dark fruits of action. Unmanifest, subtle, invisible, beyond grasp and free of any sense of ‘mine’, he has no fixed abode. Though he does no deed, he appears to act.” (10) “Pure, steadfast, unmoving, unstained, undisturbed and free of longing, he stands like a spectator. He experiences the consequences of his own deeds and hides himself under a cloth made of the qualities of nature. So he abides, so he abides.” (11) Thus ends the Second Prapāṭhaka.
 
 ### Explanation
 
-Using the famous Vedic and *Kaṭha Upaniṣad* chariot allegory, the text maps the *karmendriyas* (horses), body (chariot), *manas* (driver), and *prakṛti* (whip), while characterizing the *buddhīndriyas* as five rays through which the *Puruṣa* engages sense-objects. Crucially, verses 2.10–11 introduce the Sāṅkhya-Vedānta distinction between apparent and real agency: the supreme Self is an unattached spectator (*prekṣakavat*, *akartā*) merely veiled by the *guṇas*, appearing to act and transmigrate only through association with *prakṛti*.
+The word *raśmi* can mean a ray of light or a rein. The organs of perception reach out to objects like rays and guide the horses in the chariot image. The concluding comparison with a spectator distinguishes the appearance of action from the Self’s stillness.
 
 ## 1.9
 
 ### Meaning
 
-Third Prapāṭhaka. They said: "Venerable Sir, if you thus point out the greatness of this Self, then who is that other, lower self who, overcome by bright and dark fruits of action, enters good or evil wombs and wanders in a downward or upward course, overcome by the pairs of opposites?" To them he spoke: (1) "There is indeed another, lower self called the elemental self (*bhūtātman*), who, overcome by bright and dark fruits of action, enters good or evil wombs and wanders in a downward or upward course, overcome by the pairs of opposites. Here is its explanation: the five subtle elements (*tanmātras*) are designated by the word *bhūta*, and the five gross elements (*mahābhūtas*) are designated by the word *bhūta*. Now, their aggregate is called the body (*śarīra*), and he who is said to be in the body is called the *bhūtātman*. And its [true] Self is like a drop of water on a lotus leaf. Overcome by the *guṇas* of *prakṛti*, and through being overcome, it falls into delusion; because of delusion, it does not see the Lord, the Blessed One abiding within itself, who causes action. Satisfied by the floods of the *guṇas*, befouled, unsteady, fickle, greedy, full of longing, and agitated, it falls into egoism (*abhimāna*), thinking 'I am this' and 'this is mine.' Thus binding itself by itself like a bird in a net, overcome by the after-fruits of what it has done, it wanders about." (2)
+Third Prapāṭhaka. They asked, “Venerable sir, if such is the greatness you ascribe to this Self, who is this other self? Overcome by the bright and dark fruits of action, it enters a good or bad womb. Driven by opposing forces, it wanders downward or upward. Which self is this?” He answered them. (1) “There is indeed another, lower self, the elemental self. Overcome by the bright and dark fruits of action, it enters a good or bad womb. Driven by opposing forces, it wanders downward or upward. Here is the explanation. The word *bhūta* designates the five subtle elements and also the five great elements. Their aggregate is called the body. What is called the body is called the elemental self. Its Self is like a drop on a lotus. The qualities of nature overpower the elemental self and bewilder it. In its confusion it fails to see the blessed lord within who causes action. Sated by floods of these qualities, befouled, unsteady, fickle, grasping, full of longing and agitated, it begins to identify itself with things. Thinking ‘I am that one, this is mine’, it binds itself by its own doing like a bird in a net. Overcome by the consequences of its actions, it wanders on.” (2)
 
 ### Explanation
 
-Prapāṭhaka 3 resolves a central doctrinal tension: if the transcendent Self is an untainted witness, what undergoes *karma* and rebirth? The Upaniṣad answers by positing the *bhūtātman* ("elemental self"), an empirical psycho-physical agent formed from the five *tanmātras* and five *mahābhūtas*. While the supreme *ātman* remains untouched like a water drop on a lotus leaf (*bindur iva puṣkare*), the *bhūtātman* becomes ensnared by the *guṇas* and binds itself through ego-clinging (*ahaṃ so mamedam*) like a bird (*khacara*) caught in a net.
+The elemental self binds itself like a bird caught in a net. Its own Self is compared to a drop on a lotus. The phrase immediately after the elemental self falls into delusion is damaged. The translation follows the connection between that delusion and its failure to recognize the lord within.
 
 ## 1.10
 
 ### Meaning
 
-"Elsewhere also it is said: He who is the doer is indeed this *bhūtātman*; the inner *Puruṣa* is the causer of action through the instruments. Now, just as an iron ball pervaded by fire, when struck by smiths, assumes manifold forms, so indeed this *bhūtātman*, pervaded by the inner *Puruṣa* and struck by the *guṇas*, assumes manifoldness. And that manifoldness is the threefold *bhūta* [of *guṇas*] transformed into eighty-four hundred thousand wombs; these *guṇas* are impelled by the *Puruṣa* like a wheel by a potter. Now, just as when the iron ball is struck, the fire is not afflicted, so that *Puruṣa* is not afflicted; it is this *bhūtātman* that is afflicted because of its intimate attachment. (3) Elsewhere also it is said: This body, born solely from sexual union, devoid of consciousness, emerging as a very hell through the urinary passage, built up with bones, smeared with flesh, bound with skin, filled with feces, urine, bile, phlegm, marrow, fat, grease, and many other impurities, is like a rotting sheath." (4)
+“It is also said elsewhere that the elemental self acts and the inner Person makes it act through the instruments. A ball of iron permeated by fire takes many shapes under the blows of smiths. In the same way the elemental self, permeated by the inner Person, takes many forms under the blows of the qualities of nature. The elemental being with its three qualities, transformed into 8,400,000 forms of birth, gives diversity its shape. The Person sets these qualities in motion as a potter turns a wheel. When the iron ball is struck, the fire suffers no injury. Likewise the Person suffers no injury. The elemental self suffers because of its close attachment.” (3) “It is also said elsewhere that this body arises from sexual intercourse alone. Devoid of consciousness, it is hell itself, emerging through the urinary passage, built of bones, smeared with flesh and wrapped in skin. Filled with excrement, urine, bile, phlegm, marrow, fat, grease and many other impurities, it is like a decaying sheath.” (4)
 
 ### Explanation
 
@@ -122,331 +122,331 @@ Two vivid analogies govern this section: first, the heated iron ball (*ayaḥpi�
 
 ### Meaning
 
-"Elsewhere also it is said: Delusion, fear, despondency, sleep, sloth, wounds, old age, sorrow, hunger, thirst, wretchedness, anger, disbelief (*nāstikya*), ignorance, jealousy, cruelty, stupidity, shamelessness, baseness, arrogance, and unevenness—these belong to *tamas*. Craving, affection, passion, greed, injury, sensual delight, over-activity of sight, envy, lust, unsteadiness, fickleness, acquisitiveness, earning of wealth, favoring of friends, clinging to possessions, aversion toward undesired sense-objects, and attachment to desired ones—filled with and overcome by these qualities of *rajas*, this *bhūtātman* obtains manifold forms, obtains manifold forms." (5)
+“It is also said elsewhere that delusion, fear, despair, sleep, drowsiness, wounds, old age, grief, hunger and thirst, wretchedness, anger, disbelief, ignorance, envy, callousness, stupidity, shamelessness, deceit, arrogance and unevenness go with darkness (*tamas*). Craving, affection, passion, greed, violence, pleasure, preoccupation with what one sees, jealousy, persistence in desire, fickleness, the urge to seize, the acquisition of wealth, favoring friends, dependence on possessions, aversion to unwelcome objects of sense and attachment to welcome ones go with passion (*rajas*). Filled and overpowered by these, the elemental self takes on many forms, takes on many forms.” (5)
 
 ### Explanation
 
-Closing Prapāṭhaka 3, this catalogue classifies psychological vices and states of bondage under the Sāṅkhya qualities of inertia/darkness (*tamas*) and passion/activity (*rajas*). Notably, *nāstikya* (denial of Vedic authority or afterlife) is grouped under *tamas*. Driven by *rajas* and *tamas*, the *bhūtātman* continually assumes varied forms in *saṃsāra*.
+The first list associates delusion, fear and misery with darkness. The second associates desire, the pursuit of wealth and attachment with passion. Together these forces lead the elemental self to take on one form after another.
 
 ## 1.12
 
 ### Meaning
 
-Fourth Prapāṭhaka. Then indeed those chaste ascetics (*ūrdhvaretas*), greatly astonished, assembled and said: "Venerable Sir, salutation to you! Instruct us; we have no other refuge. What is the remedy (lit. guest/help) for this *bhūtātman* by which, abandoning this [body], it attains union (*sāyujya*) with the Self?" To them he spoke: (1) "Elsewhere also it is said: Like waves on great rivers, what was done in the past cannot be turned back; like the tide of the ocean, the approach of death is irresistible; bound like a beast by fetters made of the fruits of good and evil deeds; unfree like one in a prison; beset by many terrors like one standing in Yama's realm; intoxicated by delusion as one drunk with liquor; driven about as one possessed by an evil spirit; afflicted by calamity as one bitten by a great serpent; blinded by passion as in dense darkness; illusory like a magician's trick; false perception like a dream; pithless like the core of a plantain trunk; momentary in guise like an actor; falsely charming like a painted wall. Thus also it is said: 'Sound, touch, and the other sense-objects stand as if evils; attached to them, the *bhūtātman* does not remember the supreme state.'" (2)
+Fourth Prapāṭhaka. Those ascetics who held their seed upward were amazed. Drawing close together, they said, “Venerable sir, we bow to you. Teach us. You are our only refuge. Who is the guest of this elemental self through whom it leaves this body and attains union with the Self?” He answered them. (1) “It is also said elsewhere that past deeds bring the elemental self back like waves on great rivers. Death comes as inexorably as the ocean tide. The fruits of good and bad deeds form the bonds that tie it like a beast. It has as little freedom as a prisoner and knows the many fears of one in Yama’s realm. Like a man drunk on liquor, it reels with delight without drinking. It is driven about like one possessed by evil and overtaken by calamity like one bitten by a great serpent. Passion blinds it as in deep darkness. It is an illusion like a conjuring trick, a false vision like a dream, hollow like the core of a plantain, dressed for a moment like an actor and deceptively lovely like a painted wall. It is also said, ‘Sound, touch and the other objects of sense stand like evils. Attached to them, the elemental self forgets the highest state.’” (2)
 
 ### Explanation
 
-Prapāṭhaka 4 begins with the Vālakhilyas asking how the *bhūtātman* can break free and achieve union (*sāyujya*) with the supreme Self. Before prescribing the remedy, the sage delivers a chain of similes illustrating the helplessness of the bound soul—irreversible past *karma*, inevitable death, imprisonment, illusion (*indrajāla*, *svapna*), and the hollowness of sense-objects (*anarthā iva*).
+The ascetics ask who their “guest” (*atithi*) is. The next passage describes the plight of the elemental self before the teacher gives his remedy. The comparison with drunkenness is difficult. It appears to describe intoxication without drinking.
 
 ## 1.13
 
 ### Meaning
 
-"This indeed is the remedy for the *bhūtātman*: acquisition of Vedic knowledge, observance of duty (*dharma*), and following one's own stage of life (*āśrama*). One's own duty (*svadharma*) upholds everything, as a trunk upholds the branches and other parts; by this one ascends upward, otherwise one falls downward. He who is established in the Vedas is governed by *svadharma*; one does not belong to an *āśrama* by transgressing one's own duty. Remaining in the *āśramas*, one is called an ascetic (*tapasvī*). This also has been said: 'There is no attainment in meditation on the Self or purification of action for one without austerity (*atapasvī*).' Thus indeed it is said: 'By austerity (*tapas*) *sattva* is attained; from *sattva* the mind (*manas*) is attained; through the mind the Self is attained; and on attaining the Self, one returns no more.'" (3) Here follow these verses: "Just as a fire without fuel subsides in its own source, so by the cessation of mental modifications (*vṛttikṣaya*) the mind (*citta*) subsides in its own source. (1) For the mind calmed in its own source, pursuing truth and undeluded by sense-objects, the falsehoods that follow the sway of *karma* cease. (2) The mind (*citta*) alone is *saṃsāra*; one should purify it with effort. Whatever one thinks, that one becomes—this is the eternal secret. (3) By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss. (4) If the mind of a living creature were as attached to Brahman as it is to the sphere of sense-objects, who would not be freed from bondage?"
+“Here indeed is the remedy for the elemental self. Acquire knowledge, practice duty and follow in order the stages of your own life. One’s own duty upholds everything as a trunk supports its branches. By it one rises. Otherwise one falls. One who follows the Vedas is governed by one’s own duty. Transgressing that duty does not make one a follower of a stage of life. One who stands firm in these stages is called an ascetic. This too is said, ‘Without austerity there is no attainment in meditation on the Self and no purification of action.’ And again, ‘Through austerity one attains lucidity. From lucidity one gains the mind, through the mind the Self. On reaching the Self one turns back.’” (3) Here are the verses. As a fire without fuel dies down in its own source, so the mind settles back into its source when its activity ceases. (1) When the mind rests in its own source, it moves toward truth. When objects of sense confuse it, its desires are false and follow the dictates of karma. (2) The mind itself is the round of rebirth. One must work to purify it. One becomes what one holds in mind. This is the eternal secret. (3) Through serenity of mind one destroys both good and bad karma. Serene and abiding in the Self, one enjoys unfailing bliss. (4) If a creature’s mind clung to Brahman as closely as it clings to objects of sense, who would remain in bondage?
 
 ### Explanation
 
-The text balances Vedic orthopraxy (*svadharma* and *āśrama* duties) with inward contemplative discipline. *Tapas* generates *sattva* (lucidity), which stabilizes *manas*, leading to Self-realization and non-return. The famous *Maitrāyaṇī* verse-series (closely parallel to later *Yoga* and *Amṛtabindu Upaniṣad* stanzas) identifies *citta* itself as *saṃsāra*, introduces *vṛttikṣaya* (cessation of mental fluctuations), and declares that tranquil concentration (*cittaprasāda*) burns away both good and bad *karma*.
+The teaching proceeds from the duties of each stage of life to austerity and the calming of the mind. The second stanza is compressed. The translation supplies “desires” and takes the long vowel in *indriyārthāvimūḍasya* as a variant of the reading about a mind bewildered by sense objects. The alternative division with *avimūḍa* would mean “undeluded”.
 
 ## 1.14
 
 ### Meaning
 
-"(5) Mind indeed is declared to be twofold: pure and impure; the impure is characterized by desire and intention (*kāmasaṅkalpa*), the pure is devoid of desire. (6) Making the mind thoroughly steady, free from torpor (*laya*) and distraction (*vikṣepa*), when it reaches the state of no-mind (*amanībhāva*), then that is the supreme state. (7) So long should the mind be restrained in the heart until it reaches dissolution; this is knowledge and this is liberation—all the rest are mere expansions of books. (8) The bliss gained by a mind whose impurities are washed away by *samādhi* and which is fixed in the Self cannot be described by speech; then it is grasped directly by the inner organ itself. (9) As water in water, fire in fire, or space in space cannot be distinguished, so the mind merged within—the *Puruṣa*—is set free. (10) Mind alone is the cause of bondage and liberation for human beings: attached to sense-objects it leads to bondage; free of objects it is declared to lead to liberation." (11)
+(5) The mind is said to be of two kinds, pure and impure. Intentions born of desire make it impure. Free of desire it is pure. (6) Make the mind perfectly steady, free of torpor and distraction. When it goes beyond mind, that is the highest state. (7) Restrain it in the heart until it dissolves. This is knowledge and liberation. The rest is elaboration in books. (8) Words cannot describe the bliss one finds when deep concentration has cleansed the mind of its impurities and fixed it on the Self. One apprehends it directly through the inner faculty. (9) One cannot distinguish water in water, fire in fire or space in space. So when the mind has withdrawn within, the Person is set free. (10) Mind alone causes bondage and liberation for human beings. Attached to objects of sense it leads to bondage. Free of them it is said to lead to liberation. (11)
 
 ### Explanation
 
-Continuing the verse-series (verses 5–11), the Upaniṣad articulates core doctrines of Yogic and Advaitic psychology: the distinction between pure and desire-tainted mind; avoiding the twin meditation obstacles of sluggishness (*laya*) and restlessness (*vikṣepa*); attaining *amanībhāva* ("mindlessness" or dissolution of the restless mind in the heart); the ineffable bliss of *samādhi*; and the celebrated maxim *mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ* ("mind alone is the cause of human bondage and liberation").
+The opening number 5 belongs to the last stanza of the preceding entry. Verses 6–11 explain how freedom from desire and the quieting of thought lead to liberation. The image of water in water describes the mind’s withdrawal within.
 
 ## 1.15
 
 ### Meaning
 
-Fifth Prapāṭhaka. Now as in this hymn of Kautsāyani: "You are Brahmā, and you indeed are Viṣṇu; you are Rudra, you are Prajāpati; you are Agni, Varuṇa, Vāyu; you are Indra, you are the moon. (12) You are Manu, you are Yama, you are the earth, and you are Acyuta; for your own sake and in your natural state you abide manifoldly in heaven. (13) Lord of the universe, salutation to you! Soul of the universe, maker of all works, enjoyer of all, cosmic illusion (*viśvamāya*), Lord delighting in cosmic play! (14) Salutation to you, the tranquil Self; salutation to the most hidden, the inconceivable, the immeasurable, without beginning or end!" (15) (4) "In the beginning this was darkness (*tamas*) alone. Impelled afterward by the Supreme, it proceeded to differentiation (*viṣayatva*): this indeed is the form of *rajas*. That *rajas*, impelled, proceeded to unevenness (*viṣamatva*): this indeed is the form of *tamas*. That *tamas*, impelled, flowed forth: this indeed is the form of *sattva*. That *sattva*, impelled, poured forth that portion which is pure consciousness (*cetanamātra*), the *kṣetrajña* in every person, marked by intention, determination, and ego-sense—Prajāpati. His foremost forms are declared to be Brahmā, Rudra, and Viṣṇu. Now, that which is his *rājasic* portion is this Brahmā; that which is his *tāmasic* portion is this Rudra; and that which is his *sāttvic* portion is this Viṣṇu. That one became threefold, eightfold, elevenfold, twelvefold, and infinitely manifold; having sprung forth, he moves among beings; he became the support and overlord of all beings—that Self, within and without, within and without." (5)
+Fifth Prapāṭhaka. Now comes Kautsāyani’s hymn of praise. You are Brahmā and you are Viṣṇu. You are Rudra and Prajāpati. You are Agni, Varuṇa, Vāyu and Indra. You are the moon. (12) You are Manu and Yama. You are the earth and the unfailing one. For your own purpose and for the purpose inherent in your nature, you dwell in heaven in many forms. (13) Lord of the universe, I bow to you. You are the Self of all, maker of all works, enjoyer of all, possessed of universal creative power, the lord who delights in cosmic play. (14) I bow to you, the tranquil Self. I bow to the most hidden, inconceivable and immeasurable one, without beginning or end. (15) (4) This was darkness alone. Then the Supreme stirred it and it became an object. This is the form of activity (*rajas*). Stirred in turn, activity passed into unevenness. This is the form of darkness (*tamas*). Darkness was stirred, and what flows from darkness is the form of lucidity (*sattva*). Lucidity itself was stirred. From it flowed this portion that is consciousness alone, the knower of the field in each person, marked by intention, resolve and the sense of “I”. This is Prajāpati. His foremost forms are said to be Brahmā, Rudra and Viṣṇu. His portion marked by activity is Brahmā, that marked by darkness is Rudra and that marked by lucidity is Viṣṇu. This one became threefold and appeared in eight forms, eleven forms, twelve forms and countless forms. Having arisen, he moves among beings. He became the foundation and overlord of all beings, that Self within and without, within and without. (5)
 
 ### Explanation
 
-Prapāṭhaka 5 unites Kautsāyani's devotional hymn to the cosmic Self (identifying the supreme Reality with the Trimūrti and Vedic deities, and describing creation as *viśvakrīḍā*, cosmic play) with a cosmogonic account of the three *guṇas* emerging from primordial darkness (*tamas*). It correlates the Hindu triad directly with the *guṇas*: Brahmā with *rajas* (creation/activity), Rudra with *tamas* (dissolution/darkness), and Viṣṇu with *sattva* (preservation/lucidity), echoing the *puruṣa*/*kṣetrajña* teaching from Prapāṭhaka 2.
+This witness places Kautsāyani’s hymn and the account of the three qualities in the fifth lesson. Activity belongs to Brahmā, darkness to Rudra and lucidity to Viṣṇu. All three are forms of the one Self.
 
 ## 1.16
 
 ### Meaning
 
-Sixth Prapāṭhaka. In two ways indeed he bears the Self: as this *prāṇa* (vital breath) and as yonder sun (*Āditya*). Now two indeed are his paths, within and without, and these revolve by day and night. Yonder sun is the outer Self; *prāṇa* is the inner Self. Therefore, by the movement of the outer Self, the movement of the inner Self is inferred—thus indeed it is said. Now, whoever is a wise knower, free from evil, master of his senses, pure of mind, steadfast in That, with turned-back eye—by the movement of his inner Self, the movement of the outer Self is inferred—thus indeed it is said. And this golden *Puruṣa* within the sun, who looks down from his golden abode—this very one, resting within the lotus of the heart, eats food. (1) Now, he who rests within the lotus of the heart and eats food is this very fire residing in heaven, solar, called Time (*Kāla*), invisible, who eats all beings as food. What is the lotus, and of what does it consist? This indeed is that lotus, namely space (*ākāśa*); these four cardinal directions and four intermediate directions are its petals. Moving inward, these two—*prāṇa* and the sun—should be worshipped by the syllable *Om*, by the *Vyāhṛtis*, and by the *Sāvitrī* (*Gāyatrī*). (2)
+Sixth lesson. He sustains himself in two ways, as the breath of life here and as the sun up there. He has two paths, inward and outward. Day and night bring them round in turn. Yonder sun is the outer Self. The breath of life is the inner Self. So it is said that the course of the outer Self lets us infer the course of the inner Self. Of a man of knowledge who has cast off evil, mastered his senses, purified his mind, fixed it on That and turned his gaze inward, it is said that the course of his inner Self lets us infer the course of the outer Self. The golden Person in the sun, who looks down on this earth from his golden station, dwells in the lotus of the heart and eats food. (1) Now the one who dwells in the lotus of the heart and eats food is the very fire that dwells in heaven. This invisible solar fire, called Time, eats all beings as its food. What is the lotus? What is it made of? Space itself is that lotus. Its four cardinal directions and four intermediate directions form its petals. These two, breath and sun, move inward. One should worship these two, breath and sun, with the syllable Om, the sacred utterances and the Sāvitrī verse. (2)
 
 ### Explanation
 
-Prapāṭhaka 6 launches a sustained contemplative synthesis equating the microcosm (*prāṇa* in the lotus of the heart) with the macrocosm (*Āditya*, the golden *Puruṣa* in the sun). The heart-lotus (*hṛtpuṣkara*) is identified with cosmic space (*ākāśa*), with the eight directions as its petals. Both *prāṇa* and the sun are aspects of Time (*Kāla*) as consumer of beings, and three Vedic meditation vehicles are prescribed for worshipping them: *Om*, the *Vyāhṛtis* (*bhūḥ, bhuvaḥ, svaḥ*), and the *Sāvitrī* (*Gāyatrī*) mantra.
+The outer course of the sun and the inner course of breath each give a way of knowing the other. The description of the golden Person’s vantage point is uncertain. The translation takes *imām*, “this”, to refer to the earth. The directions form the petals of a lotus as vast as space. The wording immediately after the petals is obscure. The next instruction pairs the sun with the breath in the worshipper’s own body.
 
 ## 1.17
 
 ### Meaning
 
-Two indeed are the forms of Brahman: the formed (*mūrta*) and the formless (*amūrta*). Now, that which is formed is unreal (*asatya*); that which is formless is real (*satya*), that is Brahman, that is light; what is light is the sun. That one became the Self consisting of *Om*; he divided himself threefold—*Om* has three *mātrās* (moras/measures); by these all this is woven warp and woof. Thus indeed it is said: "Meditating thus upon the sun as *Om*, one should yoke one's Self." (3) Elsewhere also it is said: "Now indeed, what is the *Udgītha* is the *Praṇava*, and what is the *Praṇava* is the *Udgītha*; yonder sun is the *Udgītha*, this is the *Praṇava*." Thus indeed it is said: "[One should worship] the *Udgītha* called *Praṇava*, the leader, of the form of light, free from sleep, free from old age, free from death, three-footed, three-syllabled, and again to be known fivefold as placed in the cave [of the heart]." Thus indeed it is said: "With roots above, three-footed Brahman, whose branches are space, wind, fire, water, earth, and the like—the single *aśvattha* tree by name is this Brahman; its radiance is yonder sun, and also of the syllable *Om*. Therefore let one worship it continually with *Om*; one alone is its awakener." Thus indeed it is said: "This indeed is the sacred syllable, this is the supreme syllable; knowing this syllable, whatever one desires is his." (4)
+Brahman has two forms, the formed and the formless. What has form is unreal. What has no form is real. That is Brahman. That is light. That light is the sun. He came to have Om as his very self. He differentiated himself into the three measures of Om. “By them all this is woven, warp and weft, and so am I.” So the teaching runs, “Meditate on the sun as Om and concentrate your whole self.” (3) Elsewhere we hear, “The Udgītha is the Praṇava and the Praṇava is the Udgītha. Yonder sun is the Udgītha and this is the Praṇava.” The Udgītha, called Praṇava, leads the way. Its form is light. It knows neither sleep nor age nor death. It has three feet and three syllables. Again one must know it in five ways, lodged in the cave. So it is said. “Three-footed Brahman has its roots above. Its branches are space, wind, fire, water, earth and the rest. It is one tree, called the sacred fig. This is Brahman. Yonder sun is its radiance and also the radiance of the syllable Om. Therefore one should worship it continually with Om. One alone awakens it.” So it is said, “This very syllable is holy. This very syllable is supreme. Whoever knows this syllable gains whatever he desires.” (4)
 
 ### Explanation
 
-Drawing on *Bṛhadāraṇyaka* 2.3.1 (*mūrta* and *amūrta* Brahman), *Chāndogya* 1.1 (*Udgītha* = *Praṇava*), and *Kaṭha* 2.16 / 6.1 (the inverted cosmic *aśvattha* tree with roots above and branches below, plus the closing *Kaṭha* stanza on *Om*), this section grounds the worship of *Om* (*a-u-m*, three *mātrās*) as the sonic bridge between the solar radiance and the formless, unaging *Brahman* hidden in the heart.
+The three measures of Om supply the warp and weft. This wording ends with *asmi*, “I am”. The corresponding passage in 5.3 reads *asmin*, “in him”. The teaching joins the Udgītha, the sung portion of the Sāman, to the Praṇava, the utterance Om. The image of the fig tree gives the branches of the visible world a single root above them.
 
 ## 1.18
 
 ### Meaning
 
-Elsewhere also it is said: Resounding is this body of his which is *Om*: as feminine, masculine, and neuter, it possesses gender; as fire, wind, and sun, it possesses radiance; as Brahmā, Rudra, and Viṣṇu, it possesses overlordship; as the *Gārhapatya*, *Dakṣiṇāgni*, and *Āhavanīya* fires, it possesses sacrificial mouths; as *Ṛg*, *Yajus*, and *Sāman*, it possesses sacred knowledge; as *Bhūḥ*, *Bhuvaḥ*, and *Svaḥ*, it possesses worlds; as past, present, and future, it possesses time; as *prāṇa*, fire, and sun, it possesses heat; as food, water, and the moon, it possesses nourishment; as *buddhi*, *manas*, and *ahaṅkāra*, it possesses consciousness; as *prāṇa*, *apāna*, and *vyāna*, it possesses vital breaths. Therefore, by uttering *Om*, all these are praised, worshipped, and offered. Thus indeed it is said: "O Satyakāma, this indeed is both the higher and the lower Brahman, namely this syllable *Om*." (5)
+Elsewhere it is said that this body of his, Om, resounds. Its genders are feminine, masculine and neuter. Its lights are fire, wind and sun. Its rulers are Brahmā, Rudra and Viṣṇu. Its mouths are the household fire, the southern fire and the fire for offerings. Its knowledge is verse, sacrificial formula and chant. Its worlds are Bhūḥ, Bhuvaḥ and Svaḥ. Its times are past, present and future. Its heat comes from breath, fire and sun. Its nourishment comes from food, waters and moon. Its awareness consists of intellect, mind and the sense of “I”. Its vital airs are the life breath, the downward breath and the breath that pervades the body. By uttering Om one praises, worships and offers all these. So it is said, “Satyakāma, this syllable Om is both the higher and the lower Brahman.” (5)
 
 ### Explanation
 
-Here *Om* is systematically mapped onto twelve triads spanning grammar, cosmic luminaries, deities, Vedic sacrificial fires, the three Vedas, the three worlds, the three divisions of time, heat, sustenance, mental faculties, and vital airs—culminating in a quotation from *Praśna Upaniṣad* 5.2 identifying *Om* with both *para* (higher) and *apara* (lower) *Brahman*.
+The eleven groups of three range from grammatical gender to the movements of breath. Calling the three fires mouths describes the way they receive offerings. A single utterance of Om addresses all eleven groups.
 
 ## 1.19
 
 ### Meaning
 
-Now this [universe] was unuttered (*avyāhṛta*). He, the true Prajāpati, having practiced austerity (*tapas*), uttered *Bhūḥ*, *Bhuvaḥ*, *Svaḥ*. This indeed is Prajāpati's coarsest body, namely that which consists of the worlds: *Svaḥ* is its head, *Bhuvaḥ* its navel, *Bhūḥ* its feet, and the sun its eye. Dependent on the eye is the great measure of a person, for with the eye he moves among measures. The eye is truth, for a person stationed in the eye moves among all objects. Therefore let one worship *Bhūḥ, Bhuvaḥ, Svaḥ*; by this Prajāpati, the Soul of the universe, is worshipped as it were as the Eye of the universe. Thus indeed it is said: "This indeed is Prajāpati's all-sustaining body; in it all this is hidden, and in all this it is hidden; therefore let one worship this." (6)
+At first this world lay unuttered. Prajāpati, who is truth, practised austerity and then uttered in succession “Bhūḥ, Bhuvaḥ, Svaḥ”. His grossest body consists of the worlds. Svaḥ is its head, Bhuvaḥ its navel, Bhūḥ its feet and the sun its eye. A great measure of the person depends on the eye. With the eye a person moves among the measures of things. The eye is truth, for the Person present in the eye moves among all objects. Therefore one should worship with the words “Bhūḥ, Bhuvaḥ, Svaḥ”. By this one worships Prajāpati, the Self of all, as the eye of all, as it were. So it is said, “This body of Prajāpati sustains everything. All this lies hidden in it and it lies hidden in all this. Therefore one should worship it.” (6)
 
 ### Explanation
 
-Moving from *Om* to the three *Vyāhṛtis* (*Bhūḥ*, *Bhuvaḥ*, *Svaḥ*), the Upaniṣad equates the uttered triad with the cosmic body of Prajāpati—earth as feet, mid-region as navel, heaven as head, and the sun as eye—echoing *Bṛhadāraṇyaka* 5.14.4 ("the eye is truth") to explain why visual perception serves as the reliable index of reality.
+Earth, the middle region and heaven correspond to the feet, navel and head of Prajāpati. With the sun as its eye, this body sees through the eyes of living beings.
 
 ## 1.20
 
 ### Meaning
 
-"*Tat savitur vareṇyam*" ("that excellent [splendor] of Savitṛ"): yonder sun is Savitṛ, and he is thus to be chosen by one desiring the Self—so say the expounders of Brahman. "*Bhargo devasya dhīmahi*" ("we meditate on the radiance of the god"): the god is Savitṛ, hence I contemplate that which is his radiance called *Bharga*—so say the expounders of Brahman. "*Dhiyo yo naḥ pracodayāt*" ("who may impel our thoughts"): thoughts (*dhiyaḥ*) are intellects (*buddhayaḥ*); may he impel them for us—so say the expounders of Brahman. Now as to *Bharga*: he who is placed in yonder sun and in the pupil of the eye is called *Bharga*, because his course is by rays (*bhābhir gatiḥ*), or because he scorches (*bharjayati*) [sins/beings]—thus Rudra, say the expounders of Brahman. Or *bha* because he illumines (*bhāsayati*) these worlds, *ra* because he delights (*rañjayati*) these beings, *ga* because these creatures go (*gacchanti*) to him and come from him; thus from *bha-ra-ga* he is *Bharga*. From continually producing (*sūyamānāt*), he is *Sūrya*; from impelling (*savanāt*), *Savitṛ*; from taking (*ādānāt*), *Āditya*; from purifying (*pavanāt*), *Pāvana*; and from nourishing (*āpyāyanāt*), *Āpaḥ* (waters). Thus indeed it is said: the Self of the self is the leader named the Immortal—the thinker, conceiver, goer, emitter, delighter, doer, speaker, taster, smeller, seer, hearer, and toucher, pervading and abiding in the body. Thus indeed it is said: where cognition has become dual (*dvaitībhūta*), there one hears, sees, smells, tastes, and touches, and the Self knows everything; where cognition has become non-dual (*advaitībhūta*), freed from effect, cause, and action, inexpressible, incomparable, indescribable—what is that? It is unutterable!
+The teachers of Brahman explain the words “That choice splendour of Savitṛ”. Yonder sun is Savitṛ. One who desires the Self should choose him above all. “Let us meditate on the radiance of the god.” “Savitṛ is the god. I contemplate what is called his radiance, Bharga,” say the teachers of Brahman. Of “May he inspire our thoughts,” the teachers of Brahman say, “Thoughts are powers of understanding. May he set ours in motion.” He who dwells in the sun and in the pupil of the eye is called Bharga because he travels by rays. Because he scorches, he is Bharga. The teachers of Brahman call him Rudra. The sound *bha* signifies that he lights up these worlds, *ra* that he delights these beings and *ga* that these creatures go into him and come from him. From *bha*, *ra* and *ga* he is called Bharga. Continually brought forth, he is Sūrya. From impelling he is Savitṛ, from taking up he is Āditya, from purifying he is the purifier, and from nourishing he is the waters. So it is said. The Self of the self is the guide called Immortal. He perceives, thinks, goes forth, releases, delights, acts, speaks, tastes, smells, sees, hears and touches. Though all-pervading, he dwells in the body. So it is said. Where awareness has become dual, one hears, sees, smells, tastes and touches. The Self knows everything. Where awareness has become nondual, free of effect, cause and action, beyond description, comparison and explanation, what is that? It cannot be put into words.
 
 ### Explanation
 
-This section provides an esoteric commentary on the *Sāvitrī* (*Gāyatrī*) mantra (*Ṛgveda* 3.62.10), offering etymologies (*nirukta*) of *Bharga*, *Sūrya*, *Savitṛ*, and *Āditya*, and identifying the solar light with the inner witness in the eye. It closes with a direct echo of *Bṛhadāraṇyaka* 2.4.14 / 4.5.15, contrasting the sensory multiplicity of dualistic cognition (*dvaitībhūta vijñāna*) with the ineffable silence of non-dual awareness (*advaitībhūta vijñāna*).
+The teachers explain the names by playing on related sounds. The word “splendour” in the opening phrase anticipates *bharga* in the next one. The passage moves from the light of the sun to the light by which one sees, and finally asks what can be said when awareness has ceased to divide itself into subject and object. The three phrases at the start belong to the Sāvitrī verse. The text takes apart the name Bharga one sound at a time.
 
 ## 1.21
 
 ### Meaning
 
-(7) "He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, Ruler, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Vidhātṛ, Sovereign, Indra, Moon—he who burns like fire, veiled by fire, in the thousand-eyed golden egg. He indeed is to be sought out and inquired into; having granted fearlessness to all beings, having gone to the forest, and having cast outward sense-objects, let one perceive him within one's own body. 'All-formed, golden, knowing all (*jātavedas*), the supreme goal, the one light burning, thousand-rayed, existing in a hundred ways, this sun rises as the *prāṇa* of creatures.'" (8)
+(7) He is the Self, Īśāna, Śambhu, Bhava, Rudra, Prajāpati, creator of all, Hiraṇyagarbha, truth, the life breath, Haṃsa, the ruler, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Vidhātṛ, the sovereign, Indra and the moon. He burns like fire, veiled in fire, in the thousand-eyed golden egg. One must inquire into him and seek him out. Having assured all beings that they have nothing to fear, one should go to the forest and put the objects of the senses outside. One should then perceive him in one’s own body. He wears every form, golden Jātavedas, the final refuge, the one blazing light. With a thousand rays, present in a hundred ways, this sun rises as the life breath of creatures. (8)
 
 ### Explanation
 
-Synthesizing Śaiva, Vaiṣṇava, Vedic, and solar titles into a single non-sectarian supreme Self, the passage prescribes *abhayadāna* (non-violence/granting fearlessness to all beings), forest retreat, and sensory withdrawal (*pratyāhāra*) to discover the cosmic *Ātman* within one's own body, concluding with *Praśna Upaniṣad* 1.8.
+The names all refer to the same Self. The seeker grants safety to other beings before leaving for the forest. The seeker is to discover the Person in the sun within the body.
 
 ## 1.22
 
 ### Meaning
 
-Therefore, knowing thus, this twofold Self meditates in the Self alone and sacrifices in the Self alone. This meditation, with the mind fixed in practice, is praised by the wise; what is foul in mind and tainted by leavings should be purified by this [rite]. One recites the mantra: "Whatever is tainted by leavings or touched by leavings, whatever is given by a sinner or from death-and-birth impurity—may the purifying fire of Vasu and the rays of Savitṛ purify my food and whatever other ill deed I have done." One surrounds [the food] beforehand with water [saying]: "To *prāṇa* svāhā, to *apāna* svāhā, to *vyāna* svāhā, to *samāna* svāhā, to *udāna* svāhā"—with these five one makes oblation. Then with restrained speech one eats what remains, and afterward surrounds it again with water. Having sipped water, the self-sacrificer should meditate upon the Self with two [mantras], "*Prāṇa* is fire" and "You are all": "*Prāṇa* is fire, the supreme Self indeed, where the five winds rest; pleased, may he please the universe, enjoyer of the universe. You are all, you are Vaiśvānara; by you all that is born is upheld; may oblations enter you, and all creatures there where you are immortal for all." By this rule, indeed, one does not return to the state of being eaten (or to being a mere eater/embodied dependence). (9)
+Knowing this, one who has both as his self meditates in the Self alone and sacrifices in the Self alone. The wise praise meditation with the mind fixed on the rite. With this formula one should purify what is foul to the mind or tainted by leftovers. One recites, “Whatever is left over or has touched leftovers, whatever a sinner gave or came from a house impure through death or childbirth, may Vasu’s purifier, fire, and the rays of Savitṛ purify my food and whatever other wrong I have done.” First one surrounds the food with water. With five invocations one makes offerings. “To the life breath, svāhā! To the downward breath, svāhā! To the pervading breath, svāhā! To the balancing breath, svāhā! To the upward breath, svāhā!” One eats what remains in silence and again surrounds it with water. Having sipped water, one who sacrifices to the Self should meditate on the Self with two verses beginning “Breath is fire” and “You are all”. “Breath is fire, the highest Self, in whom the five winds rest. May he who enjoys the universe, himself pleased, give pleasure to the universe.” “You are all. You are Vaiśvānara. You sustain everything that comes to birth. May all offerings enter you, and all creatures go where you are immortal for all.” Through this observance one does not again become food. (9)
 
 ### Explanation
 
-This section translates the daily meal into an internalized *prāṇāgnihotra* (sacrifice to the five vital breaths inside the body). Before and after eating, the practitioner purifies food from ritual or moral taint via water-sipping (*ācamana*), offers five silent oblations to *prāṇa*, *apāna*, *vyāna*, *samāna*, and *udāna*, and contemplates the digestive fire as the cosmic *Vaiśvānara* Self.
+The meal becomes a sacrifice. The five recipients in order are *prāṇa*, *apāna*, *vyāna*, *samāna* and *udāna*. The closing word *attānatvam* is uncertain. The rendering takes it in the sense of becoming what another eats, in light of the next discussion of food and its eater.
 
 ## 1.23
 
 ### Meaning
 
-Now another thing is to be known—a further modification of this Self-sacrifice, namely food (*anna*) and the eater of food (*annāda*). Its explanation is this: the conscious *Puruṣa* abiding within *pradhāna* (primordial nature) is the enjoyer (*bhoktā*); he enjoys the food consisting of *prakṛti*. Of him, this *bhūtātman* is the food, and *pradhāna* is its maker; therefore that which consists of the three *guṇas* is the food to be enjoyed, and the *Puruṣa* abiding within is the enjoyer. Here perception is the proof: since animals arise from seed, the seed is edible—by this very fact the edibility of *pradhāna* is explained. Therefore the *Puruṣa* is the enjoyer and *prakṛti* is the object of enjoyment; abiding therein, he enjoys. Because *prakṛti*-food transforms through the differentiation of the three *guṇas*, the subtle body (*liṅga*) from *mahat* down to the gross particulars is explained, and thereby the fourteenfold path is explained. For this world, known as pleasure, pain, and delusion, is food. There is no tasting of a seed until it sprouts; even so, in its three states—childhood, youth, and old age—it becomes food through transformation. Thus there is perception of *pradhāna* when it has become manifest: there *buddhi* and the rest become objects of taste, namely determination, intention, and ego-sense; then the five sense-objects become tastes, and likewise all actions of the senses and actions of *prāṇa*. Thus the manifest is food and the unmanifest is food; its enjoyer is without *guṇas* (*nirguṇa*), and from his being the enjoyer, his consciousness is established. Just as Agni is the eater of food among the gods and Soma is the food, so the knower of this [knows that] Agni eats through Soma—thus the *bhūtātman* is called Soma, and the *Puruṣa* is called Agni with the unmanifest as his mouth, according to the saying "Puruṣa enjoys the threefold *guṇa* through the mouth of the unmanifest." Whoever knows this is a renunciate (*saṃnyāsī*), a *yogī*, and a self-sacrificer (*ātmayājī*). And just as no one touches wanton women who have entered an empty house, so one who does not touch sense-objects that have entered [the senses] is a renunciate, a *yogī*, and a self-sacrificer.
+There is something more to understand, a further form of this sacrifice to the Self involving food and the eater of food. Here is the explanation. The conscious Person dwelling within primordial nature is the enjoyer. He eats food made of nature. The elemental self is his food and primordial nature makes it. What consists of the three qualities is therefore what he enjoys. The enjoyer is the Person within. What we see gives us evidence. Since animals spring from seed, the seed is fit to be eaten. In this way we can understand how primordial nature can be enjoyed. The Person is the enjoyer, nature the object of enjoyment. He dwells in it and enjoys it. As the three qualities differentiate and change, food made of nature becomes the subtle body, beginning with the Great principle and ending in particulars. This also explains the fourteenfold path. This world, known as pleasure, pain and delusion, has become food. One cannot grasp the flavour of a seed until it sprouts. So too through change it becomes food in three stages, childhood, youth and old age. We perceive primordial nature when it becomes manifest. Intellect and the other faculties become things to taste in the form of determination, intention and self-assertion. Then come the five objects of the senses, all the activities of the senses and those of the vital breath. The manifest is food. The unmanifest is food. The enjoyer of both is free of qualities. His enjoyment establishes that he is conscious. Among the gods Agni is the eater and Soma the food. One who knows this understands that Agni alone eats the food. This elemental self is called Soma. The one called Agni has the unmanifest as his mouth, for it is said, “Through the mouth of the unmanifest the Person enjoys what consists of the three qualities.” Whoever knows this is a renouncer, a yogin and one who sacrifices to the Self. No one touches women full of desire when they enter an empty house. In the same way, whoever leaves untouched the objects that have entered the senses is a renouncer, a yogin and one who sacrifices to the Self.
 
 ### Explanation
 
-Using the classical Vedic polarity of food (*anna*/*Soma*) and eater (*annāda*/*Agni*), this dense Sāṅkhya-Vedānta exposition identifies *prakṛti* (*pradhāna*, the three *guṇas*, and the *liṅga* from *mahat* to the elements, forming the fourteenfold cosmic order) as the *bhogya* (object of enjoyment), and the *nirguṇa Puruṣa* as the pure conscious *bhoktā* (witness-enjoyer). True renunciation (*saṃnyāsa*) and *ātmayajña* consist not in rejecting sensory impressions physically, but in remaining untouched by them like an ascetic indifferent to courtesans entering an empty house.
+Food here includes everything one experiences. The three qualities of nature give rise to pleasure, pain and delusion. The words linking Agni to food are compressed. The translation supplies the act of eating from the comparison with Soma. In the image of the empty house the women enter, yet no one is there to touch them.
 
 ## 1.24
 
 ### Meaning
 
-(10) "This food is indeed a supreme form of the Self, for this *prāṇa* consists of food. Now, if one does not eat, one becomes a non-thinker, non-hearer, non-toucher, non-seer, non-speaker, non-smeller, non-taster, and gives up the vital breaths—thus indeed it is said. And if indeed one eats, nourished in *prāṇa*, one becomes a thinker, hearer, toucher, speaker, taster, smeller, and seer. Thus indeed it is said: 'From food indeed are born all creatures that dwell upon the earth; then by food alone they live, and into this also they pass at the end.' (11) Elsewhere also it is said: Day by day all these beings hasten onward desiring to grasp food. The sun takes food with his rays, and thereby he shines; sprinkled by food, these vital breaths digest; fire blazes by food; this was fashioned by Brahmā out of desire for food. Therefore let one worship food as the Self. Thus indeed it is said: 'From food beings are born; when born they grow by food; it is eaten and it eats beings—therefore it is called food (*anna*).'" (12)
+(10) Food is a supreme form of the Self, for the life breath consists of food. If one does not eat, one loses the power to think, hear, touch, see, speak, smell and taste, and surrenders the vital breaths. So it is said. When one eats and the life breath grows strong, one can think, hear, touch, speak, taste, smell and see. So it is said, “From food are born all the creatures that dwell on earth. By food alone they live, and into it they pass at the end.” (11) Elsewhere it is said that day after day all these beings rush out to seize food. The sun takes food up with his rays and by it he shines. Bathed in food, these vital breaths digest it. Food makes fire blaze. Desiring food, Brahmā fashioned this world. Therefore one should worship food as the Self. So it is said, “From food beings are born. Once born they grow by food. It is eaten and it eats beings. That is why it is called food.” (12)
 
 ### Explanation
 
-Quoting *Taittirīya Upaniṣad* 2.2.1 (where *anna* is derived from *ad*, "to eat": what is eaten and also consumes creatures), this section grounds bodily and cognitive function in nourishment (*anna*). Even the sun's radiance and the digestive fires depend on the cosmic circulation of food.
+The passage repeats the list of human faculties in a different order after the meal. Even the power of thought depends on food. The final verse connects the name *anna*, “food”, with the verb *ad*, “eat”. The same food that sustains creatures finally consumes them.
 
 ## 1.25
 
 ### Meaning
 
-Elsewhere also it is said: "All-sustaining (*Viśvabhṛt*) by name is this body of the Blessed Viṣṇu, namely this food. *Prāṇa* is the essence of food, *manas* of *prāṇa*, *vijñāna* (intelligence) of *manas*, and *ānanda* (bliss) of *vijñāna*." He who knows thus becomes rich in food, rich in *prāṇa*, rich in mind, rich in intelligence, and rich in bliss. As many beings as eat food here, abiding within them all he eats food who knows thus. "Food itself is ageless, food is declared to be the means of winning over; food is the life of cattle, food is the eldest, food is declared to be the physician." (13)
+Elsewhere we hear, “This food is the body of the blessed Viṣṇu called the Sustainer of All. The essence of food is breath, that of breath is mind, that of mind is understanding and that of understanding is bliss.” One who knows this is rich in food, breath, mind, understanding and bliss. However many beings eat food here, the one who knows this dwells within them all and eats food. “Food itself is ageless. Food, they say, wins affection. Food is the life breath of cattle. Food is eldest. They remember food as the physician.” (13)
 
 ### Explanation
 
-Here the five *kośas* (sheaths) of the *Taittirīya Upaniṣad*—food (*anna*), breath (*prāṇa*), mind (*manas*), intellect (*vijñāna*), and bliss (*ānanda*)—are integrated into a single ascending hierarchy of essences (*rasa*) forming the cosmic body of Viṣṇu as *Viśvabhṛt*, the All-Sustainer.
+The word *rasa* can mean both flavour and essence. Starting with the food on which creatures live, the passage asks what each successive power yields as its essence. The wording of the first line of the closing verse is irregular. “Ageless” is a tentative reading.
 
 ## 1.26
 
 ### Meaning
 
-Elsewhere also it is said: Food is the source of all this, and Time (*Kāla*) of food, and the sun is the source of Time. Its form is the twelvefold year accumulated from moments (*nimeṣa*) and other divisions of time. Half of this belongs to Agni and half to Varuṇa: from Maghā to half of Śraviṣṭhā is Agni's [southward course], and in reverse order from Āśleṣā (*Sārpa*) to the end of half of Śraviṣṭhā is Soma's [northward course]. There each [segment] of the Self is a ninth part (*navāṃśaka*), moving according to its orbit (*sacārakavidham*). Because of its subtlety, this is the means of measurement (*pramāṇa*); by this alone is Time measured. Without a means of measurement there is no apprehension of the object to be measured (*prameya*); even the object to be measured attains the status of a means of measurement through differentiation, for the sake of awakening to the Self. Thus indeed it is said: "As many divisions of Time as there are, in all of them does he move; whoever worships Time as Brahman, from him Time moves very far away." Thus indeed it is said: "From Time creatures flow forth, from Time they advance to growth, and in Time they go to rest; Time is both formed and formless." (14)
+Elsewhere we hear that food is the source of all this, time the source of food and the sun the source of time. Time takes the form of the twelvefold year, built up from intervals beginning with the blink of an eye. One half belongs to Agni and one to Varuṇa. Going in order from Maghā to the midpoint of Śraviṣṭhā gives Agni’s half. Going in reverse order from the Serpent’s mansion to the midpoint of Śraviṣṭhā gives Soma’s. Each division of the Self is a ninth part, ordered by its motion. Because time is subtle, this serves as a measure. By this alone is time measured. Without a measure one cannot apprehend the thing to be measured. Once distinguished, even the thing measured becomes a measure in turn, for the sake of awakening to the Self. So it is said, “As many divisions as time has, through so many does the sun move. From one who worships time as Brahman, time withdraws very far indeed.” So it is said, “From time beings stream forth. Through time they grow. In time they come to rest. Time is form yet has no form.” (14)
 
 ### Explanation
 
-Connecting astronomy, epistemology, and metaphysics, the Upaniṣad traces food back to Time (*Kāla*) and Time to the sun's ecliptic year—divided into the *Āgneya* (*dakṣiṇāyana*, from Maghā to half of Śraviṣṭhā/Dhaniṣṭhā) and *Saumya* (*uttarāyaṇa*, from Āśleṣā to half of Śraviṣṭhā) halves, with zodiacal *navāṃśa* subdivisions. Time is simultaneously the *pramāṇa* (measure) by which cosmic change is known and the matrix in which beings arise and dissolve.
+The text first pairs Agni with Varuṇa, then names Soma when tracing the second half of the year. Maghā, the Serpent’s mansion and Śraviṣṭhā mark positions in the sky. The wording about ninth parts and their motion is obscure. The year makes time perceptible, and a measured interval can then serve to measure another interval.
 
 ## 1.27
 
 ### Meaning
 
-Two indeed are the forms of Brahman: Time (*Kāla*) and Non-Time (*Akāla*). That which is prior to the sun is Non-Time, without parts (*akala*); that which begins with the sun is Time, with parts (*sakala*). Of that which has parts, the form is the year; from the year indeed these creatures are born, by the year those born here grow, and in the year they set. Therefore the year is Prajāpati, Time, food, the nest of Brahman, and the Self. Thus indeed it is said: "Time cooks (ripens/dissolves) all beings indeed in the Great Self; but he who knows that in which Time itself is cooked is a knower of the Veda." (15) Embodied (*vigrahavān*) is this Time, the ocean-king of creatures; abiding in it is he who is called Savitṛ, from whom indeed these moon, stars, planets, years, and the rest are born; and from these comes all this, whatever good or evil is seen here in this world. Therefore the sun is the Self of Brahman, and let one worship the sun named Time; some say "the sun is Brahman." Thus indeed it is said: "Sacrificer, enjoyer, oblation, mantra, sacrifice, Viṣṇu, Prajāpati—all is that certain Lord, the witness, who shines in yonder orb." (16)
+Brahman has two forms, time and the timeless. What precedes the sun is timeless and has no divisions. What begins with the sun is time, divided into parts. The year gives this divided time its form. From the year these creatures are born. Through the year they grow here after birth, and in the year they go to their setting. Thus the year is Prajāpati, time, food, the nest of Brahman and the Self. So the verse says, “Time cooks all beings in the great Self. Whoever knows that in which time itself is cooked knows the Veda.” (15) This time has a body. It is the ocean, king of creatures. In it stands the one called Savitṛ. From him arise the moon, the stars, the planets, the years and all the rest. From these comes all this. Whatever good or evil appears here in the world comes from them. Thus Brahman has the sun for its Self. One should worship the sun under the name of Time. Some say, “The sun is Brahman.” So the verse says, “The one who shines in yonder disc is the invoking priest and the enjoyer, the offering and the sacred formula, the sacrifice, Viṣṇu and Prajāpati. He is all, the lord and witness.” (16)
 
 ### Explanation
 
-This crucial passage distinguishes *Akāla* (the timeless, partless *Brahman* prior to solar manifestation) from *Kāla* (the segmented, calendrical time governed by the sun). While Time "cooks" (*pacati*) all finite creatures—bringing them to maturity and death—the *vedavit* knows the transcendent ground (*mahātman*) in which Time itself is dissolved. Verse 16 links astrology/astronomy (moon, *nakṣatras*, planets) with fortune and misfortune while insisting on the sun's identity with the all-witnessing *Brahman*.
+The year gives time visible divisions. The text repeats *akāla*, “timeless”. The second occurrence seems to stand for *akala*, “without parts”, answering *sakala*, “with parts”. Cooking suggests the ripening and decay of living beings. Savitṛ gives rise to the heavenly bodies and the measures of time. The final verse identifies the witness in the solar disc with every participant in the sacrifice and with the offering itself.
 
 ## 1.28
 
 ### Meaning
 
-In the beginning this was Brahman alone, the one infinite—infinite in the east, infinite in the south, infinite in the west, infinite in the north, infinite above and below, infinite on every side; for him the eastern and other directions do not apply, nor across, nor below, nor above. Unimaginable is this Supreme Self, immeasurable, beyond reasoning, inconceivable, whose very essence is space (*ākāśātmā*); he alone remains awake at the dissolution of all. From this space he awakens this [world] consisting of pure consciousness; by him alone is this meditated upon, and in him it sets. His is this luminous form which burns in yonder sun, and in the smokeless fire, and that most wondrous light which abides in the belly and digests food. Thus indeed it is said: "He who is in fire, he who is in this heart, and he who is in yonder sun—he is one." To the oneness of the One goes he who knows thus. (17) And the practical rule (*prayogakalpa*) for this: breath-control (*prāṇāyāma*), withdrawal of the senses (*pratyāhāra*), meditation (*dhyāna*), concentration (*dhāraṇā*), contemplative inquiry (*tarka*), and absorption (*samādhi*)—this is called the sixfold Yoga (*ṣaḍaṅga yoga*). When by this, seeing, the seer beholds the golden-colored Maker, the Lord, the *Puruṣa*, the source of Brahman, then the wise one, shaking off merit and sin, unifies everything in the supreme Imperishable. Thus indeed it is said: "Just as beasts and birds do not resort to a blazing mountain, so faults never resort to knowers of Brahman." (18)
+In the beginning all this was Brahman, one and boundless. It was boundless to the east, the south, the west and the north, above and below, boundless on every side. Directions such as east have no application to it, whether across or above. This supreme Self eludes conjecture. It is immeasurable, beyond reason and thought. Its nature is space. The dwelling of all, it alone keeps watch. From this space it awakens this pure consciousness. Through it alone all this is contemplated, and in it all comes to rest. Its radiant form gives heat in yonder sun. It is the brilliant light in smokeless fire and the one in the belly who cooks food. So it is said, “The one in fire, the one here in the heart and the one in yonder sun are one.” Whoever knows this attains the unity of the One. (17) Here is the method of practice. Regulation of the breath, withdrawal of the senses, meditation, concentration, inquiry and absorption together constitute the six limbs of yoga. When through this practice the seer beholds the gold-hued maker, the lord, the Person who is the source of Brahman, then, knowing him, the seer casts off merit and sin and brings everything into unity in the highest imperishable reality. So the verse says, “As beasts and birds seek no shelter on a mountain ablaze, so faults never find shelter in those who know Brahman.” (18)
 
 ### Explanation
 
-After a majestic spatial negation of *Brahman* (neither east, west, up, nor down—echoing *Chāndogya* 7.25) and the equation of the fire in the hearth, the heart, and the sun, verse 18 introduces one of the earliest systematic formulations of *ṣaḍaṅga yoga* (six-limbed Yoga): *prāṇāyāma*, *pratyāhāra*, *dhyāna*, *dhāraṇā*, *tarka*, and *samādhi* (notably omitting *yama* and *niyama* and including *tarka* as reflective discernment). The culminating vision quotes *Muṇḍaka Upaniṣad* 3.1.3 ("seeing the golden-colored Maker").
+The passage first names every direction, then asks what direction can mean for an unlimited Self. The same light appears in fire, in the heart and in the sun. Here *kṛtsnakṣaya* is read as “dwelling of all”. It could also suggest the dissolution of all. The six limbs include *tarka*, reflective inquiry, alongside *dhyāna*, meditation, and *samādhi*, absorption. The fire simile explains why faults cannot find a foothold in the knower.
 
 ## 1.29
 
 ### Meaning
 
-Elsewhere also it is said: "When a knower has restrained his mind from external objects, and *prāṇa* has withdrawn the sense-objects, let him then abide free of intention (*niḥsaṅkalpa*). Since the individual soul (*jīva*) called *prāṇa* has arisen here from what is breathless (*aprāṇa*), therefore let *prāṇa* hold *prāṇa* in that which is called the Fourth (*Turya*)." Thus indeed it is said: "What is non-mind (*acitta*), stationed in the midst of the mind, inconceivable, hidden, supreme—there let one place the mind, and that subtle body (*liṅga*) becomes supportless." (19) Elsewhere also it is said: "Higher than this is its concentration (*dhāraṇā*): by pressing the tip of the tongue against the palate and restraining speech, mind, and *prāṇa*, one sees Brahman through contemplative inquiry (*tarka*). When, through the dissolution of the mind, one sees by the Self the Self shining, subtler than the subtle, then, having seen the Self by the Self, one becomes selfless (*nirātmā*); and through being selfless, one becomes uncountable, without origin, inconceivable—this is the mark of liberation (*mokṣalakṣaṇa*), this is the supreme secret." Thus indeed it is said: "By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss." (20)
+Elsewhere too it is said, “When the knower has checked the outward movement of the mind and drawn in the objects of the senses through the breath, let him remain free of intentions. The living self called breath has arisen here from what is without breath. Therefore let breath hold breath in what is called the Fourth.” So the verse says, “In the midst of mind is that which is without thought, beyond thought, hidden and supreme. Let one set the mind there and go on. That subtle sign has no support.” (19) Elsewhere too it is said, “Next comes his higher concentration. Pressing the tip of his tongue against the palate and restraining speech, mind and breath, he sees Brahman through inquiry. When the mind dissolves, he sees by himself the Self shining, smaller than the smallest. Having seen the Self by himself, he becomes free of individual selfhood. Thus he is beyond reckoning, without origin, an object of contemplation. This is the mark of liberation. This is the highest secret.” So the verse says, “Through clarity of mind one destroys the effects of deeds both good and evil. Serene, abiding in the Self, one enjoys imperishable happiness.” (20)
 
 ### Explanation
 
-These two sections detail concrete yogic physiology: drawing *prāṇa* into *Turya* (the transcendent Fourth state) and practicing *tālu-rasanāgra-nipīḍana* (pressing the tongue against the palate, a precursor to *khecarī-mudrā*) alongside restraint of speech, mind, and breath. Becoming *nirātmā* here means shedding the limited empirical ego (*jīva*/*bhūtātman*) to realize the unquantifiable, unborn *Brahman*.
+The name *prāṇa* applies both to the breath one restrains and to the living self. *Turya* means “the Fourth”. The compressed *cittamadhyastam* is read here as locating the unthinkable in the midst of mind. The final *liṅga* can also denote the subtle body. The passage places the control of speech, mind and breath alongside inquiry. It calls the liberated one *nirātmā*, free of individual selfhood. The text reads *cintyaḥ*, “to be contemplated”, after *ayoniḥ*, “without origin”.
 
 ## 1.30
 
 ### Meaning
 
-Elsewhere also it is said: "The upward-going channel (*nāḍī*) called *Suṣumnā*, the conduit of *prāṇa*, is cleft within the palate. By it, joined with *prāṇa*, *Om*, and *manas*, let him ascend upward; turning back the tip of the palate and yoking/not yoking the senses, let the greatness behold greatness. Then he goes to the state beyond selfhood (*nirātmakam*); through being beyond selfhood he does not partake of pleasure or pain, and attains aloneness (*kevalatva*)." Thus indeed it is said: "Having first established the supreme and restrained the breath, then having crossed beyond the shoreless by the shoreless, let one unite [it] afterward in the crown of the head (*mūrdhni*)." (21)
+Elsewhere too it is said, “An ascending channel called Suṣumnā carries the breath and opens within the palate. Let one rise through it with breath, Om and mind joined together. Turning the tip back over the palate and leaving the senses disengaged, let greatness behold greatness. Then one passes beyond individual selfhood. Free of selfhood, one shares in neither pleasure nor pain and attains aloneness.” So the verse says, “Let the higher one first establish the breath under restraint. Then, having crossed to the far shore by means of the boundless, let him unite at the crown of the head.” (21)
 
 ### Explanation
 
-This is one of the earliest Upaniṣadic references by name to the *Suṣumnā nāḍī*, tracing its course upward to the palate (*tālu*) and crown of the head (*mūrdhni*). Combining *prāṇa*, *Om*, and *manas*, the yogī withdraws the senses from external contact so that "greatness beholds greatness," culminating in *kevalatva* (isolation/liberation beyond the duality of pleasure and pain).
+The preceding instruction places the tip of the tongue at the palate. Here the passage joins breath, Om and mind in the ascent through Suṣumnā. The wording of the closing verse is terse. It does not specify what is to be united at the crown.
 
 ## 1.31
 
 ### Meaning
 
-Elsewhere also it is said: "Two Brahmans indeed are to be meditated upon: the Sound (*śabda*) and the Soundless (*aśabda*). Now, by the Sound alone is the Soundless revealed. There the Sound is *Om*; ascending upward by it, one comes to rest in the Soundless. Then they say: this is the goal, this is immortality, this is non-union/absorption (or complete union, *sāyujyatva*), this is tranquility (*nirvṛtatva*), and so forth. Just as a spider, ascending upward by its thread, gains free space, so indeed this meditator, ascending upward by *Om*, attains independence (*svātantrya*). Otherwise, other exponents of sound (*śabdavādins*) listen to the sound of the space within the heart by joining the thumbs to the ears; sevenfold is its simile: like rivers, a little bell, a brass vessel, a wheel, the croaking of frogs, rain, and speaking in a sheltered place. Passing beyond that variously characterized [sound], they disappear into the supreme, soundless, unmanifest Brahman; there they become without separate properties and undistinguishable, just as various juices have attained the state of honey." Thus indeed it is said: "Two Brahmans are to be known: *Śabdabrahman* and that which is supreme; perfected in *Śabdabrahman*, one attains the supreme Brahman." (22)
+Elsewhere too it is said, “Two forms of Brahman are to be contemplated, sound and the soundless. Through sound alone the soundless reveals itself. The sound here is Om. Rising by it, one comes to rest in the soundless. This, it says, is the goal, immortality, union and perfect repose. As a spider climbs its thread and gains open space, so the meditator rises by Om and gains independence. Other teachers of sound proceed differently. Pressing their thumbs to their ears, they hear the sound in the space within the heart. They compare it to seven sounds, those of rivers, a small bell, a bronze vessel, a wheel, the cry of a frog, rain and a voice in still air. Passing beyond that sound with its distinct features, they sink into the highest, soundless, unmanifest Brahman. There they have no separate properties and can no longer be told apart, like different juices that have become honey.” So the verse says, “One must know both Brahman as sound and the higher Brahman. One versed in Brahman as sound attains the higher Brahman.” (22)
 
 ### Explanation
 
-Comparing *Om* to a spider's thread (*ūrṇanābhi*, recalling *Muṇḍaka* 1.1.7) by which the meditator climbs to freedom (*svātantrya*), this section distinguishes *Śabdabrahman* (Sound-Brahman) from the supreme Soundless (*aśabda*) Brahman. It also records an early *nādānusandhāna* practice—closing the ears with the thumbs (*śravaṇāṅguṣṭhayoga*) to hear seven inner acoustic resonances—before concluding with the *Chāndogya* (6.9.1) simile of diverse nectars merging indistinguishably into honey.
+Om serves the meditator as the thread serves the spider. The word *sāyujyatva* means union. Its prefix here, *atat*, could suggest union with what is other than sound, though the reading is uncertain. The sound list is also compressed. The obscure *viḥkṛndikā* is taken here with the frog as its cry.
 
 ## 1.32
 
 ### Meaning
 
-Elsewhere also it is said: "What is the Sound is this syllable *Om*; what is its tip [beyond sound] is tranquil, soundless, fearless, sorrowless, blissful, satisfied, firm, unmoving, immortal, unfailing, fixed, named Viṣṇu; for the sake of reaching the supreme above all, let one worship these two." Thus indeed it is said: "That supreme-and-lower god who is named *Oṅkāra* by name—becoming soundless and empty [of thoughts], let one then practice upon him in the place of the crown." (23) Elsewhere also it is said: "The body is the bow, *Om* is the arrow, its point is the mind. Having pierced the mark of darkness, one arrives at that which is enveloped in darkness (or unpierced by darkness); then having pierced the enveloping veil, he beheld Brahman—flashing like a wheel of fire (*alātacakra*), of the color of the sun, full of energy, beyond darkness—which shines in yonder sun, and in the moon, in fire, and in lightning. And indeed, having seen it, he goes to immortality." Thus indeed it is said: "Meditation is placed within upon the supreme reality and upon [outer] targets; hence undifferentiated consciousness attains to distinct realization. And when the mental realm is dissolved, the bliss witnessed by the Self itself—that is Brahman, the immortal, the bright; that is the goal, that very one is the world." (24)
+Elsewhere too it is said, “The sound is this syllable Om. Its culmination is peaceful, soundless, free of fear and sorrow, blissful, content, steady, unmoving, immortal, unfailing and constant. It bears the name Viṣṇu. Let one worship these so as to rise above all.” So the verse says, “That god who is both higher and lower bears the name Oṃkāra. When he falls silent and becomes empty, let one practise at the crown of the head.” (23) Elsewhere too it is said, “The body is the bow, Om the arrow and the mind its point. Piercing the mark of darkness, one comes to darkness suffused with light. Piercing what is thus suffused, one saw Brahman beyond darkness, flashing like a circle traced by a whirling firebrand, the colour of the sun and full of power. It shines in yonder sun, in the moon, in fire and in lightning. On seeing it one attains immortality.” So the verse says, “Meditation is fixed inwardly on the highest reality and on the targets. Through this, undifferentiated awareness gains distinctness. When the mind dissolves, the happiness to which the Self bears witness is Brahman, immortal and bright. That is the goal. That itself is the world.” (24)
 
 ### Explanation
 
-The meditation on *Om* moves from its audible phase (*parāpara*, higher-and-lower) to its silent resonance (*niḥśabda*) in the crown of the head. Verse 24 adapts the *Muṇḍaka Upaniṣad* (2.2.3–4) bow-and-arrow metaphor—making the body the bow, *Om* the arrow, and the mind the tip—and describes the resulting vision of *Brahman* as a spinning wheel of fire (*alātacakra*), sun-hued and blazing through all cosmic lights.
+The audible syllable leads to its silent culmination. The rendering “rise above all” takes the difficult *sarvāparatvāya* to mean that everything else comes to occupy a lower place. The arrow passes through darkness to a second layer before Brahman comes into view. The phrase *tamo ’tamāviṣṭam* is read here as darkness penetrated by its opposite, light. A moving firebrand traces the luminous circle of the comparison.
 
 ## 1.33
 
 ### Meaning
 
-Elsewhere also it is said: "As in sleep, with senses withdrawn, he who with the purest intellect—not subject to compulsion—beholds as in a dream, in the cavity of the senses, the *Praṇava*-named leader, of the form of light, free from sleep, free from old age, free from death, and free from sorrow, he too becomes *Praṇava*-named, a leader, of the form of light, free from sleep, free from old age, free from death, and free from sorrow." Thus indeed it is said: "Because he thus unites (*yunakti*) *prāṇa*, *Om*, and all this manifoldly, or because they unite (*yuñjate*), therefore it is called Yoga. The oneness of *prāṇa*, *manas*, and the senses, and the abandonment of all states of existence (*sarvabhāvaparityāga*), is designated as Yoga." (25)
+Elsewhere too it is said, “With his senses withdrawn as in sleep, a man in full possession of himself sees with the purest understanding, as in a dream, the guide in the hollow of the senses. This guide is called Praṇava. His form is light. He is free from sleep, age, death and sorrow. The seer too becomes a guide called Praṇava, whose form is light, free from sleep, age, death and sorrow.” So the verse says, “Because he thus joins breath, Om and all things in many ways, or because they unite, it is known as yoga. The unity of breath, mind and the senses, together with the abandonment of every state of being, is called yoga.” (25)
 
 ### Explanation
 
-Here *Yoga* is explicitly etymologized from the root *yuj* ("to yoke/unite") and defined practically as the unification of *prāṇa*, *manas*, and the senses together with complete relinquishment of phenomenal conditions (*sarvabhāvaparityāga*). By contemplating the *Praṇava* in an inward, sleep-like yet lucid awareness, the practitioner becomes assimilated to its luminous, deathless nature.
+The seer assumes the qualities of the guide he sees. The verse associates *yoga* with *yunakti*, “he joins”, and *yuñjate*, “they unite”. It couples the union of the faculties with the relinquishment of all states of being.
 
 ## 1.34
 
 ### Meaning
 
-Elsewhere also it is said: "Just as a fisherman in the waters draws up [fish] with a net-contrivance and offers them into the fire of his belly, so indeed, drawing up these vital breaths (*prāṇas*) by means of *Om*, one offers them into the disease-free fire [of *Brahman*]; thereupon it becomes like a glowing heated pot (or radiant). Now, just as clarified butter in a heated vessel blazes up on contact with grass and wood, so indeed that which is called the breathless (*aprāṇa*) blazes up through contact with *prāṇa*. Now, what blazes up is the form of Brahman, the supreme abode of Viṣṇu, the Rudrahood of Rudra; that, dividing itself immeasurably, fills these worlds." Thus indeed it is said: "Just as sparks [issue] from fire and rays from the sun, so indeed *prāṇa* and the rest issue forth again from him in due order." (26)
+Elsewhere too it is said, “As a fowler draws up creatures that move in the water with a device of cords and offers them into the fire in his belly, so one draws up these vital breaths by means of Om and offers them into the fire free of sickness. Then it is like fat in a heated clay vessel. As clarified butter in a hot vessel blazes up on contact with grass and wood, so the one called breathless blazes up on contact with breath. What blazes is the form of Brahman, the highest station of Viṣṇu and that which makes Rudra what he is. Dividing itself in countless ways, it fills these worlds.” So the verse says, “As sparks from fire and rays from the sun, so his vital breath and the rest stream forth here from him again, each in its order.” (26)
 
 ### Explanation
 
-Two striking similes describe yogic *homa* (inner fire-offering): like a fisherman pulling fish with a net, the yogī draws the *prāṇas* upward using *Om* and offers them into the inner fire; and like ghee igniting dry kindling, the silent *aprāṇa* principle blazes forth into manifestation upon contact with *prāṇa*, sustaining the roles of Brahmā, Viṣṇu, and Rudra and emitting the cosmos like sparks from fire (*Bṛhadāraṇyaka* 2.1.20 / *Muṇḍaka* 2.1.1).
+The fowler’s device of cords stands for Om, which gathers the breaths for the offering. The words *taptorvivaso* and *taptorvi* are obscure. The reading of heated earthenware and fat is tentative, suggested by the image of ghee catching fire that follows.
 
 ## 1.35
 
 ### Meaning
 
-Elsewhere also it is said: "That warmth of the body is indeed the radiance of the supreme, immortal, bodiless Brahman; of this, this [body/breath] is the ghee. Then, becoming manifest, it is placed in the sky [of the heart]. By one-pointed concentration thus they pierce the space within the heart, so that it becomes as it were its light. Therefore it swiftly attains to that state: just as an iron ball buried in the earth swiftly becomes earth, and just as fire, smiths, and the like do not overpower an iron ball that has become like clay, so the mind (*citta*) perishes together with its support." Thus indeed it is said: "The sheath consisting of the space of the heart is bliss, the supreme abode; ours is this Yoga, and from it comes the radiance of both fire and the sun." (27)
+Elsewhere too it is said, “The warmth of the body is the radiance of the highest, immortal, bodiless Brahman. This is its ghee. Now manifest, it is set in the sky. With single attention they thus press through the space within the heart until it becomes, as it were, its light. It soon takes on that nature, just as a lump of iron laid in the earth soon becomes earth. Fire, smiths and the like cannot master a lump of iron that has become like clay. So the mind perishes together with its support.” So the verse says, “In the heart the sheath made of space is bliss, our own highest abode. From it come our yoga and the radiance of fire and sun.” (27)
 
 ### Explanation
 
-Bodily heat is treated as a physical trace of the incorporeal *Brahman*, analogous to ghee fueling a flame. The iron-ball simile returns with a new soteriological twist: just as iron buried in earth turns to earth-dust and can no longer be forged by fire or smiths, so the mind dissolved in the heart-space (*hṛdyākāśa*) loses its separate substrate and ceases to suffer worldly transformation.
+The text treats bodily warmth as a manifestation of the bodiless. It leaves the reference of “this is its ghee” open. The buried iron changes so completely that the smith can no longer work it. The mind likewise disappears together with the support on which it depended.
 
 ## 1.36
 
 ### Meaning
 
-Elsewhere also it is said: "Having passed beyond the elements, senses, and sense-objects, then taking the bow whose bowstring is renunciation (*pravrajyā*) and whose staff is steadfastness (*dhṛti*), with an arrow made of absence of ego (*anabhimāna*), having slain that guardian of the gate of Brahman—who has delusion as his crown, craving and envy as his earrings, sloth as his staff (or quiver), and egoism as his commander, taking the bow whose bowstring is anger and whose staff is greed, and with an arrow made of desire slays these beings—having slain him, crossing the space within the heart with the boat of *Om*, in the manifested inner space one slowly enters like a miner seeking ore, thus entering the hall of Brahman. Then, through the instruction of a teacher (*gurvāgama*), one should dispel the fourfold sheath of Brahman. Thereafter, pure, cleansed, void, tranquil, breathless, selfless, endless, imperishable, firm, eternal, unborn, independent, one abides in one's own greatness. Then, seeing oneself abiding in one's own greatness, one looks upon the wheel of *saṃsāra* as upon a chariot wheel revolving [apart from oneself]." Thus indeed it is said: "For the embodied one who is yoked for six months and is ever free, the endless, supreme, hidden, complete Yoga proceeds; but never for one pierced by *rajas* and *tamas*, fiercely inflamed, and attached to sons, wife, and household." (28)
+Elsewhere too it is said, “Pass beyond the elements, the senses and their objects. Take up the bow whose string is renunciation and whose stave is steadfastness. With the arrow made of freedom from conceit strike down the first keeper of the gate of Brahman. Delusion is his crown, thirst and envy his earrings, drowsiness and passion his staff. Conceit commands him. He takes up the bow whose string is anger and whose stave is greed. With the arrow made of desire he kills these beings. Having killed him, cross to the far shore of the space within the heart on the raft of Om. When the inner space opens up, enter the hall of Brahman slowly, as a miner seeking ore enters a pit. Then, following the teacher’s instruction, push aside the sheath of Brahman with its four nets. Pure, cleansed, empty, peaceful, without breath or individual selfhood, boundless, imperishable, steady, eternal, unborn and independent, one abides in one’s own greatness. Seeing oneself established in that greatness, one looks upon the wheel of wandering as a wheel that has ceased to turn.” So the verse says, “In six months infinite, supreme, hidden, perfect yoga begins for the embodied one who practises and is ever free.” “It never begins for the embodied one pierced by passion and darkness, all aflame and attached to sons, wife and household.” (28)
 
 ### Explanation
 
-This vivid allegory portrays spiritual struggle as an armed battle at the gate of *Brahman*: the gatekeeper is Egoism (*abhimāna*) armed with anger, greed, desire, delusion, craving, and sloth, whom the aspirant slays with the bow of renunciation and the arrow of egolessness before ferrying across the heart-space on the raft of *Om* and entering the hall of *Brahman* (*brahmaśālā*) like a miner (*avaṭakṛt*) digging for treasure. The closing stanzas promise complete Yoga within six months of dedicated practice, explicitly excluding householders bound to *rajas*, *tamas*, and family attachments.
+The two bows oppose renunciation and steadfastness to anger and greed. The wording of the gatekeeper’s description is damaged. In particular, “drowsiness and passion his staff” is a tentative reading of *tandrīrāghavetrī*. The final image contrasts the wheel of repeated wandering with a wheel at rest.
 
 ## 1.37
 
 ### Meaning
 
-Having spoken thus, Śākāyanya, absorbed within the heart, bowed to him [and said]: "By this knowledge of Brahman, O King, the sons of Prajāpati ascended the path of Brahman; through the practice of Yoga one attains contentment, endurance of the pairs of opposites, and tranquility. This supreme secret should not be proclaimed to one who is not a son, not a pupil, and not tranquil; to one of undivided devotion, endowed with all virtues, should it be given." (29)
+Having said this, Śakāyanya, within the heart, bowed to him. “King, by this knowledge of Brahman the sons of Prajāpati ascended the path of Brahman. Through the practice of yoga one gains contentment, endurance of the pairs of opposites and peace. One must not proclaim this most secret teaching to one who is no son, to one who is no pupil or to one who lacks peace. Give it to one whose devotion is undivided and who possesses every virtue.” (29)
 
 ### Explanation
 
-This verse functions as a traditional colophon and transmission-rule (*sampradāya*) for the secret doctrine: only an initiated, tranquil, and morally qualified student or son may receive it, as it produces *santoṣa* (contentment), *dvandvatitikṣā* (forbearance of opposites like heat/cold or pleasure/pain), and inner stillness.
+The teaching names the fruits of yoga, including the ability to bear opposites such as heat and cold. It then restricts the transmission of the teaching and describes the qualities the recipient must possess.
 
 ## 1.38
 
 ### Meaning
 
-Om. In a clean place, pure, abiding in *sattva*, studying the True, speaking the True, meditating on the True, sacrificing to the True—thus should one be. Thus in the true Brahman, in the true-desiring [Self], one becomes free from outward action (or detached), with fetters of its fruits cut away, free from expectation, fearless toward others as toward oneself, desireless, and abides having attained imperishable, immeasurable bliss. Supreme indeed—like the lifting up of a treasure—is desirelessness (*niṣkāmatva*). For that *Puruṣa*, consisting entirely of desires, marked by determination, intention, and egoism, is bound; the opposite of that is liberated. Here some say: "It is the *guṇa* that, through the differentiation of *prakṛti*, enters bondage in the form of determination; liberation comes from the destruction of the defect of determination." By the mind alone one sees, by the mind one hears; desire, intention, doubt, faith, lack of faith, steadfastness, lack of steadfastness, modesty, intellect, fear—all this is mind alone (*Bṛhadāraṇyaka* 1.5.3). Carried away by floods of *guṇas*, befouled, unsteady, fickle, greedy, full of longing, and agitated, one falls into egoism, thinking "I am this" and "this is mine," binding oneself by oneself like a bird in a net. Therefore the *Puruṣa* marked by determination, intention, and egoism is bound; the opposite of that is liberated. Therefore let one abide without determination, without intention, without egoism—this is the mark of liberation, this is the path to Brahman here, this is the opening of the gate; by this one will cross to the far shore of this darkness, for here all desires are gathered together. Here they cite: "When the five organs of knowledge stand still together with the mind, and the intellect (*buddhi*) does not stir, that they call the supreme goal."
+Om. In a clean place let one be pure, established in *sattva*, studying what is real, speaking what is true, meditating on the real and sacrificing to it. Then, withdrawn into the real Brahman that seeks truth, with the bonds of its fruits cut, one expects nothing. As fearless among others as with oneself, free of desire, one reaches imperishable, immeasurable happiness and abides in it. Freedom from desire brings the highest to light as one might lift a treasure out of the ground. For the person who consists of every desire, marked by resolve, intention and self-conceit, is bound. One of the opposite character is free. Some say, “Under the sway of the divisions of nature, a quality enters the bondage that consists in resolve. Liberation comes when the fault in resolve dies away.” Through the mind alone one sees. Through the mind one hears. Desire, intention, doubt, faith, lack of faith, steadfastness, unsteadiness, modesty, understanding and fear are all mind alone. Swept away by torrents of the qualities, defiled, unsteady, fickle, plundered, longing and distracted, one falls into self-conceit. Thinking “I am he” and “This is mine”, one binds oneself like a bird in a net. Therefore the person marked by resolve, intention and self-conceit is bound. One of the opposite character is free. Let one therefore remain free of resolve, intention and self-conceit. This is the mark of liberation. Here is the path to Brahman. Here is the open gate through which one will reach the far shore of this darkness. For here all desires are gathered together. They cite this verse, “When the five faculties of perception stand still together with the mind and the intellect does not stir, they call that the highest goal.”
 
 ### Explanation
 
-Section 6.30 weaves together ritual purity, Sāṅkhya debate over whether *guṇa* or *puruṣa* is bound, a direct quotation from *Bṛhadāraṇyaka Upaniṣad* 1.5.3 reducing all cognitive and affective states to *manas*, and the famous *Kaṭha Upaniṣad* (6.10) definition of Yoga as the stillness of the five senses, mind, and *buddhi* (*paramā gatiḥ*). Liberation is defined crisply as existing *niradhyavasāya*, *niḥsaṅkalpa*, and *nirabhimāna*—free from mental grasping and ego-claim.
+The early phrase *nirvṛttyo ’nas* is difficult. The translation takes it to describe withdrawal and the cutting of bonds to the fruits of action. The account ascribed to “some” locates bondage in a quality of nature. The passage then shows how a person becomes caught in the claims “I am he” and “This is mine”.
 
 ## 1.39
 
 ### Meaning
 
-Having spoken thus, Śākāyanya, absorbed in the heart [departed?]; bowing to him and rendering due service, Marut (Bṛhadratha), having accomplished his purpose, went by the northern path (*uttarāyaṇa*), for there is no going there by a wrong path. This here is the path to Brahman: piercing the solar gate, they go forth upward. Here they cite: "Endless are the rays of him who abides like a lamp in the heart—white and dark, tawny-blue, brown, and soft red. One of them stands upward; piercing the solar orb and passing beyond the world of Brahman, by it they go to the supreme goal. As for his other hundred rays that are arranged upward, by them one attains the respective abodes of the hosts of gods. And as for his manifold rays of mild luster below, through them one wanders helplessly in *saṃsāra* for the enjoyment of *karma*. Therefore the Blessed yonder sun is the cause of creation, heaven, and liberation." (30)
+Having said this, Śākāyanya was within the heart. Having bowed to him and paid him due respect, Marut, his task accomplished, took the northern course. No byway leads there. Here is the path to Brahman. Piercing the solar gate, they went out above. They cite these verses, “Endless are the rays of the one who dwells like a lamp in the heart, white and dark, brown and blue, tawny and soft red. One of them points upward. By it they pierce the disc of the sun, pass beyond the world of Brahman and reach the highest goal. By his other hundred rays directed upward one reaches the proper abodes of the companies of gods. By his many different rays of gentle light below, one wanders helplessly here from birth to birth to experience the fruits of deeds. Thus the blessed sun up there is the cause of creation, heaven and liberation.” (30)
 
 ### Explanation
 
-Marking the completion of Bṛhadratha's instruction, this passage records his attainment of the *uttarāyaṇa* (northern/solar path) and quotes *Kaṭha* 6.16 / *Chāndogya* 8.6.6 on the subtle channels (*nāḍīs* / "rays") radiating from the heart. One crown channel pierces the solar disk (*sūryamaṇḍala*) to reach liberation beyond Brahmaloka, other upper rays lead to divine worlds, and downward rays perpetuate rebirth.
+The text reads *maruduttarāyaṇam*, here divided as *marut* and *uttarāyaṇam*. The identity of Marut, a word also meaning wind, is uncertain. The rays from the heart lead to three destinations. One leads beyond Brahman’s world, a hundred lead to divine abodes and the lower rays lead to rebirth.
 
 ## 1.40
 
 ### Meaning
 
-"Of what nature do these senses operate, and who here is their impeller and controller?" he asks. He replies: "They are of the nature of the Self, for the Self is their impeller—and the apsarases and solar rays (*bhānavīyā marīcayaḥ*) by name. Now he enjoys sense-objects through five rays. Who is the Self?" He who has been described with the marks "pure, cleansed, void, tranquil," and so forth, to be grasped by his own signs (*liṅgas*). For that markless one, this is the sign: just as heat belongs to fire and the most auspicious taste (*śivatama rasa*) belongs to water—so say some. "Speech, ear, eye, mind, and *prāṇa*"—so say some; "intellect (*buddhi*), steadfastness (*dhṛti*), memory (*smṛti*), and wisdom (*prajñā*)"—so say some. Now these belong to him just as shoots belong to a seed here, or smoke, flame, and sparks to fire. Here they cite: "Just as sparks [issue] from fire and rays from the sun, so indeed *prāṇa* and the rest issue forth again from him in due order." (31)
+He asks, “What gives these active senses their nature? Who is their source here, and who governs them?” The reply comes, “The Self is their nature, for the Self is their source.” Or they are called Apsarases and rays of the sun. Through five rays he consumes the objects of the senses. “Which is the Self?” The one described as pure, cleansed, empty, peaceful and so on, to be grasped by his own signs. Some say that the sign of this signless one is the heat present in fire and the most beneficent essence of water. Others name speech, hearing, sight, mind and breath. Still others say it is intellect, steadfastness, memory and wisdom. These belong to him as the two shoots do to a seed, or smoke, flame and sparks to fire. They cite this verse, “As sparks from fire and rays from the sun, so his vital breath and the rest stream forth here from him again, each in its order.” (31)
 
 ### Explanation
 
-Addressing how the unconditioned Self relates to empirical cognition, the text records differing Upaniṣadic views of the Self's empirical signs (*liṅgas*)—elemental properties (heat, essence of water), sense-powers, or mental faculties—while unifying them under the causal image of sprouts from a seed or sparks from a fire.
+The passage asks how one can recognize what has no distinguishing mark. It reports different answers, pointing first to heat and the essence of water, then to the faculties of sense and mind. The place of the Apsarases, or celestial nymphs, in the opening reply is uncertain.
 
 ## 1.41
 
 ### Meaning
 
-From that very Self indeed all vital breaths, all worlds, all Vedas, all gods, and all beings issue forth; its secret teaching (*upaniṣad*) is "the Truth of truth" (*satyasya satyam*). Now, just as from a fire kindled with damp fuel distinct clouds of smoke issue forth, so indeed is the out-breathing of this Great Being (*Mahat Bhūta*)—namely the Ṛgveda, Yajurveda, Sāmaveda, Atharvāṅgirasa, Itihāsa, Purāṇa, sciences (*vidyā*), Upaniṣads, verses (*ślokas*), aphorisms (*sūtras*), sub-commentaries (*anuvyākhyānas*), and commentaries (*vyākhyānas*); all these beings are indeed his alone. (32)
+From this very Self come all vital breaths, all worlds, all Vedas, all gods and all beings. Its secret teaching is “the truth of truth”. As separate clouds of smoke issue from a fire kindled with damp fuel, so this great Being breathes out the Ṛgveda, Yajurveda, Sāmaveda, the lore of Atharvan and Aṅgiras, historical tradition, ancient lore, knowledge, Upaniṣads, verses, aphorisms, further explanations and expositions. All these beings belong to him alone. (32)
 
 ### Explanation
 
-This passage directly adapts *Bṛhadāraṇyaka Upaniṣad* 2.1.20 and 2.4.10: the *upaniṣad* (secret name) of the Self is *satyasya satyam*, and the entire corpus of Vedic and post-Vedic learning—from the four Vedas through *Itihāsa*, *Purāṇa*, *Sūtras*, and commentaries—is the effortless exhalation (*niḥśvasitam*) of the Great Being.
+The opening shifts from “from this” to “in the Self”. The translation follows the sense of the repeated “from”. The image of smoke rising in separate clouds shows how many kinds of learning issue from a single source. The list includes both sacred texts and the explanations that accompany them.
 
 ## 1.42
 
 ### Meaning
 
-Five-bricked indeed is this fire, the year; its bricks are spring, summer, rains, autumn, and winter. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This is the first piling (*citi*) of Prajāpati; lifting the sacrificer with its hands into the mid-region, it handed him over to Vāyu. *Prāṇa* is Vāyu, *prāṇa* is fire; its bricks are *prāṇa*, *vyāna*, *apāna*, *samāna*, and *udāna*. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This mid-region is the second piling of Prajāpati; lifting the sacrificer with its hands to heaven, it handed him over to Indra. Yonder sun is Indra; this is that fire; its bricks are *Ṛg*, *Yajus*, *Sāman*, *Atharvāṅgirasa*, *Itihāsa*, and *Purāṇa*. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This heaven is the third piling of Prajāpati; with its hands it makes an offering-portion (*avadāna*) of the sacrificer to the knower of the Self; as the knower of the Self, lifting him up, it handed him over to Brahman. There he becomes joyful and delighted. (33)
+This fire, the year, has five bricks. Its bricks are spring, summer, the rains, autumn and winter. This fire has a head, two wings, a tail and a back. It knows the Person. This is Prajāpati’s first altar layer. Lifting the sacrificer in its hands to the middle realm, it gave him to Vāyu. Breath is Vāyu. Breath is fire. Its bricks are the forward, pervading, downward, equalizing and ascending breaths. This fire has a head, two wings, a back and a tail. It knows the Person. This middle realm is Prajāpati’s second layer. Lifting the sacrificer in its hands to heaven, it gave him to Indra. The sun up there is Indra. This is that fire. Its bricks are verse, sacrificial formula, chant, the lore of the Atharvans and Aṅgirases, traditional narrative and ancient lore. This fire has a head, two wings, a tail and a back. It knows the Person. Heaven is Prajāpati’s third layer. With its hands it cuts a portion of the sacrificer as an offering to the knower of the Self. The knower of the Self lifted him up and gave him to Brahman. There he delights and rejoices. (33)
 
 ### Explanation
 
-Drawing on the *Śatapatha Brāhmaṇa*'s *Agnicayana* (fire-altar piling, shaped like a bird with head, wings, back, and tail), this section constructs a three-tiered cosmic ascent: the seasonal year (earth), the five *prāṇas* (mid-region/Vāyu), and sacred lore (heaven/Indra-Sun), each handing the sacrificer higher until the *ātmavid* delivers him into the bliss of *Brahman*.
+The bird-shaped altar carries the sacrificer up through three layers. The first two have five bricks each. The text names six kinds of lore in the third. The lists clarify several irregular spellings of “tail,” “back” and “lift up.” The translation takes the unusual form *puruṣavidaḥ* as “knows the Person.”
 
 ## 1.43
 
 ### Meaning
 
-The earth is the *Gārhapatya* fire, the mid-region is the *Dakṣiṇāgni*, and heaven is the *Āhavanīya* fire; from this very triad are manifested *Pavamāna*, *Pāvaka*, and *Śuci*, and by this his sacrifice [is constituted]. Since the digestive fire in the belly is indeed the aggregate of *Pavamāna*, *Pāvaka*, and *Śuci*, therefore the fire is to be worshipped, piled, praised, and meditated upon. Taking the oblation, the sacrificer desires to meditate upon the deity: "The golden-colored bird established in the heart and in the sun, the diver-bird (*madgu*), the swan (*haṃsa*), the showerer of splendor—him we worship in this fire," and he also ponders the meaning of the mantra: "*Tat savitur vareṇyam*"—his *Bharga* is to be meditated upon by one abiding within the intellect, who, meditating here, follows the path of mental peace and places it in the Self alone. Here follow these verses: (1) Just as a fire without fuel subsides in its own source, so by the cessation of mental modifications the mind subsides in its own source. (2) For the mind calmed in its own source, desiring truth and undeluded by sense-objects, the falsehoods that follow the sway of *karma* cease. (3) The mind alone is *saṃsāra*; one should purify it with effort. Whatever one thinks, that one becomes—this is the eternal secret. (4) By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss. (5) If the mind of a living creature were as attached to Brahman as it is to the sphere of sense-objects, who would not be freed from bondage? (6) Mind indeed is declared to be twofold: pure and impure; the impure from contact with desire, the pure devoid of desire. (7) Making the mind thoroughly steady, free from torpor and distraction, when it reaches the state of no-mind, then that is the supreme state. (8) So long is the mind to be restrained in the heart until it reaches dissolution; this is knowledge and this is liberation—all others are mere expansions of books. (9) The bliss gained by a mind whose impurities are washed away by *samādhi* and which is fixed in the Self cannot be described by speech; then it is grasped directly by the inner organ itself. (10) As water in water, fire in fire, or space in space cannot be distinguished, so he whose mind has merged within is completely freed. (11) Mind alone is the cause of bondage and liberation for human beings: attached to sense-objects it leads to bondage; free of objects it is declared to lead to liberation. Therefore, for those who do not maintain the *Agnihotra*, who do not pile the sacrificial fire, who are ignorant, and who do not meditate, the recollection of the space of Brahman's abode is obstructed/contradictory. Therefore the fire is to be worshipped, piled, praised, and meditated upon.
+Earth is the householder’s fire, the middle realm the southern fire and heaven the fire for offerings. From them come the three fires Pavamāna, Pāvaka and Śuci. In this way his sacrifice takes visible form. The fire in the belly combines these three. So one must sacrifice to fire, build it up, praise it and meditate on it. Taking the offering, the sacrificer wishes to contemplate the deity. “In this fire we worship the golden bird who dwells in the heart and in the sun, the diving bird, the swan who showers light.” He also considers the meaning of the formula “That choice radiance of Savitṛ.” One should meditate on his radiance. The meditator who dwells within the intellect seeks a state of mental peace here and fixes that radiance in the Self alone. These verses follow. (1) As a fire without fuel dies down where it arose, so the mind settles back into its source when its activity ends. (2) When the mind settles back into its source, its desires are true. When sense objects bewilder it, its desires are false and follow the dictates of karma. (3) The mind itself is the cycle of rebirth. Work to purify it. One becomes what one holds in mind. That is the eternal secret. (4) Serenity of mind destroys both good and bad karma. Settled in the Self, the one whose heart is serene enjoys lasting happiness. (5) If a creature’s mind were as absorbed in Brahman as it is in sense objects, who would still be bound? (6) The mind is said to be of two kinds, pure and impure. Contact with desire makes it impure. Freedom from desire makes it pure. (7) Make the mind perfectly still, free of torpor and distraction. When thought itself subsides, that is the highest state. (8) Hold the mind in the heart until it dissolves. This is knowledge and liberation. Other books simply elaborate on this. (9) Words cannot describe the joy of a mind whose stains deep absorption has washed away and which rests in the Self. One grasps it directly with the inner faculty. (10) Who can tell water from water, fire from fire or space from space? One whose mind has merged within in this way is wholly free. (11) Mind alone binds human beings and frees them. Clinging to sense objects, it binds. Free of them, it brings release. Those who neglect the Agnihotra, fail to build the fire altar, lack knowledge or neglect meditation cannot call to mind the space where Brahman dwells. So one must sacrifice to fire, build it up, praise it and meditate on it.
 
 ### Explanation
 
-Section 6.34 integrates ritual *Agnihotra* fire-worship with the inward psychology of the eleven mind-purification verses previously met in Prapāṭhaka 4 (1.13–14). Identifying the three Vedic fires (*Gārhapatya*, *Dakṣiṇāgni*, *Āhavanīya*) and their three Agni aspects (*Pavamāna*, *Pāvaka*, *Śuci*) with the three worlds and the digestive fire, the text closes with a pointed defense of ritual fidelity: one who neglects the *Agnihotra* and fire-piling cannot properly contemplate the supreme space of *Brahman*.
+The three altar fires also burn as one in the belly. The eleven verses turn from tending fire to stilling the mind, then the closing injunction calls for both practices. In the second verse the wording about true desires is compressed. The contrast with false desires under the sway of karma guides the translation.
 
 ## 1.44
 
@@ -462,127 +462,127 @@ In this segment of the Wikisource transcription, the closing verse numeral `३�
 
 ### Meaning
 
-"Salutation to Agni, dweller on earth, rememberer of the world—bestow a world upon this sacrificer! Salutation to Vāyu, dweller in the mid-region, rememberer of the world—bestow a world upon this sacrificer! Salutation to Āditya, dweller in heaven, rememberer of the world—bestow a world upon this sacrificer! Salutation to Brahman, dweller in all, rememberer of all—bestow all upon this sacrificer! By a golden vessel is the face of truth covered; that do you, O Pūṣan, uncover for Viṣṇu, whose law is truth (*satyadharmāya Viṣṇave*). He who is yonder *Puruṣa* in the sun, that very one am I." This indeed is *Satyadharma*: what is the sun's sunhood, that is the pure, markless *Puruṣa*, a mere portion of the radiance residing within space, which appears as it were in the middle of the sun, in the eye, and in the fire—this is Brahman, this is immortality, this is *Bharga*, this is *Satyadharma*, a mere portion of the radiance residing within space; in the middle of the sun is the immortal whose Soma are the vital breaths, or whose sprouts are these; this is Brahman, this is immortality, this is *Bharga*, this is *Satyadharma*, a mere portion of the radiance residing within space; in the middle of the sun the *Yajus* shines: "Om, waters, light, essence, immortal Brahman, *Bhūḥ, Bhuvaḥ, Svaḥ*, Om." Eight-footed, pure, swan (*haṃsa*), three-threaded, subtle, imperishable, of twofold nature, blind (or blinded by darkness and blinded by light), seeing all, he sees—a mere portion of the radiance residing within space; rising in the middle of the sun, he enters into rays. This is Savitṛ, *Satyadharma*, this is *Yajus*, this is *tapas*, this is fire, this is wind, this is *prāṇa*, this is water, this is the moon, this is bright seed, this is immortal, this is the sphere of Brahman, this is the ocean of light; into that very one the sacrificers merge like salt [in water]. This indeed is oneness with Brahman; here all desires are gathered together. Here they cite: "Like a stream of rays, subtle, driven by wind, he shines within the gods; whoever knows this is a knower, a knower of duality [who resolves it], he is one who has attained the single abode and becomes identical with That. Those [rays] which continually issue upward like drops, like lightning flashes from clouds in the highest heaven—those rays, through abiding in the seat of glory, are like the braided locks of the black-pathed one (Agni)."
+“Homage to Agni who dwells on earth and remembers the world. Grant this sacrificer a world. Homage to Vāyu who dwells in the middle realm and remembers the world. Grant this sacrificer a world. Homage to the sun who dwells in heaven and remembers the world. Grant this sacrificer a world. Homage to Brahman who dwells in all and remembers all. Grant this sacrificer everything. A golden vessel covers the face of truth. Uncover it, Pūṣan, for Viṣṇu whose law is truth. I am that very Person in the sun.” What makes the sun the sun is this one whose law is truth, the bright Person without distinguishing marks. What appears in the midst of the sun, as it were, in the eye and in fire is only a fraction of the light within space. This is Brahman, this is immortality, this is radiance, this is the one whose law is truth. What lies in the midst of the sun is only a fraction of the light within space, the immortal whose Soma is the vital breaths, or whose sprouts they are. This is Brahman, this is immortality, this is radiance, this is the one whose law is truth. Only a fraction of the light within space shines as the formula in the midst of the sun. “Om. Waters, light, essence, immortality, Brahman. Earth, middle realm, heaven. Om.” The pure swan has eight feet, three threads and two natures. Subtle and imperishable, blind yet kindled by light, he sees all. What rises in the midst of the sun and becomes a ray is only a fraction of the light within space. This is Savitṛ whose law is truth. This is the formula, ascetic heat, fire, wind, breath, water, the moon, bright seed, immortality, the sphere of Brahman and the ocean of light. In that very ocean the sacrificers dissolve like salt. This is oneness with Brahman. Here all desires come together. They quote these lines. “Like streams of rays driven by a fine wind he flashes within the gods. Whoever knows this is a knower, a knower of duality. May he reach the one abode and take on its nature. Like drops they rise ceaselessly, like lightning flashing out of clouds in the highest sky. Dwelling in the seat of glory, those rays resemble the matted hair of the one whose path is black.”
 
 ### Explanation
 
-Section 6.35 opens with four *namas* invocations to Agni, Vāyu, Āditya, and Brahman, followed by an explicit adaptation of *Īśā Upaniṣad* 15–16 ("By a golden vessel is the face of truth covered...") substituting *satyadharmāya Viṣṇave* for *satyadharmāya dṛṣṭaye*. It identifies the solar *Puruṣa* with the inner *Puruṣa* in the eye and fire, incorporates the *Taittirīya Āraṇyaka* mantra *Om āpo jyotī raso 'mṛtaṃ brahma bhūr bhuvaḥ svar om*, and concludes with the *Bṛhadāraṇyaka* salt-in-water simile of merging into *Brahman*.
+The first three petitions ask for a world. The fourth asks for everything. The prayer to Pūṣan names Viṣṇu as the one for whom he should uncover truth. The clauses about Soma and sprouts and the swan’s sight have uncertain readings. The black trail in the last verse suggests the path of fire. In the solar formula the translation reads the damaged spelling of “this” by comparison with the refrain.
 
 ## 1.46
 
 ### Meaning
 
-(35) Two indeed are these forms of the light of Brahman: one tranquil (*śānta*) and one thriving/abundant (*samṛddha*). Now, of that which is tranquil, space (*kha*) is the support; of that which is thriving, this food is [the support]. Therefore one should sacrifice on the inner altar with mantras, herbs, ghee, meat (*āmiṣa*), sacrificial cakes (*puroḍāśa*), boiled rice (*sthālīpāka*), and the like, and with the remaining food and drink, regarding one's mouth as the *Āhavanīya* fire—for the thriving of splendor, for conquering pure worlds, and for immortality. Here they cite: "Desiring heaven, one should offer the *Agnihotra*; one conquers Yama's realm by the *Agniṣṭoma*, Soma's realm by the *Ukthya*, the sun's realm by the *Ṣoḍaśin*, self-sovereignty (*svārājya*) by the *Atirātra*, and the realm of Prajāpati by the *Sattra* extending up to a thousand years." "Just as a lamp stands through the union of wick, vessel, and oil, so these two—Self and the bright solar orb (*āditya*/*śuci*)—stand through the application of the inner and the [cosmic] egg." (36)
+(35) Brahman’s light takes two forms. One is still, the other flourishing. Space supports the still form. Food supports the flourishing one. So one should sacrifice within the altar with formulas, herbs, clarified butter, meat, offering cakes, rice cooked in a pot and other offerings. Offer the remaining food and drink in the mouth, taking the mouth to be the offering fire. Do this to increase radiance, win holy worlds and attain immortality. They quote these lines. “Whoever desires heaven should offer the Agnihotra. Through the Agniṣṭoma one wins Yama’s realm, through the recited praise Soma’s realm, through the Ṣoḍaśin the sun’s realm, through the overnight rite sovereignty over oneself, and through a rite lasting as long as a thousand years the realm of Prajāpati. Just as wick, holder and oil together keep a lamp burning, so these two, the Self and the bright one, endure through what is within and the egg.” (36)
 
 ### Explanation
 
-The text reconciles silent contemplation of space-Brahman (*śānta*) with active Vedic sacrifice and eating (*samṛddha*): external Soma-rituals (*Agniṣṭoma* through the thousand-year *Sattra*) and the internal *prāṇāgnihotra* (treating the mouth as the *Āhavanīya* altar) sustain one another like wick, oil, and lamp-stand.
+The passage places offerings on the altar alongside food and drink taken through the mouth. The final comparison is obscure. The reading *ātmaśucī* in 1.200 suggests the Self and the bright one. The exact relation of the two to the egg is uncertain. Entry 1.200 has the clearer verb *abhiyajati*, “wins by sacrifice.”
 
 ## 1.47
 
 ### Meaning
 
-Therefore let one worship with *Om* this immeasurable light, which is declared threefold: in fire, in the sun, and in *prāṇa*. Now this channel (*nāḍī*) [called] *Annabahu* ("abundant in food") conveys what is offered in fire to the sun; from it flows the essence which rains down the *Udgītha*; from that come these vital breaths, and from the vital breaths come creatures. Here they cite: "Whatever oblation is offered in fire goes to the sun; the sun rains that down with its rays; thereby food comes into being, and from food is the origin of creatures." Thus indeed it is said: "An oblation properly cast into the fire reaches the sun; from the sun comes rain, from rain food, and thence creatures." (37) One offering the *Agnihotra* pierces the net of greed; thence, cutting away delusion and not praising/yielding to anger, meditating on [supreme] desire (or freedom from desire), and piercing the fourfold sheath of Brahman, [one reaches] the supreme space. There, having pierced the solar, lunar, fiery, and *sāttvic* orbs, then pure, one beholds within *sattva* the unmoving, immortal, unfailing, fixed one named Viṣṇu, the supreme abode beyond all, endowed with true desire and omniscience, independent consciousness abiding in its own greatness. Here they cite: "Within the sun abides the moon; within the moon, fire; within the light abides *sattva*; within *sattva* abides the Unfailing (*Acyuta*)."
+Worship this boundless light with the syllable Om. It is said to be threefold, in fire, in the sun and in breath. A channel called Annabahu, “abundant in food,” carries what is offered in fire to the sun. The essence that flowed from it rains down the Udgītha chant. From that come these vital breaths and from them living creatures. They quote this saying. “Whatever is offered in fire, the channel carries to the sun. The sun rains it down with its rays. From that comes food and from food the birth of beings.” So the verse says, “An offering duly cast into fire reaches the sun. From the sun comes rain, from rain food and from food living creatures.” (37) Whoever offers the Agnihotra tears the net of greed. Having cut through delusion, giving no praise to anger and contemplating desire, he breaks through the fourfold net that encloses Brahman and reaches the highest space. There he passes through the spheres of the sun, the moon, fire and lucidity. Now pure, he sees within lucidity the unmoving, immortal, unfailing and constant one called Viṣṇu. This is the abode beyond all, endowed with true desires and knowledge of everything, independent consciousness abiding in its own greatness. They quote this verse. “In the midst of the sun stands the moon. Within the moon is fire. Within light stands lucidity and within lucidity the unfailing one.”
 
 ### Explanation
 
-Section 6.37–38 traces the ecological cycle of sacrifice (*Manusmṛti* 3.76 parallel: fire-oblation → sun → rain → food → creatures) and pairs it with an inward ascent through concentric cosmic spheres—sun, moon, fire, and pure *sattva*—until the purified yogī beholds *Acyuta* (Viṣṇu) as autonomous, omniscient consciousness.
+An offering rises to the sun. Rain returns it to earth as food, from which new creatures are born. The wording about anger is damaged. The four obstacles appear to be greed, delusion, anger and desire. The four spheres that follow lead to the vision of Viṣṇu.
 
 ## 1.48
 
 ### Meaning
 
-Having meditated upon that which is of the measure of the body, of a span (*prādeśa*), of a thumb (*aṅguṣṭhamātra*), and subtler even than the subtle atom, one goes beyond that to the supreme state; here indeed all desires are gathered together. Here they cite: "Of the measure of a thumb, a span, and a body, like the radiance of a lamp, twofold and threefold indeed—that Brahman, being praised, the great God entered the worlds. Om, salutation to Brahman, salutation!" (38) Thus ends the Sixth Prapāṭhaka.
+Having meditated on what measures a body, a span or a thumb and extends even to the minute, one reaches the highest state. Here all desires come together. They quote this verse. “Measuring a thumb, a span and a body, like the glow of a lamp, twofold and threefold, that Brahman receives praise. The great god entered the worlds. Om. Homage to Brahman. Homage!” (38) Thus ends the sixth lesson.
 
 ### Explanation
 
-Closing Prapāṭhaka 6, this passage unites the classic Upaniṣadic dimensions of the indwelling *Puruṣa*—thumb-sized (*aṅguṣṭhamātra*, as in *Kaṭha* 4.12), span-sized (*prādeśamātra*, as in *Chāndogya* 5.18.1), body-sized, and infinitesimal—and quotes *Śvetāśvatara Upaniṣad* 2.17 (*yo devo agnau... maho devo bhuvanāny āviveśa* echo) in salutation to *Brahman*.
+The reading *anvayam* suggests a connection even with the minute. Entry 1.202 instead has *aṇum*, giving “finer even than the minute.” The closing lines compare the indwelling presence to lamplight.
 
 ## 1.49
 
 ### Meaning
 
-Prapāṭhaka 7. Agni, the Gāyatrī meter, the Trivṛt *stoma*, the Rathantara *sāman*, spring, *prāṇa*, the lunar mansions (*nakṣatras*), and the Vasus rise in the east; they shine, rain, praise, re-enter, and look through the inner aperture: the inconceivable, formless, profound, enjoyer of *guṇas*, fearless (or free from fear), unwearying (or beyond misery), Lord of Yogīs, omniscient, cloud/munificent (*magha*/*megha*), immeasurable, without beginning or end, glorious, unborn, wise, indescribable, creator of all, Self of all, enjoyer of all, ruler of all, innermost core of all. (1) Indra, the Triṣṭubh meter, the Pañcadaśa *stoma*, the Bṛhat *sāman*, summer, *vyāna*, Soma, and the Rudras rise in the south; they shine, rain, praise, re-enter, and look through the inner aperture: without beginning or end, immeasurable, unlimited, not moved by another, independent, markless, formless, of infinite power, supporter, illuminer. (2) The Maruts, the Jagatī meter, the Saptadaśa *stoma*, the Vairūpa *sāman*, the rainy season, *apāna*, Śukra (Venus/brightness), and the Ādityas rise in the west; they shine, rain, praise, re-enter, and look through the inner aperture: that tranquil, soundless, fearless, sorrowless, blissful, satisfied, firm, unmoving, immortal, unfailing, fixed one named Viṣṇu, the supreme abode beyond all. (3)
+Seventh lesson. Agni, the Gāyatrī meter, the threefold hymn, the Rathantara chant, spring, the forward breath, the lunar mansions and the Vasus rise in the east. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the one beyond thought, formless and deep, who experiences the qualities, who is fear itself, unceasing, lord of yogis, all-knowing, bountiful, immeasurable, without beginning or end, glorious, unborn, wise, indescribable, creator of all, Self of all, enjoyer of all, lord of all and innermost in all. (1) Indra, the Triṣṭubh meter, the fifteenfold hymn, the Bṛhat chant, summer, the pervading breath, Soma and the Rudras rise in the south. They give heat, rain down, sing praise, enter again and look through the inner opening. They see one without beginning or end, immeasurable, unbounded, subject to no other, independent, unmarked, formless, infinite in power, the sustainer who gives light. (2) The Maruts, the Jagatī meter, the seventeenfold hymn, the Vairūpa chant, the rains, the downward breath, Śukra and the Ādityas rise in the west. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the peaceful, soundless one, free from fear and grief, blissful, content, steady, unmoving, immortal, unfailing and constant, called Viṣṇu, the abode beyond all. (3)
 
 ### Explanation
 
-Prapāṭhaka 7 opens with a grand directional liturgy aligning cosmic deities, Vedic meters, *stomas*, *sāmans*, seasons, vital breaths, and celestial bodies with the six directions (here east, south, and west). Each directional ensemble rises, radiates, rains, praises, returns, and gazes inward through the *antarvivara* (the inner aperture of the heart) upon the apophatic and sovereign *Brahman*.
+The eastern, southern and western groups all look inward. The sequence after “qualities” is uncertain. This version has *bhaya*, “fear,” and *magha*, “bounty.” Entry 1.203 reads *maya* and *megha*, “cloud.”
 
 ## 1.50
 
 ### Meaning
 
-The Viśvedevas, the Anuṣṭubh meter, the Ekaviṃśa *stoma*, the Vairāja *sāman*, autumn, *samāna*, Varuṇa, and the Sādhyas rise in the north; they shine, rain, praise, re-enter, and look through the inner aperture: inwardly pure, cleansed, void, tranquil, breathless, selfless, endless. (4) Mitra and Varuṇa, the Paṅkti meter, the Triṇava and Trayastriṃśa *stomas*, the Śākvara and Raivata *sāmans*, winter and cool season, *udāna*, the Aṅgirases, and the moon rise upward; they shine, rain, praise, re-enter, and look through the inner aperture: that called *Praṇava*, the leader, of the form of light, free from sleep, free from old age, free from death, free from sorrow. (5) Saturn (*Śani*), Rāhu, Ketu, serpents, *rākṣasas*, *yakṣas*, humans, birds, *śarabhas*, elephants, and the like rise from below; they shine, rain, praise, re-enter, and look through the inner aperture: he who is the wise one, the sustainer (*vidharaṇa*), within all, imperishable, pure, cleansed, radiant, forbearing, tranquil. (6)
+All the Gods, the Anuṣṭubh meter, the twenty-onefold hymn, the Vairāja chant, autumn, the equalizing breath, Varuṇa and the Sādhyas rise in the north. They give heat, rain down, sing praise, enter again and look through the inner opening. They see one pure within, cleansed, empty, still, without breath, without an individual self and without end. (4) Mitra and Varuṇa, the Paṅkti meter, the twenty-sevenfold and thirty-threefold hymns, the Śākvara and Raivata chants, early and late winter, the rising breath, the Aṅgirases and the moon rise upward. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the guide called Praṇava, whose form is light, free from sleep, age, death and sorrow. (5) Saturn, Rāhu, Ketu, serpents, demons, yakṣas, humans, birds, śarabha beasts, elephants and others rise from below. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the wise sustainer, present within all, imperishable, pure, cleansed, radiant, forbearing and at peace. (6)
 
 ### Explanation
 
-Completing the sixfold directional schema (north, zenith/upward, and nadir/below), the text assigns beneficent Vedic deities to the upper and cardinal quarters while grouping Saturn (*Śani*), the lunar nodes (*Rāhu* and *Ketu*), serpents, demons, humans, and animals under the lower direction—all alike revolving around and gazing through the inner aperture at the one immutable *Brahman*.
+The northern group and the groups above and below complete the six directions. They all look through the same inner opening, even the humans, animals and spirits rising from below.
 
 ## 1.51
 
 ### Meaning
 
-This indeed is the Self within the heart, subtler than the subtle, kindled like fire, of all forms; all this is his food, and in him are woven these creatures. This Self is free from evil, free from old age, free from death, free from sorrow, free from doubt, free from fetters, of true resolve, of true desire. He is the Supreme Lord, he is the overlord of beings, he is the protector of beings, he is the bridge and sustainer (*setur vidharaṇaḥ*). He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, Ruler, Acyuta, Viṣṇu, Nārāyaṇa. He who is in fire, he who is in the heart, and he who is in yonder sun—he is one. To you, of all forms, abiding in the true space, salutation! (7)
+This is the subtle Self within the heart, like a blazing fire, taking every form. All this is his food. All these creatures are woven into him. Evil has left this Self. He is free of age, death, sorrow, doubt and bonds. His resolves come true, his desires come true. He is the supreme lord. He rules beings and guards them. He is the bridge that holds them apart. This very Self is Īśāna, Śambhu, Bhava, Rudra, Prajāpati, maker of all, the golden embryo, truth, life breath, the swan, the ruler, Acyuta, Viṣṇu and Nārāyaṇa. He who is in fire, he who is here in the heart and he who is there in the sun are one. Homage to you who take every form and dwell in true space. (7)
 
 ### Explanation
 
-Verse 7.7 synthesizes the *Chāndogya* *Dahara-vidyā* (8.1.5: *apahatapāpmā vijaro vimṛtyuḥ...*) and *Bṛhadāraṇyaka* 4.4.22 ("overlord of beings, protector of beings, boundary-bridge") with the non-sectarian divine litany of 6.8, culminating in a direct salutation to the all-formed Self abiding in the *satya nabhas* (true space of the heart).
+After naming the Self as protector and ruler, the speaker addresses him directly. The same one is visible in fire, present in the heart and shining in the sun.
 
 ## 1.52
 
 ### Meaning
 
-Now here are the obstacles to knowledge (*jñānopasargas*), O King! This indeed is the source of the net of delusion, namely that those unworthy of heaven [consort] with those worthy of heaven; though told earlier of the enclosure of heaven, they cling below to the thicket. Now there are others who are always merry, always wandering abroad, always begging, always living by crafts; and others who beg in towns, who officiate for those unfit for sacrifice, who have Śūdras as disciples, and Śūdras who are learned in the scriptures; and others who are rogues, matted-hair ascetics, actors, mercenaries, wanderers, stage-performers, and those fallen in royal service; and others who, putting forward the pretext of *yakṣas*, *rākṣasas*, hosts of *bhūtas*, *piśācas*, serpents, planetary spirits, and the like, say "we appease them"; and others who vainly wear ochre robes, earrings, or skulls (*Kāpālikas*); and others who wish to stand against Vedic followers by means of vain reasoning, false examples, trickery, and sleight of hand (*indrajāla*). With them one should not dwell together: they are manifestly thieves and unfit for heaven. Thus indeed it is said: "Deceived by the tricks of the doctrine of non-Self (*nairātmyavāda*) and by false examples and arguments, the world does not know what is the difference between the Veda and [other] knowledge." (8)
+Now, king, hear the obstacles to knowledge. The net of delusion springs from keeping company with those unfit for heaven. Even when shown the enclosure of heaven ahead, they cling to a clump of grass below. Some are always making merry, always away from home, always begging or always living by a craft. Others beg in towns, solicit those unfit for sacrifice, take Śūdras as pupils or are themselves Śūdras learned in scripture. Others are rogues, matted-haired ascetics, actors, hired fighters, wandering renunciants, stage performers, men fallen in royal service and the like. Others bring up yakṣas, rākṣasas, hosts of spirits, ghouls, serpents and possessing spirits, saying, “We appease them.” Others wear ochre robes and earrings in vain or carry skulls. Still others seek a place among followers of the Veda through empty arguments, examples, trickery and conjuring. Do not live with them. They are plainly thieves, unfit for heaven. So the verse says, “Led astray by the tricks of those who teach that there is no Self, by false examples and arguments, the world does not know what distinguishes the Veda from knowledge.” (8)
 
 ### Explanation
 
-Section 7.8 presents an uncompromising Vedic polemic listing classes of people and sects deemed *jñānopasargas* ("obstacles to knowledge") and *asvargyāḥ* ("unfit for heaven"): professional entertainers, paid town-beggars, those teaching or studying scripture outside strict *varṇa* boundaries, exorcists of spirits, false ochre-robed ascetics, skull-bearing *Kāpālikas*, and polemicists advancing *nairātmyavāda* (non-Self doctrines, widely understood by commentators to refer to Buddhist or heterodox rationalist opponents).
+The speaker condemns these groups as obstacles to knowledge, explicitly including Śūdras learned in scripture and teachers who accept them as pupils. The opening image of the enclosure and the final phrase about Veda and knowledge are difficult to construe. The warning against living with these people trails off in the Sanskrit.
 
 ## 1.53
 
 ### Meaning
 
-Bṛhaspati indeed, having become Śukra, created this false knowledge (*avidyā*) for the security of Indra and the destruction of the *Asuras*. By it they declare the auspicious to be inauspicious and the inauspicious to be auspicious; they say, "Let there be meditation upon a law destructive of the Vedas and scriptures!" Therefore let one not meditate upon it; otherwise it is barren, its fruit is mere sensual pleasure, like that of one fallen from good conduct—it is not to be undertaken. Thus indeed it is said: "Far apart and divergent are these two, leading in opposite directions: what is known as *avidyā* (ignorance) and what is known as *vidyā* (knowledge). I consider Naciketas to be desirous of knowledge; the many desires do not tear you away." (*Kaṭha* 2.4) "He who knows both *vidyā* and *avidyā* together, crossing over death by *avidyā*, attains immortality by *vidyā*." (*Īśā* 11) "Dwelling in the midst of ignorance, thinking themselves wise and learned, fools go round and round, staggering, like the blind led by the blind." (*Kaṭha* 2.5 / *Muṇḍaka* 1.2.8) (9)
+Bṛhaspati took the form of Śukra and created this ignorance to protect Indra and destroy the Asuras. Under its influence people call what is auspicious inauspicious and what is inauspicious auspicious. They say, “Let us contemplate a law that injures the Veda and the other scriptures.” Therefore one should not speak of this teaching. It is barren. Its only fruit is pleasure, like that of someone fallen from good conduct. One should not undertake it. So it is said, “These two are far apart, opposed, pointing in different directions, ignorance and what is known as knowledge. I take Naciketas to be seeking knowledge. Many desires fail to tempt you.” “Whoever knows knowledge and ignorance together crosses death by ignorance and attains immortality by knowledge.” “Enveloped in ignorance, thinking themselves wise and learned, fools stagger round and round like blind people led by someone blind.” (9)
 
 ### Explanation
 
-Appealing to the Purāṇic/Brāhmaṇa motif of Bṛhaspati disguising himself as the *Asura*-preceptor Śukra to delude the *Asuras* with anti-Vedic doctrine, the text classifies heterodox teachings as deliberate *avidyā* and supports its warning with three classic stanzas from the *Kaṭha*, *Īśā*, and *Muṇḍaka* Upaniṣads.
+The passage first presents ignorance as a weapon Bṛhaspati used against the Asuras. It then quotes three different accounts. The middle verse gives ignorance a role in crossing death. The last verse describes the plight of those trapped in it.
 
 ## 1.54
 
 ### Meaning
 
-Both the *Devas* and the *Asuras*, desiring the Self, went into the presence of Brahmā. Bowing to him, they said: "Venerable Sir, we are desirous of the Self; tell it to us!" Then, meditating for a long time, he thought: "Of a different mind indeed are these *Asuras*." Therefore something different was told to them. Upon that these fools subsist—clinging [to appearances], striking down the boat [of salvation], speaking falsehoods, seeing the false as true as in a magician's trick. Therefore what is declared in the Vedas, that is true; upon what is spoken in the Vedas the wise subsist. Therefore a Brāhmaṇa should not study what is non-Vedic; this should be the purpose. (10)
+The gods and Asuras who sought the Self went to Brahmā. They bowed to him and said, “Venerable one, we seek the Self. Tell us about it.” After long reflection he thought, “These Asuras have a different cast of mind.” So he told them something different. These fools live by it. They cling, strike at the boat and proclaim falsehood. They see the false as true, as in a conjuring trick. What the Vedas declare, then, is true. Those who know live by what the Vedas say. Therefore a Brahmin should not study what lies outside the Veda. That would be the meaning. (10)
 
 ### Explanation
 
-Adapting the famous *Chāndogya Upaniṣad* (8.7–12) story of Indra and Virocana approaching Prajāpati, the Upaniṣad explains heterodoxy as a deceptive teaching given to the *Asuras* because of their worldly disposition, concluding with an explicit injunction restricting a Brāhmaṇa's study to Vedic scripture.
+The story accounts for a rival teaching by saying that Brahmā gave the Asuras a different answer. The wording translated as “strike at the boat” is uncertain. The passage does not specify what the boat represents.
 
 ## 1.55
 
 ### Meaning
 
-This indeed is that form of the sky (*nabhas*) contained within space (*kha*), namely the supreme light; that is declared threefold—in fire, in the sun, and in *prāṇa*. This indeed is that form of the sky contained within space, namely this syllable *Om*. By this very one it awakens, rises, and breathes upward continually; it is the support of the meditation on Brahman. Here indeed in the moving space, ascending as it were from branch to branch, following from trunk to trunk—like one casting salt into water, like the warmth of ghee, like the expansion of the meditator—it is thus. Here they cite: "Now why is it called *vaidyuta* (lightning-like)? Because as soon as it is uttered, it illuminates the entire body. Therefore with *Om* let one worship this immeasurable light." (1) "This *Puruṣa* of the eye who abides in the right eye is Indra, and his wife [Virāj] abides in the left eye. (2) Their union takes place in the cavity within the heart; their food is that lump of blood [in the heart]. (3) There is a channel extending from the heart and established in this eye; that *nāḍī* of theirs, *Sāraṇī*, though one, becomes twofold for the two [eyes]. (4) The mind strikes the bodily fire; that impels the wind (*māruta*); and the wind, moving in the chest, generates a deep tone (*mandra svara*)."
+The true form of the sky enclosed in space is the highest light. It is described in three places, in fire, in the sun and in breath. The true form of the sky enclosed in space is this syllable Om. Through this alone it wakes, rises and breathes out continually. It supports thought of Brahman. Here in the moving air, in the sky, it rises along a branch and passes from trunk to trunk. It is like a person scattering salt in water, like the warmth of clarified butter, like the expansion of one who meditates. They quote these lines. “Why is it called lightning? Because the instant it is uttered it lights up the whole body. So worship this boundless light with Om.” (1) The person of sight who stands in the right eye is Indra. His wife stands in the left eye. (2) The two meet in the hollow within the heart. Here the very lump of blood is the light of them both. (3) From the heart a passage extends as far as this eye. It is the channel of the two, one conduit that divides in two. (4) The mind strikes the fire in the body. The fire sets air in motion. Moving in the chest, the air produces a low tone.
 
 ### Explanation
 
-Section 7.11 returns to *Bṛhadāraṇyaka Upaniṣad* 4.2.2–3 (Indra in the right eye, his consort in the left, uniting in the heart-cavity via the bifurcated channel) and combines it with the *Pāṇinīya Śikṣā* theory of speech production: the mind strikes internal bodily fire (*kāyāgni*), which drives vital air (*māruta*) upward to produce the low vocal register (*mandra*) in the chest.
+The speaker identifies the highest light with Om. The sequence of images after the mention of breath is difficult to construe. The Sanskrit here reads *tejas*, “light” or “brilliance.” It identifies the light of the pair with the mass of blood in the heart. The paired figures in the eyes are linked by a single branching channel.
 
 ## 1.56
 
 ### Meaning
 
-"(5) Through the union of space and fire, joined in the heart, it is subtler than the subtle (*aṇor aṇu*); in the throat it is two-atom (*dviraṇu*); and at the tip of the tongue know it to be three-atom (*tryaṇuka*), coming forth as the alphabet (*mātṛkā*)—so they say. (6) Seeing, he does not see death, nor disease, nor suffering; seeing all, the seer obtains all in every way (*Chāndogya* 7.26.2). (7) The waking (*cākṣuṣa*), the dream-wandering (*svapnacārī*), the deep-sleeper (*supta*), and that which is beyond the deep-sleeper (*suptāt paraḥ*)—these four are its divisions; among them, the Fourth (*Turya*) is greater. (8) With one foot Brahman moves in the three, and with three feet in the higher (*Chāndogya* 3.12.6 / *Ṛgveda* 10.90.3). For the sake of experiencing truth and falsehood, the Great Self assumes a twofold state, assumes a twofold state." (11) Thus ends the Seventh Prapāṭhaka. "Om, may my limbs grow vigorous"—thus the peace chant. Thus ends the Maitrāyaṇī Upaniṣad.
+(5) Joined to the fire of churning in the heart, the sound is finer than the minute. In the throat it measures two minute units. Know that at the tip of the tongue it measures three. Once it comes forth, they say, it has the measure of a syllable. (6) The one who sees sees neither death nor illness nor suffering. Seeing, he sees everything. He attains everything in every way. (7) There is the one who sees through the eyes, the one who wanders in dreams, the sleeper and the one beyond the sleeper. These are his four divisions. The fourth is greater than the others. (8) Brahman moves on one foot in the three and on three feet in the higher state. To experience truth and falsehood the great Self becomes two. The great Self becomes two. (11) Thus ends the seventh lesson. “Om. May they grow strong.” So begins the peace invocation. Thus ends the Maitrāyaṇī Upaniṣad.
 
 ### Explanation
 
-Closing the first textual witness, these stanzas trace the atomic evolution of articulated speech (*mātṛkā*) from heart to throat to tongue-tip, quote *Chāndogya* 7.26.2 on the seer's immunity to death and grief, enumerate the four states of consciousness (*waking*, *dreaming*, *deep sleep*, and *Turya*, matching *Māṇḍūkya Upaniṣad*), and recall the *Puruṣasūkta* (*one foot in phenomenal existence, three in immortality*) to frame duality as the Great Self's arena of experience.
+The first compound, *khajāgni*, is obscure. The rendering takes *khaja* in the sense of churning. The verse follows sound from the heart into the throat. The line continues the count of minute units. The word *mātṛka* appears to give the measure of the sound once spoken. The final verses distinguish the four states and repeat the closing declaration about the great Self.
 
 ## 1.57
 
 ### Meaning
 
-The Maitrāyaṇī Upaniṣad. Now begins the Maitrāyaṇī Upaniṣad, a general Upaniṣad of the Sāmaveda. Through awakening solely to Brahman, joined with devotion born of dispassion (*vairāgya*), the threefold splendor—that state to which the sages go—am I. Om. May my limbs, speech, vital breath (*prāṇa*), eye, ear, and also strength and all the senses grow vigorous. All is the Brahman of the Upaniṣads. May I not deny Brahman; may Brahman not deny me. Let there be no denial; let there be no denial on my part. When I am devoted to that Self, may those virtues taught in the Upaniṣads abide in me; may they abide in me! Om. Peace, peace, peace.
+The Maitrāyaṇī Upaniṣad. Now begins the Maitrāyaṇī Upaniṣad. A general Upaniṣad of the Sāmaveda. I am that threefold radiance, the goal the sages reach through awakening to Brahman alone, with devotion born of dispassion. Om. May my limbs grow strong, and my speech, breath, sight, hearing, strength and all my senses. All is Brahman as taught in the Upaniṣads. May I never reject Brahman. May Brahman never reject me. Let there be no rejection. Let there be none on my part. May the virtues taught in the Upaniṣads abide in me as I devote myself to that Self. May they abide in me. Om. Peace, peace, peace.
 
 ### Explanation
 
@@ -592,77 +592,77 @@ This segment opens the second textual witness preserved in the Wikisource compil
 
 ### Meaning
 
-Maitrāyaṇī, Kauṣītaki, Bṛhajjābāla, Tāpanī, Kālāgnirudra, Maitreyī, Subāla, Kṣurikā, Mantrikā. Om. A king named Bṛhadratha, having established his eldest son in the kingdom and considering this body to be impermanent, attained dispassion and went forth into the forest. There, undertaking supreme austerity (*tapas*), he stood with raised arms gazing at the sun. At the end of a thousand [days], the knower of the Self, the Venerable Śākāyanya, came near him like a smokeless fire burning as it were with radiance, and said to the king: "Arise, arise, choose a boon!" Bowing to him, the king spoke: "Venerable Sir, I am not a knower of the Self; you are a knower of reality. We hear [that you are so]; therefore tell it to us." [Śākāyanya replied:] "This was formerly set forth as impossible [to grant lightly]; O descendant of Ikṣvāku, do not ask this question—choose other desired things!" Touching the feet of Śākāyanya, the king uttered this verse (*gāthā*): (1) "Venerable Sir, in this foul-smelling, pithless body, a mere conglomerate of feces, urine, wind, bile, and phlegm, defiled by bone, skin, sinew, marrow, flesh, semen, blood, mucus, and tears—what use are the enjoyments of desire? (2) In this body, struck down by lust, anger, greed, fear, despondency, envy, separation from the beloved, union with the unpleasant, hunger, thirst, old age, death, disease, sorrow, and the like—what use are the enjoyments of desire?" (3)
+Maitrāyaṇī, Kauṣitakī, Bṛhajjābāla, Tāpanī, Kālāgnirudra, Maitreyī, Subāla, Kṣura and Mantrikā. Om. A king named Bṛhadratha installed his eldest son on the throne. Seeing that this body does not last, he lost his taste for worldly life and went into the forest. There he undertook severe austerity, standing with arms raised and gazing at the sun. At the end of a thousand, a sage came up to him, blazing with light like a smokeless fire. It was the venerable Śākāyanya, a knower of the Self. He told the king, “Rise, rise! Choose a boon.” The king bowed and replied, “Venerable sir, I do not know the Self. We hear that you know the truth. Tell us.” “You have already made your choice. It is impossible. Descendant of Ikṣvāku, do not ask this question. Choose something else you desire.” Touching Śākāyanya’s feet, the king recited this stanza. (1) “Venerable sir, what use is the gratification of desire in this foul-smelling, insubstantial body? Bone, skin, sinew, marrow, flesh, semen, blood, mucus and tears defile it. It is a mass of excrement, urine, wind, bile and phlegm.” (2) “What use is the gratification of desire in this body, stricken by lust, anger, greed, fear, despair, envy, separation from what one loves, contact with what one hates, hunger, thirst, old age, death, disease, grief and the like?” (3)
 
 ### Explanation
 
-In this second textual witness, this segment parallels *1.3* verbatim: it recites the nine-Upaniṣad mnemonic verse and narrates King Bṛhadratha's abdication, forest *tapas*, encounter with Śākāyanya, and initial condemnation of bodily existence.
+The list of Upaniṣads ends with Subāla, Kṣura and Mantrikā. Bṛhadratha wants knowledge of the Self, and his account of the body and its afflictions explains his refusal of other boons. The text says “at the end of a thousand” without specifying a unit of time.
 
 ## 1.59
 
 ### Meaning
 
-"And we see all this as perishable, like these gnats, mosquitoes, and the like, and like grass that springs up only to perish. (4) And what of these? Even others—great bowmen and universal monarchs such as Sudyumna, Bhūridyumna, Indradyumna, Kuvalayāśva, Yauvanāśva, Vadhryaśva, Aśvapati, Śaśabindu, Hariścandra, Ambarīṣa, Nanaktu, Saryāti, Yayāti, Anaraṇya, Ukṣasena, Uttama, Marutta, Bharata, and other kings—before the very eyes of their kinsmen abandon their vast royal fortune and depart from this world to the next. (5) And what of these? Even others—gandharvas, asuras, yakṣas, rākṣasas, hosts of bhūtas, piśācas, serpents, planetary spirits, and the like—we see their destruction! (6) And what of these? Even more: the drying up of great oceans, the collapsing of mountain peaks, the wavering of the pole star, the uprooting or sinking of trees, the shifting of the earth from its place, and the downfall of the gods! In such a round of existence (*saṃsāra*) as this—where I think 'I am this' and 'that is mine'—what use are the enjoyments of desire, by which one who relies on them is seen returning here again and again? You ought to rescue me! In this *saṃsāra* I am like a frog in a blind well; O Lord, you are our refuge, you are our refuge!" (7) Thus ends the First Prapāṭhaka.
+“We see that all this will perish. Biting flies, mosquitoes and the like spring up only to die, like grass.” (4) “But why speak of these? Consider others, great archers and universal rulers. Sudyumna, Bhūridyumna, Indradyumna, Kuvalayāśva, Yauvanāśva, Vaddhiyāśva, Aśvapati, Śaśabindu, Hāriścandra, Ambarīṣa, Nanūkta, Svayāti, Yayāti, Anaraṇya, Ukṣasena, Uttha, Marutta, Bharata and other kings leave their great wealth behind and depart from this world to the next as their kinsmen look on.” (5) “But why speak of these? We see others come to an end too, the gandharvas, asuras, yakṣas, rākṣasas, hosts of spirits, piśācas, serpents, possessing powers and others.” (6) “But why speak of these? Consider still others. The great oceans dry up, mountains fall, the pole star moves, trees stand, the earth sinks and the gods leave their stations. Here am I in such a round of rebirth. What use is the gratification of desire when we see those who depend on it return here again and again? You must lift me out. In this round of rebirth I am like a frog in a dark well. Venerable sir, you are our refuge, you are our refuge!” (7) Thus ends the First Prapāṭhaka.
 
 ### Explanation
 
-Parallel to *1.4*, Bṛhadratha completes his indictment of cosmic and royal impermanence and begs Śākāyanya for deliverance from *saṃsāra*, closing the First *Prapāṭhaka* of the second witness.
+The king proceeds from insects to rulers, supernatural beings and even the pole star. Several names in the royal list are uncertain, particularly Vaddhiyāśva and the sequence from Nanūkta to Uttha. The surviving phrase about the trees says “standing”. The next phrase describes the sinking of the earth. The image of a frog in a dark well turns the catalogue of decay into a plea for rescue.
 
 ## 1.60
 
 ### Meaning
 
-Then the Venerable Śākāyanya, well pleased, said to the king: "Great King Bṛhadratha, foremost banner of the Ikṣvāku race, your purpose is accomplished; you are renowned by the name Marut. Indeed, this is your Self." "Which one, Venerable Sir, is to be described?" To him he spoke thus: (1) "He who, rising upward without external support, trembling yet untrembling, drives away darkness—he is the Self," said the Venerable One. "And that serene clarity (*samprasāda*) which, rising up from this body and attaining the supreme light, manifests in its own form—this is the Self," he said; "this is the immortal, the fearless, this is Brahman." (2) "Now indeed, O King, this knowledge of Brahman—or knowledge of all the Upaniṣads—was expounded to us by the Venerable Maitreya; I shall tell it to you. It is heard of the Vālakhilyas, free from evil, of fierce radiance, and chaste (*ūrdhvaretas*), that they asked Prajāpati: 'Venerable Sir, this body is unconscious like a cart. Whose is this greatness, transcending the senses, by which such a thing as this has been established as if conscious, and who is its impeller? Venerable Sir, tell us this.'" To them he spoke: (3)
+Śākāyanya was delighted. He said to the king, “Great King Bṛhadratha, son of one who stood at the head of Ikṣvāku’s line like a banner, you have done what you had to do. You are renowned by the name Marut. This indeed is your Self.” “Which one, venerable sir, will you describe?” He answered him. (1) “The one who rises on an external support, trembling yet unshaken, and drives away darkness is the Self,” the sage said. “And the serene one who rises from this body, reaches the highest light and manifests in his own form is the Self. This is immortal, free from fear. This is Brahman.” (2) “O king, the venerable Maitreya explained this knowledge of Brahman, the knowledge of all the Upaniṣads, to us. I shall pass it on to you. We hear of the Vālakhilyas, free from evil, fierce in radiance, who held their seed upward. They said to Prajāpati, ‘Venerable sir, this body has no more awareness than a cart. What being beyond the senses has such power that he has made this body seem conscious? Who sets it in motion? Tell us, venerable sir.’ He answered them.” (3)
 
 ### Explanation
 
-Parallel to *1.5*, Śākāyanya begins the Second *Prapāṭhaka* by defining *Ātman* as the inner light and *samprasāda*, citing Maitreya's lineage, and introducing the Vālakhilyas' question to Prajāpati.
+The epithet linking the king’s descent with the banner of Ikṣvāku is compressed and its precise construction uncertain. The phrase *bāhyāvaṣṭambhanena* indicates an external support. Śākāyanya then describes the serene Self and introduces Maitreya’s account of the Vālakhilyas asking what moves the unconscious body.
 
 ## 1.61
 
 ### Meaning
 
-"He who is indeed heard of in scripture as standing above speech—this very one is pure, cleansed, void, tranquil, breathless, without an overlord (or selfless), endless, imperishable, firm, eternal, unborn, independent, abiding in his own greatness; by him this body has been established as if conscious, and he is its impeller." They said: "Venerable Sir, how has such a thing as this been established as if conscious, and how is he its impeller, when he is without desire?" To them he spoke: (4) "This subtle, ungraspable, unseen one, known as *Puruṣa*, enters here intentionally with a portion (*aṃśa*), just as one awakens a sleeping person intentionally. Now, that which is indeed his portion is this mere consciousness (*cetanamātra*), the knower of the field (*kṣetrajña*) in every person, characterized by intention (*saṅkalpa*), determination (*adhyavasāya*), and ego-sense (*abhimāna*), Prajāpati, the all-pervading (*viśvākṣa*). By that conscious one this body is established as if conscious, and he is its impeller." They said: "Venerable Sir, how does one such as him act through a portion?" To them he spoke: (5)
+“The very one we hear of as standing above speech is pure, cleansed, empty and tranquil. He is the life breath, subject to no master, boundless, imperishable, steadfast, eternal, unborn and independent. He rests in his own greatness. He has made this body seem conscious and sets it in motion.” They asked, “Venerable sir, how can one who desires nothing make this body seem conscious and set it in motion? How?” He answered them. (4) “This subtle, imperceptible, invisible one called Puruṣa acts here by design through a portion of himself, just as one deliberately wakes someone fast asleep. This portion is consciousness alone, the knower of the field in each person. His marks are intention, resolve and the sense of ‘I’. He is Prajāpati, the all-seeing. This conscious one has made the body seem conscious and sets it in motion.” They asked, “Venerable sir, how does such a being act through a portion?” He answered them. (5)
 
 ### Explanation
 
-Parallel to *1.6*, Prajāpati explains how the desireless transcendent *Puruṣa* animates the body via a conscious portion (*kṣetrajña*) characterized by *saṅkalpa*, *adhyavasāya*, and *abhimāna*.
+The text reads *prāṇa*, life breath. The following form *anīśatmā* is irregular. “Subject to no master” takes it with the description of the Self as independent. The epithet *viśvakṣa* is also uncertain. The answer distinguishes the desireless Person from the portion active in each individual, marked by intention, resolve and self-identification.
 
 ## 1.62
 
 ### Meaning
 
-"Prajāpati indeed stood alone in the beginning. Alone, he did not delight. Reflecting on himself, he created many creatures. He saw them standing inert like posts, awakened only to his own being yet without breath. He did not delight. He thought: 'Let me enter within them to awaken them.' Making himself like wind, he entered within. Being one, he did not enter [as one]; dividing himself fivefold, he is called *prāṇa*, *apāna*, *samāna*, *udāna*, and *vyāna*. (6) Now, that which moves upward is indeed *prāṇa*; that which moves downward is *apāna*; that which deposits the coarsest essence of food into *apāna* and conducts the subtlest equally into every limb is *samāna*; that which belches forth and swallows down what is drunk and eaten is *udāna*; and that by which these channels are pervaded is *vyāna*. (7) Now *upāṃśu* surpasses *antaryāma*, and *antaryāma* surpasses *upāṃśu*; in the interval between these two is heat, like the heat of a month; that is *Puruṣa*. And he who is *Puruṣa* is *Agni Vaiśvānara*. Elsewhere also it is said: 'This *Agni Vaiśvānara* is the inner *Puruṣa* by whom this food that is eaten is digested; of him there is this sound which one hears upon covering the two ears; when he is about to depart, one does not hear this sound.'" (8)
+“In the beginning Prajāpati stood alone. Alone he found no joy. He contemplated himself and created many creatures. He saw them standing like posts, awakened only to his own self and without breath. He found no joy. He thought, ‘Let me enter them to wake them.’ He made himself like wind and entered them. He did not enter as one. He divided himself into five and is called prāṇa, apāna, samāna, udāna and vyāna.” (6) “The breath that rises is prāṇa. The one that moves downward is apāna. The one that deposits the coarsest part of the food in apāna and distributes the finest evenly to every limb is samāna. The one that brings up and swallows what one has drunk and eaten is udāna. The one that fills these channels is vyāna.” (7) “Upāṃśu overcomes Antaryāma, and Antaryāma overcomes Upāṃśu. Between the two is heat, heat like that of a month. That is the Person. The Person is the fire Vaiśvānara. Elsewhere too it is said, ‘This fire Vaiśvānara is the boundless Person who digests the food one eats. His is the sound one hears on closing both ears. When he is about to depart, one no longer hears the sound.’” (8)
 
 ### Explanation
 
-Parallel to *1.7*, this section accounts for Prajāpati's entry into creatures as the fivefold *prāṇa* and identifies *Puruṣa* with the inner digestive fire (*Agni Vaiśvānara*) audible when the ears are closed.
+The names Upāṃśu and Antaryāma recall two Soma cups. The verb describing their relation is irregular here. “Like that of a month” follows *māsavat*, though the force of the comparison is unclear. The text identifies the heat between them with the Person and the fire that digests food. It gives the sound heard with closed ears as a sign of that fire.
 
 ## 1.63
 
 ### Meaning
 
-"He, having divided himself fivefold, is placed in the secret cave [of the heart], consisting of mind, having *prāṇa* as his body, of manifold forms, of true resolve, the Self. Standing within the heart of this [creature] and feeling unfulfilled, he thought: 'Let me enjoy objects.' Having pierced these openings [of the senses], he rose up and enjoys objects through five rays—the organs of perception. These are his rays; the organs of action are his horses; the body is the chariot; the mind is the charioteer; the whip consists of *prakṛti*. Driven indeed by that whip, this body revolves like a potter's wheel; and at death this body is not established as conscious—he is its impeller. (9) This Self, as though brought under control, as though overcome by bright and dark fruits of action, wanders through body after body; being unmanifest, subtle, invisible, ungraspable, and free from possessiveness, though unstable in appearance and a non-doer, he abides as if a doer. (10) He is pure, firm, unmoving, untainted, unagitated, desireless, abiding like a spectator, enjoying his own deeds, having veiled himself with a garment made of the *guṇas*—so he abides, so he abides." (2.11) Thus ends the Second Prapāṭhaka.
+“Having divided himself fivefold, he lies hidden in the cave. Mind is his substance, breath his body. He has many forms and his resolve comes true. He is the Self. Standing within the heart of this creature, he felt his purpose was still unfulfilled. He thought, ‘Let me enjoy objects.’ He pierced these openings of his own, rose up and consumed the objects of sense through five rays. These organs of perception are his reins. The organs of action are his horses, the body his chariot, the mind his driver and primal nature his whip. Driven by it the body turns like a wheel. At death this body no longer appears conscious. He is the one who moves it.” (9) “This Self moves from body to body as though under another’s control, as though overcome by the bright and dark fruits of action. Unmanifest, subtle, invisible, beyond grasp and free of any sense of ‘mine’, he has no fixed abode. Though he does no deed, he appears to act.” (10) “Pure, steadfast, unmoving, unstained, undisturbed and free of longing, he stands like a spectator. He experiences the consequences of his own deeds and hides himself under a cloth made of the qualities of nature. So he abides, so he abides.” (2.11) Thus ends the Second Prapāṭhaka.
 
 ### Explanation
 
-Parallel to *1.8*, this segment preserves explicit *Prapāṭhaka*-and-verse numbering (`2.11`) at its close, concluding the chariot allegory and the doctrine of the *Puruṣa* as an untainted spectator (*prekṣakavat*).
+The word *raśmi* can mean a ray of light or a rein. The organs of perception reach out to objects like rays and guide the horses in the chariot image. The concluding comparison with a spectator distinguishes the appearance of action from the Self’s stillness.
 
 ## 1.64
 
 ### Meaning
 
-They said: "Venerable Sir, if you thus point out the greatness of this Self, then who is that other, lower self who, overcome by bright and dark fruits of action, enters good or evil wombs and wanders in a downward or upward course, overcome by the pairs of opposites?" To them he spoke: (1) "There is indeed another, lower self called the elemental self (*bhūtātman*), who, overcome by bright and dark fruits of action, enters good or evil wombs and wanders in a downward or upward course, overcome by the pairs of opposites. Here is its explanation: the five subtle elements (*tanmātras*) are designated by the word *bhūta*, and the five gross elements (*mahābhūtas*) are designated by the word *bhūta*. Now, their aggregate is called the body, and he who is said to be in the body is called the *bhūtātman*. And its [true] Self is like a drop of water on a lotus leaf. Overcome by the *guṇas* of *prakṛti*, and through being overcome, it falls into delusion; because of delusion, it does not see the Lord, the Blessed One abiding within itself, who causes action. Satisfied by the floods of the *guṇas*, befouled, unsteady, fickle, greedy, full of longing, and agitated, it falls into egoism, thinking 'I am this' and 'this is mine.' Thus binding itself by itself like a bird in a net, overcome by the after-fruits of what it has done, it wanders about." (2)
+They asked, “Venerable sir, if such is the greatness you ascribe to this Self, who is this other self? Overcome by the bright and dark fruits of action, it enters a good or bad womb. Driven by opposing forces, it wanders downward or upward. Which self is this?” He answered them. (1) “There is indeed another, lower self, the elemental self. Overcome by the bright and dark fruits of action, it enters a good or bad womb. Driven by opposing forces, it wanders downward or upward. Here is the explanation. The word *bhūta* designates the five subtle elements and also the five great elements. Their aggregate is called the body. What is called the body is called the elemental self. Its Self is like a drop on a lotus. The qualities of nature overpower the elemental self and bewilder it. In its confusion it fails to see the blessed lord within who causes action. Sated by floods of these qualities, befouled, unsteady, fickle, grasping, full of longing and agitated, it begins to identify itself with things. Thinking ‘I am that one, this is mine’, it binds itself by its own doing like a bird in a net. Overcome by the consequences of its actions, it wanders on.” (2)
 
 ### Explanation
 
-Parallel to *1.9* (without the opening *Prapāṭhaka* header), this segment introduces the *bhūtātman*—the empirical, elementally constituted self that succumbs to the *guṇas* and ego-clinging—while the true Self remains untouched like a water drop on a lotus leaf.
+The elemental self binds itself like a bird caught in a net. Its own Self is compared to a drop on a lotus. The phrase immediately after the elemental self falls into delusion is damaged. The translation follows the connection between that delusion and its failure to recognize the lord within.
 
 ## 1.65
 
 ### Meaning
 
-"Elsewhere also it is said: He who is the doer is indeed this *bhūtātman*; the inner *Puruṣa* is the causer of action through the instruments. Now, just as an iron ball pervaded by fire, when struck by smiths, assumes manifold forms, so indeed this *bhūtātman*, pervaded by the inner *Puruṣa* and struck by the *guṇas*, assumes manifoldness. And that manifoldness is the threefold *bhūta* [of *guṇas*] transformed into eighty-four hundred thousand wombs; these *guṇas* are impelled by the *Puruṣa* like a wheel by a potter. Now, just as when the iron ball is struck, the fire is not afflicted, so that *Puruṣa* is not afflicted; it is this *bhūtātman* that is afflicted because of its intimate attachment. (3) Elsewhere also it is said: This body, born solely from sexual union, devoid of consciousness, emerging as a very hell through the urinary passage, built up with bones, smeared with flesh, bound with skin, filled with feces, urine, bile, phlegm, marrow, fat, grease, and many other impurities, is like a rotting sheath." (4)
+“It is also said elsewhere that the elemental self acts and the inner Person makes it act through the instruments. A ball of iron permeated by fire takes many shapes under the blows of smiths. In the same way the elemental self, permeated by the inner Person, takes many forms under the blows of the qualities of nature. The elemental being with its three qualities, transformed into 8,400,000 forms of birth, gives diversity its shape. The Person sets these qualities in motion as a potter turns a wheel. When the iron ball is struck, the fire suffers no injury. Likewise the Person suffers no injury. The elemental self suffers because of its close attachment.” (3) “It is also said elsewhere that this body arises from sexual intercourse alone. Devoid of consciousness, it is hell itself, emerging through the urinary passage, built of bones, smeared with flesh and wrapped in skin. Filled with excrement, urine, bile, phlegm, marrow, fat, grease and many other impurities, it is like a decaying sheath.” (4)
 
 ### Explanation
 
@@ -672,37 +672,37 @@ Parallel to *1.10*, this segment pairs the heated iron-ball analogy (explaining 
 
 ### Meaning
 
-"Elsewhere also it is said: Delusion, fear, despondency, sleep, sloth, wounds, old age, sorrow, hunger, thirst, wretchedness, anger, disbelief (*nāstikya*), ignorance, jealousy, cruelty, stupidity, shamelessness, baseness, arrogance, and unevenness—these belong to *tamas*. Craving, affection, passion, greed, injury, sensual delight, over-activity of sight, envy, lust, unsteadiness, fickleness, acquisitiveness, earning of wealth, favoring of friends, clinging to possessions, aversion toward undesired sense-objects, and attachment to desired ones—filled with and overcome by these qualities of *rajas*, this *bhūtātman* obtains manifold forms, obtains manifold forms." (3.5) The Third Prapāṭhaka.
+“It is also said elsewhere that delusion, fear, despair, sleep, drowsiness, wounds, old age, grief, hunger and thirst, wretchedness, anger, disbelief, ignorance, envy, callousness, stupidity, shamelessness, deceit, arrogance and unevenness go with darkness (*tamas*). Craving, affection, passion, greed, violence, pleasure, preoccupation with what one sees, jealousy, persistence in desire, fickleness, the urge to seize, the acquisition of wealth, favoring friends, dependence on possessions, aversion to unwelcome objects of sense and attachment to welcome ones go with passion (*rajas*). Filled and overpowered by these, the elemental self takes on many forms, takes on many forms.” (3.5) The Third Prapāṭhaka.
 
 ### Explanation
 
-Parallel to *1.11*, this segment concludes the Third *Prapāṭhaka* (numbered `3.5`) with the paired catalogues of *tāmasic* and *rājasic* afflictions governing the *bhūtātman*.
+The first list associates delusion, fear and misery with darkness. The second associates desire, the pursuit of wealth and attachment with passion. Together these forces lead the elemental self to take on one form after another.
 
 ## 1.67
 
 ### Meaning
 
-Then indeed those chaste ascetics (*ūrdhvaretas*), greatly astonished, assembled and said: "Venerable Sir, salutation to you! Instruct us; we have no other refuge. What is the remedy for this *bhūtātman* by which, abandoning this [body], it attains union (*sāyujya*) with the Self?" To them he spoke: (1) "Elsewhere also it is said: Like waves on great rivers, what was done in the past cannot be turned back; like the tide of the ocean, the approach of death is irresistible; bound like a beast by fetters made of the fruits of good and evil deeds; unfree like one in a prison; beset by many terrors like one standing in Yama's realm; intoxicated by delusion as one drunk with liquor; driven about as one possessed by an evil spirit; afflicted by calamity as one bitten by a great serpent; blinded by passion as in dense darkness; illusory like a magician's trick; false perception like a dream; pithless like the core of a plantain trunk; momentary in guise like an actor; falsely charming like a painted wall. Thus also it is said: 'Sound, touch, and the other sense-objects stand as if evils; attached to them, the *bhūtātman* does not remember the supreme state.'" (2)
+Those ascetics who held their seed upward were amazed. Drawing close together, they said, “Venerable sir, we bow to you. Teach us. You are our only refuge. Who is the guest of this elemental self through whom it leaves this body and attains union with the Self?” He answered them. (1) “It is also said elsewhere that past deeds bring the elemental self back like waves on great rivers. Death comes as inexorably as the ocean tide. The fruits of good and bad deeds form the bonds that tie it like a beast. It has as little freedom as a prisoner and knows the many fears of one in Yama’s realm. Like a man drunk on liquor, it reels with delight without drinking. It is driven about like one possessed by evil and overtaken by calamity like one bitten by a great serpent. Passion blinds it as in deep darkness. It is an illusion like a conjuring trick, a false vision like a dream, hollow like the core of a plantain, dressed for a moment like an actor and deceptively lovely like a painted wall. It is also said, ‘Sound, touch and the other objects of sense stand like evils. Attached to them, the elemental self forgets the highest state.’” (2)
 
 ### Explanation
 
-Parallel to *1.12*, this segment opens the Fourth *Prapāṭhaka* with the ascetics' plea for a remedy for the *bhūtātman* and the sage's chain of similes illustrating karmic bondage and sensory illusion.
+The ascetics ask who their “guest” (*atithi*) is. The next passage describes the plight of the elemental self before the teacher gives his remedy. The comparison with drunkenness is difficult. It appears to describe intoxication without drinking.
 
 ## 1.68
 
 ### Meaning
 
-"This indeed is the remedy for the *bhūtātman*: acquisition of Vedic knowledge, observance of duty (*dharma*), and following one's own stage of life (*āśrama*). One's own duty upholds everything, as a trunk upholds the branches and other parts; by this one ascends upward, otherwise one falls downward. He who is established in the Vedas is governed by *svadharma*; one does not belong to an *āśrama* by transgressing one's own duty. Remaining in the *āśramas*, one is called an ascetic (*tapasvī*). This also has been said: 'There is no attainment in meditation on the Self or purification of action for one without austerity.' Thus indeed it is said: 'By austerity *sattva* is attained; from *sattva* the mind is attained; through the mind the Self is attained; and on attaining the Self, one returns no more.'" (3) Here follow these verses: "Just as a fire without fuel subsides in its own source, so by the cessation of mental modifications the mind subsides in its own source. (1) For the mind calmed in its own source, pursuing truth and undeluded by sense-objects, the falsehoods that follow the sway of *karma* cease. (2) The mind alone is *saṃsāra*; one should purify it with effort. Whatever one thinks, that one becomes—this is the eternal secret. (3) By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss. (4) If the mind of a living creature were as attached to Brahman as it is to the sphere of sense-objects, who would not be freed from bondage?"
+“Here indeed is the remedy for the elemental self. Acquire knowledge, practice duty and follow in order the stages of your own life. One’s own duty upholds everything as a trunk supports its branches. By it one rises. Otherwise one falls. One who follows the Vedas is governed by one’s own duty. Transgressing that duty does not make one a follower of a stage of life. One who stands firm in these stages is called an ascetic. This too is said, ‘Without austerity there is no attainment in meditation on the Self and no purification of action.’ And again, ‘Through austerity one attains lucidity. From lucidity one gains the mind, through the mind the Self. On reaching the Self one turns back.’” (3) Here are the verses. As a fire without fuel dies down in its own source, so the mind settles back into its source when its activity ceases. (1) When the mind rests in its own source, it moves toward truth. When objects of sense confuse it, its desires are false and follow the dictates of karma. (2) The mind itself is the round of rebirth. One must work to purify it. One becomes what one holds in mind. This is the eternal secret. (3) Through serenity of mind one destroys both good and bad karma. Serene and abiding in the Self, one enjoys unfailing bliss. (4) If a creature’s mind clung to Brahman as closely as it clings to objects of sense, who would remain in bondage?
 
 ### Explanation
 
-Parallel to *1.13*, this segment prescribes *svadharma* and *āśrama*-based austerity (*tapas*) as the foundation for mental purification, followed by the first five stanzas on calming *citta* in its own source.
+The teaching proceeds from the duties of each stage of life to austerity and the calming of the mind. The second stanza is compressed. The translation supplies “desires” and takes the long vowel in *indriyārthāvimūḍasya* as a variant of the reading about a mind bewildered by sense objects. The alternative division with *avimūḍa* would mean “undeluded”.
 
 ## 1.69
 
 ### Meaning
 
-"(5) Mind indeed is declared to be twofold: pure and impure; the impure is characterized by desire and intention, the pure is devoid of desire. (6) Making the mind thoroughly steady, free from torpor and distraction, when it reaches the state of no-mind (*amanībhāva*), then that is the supreme state. (7) So long should the mind be restrained in the heart until it reaches dissolution; this is knowledge and this is liberation—all the rest are mere expansions of books. (8) The bliss gained by a mind whose impurities are washed away by *samādhi* and which is fixed in the Self cannot be described by speech; then it is grasped directly by the inner organ itself. (9) As water in water, fire in fire, or space in space cannot be distinguished, so the mind merged within—the *Puruṣa*—is set free. (10) Mind alone is the cause of bondage and liberation for human beings: attached to sense-objects it leads to bondage; free of objects it is declared to lead to liberation." (11) Now as in this hymn of Kautsāyani: "You are Brahmā, and you indeed are Viṣṇu; you are Rudra, you are Prajāpati; you are Agni, Varuṇa, Vāyu; you are Indra, you are the moon. (12) You are Manu, you are Yama, you are the earth, and you are Acyuta; for your own sake and in your natural state you abide manifoldly in heaven." (13)
+(5) The mind is said to be of two kinds, pure and impure. Intentions born of desire make it impure. Free of desire it is pure. (6) Make the mind perfectly steady, free of torpor and distraction. When it goes beyond mind, that is the highest state. (7) Restrain it in the heart until it dissolves. This is knowledge and liberation. The rest is elaboration in books. (8) Words cannot describe the bliss one finds when deep concentration has cleansed the mind of its impurities and fixed it on the Self. One apprehends it directly through the inner faculty. (9) One cannot distinguish water in water, fire in fire or space in space. So when the mind has withdrawn within, the Person is set free. (10) Mind alone causes bondage and liberation for human beings. Attached to objects of sense it leads to bondage. Free of them it is said to lead to liberation. (11) Now comes Kautsāyani’s hymn of praise. You are Brahmā and you are Viṣṇu. You are Rudra and Prajāpati. You are Agni, Varuṇa, Vāyu and Indra. You are the moon. (12) You are Manu and Yama. You are the earth and the unfailing one. For your own purpose and for the purpose inherent in your nature, you dwell in heaven in many forms. (13)
 
 ### Explanation
 
@@ -712,7 +712,7 @@ In this witness's segmentation, the remaining six stanzas of the mind-purificati
 
 ### Meaning
 
-"Lord of the universe, salutation to you! Soul of the universe, maker of all works, enjoyer of all, cosmic illusion (*viśvamāya*), Lord delighting in cosmic play! (14) Salutation to you, the tranquil Self; salutation to the most hidden, the inconceivable, the immeasurable, without beginning or end!" (15) (4.4)
+Lord of the universe, I bow to you. You are the Self of all, maker of all works, enjoyer of all, possessed of universal creative power, the lord who delights in cosmic play. (14) I bow to you, the tranquil Self. I bow to the most hidden, inconceivable and immeasurable one, without beginning or end. (15) (4.4)
 
 ### Explanation
 
@@ -722,7 +722,7 @@ This segment completes the *Kautsāyanistuti* (stanzas 14–15, numbered `4.4`),
 
 ### Meaning
 
-"In the beginning this was darkness (*tamas*) alone. Impelled afterward by the Supreme, it proceeded to differentiation: this indeed is the form of *rajas*. That *rajas*, impelled, proceeded to unevenness: this indeed is the form of *tamas*. That *tamas*, impelled, flowed forth: this indeed is the form of *sattva*. That *sattva*, impelled, poured forth that portion which is pure consciousness (*cetanamātra*), the *kṣetrajña* in every person, marked by intention, determination, and ego-sense—Prajāpati. His foremost forms are declared to be Brahmā, Rudra, and Viṣṇu. Now, that which is his *rājasic* portion is this Brahmā; that which is his *tāmasic* portion is this Rudra; and that which is his *sāttvic* portion is this Viṣṇu. That one became threefold, eightfold, elevenfold, twelvefold, and infinitely manifold; having sprung forth, he moves among beings; he became the support and overlord of all beings—that Self, within and without, within and without." (4.5) Thus ends the Fourth Prapāṭhaka.
+This was darkness alone. Then the Supreme stirred it and it became an object. This is the form of activity (*rajas*). Stirred in turn, activity passed into unevenness. This is the form of darkness (*tamas*). Darkness was stirred, and what flows from darkness is the form of lucidity (*sattva*). Lucidity itself was stirred. From it flowed this portion that is consciousness alone, the knower of the field in each person, marked by intention, resolve and the sense of “I”. This is Prajāpati. His foremost forms are said to be Brahmā, Rudra and Viṣṇu. His portion marked by activity is Brahmā, that marked by darkness is Rudra and that marked by lucidity is Viṣṇu. This one became threefold and appeared in eight forms, eleven forms, twelve forms and countless forms. Having arisen, he moves among beings. He became the foundation and overlord of all beings, that Self within and without, within and without. (4.5) Thus ends the Fourth Prapāṭhaka.
 
 ### Explanation
 
@@ -732,341 +732,341 @@ Corresponding to the second half of *1.15*, this segment is explicitly assigned 
 
 ### Meaning
 
-In two ways indeed he bears the Self: as this *prāṇa* and as yonder sun. Now two indeed were these [paths], fivefold by name, within and without, and day and night they revolve. Yonder sun is the outer Self; *prāṇa* is the inner Self. The outer Self is inferred by the movement of the inner Self (or from the movement of the outer Self, the inner Self is inferred)—thus indeed it is said: "Whoever is a wise knower, free from evil, an overseer, pure of mind, steadfast in That, with turned-back eye—by the movement of his inner Self, the movement of the outer Self is inferred," thus indeed it is said. And this golden *Puruṣa* within the sun, who beholds me like gold—this very one, resting within the lotus of the heart, eats food. (1) Now, he who rests within the lotus of the heart and eats food is this very fire residing in heaven, solar, called Time, invisible, who eats all beings as food. What is the lotus? What does this one know? This indeed is that lotus, namely space (*ākāśa*); these four cardinal directions and four intermediate directions are its arrangement; this fire is below, [that] beyond. Let one worship these two, *prāṇa* and the sun, by the syllable *Om*, by the *Vyāhṛtis*, and by the *Sāvitrī*. (2)
+He sustains himself in two ways, as the breath of life here and as the sun up there. These two are called fivefold. Within and without, they alternate by day and by night. Yonder sun is the outer Self. The breath of life is the inner Self. It is said that through the motion of the inner Self one infers the course of the outer Self. A man of knowledge, rid of evil, watchful, pure in mind and intent on That, turns his gaze inward. From the motion of his inner Self one infers the course of the outer Self. So it is said. The golden Person in the sun, who sees me as if I were gold, dwells in the lotus of the heart and eats food. (1) Now the one who dwells in the lotus of the heart and eats food is the very fire that dwells in heaven. This invisible solar fire, called Time, eats all beings as its food. What is the lotus? What does this one know? Space itself is that lotus. Its four cardinal directions and four intermediate directions make up its arrangement. This fire is on the near side, the other beyond. One should worship these two, breath and sun, with the syllable Om, the sacred utterances and the Sāvitrī verse. (2)
 
 ### Explanation
 
-Marked as `5.1–2` (reflecting an alternative recensional numbering that designates *6.1–8* as Prapāṭhaka 5), this segment parallels *1.16* with minor textual variants such as *pañcadhā nāma* ("fivefold by name"), *kim ayaṃ veda* ("what does this one know?"), and *arvāg agniḥ parataḥ* ("fire below, beyond").
+The text says “fivefold” without listing five parts. The first comparison of the two motions is grammatically unsettled. The second makes the outer course known through the inner one. The phrase *māṃ hiraṇyavat* admits more than one construction. The question here is *kim ayaṃ veda*, “What does this one know?” The parallel account in 6.2 asks what the lotus consists of. The words about fire give only “on this side” and “beyond”, leaving the second term implicit.
 
 ## 1.73
 
 ### Meaning
 
-Two indeed are the forms of Brahman: the formed and the formless. Now, that which is formed is unreal; that which is formless is real, that is Brahman; what is Brahman is light; what is light is the sun. That one is the Self consisting of *Om*; he divided himself threefold—*Om* has three *mātrās*; by these all this is woven warp and woof in him. Thus indeed it is said: "Meditating thus upon the sun as *Om*, let one yoke one's Self." (3) Elsewhere also it is said: "Now indeed, what is the *Udgītha* is the *Praṇava*, and what is the *Praṇava* is the *Udgītha*; yonder sun is the *Udgītha*, this is the *Praṇava*." Thus indeed it is said: "The *Udgītha* called *Praṇava*, the leader, of name and form (variant for *bhārūpa*, 'of the form of light'), free from sleep, free from old age and death, again to be known fivefold as placed in the cave." Thus indeed it is said: "With roots above, branches reaching unto Brahman (variant), space, wind, fire, water, earth, and the like—by one [tree] is this Brahman pervaded/eaten; its [radiance] is yonder sun, and also of the syllable *Om*. Therefore let one worship it continually with *Om*; one alone should awaken its essence (*rasam*)." Thus indeed it is said: "This indeed is the sacred syllable, this is the supreme syllable; knowing this syllable, whatever one desires is his." (4)
+Brahman has two forms, the formed and the formless. What has form is unreal. What has no form is real. That is Brahman. What is Brahman is light. That light is the sun. Om is his very self. He differentiated himself into the three measures of Om. By them all this is woven in him, warp and weft. So the teaching runs, “Meditate on the sun as Om and concentrate your whole self.” (3) Elsewhere we hear, “The Udgītha is the Praṇava and the Praṇava is the Udgītha. Yonder sun is the Udgītha itself, the Praṇava.” The Udgītha, called Praṇava, leads the way. It is name and form, free of sleep, age and death. Again one must know it in five ways, lodged in the cave. So it is said. “Its roots are above. Its branches reach to Brahman and include space, wind, fire, water, earth and the rest. A single being has taken up this Brahman. Yonder sun is its radiance and also that of the syllable Om. Therefore one should worship it continually with Om. One alone should make its essence known.” So it is said, “This very syllable is holy. Whoever knows this syllable gains whatever he desires.” (4)
 
 ### Explanation
 
-Parallel to *1.17*, this segment preserves notable textual variants in the second witness: *nāmarūpam* for *bhārūpam*, *ābrahmaśākhā* ("branches unto Brahman"), *ekenāttam*, and *rasam bodhayīta* ("awaken its essence").
+The phrase *asmin* places the woven world “in him”. The parallel in 6.3 reads *asmi*, “I am”. Here the chant is “name and form”. Several words in the tree passage are damaged. The rendering of *ekenāttam* and of the phrase about death is tentative, and “radiance” follows the fuller wording in 6.4. This version omits “supreme” from the closing verse.
 
 ## 1.74
 
 ### Meaning
 
-Elsewhere also it is said: Thundering (*stanayati*) is this body of his which is *Om*: as feminine, masculine, and neuter, it possesses gender; as fire, wind, and sun, it possesses radiance; as Rudra and Viṣṇu, it possesses overlordship; as the *Gārhapatya*, *Dakṣiṇāgni*, and *Āhavanīya* fires, it possesses sacrificial mouths; as *Ṛg*, *Yajus*, and *Sāman*, it discerns (*vijānāti*); as *Bhūḥ*, *Bhuvaḥ*, and *Svaḥ*, it possesses worlds; as past, present, and future, it possesses time; as *prāṇa*, fire, and sun, it possesses heat; as food, water, and the moon, it possesses nourishment; as *buddhi*, *manas*, and *ahaṅkāra*, it possesses consciousness; as *prāṇa*, *apāna*, and *vyāna*, some call it possessed of vital breaths. Saying "I abandon [elsewhere]" (textual variant for *ata om*), these are praised and offered. Thus indeed it is said: "O Satyakāma, this indeed is the higher and the lower, namely this syllable *Om*." (5)
+Elsewhere it is said that this body of his, Om, thunders. Its genders are feminine, masculine and neuter. Its lights are fire, wind and sun. As Rudra and Viṣṇu it rules. Its mouths are the household fire, the southern fire and the fire for offerings. As verse, sacrificial formula and chant it discerns. Its worlds are Bhūḥ, Bhuvaḥ and Svaḥ. Its times are past, present and future. Its heat comes from breath, fire and sun. Its nourishment comes from food, waters and moon. Its awareness consists of intellect, mind and the sense of “I”. Some say it possesses the life breath, the downward breath and the breath that pervades the body. “I relinquish,” one says. These are praised and offered. So it is said, “Satyakāma, this syllable Om is both the higher and the lower.” (5)
 
 ### Explanation
 
-Parallel to *1.18*, this passage exhibits scribal or recensional variants (*stanayati* for *svanavati*, omission of Brahmā in the overlordship triad, *vijānāti* for *vijñānavatī*, and *tyajāmīty uktā* for *ata om ity uktena*) while conveying the same twelvefold cosmic mapping of *Om*.
+Only Rudra and Viṣṇu appear here as rulers. The words after the breaths are damaged. The reading *tyajāmi* means “I relinquish”. The rendering of what follows it is tentative in light of the parallel passage in 6.5 about uttering Om.
 
 ## 1.75
 
 ### Meaning
 
-Now this [universe] was wide open/manifest (*vyātta*, variant for *avyāhṛta*). The true Prajāpati, having practiced austerity, uttered *Bhūḥ*, *Bhuvaḥ*, *Svaḥ*. This indeed is Prajāpati's coarsest body, namely that which consists of the worlds: *Svaḥ* is its head, *Bhuvaḥ* its navel, *Bhūḥ* its feet, and the sun its eye—dependent on the eye are the great measures of a person, for with the eye he moves among measures. The eye is truth, for a person stationed in the eye speaks/moves among all objects. Therefore let one worship *Bhūḥ, Bhuvaḥ, Svaḥ*; food (*anna*, variant for *anena*) indeed is Prajāpati, the Soul of the universe, worshipped as it were as the Eye of the universe. Thus indeed it is said: "This indeed is Prajāpati's all-sustaining body; in it all this is hidden, and in all this it is hidden; therefore let one worship this." (6)
+At first this world lay wide open. Prajāpati, who is truth, practised austerity and then uttered in succession “Bhūḥ, Bhuvaḥ, Svaḥ”. His grossest body consists of the worlds. Svaḥ is its head, Bhuvaḥ its navel, Bhūḥ its feet and the sun its eye. The measures of the great Person depend on the eye. With the eye a person moves among the measures of things. The eye is truth, for the Person present in the eye speaks of all objects. Therefore one should worship with the words “Bhūḥ, Bhuvaḥ, Svaḥ”. Food indeed is Prajāpati, the Self of all, worshipped as the eye of all, as it were. So it is said, “This body of Prajāpati sustains everything. All this lies hidden in it and it lies hidden in all this. Therefore one should worship it.” (6)
 
 ### Explanation
 
-Parallel to *1.19*, this segment shows variant readings (*vyāttam* for *avyāhṛtam*, *vadati* for *carati*, and *annam* for *anena*) in its exposition of the three *Vyāhṛtis* as Prajāpati's cosmic body.
+This account opens with *vyāttam*, “wide open”. It has the Person in the eye speak and introduces food with *annam*. The parallel in 6.6 says “unuttered”, describes the Person moving among objects and reads “by this” where food appears here.
 
 ## 1.76
 
 ### Meaning
 
-"*Tat savitur vareṇyam*": yonder sun is Savitṛ, and he is thus for the sake of choosing by one desiring the Self—so say the expounders of Brahman. "*Bhargo devasya dhīmahi*": those abiding as Savitṛ—that which is his *Bharga*, whom do I contemplate?—so say the expounders of Brahman. "*Dhiyo yo naḥ pracodayāt*": thoughts (*dhiyaḥ*) are intellects (*buddhayaḥ*); may he impel them for us—so say the expounders of Brahman. Now as to *Bharga*: he who is placed in yonder sun and in the pupil of the eye is called *Bharga*, because his course is by rays (*bhābhir gatiḥ*), or *Bharga* scorches (*bharjati*)—so say the expounders of Brahman. Now as to *Bharga*: *bha* because he illumines these worlds, *ra* because he delights these beings, *ga* because these creatures go to him and come from him; thus from being supporter/radiant (*bhārakatvāt*) he is *Bharga*; from impelling enemies (*śatrūn sūyamānatvāt*, variant for *śāśvat sūyamānāt*), *Sūrya*; from impelling, *Savitṛ*; from giving (*dānāt*), *Āditya*; from purifying, *Pāvamāna*; and from going/nourishing, *Āditya*. Thus indeed it is said: the Self by the Self, named the Immortal—the thinker, conceiver, goer, creator, delighter, doer, speaker, taster, smeller, and toucher, pervading and abiding in the body. Thus indeed it is said: where cognition has become dual, there one hears, sees, smells, tastes, and touches, and the Self knows everything; where cognition has become non-dual, freed from effect and cause, inexpressible, incomparable, indescribable—what, pray, is utterable of it?
+The teachers of Brahman explain the words “That choice splendour of Savitṛ”. Yonder sun is Savitṛ. One who desires the Self should choose him above all. “Let us meditate on the radiance of the god.” “Savitṛ indeed. They stand established. His radiance, Bharga — whom do I contemplate?” say the teachers of Brahman. Of “May he inspire our thoughts,” the teachers of Brahman say, “Thoughts are powers of understanding. May he set ours in motion.” He who dwells in the sun and in the pupil of the eye is called Bharga because he travels by rays. Bharga scorches. This is Bharga, say the teachers of Brahman. He lights up these worlds and delights these beings. “Go!” These creatures go into him and come from him. Because he bears them, he is Bharga. From impelling enemies he is Sūrya, from impelling he is Savitṛ, from giving he is Āditya, from purifying he is Pāvamāna, and from going his course he is Āditya. So it is said. The Self, through the Self, is called Immortal. He perceives, thinks, goes forth, creates, delights, acts, speaks, tastes, smells and touches. Though all-pervading, he dwells in the body. So it is said. Where awareness has become dual, one hears, sees, smells, tastes and touches. The Self knows everything. Where awareness has become nondual, free of effect, cause and any description, beyond comparison and explanation, what, pray, can be said of it?
 
 ### Explanation
 
-Parallel to *1.20*, this segment comments on the *Sāvitrī* mantra and contrasts dualistic sensory knowledge with non-dual awareness, preserving minor textual variants (*bhārakatvāt*, *śatrūn sūyamānatvāt*, *dānāt*, *kiṃ tad aṅga vācyam*).
+The teachers explain the names by playing on related sounds. The word “splendour” in the opening phrase anticipates *bharga* in the next one. The passage moves from the light of the sun to the light by which one sees, and finally asks what can be said when awareness has ceased to divide itself into subject and object. The words about those who stand established, the enemies and the last derivation of Āditya are uncertain. The text here has *dānāt*, “from giving”, where 6.7 has *ādānāt*, “from taking up”.
 
 ## 1.77
 
 ### Meaning
 
-(7) "He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, the Tranquil (*śānta*), Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Sovereign, Indra, Moon—he who burns, veiled by fire, in the thousand-eyed golden bliss (*ānanda*, variant for *aṇḍa*, 'egg'). He indeed is to be sought to be known and inquired into; having granted fearlessness to all beings, having gone to the forest, and having cast outward sense-objects, one perceives him from one's own body—him thus: 'All-formed, golden, knowing all, the supreme goal, the one light burning, thousand-rayed, existing in a hundred ways, this sun rises as the *prāṇa* of creatures.'" (5.8) Thus ends the Fifth Prapāṭhaka.
+(7) He is the Self, Īśāna, Śambhu, Bhava, Rudra, Prajāpati, creator of all, Hiraṇyagarbha, truth, the life breath, Haṃsa, the tranquil one, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, the sovereign, Indra and the moon. He blazes, veiled by fire and by thousand-eyed golden bliss. One must inquire into him and seek him out. Having assured all beings that they have nothing to fear, one should go to the forest and put the objects of the senses outside. Then one perceives him in one’s own body. He wears every form, golden Jātavedas, the final refuge, the one blazing light. With a thousand rays, present in a hundred ways, this sun rises as the life breath of creatures. (5.8) Here ends the fifth lesson.
 
 ### Explanation
 
-Parallel to *1.21*, this segment reads *śānta* for *śāstā* and *hiraṇmayena ānandena* ("golden bliss") for *hiraṇmayena aṇḍena* ("golden egg"), and closes the Fifth *Prapāṭhaka* (`5.8`) in this recensional numbering before resetting to Prapāṭhaka 6 in the next segment.
+The reading here is *śānta*, “tranquil”, and the golden covering is *ānanda*, “bliss”. The corresponding words in 6.8 are *śāstā*, “ruler”, and *aṇḍa*, “egg”.
 
 ## 1.78
 
 ### Meaning
 
-Now Prapāṭhaka 6. In two ways indeed he bears the Self: as this *prāṇa* and as yonder sun. Now two indeed are his paths, within and without, and these revolve by day and night. Yonder sun is the outer Self; *prāṇa* is the inner Self. Therefore, by the movement of the outer Self, the movement of the inner Self is inferred—thus indeed it is said. Now, whoever is a wise knower, free from evil, master of his senses, pure of mind, steadfast in That, with turned-back eye—by the movement of his inner Self, the movement of the outer Self is inferred—thus indeed it is said. And this golden *Puruṣa* within the sun, who looks down from his golden abode—this very one, resting within the lotus of the heart, eats food. (1) Now, he who rests within the lotus of the heart and eats food is this very fire residing in heaven, solar, called Time, invisible, who eats all beings as food. What is the lotus, and of what does it consist? This indeed is that lotus, namely space (*ākāśa*); these four cardinal directions and four intermediate directions are its petals. Moving inward, these two—*prāṇa* and the sun—should be worshipped by the syllable *Om*, by the *Vyāhṛtis*, and by the *Sāvitrī*. (2)
+Now the sixth lesson. He sustains himself in two ways, as the breath of life here and as the sun up there. He has two paths, inward and outward. Day and night bring them round in turn. Yonder sun is the outer Self. The breath of life is the inner Self. So it is said that the course of the outer Self lets us infer the course of the inner Self. Of a man of knowledge who has cast off evil, mastered his senses, purified his mind, fixed it on That and turned his gaze inward, it is said that the course of his inner Self lets us infer the course of the outer Self. The golden Person in the sun, who looks down on this earth from his golden station, dwells in the lotus of the heart and eats food. (1) Now the one who dwells in the lotus of the heart and eats food is the very fire that dwells in heaven. This invisible solar fire, called Time, eats all beings as its food. What is the lotus? What is it made of? Space itself is that lotus. Its four cardinal directions and four intermediate directions form its petals. These two, breath and sun, move inward. One should worship these two, breath and sun, with the syllable Om, the sacred utterances and the Sāvitrī verse. (2)
 
 ### Explanation
 
-Beginning with the explicit header *Atha Prapāṭhaka 6*, this segment repeats the standard Prapāṭhaka 6 opening (*1.16* / *6.1–2*) on the outer sun, the inner *prāṇa*, and the eight-petaled heart-lotus of *ākāśa*.
+The outer course of the sun and the inner course of breath each give a way of knowing the other. The description of the golden Person’s vantage point is uncertain. The translation takes *imām*, “this”, to refer to the earth. The directions form the petals of a lotus as vast as space. The wording immediately after the petals is obscure. The next instruction pairs the sun with the breath in the worshipper’s own body.
 
 ## 1.79
 
 ### Meaning
 
-Two indeed are the forms of Brahman: the formed (*mūrta*) and the formless (*amūrta*). Now, that which is formed is unreal; that which is formless is real, that is Brahman, that is light; what is light is the sun. That one became the Self consisting of *Om*; he divided himself threefold—*Om* has three *mātrās*; by these all this is woven warp and woof. Thus indeed it is said: "Meditating thus upon the sun as *Om*, one should yoke one's Self." (3) Elsewhere also it is said: "Now indeed, what is the *Udgītha* is the *Praṇava*, and what is the *Praṇava* is the *Udgītha*; yonder sun is the *Udgītha*, this is the *Praṇava*." Thus indeed it is said: "[One should worship] the *Udgītha* called *Praṇava*, the leader, of the form of light, free from sleep, free from old age, free from death, three-footed, three-syllabled, and again to be known fivefold as placed in the cave." Thus indeed it is said: "With roots above, three-footed Brahman, whose branches are space, wind, fire, water, earth, and the like—the single *aśvattha* tree by name is this Brahman; its radiance is yonder sun, and also of the syllable *Om*. Therefore let one worship it continually with *Om*; one alone is its awakener." Thus indeed it is said: "This indeed is the sacred syllable, this is the supreme syllable; knowing this syllable, whatever one desires is his." (4)
+Brahman has two forms, the formed and the formless. What has form is unreal. What has no form is real. That is Brahman. That is light. That light is the sun. He came to have Om as his very self. He differentiated himself into the three measures of Om. “By them all this is woven, warp and weft, and so am I.” So the teaching runs, “Meditate on the sun as Om and concentrate your whole self.” (3) Elsewhere we hear, “The Udgītha is the Praṇava and the Praṇava is the Udgītha. Yonder sun is the Udgītha and this is the Praṇava.” The Udgītha, called Praṇava, leads the way. Its form is light. It knows neither sleep nor age nor death. It has three feet and three syllables. Again one must know it in five ways, lodged in the cave. So it is said. “Three-footed Brahman has its roots above. Its branches are space, wind, fire, water, earth and the rest. It is one tree, called the sacred fig. This is Brahman. Yonder sun is its radiance and also the radiance of the syllable Om. Therefore one should worship it continually with Om. One alone awakens it.” So it is said, “This very syllable is holy. This very syllable is supreme. Whoever knows this syllable gains whatever he desires.” (4)
 
 ### Explanation
 
-Parallel to *1.17*, this segment reproduces the standard Prapāṭhaka 6 (*6.3–4*) exposition of *mūrta*/*amūrta* Brahman, the *Udgītha*/*Praṇava* equation, and the inverted *aśvattha* tree.
+The three measures of Om supply the warp and weft. This wording ends with *asmi*, “I am”. The corresponding passage in 5.3 reads *asmin*, “in him”. The teaching joins the Udgītha, the sung portion of the Sāman, to the Praṇava, the utterance Om. The image of the fig tree gives the branches of the visible world a single root above them.
 
 ## 1.80
 
 ### Meaning
 
-Elsewhere also it is said: Resounding is this body of his which is *Om*: as feminine, masculine, and neuter, it possesses gender; as fire, wind, and sun, it possesses radiance; as Brahmā, Rudra, and Viṣṇu, it possesses overlordship; as the *Gārhapatya*, *Dakṣiṇāgni*, and *Āhavanīya* fires, it possesses sacrificial mouths; as *Ṛg*, *Yajus*, and *Sāman*, it possesses sacred knowledge; as *Bhūḥ*, *Bhuvaḥ*, and *Svaḥ*, it possesses worlds; as past, present, and future, it possesses time; as *prāṇa*, fire, and sun, it possesses heat; as food, water, and the moon, it possesses nourishment; as *buddhi*, *manas*, and *ahaṅkāra*, it possesses consciousness; as *prāṇa*, *apāna*, and *vyāna*, it possesses vital breaths. Therefore, by uttering *Om*, all these are praised, worshipped, and offered. Thus indeed it is said: "O Satyakāma, this indeed is both the higher and the lower Brahman, namely this syllable *Om*." (5)
+Elsewhere it is said that this body of his, Om, resounds. Its genders are feminine, masculine and neuter. Its lights are fire, wind and sun. Its rulers are Brahmā, Rudra and Viṣṇu. Its mouths are the household fire, the southern fire and the fire for offerings. Its knowledge is verse, sacrificial formula and chant. Its worlds are Bhūḥ, Bhuvaḥ and Svaḥ. Its times are past, present and future. Its heat comes from breath, fire and sun. Its nourishment comes from food, waters and moon. Its awareness consists of intellect, mind and the sense of “I”. Its vital airs are the life breath, the downward breath and the breath that pervades the body. By uttering Om one praises, worships and offers all these. So it is said, “Satyakāma, this syllable Om is both the higher and the lower Brahman.” (5)
 
 ### Explanation
 
-Parallel to *1.18*, this segment presents the standard *6.5* text correlating *Om* with twelve cosmic and psychological triads and citing *Praśna Upaniṣad* 5.2.
+The eleven groups of three range from grammatical gender to the movements of breath. Calling the three fires mouths describes the way they receive offerings. A single utterance of Om addresses all eleven groups.
 
 ## 1.81
 
 ### Meaning
 
-Now this [universe] was unuttered. He, the true Prajāpati, having practiced austerity, uttered *Bhūḥ*, *Bhuvaḥ*, *Svaḥ*. This indeed is Prajāpati's coarsest body, namely that which consists of the worlds: *Svaḥ* is its head, *Bhuvaḥ* its navel, *Bhūḥ* its feet, and the sun its eye. Dependent on the eye is the great measure of a person, for with the eye he moves among measures. The eye is truth, for a person stationed in the eye moves among all objects. Therefore let one worship *Bhūḥ, Bhuvaḥ, Svaḥ*; by this Prajāpati, the Soul of the universe, is worshipped as it were as the Eye of the universe. Thus indeed it is said: "This indeed is Prajāpati's all-sustaining body; in it all this is hidden, and in all this it is hidden; therefore let one worship this." (6)
+At first this world lay unuttered. Prajāpati, who is truth, practised austerity and then uttered in succession “Bhūḥ, Bhuvaḥ, Svaḥ”. His grossest body consists of the worlds. Svaḥ is its head, Bhuvaḥ its navel, Bhūḥ its feet and the sun its eye. A great measure of the person depends on the eye. With the eye a person moves among the measures of things. The eye is truth, for the Person present in the eye moves among all objects. Therefore one should worship with the words “Bhūḥ, Bhuvaḥ, Svaḥ”. By this one worships Prajāpati, the Self of all, as the eye of all, as it were. So it is said, “This body of Prajāpati sustains everything. All this lies hidden in it and it lies hidden in all this. Therefore one should worship it.” (6)
 
 ### Explanation
 
-Parallel to *1.19*, this segment gives the standard *6.6* reading on the *Vyāhṛtis* as Prajāpati's cosmic body and the sun as its truth-seeing eye.
+Earth, the middle region and heaven correspond to the feet, navel and head of Prajāpati. With the sun as its eye, this body sees through the eyes of living beings.
 
 ## 1.82
 
 ### Meaning
 
-"*Tat savitur vareṇyam*": yonder sun is Savitṛ, and he is thus to be chosen by one desiring the Self—so say the expounders of Brahman. "*Bhargo devasya dhīmahi*": the god is Savitṛ, hence I contemplate that which is his radiance called *Bharga*—so say the expounders of Brahman. "*Dhiyo yo naḥ pracodayāt*": thoughts (*dhiyaḥ*) are intellects (*buddhayaḥ*); may he impel them for us—so say the expounders of Brahman. Now as to *Bharga*: he who is placed in yonder sun and in the pupil of the eye is called *Bharga*, because his course is by rays, or because he scorches—thus Rudra, say the expounders of Brahman. Or *bha* because he illumines these worlds, *ra* because he delights these beings, *ga* because these creatures go to him and come from him; thus from *bha-ra-ga* he is *Bharga*. From continually producing, he is *Sūrya*; from impelling, *Savitṛ*; from taking, *Āditya*; from purifying, *Pāvana*; and from nourishing, *Āpaḥ*. Thus indeed it is said: the Self of the self is the leader named the Immortal—the thinker, conceiver, goer, emitter, delighter, doer, speaker, taster, smeller, seer, hearer, and toucher, pervading and abiding in the body. Thus indeed it is said: where cognition has become dual, there one hears, sees, smells, tastes, and touches, and the Self knows everything; where cognition has become non-dual, freed from effect, cause, and action, inexpressible, incomparable, indescribable—what is that? It is unutterable!
+The teachers of Brahman explain the words “That choice splendour of Savitṛ”. Yonder sun is Savitṛ. One who desires the Self should choose him above all. “Let us meditate on the radiance of the god.” “Savitṛ is the god. I contemplate what is called his radiance, Bharga,” say the teachers of Brahman. Of “May he inspire our thoughts,” the teachers of Brahman say, “Thoughts are powers of understanding. May he set ours in motion.” He who dwells in the sun and in the pupil of the eye is called Bharga because he travels by rays. Because he scorches, he is Bharga. The teachers of Brahman call him Rudra. The sound *bha* signifies that he lights up these worlds, *ra* that he delights these beings and *ga* that these creatures go into him and come from him. From *bha*, *ra* and *ga* he is called Bharga. Continually brought forth, he is Sūrya. From impelling he is Savitṛ, from taking up he is Āditya, from purifying he is the purifier, and from nourishing he is the waters. So it is said. The Self of the self is the guide called Immortal. He perceives, thinks, goes forth, releases, delights, acts, speaks, tastes, smells, sees, hears and touches. Though all-pervading, he dwells in the body. So it is said. Where awareness has become dual, one hears, sees, smells, tastes and touches. The Self knows everything. Where awareness has become nondual, free of effect, cause and action, beyond description, comparison and explanation, what is that? It cannot be put into words.
 
 ### Explanation
 
-Parallel to *1.20*, this segment reproduces the standard *6.7* commentary on the *Sāvitrī* mantra and the transition from dualistic sensory awareness to non-dual *vijñāna*.
+The teachers explain the names by playing on related sounds. The word “splendour” in the opening phrase anticipates *bharga* in the next one. The passage moves from the light of the sun to the light by which one sees, and finally asks what can be said when awareness has ceased to divide itself into subject and object. The three phrases at the start belong to the Sāvitrī verse. The text takes apart the name Bharga one sound at a time.
 
 ## 1.83
 
 ### Meaning
 
-(7) "He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, Ruler, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Vidhātṛ, Sovereign, Indra, Moon—he who burns like fire, veiled by fire, in the thousand-eyed golden egg. He indeed is to be sought out and inquired into; having granted fearlessness to all beings, having gone to the forest, and having cast outward sense-objects, let one perceive him within one's own body. 'All-formed, golden, knowing all, the supreme goal, the one light burning, thousand-rayed, existing in a hundred ways, this sun rises as the *prāṇa* of creatures.'" (8)
+(7) He is the Self, Īśāna, Śambhu, Bhava, Rudra, Prajāpati, creator of all, Hiraṇyagarbha, truth, the life breath, Haṃsa, the ruler, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Vidhātṛ, the sovereign, Indra and the moon. He burns like fire, veiled in fire, in the thousand-eyed golden egg. One must inquire into him and seek him out. Having assured all beings that they have nothing to fear, one should go to the forest and put the objects of the senses outside. One should then perceive him in one’s own body. He wears every form, golden Jātavedas, the final refuge, the one blazing light. With a thousand rays, present in a hundred ways, this sun rises as the life breath of creatures. (8)
 
 ### Explanation
 
-Parallel to *1.21*, this segment reproduces the standard *6.7–8* text on the all-named solar Self, forest retreat, fearlessness toward all beings, and *Praśna Upaniṣad* 1.8.
+The names all refer to the same Self. The seeker grants safety to other beings before leaving for the forest. The seeker is to discover the Person in the sun within the body.
 
 ## 1.84
 
 ### Meaning
 
-Therefore, knowing thus, this twofold Self meditates in the Self alone and sacrifices in the Self alone. This meditation, with the mind fixed in practice, is praised by the wise; what is foul in mind and tainted by leavings should be purified by this [rite]. One recites the mantra: "Whatever is tainted by leavings or touched by leavings, whatever is given by a sinner or from death-and-birth impurity—may the purifying fire of Vasu and the rays of Savitṛ purify my food and whatever other ill deed I have done." One surrounds [the food] beforehand with water [saying]: "To *prāṇa* svāhā, to *apāna* svāhā, to *vyāna* svāhā, to *samāna* svāhā, to *udāna* svāhā"—with these five one makes oblation. Then with restrained speech one eats what remains, and afterward surrounds it again with water. Having sipped water, the self-sacrificer should meditate upon the Self with two [mantras], "*Prāṇa* is fire" and "You are all": "*Prāṇa* is fire, the supreme Self indeed, where the five winds rest; pleased, may he please the universe, enjoyer of the universe. You are all, you are Vaiśvānara; by you all that is born is upheld; may oblations enter you, and all creatures there where you are immortal for all." By this rule, indeed, one does not return to the state of being eaten (or dependent eating). (9)
+Knowing this, one who has both as his self meditates in the Self alone and sacrifices in the Self alone. The wise praise meditation with the mind fixed on the rite. With this formula one should purify what is foul to the mind or tainted by leftovers. One recites, “Whatever is left over or has touched leftovers, whatever a sinner gave or came from a house impure through death or childbirth, may Vasu’s purifier, fire, and the rays of Savitṛ purify my food and whatever other wrong I have done.” First one surrounds the food with water. With five invocations one makes offerings. “To the life breath, svāhā! To the downward breath, svāhā! To the pervading breath, svāhā! To the balancing breath, svāhā! To the upward breath, svāhā!” One eats what remains in silence and again surrounds it with water. Having sipped water, one who sacrifices to the Self should meditate on the Self with two verses beginning “Breath is fire” and “You are all”. “Breath is fire, the highest Self, in whom the five winds rest. May he who enjoys the universe, himself pleased, give pleasure to the universe.” “You are all. You are Vaiśvānara. You sustain everything that comes to birth. May all offerings enter you, and all creatures go where you are immortal for all.” Through this observance one does not again become food. (9)
 
 ### Explanation
 
-Parallel to *1.22*, this segment gives the *prāṇāgnihotra* ritual of purifying food and offering five silent oblations to the vital airs before and after eating.
+The meal becomes a sacrifice. The five recipients in order are *prāṇa*, *apāna*, *vyāna*, *samāna* and *udāna*. The closing word *attānatvam* is uncertain. The rendering takes it in the sense of becoming what another eats, in light of the next discussion of food and its eater.
 
 ## 1.85
 
 ### Meaning
 
-Now another thing is to be known—a further modification of this Self-sacrifice, namely food (*anna*) and the eater of food (*annāda*). Its explanation is this: the conscious *Puruṣa* abiding within *pradhāna* is the enjoyer; he enjoys the food consisting of *prakṛti*. Of him, this *bhūtātman* is the food, and *pradhāna* is its maker; therefore that which consists of the three *guṇas* is the food to be enjoyed, and the *Puruṣa* abiding within is the enjoyer. Here perception is the proof: since animals arise from seed, the seed is edible—by this very fact the edibility of *pradhāna* is explained. Therefore the *Puruṣa* is the enjoyer and *prakṛti* is the object of enjoyment; abiding therein, he enjoys. Because *prakṛti*-food transforms through the differentiation of the three *guṇas*, the subtle body (*liṅga*) from *mahat* down to the gross particulars is explained, and thereby the fourteenfold path is explained. For this world, known as pleasure, pain, and delusion, is food. There is no tasting of a seed until it sprouts; even so, in its three states—childhood, youth, and old age—it becomes food through transformation. Thus there is perception of *pradhāna* when it has become manifest: there *buddhi* and the rest become objects of taste, namely determination, intention, and ego-sense; then the five sense-objects become tastes, and likewise all actions of the senses and actions of *prāṇa*. Thus the manifest is food and the unmanifest is food; its enjoyer is without *guṇas*, and from his being the enjoyer, his consciousness is established. Just as Agni is the eater of food among the gods and Soma is the food, so the knower of this [knows that] Agni eats through Soma—thus the *bhūtātman* is called Soma, and the *Puruṣa* is called Agni with the unmanifest as his mouth, according to the saying "Puruṣa enjoys the threefold *guṇa* through the mouth of the unmanifest." Whoever knows this is a renunciate, a *yogī*, and a self-sacrificer. And just as no one touches wanton women who have entered an empty house, so one who does not touch sense-objects that have entered [the senses] is a renunciate, a *yogī*, and a self-sacrificer.
+There is something more to understand, a further form of this sacrifice to the Self involving food and the eater of food. Here is the explanation. The conscious Person dwelling within primordial nature is the enjoyer. He eats food made of nature. The elemental self is his food and primordial nature makes it. What consists of the three qualities is therefore what he enjoys. The enjoyer is the Person within. What we see gives us evidence. Since animals spring from seed, the seed is fit to be eaten. In this way we can understand how primordial nature can be enjoyed. The Person is the enjoyer, nature the object of enjoyment. He dwells in it and enjoys it. As the three qualities differentiate and change, food made of nature becomes the subtle body, beginning with the Great principle and ending in particulars. This also explains the fourteenfold path. This world, known as pleasure, pain and delusion, has become food. One cannot grasp the flavour of a seed until it sprouts. So too through change it becomes food in three stages, childhood, youth and old age. We perceive primordial nature when it becomes manifest. Intellect and the other faculties become things to taste in the form of determination, intention and self-assertion. Then come the five objects of the senses, all the activities of the senses and those of the vital breath. The manifest is food. The unmanifest is food. The enjoyer of both is free of qualities. His enjoyment establishes that he is conscious. Among the gods Agni is the eater and Soma the food. One who knows this understands that Agni alone eats the food. This elemental self is called Soma. The one called Agni has the unmanifest as his mouth, for it is said, “Through the mouth of the unmanifest the Person enjoys what consists of the three qualities.” Whoever knows this is a renouncer, a yogin and one who sacrifices to the Self. No one touches women full of desire when they enter an empty house. In the same way, whoever leaves untouched the objects that have entered the senses is a renouncer, a yogin and one who sacrifices to the Self.
 
 ### Explanation
 
-Parallel to *1.23*, this segment sets out the Sāṅkhya-Vedānta food-and-eater metaphysics (*prakṛti* as *bhogya* and *nirguṇa Puruṣa* as *bhoktā*) and defines the detached *saṃnyāsī*, *yogī*, and *ātmayājī*.
+Food here includes everything one experiences. The three qualities of nature give rise to pleasure, pain and delusion. The words linking Agni to food are compressed. The translation supplies the act of eating from the comparison with Soma. In the image of the empty house the women enter, yet no one is there to touch them.
 
 ## 1.86
 
 ### Meaning
 
-(10) "This food is indeed a supreme form of the Self, for this *prāṇa* consists of food. Now, if one does not eat, one becomes a non-thinker, non-hearer, non-toucher, non-seer, non-speaker, non-smeller, non-taster, and gives up the vital breaths—thus indeed it is said. And if indeed one eats, nourished in *prāṇa*, one becomes a thinker, hearer, toucher, speaker, taster, smeller, and seer. Thus indeed it is said: 'From food indeed are born all creatures that dwell upon the earth; then by food alone they live, and into this also they pass at the end.' (11) Elsewhere also it is said: Day by day all these beings hasten onward desiring to grasp food. The sun takes food with his rays, and thereby he shines; sprinkled by food, these vital breaths digest; fire blazes by food; this was fashioned by Brahmā out of desire for food. Therefore let one worship food as the Self. Thus indeed it is said: 'From food beings are born; when born they grow by food; it is eaten and it eats beings—therefore it is called food (*anna*).'" (12)
+(10) Food is a supreme form of the Self, for the life breath consists of food. If one does not eat, one loses the power to think, hear, touch, see, speak, smell and taste, and surrenders the vital breaths. So it is said. When one eats and the life breath grows strong, one can think, hear, touch, speak, taste, smell and see. So it is said, “From food are born all the creatures that dwell on earth. By food alone they live, and into it they pass at the end.” (11) Elsewhere it is said that day after day all these beings rush out to seize food. The sun takes food up with his rays and by it he shines. Bathed in food, these vital breaths digest it. Food makes fire blaze. Desiring food, Brahmā fashioned this world. Therefore one should worship food as the Self. So it is said, “From food beings are born. Once born they grow by food. It is eaten and it eats beings. That is why it is called food.” (12)
 
 ### Explanation
 
-Parallel to *1.24*, this segment shows how all sensory and cognitive capacities depend on food and quotes *Taittirīya Upaniṣad* 2.2.1 on *anna* as the cosmic sustainer and consumer.
+The passage repeats the list of human faculties in a different order after the meal. Even the power of thought depends on food. The final verse connects the name *anna*, “food”, with the verb *ad*, “eat”. The same food that sustains creatures finally consumes them.
 
 ## 1.87
 
 ### Meaning
 
-Elsewhere also it is said: "All-sustaining (*Viśvabhṛt*) by name is this body of the Blessed Viṣṇu, namely this food. *Prāṇa* is the essence of food, *manas* of *prāṇa*, *vijñāna* of *manas*, and *ānanda* of *vijñāna*." He who knows thus becomes rich in food, rich in *prāṇa*, rich in mind, rich in intelligence, and rich in bliss. As many beings as eat food here, abiding within them all he eats food who knows thus. "Food itself is ageless, food is declared to be the means of winning over; food is the life of cattle, food is the eldest, food is declared to be the physician." (13)
+Elsewhere we hear, “This food is the body of the blessed Viṣṇu called the Sustainer of All. The essence of food is breath, that of breath is mind, that of mind is understanding and that of understanding is bliss.” One who knows this is rich in food, breath, mind, understanding and bliss. However many beings eat food here, the one who knows this dwells within them all and eats food. “Food itself is ageless. Food, they say, wins affection. Food is the life breath of cattle. Food is eldest. They remember food as the physician.” (13)
 
 ### Explanation
 
-Parallel to *1.25*, this segment correlates the five *Taittirīya* sheaths as ascending essences within the *Viśvabhṛt* cosmic body of Viṣṇu.
+The word *rasa* can mean both flavour and essence. Starting with the food on which creatures live, the passage asks what each successive power yields as its essence. The wording of the first line of the closing verse is irregular. “Ageless” is a tentative reading.
 
 ## 1.88
 
 ### Meaning
 
-Elsewhere also it is said: Food is the source of all this, and Time of food, and the sun is the source of Time. Its form is the twelvefold year accumulated from moments and other divisions of time. Half of this belongs to Agni and half to Varuṇa: from Maghā to half of Śraviṣṭhā is Agni's, and in reverse order from Āśleṣā to the end of half of Śraviṣṭhā is Soma's. There each [segment] of the Self is a ninth part, moving according to its orbit. Because of its subtlety, this is the means of measurement; by this alone is Time measured. Without a means of measurement there is no apprehension of the object to be measured; even the object to be measured attains the status of a means of measurement through differentiation, for the sake of awakening to the Self. Thus indeed it is said: "As many divisions of Time as there are, in all of them does he move; whoever worships Time as Brahman, from him Time moves very far away." Thus indeed it is said: "From Time creatures flow forth, from Time they advance to growth, and in Time they go to rest; Time is both formed and formless." (14)
+Elsewhere we hear that food is the source of all this, time the source of food and the sun the source of time. Time takes the form of the twelvefold year, built up from intervals beginning with the blink of an eye. One half belongs to Agni and one to Varuṇa. Going in order from Maghā to the midpoint of Śraviṣṭhā gives Agni’s half. Going in reverse order from the Serpent’s mansion to the midpoint of Śraviṣṭhā gives Soma’s. Each division of the Self is a ninth part, ordered by its motion. Because time is subtle, this serves as a measure. By this alone is time measured. Without a measure one cannot apprehend the thing to be measured. Once distinguished, even the thing measured becomes a measure in turn, for the sake of awakening to the Self. So it is said, “As many divisions as time has, through so many does the sun move. From one who worships time as Brahman, time withdraws very far indeed.” So it is said, “From time beings stream forth. Through time they grow. In time they come to rest. Time is form yet has no form.” (14)
 
 ### Explanation
 
-Parallel to *1.26*, this segment traces food to Time (*Kāla*) and solar ecliptic cycles (*Āgneya* and *Saumya* halves), defining Time as the *pramāṇa* of cosmic change.
+The text first pairs Agni with Varuṇa, then names Soma when tracing the second half of the year. Maghā, the Serpent’s mansion and Śraviṣṭhā mark positions in the sky. The wording about ninth parts and their motion is obscure. The year makes time perceptible, and a measured interval can then serve to measure another interval.
 
 ## 1.89
 
 ### Meaning
 
-Two indeed are the forms of Brahman: Time and Non-Time. That which is prior to the sun is Non-Time, without parts; that which begins with the sun is Time, with parts. Of that which has parts, the form is the year; from the year indeed these creatures are born, by the year those born here grow, and in the year they set. Therefore the year is Prajāpati, Time, food, the nest of Brahman, and the Self. Thus indeed it is said: "Time cooks all beings indeed in the Great Self; but he who knows that in which Time itself is cooked is a knower of the Veda." (15) Embodied is this Time, the ocean-king of creatures; abiding in it is he who is called Savitṛ, from whom indeed these moon, stars, planets, years, and the rest are born; and from these comes all this, whatever good or evil is seen here in this world. Therefore the sun is the Self of Brahman, and let one worship the sun named Time; some say "the sun is Brahman." Thus indeed it is said: "Sacrificer, enjoyer, oblation, mantra, sacrifice, Viṣṇu, Prajāpati—all is that certain Lord, the witness, who shines in yonder orb." (16)
+Brahman has two forms, time and the timeless. What precedes the sun is timeless and has no divisions. What begins with the sun is time, divided into parts. The year gives this divided time its form. From the year these creatures are born. Through the year they grow here after birth, and in the year they go to their setting. Thus the year is Prajāpati, time, food, the nest of Brahman and the Self. So the verse says, “Time cooks all beings in the great Self. Whoever knows that in which time itself is cooked knows the Veda.” (15) This time has a body. It is the ocean, king of creatures. In it stands the one called Savitṛ. From him arise the moon, the stars, the planets, the years and all the rest. From these comes all this. Whatever good or evil appears here in the world comes from them. Thus Brahman has the sun for its Self. One should worship the sun under the name of Time. Some say, “The sun is Brahman.” So the verse says, “The one who shines in yonder disc is the invoking priest and the enjoyer, the offering and the sacred formula, the sacrifice, Viṣṇu and Prajāpati. He is all, the lord and witness.” (16)
 
 ### Explanation
 
-Parallel to *1.27*, this segment contrasts timeless *Akāla* with segmented *Kāla* (the year) and identifies the sun (*Savitṛ*) as the cosmic witness governing celestial cycles and karmic fortune.
+The year gives time visible divisions. The text repeats *akāla*, “timeless”. The second occurrence seems to stand for *akala*, “without parts”, answering *sakala*, “with parts”. Cooking suggests the ripening and decay of living beings. Savitṛ gives rise to the heavenly bodies and the measures of time. The final verse identifies the witness in the solar disc with every participant in the sacrifice and with the offering itself.
 
 ## 1.90
 
 ### Meaning
 
-In the beginning this was Brahman alone, the one infinite—infinite in the east, infinite in the south, infinite in the west, infinite in the north, infinite above and below, infinite on every side; for him the eastern and other directions do not apply, nor across, nor below, nor above. Unimaginable is this Supreme Self, immeasurable, beyond reasoning, inconceivable, whose very essence is space; he alone remains awake at the dissolution of all. From this space he awakens this [world] consisting of pure consciousness; by him alone is this meditated upon, and in him it sets. His is this luminous form which burns in yonder sun, and in the smokeless fire, and that most wondrous light which abides in the belly and digests food. Thus indeed it is said: "He who is in fire, he who is in this heart, and he who is in yonder sun—he is one." To the oneness of the One goes he who knows thus. (17) And the practical rule for this: breath-control (*prāṇāyāma*), withdrawal of the senses (*pratyāhāra*), meditation (*dhyāna*), concentration (*dhāraṇā*), contemplative inquiry (*tarka*), and absorption (*samādhi*)—this is called the sixfold Yoga. When by this, seeing, the seer beholds the golden-colored Maker, the Lord, the *Puruṣa*, the source of Brahman, then the wise one, shaking off merit and sin, unifies everything in the supreme Imperishable. Thus indeed it is said: "Just as beasts and birds do not resort to a blazing mountain, so faults never resort to knowers of Brahman." (18)
+In the beginning all this was Brahman, one and boundless. It was boundless to the east, the south, the west and the north, above and below, boundless on every side. Directions such as east have no application to it, whether across or above. This supreme Self eludes conjecture. It is immeasurable, beyond reason and thought. Its nature is space. The dwelling of all, it alone keeps watch. From this space it awakens this pure consciousness. Through it alone all this is contemplated, and in it all comes to rest. Its radiant form gives heat in yonder sun. It is the brilliant light in smokeless fire and the one in the belly who cooks food. So it is said, “The one in fire, the one here in the heart and the one in yonder sun are one.” Whoever knows this attains the unity of the One. (17) Here is the method of practice. Regulation of the breath, withdrawal of the senses, meditation, concentration, inquiry and absorption together constitute the six limbs of yoga. When through this practice the seer beholds the gold-hued maker, the lord, the Person who is the source of Brahman, then, knowing him, the seer casts off merit and sin and brings everything into unity in the highest imperishable reality. So the verse says, “As beasts and birds seek no shelter on a mountain ablaze, so faults never find shelter in those who know Brahman.” (18)
 
 ### Explanation
 
-Parallel to *1.28*, this segment presents the spatially infinite, space-essence *Brahman*, equates the fires in hearth, heart, and sun, and sets out the six limbs (*ṣaḍaṅga*) of Yoga.
+The passage first names every direction, then asks what direction can mean for an unlimited Self. The same light appears in fire, in the heart and in the sun. Here *kṛtsnakṣaya* is read as “dwelling of all”. It could also suggest the dissolution of all. The six limbs include *tarka*, reflective inquiry, alongside *dhyāna*, meditation, and *samādhi*, absorption. The fire simile explains why faults cannot find a foothold in the knower.
 
 ## 1.91
 
 ### Meaning
 
-Elsewhere also it is said: "When a knower has restrained his mind from external objects, and *prāṇa* has withdrawn the sense-objects, let him then abide free of intention. Since the individual soul called *prāṇa* has arisen here from what is breathless, therefore let *prāṇa* hold *prāṇa* in that which is called the Fourth (*Turya*)." Thus indeed it is said: "What is non-mind, stationed in the midst of the mind, inconceivable, hidden, supreme—there let one place the mind, and that subtle body becomes supportless." (19) Elsewhere also it is said: "Higher than this is its concentration: by pressing the tip of the tongue against the palate and restraining speech, mind, and *prāṇa*, one sees Brahman through contemplative inquiry. When, through the dissolution of the mind, one sees by the Self the Self shining, subtler than the subtle, then, having seen the Self by the Self, one becomes selfless; and through being selfless, one becomes uncountable, without origin, inconceivable—this is the mark of liberation, this is the supreme secret." Thus indeed it is said: "By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss." (20)
+Elsewhere too it is said, “When the knower has checked the outward movement of the mind and drawn in the objects of the senses through the breath, let him remain free of intentions. The living self called breath has arisen here from what is without breath. Therefore let breath hold breath in what is called the Fourth.” So the verse says, “In the midst of mind is that which is without thought, beyond thought, hidden and supreme. Let one set the mind there and go on. That subtle sign has no support.” (19) Elsewhere too it is said, “Next comes his higher concentration. Pressing the tip of his tongue against the palate and restraining speech, mind and breath, he sees Brahman through inquiry. When the mind dissolves, he sees by himself the Self shining, smaller than the smallest. Having seen the Self by himself, he becomes free of individual selfhood. Thus he is beyond reckoning, without origin, an object of contemplation. This is the mark of liberation. This is the highest secret.” So the verse says, “Through clarity of mind one destroys the effects of deeds both good and evil. Serene, abiding in the Self, one enjoys imperishable happiness.” (20)
 
 ### Explanation
 
-Parallel to *1.29*, this segment details placing *prāṇa* in *Turya*, pressing the tongue against the palate (*tālu-rasanāgra-nipīḍana*), and realizing the selfless (*nirātmā*), originless state through mental dissolution.
+The name *prāṇa* applies both to the breath one restrains and to the living self. *Turya* means “the Fourth”. The compressed *cittamadhyastam* is read here as locating the unthinkable in the midst of mind. The final *liṅga* can also denote the subtle body. The passage places the control of speech, mind and breath alongside inquiry. It calls the liberated one *nirātmā*, free of individual selfhood. The text reads *cintyaḥ*, “to be contemplated”, after *ayoniḥ*, “without origin”.
 
 ## 1.92
 
 ### Meaning
 
-Elsewhere also it is said: "The upward-going channel called *Suṣumnā*, the conduit of *prāṇa*, is cleft within the palate. By it, joined with *prāṇa*, *Om*, and *manas*, let him ascend upward; turning back the tip of the palate and yoking/not yoking the senses, let the greatness behold greatness. Then he goes to the state beyond selfhood; through being beyond selfhood he does not partake of pleasure or pain, and attains aloneness (*kevalatva*)." Thus indeed it is said: "Having first established the supreme and restrained the breath, then having crossed beyond the shoreless by the shoreless, let one unite [it] afterward in the crown of the head." (21)
+Elsewhere too it is said, “An ascending channel called Suṣumnā carries the breath and opens within the palate. Let one rise through it with breath, Om and mind joined together. Turning the tip back over the palate and leaving the senses disengaged, let greatness behold greatness. Then one passes beyond individual selfhood. Free of selfhood, one shares in neither pleasure nor pain and attains aloneness.” So the verse says, “Let the higher one first establish the breath under restraint. Then, having crossed to the far shore by means of the boundless, let him unite at the crown of the head.” (21)
 
 ### Explanation
 
-Parallel to *1.30*, this segment describes the yogic ascent through the *Suṣumnā* channel to the crown of the head (*mūrdhni*) to attain *kevalatva*.
+The preceding instruction places the tip of the tongue at the palate. Here the passage joins breath, Om and mind in the ascent through Suṣumnā. The wording of the closing verse is terse. It does not specify what is to be united at the crown.
 
 ## 1.93
 
 ### Meaning
 
-Elsewhere also it is said: "Two Brahmans indeed are to be meditated upon: the Sound and the Soundless. Now, by the Sound alone is the Soundless revealed. There the Sound is *Om*; ascending upward by it, one comes to rest in the Soundless. Then they say: this is the goal, this is immortality, this is complete union, this is tranquility, and so forth. Just as a spider, ascending upward by its thread, gains free space, so indeed this meditator, ascending upward by *Om*, attains independence. Otherwise, other exponents of sound listen to the sound of the space within the heart by joining the thumbs to the ears; sevenfold is its simile: like rivers, a little bell, a brass vessel, a wheel, the croaking of frogs, rain, and speaking in a sheltered place. Passing beyond that variously characterized [sound], they disappear into the supreme, soundless, unmanifest Brahman; there they become without separate properties and undistinguishable, just as various juices have attained the state of honey." Thus indeed it is said: "Two Brahmans are to be known: *Śabdabrahman* and that which is supreme; perfected in *Śabdabrahman*, one attains the supreme Brahman." (22)
+Elsewhere too it is said, “Two forms of Brahman are to be contemplated, sound and the soundless. Through sound alone the soundless reveals itself. The sound here is Om. Rising by it, one comes to rest in the soundless. This, it says, is the goal, immortality, union and perfect repose. As a spider climbs its thread and gains open space, so the meditator rises by Om and gains independence. Other teachers of sound proceed differently. Pressing their thumbs to their ears, they hear the sound in the space within the heart. They compare it to seven sounds, those of rivers, a small bell, a bronze vessel, a wheel, the cry of a frog, rain and a voice in still air. Passing beyond that sound with its distinct features, they sink into the highest, soundless, unmanifest Brahman. There they have no separate properties and can no longer be told apart, like different juices that have become honey.” So the verse says, “One must know both Brahman as sound and the higher Brahman. One versed in Brahman as sound attains the higher Brahman.” (22)
 
 ### Explanation
 
-Parallel to *1.31*, this segment contrasts *Śabdabrahman* with the Soundless Brahman and describes both the spider-thread ascent via *Om* and the seven internal sounds heard by closing the ears.
+Om serves the meditator as the thread serves the spider. The word *sāyujyatva* means union. Its prefix here, *atat*, could suggest union with what is other than sound, though the reading is uncertain. The sound list is also compressed. The obscure *viḥkṛndikā* is taken here with the frog as its cry.
 
 ## 1.94
 
 ### Meaning
 
-Elsewhere also it is said: "What is the Sound is this syllable *Om*; what is its tip is tranquil, soundless, fearless, sorrowless, blissful, satisfied, firm, unmoving, immortal, unfailing, fixed, named Viṣṇu; for the sake of reaching the supreme above all, let one worship these two." Thus indeed it is said: "That supreme-and-lower god who is named *Oṅkāra* by name—becoming soundless and empty, let one then practice upon him in the place of the crown." (23) Elsewhere also it is said: "The body is the bow, *Om* is the arrow, its point is the mind. Having pierced the mark of darkness, one arrives at that which is enveloped in darkness; then having pierced the enveloping veil, he beheld Brahman—flashing like a wheel of fire, of the color of the sun, full of energy, beyond darkness—which shines in yonder sun, and in the moon, in fire, and in lightning. And indeed, having seen it, he goes to immortality." Thus indeed it is said: "Meditation is placed within upon the supreme reality and upon targets; hence undifferentiated consciousness attains to distinct realization. And when the mental realm is dissolved, the bliss witnessed by the Self itself—that is Brahman, the immortal, the bright; that is the goal, that very one is the world." (24)
+Elsewhere too it is said, “The sound is this syllable Om. Its culmination is peaceful, soundless, free of fear and sorrow, blissful, content, steady, unmoving, immortal, unfailing and constant. It bears the name Viṣṇu. Let one worship these so as to rise above all.” So the verse says, “That god who is both higher and lower bears the name Oṃkāra. When he falls silent and becomes empty, let one practise at the crown of the head.” (23) Elsewhere too it is said, “The body is the bow, Om the arrow and the mind its point. Piercing the mark of darkness, one comes to darkness suffused with light. Piercing what is thus suffused, one saw Brahman beyond darkness, flashing like a circle traced by a whirling firebrand, the colour of the sun and full of power. It shines in yonder sun, in the moon, in fire and in lightning. On seeing it one attains immortality.” So the verse says, “Meditation is fixed inwardly on the highest reality and on the targets. Through this, undifferentiated awareness gains distinctness. When the mind dissolves, the happiness to which the Self bears witness is Brahman, immortal and bright. That is the goal. That itself is the world.” (24)
 
 ### Explanation
 
-Parallel to *1.32*, this segment pairs the silent crown meditation on *Oṅkāra* with the bow-and-arrow allegory leading to the fiery-wheel (*alātacakra*) vision of *Brahman*.
+The audible syllable leads to its silent culmination. The rendering “rise above all” takes the difficult *sarvāparatvāya* to mean that everything else comes to occupy a lower place. The arrow passes through darkness to a second layer before Brahman comes into view. The phrase *tamo ’tamāviṣṭam* is read here as darkness penetrated by its opposite, light. A moving firebrand traces the luminous circle of the comparison.
 
 ## 1.95
 
 ### Meaning
 
-Elsewhere also it is said: "As in sleep, with senses withdrawn, he who with the purest intellect—not subject to compulsion—beholds as in a dream, in the cavity of the senses, the *Praṇava*-named leader, of the form of light, free from sleep, free from old age, free from death, and free from sorrow, he too becomes *Praṇava*-named, a leader, of the form of light, free from sleep, free from old age, free from death, and free from sorrow." Thus indeed it is said: "Because he thus unites *prāṇa*, *Om*, and all this manifoldly, or because they unite, therefore it is called Yoga. The oneness of *prāṇa*, *manas*, and the senses, and the abandonment of all states of existence, is designated as Yoga." (25)
+Elsewhere too it is said, “With his senses withdrawn as in sleep, a man in full possession of himself sees with the purest understanding, as in a dream, the guide in the hollow of the senses. This guide is called Praṇava. His form is light. He is free from sleep, age, death and sorrow. The seer too becomes a guide called Praṇava, whose form is light, free from sleep, age, death and sorrow.” So the verse says, “Because he thus joins breath, Om and all things in many ways, or because they unite, it is known as yoga. The unity of breath, mind and the senses, together with the abandonment of every state of being, is called yoga.” (25)
 
 ### Explanation
 
-Parallel to *1.33*, this segment derives *Yoga* from uniting *prāṇa*, *Om*, and all faculties while relinquishing all phenomenal conditions (*sarvabhāvaparityāga*).
+The seer assumes the qualities of the guide he sees. The verse associates *yoga* with *yunakti*, “he joins”, and *yuñjate*, “they unite”. It couples the union of the faculties with the relinquishment of all states of being.
 
 ## 1.96
 
 ### Meaning
 
-Elsewhere also it is said: "Just as a fisherman in the waters draws up [fish] with a net-contrivance and offers them into the fire of his belly, so indeed, drawing up these vital breaths by means of *Om*, one offers them into the disease-free fire; thereupon it becomes like a glowing heated pot. Now, just as clarified butter in a heated vessel blazes up on contact with grass and wood, so indeed that which is called the breathless blazes up through contact with *prāṇa*. Now, what blazes up is the form of Brahman, the supreme abode of Viṣṇu, the Rudrahood of Rudra; that, dividing itself immeasurably, fills these worlds." Thus indeed it is said: "Just as sparks [issue] from fire and rays from the sun, so indeed *prāṇa* and the rest issue forth again from him in due order." (26)
+Elsewhere too it is said, “As a fowler draws up creatures that move in the water with a device of cords and offers them into the fire in his belly, so one draws up these vital breaths by means of Om and offers them into the fire free of sickness. Then it is like fat in a heated clay vessel. As clarified butter in a hot vessel blazes up on contact with grass and wood, so the one called breathless blazes up on contact with breath. What blazes is the form of Brahman, the highest station of Viṣṇu and that which makes Rudra what he is. Dividing itself in countless ways, it fills these worlds.” So the verse says, “As sparks from fire and rays from the sun, so his vital breath and the rest stream forth here from him again, each in its order.” (26)
 
 ### Explanation
 
-Parallel to *1.34*, this segment illustrates the inner offering of *prāṇas* through *Om* via the fisherman and ghee-on-kindling similes.
+The fowler’s device of cords stands for Om, which gathers the breaths for the offering. The words *taptorvivaso* and *taptorvi* are obscure. The reading of heated earthenware and fat is tentative, suggested by the image of ghee catching fire that follows.
 
 ## 1.97
 
 ### Meaning
 
-Elsewhere also it is said: "That warmth of the body is indeed the radiance of the supreme, immortal, bodiless Brahman; of this, this [body/breath] is the ghee. Then, becoming manifest, it is placed in the sky [of the heart]. By one-pointed concentration thus they pierce the space within the heart, so that it becomes as it were its light. Therefore it swiftly attains to that state: just as an iron ball buried in the earth swiftly becomes earth, and just as fire, smiths, and the like do not overpower an iron ball that has become like clay, so the mind perishes together with its support." Thus indeed it is said: "The sheath consisting of the space of the heart is bliss, the supreme abode; ours is this Yoga, and from it comes the radiance of both fire and the sun." (27)
+Elsewhere too it is said, “The warmth of the body is the radiance of the highest, immortal, bodiless Brahman. This is its ghee. Now manifest, it is set in the sky. With single attention they thus press through the space within the heart until it becomes, as it were, its light. It soon takes on that nature, just as a lump of iron laid in the earth soon becomes earth. Fire, smiths and the like cannot master a lump of iron that has become like clay. So the mind perishes together with its support.” So the verse says, “In the heart the sheath made of space is bliss, our own highest abode. From it come our yoga and the radiance of fire and sun.” (27)
 
 ### Explanation
 
-Parallel to *1.35*, this segment treats bodily heat as the trace of bodiless *Brahman* and compares the dissolution of *citta* in the heart-space to buried iron returning to earth.
+The text treats bodily warmth as a manifestation of the bodiless. It leaves the reference of “this is its ghee” open. The buried iron changes so completely that the smith can no longer work it. The mind likewise disappears together with the support on which it depended.
 
 ## 1.98
 
 ### Meaning
 
-Elsewhere also it is said: "Having passed beyond the elements, senses, and sense-objects, then taking the bow whose bowstring is renunciation and whose staff is steadfastness, with an arrow made of absence of ego, having slain that guardian of the gate of Brahman—who has delusion as his crown, craving and envy as his earrings, sloth as his staff, and egoism as his commander, taking the bow whose bowstring is anger and whose staff is greed, and with an arrow made of desire slays these beings—having slain him, crossing the space within the heart with the boat of *Om*, in the manifested inner space one slowly enters like a miner seeking ore, thus entering the hall of Brahman. Then, through the instruction of a teacher, one should dispel the fourfold sheath of Brahman. Thereafter, pure, cleansed, void, tranquil, breathless, selfless, endless, imperishable, firm, eternal, unborn, independent, one abides in one's own greatness. Then, seeing oneself abiding in one's own greatness, one looks upon the wheel of *saṃsāra* as upon a chariot wheel revolving." Thus indeed it is said: "For the embodied one who is yoked for six months and is ever free, the endless, supreme, hidden, complete Yoga proceeds; but never for one pierced by *rajas* and *tamas*, fiercely inflamed, and attached to sons, wife, and household." (28)
+Elsewhere too it is said, “Pass beyond the elements, the senses and their objects. Take up the bow whose string is renunciation and whose stave is steadfastness. With the arrow made of freedom from conceit strike down the first keeper of the gate of Brahman. Delusion is his crown, thirst and envy his earrings, drowsiness and passion his staff. Conceit commands him. He takes up the bow whose string is anger and whose stave is greed. With the arrow made of desire he kills these beings. Having killed him, cross to the far shore of the space within the heart on the raft of Om. When the inner space opens up, enter the hall of Brahman slowly, as a miner seeking ore enters a pit. Then, following the teacher’s instruction, push aside the sheath of Brahman with its four nets. Pure, cleansed, empty, peaceful, without breath or individual selfhood, boundless, imperishable, steady, eternal, unborn and independent, one abides in one’s own greatness. Seeing oneself established in that greatness, one looks upon the wheel of wandering as a wheel that has ceased to turn.” So the verse says, “In six months infinite, supreme, hidden, perfect yoga begins for the embodied one who practises and is ever free.” “It never begins for the embodied one pierced by passion and darkness, all aflame and attached to sons, wife and household.” (28)
 
 ### Explanation
 
-Parallel to *1.36*, this segment presents the martial allegory of slaying egoism at the gate of *Brahman*, crossing the heart-space on the boat of *Om*, and attaining complete Yoga in six months.
+The two bows oppose renunciation and steadfastness to anger and greed. The wording of the gatekeeper’s description is damaged. In particular, “drowsiness and passion his staff” is a tentative reading of *tandrīrāghavetrī*. The final image contrasts the wheel of repeated wandering with a wheel at rest.
 
 ## 1.99
 
 ### Meaning
 
-Having spoken thus, Śākāyanya, absorbed within the heart, bowed to him [and said]: "By this knowledge of Brahman, O King, the sons of Prajāpati ascended the path of Brahman; through the practice of Yoga one attains contentment, endurance of the pairs of opposites, and tranquility. This supreme secret should not be proclaimed to one who is not a son, not a pupil, and not tranquil; to one of undivided devotion, endowed with all virtues, should it be given." (29)
+Having said this, Śakāyanya, within the heart, bowed to him. “King, by this knowledge of Brahman the sons of Prajāpati ascended the path of Brahman. Through the practice of yoga one gains contentment, endurance of the pairs of opposites and peace. One must not proclaim this most secret teaching to one who is no son, to one who is no pupil or to one who lacks peace. Give it to one whose devotion is undivided and who possesses every virtue.” (29)
 
 ### Explanation
 
-Parallel to *1.37*, this segment states the prerequisite qualifications for transmitting the secret doctrine of Yoga and *Brahman*.
+The teaching names the fruits of yoga, including the ability to bear opposites such as heat and cold. It then restricts the transmission of the teaching and describes the qualities the recipient must possess.
 
 ## 1.100
 
 ### Meaning
 
-Om. In a clean place, pure, abiding in *sattva*, studying the True, speaking the True, meditating on the True, sacrificing to the True—thus should one be. Thus in the true Brahman, in the true-desiring [Self], one becomes free from outward action, with fetters of its fruits cut away, free from expectation, fearless toward others as toward oneself, desireless, and abides having attained imperishable, immeasurable bliss. Supreme indeed—like the lifting up of a treasure—is desirelessness. For that *Puruṣa*, consisting entirely of desires, marked by determination, intention, and egoism, is bound; the opposite of that is liberated. Here some say: "It is the *guṇa* that, through the differentiation of *prakṛti*, enters bondage in the form of determination; liberation comes from the destruction of the defect of determination." By the mind alone one sees, by the mind one hears; desire, intention, doubt, faith, lack of faith, steadfastness, lack of steadfastness, modesty, intellect, fear—all this is mind alone. Carried away by floods of *guṇas*, befouled, unsteady, fickle, greedy, full of longing, and agitated, one falls into egoism, thinking "I am this" and "this is mine," binding oneself by oneself like a bird in a net. Therefore the *Puruṣa* marked by determination, intention, and egoism is bound; the opposite of that is liberated. Therefore let one abide without determination, without intention, without egoism—this is the mark of liberation, this is the path to Brahman here, this is the opening of the gate; by this one will cross to the far shore of this darkness, for here all desires are gathered together. Here they cite: "When the five organs of knowledge stand still together with the mind, and the intellect does not stir, that they call the supreme goal."
+Om. In a clean place let one be pure, established in *sattva*, studying what is real, speaking what is true, meditating on the real and sacrificing to it. Then, withdrawn into the real Brahman that seeks truth, with the bonds of its fruits cut, one expects nothing. As fearless among others as with oneself, free of desire, one reaches imperishable, immeasurable happiness and abides in it. Freedom from desire brings the highest to light as one might lift a treasure out of the ground. For the person who consists of every desire, marked by resolve, intention and self-conceit, is bound. One of the opposite character is free. Some say, “Under the sway of the divisions of nature, a quality enters the bondage that consists in resolve. Liberation comes when the fault in resolve dies away.” Through the mind alone one sees. Through the mind one hears. Desire, intention, doubt, faith, lack of faith, steadfastness, unsteadiness, modesty, understanding and fear are all mind alone. Swept away by torrents of the qualities, defiled, unsteady, fickle, plundered, longing and distracted, one falls into self-conceit. Thinking “I am he” and “This is mine”, one binds oneself like a bird in a net. Therefore the person marked by resolve, intention and self-conceit is bound. One of the opposite character is free. Let one therefore remain free of resolve, intention and self-conceit. This is the mark of liberation. Here is the path to Brahman. Here is the open gate through which one will reach the far shore of this darkness. For here all desires are gathered together. They cite this verse, “When the five faculties of perception stand still together with the mind and the intellect does not stir, they call that the highest goal.”
 
 ### Explanation
 
-Parallel to *1.38*, this segment unites the ethics of truthfulness and desirelessness with Sāṅkhya psychology, *Bṛhadāraṇyaka* 1.5.3, and *Kaṭha* 6.10.
+The early phrase *nirvṛttyo ’nas* is difficult. The translation takes it to describe withdrawal and the cutting of bonds to the fruits of action. The account ascribed to “some” locates bondage in a quality of nature. The passage then shows how a person becomes caught in the claims “I am he” and “This is mine”.
 
 ## 1.101
 
 ### Meaning
 
-Having spoken thus, Śākāyanya, absorbed in the heart [departed]; bowing to him and rendering due service, Marut (Bṛhadratha), having accomplished his purpose, went by the northern path, for there is no going there by a wrong path. This here is the path to Brahman: piercing the solar gate, they go forth upward. Here they cite: "Endless are the rays of him who abides like a lamp in the heart—white and dark, tawny-blue, brown, and soft red. One of them stands upward; piercing the solar orb and passing beyond the world of Brahman, by it they go to the supreme goal. As for his other hundred rays that are arranged upward, by them one attains the respective abodes of the hosts of gods. And as for his manifold rays of mild luster below, through them one wanders helplessly in *saṃsāra* for the enjoyment of *karma*. Therefore the Blessed yonder sun is the cause of creation, heaven, and liberation." (30)
+Having said this, Śākāyanya was within the heart. Having bowed to him and paid him due respect, Marut, his task accomplished, took the northern course. No byway leads there. Here is the path to Brahman. Piercing the solar gate, they went out above. They cite these verses, “Endless are the rays of the one who dwells like a lamp in the heart, white and dark, brown and blue, tawny and soft red. One of them points upward. By it they pierce the disc of the sun, pass beyond the world of Brahman and reach the highest goal. By his other hundred rays directed upward one reaches the proper abodes of the companies of gods. By his many different rays of gentle light below, one wanders helplessly here from birth to birth to experience the fruits of deeds. Thus the blessed sun up there is the cause of creation, heaven and liberation.” (30)
 
 ### Explanation
 
-Parallel to *1.39*, this segment describes Bṛhadratha's attainment of the *uttarāyaṇa* path via the upward heart-channel piercing the solar orb.
+The text reads *maruduttarāyaṇam*, here divided as *marut* and *uttarāyaṇam*. The identity of Marut, a word also meaning wind, is uncertain. The rays from the heart lead to three destinations. One leads beyond Brahman’s world, a hundred lead to divine abodes and the lower rays lead to rebirth.
 
 ## 1.102
 
 ### Meaning
 
-"Of what nature do these senses operate, and who here is their impeller and controller?" he asks. He replies: "They are of the nature of the Self, for the Self is their impeller—and the apsarases and solar rays by name. Now he enjoys sense-objects through five rays. Who is the Self?" He who has been described with the marks "pure, cleansed, void, tranquil," and so forth, to be grasped by his own signs. For that markless one, this is the sign: just as heat belongs to fire and the most auspicious taste belongs to water—so say some. "Speech, ear, eye, mind, and *prāṇa*"—so say some; "intellect, steadfastness, memory, and wisdom"—so say some. Now these belong to him just as shoots belong to a seed here, or smoke, flame, and sparks to fire. Here they cite: "Just as sparks [issue] from fire and rays from the sun, so indeed *prāṇa* and the rest issue forth again from him in due order." (31)
+He asks, “What gives these active senses their nature? Who is their source here, and who governs them?” The reply comes, “The Self is their nature, for the Self is their source.” Or they are called Apsarases and rays of the sun. Through five rays he consumes the objects of the senses. “Which is the Self?” The one described as pure, cleansed, empty, peaceful and so on, to be grasped by his own signs. Some say that the sign of this signless one is the heat present in fire and the most beneficent essence of water. Others name speech, hearing, sight, mind and breath. Still others say it is intellect, steadfastness, memory and wisdom. These belong to him as the two shoots do to a seed, or smoke, flame and sparks to fire. They cite this verse, “As sparks from fire and rays from the sun, so his vital breath and the rest stream forth here from him again, each in its order.” (31)
 
 ### Explanation
 
-Parallel to *1.40*, this segment summarizes differing views on the empirical signs (*liṅgas*) by which the markless Self is inferred.
+The passage asks how one can recognize what has no distinguishing mark. It reports different answers, pointing first to heat and the essence of water, then to the faculties of sense and mind. The place of the Apsarases, or celestial nymphs, in the opening reply is uncertain.
 
 ## 1.103
 
 ### Meaning
 
-From that very Self indeed all vital breaths, all worlds, all Vedas, all gods, and all beings issue forth; its secret teaching (*upaniṣad*) is "the Truth of truth." Now, just as from a fire kindled with damp fuel distinct clouds of smoke issue forth, so indeed is the out-breathing of this Great Being—namely the Ṛgveda, Yajurveda, Sāmaveda, Atharvāṅgirasa, Itihāsa, Purāṇa, sciences, Upaniṣads, verses, aphorisms, sub-commentaries, and commentaries; all these beings are indeed his alone. (32)
+From this very Self come all vital breaths, all worlds, all Vedas, all gods and all beings. Its secret teaching is “the truth of truth”. As separate clouds of smoke issue from a fire kindled with damp fuel, so this great Being breathes out the Ṛgveda, Yajurveda, Sāmaveda, the lore of Atharvan and Aṅgiras, historical tradition, ancient lore, knowledge, Upaniṣads, verses, aphorisms, further explanations and expositions. All these beings belong to him alone. (32)
 
 ### Explanation
 
-Parallel to *1.41*, this segment echoes *Bṛhadāraṇyaka* 2.1.20 and 2.4.10 on all scriptures and beings issuing like breath from the Great Being.
+The opening shifts from “from this” to “in the Self”. The translation follows the sense of the repeated “from”. The image of smoke rising in separate clouds shows how many kinds of learning issue from a single source. The list includes both sacred texts and the explanations that accompany them.
 
 ## 1.104
 
 ### Meaning
 
-Five-bricked indeed is this fire, the year; its bricks are spring, summer, rains, autumn, and winter. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This is the first piling of Prajāpati; lifting the sacrificer with its hands into the mid-region, it handed him over to Vāyu. *Prāṇa* is Vāyu, *prāṇa* is fire; its bricks are *prāṇa*, *vyāna*, *apāna*, *samāna*, and *udāna*. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This mid-region is the second piling of Prajāpati; lifting the sacrificer with its hands to heaven, it handed him over to Indra. Yonder sun is Indra; this is that fire; its bricks are *Ṛg*, *Yajus*, *Sāman*, *Atharvāṅgirasa*, *Itihāsa*, and *Purāṇa*. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This heaven is the third piling of Prajāpati; with its hands it makes an offering-portion of the sacrificer to the knower of the Self; as the knower of the Self, lifting him up, it handed him over to Brahman. There he becomes joyful and delighted. (33)
+This fire, the year, has five bricks. Its bricks are spring, summer, the rains, autumn and winter. This fire has a head, two wings, a tail and a back. It knows the Person. This is Prajāpati’s first altar layer. Lifting the sacrificer in its hands to the middle realm, it gave him to Vāyu. Breath is Vāyu. Breath is fire. Its bricks are the forward, pervading, downward, equalizing and ascending breaths. This fire has a head, two wings, a back and a tail. It knows the Person. This middle realm is Prajāpati’s second layer. Lifting the sacrificer in its hands to heaven, it gave him to Indra. The sun up there is Indra. This is that fire. Its bricks are verse, sacrificial formula, chant, the lore of the Atharvans and Aṅgirases, traditional narrative and ancient lore. This fire has a head, two wings, a tail and a back. It knows the Person. Heaven is Prajāpati’s third layer. With its hands it cuts a portion of the sacrificer as an offering to the knower of the Self. The knower of the Self lifted him up and gave him to Brahman. There he delights and rejoices. (33)
 
 ### Explanation
 
-Parallel to *1.42*, this segment constructs the three-tiered *Agnicayana* ascent through the seasonal year, the five *prāṇas*, and sacred knowledge to *Brahman*.
+The bird-shaped altar carries the sacrificer up through three layers. The first two have five bricks each. The text names six kinds of lore in the third. The lists clarify several irregular spellings of “tail,” “back” and “lift up.” The translation takes the unusual form *puruṣavidaḥ* as “knows the Person.”
 
 ## 1.105
 
 ### Meaning
 
-The earth is the *Gārhapatya* fire, the mid-region is the *Dakṣiṇāgni*, and heaven is the *Āhavanīya* fire; from this very triad are manifested *Pavamāna*, *Pāvaka*, and *Śuci*, and by this his sacrifice [is constituted]. Since the digestive fire in the belly is indeed the aggregate of *Pavamāna*, *Pāvaka*, and *Śuci*, therefore the fire is to be worshipped, piled, praised, and meditated upon. Taking the oblation, the sacrificer desires to meditate upon the deity: "The golden-colored bird established in the heart and in the sun, the diver-bird, the swan, the showerer of splendor—him we worship in this fire," and he also ponders the meaning of the mantra: "*Tat savitur vareṇyam*"—his *Bharga* is to be meditated upon by one abiding within the intellect, who, meditating here, follows the path of mental peace and places it in the Self alone. Here follow these verses: (1) Just as a fire without fuel subsides in its own source, so by the cessation of mental modifications the mind subsides in its own source. (2) For the mind calmed in its own source, desiring truth and undeluded by sense-objects, the falsehoods that follow the sway of *karma* cease. (3) The mind alone is *saṃsāra*; one should purify it with effort. Whatever one thinks, that one becomes—this is the eternal secret. (4) By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss. (5) If the mind of a living creature were as attached to Brahman as it is to the sphere of sense-objects, who would not be freed from bondage? (6) Mind indeed is declared to be twofold: pure and impure; the impure from contact with desire, the pure devoid of desire. (7) Making the mind thoroughly steady, free from torpor and distraction, when it reaches the state of no-mind, then that is the supreme state. (8) So long is the mind to be restrained in the heart until it reaches dissolution; this is knowledge and this is liberation—all others are mere expansions of books. (9) The bliss gained by a mind whose impurities are washed away by *samādhi* and which is fixed in the Self cannot be described by speech; then it is grasped directly by the inner organ itself. (10) As water in water, fire in fire, or space in space cannot be distinguished, so he whose mind has merged within is completely freed. (11) Mind alone is the cause of bondage and liberation for human beings: attached to sense-objects it leads to bondage; free of objects it is declared to lead to liberation. Therefore, for those who do not maintain the *Agnihotra*, who do not pile the sacrificial fire, who are ignorant, and who do not meditate, the recollection of the space of Brahman's abode is obstructed. Therefore the fire is to be worshipped, piled, praised, and meditated upon.
+Earth is the householder’s fire, the middle realm the southern fire and heaven the fire for offerings. From them come the three fires Pavamāna, Pāvaka and Śuci. In this way his sacrifice takes visible form. The fire in the belly combines these three. So one must sacrifice to fire, build it up, praise it and meditate on it. Taking the offering, the sacrificer wishes to contemplate the deity. “In this fire we worship the golden bird who dwells in the heart and in the sun, the diving bird, the swan who showers light.” He also considers the meaning of the formula “That choice radiance of Savitṛ.” One should meditate on his radiance. The meditator who dwells within the intellect seeks a state of mental peace here and fixes that radiance in the Self alone. These verses follow. (1) As a fire without fuel dies down where it arose, so the mind settles back into its source when its activity ends. (2) When the mind settles back into its source, its desires are true. When sense objects bewilder it, its desires are false and follow the dictates of karma. (3) The mind itself is the cycle of rebirth. Work to purify it. One becomes what one holds in mind. That is the eternal secret. (4) Serenity of mind destroys both good and bad karma. Settled in the Self, the one whose heart is serene enjoys lasting happiness. (5) If a creature’s mind were as absorbed in Brahman as it is in sense objects, who would still be bound? (6) The mind is said to be of two kinds, pure and impure. Contact with desire makes it impure. Freedom from desire makes it pure. (7) Make the mind perfectly still, free of torpor and distraction. When thought itself subsides, that is the highest state. (8) Hold the mind in the heart until it dissolves. This is knowledge and liberation. Other books simply elaborate on this. (9) Words cannot describe the joy of a mind whose stains deep absorption has washed away and which rests in the Self. One grasps it directly with the inner faculty. (10) Who can tell water from water, fire from fire or space from space? One whose mind has merged within in this way is wholly free. (11) Mind alone binds human beings and frees them. Clinging to sense objects, it binds. Free of them, it brings release. Those who neglect the Agnihotra, fail to build the fire altar, lack knowledge or neglect meditation cannot call to mind the space where Brahman dwells. So one must sacrifice to fire, build it up, praise it and meditate on it.
 
 ### Explanation
 
-Parallel to *1.43*, this segment joins the ritual correlation of the three Vedic fires with the eleven mind-purification stanzas and insists on maintaining the *Agnihotra*.
+The three altar fires also burn as one in the belly. The eleven verses turn from tending fire to stilling the mind, then the closing injunction calls for both practices. In the second verse the wording about true desires is compressed. The contrast with false desires under the sway of karma guides the translation.
 
 ## 1.106
 
@@ -1082,127 +1082,127 @@ As in *1.44*, the standalone numeral `३४॥` marks the end of section 6.34 i
 
 ### Meaning
 
-"Salutation to Agni, dweller on earth, rememberer of the world—bestow a world upon this sacrificer! Salutation to Vāyu, dweller in the mid-region, rememberer of the world—bestow a world upon this sacrificer! Salutation to Āditya, dweller in heaven, rememberer of the world—bestow a world upon this sacrificer! Salutation to Brahman, dweller in all, rememberer of all—bestow all upon this sacrificer! By a golden vessel is the face of truth covered; that do you, O Pūṣan, uncover for Viṣṇu, whose law is truth. He who is yonder *Puruṣa* in the sun, that very one am I." This indeed is *Satyadharma*: what is the sun's sunhood, that is the pure, markless *Puruṣa*, a mere portion of the radiance residing within space, which appears as it were in the middle of the sun, in the eye, and in the fire—this is Brahman, this is immortality, this is *Bharga*, this is *Satyadharma*, a mere portion of the radiance residing within space; in the middle of the sun is the immortal whose Soma are the vital breaths, or whose sprouts are these; this is Brahman, this is immortality, this is *Bharga*, this is *Satyadharma*, a mere portion of the radiance residing within space; in the middle of the sun the *Yajus* shines: "Om, waters, light, essence, immortal Brahman, *Bhūḥ, Bhuvaḥ, Svaḥ*, Om." Eight-footed, pure, swan, three-threaded, subtle, imperishable, of twofold nature, blind (blinded by darkness and blinded by light), seeing all, he sees—a mere portion of the radiance residing within space; rising in the middle of the sun, he enters into rays. This is Savitṛ, *Satyadharma*, this is *Yajus*, this is *tapas*, this is fire, this is wind, this is *prāṇa*, this is water, this is the moon, this is bright seed, this is immortal, this is the sphere of Brahman, this is the ocean of light; into that very one the sacrificers merge like salt [in water]. This indeed is oneness with Brahman; here all desires are gathered together. Here they cite: "Like a stream of rays, subtle, driven by wind, he shines within the gods; whoever knows this is a knower, a knower of duality [who resolves it], he is one who has attained the single abode and becomes identical with That. Those [rays] which continually issue upward like drops, like lightning flashes from clouds in the highest heaven—those rays, through abiding in the seat of glory, are like the braided locks of the black-pathed one."
+“Homage to Agni who dwells on earth and remembers the world. Grant this sacrificer a world. Homage to Vāyu who dwells in the middle realm and remembers the world. Grant this sacrificer a world. Homage to the sun who dwells in heaven and remembers the world. Grant this sacrificer a world. Homage to Brahman who dwells in all and remembers all. Grant this sacrificer everything. A golden vessel covers the face of truth. Uncover it, Pūṣan, for Viṣṇu whose law is truth. I am that very Person in the sun.” What makes the sun the sun is this one whose law is truth, the bright Person without distinguishing marks. What appears in the midst of the sun, as it were, in the eye and in fire is only a fraction of the light within space. This is Brahman, this is immortality, this is radiance, this is the one whose law is truth. What lies in the midst of the sun is only a fraction of the light within space, the immortal whose Soma is the vital breaths, or whose sprouts they are. This is Brahman, this is immortality, this is radiance, this is the one whose law is truth. Only a fraction of the light within space shines as the formula in the midst of the sun. “Om. Waters, light, essence, immortality, Brahman. Earth, middle realm, heaven. Om.” The pure swan has eight feet, three threads and two natures. Subtle and imperishable, blind yet kindled by light, he sees all. What rises in the midst of the sun and becomes a ray is only a fraction of the light within space. This is Savitṛ whose law is truth. This is the formula, ascetic heat, fire, wind, breath, water, the moon, bright seed, immortality, the sphere of Brahman and the ocean of light. In that very ocean the sacrificers dissolve like salt. This is oneness with Brahman. Here all desires come together. They quote these lines. “Like streams of rays driven by a fine wind he flashes within the gods. Whoever knows this is a knower, a knower of duality. May he reach the one abode and take on its nature. Like drops they rise ceaselessly, like lightning flashing out of clouds in the highest sky. Dwelling in the seat of glory, those rays resemble the matted hair of the one whose path is black.”
 
 ### Explanation
 
-Parallel to *1.45*, this segment adapts *Īśā Upaniṣad* 15–16 and celebrates the solar *Satyadharma* into which worshippers dissolve like salt in water.
+The first three petitions ask for a world. The fourth asks for everything. The prayer to Pūṣan names Viṣṇu as the one for whom he should uncover truth. The clauses about Soma and sprouts and the swan’s sight have uncertain readings. The black trail in the last verse suggests the path of fire. In the solar formula the translation reads the damaged spelling of “this” by comparison with the refrain.
 
 ## 1.108
 
 ### Meaning
 
-(35) Two indeed are these forms of the light of Brahman: one tranquil and one thriving. Now, of that which is tranquil, space is the support; of that which is thriving, this food is [the support]. Therefore one should sacrifice on the inner altar with mantras, herbs, ghee, meat, sacrificial cakes, boiled rice, and the like, and with the remaining food and drink, regarding one's mouth as the *Āhavanīya* fire—for the thriving of splendor, for conquering pure worlds, and for immortality. Here they cite: "Desiring heaven, one should offer the *Agnihotra*; one conquers Yama's realm by the *Agniṣṭoma*, Soma's realm by the *Ukthya*, the sun's realm by the *Ṣoḍaśin*, self-sovereignty by the *Atirātra*, and the realm of Prajāpati by the *Sattra* extending up to a thousand years." "Just as a lamp stands through the union of wick, vessel, and oil, so these two—Self and the bright solar orb—stand through the application of the inner and the [cosmic] egg." (36)
+(35) Brahman’s light takes two forms. One is still, the other flourishing. Space supports the still form. Food supports the flourishing one. So one should sacrifice within the altar with formulas, herbs, clarified butter, meat, offering cakes, rice cooked in a pot and other offerings. Offer the remaining food and drink in the mouth, taking the mouth to be the offering fire. Do this to increase radiance, win holy worlds and attain immortality. They quote these lines. “Whoever desires heaven should offer the Agnihotra. Through the Agniṣṭoma one wins Yama’s realm, through the recited praise Soma’s realm, through the Ṣoḍaśin the sun’s realm, through the overnight rite sovereignty over oneself, and through a rite lasting as long as a thousand years the realm of Prajāpati. Just as wick, holder and oil together keep a lamp burning, so these two, the Self and the bright one, endure through what is within and the egg.” (36)
 
 ### Explanation
 
-Parallel to *1.46*, this segment balances the silent space-aspect of *Brahman* with ritual and dietary offerings as its thriving (*samṛddha*) aspect.
+The passage places offerings on the altar alongside food and drink taken through the mouth. The final comparison is obscure. The reading *ātmaśucī* in 1.200 suggests the Self and the bright one. The exact relation of the two to the egg is uncertain. Entry 1.200 has the clearer verb *abhiyajati*, “wins by sacrifice.”
 
 ## 1.109
 
 ### Meaning
 
-Therefore let one worship with *Om* this immeasurable light, which is declared threefold: in fire, in the sun, and in *prāṇa*. Now this channel *Annabahu* conveys what is offered in fire to the sun; from it flows the essence which rains down the *Udgītha*; from that come these vital breaths, and from the vital breaths come creatures. Here they cite: "Whatever oblation is offered in fire goes to the sun; the sun rains that down with its rays; thereby food comes into being, and from food is the origin of creatures." Thus indeed it is said: "An oblation properly cast into the fire reaches the sun; from the sun comes rain, from rain food, and thence creatures." (37) One offering the *Agnihotra* pierces the net of greed; thence, cutting away delusion and not yielding to anger, meditating on desirelessness/supreme desire, and piercing the fourfold sheath of Brahman, [one reaches] the supreme space. There, having pierced the solar, lunar, fiery, and *sāttvic* orbs, then pure, one beholds within *sattva* the unmoving, immortal, unfailing, fixed one named Viṣṇu, the supreme abode beyond all, endowed with true desire and omniscience, independent consciousness abiding in its own greatness. Here they cite: "Within the sun abides the moon; within the moon, fire; within the light abides *sattva*; within *sattva* abides the Unfailing (*Acyuta*)."
+Worship this boundless light with the syllable Om. It is said to be threefold, in fire, in the sun and in breath. A channel called Annabahu, “abundant in food,” carries what is offered in fire to the sun. The essence that flowed from it rains down the Udgītha chant. From that come these vital breaths and from them living creatures. They quote this saying. “Whatever is offered in fire, the channel carries to the sun. The sun rains it down with its rays. From that comes food and from food the birth of beings.” So the verse says, “An offering duly cast into fire reaches the sun. From the sun comes rain, from rain food and from food living creatures.” (37) Whoever offers the Agnihotra tears the net of greed. Having cut through delusion, giving no praise to anger and contemplating desire, he breaks through the fourfold net that encloses Brahman and reaches the highest space. There he passes through the spheres of the sun, the moon, fire and lucidity. Now pure, he sees within lucidity the unmoving, immortal, unfailing and constant one called Viṣṇu. This is the abode beyond all, endowed with true desires and knowledge of everything, independent consciousness abiding in its own greatness. They quote this verse. “In the midst of the sun stands the moon. Within the moon is fire. Within light stands lucidity and within lucidity the unfailing one.”
 
 ### Explanation
 
-Parallel to *1.47*, this segment traces the sacrificial rain-cycle and the contemplative ascent through the solar, lunar, fiery, and *sāttvic* spheres to *Acyuta*.
+An offering rises to the sun. Rain returns it to earth as food, from which new creatures are born. The wording about anger is damaged. The four obstacles appear to be greed, delusion, anger and desire. The four spheres that follow lead to the vision of Viṣṇu.
 
 ## 1.110
 
 ### Meaning
 
-Having meditated upon that which is of the measure of the body, of a span, of a thumb, and subtler even than the subtle atom, one goes beyond that to the supreme state; here indeed all desires are gathered together. Here they cite: "Of the measure of a thumb, a span, and a body, like the radiance of a lamp, twofold and threefold indeed—that Brahman, being praised, the great God entered the worlds. Om, salutation to Brahman, salutation!" (6.38) Thus ends the Sixth Prapāṭhaka.
+Having meditated on what measures a body, a span or a thumb and extends even to the minute, one reaches the highest state. Here all desires come together. They quote this verse. “Measuring a thumb, a span and a body, like the glow of a lamp, twofold and threefold, that Brahman receives praise. The great god entered the worlds. Om. Homage to Brahman. Homage!” (6.38) Thus ends the sixth lesson.
 
 ### Explanation
 
-Parallel to *1.48*, this segment closes the Sixth *Prapāṭhaka* (`6.38`) of the second witness with the meditation on the thumb- and span-sized *Puruṣa*.
+The reading *anvayam* suggests a connection even with the minute. Entry 1.202 instead has *aṇum*, giving “finer even than the minute.” The closing lines compare the indwelling presence to lamplight.
 
 ## 1.111
 
 ### Meaning
 
-Prapāṭhaka 7. Agni, the Gāyatrī meter, the Trivṛt *stoma*, the Rathantara *sāman*, spring, *prāṇa*, the lunar mansions, and the Vasus rise in the east; they shine, rain, praise, re-enter, and look through the inner aperture: the inconceivable, formless, profound, enjoyer of *guṇas*, fearless, unwearying, Lord of Yogīs, omniscient, munificent (*magha*), immeasurable, without beginning or end, glorious, unborn, wise, indescribable, creator of all, Self of all, enjoyer of all, ruler of all, innermost core of all. (1) Indra, the Triṣṭubh meter, the Pañcadaśa *stoma*, the Bṛhat *sāman*, summer, *vyāna*, Soma, and the Rudras rise in the south; they shine, rain, praise, re-enter, and look through the inner aperture: without beginning or end, immeasurable, unlimited, not moved by another, independent, markless, formless, of infinite power, supporter, illuminer. (2) The Maruts, the Jagatī meter, the Saptadaśa *stoma*, the Vairūpa *sāman*, the rainy season, *apāna*, Śukra, and the Ādityas rise in the west; they shine, rain, praise, re-enter, and look through the inner aperture: that tranquil, soundless, fearless, sorrowless, blissful, satisfied, firm, unmoving, immortal, unfailing, fixed one named Viṣṇu, the supreme abode beyond all. (3)
+Seventh lesson. Agni, the Gāyatrī meter, the threefold hymn, the Rathantara chant, spring, the forward breath, the lunar mansions and the Vasus rise in the east. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the one beyond thought, formless and deep, who experiences the qualities, who is fear itself, unceasing, lord of yogis, all-knowing, bountiful, immeasurable, without beginning or end, glorious, unborn, wise, indescribable, creator of all, Self of all, enjoyer of all, lord of all and innermost in all. (1) Indra, the Triṣṭubh meter, the fifteenfold hymn, the Bṛhat chant, summer, the pervading breath, Soma and the Rudras rise in the south. They give heat, rain down, sing praise, enter again and look through the inner opening. They see one without beginning or end, immeasurable, unbounded, subject to no other, independent, unmarked, formless, infinite in power, the sustainer who gives light. (2) The Maruts, the Jagatī meter, the seventeenfold hymn, the Vairūpa chant, the rains, the downward breath, Śukra and the Ādityas rise in the west. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the peaceful, soundless one, free from fear and grief, blissful, content, steady, unmoving, immortal, unfailing and constant, called Viṣṇu, the abode beyond all. (3)
 
 ### Explanation
 
-Parallel to *1.49*, this segment opens Prapāṭhaka 7 of the second witness with the eastern, southern, and western cosmic-liturgical ensembles.
+The eastern, southern and western groups all look inward. The sequence after “qualities” is uncertain. This version has *bhaya*, “fear,” and *magha*, “bounty.” Entry 1.203 reads *maya* and *megha*, “cloud.”
 
 ## 1.112
 
 ### Meaning
 
-The Viśvedevas, the Anuṣṭubh meter, the Ekaviṃśa *stoma*, the Vairāja *sāman*, autumn, *samāna*, Varuṇa, and the Sādhyas rise in the north; they shine, rain, praise, re-enter, and look through the inner aperture: inwardly pure, cleansed, void, tranquil, breathless, selfless, endless. (4) Mitra and Varuṇa, the Paṅkti meter, the Triṇava and Trayastriṃśa *stomas*, the Śākvara and Raivata *sāmans*, winter and cool season, *udāna*, the Aṅgirases, and the moon rise upward; they shine, rain, praise, re-enter, and look through the inner aperture: that called *Praṇava*, the leader, of the form of light, free from sleep, free from old age, free from death, free from sorrow. (5) Saturn, Rāhu, Ketu, serpents, *rākṣasas*, *yakṣas*, humans, birds, *śarabhas*, elephants, and the like rise from below; they shine, rain, praise, re-enter, and look through the inner aperture: he who is the wise one, the sustainer, within all, imperishable, pure, cleansed, radiant, forbearing, tranquil. (6)
+All the Gods, the Anuṣṭubh meter, the twenty-onefold hymn, the Vairāja chant, autumn, the equalizing breath, Varuṇa and the Sādhyas rise in the north. They give heat, rain down, sing praise, enter again and look through the inner opening. They see one pure within, cleansed, empty, still, without breath, without an individual self and without end. (4) Mitra and Varuṇa, the Paṅkti meter, the twenty-sevenfold and thirty-threefold hymns, the Śākvara and Raivata chants, early and late winter, the rising breath, the Aṅgirases and the moon rise upward. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the guide called Praṇava, whose form is light, free from sleep, age, death and sorrow. (5) Saturn, Rāhu, Ketu, serpents, demons, yakṣas, humans, birds, śarabha beasts, elephants and others rise from below. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the wise sustainer, present within all, imperishable, pure, cleansed, radiant, forbearing and at peace. (6)
 
 ### Explanation
 
-Parallel to *1.50*, this segment completes the directional hymns for the north, zenith, and nadir.
+The northern group and the groups above and below complete the six directions. They all look through the same inner opening, even the humans, animals and spirits rising from below.
 
 ## 1.113
 
 ### Meaning
 
-This indeed is the Self within the heart, subtler than the subtle, kindled like fire, of all forms; all this is his food, and in him are woven these creatures. This Self is free from evil, free from old age, free from death, free from sorrow, free from doubt, free from fetters, of true resolve, of true desire. He is the Supreme Lord, he is the overlord of beings, he is the protector of beings, he is the bridge and sustainer. He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, Ruler, Acyuta, Viṣṇu, Nārāyaṇa. He who is in fire, he who is in the heart, and he who is in yonder sun—he is one. To you, of all forms, abiding in the true space, salutation! (7)
+This is the subtle Self within the heart, like a blazing fire, taking every form. All this is his food. All these creatures are woven into him. Evil has left this Self. He is free of age, death, sorrow, doubt and bonds. His resolves come true, his desires come true. He is the supreme lord. He rules beings and guards them. He is the bridge that holds them apart. This very Self is Īśāna, Śambhu, Bhava, Rudra, Prajāpati, maker of all, the golden embryo, truth, life breath, the swan, the ruler, Acyuta, Viṣṇu and Nārāyaṇa. He who is in fire, he who is here in the heart and he who is there in the sun are one. Homage to you who take every form and dwell in true space. (7)
 
 ### Explanation
 
-Parallel to *1.51*, this segment celebrates the *Dahara* Self in the heart as identical with the cosmic Lord and solar *Puruṣa*.
+After naming the Self as protector and ruler, the speaker addresses him directly. The same one is visible in fire, present in the heart and shining in the sun.
 
 ## 1.114
 
 ### Meaning
 
-Now here are the obstacles to knowledge, O King! This indeed is the source of the net of delusion, namely that those unworthy of heaven [consort] with those worthy of heaven; though told earlier of the enclosure of heaven, they cling below to the thicket. Now there are others who are always merry, always wandering abroad, always begging, always living by crafts; and others who beg in towns, who officiate for those unfit for sacrifice, who have Śūdras as disciples, and Śūdras who are learned in the scriptures; and others who are rogues, matted-hair ascetics, actors, mercenaries, wanderers, stage-performers, and those fallen in royal service; and others who, putting forward the pretext of *yakṣas*, *rākṣasas*, hosts of *bhūtas*, *piśācas*, serpents, planetary spirits, and the like, say "we appease them"; and others who vainly wear ochre robes, earrings, or skulls (*Kāpālikas*); and others who wish to stand against Vedic followers by means of vain reasoning, false examples, trickery, and sleight of hand. With them one should not dwell together: they are manifestly thieves and unfit for heaven. Thus indeed it is said: "Deceived by the tricks of the doctrine of non-Self (*nairātmyavāda*) and by false examples and arguments, the world does not know what is the difference between the Veda and [other] knowledge." (8)
+Now, king, hear the obstacles to knowledge. The net of delusion springs from keeping company with those unfit for heaven. Even when shown the enclosure of heaven ahead, they cling to a clump of grass below. Some are always making merry, always away from home, always begging or always living by a craft. Others beg in towns, solicit those unfit for sacrifice, take Śūdras as pupils or are themselves Śūdras learned in scripture. Others are rogues, matted-haired ascetics, actors, hired fighters, wandering renunciants, stage performers, men fallen in royal service and the like. Others bring up yakṣas, rākṣasas, hosts of spirits, ghouls, serpents and possessing spirits, saying, “We appease them.” Others wear ochre robes and earrings in vain or carry skulls. Still others seek a place among followers of the Veda through empty arguments, examples, trickery and conjuring. Do not live with them. They are plainly thieves, unfit for heaven. So the verse says, “Led astray by the tricks of those who teach that there is no Self, by false examples and arguments, the world does not know what distinguishes the Veda from knowledge.” (8)
 
 ### Explanation
 
-Parallel to *1.52*, this segment repeats the catalogue of *jñānopasargas*—heterodox teachers, *nairātmyavāda* proponents, *Kāpālikas*, spirit-exorcists, and social transgressors of Vedic norms.
+The speaker condemns these groups as obstacles to knowledge, explicitly including Śūdras learned in scripture and teachers who accept them as pupils. The opening image of the enclosure and the final phrase about Veda and knowledge are difficult to construe. The warning against living with these people trails off in the Sanskrit.
 
 ## 1.115
 
 ### Meaning
 
-Bṛhaspati indeed, having become Śukra, created this false knowledge (*avidyā*) for the security of Indra and the destruction of the *Asuras*. By it they declare the auspicious to be inauspicious and the inauspicious to be auspicious; they say, "Let there be meditation upon a law destructive of the Vedas and scriptures!" Therefore let one not meditate upon it; otherwise it is barren, its fruit is mere sensual pleasure, like that of one fallen from good conduct—it is not to be undertaken. Thus indeed it is said: "Far apart and divergent are these two, leading in opposite directions: what is known as *avidyā* and what is known as *vidyā*. I consider Naciketas to be desirous of knowledge; the many desires do not tear you away." "He who knows both *vidyā* and *avidyā* together, crossing over death by *avidyā*, attains immortality by *vidyā*." "Dwelling in the midst of ignorance, thinking themselves wise and learned, fools go round and round, staggering, like the blind led by the blind." (9)
+Bṛhaspati took the form of Śukra and created this ignorance to protect Indra and destroy the Asuras. Under its influence people call what is auspicious inauspicious and what is inauspicious auspicious. They say, “Let us contemplate a law that injures the Veda and the other scriptures.” Therefore one should not speak of this teaching. It is barren. Its only fruit is pleasure, like that of someone fallen from good conduct. One should not undertake it. So it is said, “These two are far apart, opposed, pointing in different directions, ignorance and what is known as knowledge. I take Naciketas to be seeking knowledge. Many desires fail to tempt you.” “Whoever knows knowledge and ignorance together crosses death by ignorance and attains immortality by knowledge.” “Enveloped in ignorance, thinking themselves wise and learned, fools stagger round and round like blind people led by someone blind.” (9)
 
 ### Explanation
 
-Parallel to *1.53*, this segment attributes anti-Vedic doctrines to Bṛhaspati's deception of the *Asuras* and cites the *Kaṭha*, *Īśā*, and *Muṇḍaka* stanzas on *vidyā* and *avidyā*.
+The passage first presents ignorance as a weapon Bṛhaspati used against the Asuras. It then quotes three different accounts. The middle verse gives ignorance a role in crossing death. The last verse describes the plight of those trapped in it.
 
 ## 1.116
 
 ### Meaning
 
-Both the *Devas* and the *Asuras*, desiring the Self, went into the presence of Brahmā. Bowing to him, they said: "Venerable Sir, we are desirous of the Self; tell it to us!" Then, meditating for a long time, he thought: "Of a different mind indeed are these *Asuras*." Therefore something different was told to them. Upon that these fools subsist—clinging, striking down the boat, speaking falsehoods, seeing the false as true as in a magician's trick. Therefore what is declared in the Vedas, that is true; upon what is spoken in the Vedas the wise subsist. Therefore a Brāhmaṇa should not study what is non-Vedic; this should be the purpose. (10)
+The gods and Asuras who sought the Self went to Brahmā. They bowed to him and said, “Venerable one, we seek the Self. Tell us about it.” After long reflection he thought, “These Asuras have a different cast of mind.” So he told them something different. These fools live by it. They cling, strike at the boat and proclaim falsehood. They see the false as true, as in a conjuring trick. What the Vedas declare, then, is true. Those who know live by what the Vedas say. Therefore a Brahmin should not study what lies outside the Veda. That would be the meaning. (10)
 
 ### Explanation
 
-Parallel to *1.54*, this segment explains false teaching as what Brahmā imparted to the *Asuras* and restricts a Brāhmaṇa's study to the Veda.
+The story accounts for a rival teaching by saying that Brahmā gave the Asuras a different answer. The wording translated as “strike at the boat” is uncertain. The passage does not specify what the boat represents.
 
 ## 1.117
 
 ### Meaning
 
-This indeed is that form of the sky contained within space, namely the supreme light; that is declared threefold—in fire, in the sun, and in *prāṇa*. This indeed is that form of the sky contained within space, namely this syllable *Om*. By this very one it awakens, rises, and breathes upward continually; it is the support of the meditation on Brahman. Here indeed in the moving space, ascending as it were from branch to branch, following from trunk to trunk—like one casting salt into water, like the warmth of ghee, like the expansion of the meditator—it is thus. Here they cite: "Now why is it called *vaidyuta* (lightning-like)? Because as soon as it is uttered, it illuminates the entire body. Therefore with *Om* let one worship this immeasurable light." (1) "This *Puruṣa* of the eye who abides in the right eye is Indra, and his wife abides in the left eye. (2) Their union takes place in the cavity within the heart; their food is that lump of blood. (3) There is a channel extending from the heart and established in this eye; that *nāḍī* of theirs, *Sāraṇī*, though one, becomes twofold for the two [eyes]. (4) The mind strikes the bodily fire; that impels the wind; and the wind, moving in the chest, generates a deep tone."
+The true form of the sky enclosed in space is the highest light. It is described in three places, in fire, in the sun and in breath. The true form of the sky enclosed in space is this syllable Om. Through this alone it wakes, rises and breathes out continually. It supports thought of Brahman. Here in the moving air, in the sky, it rises along a branch and passes from trunk to trunk. It is like a person scattering salt in water, like the warmth of clarified butter, like the expansion of one who meditates. They quote these lines. “Why is it called lightning? Because the instant it is uttered it lights up the whole body. So worship this boundless light with Om.” (1) The person of sight who stands in the right eye is Indra. His wife stands in the left eye. (2) The two meet in the hollow within the heart. Here the very lump of blood is the light of them both. (3) From the heart a passage extends as far as this eye. It is the channel of the two, one conduit that divides in two. (4) The mind strikes the fire in the body. The fire sets air in motion. Moving in the chest, the air produces a low tone.
 
 ### Explanation
 
-Parallel to *1.55*, this segment unites the *vaidyuta* (*Om*) meditation with *Bṛhadāraṇyaka* 4.2.2–3 and the physiological origin of speech.
+The speaker identifies the highest light with Om. The sequence of images after the mention of breath is difficult to construe. The Sanskrit here reads *tejas*, “light” or “brilliance.” It identifies the light of the pair with the mass of blood in the heart. The paired figures in the eyes are linked by a single branching channel.
 
 ## 1.118
 
 ### Meaning
 
-"(5) Through the union of space and fire, joined in the heart, it is subtler than the subtle; in the throat it is two-atom; and at the tip of the tongue know it to be three-atom, coming forth as the alphabet (*mātṛkā*)—so they say. (6) Seeing, he does not see death, nor disease, nor suffering; seeing all, the seer obtains all in every way. (7) The waking, the dream-wandering, the deep-sleeper, and that which is beyond the deep-sleeper—these four are its divisions; among them, the Fourth (*Turya*) is greater. (8) With one foot Brahman moves in the three, and with three feet in the higher. For the sake of experiencing truth and falsehood, the Great Self assumes a twofold state, assumes a twofold state." (11) Thus ends the Seventh Prapāṭhaka. "Om, may my limbs grow vigorous"—thus the peace chant. Thus ends the Maitrāyaṇī Upaniṣad.
+(5) Joined to the fire of churning in the heart, the sound is finer than the minute. In the throat it measures two minute units. Know that at the tip of the tongue it measures three. Once it comes forth, they say, it has the measure of a syllable. (6) The one who sees sees neither death nor illness nor suffering. Seeing, he sees everything. He attains everything in every way. (7) There is the one who sees through the eyes, the one who wanders in dreams, the sleeper and the one beyond the sleeper. These are his four divisions. The fourth is greater than the others. (8) Brahman moves on one foot in the three and on three feet in the higher state. To experience truth and falsehood the great Self becomes two. The great Self becomes two. (11) Thus ends the seventh lesson. “Om. May they grow strong.” So begins the peace invocation. Thus ends the Maitrāyaṇī Upaniṣad.
 
 ### Explanation
 
-Parallel to *1.56*, this segment closes the second textual witness with the *mātṛkā* speech-formation, the four states culminating in *Turya*, and the closing *Śāntipāṭha* colophon.
+The first compound, *khajāgni*, is obscure. The rendering takes *khaja* in the sense of churning. The verse follows sound from the heart into the throat. The line continues the count of minute units. The word *mātṛka* appears to give the measure of the sound once spoken. The final verses distinguish the four states and repeat the closing declaration about the great Self.
 
 ## 1.119
 
 ### Meaning
 
-A general Upaniṣad of the Sāmaveda. Through awakening solely to Brahman, joined with devotion born of dispassion (*vairāgya*), the threefold splendor (*mahaḥ*)—that state to which the sages go—am I.
+A general Upaniṣad of the Sāmaveda. I am that threefold radiance, the goal the sages reach through awakening to Brahman alone, with devotion born of dispassion.
 
 ### Explanation
 
@@ -1212,7 +1212,7 @@ This segment opens the third, finely segmented textual witness in the Wikisource
 
 ### Meaning
 
-Om. May my limbs, speech, vital breath (*prāṇa*), eye, ear, and also strength and all the senses grow vigorous. All is the Brahman of the Upaniṣads. May I not deny Brahman; may Brahman not deny me. Let there be no denial; let there be no denial on my part. When I am devoted to that Self, may those virtues (*dharmas*) taught in the Upaniṣads abide in me; may they abide in me!
+Om. May my limbs grow strong, and my speech, breath, sight, hearing, strength and all my senses. All is Brahman as taught in the Upaniṣads. May I never reject Brahman. May Brahman never reject me. Let there be no rejection. Let there be none on my part. May the virtues taught in the Upaniṣads abide in me as I devote myself to that Self. May they abide in me.
 
 ### Explanation
 
@@ -1222,27 +1222,27 @@ Here the body of the *Sāmavedic* peace invocation (*Śāntipāṭha*) stands as
 
 ### Meaning
 
-Om. Peace, peace, peace. Maitrāyaṇī, Kauṣītaki, Bṛhajjābāla, Tāpanī, Kālāgnirudra, Maitreyī, Subāla, Kṣurikā, Mantrikā.
+Om. Peace, peace, peace. Maitrāyaṇī, Kauṣitakī, Bṛhajjābāla, Tāpanī, Kālāgnirudra, Maitreyī, Subāla, Kṣura and Mantrikā.
 
 ### Explanation
 
-This segment joins the threefold *śānti* closing of the invocation with the mnemonic cataloguing stanza listing nine Upaniṣads of the *Muktika* canon.
+The three calls for peace close the invocation. A mnemonic verse follows with the names of nine Upaniṣads. The eighth name here reads Kṣura.
 
 ## 1.122
 
 ### Meaning
 
-Om. A king named Bṛhadratha, having established his eldest son in the kingdom and considering this body to be impermanent, attained dispassion and went forth into the forest. There, undertaking supreme austerity (*tapas*), he stood with raised arms gazing at the sun. At the end of a thousand [days], the knower of the Self, the Venerable Śākāyanya, came near him like a smokeless fire burning as it were with radiance, and said to the king: "Arise, arise, choose a boon!" Bowing to him, the king spoke: "Venerable Sir, I am not a knower of the Self; you are a knower of reality. We hear [that you are so]; therefore tell it to us." [Śākāyanya replied:] "This was formerly set forth as impossible; O descendant of Ikṣvāku, do not ask this question—choose other desired things!" Touching the feet of Śākāyanya, the king uttered this verse (*gāthā*): (1.1)
+Om. A king named Bṛhadratha installed his eldest son on the throne. Seeing that this body does not last, he lost his taste for worldly life and went into the forest. There he undertook severe austerity, standing with arms raised and gazing at the sun. At the end of a thousand, a sage came up to him, blazing with light like a smokeless fire. It was the venerable Śākāyanya, a knower of the Self. He told the king, “Rise, rise! Choose a boon.” The king bowed and replied, “Venerable sir, I do not know the Self. We hear that you know the truth. Tell us.” “You have already made your choice. It is impossible. Descendant of Ikṣvāku, do not ask this question. Choose something else you desire.” Touching Śākāyanya’s feet, the king recited this stanza. (1.1)
 
 ### Explanation
 
-Numbered `1.1` in this segmented witness, this prose frame introduces King Bṛhadratha's renunciation, solar austerity, and refusal of ordinary boons in favor of Self-knowledge from Śākāyanya.
+The king installs his son and undertakes an austerity facing the sun. The text gives the number one thousand without specifying a unit of time. The wording of the sage’s first refusal is compressed and its precise sense uncertain.
 
 ## 1.123
 
 ### Meaning
 
-"Venerable Sir, in this foul-smelling, pithless body, a mere conglomerate of feces, urine, wind, bile, and phlegm, defiled by bone, skin, sinew, marrow, flesh, semen, blood, mucus, and tears—what use are the enjoyments of desire?" (1.2)
+“Venerable sir, what use is the gratification of desire in this foul-smelling, insubstantial body? Bone, skin, sinew, marrow, flesh, semen, blood, mucus and tears defile it. It is a mass of excrement, urine, wind, bile and phlegm.” (1.2)
 
 ### Explanation
 
@@ -1252,7 +1252,7 @@ Verse `1.2` voices Bṛhadratha's unvarnished disgust with the anatomical tissue
 
 ### Meaning
 
-"In this body, struck down by lust, anger, greed, fear, despondency, envy, separation from the beloved, union with the unpleasant, hunger, thirst, old age, death, disease, sorrow, and the like—what use are the enjoyments of desire?" (1.3)
+“What use is the gratification of desire in this body, stricken by lust, anger, greed, fear, despair, envy, separation from what one loves, contact with what one hates, hunger, thirst, old age, death, disease, grief and the like?” (1.3)
 
 ### Explanation
 
@@ -1262,7 +1262,7 @@ Verse `1.3` complements the anatomical critique of `1.2` with a catalogue of emo
 
 ### Meaning
 
-"And we see all this as perishable, like these gnats, mosquitoes, and the like, and like grass that springs up only to perish." (1.4)
+“We see that all this will perish. Biting flies, mosquitoes and the like spring up only to die, like grass.” (1.4)
 
 ### Explanation
 
@@ -1272,17 +1272,17 @@ Verse `1.4` generalizes impermanence across ordinary organic life, likening phen
 
 ### Meaning
 
-"And what of these? Even others—great bowmen and universal monarchs such as Sudyumna, Bhūridyumna, Indradyumna, Kuvalayāśva, Yauvanāśva, Vadhryaśva, Aśvapati, Śaśabindu, Hariścandra, Ambarīṣa, Nanaktu, Saryāti, Yayāti, Anaraṇya, Ukṣasena, Uttama, Marutta, Bharata, and other kings—before the very eyes of their kinsmen abandon their vast royal fortune and depart from this world to the next." (1.5)
+“But why speak of these? Consider others, great archers and universal rulers. Sudyumna, Bhūridyumna, Indradyumna, Kuvalayāśva, Yauvanāśva, Vaddhiyāśva, Aśvapati, Śaśabindu, Hāriścandra, Ambarīṣa, Nanūkta, Svayāti, Yayāti, Anaraṇya, Ukṣasena, Uttha, Marutta, Bharata and other kings leave their great wealth behind and depart from this world to the next as their kinsmen look on.” (1.5)
 
 ### Explanation
 
-Verse `1.5` invokes a canonical list of illustrious Vedic and epic kings to demonstrate that royal sovereignty and martial glory afford no protection against death.
+The kings leave their wealth behind in full view of their relatives. The spellings of several names in this continuous list are uncertain, particularly Vaddhiyāśva and the sequence from Nanūkta to Uttha.
 
 ## 1.127
 
 ### Meaning
 
-"And what of these? Even others—gandharvas, asuras, yakṣas, rākṣasas, hosts of bhūtas, piśācas, serpents, planetary spirits, and the like—we see their destruction!" (1.6)
+“But why speak of these? We see others come to an end too, the gandharvas, asuras, yakṣas, rākṣasas, hosts of spirits, piśācas, serpents, possessing powers and others.” (1.6)
 
 ### Explanation
 
@@ -1292,11 +1292,11 @@ Verse `1.6` extends mortality and cessation beyond human kings to celestial musi
 
 ### Meaning
 
-"And what of these? Even more: the drying up of great oceans, the collapsing of mountain peaks, the wavering of the pole star, the uprooting or sinking of trees, the shifting of the earth from its place, and the downfall of the gods! In such a round of existence (*saṃsāra*) as this—where I think 'I am this' and 'that is mine'—what use are the enjoyments of desire, by which one who relies on them is seen returning here again and again? You ought to rescue me! In this *saṃsāra* I am like a frog in a blind well; O Lord, you are our refuge, you are our refuge!" (1.7)
+“But why speak of these? Consider still others. The great oceans dry up, mountains fall, the pole star moves, trees stand, the earth sinks and the gods leave their stations. Here am I in such a round of rebirth. What use is the gratification of desire when we see those who depend on it return here again and again? You must lift me out. In this round of rebirth I am like a frog in a dark well. Venerable sir, you are our refuge, you are our refuge!” (1.7)
 
 ### Explanation
 
-Verse `1.7` culminates in cosmic dissolution, diagnoses ego-identification (*so 'ham*) as the trap of repeated rebirth, and pleads for rescue via the simile of a frog in a dark, abandoned well (*andhodapāna*).
+The phrase about trees reads “standing”, an unusual item in this list of upheavals. The next two phrases describe the earth sinking and the gods leaving their stations. The king compares his own plight to a frog trapped in a dark well.
 
 ## 1.129
 
@@ -1312,17 +1312,17 @@ This standalone colophon closes the First *Prapāṭhaka* in the third segmented
 
 ### Meaning
 
-Then the Venerable Śākāyanya, well pleased, said to the king: "Great King Bṛhadratha, foremost banner of the Ikṣvāku race, your purpose is accomplished; you are renowned by the name Marut. Indeed, this is your Self." "Which one, Venerable Sir, is to be described?" To him he spoke thus: (2.1)
+Śākāyanya was delighted. He said to the king, “Great King Bṛhadratha, son of one who stood at the head of Ikṣvāku’s line like a banner, you have done what you had to do. You are renowned by the name Marut. This indeed is your Self.” “Which one, venerable sir, will you describe?” He answered him. (2.1)
 
 ### Explanation
 
-Verse `2.1` opens the Second *Prapāṭhaka* as Śākāyanya affirms Bṛhadratha's readiness and prompts the king's inquiry into the nature of the Self.
+The compound linking descent, the head of a banner and the line of Ikṣvāku is difficult to construe. Śākāyanya praises the king for accomplishing his task, and the king asks him to identify the Self.
 
 ## 1.131
 
 ### Meaning
 
-"He who, rising upward without external support, trembling yet untrembling, drives away darkness—he is the Self," said the Venerable One. "And that serene clarity (*samprasāda*) which, rising up from this body and attaining the supreme light, manifests in its own form—this is the Self," he said; "this is the immortal, the fearless, this is Brahman." (2.2)
+“The one who rises on an external support, trembling yet unshaken, and drives away darkness is the Self,” the sage said. “And the serene one who rises from this body, reaches the highest light and manifests in his own form is the Self. This is immortal, free from fear. This is Brahman.” (2.2)
 
 ### Explanation
 
@@ -1332,7 +1332,7 @@ Verse `2.2` identifies the Self with both the inner darkness-dispelling principl
 
 ### Meaning
 
-"Now indeed, O King, this knowledge of Brahman—or knowledge of all the Upaniṣads—was expounded to us by the Venerable Maitreya; I shall tell it to you. It is heard of the Vālakhilyas, free from evil, of fierce radiance, and chaste (*ūrdhvaretas*), that they asked Prajāpati: 'Venerable Sir, this body is unconscious like a cart. Whose is this greatness, transcending the senses, by which such a thing as this has been established as if conscious, and who is its impeller? Venerable Sir, tell us this.'" To them he spoke: (2.3)
+“O king, the venerable Maitreya explained this knowledge of Brahman, the knowledge of all the Upaniṣads, to us. I shall pass it on to you. We hear of the Vālakhilyas, free from evil, fierce in radiance, who held their seed upward. They said to Prajāpati, ‘Venerable sir, this body has no more awareness than a cart. What being beyond the senses has such power that he has made this body seem conscious? Who sets it in motion? Tell us, venerable sir.’ He answered them.” (2.3)
 
 ### Explanation
 
@@ -1342,27 +1342,27 @@ Verse `2.3` introduces the lineage of Maitreya and frames the Vālakhilyas' foun
 
 ### Meaning
 
-"He who is indeed heard of in scripture as standing above speech—this very one is pure, cleansed, void, tranquil, breathless, without an overlord (or selfless), endless, imperishable, firm, eternal, unborn, independent, abiding in his own greatness; by him this body has been established as if conscious, and he is its impeller." They said: "Venerable Sir, how has such a thing as this been established as if conscious, and how is he its impeller, when he is without desire?" To them he spoke: (2.4)
+“The very one we hear of as standing above speech is pure, cleansed, empty and tranquil. He is the life breath, subject to no master, boundless, imperishable, steadfast, eternal, unborn and independent. He rests in his own greatness. He has made this body seem conscious and sets it in motion.” They asked, “Venerable sir, how can one who desires nothing make this body seem conscious and set it in motion? How?” He answered them. (2.4)
 
 ### Explanation
 
-Verse `2.4` characterizes the supreme Self with apophatic epithets and raises the paradox of how a desireless (*aniccha*) reality animates the physical body.
+The text calls the Self the life breath. The irregular word *anīśatmā* is rendered tentatively as “subject to no master” in light of *svatantra*, independent.
 
 ## 1.134
 
 ### Meaning
 
-"This subtle, ungraspable, unseen one, known as *Puruṣa*, enters here intentionally with a portion (*aṃśa*), just as one awakens a sleeping person intentionally. Now, that which is indeed his portion is this mere consciousness (*cetanamātra*), the knower of the field (*kṣetrajña*) in every person, characterized by intention, determination, and ego-sense, Prajāpati, the all-pervading. By that conscious one this body is established as if conscious, and he is its impeller." They said: "Venerable Sir, how does one such as him act through a portion?" To them he spoke: (2.5)
+“This subtle, imperceptible, invisible one called Puruṣa acts here by design through a portion of himself, just as one deliberately wakes someone fast asleep. This portion is consciousness alone, the knower of the field in each person. His marks are intention, resolve and the sense of ‘I’. He is Prajāpati, the all-seeing. This conscious one has made the body seem conscious and sets it in motion.” They asked, “Venerable sir, how does such a being act through a portion?” He answered them. (2.5)
 
 ### Explanation
 
-Verse `2.5` resolves the paradox via *aṃśa* ("portion"): pure consciousness enters each organism as *kṣetrajña*, associated with the three mental operations of *saṅkalpa*, *adhyavasāya*, and *abhimāna*.
+The portion active in each individual knows that person’s field of experience. “All-seeing” is a tentative reading of the unusual epithet *viśvakṣa*.
 
 ## 1.135
 
 ### Meaning
 
-"Prajāpati indeed stood alone in the beginning. Alone, he did not delight. Reflecting on himself, he created many creatures. He saw them standing inert like posts, awakened only to his own being yet without breath. He did not delight. He thought: 'Let me enter within them to awaken them.' Making himself like wind, he entered within. Being one, he did not enter [as one]; dividing himself fivefold, he is called *prāṇa*, *apāna*, *samāna*, *udāna*, and *vyāna*." (2.6)
+“In the beginning Prajāpati stood alone. Alone he found no joy. He contemplated himself and created many creatures. He saw them standing like posts, awakened only to his own self and without breath. He found no joy. He thought, ‘Let me enter them to wake them.’ He made himself like wind and entered them. He did not enter as one. He divided himself into five and is called prāṇa, apāna, samāna, udāna and vyāna.” (2.6)
 
 ### Explanation
 
@@ -1372,7 +1372,7 @@ Verse `2.6` narrates Prajāpati's creative reflection and wind-like entry into i
 
 ### Meaning
 
-"Now, that which moves upward is indeed *prāṇa*; that which moves downward is *apāna*; that which deposits the coarsest essence of food into *apāna* and conducts the subtlest equally into every limb is *samāna*; that which belches forth and swallows down what is drunk and eaten is *udāna*; and that by which these channels are pervaded is *vyāna*." (2.7)
+“The breath that rises is prāṇa. The one that moves downward is apāna. The one that deposits the coarsest part of the food in apāna and distributes the finest evenly to every limb is samāna. The one that brings up and swallows what one has drunk and eaten is udāna. The one that fills these channels is vyāna.” (2.7)
 
 ### Explanation
 
@@ -1382,27 +1382,27 @@ Verse `2.7` defines the physiological functions of the five vital airs governing
 
 ### Meaning
 
-"Now *upāṃśu* surpasses *antaryāma*, and *antaryāma* surpasses *upāṃśu*; in the interval between these two is heat, like the heat of a month; that is *Puruṣa*. And he who is *Puruṣa* is *Agni Vaiśvānara*. Elsewhere also it is said: 'This *Agni Vaiśvānara* is the inner *Puruṣa* by whom this food that is eaten is digested; of him there is this sound which one hears upon covering the two ears; when he is about to depart, one does not hear this sound.'" (2.8)
+“Upāṃśu overcomes Antaryāma, and Antaryāma overcomes Upāṃśu. Between the two is heat, heat like that of a month. That is the Person. The Person is the fire Vaiśvānara. Elsewhere too it is said, ‘This fire Vaiśvānara is the boundless Person who digests the food one eats. His is the sound one hears on closing both ears. When he is about to depart, one no longer hears the sound.’” (2.8)
 
 ### Explanation
 
-Verse `2.8` correlates the alternating Soma-ritual vessels (*upāṃśu* and *antaryāma*, symbolizing breaths) with the inner bodily heat of *Puruṣa* as *Agni Vaiśvānara*, quoting *Bṛhadāraṇyaka* 5.9.1.
+The names Upāṃśu and Antaryāma recall two Soma cups. The verb describing their relation is irregular here. “Like that of a month” follows *māsavat*, though the force of the comparison is unclear. The text identifies the heat between them with the Person and the fire that digests food. It gives the sound heard with closed ears as a sign of that fire.
 
 ## 1.138
 
 ### Meaning
 
-"He, having divided himself fivefold, is placed in the secret cave [of the heart], consisting of mind, having *prāṇa* as his body, of manifold forms, of true resolve, the Self. Standing within the heart of this [creature] and feeling unfulfilled, he thought: 'Let me enjoy objects.' Having pierced these openings [of the senses], he rose up and enjoys objects through five rays—the organs of perception. These are his rays; the organs of action are his horses; the body is the chariot; the mind is the charioteer; the whip consists of *prakṛti*. Driven indeed by that whip, this body revolves like a potter's wheel; and at death this body is not established as conscious—he is its impeller." (2.9)
+“Having divided himself fivefold, he lies hidden in the cave. Mind is his substance, breath his body. He has many forms and his resolve comes true. He is the Self. Standing within the heart of this creature, he felt his purpose was still unfulfilled. He thought, ‘Let me enjoy objects.’ He pierced these openings of his own, rose up and consumed the objects of sense through five rays. These organs of perception are his reins. The organs of action are his horses, the body his chariot, the mind his driver and primal nature his whip. Driven by it the body turns like a wheel. At death this body no longer appears conscious. He is the one who moves it.” (2.9)
 
 ### Explanation
 
-Verse `2.9` maps the senses, body, mind, and *prakṛti* onto the Vedic chariot allegory, depicting the five *buddhīndriyas* as rays through which the *Puruṣa* perceives external objects.
+The word *raśmi* carries two senses. The organs of perception reach objects like rays and act as reins in the image of a chariot. The other set of organs, those of action, serve as horses.
 
 ## 1.139
 
 ### Meaning
 
-"This Self, as though brought under control, as though overcome by bright and dark fruits of action, wanders through body after body; being unmanifest, subtle, invisible, ungraspable, and free from possessiveness, though unstable in appearance and a non-doer, he abides as if a doer." (2.10)
+“This Self moves from body to body as though under another’s control, as though overcome by the bright and dark fruits of action. Unmanifest, subtle, invisible, beyond grasp and free of any sense of ‘mine’, he has no fixed abode. Though he does no deed, he appears to act.” (2.10)
 
 ### Explanation
 
@@ -1412,7 +1412,7 @@ Verse `2.10` distinguishes the true *Puruṣa*—an unmanifest, unpossessive non
 
 ### Meaning
 
-"He is pure, firm, unmoving, untainted, unagitated, desireless, abiding like a spectator, enjoying his own deeds, having veiled himself with a garment made of the *guṇas*—so he abides, so he abides." (2.11) Thus ends the Second Prapāṭhaka.
+“Pure, steadfast, unmoving, unstained, undisturbed and free of longing, he stands like a spectator. He experiences the consequences of his own deeds and hides himself under a cloth made of the qualities of nature. So he abides, so he abides.” (2.11) Thus ends the Second Prapāṭhaka.
 
 ### Explanation
 
@@ -1422,7 +1422,7 @@ Verse `2.11` concludes the Second *Prapāṭhaka* with the image of the witness-
 
 ### Meaning
 
-They said: "Venerable Sir, if you thus point out the greatness of this Self, then who is that other, lower self who, overcome by bright and dark fruits of action, enters good or evil wombs and wanders in a downward or upward course, overcome by the pairs of opposites?" To them he spoke: (3.1)
+They asked, “Venerable sir, if such is the greatness you ascribe to this Self, who is this other self? Overcome by the bright and dark fruits of action, it enters a good or bad womb. Driven by opposing forces, it wanders downward or upward. Which self is this?” He answered them. (3.1)
 
 ### Explanation
 
@@ -1432,17 +1432,17 @@ Verse `3.1` opens the Third *Prapāṭhaka* as the Vālakhilyas ask who undergoe
 
 ### Meaning
 
-"There is indeed another, lower self called the elemental self (*bhūtātman*), who, overcome by bright and dark fruits of action, enters good or evil wombs and wanders in a downward or upward course, overcome by the pairs of opposites. Here is its explanation: the five subtle elements (*tanmātras*) are designated by the word *bhūta*, and the five gross elements (*mahābhūtas*) are designated by the word *bhūta*. Now, their aggregate is called the body, and he who is said to be in the body is called the *bhūtātman*. And its [true] Self is like a drop of water on a lotus leaf. Overcome by the *guṇas* of *prakṛti*, and through being overcome, it falls into delusion; because of delusion, it does not see the Lord, the Blessed One abiding within itself, who causes action. Satisfied by the floods of the *guṇas*, befouled, unsteady, fickle, greedy, full of longing, and agitated, it falls into egoism, thinking 'I am this' and 'this is mine.' Thus binding itself by itself like a bird in a net, overcome by the after-fruits of what it has done, it wanders about." (3.2)
+“There is indeed another, lower self, the elemental self. Overcome by the bright and dark fruits of action, it enters a good or bad womb. Driven by opposing forces, it wanders downward or upward. Here is the explanation. The word *bhūta* designates the five subtle elements and also the five great elements. Their aggregate is called the body. What is called the body is called the elemental self. Its Self is like a drop on a lotus. The qualities of nature overpower the elemental self and bewilder it. In its confusion it fails to see the blessed lord within who causes action. Sated by floods of these qualities, befouled, unsteady, fickle, grasping, full of longing and agitated, it begins to identify itself with things. Thinking ‘I am that one, this is mine’, it binds itself by its own doing like a bird in a net. Overcome by the consequences of its actions, it wanders on.” (3.2)
 
 ### Explanation
 
-Verse `3.2` defines the *bhūtātman* (elemental self) formed by the subtle and gross elements and distinguishes it from the untouched inner Self (like a water drop on a lotus leaf), explaining bondage as self-inflicted ego-clinging.
+The elemental self binds itself like a bird caught in a net. Its own Self is compared to a drop on a lotus. The phrase immediately after the elemental self falls into delusion is damaged. The translation follows the connection between that delusion and its failure to recognize the lord within.
 
 ## 1.143
 
 ### Meaning
 
-"Elsewhere also it is said: He who is the doer is indeed this *bhūtātman*; the inner *Puruṣa* is the causer of action through the instruments. Now, just as an iron ball pervaded by fire, when struck by smiths, assumes manifold forms, so indeed this *bhūtātman*, pervaded by the inner *Puruṣa* and struck by the *guṇas*, assumes manifoldness. And that manifoldness is the threefold *bhūta* [of *guṇas*] transformed into eighty-four hundred thousand wombs; these *guṇas* are impelled by the *Puruṣa* like a wheel by a potter. Now, just as when the iron ball is struck, the fire is not afflicted, so that *Puruṣa* is not afflicted; it is this *bhūtātman* that is afflicted because of its intimate attachment." (3.3)
+“It is also said elsewhere that the elemental self acts and the inner Person makes it act through the instruments. A ball of iron permeated by fire takes many shapes under the blows of smiths. In the same way the elemental self, permeated by the inner Person, takes many forms under the blows of the qualities of nature. The elemental being with its three qualities, transformed into 8,400,000 forms of birth, gives diversity its shape. The Person sets these qualities in motion as a potter turns a wheel. When the iron ball is struck, the fire suffers no injury. Likewise the Person suffers no injury. The elemental self suffers because of its close attachment.” (3.3)
 
 ### Explanation
 
@@ -1452,7 +1452,7 @@ Verse `3.3` uses the heated iron-ball analogy to show why the *Puruṣa* remains
 
 ### Meaning
 
-"Elsewhere also it is said: This body, born solely from sexual union, devoid of consciousness, emerging as a very hell through the urinary passage, built up with bones, smeared with flesh, bound with skin, filled with feces, urine, bile, phlegm, marrow, fat, grease, and many other impurities, is like a rotting sheath." (3.4)
+“It is also said elsewhere that this body arises from sexual intercourse alone. Devoid of consciousness, it is hell itself, emerging through the urinary passage, built of bones, smeared with flesh and wrapped in skin. Filled with excrement, urine, bile, phlegm, marrow, fat, grease and many other impurities, it is like a decaying sheath.” (3.4)
 
 ### Explanation
 
@@ -1462,57 +1462,57 @@ Verse `3.4` reiterates the stark ascetic portrayal of the physical body's origin
 
 ### Meaning
 
-"Elsewhere also it is said: Delusion, fear, despondency, sleep, sloth, wounds, old age, sorrow, hunger, thirst, wretchedness, anger, disbelief (*nāstikya*), ignorance, jealousy, cruelty, stupidity, shamelessness, baseness, arrogance, and unevenness—these belong to *tamas*. Craving, affection, passion, greed, injury, sensual delight, over-activity of sight, envy, lust, unsteadiness, fickleness, acquisitiveness, earning of wealth, favoring of friends, clinging to possessions, aversion toward undesired sense-objects, and attachment to desired ones—filled with and overcome by these qualities of *rajas*, this *bhūtātman* obtains manifold forms, obtains manifold forms." (3.5) The Third Prapāṭhaka.
+“It is also said elsewhere that delusion, fear, despair, sleep, drowsiness, wounds, old age, grief, hunger and thirst, wretchedness, anger, disbelief, ignorance, envy, callousness, stupidity, shamelessness, deceit, arrogance and unevenness go with darkness (*tamas*). Craving, affection, passion, greed, violence, pleasure, preoccupation with what one sees, jealousy, persistence in desire, fickleness, the urge to seize, the acquisition of wealth, favoring friends, dependence on possessions, aversion to unwelcome objects of sense and attachment to welcome ones go with passion (*rajas*). Filled and overpowered by these, the elemental self takes on many forms, takes on many forms.” (3.5) The Third Prapāṭhaka.
 
 ### Explanation
 
-Verse `3.5` closes the Third *Prapāṭhaka* by listing the *tāmasic* and *rājasic* afflictions that drive the *bhūtātman* into varied births.
+The first list associates delusion, fear and misery with darkness. The second associates desire, the pursuit of wealth and attachment with passion. Together these forces lead the elemental self to take on one form after another.
 
 ## 1.146
 
 ### Meaning
 
-Then indeed those chaste ascetics (*ūrdhvaretas*), greatly astonished, assembled and said: "Venerable Sir, salutation to you! Instruct us; we have no other refuge. What is the remedy for this *bhūtātman* by which, abandoning this [body], it attains union (*sāyujya*) with the Self?" To them he spoke: (4.1)
+Those ascetics who held their seed upward were amazed. Drawing close together, they said, “Venerable sir, we bow to you. Teach us. You are our only refuge. Who is the guest of this elemental self through whom it leaves this body and attains union with the Self?” He answered them. (4.1)
 
 ### Explanation
 
-Verse `4.1` opens the Fourth *Prapāṭhaka* with the Vālakhilyas requesting the practical remedy by which the *bhūtātman* can attain union (*sāyujya*) with the Self.
+The text asks about a “guest” (*atithi*). The question concerns the help the elemental self needs to leave the body and attain union. The word for the Self in this line appears to have lost a consonant.
 
 ## 1.147
 
 ### Meaning
 
-"Elsewhere also it is said: Like waves on great rivers, what was done in the past cannot be turned back; like the tide of the ocean, the approach of death is irresistible; bound like a beast by fetters made of the fruits of good and evil deeds; unfree like one in a prison; beset by many terrors like one standing in Yama's realm; intoxicated by delusion as one drunk with liquor; driven about as one possessed by an evil spirit; afflicted by calamity as one bitten by a great serpent; blinded by passion as in dense darkness; illusory like a magician's trick; false perception like a dream; pithless like the core of a plantain trunk; momentary in guise like an actor; falsely charming like a painted wall. Thus also it is said: 'Sound, touch, and the other sense-objects stand as if evils; attached to them, the *bhūtātman* does not remember the supreme state.'" (4.2)
+“It is also said elsewhere that past deeds bring the elemental self back like waves on great rivers. Death comes as inexorably as the ocean tide. The fruits of good and bad deeds form the bonds that tie it like a beast. It has as little freedom as a prisoner and knows the many fears of one in Yama’s realm. Like a man drunk on liquor, it reels with delight without drinking. It is driven about like one possessed by evil and overtaken by calamity like one bitten by a great serpent. Passion blinds it as in deep darkness. It is an illusion like a conjuring trick, a false vision like a dream, hollow like the core of a plantain, dressed for a moment like an actor and deceptively lovely like a painted wall. It is also said, ‘Sound, touch and the other objects of sense stand like evils. Attached to them, the elemental self forgets the highest state.’” (4.2)
 
 ### Explanation
 
-Verse `4.2` stacks fourteen similes of helplessness and illusion—waves, ocean tide, fettered beast, prison, dream, plantain-pith, actor, painted wall—to underscore the urgency of detaching from sense-objects.
+The word *nivartaka* suggests that former actions bring the elemental self back. The image of drunkenness is difficult. The passage appears to describe intoxication without drinking. The closing verse links the appeal of sense objects to forgetfulness of the highest state.
 
 ## 1.148
 
 ### Meaning
 
-"This indeed is the remedy for the *bhūtātman*: acquisition of Vedic knowledge, observance of duty (*dharma*), and following one's own stage of life (*āśrama*). One's own duty upholds everything, as a trunk upholds the branches and other parts; by this one ascends upward, otherwise one falls downward. He who is established in the Vedas is governed by *svadharma*; one does not belong to an *āśrama* by transgressing one's own duty. Remaining in the *āśramas*, one is called an ascetic (*tapasvī*). This also has been said: 'There is no attainment in meditation on the Self or purification of action for one without austerity.' Thus indeed it is said: 'By austerity *sattva* is attained; from *sattva* the mind is attained; through the mind the Self is attained; and on attaining the Self, one returns no more.'" (4.3)
+“Here indeed is the remedy for the elemental self. Acquire knowledge, practice duty and follow in order the stages of your own life. One’s own duty upholds everything as a trunk supports its branches. By it one rises. Otherwise one falls. One who follows the Vedas is governed by one’s own duty. Transgressing that duty does not make one a follower of a stage of life. One who stands firm in these stages is called an ascetic. This too is said, ‘Without austerity there is no attainment in meditation on the Self and no purification of action.’ And again, ‘Through austerity one attains lucidity. From lucidity one gains the mind, through the mind the Self. On reaching the Self one turns back.’” (4.3)
 
 ### Explanation
 
-Verse `4.3` anchors liberation in Vedic learning, *svadharma*, *āśrama* discipline, and *tapas*, tracing the causal ladder from *tapas* to *sattva*, *manas*, *Ātman*, and non-return.
+The teacher links the duties of each stage of life with austerity, lucidity and knowledge of the Self. The final verb *nivartate* means “turns back” or “ceases”. The following verses take up the cessation of mental activity.
 
 ## 1.149
 
 ### Meaning
 
-Here follow these verses: "Just as a fire without fuel subsides in its own source, so by the cessation of mental modifications the mind subsides in its own source. (1) For the mind calmed in its own source, pursuing truth and undeluded by sense-objects, the falsehoods that follow the sway of *karma* cease. (2) The mind alone is *saṃsāra*; one should purify it with effort. Whatever one thinks, that one becomes—this is the eternal secret. (3) By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss. (4) If the mind of a living creature were as attached to Brahman as it is to the sphere of sense-objects, who would not be freed from bondage? (5) Mind indeed is declared to be twofold: pure and impure; the impure is characterized by desire and intention, the pure is devoid of desire. (6) Making the mind thoroughly steady, free from torpor and distraction, when it reaches the state of no-mind (*amanībhāva*), then that is the supreme state. (7) So long should the mind be restrained in the heart until it reaches dissolution; this is knowledge and this is liberation—all the rest are mere expansions of books. (8) The bliss gained by a mind whose impurities are washed away by *samādhi* and which is fixed in the Self cannot be described by speech; then it is grasped directly by the inner organ itself." (9)
+Here are the verses. As a fire without fuel dies down in its own source, so the mind settles back into its source when its activity ceases. (1) When the mind rests in its own source, it moves toward truth. When objects of sense confuse it, its desires are false and follow the dictates of karma. (2) The mind itself is the round of rebirth. One must work to purify it. One becomes what one holds in mind. This is the eternal secret. (3) Through serenity of mind one destroys both good and bad karma. Serene and abiding in the Self, one enjoys unfailing bliss. (4) If a creature’s mind clung to Brahman as closely as it clings to objects of sense, who would remain in bondage? (5) The mind is said to be of two kinds, pure and impure. Intentions born of desire make it impure. Free of desire it is pure. (6) Make the mind perfectly steady, free of torpor and distraction. When it goes beyond mind, that is the highest state. (7) Restrain it in the heart until it dissolves. This is knowledge and liberation. The rest is elaboration in books. (8) Words cannot describe the bliss one finds when deep concentration has cleansed the mind of its impurities and fixed it on the Self. One apprehends it directly through the inner faculty. (9)
 
 ### Explanation
 
-This segment presents the first nine stanzas of section `4.4`, articulating the Yogic-Advaitic psychology of *vṛttikṣaya* (stillness of mental fluctuations), *cittaprasāda* (mental serenity), and *amanībhāva* (dissolution of the restless mind in the heart).
+The second stanza reads *satyagāminaḥ*, “moving toward truth”. The translation supplies “desires” in the next line and reads the compound about sense objects in light of the parallel passage on a bewildered mind. The long vowel in *indriyārthāvimūḍasya* also allows a division with *avimūḍa*, “undeluded”.
 
 ## 1.150
 
 ### Meaning
 
-"As water in water, fire in fire, or space in space cannot be distinguished, so the mind merged within—the *Puruṣa*—is set free. (10) Mind alone is the cause of bondage and liberation for human beings: attached to sense-objects it leads to bondage; free of objects it is declared to lead to liberation." (11) Now as in this hymn of Kautsāyani: "You are Brahmā, and you indeed are Viṣṇu; you are Rudra, you are Prajāpati; you are Agni, Varuṇa, Vāyu; you are Indra, you are the moon. (12) You are Manu, you are Yama, you are the earth, and you are Acyuta; for your own sake and in your natural state you abide manifoldly in heaven. (13) Lord of the universe, salutation to you! Soul of the universe, maker of all works, enjoyer of all, cosmic illusion (*viśvamāya*), Lord delighting in cosmic play! (14) Salutation to you, the tranquil Self; salutation to the most hidden, the inconceivable, the immeasurable, without beginning or end!" (15) (4.4)
+One cannot distinguish water in water, fire in fire or space in space. So when the mind has withdrawn within, the Person is set free. (10) Mind alone causes bondage and liberation for human beings. Attached to objects of sense it leads to bondage. Free of them it is said to lead to liberation. (11) Now comes Kautsāyani’s hymn of praise. You are Brahmā and you are Viṣṇu. You are Rudra and Prajāpati. You are Agni, Varuṇa, Vāyu and Indra. You are the moon. (12) You are Manu and Yama. You are the earth and the unfailing one. For your own purpose and for the purpose inherent in your nature, you dwell in heaven in many forms. (13) Lord of the universe, I bow to you. You are the Self of all, maker of all works, enjoyer of all, possessed of universal creative power, the lord who delights in cosmic play. (14) I bow to you, the tranquil Self. I bow to the most hidden, inconceivable and immeasurable one, without beginning or end. (15) (4.4)
 
 ### Explanation
 
@@ -1522,7 +1522,7 @@ Completing section `4.4`, this segment joins the final two mind-purification ver
 
 ### Meaning
 
-"In the beginning this was darkness (*tamas*) alone. Impelled afterward by the Supreme, it proceeded to differentiation: this indeed is the form of *rajas*. That *rajas*, impelled, proceeded to unevenness: this indeed is the form of *tamas*. That *tamas*, impelled, flowed forth: this indeed is the form of *sattva*. That *sattva*, impelled, poured forth that portion which is pure consciousness (*cetanamātra*), the *kṣetrajña* in every person, marked by intention, determination, and ego-sense—Prajāpati. His foremost forms are declared to be Brahmā, Rudra, and Viṣṇu. Now, that which is his *rājasic* portion is this Brahmā; that which is his *tāmasic* portion is this Rudra; and that which is his *sāttvic* portion is this Viṣṇu. That one became threefold, eightfold, elevenfold, twelvefold, and infinitely manifold; having sprung forth, he moves among beings; he became the support and overlord of all beings—that Self, within and without, within and without." (4.5) Thus ends the Fourth Prapāṭhaka.
+This was darkness alone. Then the Supreme stirred it and it became an object. This is the form of activity (*rajas*). Stirred in turn, activity passed into unevenness. This is the form of darkness (*tamas*). Darkness was stirred, and what flows from darkness is the form of lucidity (*sattva*). Lucidity itself was stirred. From it flowed this portion that is consciousness alone, the knower of the field in each person, marked by intention, resolve and the sense of “I”. This is Prajāpati. His foremost forms are said to be Brahmā, Rudra and Viṣṇu. His portion marked by activity is Brahmā, that marked by darkness is Rudra and that marked by lucidity is Viṣṇu. This one became threefold and appeared in eight forms, eleven forms, twelve forms and countless forms. Having arisen, he moves among beings. He became the foundation and overlord of all beings, that Self within and without, within and without. (4.5) Thus ends the Fourth Prapāṭhaka.
 
 ### Explanation
 
@@ -1532,181 +1532,181 @@ Parallel to *1.71*, verse `4.5` closes the Fourth *Prapāṭhaka* with the cosmo
 
 ### Meaning
 
-In two ways indeed he bears the Self: as this *prāṇa* and as yonder sun. Now two indeed were these [paths], fivefold by name, within and without, and day and night they revolve. Yonder sun is the outer Self; *prāṇa* is the inner Self. The outer Self is inferred by the movement of the inner Self (or conversely)—thus indeed it is said: "Whoever is a wise knower, free from evil, an overseer, pure of mind, steadfast in That, with turned-back eye—by the movement of his inner Self, the movement of the outer Self is inferred," thus indeed it is said. And this golden *Puruṣa* within the sun, who beholds me like gold—this very one, resting within the lotus of the heart, eats food. (5.1)
+He sustains himself in two ways, as the breath of life here and as the sun up there. These two are called fivefold. Within and without, they alternate by day and by night. Yonder sun is the outer Self. The breath of life is the inner Self. It is said that through the motion of the inner Self one infers the course of the outer Self. A man of knowledge, rid of evil, watchful, pure in mind and intent on That, turns his gaze inward. From the motion of his inner Self one infers the course of the outer Self. So it is said. The golden Person in the sun, who sees me as if I were gold, dwells in the lotus of the heart and eats food. (5.1)
 
 ### Explanation
 
-Parallel to the first half of *1.72*, verse `5.1` begins the 5-Prapāṭhaka variant block by correlating *prāṇa* (inner Self) and the sun (outer Self) with the golden *Puruṣa* abiding in the heart-lotus.
+The text says “fivefold” without listing five parts. The first comparison of the two motions is grammatically unsettled. The second makes the outer course known through the inner one. The phrase *māṃ hiraṇyavat* admits more than one construction.
 
 ## 1.153
 
 ### Meaning
 
-Now, he who rests within the lotus of the heart and eats food is this very fire residing in heaven, solar, called Time, invisible, who eats all beings as food. What is the lotus? What does this one know? This indeed is that lotus, namely space (*ākāśa*); these four cardinal directions and four intermediate directions are its arrangement; this fire is below, [that] beyond. Let one worship these two, *prāṇa* and the sun, by the syllable *Om*, by the *Vyāhṛtis*, and by the *Sāvitrī*. (5.2)
+Now the one who dwells in the lotus of the heart and eats food is the very fire that dwells in heaven. This invisible solar fire, called Time, eats all beings as its food. What is the lotus? What does this one know? Space itself is that lotus. Its four cardinal directions and four intermediate directions make up its arrangement. This fire is on the near side, the other beyond. One should worship these two, breath and sun, with the syllable Om, the sacred utterances and the Sāvitrī verse. (5.2)
 
 ### Explanation
 
-Parallel to the second half of *1.72*, verse `5.2` identifies the heart-lotus with eight-directional space (*ākāśa*) and prescribes *Om*, the *Vyāhṛtis*, and the *Sāvitrī* as worship vehicles.
+The question here is *kim ayaṃ veda*, “What does this one know?” The parallel account in 6.2 asks what the lotus consists of. The words about fire give only “on this side” and “beyond”, leaving the second term implicit.
 
 ## 1.154
 
 ### Meaning
 
-Two indeed are the forms of Brahman: the formed and the formless. Now, that which is formed is unreal; that which is formless is real, that is Brahman; what is Brahman is light; what is light is the sun. That one is the Self consisting of *Om*; he divided himself threefold—*Om* has three *mātrās*; by these all this is woven warp and woof in him. Thus indeed it is said: "Meditating thus upon the sun as *Om*, let one yoke one's Self." (5.3)
+Brahman has two forms, the formed and the formless. What has form is unreal. What has no form is real. That is Brahman. What is Brahman is light. That light is the sun. Om is his very self. He differentiated himself into the three measures of Om. By them all this is woven in him, warp and weft. So the teaching runs, “Meditate on the sun as Om and concentrate your whole self.” (5.3)
 
 ### Explanation
 
-Parallel to the first half of *1.73*, verse `5.3` equates the formless, real *Brahman* with light, the sun, and the three-mora syllable *Om*.
+The phrase *asmin* places the woven world “in him”. The parallel in 6.3 reads *asmi*, “I am”.
 
 ## 1.155
 
 ### Meaning
 
-Elsewhere also it is said: "Now indeed, what is the *Udgītha* is the *Praṇava*, and what is the *Praṇava* is the *Udgītha*; yonder sun is the *Udgītha*, this is the *Praṇava*." Thus indeed it is said: "The *Udgītha* called *Praṇava*, the leader, of name and form (variant), free from sleep, free from old age and death, again to be known fivefold as placed in the cave." Thus indeed it is said: "With roots above, branches reaching unto Brahman (variant), space, wind, fire, water, earth, and the like—by one [tree] is this Brahman pervaded/eaten; its [radiance] is yonder sun, and also of the syllable *Om*. Therefore let one worship it continually with *Om*; one alone should awaken its essence (*rasam*)." Thus indeed it is said: "This indeed is the sacred syllable, this is the supreme syllable; knowing this syllable, whatever one desires is his." (5.4)
+Elsewhere we hear, “The Udgītha is the Praṇava and the Praṇava is the Udgītha. Yonder sun is the Udgītha itself, the Praṇava.” The Udgītha, called Praṇava, leads the way. It is name and form, free of sleep, age and death. Again one must know it in five ways, lodged in the cave. So it is said. “Its roots are above. Its branches reach to Brahman and include space, wind, fire, water, earth and the rest. A single being has taken up this Brahman. Yonder sun is its radiance and also that of the syllable Om. Therefore one should worship it continually with Om. One alone should make its essence known.” So it is said, “This very syllable is holy. Whoever knows this syllable gains whatever he desires.” (5.4)
 
 ### Explanation
 
-Parallel to the second half of *1.73*, verse `5.4` reproduces the *5.4* recensional readings (*nāmarūpam*, *ābrahmaśākhā*, *ekenāttam*, *rasam bodhayīta*) for the *Udgītha*/*Praṇava* and inverted *aśvattha* teaching.
+Here the chant is “name and form”. Several words in the tree passage are damaged. The rendering of *ekenāttam* and of the phrase about death is tentative, and “radiance” follows the fuller wording in 6.4. This version omits “supreme” from the closing verse.
 
 ## 1.156
 
 ### Meaning
 
-Elsewhere also it is said: Thundering (*stanayati*) is this body of his which is *Om*: as feminine, masculine, and neuter, it possesses gender; as fire, wind, and sun, it possesses radiance; as Rudra and Viṣṇu, it possesses overlordship; as the *Gārhapatya*, *Dakṣiṇāgni*, and *Āhavanīya* fires, it possesses sacrificial mouths; as *Ṛg*, *Yajus*, and *Sāman*, it discerns; as *Bhūḥ*, *Bhuvaḥ*, and *Svaḥ*, it possesses worlds; as past, present, and future, it possesses time; as *prāṇa*, fire, and sun, it possesses heat; as food, water, and the moon, it possesses nourishment; as *buddhi*, *manas*, and *ahaṅkāra*, it possesses consciousness; as *prāṇa*, *apāna*, and *vyāna*, some call it possessed of vital breaths. Saying "I abandon [elsewhere]" (variant), these are praised and offered. Thus indeed it is said: "O Satyakāma, this indeed is the higher and the lower, namely this syllable *Om*." (5.5)
+Elsewhere it is said that this body of his, Om, thunders. Its genders are feminine, masculine and neuter. Its lights are fire, wind and sun. As Rudra and Viṣṇu it rules. Its mouths are the household fire, the southern fire and the fire for offerings. As verse, sacrificial formula and chant it discerns. Its worlds are Bhūḥ, Bhuvaḥ and Svaḥ. Its times are past, present and future. Its heat comes from breath, fire and sun. Its nourishment comes from food, waters and moon. Its awareness consists of intellect, mind and the sense of “I”. Some say it possesses the life breath, the downward breath and the breath that pervades the body. “I relinquish,” one says. These are praised and offered. So it is said, “Satyakāma, this syllable Om is both the higher and the lower.” (5.5)
 
 ### Explanation
 
-Parallel to *1.74*, verse `5.5` preserves the *5.5* variant readings in its twelvefold triadic exposition of *Om*.
+Only Rudra and Viṣṇu appear here as rulers. The words after the breaths are damaged. The reading *tyajāmi* means “I relinquish”. The rendering of what follows it is tentative in light of the parallel passage in 6.5 about uttering Om.
 
 ## 1.157
 
 ### Meaning
 
-Now this [universe] was wide open/manifest (*vyātta*, variant). The true Prajāpati, having practiced austerity, uttered *Bhūḥ*, *Bhuvaḥ*, *Svaḥ*. This indeed is Prajāpati's coarsest body, namely that which consists of the worlds: *Svaḥ* is its head, *Bhuvaḥ* its navel, *Bhūḥ* its feet, and the sun its eye—dependent on the eye are the great measures of a person, for with the eye he moves among measures. The eye is truth, for a person stationed in the eye speaks among all objects. Therefore let one worship *Bhūḥ, Bhuvaḥ, Svaḥ*; food (*anna*, variant) indeed is Prajāpati, the Soul of the universe, worshipped as it were as the Eye of the universe. Thus indeed it is said: "This indeed is Prajāpati's all-sustaining body; in it all this is hidden, and in all this it is hidden; therefore let one worship this." (5.6)
+At first this world lay wide open. Prajāpati, who is truth, practised austerity and then uttered in succession “Bhūḥ, Bhuvaḥ, Svaḥ”. His grossest body consists of the worlds. Svaḥ is its head, Bhuvaḥ its navel, Bhūḥ its feet and the sun its eye. The measures of the great Person depend on the eye. With the eye a person moves among the measures of things. The eye is truth, for the Person present in the eye speaks of all objects. Therefore one should worship with the words “Bhūḥ, Bhuvaḥ, Svaḥ”. Food indeed is Prajāpati, the Self of all, worshipped as the eye of all, as it were. So it is said, “This body of Prajāpati sustains everything. All this lies hidden in it and it lies hidden in all this. Therefore one should worship it.” (5.6)
 
 ### Explanation
 
-Parallel to *1.75*, verse `5.6` presents the *5.6* variant readings on the three *Vyāhṛtis* as Prajāpati's cosmic body and the sun as its truth-seeing eye.
+This account opens with *vyāttam*, “wide open”. It has the Person in the eye speak and introduces food with *annam*. The parallel in 6.6 says “unuttered”, describes the Person moving among objects and reads “by this” where food appears here.
 
 ## 1.158
 
 ### Meaning
 
-"*Tat savitur vareṇyam*": yonder sun is Savitṛ, and he is thus for the sake of choosing by one desiring the Self—so say the expounders of Brahman. "*Bhargo devasya dhīmahi*": those abiding as Savitṛ—that which is his *Bharga*, whom do I contemplate?—so say the expounders of Brahman. "*Dhiyo yo naḥ pracodayāt*": thoughts (*dhiyaḥ*) are intellects; may he impel them for us—so say the expounders of Brahman. Now as to *Bharga*: he who is placed in yonder sun and in the pupil of the eye is called *Bharga*, because his course is by rays, or *Bharga* scorches—so say the expounders of Brahman. Now as to *Bharga*: *bha* because he illumines these worlds, *ra* because he delights these beings, *ga* because these creatures go to him and come from him; thus from being supporter/radiant (*bhārakatvāt*) he is *Bharga*; from impelling enemies (*śatrūn sūyamānatvāt*), *Sūrya*; from impelling, *Savitṛ*; from giving, *Āditya*; from purifying, *Pāvamāna*; and from going/nourishing, *Āditya*. Thus indeed it is said: the Self by the Self, named the Immortal—the thinker, conceiver, goer, creator, delighter, doer, speaker, taster, smeller, and toucher, pervading and abiding in the body. Thus indeed it is said: where cognition has become dual, there one hears, sees, smells, tastes, and touches, and the Self knows everything; where cognition has become non-dual, freed from effect and cause, inexpressible, incomparable, indescribable—what, pray, is utterable of it? (5.7)
+The teachers of Brahman explain the words “That choice splendour of Savitṛ”. Yonder sun is Savitṛ. One who desires the Self should choose him above all. “Let us meditate on the radiance of the god.” “Savitṛ indeed. They stand established. His radiance, Bharga — whom do I contemplate?” say the teachers of Brahman. Of “May he inspire our thoughts,” the teachers of Brahman say, “Thoughts are powers of understanding. May he set ours in motion.” He who dwells in the sun and in the pupil of the eye is called Bharga because he travels by rays. Bharga scorches. This is Bharga, say the teachers of Brahman. He lights up these worlds and delights these beings. “Go!” These creatures go into him and come from him. Because he bears them, he is Bharga. From impelling enemies he is Sūrya, from impelling he is Savitṛ, from giving he is Āditya, from purifying he is Pāvamāna, and from going his course he is Āditya. So it is said. The Self, through the Self, is called Immortal. He perceives, thinks, goes forth, creates, delights, acts, speaks, tastes, smells and touches. Though all-pervading, he dwells in the body. So it is said. Where awareness has become dual, one hears, sees, smells, tastes and touches. The Self knows everything. Where awareness has become nondual, free of effect, cause and any description, beyond comparison and explanation, what, pray, can be said of it?
 
 ### Explanation
 
-Parallel to *1.76*, verse `5.7` gives the *5.7* variant text of the *Sāvitrī* exegesis and the transition from dualistic sense-cognition to ineffable non-dual awareness.
+The teachers explain the names by playing on related sounds. The word “splendour” in the opening phrase anticipates *bharga* in the next one. The passage moves from the light of the sun to the light by which one sees, and finally asks what can be said when awareness has ceased to divide itself into subject and object. The words about those who stand established, the enemies and the last derivation of Āditya are uncertain. The text here has *dānāt*, “from giving”, where 6.7 has *ādānāt*, “from taking up”.
 
 ## 1.159
 
 ### Meaning
 
-"He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, the Tranquil, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Sovereign, Indra, Moon—he who burns, veiled by fire, in the thousand-eyed golden bliss (*ānanda*, variant). He indeed is to be sought to be known and inquired into; having granted fearlessness to all beings, having gone to the forest, and having cast outward sense-objects, one perceives him from one's own body—him thus: 'All-formed, golden, knowing all, the supreme goal, the one light burning, thousand-rayed, existing in a hundred ways, this sun rises as the *prāṇa* of creatures.'" (5.8) Thus ends the Fifth Prapāṭhaka.
+He is the Self, Īśāna, Śambhu, Bhava, Rudra, Prajāpati, creator of all, Hiraṇyagarbha, truth, the life breath, Haṃsa, the tranquil one, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, the sovereign, Indra and the moon. He blazes, veiled by fire and by thousand-eyed golden bliss. One must inquire into him and seek him out. Having assured all beings that they have nothing to fear, one should go to the forest and put the objects of the senses outside. Then one perceives him in one’s own body. He wears every form, golden Jātavedas, the final refuge, the one blazing light. With a thousand rays, present in a hundred ways, this sun rises as the life breath of creatures. (5.8) Here ends the fifth lesson.
 
 ### Explanation
 
-Parallel to *1.77*, verse `5.8` closes the Fifth *Prapāṭhaka* block in this witness before continuing into the full Prapāṭhaka 6 sequence.
+The reading here is *śānta*, “tranquil”, and the golden covering is *ānanda*, “bliss”. The corresponding words in 6.8 are *śāstā*, “ruler”, and *aṇḍa*, “egg”.
 
 ## 1.160
 
 ### Meaning
 
-Now Prapāṭhaka 6. In two ways indeed he bears the Self: as this *prāṇa* and as yonder sun. Now two indeed are his paths, within and without, and these revolve by day and night. Yonder sun is the outer Self; *prāṇa* is the inner Self. Therefore, by the movement of the outer Self, the movement of the inner Self is inferred—thus indeed it is said. Now, whoever is a wise knower, free from evil, master of his senses, pure of mind, steadfast in That, with turned-back eye—by the movement of his inner Self, the movement of the outer Self is inferred—thus indeed it is said. And this golden *Puruṣa* within the sun, who looks down from his golden abode—this very one, resting within the lotus of the heart, eats food. (6.1)
+Now the sixth lesson. He sustains himself in two ways, as the breath of life here and as the sun up there. He has two paths, inward and outward. Day and night bring them round in turn. Yonder sun is the outer Self. The breath of life is the inner Self. So it is said that the course of the outer Self lets us infer the course of the inner Self. Of a man of knowledge who has cast off evil, mastered his senses, purified his mind, fixed it on That and turned his gaze inward, it is said that the course of his inner Self lets us infer the course of the outer Self. The golden Person in the sun, who looks down on this earth from his golden station, dwells in the lotus of the heart and eats food. (6.1)
 
 ### Explanation
 
-Numbered `6.1`, this segment opens the standard Sixth *Prapāṭhaka* by correlating *prāṇa* inside the heart-lotus with the golden *Puruṣa* inside the sun.
+The outer course of the sun and the inner course of breath each give a way of knowing the other. The description of the golden Person’s vantage point is uncertain. The translation takes *imām*, “this”, to refer to the earth.
 
 ## 1.161
 
 ### Meaning
 
-Now, he who rests within the lotus of the heart and eats food is this very fire residing in heaven, solar, called Time, invisible, who eats all beings as food. What is the lotus, and of what does it consist? This indeed is that lotus, namely space (*ākāśa*); these four cardinal directions and four intermediate directions are its petals. Moving inward, these two—*prāṇa* and the sun—should be worshipped by the syllable *Om*, by the *Vyāhṛtis*, and by the *Sāvitrī*. (6.2)
+Now the one who dwells in the lotus of the heart and eats food is the very fire that dwells in heaven. This invisible solar fire, called Time, eats all beings as its food. What is the lotus? What is it made of? Space itself is that lotus. Its four cardinal directions and four intermediate directions form its petals. These two, breath and sun, move inward. One should worship these two, breath and sun, with the syllable Om, the sacred utterances and the Sāvitrī verse. (6.2)
 
 ### Explanation
 
-Verse `6.2` defines the heart-lotus as eight-petaled *ākāśa*, identifies the consumer-fire with Time, and prescribes *Om*, the *Vyāhṛtis*, and the *Sāvitrī* for contemplating *prāṇa* and the sun.
+The directions form the petals of a lotus as vast as space. The wording immediately after the petals is obscure. The next instruction pairs the sun with the breath in the worshipper’s own body.
 
 ## 1.162
 
 ### Meaning
 
-Two indeed are the forms of Brahman: the formed (*mūrta*) and the formless (*amūrta*). Now, that which is formed is unreal; that which is formless is real, that is Brahman, that is light; what is light is the sun. That one became the Self consisting of *Om*; he divided himself threefold—*Om* has three *mātrās*; by these all this is woven warp and woof. Thus indeed it is said: "Meditating thus upon the sun as *Om*, one should yoke one's Self." (6.3)
+Brahman has two forms, the formed and the formless. What has form is unreal. What has no form is real. That is Brahman. That is light. That light is the sun. He came to have Om as his very self. He differentiated himself into the three measures of Om. “By them all this is woven, warp and weft, and so am I.” So the teaching runs, “Meditate on the sun as Om and concentrate your whole self.” (6.3)
 
 ### Explanation
 
-Verse `6.3` distinguishes the unreal *mūrta* from the real *amūrta* Brahman and equates the latter with solar light and the threefold *Om*.
+The three measures of Om supply the warp and weft. This wording ends with *asmi*, “I am”. The corresponding passage in 5.3 reads *asmin*, “in him”.
 
 ## 1.163
 
 ### Meaning
 
-Elsewhere also it is said: "Now indeed, what is the *Udgītha* is the *Praṇava*, and what is the *Praṇava* is the *Udgītha*; yonder sun is the *Udgītha*, this is the *Praṇava*." Thus indeed it is said: "[One should worship] the *Udgītha* called *Praṇava*, the leader, of the form of light, free from sleep, free from old age, free from death, three-footed, three-syllabled, and again to be known fivefold as placed in the cave." Thus indeed it is said: "With roots above, three-footed Brahman, whose branches are space, wind, fire, water, earth, and the like—the single *aśvattha* tree by name is this Brahman; its radiance is yonder sun, and also of the syllable *Om*. Therefore let one worship it continually with *Om*; one alone is its awakener." Thus indeed it is said: "This indeed is the sacred syllable, this is the supreme syllable; knowing this syllable, whatever one desires is his." (6.4)
+Elsewhere we hear, “The Udgītha is the Praṇava and the Praṇava is the Udgītha. Yonder sun is the Udgītha and this is the Praṇava.” The Udgītha, called Praṇava, leads the way. Its form is light. It knows neither sleep nor age nor death. It has three feet and three syllables. Again one must know it in five ways, lodged in the cave. So it is said. “Three-footed Brahman has its roots above. Its branches are space, wind, fire, water, earth and the rest. It is one tree, called the sacred fig. This is Brahman. Yonder sun is its radiance and also the radiance of the syllable Om. Therefore one should worship it continually with Om. One alone awakens it.” So it is said, “This very syllable is holy. This very syllable is supreme. Whoever knows this syllable gains whatever he desires.” (6.4)
 
 ### Explanation
 
-Verse `6.4` unites *Chāndogya* 1.1 and *Kaṭha* 2.16 / 6.1 around the worship of *Om* as the luminous, inverted cosmic *aśvattha* tree.
+The teaching joins the Udgītha, the sung portion of the Sāman, to the Praṇava, the utterance Om. The image of the fig tree gives the branches of the visible world a single root above them.
 
 ## 1.164
 
 ### Meaning
 
-Elsewhere also it is said: Resounding is this body of his which is *Om*: as feminine, masculine, and neuter, it possesses gender; as fire, wind, and sun, it possesses radiance; as Brahmā, Rudra, and Viṣṇu, it possesses overlordship; as the *Gārhapatya*, *Dakṣiṇāgni*, and *Āhavanīya* fires, it possesses sacrificial mouths; as *Ṛg*, *Yajus*, and *Sāman*, it possesses sacred knowledge; as *Bhūḥ*, *Bhuvaḥ*, and *Svaḥ*, it possesses worlds; as past, present, and future, it possesses time; as *prāṇa*, fire, and sun, it possesses heat; as food, water, and the moon, it possesses nourishment; as *buddhi*, *manas*, and *ahaṅkāra*, it possesses consciousness; as *prāṇa*, *apāna*, and *vyāna*, it possesses vital breaths. Therefore, by uttering *Om*, all these are praised, worshipped, and offered. Thus indeed it is said: "O Satyakāma, this indeed is both the higher and the lower Brahman, namely this syllable *Om*." (6.5)
+Elsewhere it is said that this body of his, Om, resounds. Its genders are feminine, masculine and neuter. Its lights are fire, wind and sun. Its rulers are Brahmā, Rudra and Viṣṇu. Its mouths are the household fire, the southern fire and the fire for offerings. Its knowledge is verse, sacrificial formula and chant. Its worlds are Bhūḥ, Bhuvaḥ and Svaḥ. Its times are past, present and future. Its heat comes from breath, fire and sun. Its nourishment comes from food, waters and moon. Its awareness consists of intellect, mind and the sense of “I”. Its vital airs are the life breath, the downward breath and the breath that pervades the body. By uttering Om one praises, worships and offers all these. So it is said, “Satyakāma, this syllable Om is both the higher and the lower Brahman.” (6.5)
 
 ### Explanation
 
-Verse `6.5` maps twelve cosmic, ritual, and psychological triads onto *Om* and quotes *Praśna Upaniṣad* 5.2 identifying *Om* with both higher and lower *Brahman*.
+The eleven groups of three range from grammatical gender to the movements of breath. Calling the three fires mouths describes the way they receive offerings. A single utterance of Om addresses all eleven groups.
 
 ## 1.165
 
 ### Meaning
 
-Now this [universe] was unuttered. He, the true Prajāpati, having practiced austerity, uttered *Bhūḥ*, *Bhuvaḥ*, *Svaḥ*. This indeed is Prajāpati's coarsest body, namely that which consists of the worlds: *Svaḥ* is its head, *Bhuvaḥ* its navel, *Bhūḥ* its feet, and the sun its eye. Dependent on the eye is the great measure of a person, for with the eye he moves among measures. The eye is truth, for a person stationed in the eye moves among all objects. Therefore let one worship *Bhūḥ, Bhuvaḥ, Svaḥ*; by this Prajāpati, the Soul of the universe, is worshipped as it were as the Eye of the universe. Thus indeed it is said: "This indeed is Prajāpati's all-sustaining body; in it all this is hidden, and in all this it is hidden; therefore let one worship this." (6.6)
+At first this world lay unuttered. Prajāpati, who is truth, practised austerity and then uttered in succession “Bhūḥ, Bhuvaḥ, Svaḥ”. His grossest body consists of the worlds. Svaḥ is its head, Bhuvaḥ its navel, Bhūḥ its feet and the sun its eye. A great measure of the person depends on the eye. With the eye a person moves among the measures of things. The eye is truth, for the Person present in the eye moves among all objects. Therefore one should worship with the words “Bhūḥ, Bhuvaḥ, Svaḥ”. By this one worships Prajāpati, the Self of all, as the eye of all, as it were. So it is said, “This body of Prajāpati sustains everything. All this lies hidden in it and it lies hidden in all this. Therefore one should worship it.” (6.6)
 
 ### Explanation
 
-Verse `6.6` expounds the three *Vyāhṛtis* as Prajāpati's cosmic embodiment, with the sun serving as its truth-discerning eye.
+Earth, the middle region and heaven correspond to the feet, navel and head of Prajāpati. With the sun as its eye, this body sees through the eyes of living beings.
 
 ## 1.166
 
 ### Meaning
 
-"*Tat savitur vareṇyam*": yonder sun is Savitṛ, and he is thus to be chosen by one desiring the Self—so say the expounders of Brahman. "*Bhargo devasya dhīmahi*": the god is Savitṛ, hence I contemplate that which is his radiance called *Bharga*—so say the expounders of Brahman. "*Dhiyo yo naḥ pracodayāt*": thoughts (*dhiyaḥ*) are intellects; may he impel them for us—so say the expounders of Brahman. Now as to *Bharga*: he who is placed in yonder sun and in the pupil of the eye is called *Bharga*, because his course is by rays, or because he scorches—thus Rudra, say the expounders of Brahman. Or *bha* because he illumines these worlds, *ra* because he delights these beings, *ga* because these creatures go to him and come from him; thus from *bha-ra-ga* he is *Bharga*. From continually producing, he is *Sūrya*; from impelling, *Savitṛ*; from taking, *Āditya*; from purifying, *Pāvana*; and from nourishing, *Āpaḥ*. Thus indeed it is said: the Self of the self is the leader named the Immortal—the thinker, conceiver, goer, emitter, delighter, doer, speaker, taster, smeller, seer, hearer, and toucher, pervading and abiding in the body. Thus indeed it is said: where cognition has become dual, there one hears, sees, smells, tastes, and touches, and the Self knows everything; where cognition has become non-dual, freed from effect, cause, and action, inexpressible, incomparable, indescribable—what is that? It is unutterable! (6.7)
+The teachers of Brahman explain the words “That choice splendour of Savitṛ”. Yonder sun is Savitṛ. One who desires the Self should choose him above all. “Let us meditate on the radiance of the god.” “Savitṛ is the god. I contemplate what is called his radiance, Bharga,” say the teachers of Brahman. Of “May he inspire our thoughts,” the teachers of Brahman say, “Thoughts are powers of understanding. May he set ours in motion.” He who dwells in the sun and in the pupil of the eye is called Bharga because he travels by rays. Because he scorches, he is Bharga. The teachers of Brahman call him Rudra. The sound *bha* signifies that he lights up these worlds, *ra* that he delights these beings and *ga* that these creatures go into him and come from him. From *bha*, *ra* and *ga* he is called Bharga. Continually brought forth, he is Sūrya. From impelling he is Savitṛ, from taking up he is Āditya, from purifying he is the purifier, and from nourishing he is the waters. So it is said. The Self of the self is the guide called Immortal. He perceives, thinks, goes forth, releases, delights, acts, speaks, tastes, smells, sees, hears and touches. Though all-pervading, he dwells in the body. So it is said. Where awareness has become dual, one hears, sees, smells, tastes and touches. The Self knows everything. Where awareness has become nondual, free of effect, cause and action, beyond description, comparison and explanation, what is that? It cannot be put into words.
 
 ### Explanation
 
-Verse `6.7` interprets the *Sāvitrī* (*Gāyatrī*) mantra etymologically and culminates in the contrast between dualistic sensory perception and non-dual awareness.
+The teachers explain the names by playing on related sounds. The word “splendour” in the opening phrase anticipates *bharga* in the next one. The passage moves from the light of the sun to the light by which one sees, and finally asks what can be said when awareness has ceased to divide itself into subject and object. The three phrases at the start belong to the Sāvitrī verse. The text takes apart the name Bharga one sound at a time.
 
 ## 1.167
 
 ### Meaning
 
-"He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, Ruler, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Vidhātṛ, Sovereign, Indra, Moon—he who burns like fire, veiled by fire, in the thousand-eyed golden egg. He indeed is to be sought out and inquired into; having granted fearlessness to all beings, having gone to the forest, and having cast outward sense-objects, let one perceive him within one's own body. 'All-formed, golden, knowing all, the supreme goal, the one light burning, thousand-rayed, existing in a hundred ways, this sun rises as the *prāṇa* of creatures.'" (6.8)
+He is the Self, Īśāna, Śambhu, Bhava, Rudra, Prajāpati, creator of all, Hiraṇyagarbha, truth, the life breath, Haṃsa, the ruler, Viṣṇu, Nārāyaṇa, Arka, Savitṛ, Dhātṛ, Vidhātṛ, the sovereign, Indra and the moon. He burns like fire, veiled in fire, in the thousand-eyed golden egg. One must inquire into him and seek him out. Having assured all beings that they have nothing to fear, one should go to the forest and put the objects of the senses outside. One should then perceive him in one’s own body. He wears every form, golden Jātavedas, the final refuge, the one blazing light. With a thousand rays, present in a hundred ways, this sun rises as the life breath of creatures. (6.8)
 
 ### Explanation
 
-Verse `6.8` unifies divine epithets under the solar Self, enjoins *abhayadāna* (fearlessness to all creatures) and forest contemplation, and cites *Praśna Upaniṣad* 1.8.
+The names all refer to the same Self. The seeker grants safety to other beings before leaving for the forest. The seeker is to discover the Person in the sun within the body.
 
 ## 1.168
 
 ### Meaning
 
-Therefore, knowing thus, this twofold Self meditates in the Self alone and sacrifices in the Self alone. This meditation, with the mind fixed in practice, is praised by the wise; what is foul in mind and tainted by leavings should be purified by this [rite]. One recites the mantra: "Whatever is tainted by leavings or touched by leavings, whatever is given by a sinner or from death-and-birth impurity—may the purifying fire of Vasu and the rays of Savitṛ purify my food and whatever other ill deed I have done." One surrounds [the food] beforehand with water [saying]: "To *prāṇa* svāhā, to *apāna* svāhā, to *vyāna* svāhā, to *samāna* svāhā, to *udāna* svāhā"—with these five one makes oblation. Then with restrained speech one eats what remains, and afterward surrounds it again with water. Having sipped water, the self-sacrificer should meditate upon the Self with two [mantras], "*Prāṇa* is fire" and "You are all": "*Prāṇa* is fire, the supreme Self indeed, where the five winds rest; pleased, may he please the universe, enjoyer of the universe. You are all, you are Vaiśvānara; by you all that is born is upheld; may oblations enter you, and all creatures there where you are immortal for all." By this rule, indeed, one does not return to the state of being eaten (or dependent eating). (6.9)
+Knowing this, one who has both as his self meditates in the Self alone and sacrifices in the Self alone. The wise praise meditation with the mind fixed on the rite. With this formula one should purify what is foul to the mind or tainted by leftovers. One recites, “Whatever is left over or has touched leftovers, whatever a sinner gave or came from a house impure through death or childbirth, may Vasu’s purifier, fire, and the rays of Savitṛ purify my food and whatever other wrong I have done.” First one surrounds the food with water. With five invocations one makes offerings. “To the life breath, svāhā! To the downward breath, svāhā! To the pervading breath, svāhā! To the balancing breath, svāhā! To the upward breath, svāhā!” One eats what remains in silence and again surrounds it with water. Having sipped water, one who sacrifices to the Self should meditate on the Self with two verses beginning “Breath is fire” and “You are all”. “Breath is fire, the highest Self, in whom the five winds rest. May he who enjoys the universe, himself pleased, give pleasure to the universe.” “You are all. You are Vaiśvānara. You sustain everything that comes to birth. May all offerings enter you, and all creatures go where you are immortal for all.” Through this observance one does not again become food. (6.9)
 
 ### Explanation
 
-Verse `6.9` prescribes the *prāṇāgnihotra* meal-rite, sanctifying food with water, silent offerings to the five *prāṇas*, and meditation on *Vaiśvānara*.
+The meal becomes a sacrifice. The five recipients in order are *prāṇa*, *apāna*, *vyāna*, *samāna* and *udāna*. The closing word *attānatvam* is uncertain. The rendering takes it in the sense of becoming what another eats, in light of the next discussion of food and its eater.
 
 ## 1.169
 
 ### Meaning
 
-Now another thing is to be known—a further modification of this Self-sacrifice, namely food (*anna*) and the eater of food (*annāda*). Its explanation is this: the conscious *Puruṣa* abiding within *pradhāna* is the enjoyer; he enjoys the food consisting of *prakṛti*. Of him, this *bhūtātman* is the food, and *pradhāna* is its maker; therefore that which consists of the three *guṇas* is the food to be enjoyed, and the *Puruṣa* abiding within is the enjoyer. Here perception is the proof: since animals arise from seed, the seed is edible—by this very fact the edibility of *pradhāna* is explained. Therefore the *Puruṣa* is the enjoyer and *prakṛti* is the object of enjoyment; abiding therein, he enjoys. Because *prakṛti*-food transforms through the differentiation of the three *guṇas*, the subtle body (*liṅga*) from *mahat* down to the gross particulars is explained, and thereby the fourteenfold path is explained. For this world, known as pleasure, pain, and delusion, is food. There is no tasting of a seed until it sprouts; even so, in its three states—childhood, youth, and old age—it becomes food through transformation. Thus there is perception of *pradhāna* when it has become manifest: there *buddhi* and the rest become objects of taste, namely determination, intention, and ego-sense; then the five sense-objects become tastes, and likewise all actions of the senses and actions of *prāṇa*. Thus the manifest is food and the unmanifest is food; its enjoyer is without *guṇas*, and from his being the enjoyer, his consciousness is established. Just as Agni is the eater of food among the gods and Soma is the food, so the knower of this [knows that] Agni eats through Soma—thus the *bhūtātman* is called Soma, and the *Puruṣa* is called Agni with the unmanifest as his mouth, according to the saying "Puruṣa enjoys the threefold *guṇa* through the mouth of the unmanifest." Whoever knows this is a renunciate, a *yogī*, and a self-sacrificer. And just as no one touches wanton women who have entered an empty house, so one who does not touch sense-objects that have entered [the senses] is a renunciate, a *yogī*, and a self-sacrificer.
+There is something more to understand, a further form of this sacrifice to the Self involving food and the eater of food. Here is the explanation. The conscious Person dwelling within primordial nature is the enjoyer. He eats food made of nature. The elemental self is his food and primordial nature makes it. What consists of the three qualities is therefore what he enjoys. The enjoyer is the Person within. What we see gives us evidence. Since animals spring from seed, the seed is fit to be eaten. In this way we can understand how primordial nature can be enjoyed. The Person is the enjoyer, nature the object of enjoyment. He dwells in it and enjoys it. As the three qualities differentiate and change, food made of nature becomes the subtle body, beginning with the Great principle and ending in particulars. This also explains the fourteenfold path. This world, known as pleasure, pain and delusion, has become food. One cannot grasp the flavour of a seed until it sprouts. So too through change it becomes food in three stages, childhood, youth and old age. We perceive primordial nature when it becomes manifest. Intellect and the other faculties become things to taste in the form of determination, intention and self-assertion. Then come the five objects of the senses, all the activities of the senses and those of the vital breath. The manifest is food. The unmanifest is food. The enjoyer of both is free of qualities. His enjoyment establishes that he is conscious. Among the gods Agni is the eater and Soma the food. One who knows this understands that Agni alone eats the food. This elemental self is called Soma. The one called Agni has the unmanifest as his mouth, for it is said, “Through the mouth of the unmanifest the Person enjoys what consists of the three qualities.” Whoever knows this is a renouncer, a yogin and one who sacrifices to the Self. No one touches women full of desire when they enter an empty house. In the same way, whoever leaves untouched the objects that have entered the senses is a renouncer, a yogin and one who sacrifices to the Self.
 
 ### Explanation
 
-The prose of section `6.10` identifies *prakṛti* (the three *guṇas* and fourteenfold cosmic order) as *anna*/*Soma* (enjoyable food) and the *nirguṇa Puruṣa* as *annāda*/*Agni* (the detached witness-enjoyer), defining true renunciation as non-attachment to sensory impressions.
+Food here includes everything one experiences. The three qualities of nature give rise to pleasure, pain and delusion. The words linking Agni to food are compressed. The translation supplies the act of eating from the comparison with Soma. In the image of the empty house the women enter, yet no one is there to touch them.
 
 ## 1.170
 
@@ -1722,261 +1722,261 @@ In this segmented Wikisource witness, the closing citation `६.१०॥` (mark
 
 ### Meaning
 
-"This food is indeed a supreme form of the Self, for this *prāṇa* consists of food. Now, if one does not eat, one becomes a non-thinker, non-hearer, non-toucher, non-seer, non-speaker, non-smeller, non-taster, and gives up the vital breaths—thus indeed it is said. And if indeed one eats, nourished in *prāṇa*, one becomes a thinker, hearer, toucher, speaker, taster, smeller, and seer. Thus indeed it is said: 'From food indeed are born all creatures that dwell upon the earth; then by food alone they live, and into this also they pass at the end.'" (6.11)
+Food is a supreme form of the Self, for the life breath consists of food. If one does not eat, one loses the power to think, hear, touch, see, speak, smell and taste, and surrenders the vital breaths. So it is said. When one eats and the life breath grows strong, one can think, hear, touch, speak, taste, smell and see. So it is said, “From food are born all the creatures that dwell on earth. By food alone they live, and into it they pass at the end.” (6.11)
 
 ### Explanation
 
-Verse `6.11` demonstrates the dependence of sensory and intellectual faculties on food (*anna*) and quotes *Taittirīya Upaniṣad* 2.2.1.
+The passage repeats the list of human faculties in a different order after the meal. Even the power of thought depends on food.
 
 ## 1.172
 
 ### Meaning
 
-Elsewhere also it is said: Day by day all these beings hasten onward desiring to grasp food. The sun takes food with his rays, and thereby he shines; sprinkled by food, these vital breaths digest; fire blazes by food; this was fashioned by Brahmā out of desire for food. Therefore let one worship food as the Self. Thus indeed it is said: "From food beings are born; when born they grow by food; it is eaten and it eats beings—therefore it is called food (*anna*)." (6.12)
+Elsewhere it is said that day after day all these beings rush out to seize food. The sun takes food up with his rays and by it he shines. Bathed in food, these vital breaths digest it. Food makes fire blaze. Desiring food, Brahmā fashioned this world. Therefore one should worship food as the Self. So it is said, “From food beings are born. Once born they grow by food. It is eaten and it eats beings. That is why it is called food.” (6.12)
 
 ### Explanation
 
-Verse `6.12` continues the *Taittirīya* food-doctrine, linking solar heat, digestive fire, and cosmic sustenance to the cyclical interplay of eater and eaten.
+The final verse connects the name *anna*, “food”, with the verb *ad*, “eat”. The same food that sustains creatures finally consumes them.
 
 ## 1.173
 
 ### Meaning
 
-Elsewhere also it is said: "All-sustaining (*Viśvabhṛt*) by name is this body of the Blessed Viṣṇu, namely this food. *Prāṇa* is the essence of food, *manas* of *prāṇa*, *vijñāna* of *manas*, and *ānanda* of *vijñāna*." He who knows thus becomes rich in food, rich in *prāṇa*, rich in mind, rich in intelligence, and rich in bliss. As many beings as eat food here, abiding within them all he eats food who knows thus. "Food itself is ageless, food is declared to be the means of winning over; food is the life of cattle, food is the eldest, food is declared to be the physician." (6.13)
+Elsewhere we hear, “This food is the body of the blessed Viṣṇu called the Sustainer of All. The essence of food is breath, that of breath is mind, that of mind is understanding and that of understanding is bliss.” One who knows this is rich in food, breath, mind, understanding and bliss. However many beings eat food here, the one who knows this dwells within them all and eats food. “Food itself is ageless. Food, they say, wins affection. Food is the life breath of cattle. Food is eldest. They remember food as the physician.” (6.13)
 
 ### Explanation
 
-Verse `6.13` treats the five sheaths (*anna*, *prāṇa*, *manas*, *vijñāna*, *ānanda*) as successive essences within the *Viśvabhṛt* form of Viṣṇu.
+The word *rasa* can mean both flavour and essence. Starting with the food on which creatures live, the passage asks what each successive power yields as its essence. The wording of the first line of the closing verse is irregular. “Ageless” is a tentative reading.
 
 ## 1.174
 
 ### Meaning
 
-Elsewhere also it is said: Food is the source of all this, and Time of food, and the sun is the source of Time. Its form is the twelvefold year accumulated from moments and other divisions of time. Half of this belongs to Agni and half to Varuṇa: from Maghā to half of Śraviṣṭhā is Agni's, and in reverse order from Āśleṣā to the end of half of Śraviṣṭhā is Soma's. There each [segment] of the Self is a ninth part, moving according to its orbit. Because of its subtlety, this is the means of measurement (*pramāṇa*); by this alone is Time measured. Without a means of measurement there is no apprehension of the object to be measured (*prameya*); even the object to be measured attains the status of a means of measurement through differentiation, for the sake of awakening to the Self. Thus indeed it is said: "As many divisions of Time as there are, in all of them does he move; whoever worships Time as Brahman, from him Time moves very far away." Thus indeed it is said: "From Time creatures flow forth, from Time they advance to growth, and in Time they go to rest; Time is both formed and formless." (6.14)
+Elsewhere we hear that food is the source of all this, time the source of food and the sun the source of time. Time takes the form of the twelvefold year, built up from intervals beginning with the blink of an eye. One half belongs to Agni and one to Varuṇa. Going in order from Maghā to the midpoint of Śraviṣṭhā gives Agni’s half. Going in reverse order from the Serpent’s mansion to the midpoint of Śraviṣṭhā gives Soma’s. Each division of the Self is a ninth part, ordered by its motion. Because time is subtle, this serves as a measure. By this alone is time measured. Without a measure one cannot apprehend the thing to be measured. Once distinguished, even the thing measured becomes a measure in turn, for the sake of awakening to the Self. So it is said, “As many divisions as time has, through so many does the sun move. From one who worships time as Brahman, time withdraws very far indeed.” So it is said, “From time beings stream forth. Through time they grow. In time they come to rest. Time is form yet has no form.” (6.14)
 
 ### Explanation
 
-Verse `6.14` traces food to solar Time (*Kāla*), details the *Āgneya* and *Saumya* halves of the year with zodiacal *navāṃśa* divisions, and defines Time as the epistemological *pramāṇa* of cosmic manifestation.
+The text first pairs Agni with Varuṇa, then names Soma when tracing the second half of the year. Maghā, the Serpent’s mansion and Śraviṣṭhā mark positions in the sky. The wording about ninth parts and their motion is obscure. The year makes time perceptible, and a measured interval can then serve to measure another interval.
 
 ## 1.175
 
 ### Meaning
 
-Two indeed are the forms of Brahman: Time (*Kāla*) and Non-Time (*Akāla*). That which is prior to the sun is Non-Time, without parts; that which begins with the sun is Time (*Kāla* [with an editorial note on Time in the source edition]), with parts (*sakala*). Of that which has parts, the form is the year; from the year indeed these creatures are born, by the year those born here grow, and in the year they set. Therefore the year is Prajāpati, Time, food, the nest of Brahman, and the Self. Thus indeed it is said: "Time cooks all beings indeed in the Great Self; but he who knows that in which Time itself is cooked is a knower of the Veda." (6.15)
+Brahman has two forms, time and the timeless. What precedes the sun is timeless and has no divisions. What begins with the sun is time [editor’s note on time], divided into parts. The year gives this divided time its form. From the year these creatures are born. Through the year they grow here after birth, and in the year they go to their setting. Thus the year is Prajāpati, time, food, the nest of Brahman and the Self. So the verse says, “Time cooks all beings in the great Self. Whoever knows that in which time itself is cooked knows the Veda.” (6.15)
 
 ### Explanation
 
-Verse `6.15` distinguishes timeless *Akāla* (partless *Brahman* prior to solar manifestation) from segmented *Kāla* (the year as Prajāpati) and declares the true *vedavit* to be one who knows the ground in which Time itself is dissolved. In the Wikisource text, an inline editorial gloss reading "note on time (*kālopari ṭippaṇī*)" appears immediately after *sa kālaḥ*.
+The year gives time visible divisions. The text repeats *akāla*, “timeless”. The second occurrence seems to stand for *akala*, “without parts”, answering *sakala*, “with parts”. Cooking suggests the ripening and decay of living beings. The source inserts the editorial words “note on time” after “is time”.
 
 ## 1.176
 
 ### Meaning
 
-Embodied is this Time, the ocean-king of creatures; abiding in it is he who is called Savitṛ, from whom indeed these moon, stars, planets, years, and the rest are born; and from these comes all this, whatever good or evil is seen here in this world. Therefore the sun is the Self of Brahman, and let one worship the sun named Time; some say "the sun is Brahman." Thus indeed it is said: "Sacrificer, enjoyer, oblation, mantra, sacrifice, Viṣṇu, Prajāpati—all is that certain Lord, the witness, who shines in yonder orb." (6.16)
+This time has a body. It is the ocean, king of creatures. In it stands the one called Savitṛ. From him arise the moon, the stars, the planets, the years and all the rest. From these comes all this. Whatever good or evil appears here in the world comes from them. Thus Brahman has the sun for its Self. One should worship the sun under the name of Time. Some say, “The sun is Brahman.” So the verse says, “The one who shines in yonder disc is the invoking priest and the enjoyer, the offering and the sacred formula, the sacrifice, Viṣṇu and Prajāpati. He is all, the lord and witness.” (6.16)
 
 ### Explanation
 
-Verse `6.16` personifies Time as the oceanic sovereign governed by Savitṛ (the sun), linking astronomical cycles with worldly fortune while affirming the sun as the visible symbol of the all-witnessing *Brahman*.
+Savitṛ gives rise to the heavenly bodies and the measures of time. The final verse identifies the witness in the solar disc with every participant in the sacrifice and with the offering itself.
 
 ## 1.177
 
 ### Meaning
 
-In the beginning this was Brahman alone, the one infinite—infinite in the east, infinite in the south, infinite in the west, infinite in the north, infinite above and below, infinite on every side; for him the eastern and other directions do not apply, nor across, nor below, nor above. Unimaginable is this Supreme Self, immeasurable, beyond reasoning, inconceivable, whose very essence is space (*ākāśātmā*); he alone remains awake at the dissolution of all. From this space he awakens this [world] consisting of pure consciousness; by him alone is this meditated upon, and in him it sets. His is this luminous form which burns in yonder sun, and in the smokeless fire, and that most wondrous light which abides in the belly and digests food. Thus indeed it is said: "He who is in fire, he who is in this heart, and he who is in yonder sun—he is one." To the oneness of the One goes he who knows thus. (6.17)
+In the beginning all this was Brahman, one and boundless. It was boundless to the east, the south, the west and the north, above and below, boundless on every side. Directions such as east have no application to it, whether across or above. This supreme Self eludes conjecture. It is immeasurable, beyond reason and thought. Its nature is space. The dwelling of all, it alone keeps watch. From this space it awakens this pure consciousness. Through it alone all this is contemplated, and in it all comes to rest. Its radiant form gives heat in yonder sun. It is the brilliant light in smokeless fire and the one in the belly who cooks food. So it is said, “The one in fire, the one here in the heart and the one in yonder sun are one.” Whoever knows this attains the unity of the One. (6.17)
 
 ### Explanation
 
-Verse `6.17` negates directional boundaries of *Brahman*, identifies its essence with unconditioned space (*ākāśa*), and equates the solar, sacrificial, and digestive fires as a single luminous reality.
+The passage first names every direction, then asks what direction can mean for an unlimited Self. The same light appears in fire, in the heart and in the sun. Here *kṛtsnakṣaya* is read as “dwelling of all”. It could also suggest the dissolution of all.
 
 ## 1.178
 
 ### Meaning
 
-And the practical rule (*prayogakalpa*) for this: breath-control (*prāṇāyāma*), withdrawal of the senses (*pratyāhāra*), meditation (*dhyāna*), concentration (*dhāraṇā*), contemplative inquiry (*tarka*), and absorption (*samādhi*)—this is called the sixfold Yoga (*ṣaḍaṅga yoga*). When by this, seeing, the seer beholds the golden-colored Maker, the Lord, the *Puruṣa*, the source of Brahman, then the wise one, shaking off merit and sin, unifies everything in the supreme Imperishable. Thus indeed it is said: "Just as beasts and birds do not resort to a blazing mountain, so faults never resort to knowers of Brahman." (6.18)
+Here is the method of practice. Regulation of the breath, withdrawal of the senses, meditation, concentration, inquiry and absorption together constitute the six limbs of yoga. When through this practice the seer beholds the gold-hued maker, the lord, the Person who is the source of Brahman, then, knowing him, the seer casts off merit and sin and brings everything into unity in the highest imperishable reality. So the verse says, “As beasts and birds seek no shelter on a mountain ablaze, so faults never find shelter in those who know Brahman.” (6.18)
 
 ### Explanation
 
-Verse `6.18` codifies the six-limbed Yoga (*ṣaḍaṅga yoga*)—notably including *tarka* (contemplative reasoning)—and quotes *Muṇḍaka Upaniṣad* 3.1.3 on the unifying vision of the golden *Puruṣa*.
+The six limbs include *tarka*, reflective inquiry, alongside *dhyāna*, meditation, and *samādhi*, absorption. The fire simile explains why faults cannot find a foothold in the knower.
 
 ## 1.179
 
 ### Meaning
 
-Elsewhere also it is said: "When a knower has restrained his mind from external objects, and *prāṇa* has withdrawn the sense-objects, let him then abide free of intention (*niḥsaṅkalpa*). Since the individual soul (*jīva*) called *prāṇa* has arisen here from what is breathless (*aprāṇa*), therefore let *prāṇa* hold *prāṇa* in that which is called the Fourth (*Turya*)." Thus indeed it is said: "What is non-mind (*acitta*), stationed in the midst of the mind, inconceivable, hidden, supreme—there let one place the mind, and that subtle body (*liṅga*) becomes supportless." (6.19)
+Elsewhere too it is said, “When the knower has checked the outward movement of the mind and drawn in the objects of the senses through the breath, let him remain free of intentions. The living self called breath has arisen here from what is without breath. Therefore let breath hold breath in what is called the Fourth.” So the verse says, “In the midst of mind is that which is without thought, beyond thought, hidden and supreme. Let one set the mind there and go on. That subtle sign has no support.” (6.19)
 
 ### Explanation
 
-Verse `6.19` instructs the yogī to withdraw *prāṇa* and *manas* into the Fourth state (*Turya*) so that the subtle body (*liṅga*) loses its phenomenal support.
+The name *prāṇa* applies both to the breath one restrains and to the living self. *Turya* means “the Fourth”. The compressed *cittamadhyastam* is read here as locating the unthinkable in the midst of mind. The final *liṅga* can also denote the subtle body.
 
 ## 1.180
 
 ### Meaning
 
-Elsewhere also it is said: "Higher than this is its concentration (*dhāraṇā*): by pressing the tip of the tongue against the palate and restraining speech, mind, and *prāṇa*, one sees Brahman through contemplative inquiry (*tarka*). When, through the dissolution of the mind, one sees by the Self the Self shining, subtler than the subtle, then, having seen the Self by the Self, one becomes selfless (*nirātmā*); and through being selfless, one becomes uncountable, without origin, inconceivable—this is the mark of liberation (*mokṣalakṣaṇa*), this is the supreme secret." Thus indeed it is said: "By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss." (6.20)
+Elsewhere too it is said, “Next comes his higher concentration. Pressing the tip of his tongue against the palate and restraining speech, mind and breath, he sees Brahman through inquiry. When the mind dissolves, he sees by himself the Self shining, smaller than the smallest. Having seen the Self by himself, he becomes free of individual selfhood. Thus he is beyond reckoning, without origin, an object of contemplation. This is the mark of liberation. This is the highest secret.” So the verse says, “Through clarity of mind one destroys the effects of deeds both good and evil. Serene, abiding in the Self, one enjoys imperishable happiness.” (6.20)
 
 ### Explanation
 
-Verse `6.20` details palate-tongue pressure (*tālu-rasanāgra-nipīḍana*) and restraint of speech, mind, and breath, leading to *manaḥkṣaya* (mental dissolution) and the ego-free state (*nirātmā*) of liberation.
+The passage places the control of speech, mind and breath alongside inquiry. It calls the liberated one *nirātmā*, free of individual selfhood. The text reads *cintyaḥ*, “to be contemplated”, after *ayoniḥ*, “without origin”.
 
 ## 1.181
 
 ### Meaning
 
-Elsewhere also it is said: "The upward-going channel (*nāḍī*) called *Suṣumnā*, the conduit of *prāṇa*, is cleft within the palate. By it, joined with *prāṇa*, *Om*, and *manas*, let him ascend upward; turning back the tip of the palate and yoking/not yoking the senses, let the greatness behold greatness. Then he goes to the state beyond selfhood (*nirātmakam*); through being beyond selfhood he does not partake of pleasure or pain, and attains aloneness (*kevalatva*)." Thus indeed it is said: "Having first established the supreme and restrained the breath, then having crossed beyond the shoreless by the shoreless, let one unite [it] afterward in the crown of the head (*mūrdhni*)." (6.21)
+Elsewhere too it is said, “An ascending channel called Suṣumnā carries the breath and opens within the palate. Let one rise through it with breath, Om and mind joined together. Turning the tip back over the palate and leaving the senses disengaged, let greatness behold greatness. Then one passes beyond individual selfhood. Free of selfhood, one shares in neither pleasure nor pain and attains aloneness.” So the verse says, “Let the higher one first establish the breath under restraint. Then, having crossed to the far shore by means of the boundless, let him unite at the crown of the head.” (6.21)
 
 ### Explanation
 
-Verse `6.21` describes ascending through the *Suṣumnā* channel to the crown of the head via *prāṇa*, *Om*, and *manas* to attain *kevalatva* beyond pleasure and pain.
+The preceding instruction places the tip of the tongue at the palate. Here the passage joins breath, Om and mind in the ascent through Suṣumnā. The wording of the closing verse is terse. It does not specify what is to be united at the crown.
 
 ## 1.182
 
 ### Meaning
 
-Elsewhere also it is said: "Two Brahmans indeed are to be meditated upon: the Sound (*śabda*) and the Soundless (*aśabda*). Now, by the Sound alone is the Soundless revealed. There the Sound is *Om*; ascending upward by it, one comes to rest in the Soundless. Then they say: this is the goal, this is immortality, this is complete union (*sāyujyatva*), this is tranquility (*nirvṛtatva*), and so forth. Just as a spider, ascending upward by its thread, gains free space, so indeed this meditator, ascending upward by *Om*, attains independence (*svātantrya*). Otherwise, other exponents of sound (*śabdavādins*) listen to the sound of the space within the heart by joining the thumbs to the ears; sevenfold is its simile: like rivers, a little bell, a brass vessel, a wheel, the croaking of frogs, rain, and speaking in a sheltered place. Passing beyond that variously characterized [sound], they disappear into the supreme, soundless, unmanifest Brahman; there they become without separate properties and undistinguishable, just as various juices have attained the state of honey." Thus indeed it is said: "Two Brahmans are to be known: *Śabdabrahman* and that which is supreme; perfected in *Śabdabrahman*, one attains the supreme Brahman." (6.22)
+Elsewhere too it is said, “Two forms of Brahman are to be contemplated, sound and the soundless. Through sound alone the soundless reveals itself. The sound here is Om. Rising by it, one comes to rest in the soundless. This, it says, is the goal, immortality, union and perfect repose. As a spider climbs its thread and gains open space, so the meditator rises by Om and gains independence. Other teachers of sound proceed differently. Pressing their thumbs to their ears, they hear the sound in the space within the heart. They compare it to seven sounds, those of rivers, a small bell, a bronze vessel, a wheel, the cry of a frog, rain and a voice in still air. Passing beyond that sound with its distinct features, they sink into the highest, soundless, unmanifest Brahman. There they have no separate properties and can no longer be told apart, like different juices that have become honey.” So the verse says, “One must know both Brahman as sound and the higher Brahman. One versed in Brahman as sound attains the higher Brahman.” (6.22)
 
 ### Explanation
 
-Verse `6.22` explains how *Śabdabrahman* (*Om* and the seven internal sounds heard with thumbs stopping the ears) serves as the ladder—like a spider's thread—into the undifferentiated Soundless Brahman.
+Om serves the meditator as the thread serves the spider. The word *sāyujyatva* means union. Its prefix here, *atat*, could suggest union with what is other than sound, though the reading is uncertain. The sound list is also compressed. The obscure *viḥkṛndikā* is taken here with the frog as its cry.
 
 ## 1.183
 
 ### Meaning
 
-Elsewhere also it is said: "What is the Sound is this syllable *Om*; what is its tip [beyond sound] is tranquil, soundless, fearless, sorrowless, blissful, satisfied, firm, unmoving, immortal, unfailing, fixed, named Viṣṇu; for the sake of reaching the supreme above all, let one worship these two." Thus indeed it is said: "That supreme-and-lower god who is named *Oṅkāra* by name—becoming soundless and empty [of thoughts], let one then practice upon him in the place of the crown." (6.23)
+Elsewhere too it is said, “The sound is this syllable Om. Its culmination is peaceful, soundless, free of fear and sorrow, blissful, content, steady, unmoving, immortal, unfailing and constant. It bears the name Viṣṇu. Let one worship these so as to rise above all.” So the verse says, “That god who is both higher and lower bears the name Oṃkāra. When he falls silent and becomes empty, let one practise at the crown of the head.” (6.23)
 
 ### Explanation
 
-Verse `6.23` directs contemplation from the audible *Om* to its silent culmination in the crown of the head, equated with the immutable state of Viṣṇu.
+The audible syllable leads to its silent culmination. The rendering “rise above all” takes the difficult *sarvāparatvāya* to mean that everything else comes to occupy a lower place.
 
 ## 1.184
 
 ### Meaning
 
-Elsewhere also it is said: "The body is the bow, *Om* is the arrow, its point is the mind. Having pierced the mark of darkness, one arrives at that which is enveloped in darkness; then having pierced the enveloping veil, he beheld Brahman—flashing like a wheel of fire (*alātacakra*), of the color of the sun, full of energy, beyond darkness—which shines in yonder sun, and in the moon, in fire, and in lightning. And indeed, having seen it, he goes to immortality." Thus indeed it is said: "Meditation is placed within upon the supreme reality and upon targets; hence undifferentiated consciousness attains to distinct realization. And when the mental realm is dissolved, the bliss witnessed by the Self itself—that is Brahman, the immortal, the bright; that is the goal, that very one is the world." (6.24)
+Elsewhere too it is said, “The body is the bow, Om the arrow and the mind its point. Piercing the mark of darkness, one comes to darkness suffused with light. Piercing what is thus suffused, one saw Brahman beyond darkness, flashing like a circle traced by a whirling firebrand, the colour of the sun and full of power. It shines in yonder sun, in the moon, in fire and in lightning. On seeing it one attains immortality.” So the verse says, “Meditation is fixed inwardly on the highest reality and on the targets. Through this, undifferentiated awareness gains distinctness. When the mind dissolves, the happiness to which the Self bears witness is Brahman, immortal and bright. That is the goal. That itself is the world.” (6.24)
 
 ### Explanation
 
-Verse `6.24` adapts *Muṇḍaka* 2.2.3–4 into a bow-and-arrow meditation culminating in the vision of *Brahman* blazing like a firebrand-wheel (*alātacakra*) and the self-witnessed bliss of a dissolved mind.
+The arrow passes through darkness to a second layer before Brahman comes into view. The phrase *tamo ’tamāviṣṭam* is read here as darkness penetrated by its opposite, light. A moving firebrand traces the luminous circle of the comparison.
 
 ## 1.185
 
 ### Meaning
 
-Elsewhere also it is said: "As in sleep, with senses withdrawn, he who with the purest intellect—not subject to compulsion—beholds as in a dream, in the cavity of the senses, the *Praṇava*-named leader, of the form of light, free from sleep, free from old age, free from death, and free from sorrow, he too becomes *Praṇava*-named, a leader, of the form of light, free from sleep, free from old age, free from death, and free from sorrow." Thus indeed it is said: "Because he thus unites *prāṇa*, *Om*, and all this manifoldly, or because they unite, therefore it is called Yoga. The oneness of *prāṇa*, *manas*, and the senses, and the abandonment of all states of existence, is designated as Yoga." (6.25)
+Elsewhere too it is said, “With his senses withdrawn as in sleep, a man in full possession of himself sees with the purest understanding, as in a dream, the guide in the hollow of the senses. This guide is called Praṇava. His form is light. He is free from sleep, age, death and sorrow. The seer too becomes a guide called Praṇava, whose form is light, free from sleep, age, death and sorrow.” So the verse says, “Because he thus joins breath, Om and all things in many ways, or because they unite, it is known as yoga. The unity of breath, mind and the senses, together with the abandonment of every state of being, is called yoga.” (6.25)
 
 ### Explanation
 
-Verse `6.25` etymologizes *Yoga* from the union of *prāṇa*, *Om*, *manas*, and the senses alongside total relinquishment of phenomenal conditions (*sarvabhāvaparityāga*).
+The seer assumes the qualities of the guide he sees. The verse associates *yoga* with *yunakti*, “he joins”, and *yuñjate*, “they unite”. It couples the union of the faculties with the relinquishment of all states of being.
 
 ## 1.186
 
 ### Meaning
 
-Elsewhere also it is said: "Just as a fisherman in the waters draws up [fish] with a net-contrivance and offers them into the fire of his belly, so indeed, drawing up these vital breaths by means of *Om*, one offers them into the disease-free fire; thereupon it becomes like a glowing heated pot. Now, just as clarified butter in a heated vessel blazes up on contact with grass and wood, so indeed that which is called the breathless blazes up through contact with *prāṇa*. Now, what blazes up is the form of Brahman, the supreme abode of Viṣṇu, the Rudrahood of Rudra; that, dividing itself immeasurably, fills these worlds." Thus indeed it is said: "Just as sparks [issue] from fire and rays from the sun, so indeed *prāṇa* and the rest issue forth again from him in due order." (6.26)
+Elsewhere too it is said, “As a fowler draws up creatures that move in the water with a device of cords and offers them into the fire in his belly, so one draws up these vital breaths by means of Om and offers them into the fire free of sickness. Then it is like fat in a heated clay vessel. As clarified butter in a hot vessel blazes up on contact with grass and wood, so the one called breathless blazes up on contact with breath. What blazes is the form of Brahman, the highest station of Viṣṇu and that which makes Rudra what he is. Dividing itself in countless ways, it fills these worlds.” So the verse says, “As sparks from fire and rays from the sun, so his vital breath and the rest stream forth here from him again, each in its order.” (6.26)
 
 ### Explanation
 
-Verse `6.26` depicts the upward drawing of *prāṇas* through *Om* as an inner fire-offering that kindles the breathless (*aprāṇa*) into cosmic manifestation.
+The fowler’s device of cords stands for Om, which gathers the breaths for the offering. The words *taptorvivaso* and *taptorvi* are obscure. The reading of heated earthenware and fat is tentative, suggested by the image of ghee catching fire that follows.
 
 ## 1.187
 
 ### Meaning
 
-Elsewhere also it is said: "That warmth of the body is indeed the radiance of the supreme, immortal, bodiless Brahman; of this, this [body/breath] is the ghee. Then, becoming manifest, it is placed in the sky [of the heart]. By one-pointed concentration thus they pierce the space within the heart, so that it becomes as it were its light. Therefore it swiftly attains to that state: just as an iron ball buried in the earth swiftly becomes earth, and just as fire, smiths, and the like do not overpower an iron ball that has become like clay, so the mind perishes together with its support." Thus indeed it is said: "The sheath consisting of the space of the heart is bliss, the supreme abode; ours is this Yoga, and from it comes the radiance of both fire and the sun." (6.27)
+Elsewhere too it is said, “The warmth of the body is the radiance of the highest, immortal, bodiless Brahman. This is its ghee. Now manifest, it is set in the sky. With single attention they thus press through the space within the heart until it becomes, as it were, its light. It soon takes on that nature, just as a lump of iron laid in the earth soon becomes earth. Fire, smiths and the like cannot master a lump of iron that has become like clay. So the mind perishes together with its support.” So the verse says, “In the heart the sheath made of space is bliss, our own highest abode. From it come our yoga and the radiance of fire and sun.” (6.27)
 
 ### Explanation
 
-Verse `6.27` identifies bodily warmth as a trace of incorporeal *Brahman* and compares the dissolution of the mind in the heart-space to buried iron returning to earth beyond the smith's hammer.
+The text treats bodily warmth as a manifestation of the bodiless. It leaves the reference of “this is its ghee” open. The buried iron changes so completely that the smith can no longer work it. The mind likewise disappears together with the support on which it depended. The damaged spelling in the first occurrence of “soon reaches” is read from the parallel at 1.35.
 
 ## 1.188
 
 ### Meaning
 
-Elsewhere also it is said: "Having passed beyond the elements, senses, and sense-objects, then taking the bow whose bowstring is renunciation and whose staff is steadfastness, with an arrow made of absence of ego, having slain that guardian of the gate of Brahman—who has delusion as his crown, craving and envy as his earrings, sloth as his staff, and egoism as his commander, taking the bow whose bowstring is anger and whose staff is greed, and with an arrow made of desire slays these beings—having slain him, crossing the space within the heart with the boat of *Om*, in the manifested inner space one slowly enters like a miner seeking ore, thus entering the hall of Brahman. Then, through the instruction of a teacher, one should dispel the fourfold sheath of Brahman. Thereafter, pure, cleansed, void, tranquil, breathless, selfless, endless, imperishable, firm, eternal, unborn, independent, one abides in one's own greatness. Then, seeing oneself abiding in one's own greatness, one looks upon the wheel of *saṃsāra* as upon a chariot wheel revolving." Thus indeed it is said: "For the embodied one who is yoked for six months and is ever free, the endless, supreme, hidden, complete Yoga proceeds;"
+Elsewhere too it is said, “Pass beyond the elements, the senses and their objects. Take up the bow whose string is renunciation and whose stave is steadfastness. With the arrow made of freedom from conceit strike down the first keeper of the gate of Brahman. Delusion is his crown, thirst and envy his earrings, drowsiness and passion his staff. Conceit commands him. He takes up the bow whose string is anger and whose stave is greed. With the arrow made of desire he kills these beings. Having killed him, cross to the far shore of the space within the heart on the raft of Om. When the inner space opens up, enter the hall of Brahman slowly, as a miner seeking ore enters a pit. Then, following the teacher’s instruction, push aside the sheath of Brahman with its four nets. Pure, cleansed, empty, peaceful, without breath or individual selfhood, boundless, imperishable, steady, eternal, unborn and independent, one abides in one’s own greatness. Seeing oneself established in that greatness, one looks upon the wheel of wandering as a wheel that has ceased to turn.” So the verse says, “In six months infinite, supreme, hidden, perfect yoga begins for the embodied one who practises and is ever free.”
 
 ### Explanation
 
-This segment presents the prose allegory of section `6.28`—slaying egoism at the gate of *Brahman* and ferrying across the heart-space on the boat of *Om*—together with the first half of its closing stanza promising complete Yoga in six months.
+The two bows oppose renunciation and steadfastness to anger and greed. The wording of the gatekeeper’s description is damaged. In particular, “drowsiness and passion his staff” is a tentative reading of *tandrīrāghavetrī*. The final image contrasts the wheel of repeated wandering with a wheel at rest. The verse continues in the next entry.
 
 ## 1.189
 
 ### Meaning
 
-"but never for one pierced by *rajas* and *tamas*, fiercely inflamed, and attached to sons, wife, and household." (6.28)
+“It never begins for the embodied one pierced by passion and darkness, all aflame and attached to sons, wife and household.” (6.28)
 
 ### Explanation
 
-Completing the concluding stanza of `6.28`, this line explicitly excludes from full Yogic attainment anyone dominated by *rajas*, *tamas*, and attachment to family and domestic life.
+The second half of the verse denies this yoga to one who burns with passion and darkness and clings to family and household.
 
 ## 1.190
 
 ### Meaning
 
-Having spoken thus, Śākāyanya, absorbed within the heart, bowed to him [and said]: "By this knowledge of Brahman, O King, the sons of Prajāpati ascended the path of Brahman; through the practice of Yoga one attains contentment, endurance of the pairs of opposites, and tranquility. This supreme secret should not be proclaimed to one who is not a son, not a pupil, and not tranquil; to one of undivided devotion, endowed with all virtues, should it be given." (6.29)
+Having said this, Śakāyanya, within the heart, bowed to him. “King, by this knowledge of Brahman the sons of Prajāpati ascended the path of Brahman. Through the practice of yoga one gains contentment, endurance of the pairs of opposites and peace. One must not proclaim this most secret teaching to one who is no son, to one who is no pupil or to one who lacks peace. Give it to one whose devotion is undivided and who possesses every virtue.” (6.29)
 
 ### Explanation
 
-Verse `6.29` states the strict transmission criteria for the secret doctrine and summarizes its fruits as contentment (*santoṣa*), forbearance of opposites, and inner peace.
+The teaching names the fruits of yoga, including the ability to bear opposites such as heat and cold. It then restricts the transmission of the teaching and describes the qualities the recipient must possess.
 
 ## 1.191
 
 ### Meaning
 
-Om. In a clean place, pure, abiding in *sattva*, studying the True, speaking the True, meditating on the True, sacrificing to the True—thus should one be. Thus in the true Brahman, in the true-desiring [Self], one becomes free from outward action, with fetters of its fruits cut away, free from expectation, fearless toward others as toward oneself, desireless, and abides having attained imperishable, immeasurable bliss. Supreme indeed—like the lifting up of a treasure—is desirelessness. For that *Puruṣa*, consisting entirely of desires, marked by determination, intention, and egoism, is bound; the opposite of that is liberated. Here some say: "It is the *guṇa* that, through the differentiation of *prakṛti*, enters bondage in the form of determination; liberation comes from the destruction of the defect of determination." By the mind alone one sees, by the mind one hears; desire, intention, doubt, faith, lack of faith, steadfastness, lack of steadfastness, modesty, intellect, fear—all this is mind alone. Carried away by floods of *guṇas*, befouled, unsteady, fickle, greedy, full of longing, and agitated, one falls into egoism, thinking "I am this" and "this is mine," binding oneself by oneself like a bird in a net. Therefore the *Puruṣa* marked by determination, intention, and egoism is bound; the opposite of that is liberated. Therefore let one abide without determination, without intention, without egoism—this is the mark of liberation, this is the path to Brahman here, this is the opening of the gate; by this one will cross to the far shore of this darkness, for here all desires are gathered together. Here they cite: "When the five organs of knowledge stand still together with the mind, and the intellect does not stir, that they call the supreme goal."
+Om. In a clean place let one be pure, established in *sattva*, studying what is real, speaking what is true, meditating on the real and sacrificing to it. Then, withdrawn into the real Brahman that seeks truth, with the bonds of its fruits cut, one expects nothing. As fearless among others as with oneself, free of desire, one reaches imperishable, immeasurable happiness and abides in it. Freedom from desire brings the highest to light as one might lift a treasure out of the ground. For the person who consists of every desire, marked by resolve, intention and self-conceit, is bound. One of the opposite character is free. Some say, “Under the sway of the divisions of nature, a quality enters the bondage that consists in resolve. Liberation comes when the fault in resolve dies away.” Through the mind alone one sees. Through the mind one hears. Desire, intention, doubt, faith, lack of faith, steadfastness, unsteadiness, modesty, understanding and fear are all mind alone. Swept away by torrents of the qualities, defiled, unsteady, fickle, plundered, longing and distracted, one falls into self-conceit. Thinking “I am he” and “This is mine”, one binds oneself like a bird in a net. Therefore the person marked by resolve, intention and self-conceit is bound. One of the opposite character is free. Let one therefore remain free of resolve, intention and self-conceit. This is the mark of liberation. Here is the path to Brahman. Here is the open gate through which one will reach the far shore of this darkness. For here all desires are gathered together. They cite this verse, “When the five faculties of perception stand still together with the mind and the intellect does not stir, they call that the highest goal.”
 
 ### Explanation
 
-Corresponding to `6.30`, this segment connects purity of conduct and desirelessness (*niṣkāmatva*) with Sāṅkhya psychology, *Bṛhadāraṇyaka* 1.5.3, and the *Kaṭha* (6.10) definition of *paramā gatiḥ*.
+The early phrase *nirvṛttyo ’nas* is difficult. The translation takes it to describe withdrawal and the cutting of bonds to the fruits of action. The account ascribed to “some” locates bondage in a quality of nature. The passage then shows how a person becomes caught in the claims “I am he” and “This is mine”.
 
 ## 1.192
 
 ### Meaning
 
-Having spoken thus, Śākāyanya, absorbed in the heart [departed]; bowing to him and rendering due service, Marut (Bṛhadratha), having accomplished his purpose, went by the northern path (*uttarāyaṇa*), for there is no going there by a wrong path. This here is the path to Brahman: piercing the solar gate, they go forth upward. Here they cite: "Endless are the rays of him who abides like a lamp in the heart—white and dark, tawny-blue, brown, and soft red. One of them stands upward; piercing the solar orb and passing beyond the world of Brahman, by it they go to the supreme goal. As for his other hundred rays that are arranged upward, by them one attains the respective abodes of the hosts of gods. And as for his manifold rays of mild luster below, through them one wanders helplessly in *saṃsāra* for the enjoyment of *karma*. Therefore the Blessed yonder sun is the cause of creation, heaven, and liberation." (6.30)
+Having said this, Śākāyanya was within the heart. Having bowed to him and paid him due respect, Marut, his task accomplished, took the northern course. No byway leads there. Here is the path to Brahman. Piercing the solar gate, they went out above. They cite these verses, “Endless are the rays of the one who dwells like a lamp in the heart, white and dark, brown and blue, tawny and soft red. One of them points upward. By it they pierce the disc of the sun, pass beyond the world of Brahman and reach the highest goal. By his other hundred rays directed upward one reaches the proper abodes of the companies of gods. By his many different rays of gentle light below, one wanders helplessly here from birth to birth to experience the fruits of deeds. Thus the blessed sun up there is the cause of creation, heaven and liberation.” (6.30)
 
 ### Explanation
 
-Verse `6.30` concludes Bṛhadratha's liberation narrative by tracing his ascent along the northern path through the heart's upward channel piercing the solar disk.
+The text reads *maruduttarāyaṇam*, here divided as *marut* and *uttarāyaṇam*. The identity of Marut, a word also meaning wind, is uncertain. The rays from the heart lead to three destinations. One leads beyond Brahman’s world, a hundred lead to divine abodes and the lower rays lead to rebirth.
 
 ## 1.193
 
 ### Meaning
 
-"Of what nature do these senses operate, and who here is their impeller and controller?" he asks. He replies: "They are of the nature of the Self, for the Self is their impeller—and the apsarases and solar rays by name. Now he enjoys sense-objects through five rays. Who is the Self?" He who has been described with the marks "pure, cleansed, void, tranquil," and so forth, to be grasped by his own signs. For that markless one, this is the sign: just as heat belongs to fire and the most auspicious taste belongs to water—so say some. "Speech, ear, eye, mind, and *prāṇa*"—so say some; "intellect, steadfastness, memory, and wisdom"—so say some. Now these belong to him just as shoots belong to a seed here, or smoke, flame, and sparks to fire. Here they cite: "Just as sparks [issue] from fire and rays from the sun, so indeed *prāṇa* and the rest issue forth again from him in due order." (6.31)
+He asks, “What gives these active senses their nature? Who is their source here, and who governs them?” The reply comes, “The Self is their nature, for the Self is their source.” Or they are called Apsarases and rays of the sun. Through five rays he consumes the objects of the senses. “Which is the Self?” The one described as pure, cleansed, empty, peaceful and so on, to be grasped by his own signs. Some say that the sign of this signless one is the heat present in fire and the most beneficent essence of water. Others name speech, hearing, sight, mind and breath. Still others say it is intellect, steadfastness, memory and wisdom. These belong to him as the two shoots do to a seed, or smoke, flame and sparks to fire. They cite this verse, “As sparks from fire and rays from the sun, so his vital breath and the rest stream forth here from him again, each in its order.” (6.31)
 
 ### Explanation
 
-Verse `6.31` reviews competing accounts of the empirical signs (*liṅgas*) of the Self—elemental properties, sensory powers, and cognitive faculties—uniting them as manifestations issuing from the Self like sparks from fire.
+The passage asks how one can recognize what has no distinguishing mark. It reports different answers, pointing first to heat and the essence of water, then to the faculties of sense and mind. The place of the Apsarases, or celestial nymphs, in the opening reply is uncertain.
 
 ## 1.194
 
 ### Meaning
 
-From that very Self indeed all vital breaths, all worlds, all Vedas, all gods, and all beings issue forth; its secret teaching (*upaniṣad*) is "the Truth of truth." Now, just as from a fire kindled with damp fuel distinct clouds of smoke issue forth, so indeed is the out-breathing of this Great Being—namely the Ṛgveda, Yajurveda, Sāmaveda, Atharvāṅgirasa, Itihāsa, Purāṇa, sciences, Upaniṣads, verses, aphorisms, sub-commentaries, and commentaries; all these beings are indeed his alone. (6.32)
+From this very Self come all vital breaths, all worlds, all Vedas, all gods and all beings. Its secret teaching is “the truth of truth”. As separate clouds of smoke issue from a fire kindled with damp fuel, so this great Being breathes out the Ṛgveda, Yajurveda, Sāmaveda, the lore of Atharvan and Aṅgiras, historical tradition, ancient lore, knowledge, Upaniṣads, verses, aphorisms, further explanations and expositions. All these beings belong to him alone. (6.32)
 
 ### Explanation
 
-Verse `6.32` adapts *Bṛhadāraṇyaka* 2.1.20 and 2.4.10 to present the entire Vedic and exegetical tradition as the breathing-forth (*niḥśvasitam*) of the Great Being.
+The opening shifts from “from this” to “in the Self”. The translation follows the sense of the repeated “from”. The image of smoke rising in separate clouds shows how many kinds of learning issue from a single source. The list includes both sacred texts and the explanations that accompany them.
 
 ## 1.195
 
 ### Meaning
 
-Five-bricked indeed is this fire, the year; its bricks are spring, summer, rains, autumn, and winter. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This is the first piling of Prajāpati; lifting the sacrificer with its hands into the mid-region, it handed him over to Vāyu. *Prāṇa* is Vāyu, *prāṇa* is fire; its bricks are *prāṇa*, *vyāna*, *apāna*, *samāna*, and *udāna*. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This mid-region is the second piling of Prajāpati; lifting the sacrificer with its hands to heaven, it handed him over to Indra. Yonder sun is Indra; this is that fire; its bricks are *Ṛg*, *Yajus*, *Sāman*, *Atharvāṅgirasa*, *Itihāsa*, and *Purāṇa*. Having head, two wings, tail, and back, this fire knows the *Puruṣa*. This heaven is the third piling of Prajāpati; with its hands it makes an offering-portion of the sacrificer to the knower of the Self; as the knower of the Self, lifting him up, it handed him over to Brahman. There he becomes joyful and delighted. (6.33)
+This fire, the year, has five bricks. Its bricks are spring, summer, the rains, autumn and winter. This fire has a head, two wings, a tail and a back. It knows the Person. This is Prajāpati’s first altar layer. Lifting the sacrificer in its hands to the middle realm, it gave him to Vāyu. Breath is Vāyu. Breath is fire. Its bricks are the forward, pervading, downward, equalizing and ascending breaths. This fire has a head, two wings, a back and a tail. It knows the Person. This middle realm is Prajāpati’s second layer. Lifting the sacrificer in its hands to heaven, it gave him to Indra. The sun up there is Indra. This is that fire. Its bricks are verse, sacrificial formula, chant, the lore of the Atharvans and Aṅgirases, traditional narrative and ancient lore. This fire has a head, two wings, a tail and a back. It knows the Person. Heaven is Prajāpati’s third layer. With its hands it cuts a portion of the sacrificer as an offering to the knower of the Self. The knower of the Self lifted him up and gave him to Brahman. There he delights and rejoices. (6.33)
 
 ### Explanation
 
-Verse `6.33` constructs a three-stage *Agnicayana* fire-altar ascent—earthly seasons, atmospheric *prāṇas*, and heavenly sacred texts—culminating in union with *Brahman*.
+The bird-shaped altar carries the sacrificer up through three layers. The first two have five bricks each. The text names six kinds of lore in the third. The lists clarify several irregular spellings of “tail,” “back” and “lift up.” The translation takes the unusual form *puruṣavidaḥ* as “knows the Person.”
 
 ## 1.196
 
 ### Meaning
 
-The earth is the *Gārhapatya* fire, the mid-region is the *Dakṣiṇāgni*, and heaven is the *Āhavanīya* fire; from this very triad are manifested *Pavamāna*, *Pāvaka*, and *Śuci*, and by this his sacrifice [is constituted]. Since the digestive fire in the belly is indeed the aggregate of *Pavamāna*, *Pāvaka*, and *Śuci*, therefore the fire is to be worshipped, piled, praised, and meditated upon. Taking the oblation, the sacrificer desires to meditate upon the deity: "The golden-colored bird established in the heart and in the sun, the diver-bird, the swan, the showerer of splendor—him we worship in this fire," and he also ponders the meaning of the mantra: "*Tat savitur vareṇyam*"—his *Bharga* is to be meditated upon by one abiding within the intellect, who, meditating here, follows the path of mental peace and places it in the Self alone. Here follow these verses: (1) Just as a fire without fuel subsides in its own source, so by the cessation of mental modifications the mind subsides in its own source. (2) For the mind calmed in its own source, desiring truth and undeluded by sense-objects, the falsehoods that follow the sway of *karma* cease. (3) The mind alone is *saṃsāra*; one should purify it with effort. Whatever one thinks, that one becomes—this is the eternal secret. (4) By serenity of mind one destroys good and evil *karma*; with serene self, abiding in the Self, one enjoys imperishable bliss. (5) If the mind of a living creature were as attached to Brahman as it is to the sphere of sense-objects, who would not be freed from bondage? (6) Mind indeed is declared to be twofold: pure and impure; the impure from contact with desire, the pure devoid of desire. (7) Making the mind thoroughly steady, free from torpor and distraction, when it reaches the state of no-mind, then that is the supreme state. (8) So long is the mind to be restrained in the heart until it reaches dissolution; this is knowledge and this is liberation—all others are mere expansions of books. (9) The bliss gained by a mind whose impurities are washed away by *samādhi* and which is fixed in the Self cannot be described by speech; then it is grasped directly by the inner organ itself. (10) As water in water, fire in fire, or space in space cannot be distinguished, so he whose mind has merged within is completely freed. (11) Mind alone is the cause of bondage and liberation for human beings: attached to sense-objects it leads to bondage; free of objects it is declared to lead to liberation. Therefore, for those who do not maintain the *Agnihotra*, who do not pile the sacrificial fire, who are ignorant, and who do not meditate, the recollection of the space of Brahman's abode is obstructed. Therefore the fire is to be worshipped, piled, praised, and meditated upon.
+Earth is the householder’s fire, the middle realm the southern fire and heaven the fire for offerings. From them come the three fires Pavamāna, Pāvaka and Śuci. In this way his sacrifice takes visible form. The fire in the belly combines these three. So one must sacrifice to fire, build it up, praise it and meditate on it. Taking the offering, the sacrificer wishes to contemplate the deity. “In this fire we worship the golden bird who dwells in the heart and in the sun, the diving bird, the swan who showers light.” He also considers the meaning of the formula “That choice radiance of Savitṛ.” One should meditate on his radiance. The meditator who dwells within the intellect seeks a state of mental peace here and fixes that radiance in the Self alone. These verses follow. (1) As a fire without fuel dies down where it arose, so the mind settles back into its source when its activity ends. (2) When the mind settles back into its source, its desires are true. When sense objects bewilder it, its desires are false and follow the dictates of karma. (3) The mind itself is the cycle of rebirth. Work to purify it. One becomes what one holds in mind. That is the eternal secret. (4) Serenity of mind destroys both good and bad karma. Settled in the Self, the one whose heart is serene enjoys lasting happiness. (5) If a creature’s mind were as absorbed in Brahman as it is in sense objects, who would still be bound? (6) The mind is said to be of two kinds, pure and impure. Contact with desire makes it impure. Freedom from desire makes it pure. (7) Make the mind perfectly still, free of torpor and distraction. When thought itself subsides, that is the highest state. (8) Hold the mind in the heart until it dissolves. This is knowledge and liberation. Other books simply elaborate on this. (9) Words cannot describe the joy of a mind whose stains deep absorption has washed away and which rests in the Self. One grasps it directly with the inner faculty. (10) Who can tell water from water, fire from fire or space from space? One whose mind has merged within in this way is wholly free. (11) Mind alone binds human beings and frees them. Clinging to sense objects, it binds. Free of them, it brings release. Those who neglect the Agnihotra, fail to build the fire altar, lack knowledge or neglect meditation cannot call to mind the space where Brahman dwells. So one must sacrifice to fire, build it up, praise it and meditate on it.
 
 ### Explanation
 
-The body of section `6.34` weaves external *Agnihotra* fire-worship and digestive-fire symbolism together with the eleven stanzas on mental purification and *amanībhāva*, insisting on ritual fire-observance alongside contemplative practice.
+The three altar fires also burn as one in the belly. The eleven verses turn from tending fire to stilling the mind, then the closing injunction calls for both practices. In the second verse the wording about true desires is compressed. The contrast with false desires under the sway of karma guides the translation.
 
 ## 1.197
 
@@ -1992,11 +1992,11 @@ This standalone citation marker `६.३४॥` marks the close of section `6.34
 
 ### Meaning
 
-"Salutation to Agni, dweller on earth, rememberer of the world—bestow a world upon this sacrificer! Salutation to Vāyu, dweller in the mid-region, rememberer of the world—bestow a world upon this sacrificer! Salutation to Āditya, dweller in heaven, rememberer of the world—bestow a world upon this sacrificer! Salutation to Brahman, dweller in all, rememberer of all—bestow all upon this sacrificer! By a golden vessel is the face of truth covered; that do you, O Pūṣan, uncover for Viṣṇu, whose law is truth. He who is yonder *Puruṣa* in the sun, that very one am I." This indeed is *Satyadharma*: what is the sun's sunhood, that is the pure, markless *Puruṣa*, a mere portion of the radiance residing within space, which appears as it were in the middle of the sun, in the eye, and in the fire—this is Brahman, this is immortality, this is *Bharga*, this is *Satyadharma*, a mere portion of the radiance residing within space; in the middle of the sun is the immortal whose Soma are the vital breaths, or whose sprouts are these; this is Brahman, this is immortality, this is *Bharga*, this is *Satyadharma*, a mere portion of the radiance residing within space; in the middle of the sun the *Yajus* shines: "Om, waters, light, essence, immortal Brahman, *Bhūḥ, Bhuvaḥ, Svaḥ*, Om." Eight-footed, pure, swan, three-threaded, subtle, imperishable, of twofold nature, blind (blinded by darkness and blinded by light), seeing all, he sees—a mere portion of the radiance residing within space; rising in the middle of the sun, he enters into rays. This is Savitṛ, *Satyadharma*, this is *Yajus*, this is *tapas*, this is fire, this is wind, this is *prāṇa*, this is water, this is the moon, this is bright seed, this is immortal, this is the sphere of Brahman, this is the ocean of light; into that very one the sacrificers merge like salt [in water]. This indeed is oneness with Brahman; here all desires are gathered together. Here they cite: "Like a stream of rays, subtle, driven by wind, he shines within the gods; whoever knows this is a knower, a knower of duality [who resolves it], he is one who has attained the single abode and becomes identical with That. Those [rays] which continually issue upward like drops, like lightning flashes from clouds in the highest heaven—those rays, through abiding in the seat of glory, are like the braided locks of the black-pathed one."
+“Homage to Agni who dwells on earth and remembers the world. Grant this sacrificer a world. Homage to Vāyu who dwells in the middle realm and remembers the world. Grant this sacrificer a world. Homage to the sun who dwells in heaven and remembers the world. Grant this sacrificer a world. Homage to Brahman who dwells in all and remembers all. Grant this sacrificer everything. A golden vessel covers the face of truth. Uncover it, Pūṣan, for Viṣṇu whose law is truth. I am that very Person in the sun.” What makes the sun the sun is this one whose law is truth, the bright Person without distinguishing marks. What appears in the midst of the sun, as it were, in the eye and in fire is only a fraction of the light within space. This is Brahman, this is immortality, this is radiance, this is the one whose law is truth. What lies in the midst of the sun is only a fraction of the light within space, the immortal whose Soma is the vital breaths, or whose sprouts they are. This is Brahman, this is immortality, this is radiance, this is the one whose law is truth. Only a fraction of the light within space shines as the formula in the midst of the sun. “Om. Waters, light, essence, immortality, Brahman. Earth, middle realm, heaven. Om.” The pure swan has eight feet, three threads and two natures. Subtle and imperishable, blind yet kindled by light, he sees all. What rises in the midst of the sun and becomes a ray is only a fraction of the light within space. This is Savitṛ whose law is truth. This is the formula, ascetic heat, fire, wind, breath, water, the moon, bright seed, immortality, the sphere of Brahman and the ocean of light. In that very ocean the sacrificers dissolve like salt. This is oneness with Brahman. Here all desires come together. They quote these lines. “Like streams of rays driven by a fine wind he flashes within the gods. Whoever knows this is a knower, a knower of duality. May he reach the one abode and take on its nature. Like drops they rise ceaselessly, like lightning flashing out of clouds in the highest sky. Through the power of the seat of glory, those rays resemble the matted hair of the one whose path is black.”
 
 ### Explanation
 
-The body of section `6.35` invokes the four cosmic realms, adapts *Īśā Upaniṣad* 15–16, and describes the *Satyadharma* solar *Puruṣa* into whom the knowers dissolve like salt in water.
+The first three petitions ask for a world. The fourth asks for everything. The prayer to Pūṣan names Viṣṇu as the one for whom he should uncover truth. The clauses about Soma and sprouts and the swan’s sight have uncertain readings. The black trail in the last verse suggests the path of fire. In the solar formula the translation reads the damaged spelling of “this” by comparison with the refrain.
 
 ## 1.199
 
@@ -2012,321 +2012,321 @@ This standalone citation marker `६.३५॥` marks the close of section `6.35
 
 ### Meaning
 
-Two indeed are these forms of the light of Brahman: one tranquil (*śānta*) and one thriving (*samṛddha*). Now, of that which is tranquil, space (*kha*) is the support; of that which is thriving, this food is [the support]. Therefore one should sacrifice on the inner altar with mantras, herbs, ghee, meat, sacrificial cakes, boiled rice, and the like, and with the remaining food and drink, regarding one's mouth as the *Āhavanīya* fire—for the thriving of splendor, for conquering pure worlds, and for immortality. Here they cite: "Desiring heaven, one should offer the *Agnihotra*; one conquers Yama's realm by the *Agniṣṭoma*, Soma's realm by the *Ukthya*, the sun's realm by the *Ṣoḍaśin*, self-sovereignty by the *Atirātra*, and the realm of Prajāpati by the *Sattra* extending up to a thousand years." "Just as a lamp stands through the union of wick, vessel, and oil, so these two—Self and the bright solar orb (*ātmaśucī*)—stand through the application of the inner and the [cosmic] egg." (6.36)
+Brahman’s light takes two forms. One is still, the other flourishing. Space supports the still form. Food supports the flourishing one. So one should sacrifice within the altar with formulas, herbs, clarified butter, meat, offering cakes, rice cooked in a pot and other offerings. Offer the remaining food and drink in the mouth, taking the mouth to be the offering fire. Do this to increase radiance, win holy worlds and attain immortality. They quote these lines. “Whoever desires heaven should offer the Agnihotra. Through the Agniṣṭoma one wins Yama’s realm, through the recited praise Soma’s realm, through the Ṣoḍaśin the sun’s realm, through the overnight rite sovereignty over oneself, and through a rite lasting as long as a thousand years the realm of Prajāpati. Just as wick, holder and oil together keep a lamp burning, so these two, the Self and the bright one, endure through what is within and the egg.” (6.36)
 
 ### Explanation
 
-Verse `6.36` pairs the tranquil space-Brahman with the thriving food-and-sacrifice aspect, comparing Self and solar radiance to a lamp sustained by wick, vessel, and oil.
+The passage places offerings on the altar alongside food and drink taken through the mouth. The final comparison is obscure. The reading *ātmaśucī* in 1.200 suggests the Self and the bright one. The exact relation of the two to the egg is uncertain. Entry 1.200 has the clearer verb *abhiyajati*, “wins by sacrifice.”
 
 ## 1.201
 
 ### Meaning
 
-Therefore let one worship with *Om* this immeasurable light, which is declared threefold: in fire, in the sun, and in *prāṇa*. Now this channel *Annabahu* conveys what is offered in fire to the sun; from it flows the essence which rains down the *Udgītha*; from that come these vital breaths, and from the vital breaths come creatures. Here they cite: "Whatever oblation is offered in fire goes to the sun; the sun rains that down with its rays; thereby food comes into being, and from food is the origin of creatures." Thus indeed it is said: "An oblation properly cast into the fire reaches the sun; from the sun comes rain, from rain food, and thence creatures." (6.37)
+Worship this boundless light with the syllable Om. It is said to be threefold, in fire, in the sun and in breath. A channel called Annabahu, “abundant in food,” carries what is offered in fire to the sun. The essence that flowed from it rains down the Udgītha chant. From that come these vital breaths and from them living creatures. They quote this saying. “Whatever is offered in fire, the channel carries to the sun. The sun rains it down with its rays. From that comes food and from food the birth of beings.” So the verse says, “An offering duly cast into fire reaches the sun. From the sun comes rain, from rain food and from food living creatures.” (6.37)
 
 ### Explanation
 
-Verse `6.37` explains the sacrificial nourishment cycle linking fire oblations, the sun, rain, food, and living beings.
+An offering rises to the sun. Rain returns it to earth as food, from which new creatures are born.
 
 ## 1.202
 
 ### Meaning
 
-One offering the *Agnihotra* pierces the net of greed; thence, cutting away delusion and not yielding to anger, meditating on supreme desire (or freedom from desire), and piercing the fourfold sheath of Brahman, [one reaches] the supreme space. There, having pierced the solar, lunar, fiery, and *sāttvic* orbs, then pure, one beholds within *sattva* the unmoving, immortal, unfailing, fixed one named Viṣṇu, the supreme abode beyond all, endowed with true desire and omniscience, independent consciousness abiding in its own greatness. Here they cite: "Within the sun abides the moon; within the moon, fire; within the light abides *sattva*; within *sattva* abides the Unfailing (*Acyuta*)." Having meditated upon that which is of the measure of the body, of a span, of a thumb, and subtler even than the subtle atom, one goes beyond that to the supreme state; here indeed all desires are gathered together. Here they cite: "Of the measure of a thumb, a span, and a body, like the radiance of a lamp, twofold and threefold indeed—that Brahman, being praised, the great God entered the worlds. Om, salutation to Brahman, salutation!" (6.38) Thus ends the Sixth Prapāṭhaka.
+Whoever offers the Agnihotra tears the net of greed. Having cut through delusion, giving no praise to anger and contemplating desire, he breaks through the fourfold net that encloses Brahman and reaches the highest space. There he passes through the spheres of the sun, the moon, fire and lucidity. Now pure, he sees within lucidity the unmoving, immortal, unfailing and constant one called Viṣṇu. This is the abode beyond all, endowed with true desires and knowledge of everything, independent consciousness abiding in its own greatness. They quote this verse. “In the midst of the sun stands the moon. Within the moon is fire. Within light stands lucidity and within lucidity the unfailing one.” Having meditated on what measures a body, a span or a thumb and is finer even than the minute, one reaches the highest state. Here all desires come together. They quote this verse. “Measuring a thumb, a span and a body, like the glow of a lamp, twofold and threefold, that Brahman receives praise. The great god entered the worlds. Om. Homage to Brahman. Homage!” (6.38) Thus ends the sixth lesson.
 
 ### Explanation
 
-Verse `6.38` closes the Sixth *Prapāṭhaka* of the third witness by combining the ascent through concentric cosmic spheres to *Acyuta* with the meditation on the thumb- and span-sized *Puruṣa*.
+The wording about anger is damaged. The four obstacles appear to be greed, delusion, anger and desire. The four spheres that follow lead to the vision of Viṣṇu. The final comparison gives several measures for the indwelling presence.
 
 ## 1.203
 
 ### Meaning
 
-7 Prapāṭhaka 7. Agni, the Gāyatrī meter, the Trivṛt *stoma*, the Rathantara *sāman*, spring, *prāṇa*, the lunar mansions, and the Vasus rise in the east; they shine, rain, praise, re-enter, and look through the inner aperture: the inconceivable, formless, profound, enjoyer of *guṇas*, not/free from fear (or *mayo*, blissful), unwearying, Lord of Yogīs, omniscient, cloud/munificent (*megha*), immeasurable, without beginning or end, glorious, unborn, wise, indescribable, creator of all, Self of all, enjoyer of all, ruler of all, innermost core of all. (7.1)
+Seventh lesson. Agni, the Gāyatrī meter, the threefold hymn, the Rathantara chant, spring, the forward breath, the lunar mansions and the Vasus rise in the east. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the one beyond thought, formless and deep, whose nature is to experience the qualities, unceasing, lord of yogis, all-knowing, a cloud, immeasurable, without beginning or end, glorious, unborn, wise, indescribable, creator of all, Self of all, enjoyer of all, lord of all and innermost in all. (7.1)
 
 ### Explanation
 
-Verse `7.1` opens the Seventh *Prapāṭhaka* with the eastern cosmic-liturgical correspondence (Agni, Gāyatrī, spring, *prāṇa*, Vasus), reading *meghaḥ* ("cloud" or "showerer") in place of *maghaḥ* in `1.49`.
+The eastern group begins with Agni. The words immediately following “experiences the qualities” are uncertain. This version has *maya* and *megha*, where 1.49 and 1.111 have *bhaya* and *magha*.
 
 ## 1.204
 
 ### Meaning
 
-Indra, the Triṣṭubh meter, the Pañcadaśa *stoma*, the Bṛhat *sāman*, summer, *vyāna*, Soma, and the Rudras rise in the south; they shine, rain, praise, re-enter, and look through the inner aperture: without beginning or end, immeasurable, unlimited, not moved by another, independent, markless, formless, of infinite power, supporter, illuminer. (7.2)
+Indra, the Triṣṭubh meter, the fifteenfold hymn, the Bṛhat chant, summer, the pervading breath, Soma and the Rudras rise in the south. They give heat, rain down, sing praise, enter again and look through the inner opening. They see one without beginning or end, immeasurable, unbounded, subject to no other, independent, unmarked, formless, infinite in power, the sustainer who gives light. (7.2)
 
 ### Explanation
 
-Verse `7.2` assigns Indra, Triṣṭubh, summer, *vyāna*, Soma, and the Rudras to the south, gazing inward upon the self-existent, markless *Brahman*.
+Indra leads the southern group. The fifteenfold arrangement specifies the structure of the hymn, while Bṛhat names the chant.
 
 ## 1.205
 
 ### Meaning
 
-The Maruts, the Jagatī meter, the Saptadaśa *stoma*, the Vairūpa *sāman*, the rainy season, *apāna*, Śukra, and the Ādityas rise in the west; they shine, rain, praise, re-enter, and look through the inner aperture: that tranquil, soundless, fearless, sorrowless, blissful, satisfied, firm, unmoving, immortal, unfailing, fixed one named Viṣṇu, the supreme abode beyond all. (7.3)
+The Maruts, the Jagatī meter, the seventeenfold hymn, the Vairūpa chant, the rains, the downward breath, Śukra and the Ādityas rise in the west. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the peaceful, soundless one, free from fear and grief, blissful, content, steady, unmoving, immortal, unfailing and constant, called Viṣṇu, the abode beyond all. (7.3)
 
 ### Explanation
 
-Verse `7.3` correlates the Maruts, Jagatī, rainy season, *apāna*, Śukra, and Ādityas with the west, contemplating the tranquil supreme abode of Viṣṇu.
+The Maruts lead the western group. Those who look inward see the abiding presence named Viṣṇu.
 
 ## 1.206
 
 ### Meaning
 
-The Viśvedevas, the Anuṣṭubh meter, the Ekaviṃśa *stoma*, the Vairāja *sāman*, autumn, *samāna*, Varuṇa, and the Sādhyas rise in the north; they shine, rain, praise, re-enter, and look through the inner aperture: inwardly pure, cleansed, void, tranquil, breathless, selfless, endless. (7.4)
+All the Gods, the Anuṣṭubh meter, the twenty-onefold hymn, the Vairāja chant, autumn, the equalizing breath, Varuṇa and the Sādhyas rise in the north. They give heat, rain down, sing praise, enter again and look through the inner opening. They see one pure within, cleansed, empty, still, without breath, without an individual self and without end. (7.4)
 
 ### Explanation
 
-Verse `7.4` links the Viśvedevas, Anuṣṭubh, autumn, *samāna*, Varuṇa, and Sādhyas with the north, gazing upon the apophatic, breathless Self.
+The northern group includes the equalizing breath, the one that distributes nourishment.
 
 ## 1.207
 
 ### Meaning
 
-Mitra and Varuṇa, the Paṅkti meter, the Triṇava and Trayastriṃśa *stomas*, the Śākvara and Raivata *sāmans*, winter and cool season, *udāna*, the Aṅgirases, and the moon rise upward; they shine, rain, praise, re-enter, and look through the inner aperture: that called *Praṇava*, the leader, of the form of light, free from sleep, free from old age, free from death, free from sorrow. (7.5)
+Mitra and Varuṇa, the Paṅkti meter, the twenty-sevenfold and thirty-threefold hymns, the Śākvara and Raivata chants, early and late winter, the rising breath, the Aṅgirases and the moon rise upward. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the guide called Praṇava, whose form is light, free from sleep, age, death and sorrow. (7.5)
 
 ### Explanation
 
-Verse `7.5` assigns Mitra-Varuṇa, Paṅkti, winter/cool seasons, *udāna*, the Aṅgirases, and the moon to the upward direction, meditating on the luminous *Praṇava*.
+The upward direction has two seasons and two chants. The guide they see bears the name of the syllable Om.
 
 ## 1.208
 
 ### Meaning
 
-Saturn, Rāhu, Ketu, serpents, *rākṣasas*, *yakṣas*, humans, birds, *śarabhas*, elephants, and the like rise from below; they shine, rain, praise, re-enter, and look through the inner aperture: he who is the wise one, the sustainer, within all, imperishable, pure, cleansed, radiant, forbearing, tranquil. (7.6)
+Saturn, Rāhu, Ketu, serpents, demons, yakṣas, humans, birds, śarabha beasts, elephants and others rise from below. They give heat, rain down, sing praise, enter again and look through the inner opening. They see the wise sustainer, present within all, imperishable, pure, cleansed, radiant, forbearing and at peace. (7.6)
 
 ### Explanation
 
-Verse `7.6` completes the directional scheme by placing Saturn, Rāhu, Ketu, spirits, humans, and beasts in the lower quarter, all gazing through the inner aperture at the all-sustaining Imperishable.
+The group rising from below includes people, animals, spirits and celestial bodies. Like the other five groups they look inward.
 
 ## 1.209
 
 ### Meaning
 
-This indeed is the Self within the heart, subtler than the subtle, kindled like fire, of all forms; all this is his food, and in him are woven these creatures. This Self is free from evil, free from old age, free from death, free from sorrow, free from doubt, free from fetters, of true resolve, of true desire. He is the Supreme Lord, he is the overlord of beings, he is the protector of beings, he is the bridge and sustainer. He indeed is the Self—Īśāna, Śambhu, Bhava, Rudra, Prajāpati, Creator of all, Hiraṇyagarbha, Truth, *Prāṇa*, *Haṃsa*, Ruler, Acyuta, Viṣṇu, Nārāyaṇa. He who is in fire, he who is in the heart, and he who is in yonder sun—he is one. To you, of all forms, abiding in the true space, salutation! (7.7)
+This is the subtle Self within the heart, like a blazing fire, taking every form. All this is his food. All these creatures are woven into him. Evil has left this Self. He is free of age, death, sorrow, doubt and bonds. His resolves come true, his desires come true. He is the supreme lord. He rules beings and guards them. He is the bridge that holds them apart. This very Self is Īśāna, Śambhu, Bhava, Rudra, Prajāpati, maker of all, the golden embryo, truth, life breath, the swan, the ruler, Acyuta, Viṣṇu and Nārāyaṇa. He who is in fire, he who is here in the heart and he who is there in the sun are one. Homage to you who take every form and dwell in true space. (7.7)
 
 ### Explanation
 
-Verse `7.7` unites the *Chāndogya* *Dahara-vidyā* and *Bṛhadāraṇyaka* sovereign epithets with the one Self present in fire, heart, and sun.
+After naming the Self as protector and ruler, the speaker addresses him directly. The same one is visible in fire, present in the heart and shining in the sun.
 
 ## 1.210
 
 ### Meaning
 
-Now here are the obstacles to knowledge, O King! This indeed is the source of the net of delusion, namely that those unworthy of heaven [consort] with those worthy of heaven; though told earlier of the enclosure of heaven, they cling below to the thicket. Now there are others who are always merry, always wandering abroad, always begging, always living by crafts; and others who beg in towns, who officiate for those unfit for sacrifice, who have Śūdras as disciples, and Śūdras who are learned in the scriptures; and others who are rogues, matted-hair ascetics, actors, mercenaries, wanderers, stage-performers, and those fallen in royal service; and others who, putting forward the pretext of *yakṣas*, *rākṣasas*, hosts of *bhūtas*, *piśācas*, serpents, planetary spirits, and the like, say "we appease them"; and others who vainly wear ochre robes, earrings, or skulls (*Kāpālikas*); and others who wish to stand against Vedic followers by means of vain reasoning, false examples, trickery, and sleight of hand. With them one should not dwell together: they are manifestly thieves and unfit for heaven. Thus indeed it is said: "Deceived by the tricks of the doctrine of non-Self (*nairātmyavāda*) and by false examples and arguments, the world does not know what is the difference between the Veda and [other] knowledge." (7.8)
+Now, king, hear the obstacles to knowledge. The net of delusion springs from keeping company with those unfit for heaven. Even when shown the enclosure of heaven ahead, they cling to a clump of grass below. Some are always making merry, always away from home, always begging or always living by a craft. Others beg in towns, solicit those unfit for sacrifice, take Śūdras as pupils or are themselves Śūdras learned in scripture. Others are rogues, matted-haired ascetics, actors, hired fighters, wandering renunciants, stage performers, men fallen in royal service and the like. Others bring up yakṣas, rākṣasas, hosts of spirits, ghouls, serpents and possessing spirits, saying, “We appease them.” Others wear ochre robes and earrings in vain or carry skulls. Still others seek a place among followers of the Veda through empty arguments, examples, trickery and conjuring. Do not live with them. They are plainly thieves, unfit for heaven. So the verse says, “Led astray by the tricks of those who teach that there is no Self, by false examples and arguments, the world does not know what distinguishes the Veda from knowledge.” (7.8)
 
 ### Explanation
 
-Verse `7.8` delivers the Upaniṣad's polemic against social and doctrinal *jñānopasargas*, explicitly warning against association with entertainers, unorthodox ritualists, *Kāpālikas*, and proponents of *nairātmyavāda* (non-Self doctrines).
+The speaker condemns these groups as obstacles to knowledge, explicitly including Śūdras learned in scripture and teachers who accept them as pupils. The opening image of the enclosure and the final phrase about Veda and knowledge are difficult to construe. The warning against living with these people trails off in the Sanskrit.
 
 ## 1.211
 
 ### Meaning
 
-Bṛhaspati indeed, having become Śukra, created this false knowledge (*avidyā*) for the security of Indra and the destruction of the *Asuras*. By it they declare the auspicious to be inauspicious and the inauspicious to be auspicious; they say, "Let there be meditation upon a law destructive of the Vedas and scriptures!" Therefore let one not meditate upon it; otherwise it is barren, its fruit is mere sensual pleasure, like that of one fallen from good conduct—it is not to be undertaken. Thus indeed it is said: "Far apart and divergent are these two, leading in opposite directions: what is known as *avidyā* and what is known as *vidyā*. I consider Naciketas to be desirous of knowledge; the many desires do not tear you away." "He who knows both *vidyā* and *avidyā* together, crossing over death by *avidyā*, attains immortality by *vidyā*." "Dwelling in the midst of ignorance, thinking themselves wise and learned, fools go round and round, staggering, like the blind led by the blind." (7.9)
+Bṛhaspati took the form of Śukra and created this ignorance to protect Indra and destroy the Asuras. Under its influence people call what is auspicious inauspicious and what is inauspicious auspicious. They say, “Let us contemplate a law that injures the Veda and the other scriptures.” Therefore one should not speak of this teaching. It is barren. Its only fruit is pleasure, like that of someone fallen from good conduct. One should not undertake it. So it is said, “These two are far apart, opposed, pointing in different directions, ignorance and what is known as knowledge. I take Naciketas to be seeking knowledge. Many desires fail to tempt you.” “Whoever knows knowledge and ignorance together crosses death by ignorance and attains immortality by knowledge.” “Enveloped in ignorance, thinking themselves wise and learned, fools stagger round and round like blind people led by someone blind.” (7.9)
 
 ### Explanation
 
-Verse `7.9` accounts for anti-Vedic doctrines through Bṛhaspati's mythic deception of the *Asuras* and reinforces the warning with *Kaṭha*, *Īśā*, and *Muṇḍaka* stanzas on *vidyā* and *avidyā*.
+The passage first presents ignorance as a weapon Bṛhaspati used against the Asuras. It then quotes three different accounts. The middle verse gives ignorance a role in crossing death. The last verse describes the plight of those trapped in it.
 
 ## 1.212
 
 ### Meaning
 
-Both the *Devas* and the *Asuras*, desiring the Self, went into the presence of Brahmā. Bowing to him, they said: "Venerable Sir, we are desirous of the Self; tell it to us!" Then, meditating for a long time, he thought: "Of a different mind indeed are these *Asuras*." Therefore something different was told to them. Upon that these fools subsist—clinging, striking down the boat, speaking falsehoods, seeing the false as true as in a magician's trick. Therefore what is declared in the Vedas, that is true; upon what is spoken in the Vedas the wise subsist. Therefore a Brāhmaṇa should not study what is non-Vedic; this should be the purpose. (7.10)
+The gods and Asuras who sought the Self went to Brahmā. They bowed to him and said, “Venerable one, we seek the Self. Tell us about it.” After long reflection he thought, “These Asuras have a different cast of mind.” So he told them something different. These fools live by it. They cling, strike at the boat and proclaim falsehood. They see the false as true, as in a conjuring trick. What the Vedas declare, then, is true. Those who know live by what the Vedas say. Therefore a Brahmin should not study what lies outside the Veda. That would be the meaning. (7.10)
 
 ### Explanation
 
-Verse `7.10` alludes to the *Chāndogya* story of Indra and Virocana to reject non-Vedic doctrines as deceptive teaching suited only to *Asuras*, concluding with an injunction restricting Brāhmaṇas to Vedic study.
+The story accounts for a rival teaching by saying that Brahmā gave the Asuras a different answer. The wording translated as “strike at the boat” is uncertain. The passage does not specify what the boat represents.
 
 ## 1.213
 
 ### Meaning
 
-This indeed is that form of the sky contained within space, namely the supreme light; that is declared threefold—in fire, in the sun, and in *prāṇa*. This indeed is that form of the sky contained within space, namely this syllable *Om*. By this very one it awakens, rises, and breathes upward continually; it is the support of the meditation on Brahman. Here indeed in the moving space, ascending as it were from branch to branch, following from trunk to trunk—like one casting salt into water, like the warmth of ghee, like the expansion of the meditator—it is thus. Here they cite: "Now why is it called *vaidyuta* (lightning-like)? Because as soon as it is uttered, it illuminates the entire body. Therefore with *Om* let one worship this immeasurable light."
+The true form of the sky enclosed in space is the highest light. It is described in three places, in fire, in the sun and in breath. The true form of the sky enclosed in space is this syllable Om. Through this alone it wakes, rises and breathes out continually. It supports thought of Brahman. Here in the moving air, in the sky, it rises along a branch and passes from trunk to trunk. It is like a person scattering salt in water, like the warmth of clarified butter, like the expansion of one who meditates. They quote these lines. “Why is it called lightning? Because the instant it is uttered it lights up the whole body. So worship this boundless light with Om.”
 
 ### Explanation
 
-This segment presents the prose opening of section `7.11`, describing *Om* as the *vaidyuta* (lightning-like) light that illuminates the entire body the moment it is uttered.
+The speaker identifies the highest light with Om. The sequence of images after the mention of breath is difficult to construe.
 
 ## 1.214
 
 ### Meaning
 
-(1) "This *Puruṣa* of the eye who abides in the right eye,"
+(1) The person of sight who stands in the right eye
 
 ### Explanation
 
-This first half-verse of stanza 1 in `7.11` (adapting *Bṛhadāraṇyaka* 4.2.2) introduces the *Puruṣa* stationed in the right eye.
+The verse begins with the figure in the right eye. His name follows in the next line.
 
 ## 1.215
 
 ### Meaning
 
-"he is Indra, and this wife of his [Virāj] abides in the left eye."
+is Indra. His wife stands in the left eye.
 
 ### Explanation
 
-Completing stanza 1 of `7.11`, this half-verse identifies the right-eye *Puruṣa* as Indra and his left-eye counterpart as his consort.
+Indra and his wife occupy opposite eyes. The text leaves her unnamed.
 
 ## 1.216
 
 ### Meaning
 
-(2) "Their union takes place in the cavity within the heart;"
+(2) The two meet in the hollow within the heart.
 
 ### Explanation
 
-This opening half-verse of stanza 2 in `7.11` locates the meeting place of the two ocular principles inside the hollow of the heart (*hṛdayāntargata suṣi*).
+The two who occupy separate eyes meet inside the heart.
 
 ## 1.217
 
 ### Meaning
 
-"their food is that lump of blood [in the heart]."
+Here the very lump of blood is the light of them both.
 
 ### Explanation
 
-Completing stanza 2 of `7.11`, this line adopts *Bṛhadāraṇyaka* 4.2.3's physiological detail that the subtle *Puruṣa* and consort are sustained by the coagulated blood-mass within the heart.
+The Sanskrit here reads *tejas*, “light” or “brilliance.” It identifies the light of the pair with the mass of blood in the heart.
 
 ## 1.218
 
 ### Meaning
 
-(3) "There is [a channel] extending from the heart and established in this eye;"
+(3) From the heart a passage extends as far as this eye.
 
 ### Explanation
 
-This opening half-verse of stanza 3 in `7.11` introduces the subtle pathway running upward from the heart to the eyes.
+The line traces a path outward from the heart to the eye. The following line calls it a channel.
 
 ## 1.219
 
 ### Meaning
 
-"that *nāḍī* of theirs, *Sāraṇī*, though one, becomes twofold for the two [eyes]."
+It is the channel of the two, one conduit that divides in two.
 
 ### Explanation
 
-Completing stanza 3 of `7.11`, this line names the bifurcating channel *Sāraṇī*, connecting the single heart-source to both eyes.
+One channel divides to reach the two eyes.
 
 ## 1.220
 
 ### Meaning
 
-(4) "The mind strikes the bodily fire; that impels the wind (*māruta*);"
+(4) The mind strikes the fire in the body. The fire sets air in motion.
 
 ### Explanation
 
-This opening half-verse of stanza 4 in `7.11` begins the acoustic-physiological account of speech (*Pāṇinīya Śikṣā* parallel): volition/mind activates internal heat (*kāyāgni*), setting vital air in motion.
+The sequence begins with a mental impulse and passes through fire to breath.
 
 ## 1.221
 
 ### Meaning
 
-"and the wind, moving in the chest, generates a deep tone (*mandra svara*)."
+Moving in the chest, the air produces a low tone.
 
 ### Explanation
 
-Completing stanza 4 of `7.11`, this line describes the breath resonating in the chest to produce the lowest vocal register (*mandra*).
+The air moving in the chest produces sound in its low register.
 
 ## 1.222
 
 ### Meaning
 
-(5) "Through the union of space and fire, joined in the heart, it is subtler than the subtle (*aṇor aṇu*); in the throat it is two-atom (*dviraṇu*);"
+(5) Joined to the fire of churning in the heart, the sound is finer than the minute. In the throat it measures two minute units.
 
 ### Explanation
 
-This opening half-verse of stanza 5 in `7.11` traces subtle sound as it rises from heart to throat, gaining progressively grosser atomic articulation.
+The first compound, *khajāgni*, is obscure. The rendering takes *khaja* in the sense of churning. The verse follows sound from the heart into the throat.
 
 ## 1.223
 
 ### Meaning
 
-"and at the tip of the tongue know it to be three-atom (*tryaṇuka*), coming forth as the alphabet (*mātṛkā*)—so they say."
+Know that at the tip of the tongue it measures three. Once it comes forth, they say, it has the measure of a syllable.
 
 ### Explanation
 
-Completing stanza 5 of `7.11`, this line marks the emergence of audible phonetic letters (*mātṛkā*) at the tip of the tongue.
+The line continues the count of minute units. The word *mātṛka* appears to give the measure of the sound once spoken.
 
 ## 1.224
 
 ### Meaning
 
-(6) "Seeing, he does not see death, nor disease, nor suffering;"
+(6) The one who sees sees neither death nor illness nor suffering.
 
 ### Explanation
 
-This opening half-verse of stanza 6 in `7.11` quotes the first half of *Chāndogya Upaniṣad* 7.26.2 on the seer's transcendence of mortality and affliction.
+The seer no longer sees death, illness or suffering.
 
 ## 1.225
 
 ### Meaning
 
-"seeing all, the seer obtains all in every way."
+Seeing, he sees everything. He attains everything in every way.
 
 ### Explanation
 
-Completing stanza 6 of `7.11` (and *Chāndogya* 7.26.2), this line affirms that integral vision of the Self encompasses the totality of being.
+The repetition of “all” extends the seer’s vision to what he attains.
 
 ## 1.226
 
 ### Meaning
 
-(7) "The waking (*cākṣuṣa*), the dream-wandering (*svapnacārī*), the deep-sleeper (*supta*), and that which is beyond the deep-sleeper (*suptāt paraḥ*)—"
+(7) There is the one who sees through the eyes, the one who wanders in dreams, the sleeper and the one beyond the sleeper.
 
 ### Explanation
 
-This opening half-verse of stanza 7 in `7.11` enumerates the four states of consciousness (*avasthā-traya* plus the transcendent fourth).
+The person associated with the eyes represents waking life. The list then moves through dream and sleep to what lies beyond them.
 
 ## 1.227
 
 ### Meaning
 
-"these four are its divisions; among them, the Fourth (*Turya*) is greater."
+These are his four divisions. The fourth is greater than the others.
 
 ### Explanation
 
-Completing stanza 7 of `7.11`, this line establishes the supremacy of *Turya* over waking, dreaming, and deep sleep.
+The fourth state surpasses waking, dreaming and sleep.
 
 ## 1.228
 
 ### Meaning
 
-(8) "With one foot Brahman moves in the three, and with three feet in the higher;"
+(8) Brahman moves on one foot in the three and on three feet in the higher state.
 
 ### Explanation
 
-This opening half-verse of stanza 8 in `7.11` echoes *Puruṣasūkta* (*Ṛgveda* 10.90.3) and *Chāndogya* 3.12.6, contrasting *Brahman*'s single quarter in phenomenal states with its three quarters in the transcendent.
+The image of four feet assigns one quarter to the three ordinary states and three quarters to the higher state.
 
 ## 1.229
 
 ### Meaning
 
-"for the sake of experiencing truth and falsehood, the Great Self assumes a twofold state,"
+To experience truth and falsehood the great Self becomes two.
 
 ### Explanation
 
-This line states the cosmological purpose of *dvaitībhāva* ("assumption of duality"): the Great Self enters empirical polarity to experience truth and falsehood.
+The great Self becomes two so that it can experience truth and falsehood.
 
 ## 1.230
 
 ### Meaning
 
-"the Great Self assumes a twofold state." (7.11)
+The great Self becomes two. (7.11)
 
 ### Explanation
 
-In this segmented Wikisource witness, the traditional *ābhyāsa* (verbatim repetition closing an Upaniṣadic section) together with the section numeral `७.११॥` is indexed as its own concluding verse entry.
+The final line repeats the conclusion for emphasis.
 
 ## 1.231
 
 ### Meaning
 
-Thus ends the Seventh Prapāṭhaka. "Om, may my limbs grow vigorous"—thus the peace chant.
+Thus ends the seventh lesson. “Om. May they grow strong.” So begins the peace invocation.
 
 ### Explanation
 
-This colophon closes the Seventh *Prapāṭhaka* and cues the repetition of the *Sāmavedic* *Śāntipāṭha* (*Om āpyāyantu mamāṅgāni...*) at the end of recitation.
+The cue gives only the first words of the prayer for the strength of the limbs.
 
 ## 1.232
 

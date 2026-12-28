@@ -34,6 +34,8 @@ The [Maitrāyaṇī Saṃhitā](https://sa.wikisource.org/wiki/कृष्ण�
 
 The [Gopatha Brāhmaṇa](gopatha-brahmana.json) preserves 257 reader entries. [Sanskrit Wikisource revision 403948](https://sa.wikisource.org/w/index.php?oldid=403948) uses angle brackets around 245 quotations. Treat the contents as Sanskrit text when importing this edition. The reader uses quotation marks and omits the bracketed reference codes inside the quotations. It preserves the quoted words, including abbreviated hymn openings, in 11 entries of chapter 1 and 42 of chapter 2. Together they add 1,091 written forms. See [1.40](../articles/gopatha-brahmana-chapter-01.md#140) for the hymn of the student and [2.194](../articles/gopatha-brahmana-chapter-02.md#2194) for the final three quotations. The source is by Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+The [Maitrāyaṇī Upaniṣad](../articles/maitrayani-upanishad-chapter-01.md) contains three versions at 1.1–56, 1.57–118 and 1.119–232. Keep the differences in wording and section breaks. The 232 entries have English readings and explanations. The 227 entries with words have 21,711 individual meanings for 11,274 written forms. Entries 1.44, 1.106, 1.170, 1.197 and 1.199 contain only section numbers. The word lists label isolated visargas used as punctuation. The note on time at 1.175 belongs to the editor.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

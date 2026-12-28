@@ -17,7 +17,7 @@ In the Wikisource text, the 140 numbered units include the chapter heading, *anu
 
 ### Meaning
 
-Beginning of the sixth *praśna* in the *Taittirīya Āraṇyaka*: *Taittirīya Upaniṣad* (*Mahānārāyaṇa Upaniṣad*).
+Here begins the sixth lesson of the Taittirīya Āraṇyaka, the Taittirīya Upaniṣad (Mahānārāyaṇa Upaniṣad).
 
 ### Explanation
 
@@ -27,7 +27,7 @@ This title identifies the sixth *praśna* of the Wikisource *Taittirīya Āraṇ
 
 ### Meaning
 
-“In the waters,” “*bhūḥ* to Agni,” “*bhūḥ* food,” “*bhūḥ* to Agni and,” “protect us,” “who of the meters,” “salutations to Brahman,” “cosmic order, austerity,” “just as of a tree,” “subtler than the subtle,” “thousand-headed,” “truth,” “this Sun indeed,” “the Sun indeed is radiance,” “*Oṃ*,” “glowing,” “all indeed,” “what to Rudra,” “salutations to the golden-armed,” “whose *vaikaṅkata*,” “make strong,” “might,” “Aditi,” “waters indeed all this,” “may the waters purify,” “Agni and,” “Sūrya and,” “may she come,” “*Oṃ bhūḥ*,” “*Oṃ bhūr bhuvaḥ suvaḥ*,” “*Oṃ* that,” “supreme,” “*Oṃ* moves within,” “support of immortality art thou,” “entered in *prāṇa*,” “entered in *prāṇa*, auspicious,” “lid of immortality art thou,” “in faith entered in *prāṇa*,” “of the *prāṇas*,” “thumb-sized,” “Goddess *Medhā*,” “may Indra give me *medhā*,” “among *apsarases*,” “to me *medhā*,” “Sadyojāta,” “to Vāmadeva,” “to Aghora,” “to Tatpuruṣa,” “Īśāna,” “may Brahman come,” “Brahman with *medhā*,” “Brahman with *medhavā*,” “*prāṇa-apāna*,” “speech-mind,” “head-hands,” “skin-flesh,” “sound-touch,” “earth-water,” “*annamaya*,” “*viviṭṭi*,” “to *Ghaṣotka*,” “arise,” “*Oṃ*,” “Supreme Truth,” “of Prajāpati,” “of him thus” — sixty-four (64). “In the waters,” “bull,” “*Haṃsa*,” “all indeed,” “may she come,” “in faith,” “to *Tatpuruṣa*,” “earth-water-fire” — seventy-nine (79). “In the waters” — thus ends the *Upaniṣad*. *Hariḥ Oṃ*. May this be offered to Śrī Kṛṣṇa. The sixth *praśna* is concluded.
+“In the waters,” “*bhūḥ* to Agni,” “*bhūḥ* food,” “*bhūḥ* to Agni and,” “protect us,” “who of the meters,” “salutations to Brahman,” “cosmic order, austerity,” “just as of a tree,” “subtler than the subtle,” “thousand-headed,” “truth,” “this Sun indeed,” “the Sun indeed is radiance,” “might,” “glowing,” “all indeed,” “what to Rudra,” “salutations to the golden-armed,” “whose *vaikaṅkata*,” “make strong,” “might,” “Aditi,” “waters indeed all this,” “may the waters purify,” “Agni and,” “Sūrya and,” “may she come,” “*Oṃ bhūḥ*,” “*Oṃ bhūr bhuvaḥ suvaḥ*,” “*Oṃ* that,” “supreme,” “*Oṃ* moves within,” “support of immortality art thou,” “entered in *prāṇa*,” “entered in *prāṇa*, auspicious,” “lid of immortality art thou,” “in faith entered in *prāṇa*,” “of the *prāṇas*,” “thumb-sized,” “Goddess *Medhā*,” “may Indra give me *medhā*,” “among *apsarases*,” “to me *medhā*,” “Sadyojāta,” “to Vāmadeva,” “to Aghora,” “to Tatpuruṣa,” “Īśāna,” “may Brahman come,” “Brahman with *medhā*,” “Brahman possessed of insight,” “*prāṇa-apāna*,” “speech-mind,” “head-hands,” “skin and hide,” “sound-touch,” “earth,” “made of food,” “*viviṭṭi*,” “to *Ghaṣotka*,” “arise,” “*Oṃ*,” “Supreme Truth,” “the descendant of Prajāpati,” “of him thus” — sixty-four (64). “In the waters,” “bull,” “*Haṃsa*,” “all indeed,” “may she come,” “in faith,” “to *Tatpuruṣa*,” “earth-water-fire” — seventy-nine (79). “In the waters” — thus ends the *Upaniṣad*. *Hariḥ Oṃ*. May this be offered to Śrī Kṛṣṇa. The sixth *praśna* is concluded.
 
 ### Explanation
 
@@ -47,17 +47,17 @@ This *korvai* header indexes the eleven subdivisions of the opening Anuvāka (`5
 
 ### Meaning
 
-Beyond the primeval waters (*ambhas*), in the center of the world, on the back of heaven, greater than the great—having entered all luminaries with his brightness, Prajāpati moves within the womb! That in which all this comes together and dissolves, upon which all the gods are seated—that itself is what was and what shall be; that rests in the imperishable highest heaven! By whom the sky, heaven, and earth are encompassed, by whom the Sun burns with heat and brilliance—whom sages weave within the cosmic ocean, what is in the imperishable supreme, the creatures [seek]. From whom the birth-force of the world streamed forth, who poured out living beings upon the earth by water, who by plants entered humans, beasts, and all moving and stationary beings! Higher than that there is nothing else; subtler than the subtle, higher than the high, greater than the great—that One, unmanifest, of endless forms, all-pervading, ancient, beyond darkness!
+In the boundless waters, in the middle of the world, on the back of heaven, greater than the great, Prajāpati enters all the lights with his brightness and moves within the womb. In him all this comes together and falls apart. On him all the gods have taken their seats. He is what has been and what will be. All this rests in that highest imperishable sky. He encloses space, heaven and earth. Through him the sun shines with heat and splendor. The seers weave him within the ocean. In the highest imperishable realm are the creatures. From him sprang the power that brings the world to birth. Through water he sent forth living beings on earth. Through plants he entered men, cattle and beings that move or stand still. Nothing else is higher or finer than this. Higher than the high, greater than the great, it is one, unmanifest, infinite in form, universal, ancient and beyond darkness.
 
 ### Explanation
 
-Opening the *Mahānārāyaṇa Upaniṣad*, these verses blend *Puruṣa*, *Hiraṇyagarbha*, and *Śvetāśvatara*-style cosmology to exalt the transcendent yet immanent Prajāpati who pervades both the cosmic waters and every living creature.
+The opening locates Prajāpati both in the womb and in the expanse of the cosmos. The wording that links creatures to the imperishable is compressed. The following lines present water and plants as the means by which life spreads.
 
 ## 5.5
 
 ### Meaning
 
-That alone is cosmic order (*ṛta*), that is truth (*satya*), that they call the supreme *Brahman* of the sages; upholding sacrificial and charitable merit (*iṣṭāpūrta*), manifoldly born and being born, it sustains the universe as the navel of the world. That alone is Agni, that is Vāyu, that is Sūrya, that is Candramas; that is the bright immortal, that is *Brahman*, that is the Waters, that is Prajāpati! All twinklings of the eye were born from the luminous Person; may moments (*kalās*), *muhūrtas*, *kāṣṭhās*, days and nights altogether, half-months, months, seasons, and the year be well-ordered! He milked forth the waters, both this atmosphere and heaven! Neither above, nor across, nor in the middle has anyone grasped Him; none rules over Him—His name is “Great Renown (*mahad yaśaḥ*)!”
+They call that alone cosmic order and truth. It is the highest Brahman of the seers. The navel of the world, it bears the fruits of sacrifice and public benefaction and all that has been born or is coming to birth in many forms. It is fire, wind, sun and moon. It is the bright immortal, Brahman, the waters and Prajāpati. Every blink of an eye sprang like lightning from the Person. Let the measures of time take their places, kalās, muhūrtas and kāṣṭhās, all days and nights, half months, months, seasons and the year. He milked forth the waters, the midregion and heaven. No one has grasped him above, across or in the middle. No one rules him. His name is Great Renown.
 
 ### Explanation
 
@@ -67,17 +67,17 @@ Continuing the opening hymn (echoing *Śvetāśvatara* 4.19 and *Taittirīya Ār
 
 ### Meaning
 
-His form does not stand within sight; no one sees Him with the eye; framed in the heart by wisdom and mind, those who know Him become immortal! [Pratīka:] “Born from the waters, Hiraṇyagarbha…” (eight [verses]). For this god pervades all quarters; first-born, he is indeed within the womb; being born and about to be born, he stands facing inward and facing everywhere! Having eyes everywhere, faces everywhere, arms everywhere, and feet everywhere—with arms and wings he welds together heaven and earth, generating them as the one God! Vena, beholding that, knowing all worlds, where all becomes one single nest (*ekanīḍam*), in whom all unites and dissolves—He is woven warp and woof (*otaḥ protaḥ*) as the all-pervading Lord in creatures! Let the sage declare that immortal [state], the Gandharva hidden in the secret cave!
+His form does not stand where it can be seen. No one sees him with the eye. The heart, insight and mind conceive him. Those who know him become immortal. Eight verses beginning “Born from the waters, the golden embryo.” This god is in all the quarters. Born first, he is within the womb. He is being born and is yet to be born. He stands facing inward, facing every way. With eyes, faces, hands and feet on every side, the one god who brings heaven and earth to birth bends them together with his arms and wings. Vena sees this, knowing all the worlds, where all things make a single nest. In him they gather and divide. Pervading his creatures, he is woven into them lengthwise and across. Let me now proclaim the immortal. The Gandharva knows the name hidden in the caves.
 
 ### Explanation
 
-Citing *Śvetāśvatara* 4.20, *Rigveda* 10.81.3 (*viśvataścakṣuḥ*), and *Vena* (AV 2.1 / VS 32.8), these verses emphasize inward contemplation (*hṛdā manīṣā manasā*) and the unity of all creation in the one divine *nidā* (nest).
+The text gives a cue for eight verses. It then pictures the one god facing every direction and the many worlds sharing a nest. The last words can be divided in more than one way. The translation connects the hidden name with the Gandharva.
 
 ## 5.7
 
 ### Meaning
 
-Three quarters/steps are hidden in the secret cave; whoever knows that becomes the father of the father (*savituḥ pitā*). He is our kinsman, our generator, our ordainer; he knows all abodes and all worlds, where the gods, partaking of immortality, sped upward to the third abode. In an instant they encompass heaven and earth, encompass the worlds, encompass the quarters, encompass heaven. Having stretched the extended thread of cosmic order (*ṛta*), he beheld that, he became that among creatures. Encompassing the worlds, encompassing beings, encompassing all intermediate and cardinal quarters, Prajāpati, firstborn of *ṛta*, entered into himself by himself! I have approached the wondrous Lord of the assembly, dear to Indra and desirable, for the gift of wisdom (*medhā*)! Blaze up, O Jātavedas, driving away my perdition (*nirṛti*);—
+Three steps lie hidden in the caves. Whoever knows this may become the father of Savitṛ. He is our kinsman, our begetter and our ordainer. He knows the abodes and all the worlds, where the gods attained immortality and set the abodes in motion in the third realm. At once they circle heaven and earth, the worlds, the quarters and the sky. Having untied the outstretched thread of order, he saw that and became that among creatures. Having circled the worlds and beings, the intermediate and cardinal directions, Prajāpati, firstborn of order, entered himself through himself. I have asked the wondrous lord of the assembly, dear to Indra and desirable, for a gift of insight. Blaze up, Jātavedas, driving away my ruin.
 
 ### Explanation
 
@@ -87,7 +87,7 @@ Drawing on *Vena* and *Śvetāśvatara* 3.2–4 alongside Rigvedic *Sadasaspati*
 
 ### Meaning
 
-—bring cattle to me and life from every quarter! Harm not, O Jātavedas, cow, horse, human, or moving world; bringing [boons], O Agni, come and endow me richly with fortune (*śrī*)! We know the Person (*Puruṣa*); we meditate on the thousand-eyed Great God (*Mahādeva*)—may that Rudra impel us! We know that Supreme Person (*Tatpuruṣa*); we meditate on the Great God—may that Rudra impel us! We know that Supreme Person; we meditate on the Curved-trunked One (*Vakratuṇḍa*)—may that Tusked One (*Danti*, Gaṇeśa) impel us! We know that Supreme Person; we meditate on the Golden-winged One (*Suvarṇapakṣa*)—
+Bring me cattle and life from every direction. Jātavedas, harm neither our cow nor our horse, our people nor any moving creature. Come bearing gifts, Agni. Surround me with prosperity. We know the thousand-eyed Person. We meditate on the great god. May Rudra inspire us. May we know that Person. We meditate on the great god. May Rudra inspire us. May we know that Person. We meditate on the one with the curved trunk. May the tusked one inspire us. May we know that Person. We meditate on the golden-winged one.
 
 ### Explanation
 
@@ -97,7 +97,7 @@ This section closes the Agni prosperity prayer and introduces the *Vedic Gāyatr
 
 ### Meaning
 
-—may that Garuḍa impel us! We know Kātyāyana/Kātyāyanī; we meditate on the Virgin Goddess (*Kanyakumārī*)—may that Durgā (*Durgi*) impel us! We know Nārāyaṇa; we meditate on Vāsudeva—may that Viṣṇu impel us! The thousand-supreme goddess, hundred-rooted, hundred-sprouted—may *Dūrvā* grass remove all my sin, destroyer of evil dreams! Trodden by horses, trodden by chariots, stridden over by Viṣṇu—O Earth (*Vasundharā*), borne upon the head, O Goddess, protect me step by step! You were lifted up by the Boar, by Kṛṣṇa with a hundred arms;—
+May Garuḍa inspire us. May we know Kātyāyana. We meditate on the young maiden. May Durgi inspire us. May we know Nārāyaṇa. We meditate on Vāsudeva. May Viṣṇu inspire us. May the goddess dūrvā grass, with a thousand tips, a hundred roots and a hundred shoots, destroyer of evil dreams, remove all my sin. Earth, bearer of riches, trodden by horses, crossed by chariots, traversed by Viṣṇu, goddess borne on the head, protect me at every step. The black boar with a hundred arms raised you up.
 
 ### Explanation
 
@@ -117,7 +117,7 @@ Combining the *mṛttikā* prayer, the *Śrī-sūkta* verse (*gandhadvārām*), 
 
 ### Meaning
 
-May the waters and plants be friendly to us; may they be unfriendly to him who hates us and whom we hate! Salutations to Agni of the waters, salutations to Indra, salutations to Varuṇa, salutations to Vāruṇī, salutations to the waters! Whatever is cruel, impure, or unappeased in the waters, may that depart! From overeating, overdrinking, and from accepting harsh gifts—may King Varuṇa wipe me clean with his own hand! Thus sinless, stainless, freed, and released from guilt, ascending the back of heaven may one go to the same world as Brahman! O Gaṅgā, Yamunā, Sarasvatī, Śutudrī with Paruṣṇī, attend this my praise; with Asiknī, O Marudvṛdhā, with Vitastā, O Ārjīkīyā, listen with Suṣomā! Cosmic order (*ṛta*) and truth (*satya*) were born from blazing austerity (*tapas*);—
+May the waters and plants be friendly to us; may they be unfriendly to him who hates us and whom we hate! Salutations to Agni of the waters, salutations to Indra, salutations to Varuṇa, salutations to Vāruṇī, salutations to the waters! Whatever is cruel, impure, or unappeased in the waters, may that depart! From overeating, overdrinking, and from accepting gifts from a fierce man—may King Varuṇa wipe me clean with his own hand! Thus sinless, stainless, freed, and released from guilt, ascending the back of heaven may one go to the same world as Brahman! O Gaṅgā, Yamunā, Sarasvatī, Śutudrī with Paruṣṇī, attend this my praise; with Asiknī, O Marudvṛdhā, with Vitastā, O Ārjīkīyā, listen with Suṣomā! Cosmic order (*ṛta*) and truth (*satya*) were born from blazing austerity (*tapas*);—
 
 ### Explanation
 
@@ -127,27 +127,27 @@ These water-consecration and purification mantras invoke the *Nadī-stuti* river
 
 ### Meaning
 
-—from that Night was born, and from that the surging Ocean; from the surging Ocean the Year (*Saṃvatsara*) was born! Ordering days and nights, controller of all that blinks, the Ordainer fashioned Sun and Moon as before, and Heaven and Earth and Atmosphere and *Svar*! Whatever dust/sin is on earth, in the atmosphere, or across heaven and earth—may the sin-effacing waters (*āpo aghamarṣaṇāḥ*) and Varuṇa purify all that! This is the guardian of past and future world; this is the worlds of the virtuous; this is the golden [seat] beyond death; in Heaven and Earth is the golden one established in *Svar*!
+From that came night and then the surging ocean. From the surging ocean the year arose, ordering days and nights, ruling all that blinks. The Ordainer fashioned sun and moon as before, and heaven, earth, midregion and the realm of light. Whatever stain lies on earth, in the midregion or across heaven and earth, may the waters and Varuṇa, the wiper of sin, remove it. He guards the world past and to come. His are the worlds of those who have done good, the golden realm of death and the golden realm of heaven and earth. In it rests the light of heaven.
 
 ### Explanation
 
-Completing the *Aghamarṣaṇa* creation hymn (RV 10.190.1–3), this passage invokes the purifying waters to dissolve all earthly and atmospheric taint (*agha*).
+The creation hymn leads into a prayer for purification. The transmission of the words for the midregion and the final phrases about death and the golden realm is uneven. Their connections are uncertain.
 
 ## 5.13
 
 ### Meaning
 
-Sharpen us for *Svar*! I am the light that blazes wet [or bright]; I am Brahman, the blazing light! That which I am, Brahman am I! I myself offer myself into myself, *svāhā*! Whether one has acted improperly, broken one’s vow of chastity (*avakīrṇī*), stolen, slain an embryo/learned Brahmin (*bhrūṇahan*), or violated the teacher’s bed (*gurutalpaga*)—Varuṇa’s sin-effacing waters release one from that sin! “Dust and Earth, cleanse me,” so declare the wise; may the *ṛṣis* purify, may the Vasus purify, may Varuṇa purify, may the sin-effacer purify! The Ocean has stridden forth in the first law, generating creatures, king of the world;—
+Prepare heaven for us. What is wet blazes. I am light. Light blazes. I am Brahman. Whoever I am, I am Brahman. I myself offer myself. Svāhā. One who does what is forbidden, breaks a vow of chastity, steals, kills an embryo or goes to his teacher’s bed is freed from that sin through Varuṇa, the wiper of sin in the waters. “Dust, earth, make me weep,” the wise declare. May the seers purify, may the Vasus purify, may Varuṇa purify, may the wiper of sin purify. The ocean has stepped forth in the first ordering, bringing creatures to birth, king of the world.
 
 ### Explanation
 
-Here the *Aghamarṣaṇa* rite reaches its peak: an interiorized self-oblation (*aham evāhaṃ māṃ juhomi*) identifying the purified self with *Brahman*, declaring absolution even from grave sins, and introducing the Rigvedic Soma-pavamāna verse (RV 9.86 / 9.96).
+The worshipper identifies himself with the offering. The text names five offenses. The obscure address to the earth includes *rodayasva*, “make weep.” The ocean verse continues into the next passage.
 
 ## 5.14
 
 ### Meaning
 
-—the bull Soma, the pressed drop, has grown mighty upon the sheep’s-wool strainer on the ridge! Let us press Soma for Jātavedas; may he burn up the wealth of the hostile—may Agni carry us across all hardships (*durgāṇi*) as across a river by boat! Her of fire-hue, blazing with *tapas*, radiant (*vairocani*), sought in the fruits of deeds—to Goddess Durgā I go for refuge; salutations to your rescuing power that carries safely across! O Agni, praiseworthy, carry us safely with well-being across all hardships; be for us a broad, abundant, wide citadel, and peace and happiness for child and descendant! O Jātavedas, carry us across all impassable dangers as across a river by boat; O Agni, praised in mind like Atri, be watchful as protector of our bodies! Let us call from the highest seat upon fierce Agni, conqueror in battles, overpowering—may Agni carry us across all hardships, burning evil, the god beyond all perils! Ancient are you, lauded at sacrifices; from of old and ever new you sit as *Hotṛ*; gladden your own body, O Agni, and win good fortune for us by sacrifice!
+—the bull Soma, the pressed drop, has grown mighty upon the sheep’s-wool strainer on the ridge! Let us press Soma for Jātavedas; may he burn up the wealth of the hostile—may Agni carry us across all hardships (*durgāṇi*) as across a river by boat! Her of fire-hue, blazing with *tapas*, radiant (*vairocani*), sought in the fruits of deeds—to Goddess Durgā I go for refuge; salutations to your rescuing power that carries safely across! O Agni, ever new, carry us safely with well-being across all hardships; be for us a broad, abundant, wide citadel, and peace and happiness for child and descendant! O Jātavedas, carry us across all impassable dangers as across a river by boat; O Agni, praised in mind like Atri, be watchful as protector of our bodies! Let us call from the highest seat upon fierce Agni, conqueror in battles, overpowering—may Agni carry us across all hardships, burning evil, the god beyond all perils! Ancient are you, lauded at sacrifices; from of old and ever new you sit as *Hotṛ*; gladden your own body, O Agni, and win good fortune for us by sacrifice!
 
 ### Explanation
 
@@ -217,11 +217,11 @@ This structural marker introduces Anuvāka 6 (`5.21`).
 
 ### Meaning
 
-He who is the bull of the Vedic meters, all-formed, who entered the meters from the meters—may he, the foremost, the *Upaniṣad* of speech, Indra, bestow on us excellence/sense-power! Salutations to the *ṛṣis*, salutations to the gods, *svadhā* to the ancestors, *Bhūr Bhuvaḥ Suvar Oṃ*!
+The bull among the meters, who takes every form, entered the meters from the meters. A sling for the good, he spoke the secret teaching long ago, Indra foremost in power. Homage to the seers, homage to the gods, svadhā to the ancestors. Earth, midregion, heaven. Om.
 
 ### Explanation
 
-Anuvāka 6 adapts the *Śīkṣāvallī* opening invocation (`4.13`) to *Oṃ* / Indra as the supreme essence (*upaniṣad*) of sacred speech, paired with homage to *ṛṣis*, gods, and ancestors.
+The words between “meters” and “Indra” are difficult to construe. The translation retains *śikya*, a sling or carrying net, and takes *purā uvāca* as “spoke long ago.”
 
 ## 5.22
 
@@ -237,11 +237,11 @@ This structural marker introduces Anuvāka 7 (`5.23`).
 
 ### Meaning
 
-Salutations to Brahman! May I possess retentiveness (*dhāraṇa*) without rejection/forgetfulness; may I become a retainer of what is heard! Let not what is heard in both ears slip away from me, N.N., *Oṃ*!
+Homage to Brahman. May I retain what I learn. May I reject none of it. May I be one who remembers. May what my two ears have heard never slip away from me, the one named here. Om.
 
 ### Explanation
 
-Anuvāka 7 is a student’s *japa* prayer for retentive memory (*dhāraṇa*) and unfailing preservation of oral Vedic instruction.
+The speaker prays to retain what the ears have received. The word *amuṣya* leaves room to supply the reciter’s name. The verb after “may it not” is irregular.
 
 ## 5.24
 
@@ -277,11 +277,11 @@ This structural marker introduces Anuvāka 9 (`5.27`).
 
 ### Meaning
 
-Just as the fragrance of a tree in full blossom wafts from afar, so does the fragrance of a virtuous deed waft from afar! Just as one would step down cautiously upon a razor’s edge set in a pit, saying “If I slip, I shall fall into the pit!”—even so should one guard oneself against falsehood!
+As the scent of a tree in full bloom travels far, so does the scent of a good deed. Imagine stepping onto the edge of a sword laid across a pit and thinking, “If I stray even a little, I will lose my footing and fall into the pit.” Guard yourself against falsehood with the same care.
 
 ### Explanation
 
-Anuvāka 9 illustrates the far-reaching moral radiance of good action (*puṇya karma*) and the razor-sharp vigilance required to avoid *anṛta* (falsehood).
+The Sanskrit repeats *yuve* in the warning about losing one’s footing. Its precise force is uncertain. The edge belongs to a sword.
 
 ## 5.28
 
@@ -297,7 +297,7 @@ This *korvai* header indexes Anuvāka 10 (`5.29`–`5.33`).
 
 ### Meaning
 
-Subtler than the subtle, greater than the great, the Self (*ātman*) is hidden in the cave of this living creature; him without desire/action one beholds, freed from sorrow, through the grace of the Creator—the greatness of the Lord! Seven vital breaths spring from Him, seven flames, seven fuel-sticks, seven tongues; seven are these worlds in which the breaths move, hidden in the secret cave in sevens! From Him issue all oceans and mountains; from Him flow rivers of every form; from Him too all plants and saps, whereby this inner Self (*antarātman*) abides among the elements! Brahmā among the gods, guide of poets, *ṛṣi* among the wise, buffalo among wild beasts, falcon among vultures, axe among woods, Soma passes over the strainer singing! One unborn female—red, white, and black—giving birth to manifold offspring like herself: one unborn male lies delighting in her, while another unborn male leaves her whose enjoyment is done!
+Subtler than the subtle, greater than the great, the Self (*ātman*) is hidden in the cave of this living creature; him who is free of desire one beholds, freed from sorrow, through the grace of the Creator—the greatness of the Lord! Seven vital breaths spring from Him, seven flames, seven fuel-sticks, seven tongues; seven are these worlds in which the breaths move, hidden in the secret cave in sevens! From Him issue all oceans and mountains; from Him flow rivers of every form; from Him too all plants and saps, whereby this inner Self (*antarātman*) abides among the elements! Brahmā among the gods, tracker among poets, *ṛṣi* among the wise, buffalo among wild beasts, falcon among vultures, axe among woods, Soma passes through the strainer roaring! One unborn female—red, white, and black—giving birth to manifold offspring like herself: one unborn male lies delighting in her, while another unborn male leaves her whose enjoyment is done!
 
 ### Explanation
 
@@ -317,7 +317,7 @@ Section 21 unites the famous *Haṃsa* verse (RV 4.40.5 / *Kaṭha* 2.2.2), a *P
 
 ### Meaning
 
-Sweet blow the winds for the follower of *ṛta*; sweet flow the rivers; sweet may the plants be for us! Sweet be night and dawn, sweet the earthly atmosphere; sweet be Father Heaven to us! Sweet-fruited be our forest tree, sweet be the Sun; sweet-milking be our cows for us! I pour out ghee; ghee is its womb; resting on ghee, ghee is its abode! Bring [the gods] at pleasure, rejoice; O *svāhā*-made bull, carry the oblation! From the ocean arose the honeyed wave; along with the *Upāṃśu* stalk it attained immortality; that which is the secret name of ghee is the tongue of the gods, the navel of immortality!
+May the winds be sweet to one who follows order. May the rivers flow sweetly and the herbs be sweet to us. Sweet be night and dawn, sweet the expanse of earth, sweet Father Heaven to us. May the tree be sweet to us, the sun sweet, our cows sweet to us. He has mingled with clarified butter. Butter is his womb. He rests in butter and butter is his dwelling. Bring the gods as is your custom. Rejoice, bull, and carry the offering consecrated with svāhā. From the ocean rose a sweet wave. With the silent pressing it attained immortality. The secret name of clarified butter is the tongue of the gods, the navel of immortality.
 
 ### Explanation
 
@@ -327,17 +327,17 @@ Section 22 pairs the *Madhu-vātā* Rigvedic blessing (RV 1.90.6–8) with Rigve
 
 ### Meaning
 
-We will proclaim the name of ghee; in this sacrifice we will uphold it with homages; may *Brahmā* hear it as it is chanted—this four-horned white bull uttered it! Four horns, three feet, two heads, seven hands has he; bound threefold, the bull bellows aloud—the Great God has entered mortals! Hidden in three ways by the *Paṇis*, the gods discovered the ghee within the cow: Indra produced one, Sūrya one, and from Vena by *svadhā* they fashioned one! He who first before the gods, surpassing all, the great seer Rudra—behold Hiraṇyagarbha being born; may that god unite us with auspicious mindfulness! Than whom there is nothing higher whatsoever, than whom nothing smaller and nothing greater—fixed like a tree in heaven stands the One; by that Person all this is filled!
+Let us proclaim the name. With clarified butter and bows of homage let us sustain it in this sacrifice. May he hear the prayer being recited. The four-horned wild bull bellowed it. He has four horns, three feet, two heads and seven hands. Bound in three ways, the bull roars. The great god has entered mortals. In the cow the gods discovered the clarified butter, placed there threefold and hidden by the Paṇis. Indra brought forth one portion and the sun another. From Vena they fashioned one by their own power. Rudra, the great seer who surpasses all, who before the gods saw the golden embryo coming to birth, may that god unite us with auspicious recollection. Nothing is higher or lower than he. Nothing is smaller or greater. He stands alone, firm as a tree in heaven. That Person fills all this.
 
 ### Explanation
 
-Section 23 cites Rigveda 4.58.2–4 (including the famous *catvāri śṛṅgā* riddle of speech/sacrifice/year) followed by *Śvetāśvatara* 3.4 and 3.9 on Rudra, Hiraṇyagarbha, and the all-filling One.
+The four-horned bull bellows the prayer. The three portions of butter lead to a second image of birth, the golden embryo. The verb rendered “saw” is irregular in this reading.
 
 ## 5.33
 
 ### Meaning
 
-Not by ritual action, not by progeny, not by wealth—by renunciation (*tyāga*) alone have some attained immortality! Higher than heaven, hidden in the cave of the heart, it shines—into which the ascetics (*yatayaḥ*) enter! Ascetics of purified being, who have thoroughly ascertained the meaning of *Vedānta* wisdom through the *yoga* of renunciation (*sannyāsayoga*), all become utterly liberated in the world of *Brahman* at the final end beyond the supreme Immortal! Subtle, sinless, the abode of the Supreme—the lotus-city standing in the middle of the citadel [the body]; therein too is a subtle sky free of sorrow—what is within that is to be meditated upon! That syllable (*Oṃ*) which is declared at the start of the Veda and established in the *Vedānta*—who is beyond that [syllable] dissolved in its source is the Supreme Lord (*Maheśvara*)!
+Not by ritual action, not by progeny, not by wealth—by renunciation (*tyāga*) alone have some attained immortality! Higher than heaven, hidden in the cave of the heart, it shines—into which the ascetics (*yatayaḥ*) enter! Ascetics of purified being, who have thoroughly ascertained the meaning of *Vedānta* wisdom through the *yoga* of renunciation (*sannyāsayoga*), all become utterly liberated in the world of *Brahman* at the final end beyond the supreme Immortal! Subtle, sinless, the abode of the Supreme—the lotus standing in the middle of the citadel [the body]; therein too is a subtle sky free of sorrow—what is within that is to be meditated upon! That syllable (*Oṃ*) which is declared at the start of the Veda and established in the *Vedānta*—who is beyond that [syllable] dissolved in its source is the Supreme Lord (*Maheśvara*)!
 
 ### Explanation
 
@@ -357,7 +357,7 @@ This *korvai* header indexes Anuvāka 11 (the *Nārāyaṇa Sūkta*).
 
 ### Meaning
 
-The thousand-headed God, all-eyed, all-beneficent, all-pervading Nārāyaṇa, the imperishable supreme Lord; higher than all, eternal, universal Nārāyaṇa Hari—this entire universe is the Person (*Puruṣa*), and this universe lives upon That! Lord of the universe, ruler of the Self, eternal, auspicious, unfalling (*acyuta*)—Nārāyaṇa, the great object of knowledge, the Self of all, the supreme goal! Nārāyaṇa is the supreme Brahman; Nārāyaṇa is the supreme Reality (*tattva*); Nārāyaṇa is the supreme Light; Nārāyaṇa is the supreme Self! Whatsoever in this universe is seen or heard of—pervading all that within and without, Nārāyaṇa abides!
+The thousand-headed God, all-eyed, all-beneficent, all-pervading Nārāyaṇa, the imperishable supreme Lord; higher than all, eternal, universal Nārāyaṇa Hari—this entire universe is the Person (*Puruṣa*), and this universe lives upon That! Lord of the universe, ruler of the Self, eternal, auspicious, unfailing (*acyuta*)—Nārāyaṇa, the great object of knowledge, the Self of all, the supreme goal! Nārāyaṇa is the supreme Brahman; Nārāyaṇa is the supreme Reality (*tattva*); Nārāyaṇa is the supreme Light; Nārāyaṇa is the supreme Self! Whatsoever in this universe is seen or heard of—pervading all that within and without, Nārāyaṇa abides!
 
 ### Explanation
 
@@ -367,7 +367,7 @@ First half of the famous *Nārāyaṇa Sūkta*, identifying Nārāyaṇa as the 
 
 ### Meaning
 
-Endless, imperishable, all-wise, the ocean’s end, universal benefactor—and like an inverted lotus-bud is the heart (*hṛdaya*), hanging downward! A span below the Adam’s apple (*niṣṭyā*) and above the navel it abides; know that heart to be the great abode of the universe! Bound all around by subtle channels (*sirās*), it hangs like a lotus-bud; at its end is a subtle aperture—in that is everything established! In its center is a great Fire, all-flaming, all-facing, consuming first, dividing and distributing nourishment, ageless and wise, warming its own body from sole of foot to crown of head! In the center of that is a tongue of fire, subtler than the subtle, rising upright, shining like a streak of lightning inside a dark blue rain-cloud, slender as the awn of wild rice, yellow-gleaming, comparable to the minutest atom! In the center of that flame abides the Supreme Self (*Paramātman*): He is Brahmā, He is Śiva, He is Indra, He is the Imperishable Supreme Self-sovereign (*Paramaḥ Svarāṭ*)!
+Endless, imperishable, all-wise, the end in the ocean, universal benefactor—and like an inverted lotus-bud is the heart (*hṛdaya*), hanging downward! Below the throat and a span above the navel it abides; know that heart to be the great abode of the universe! Bound all around by subtle channels (*sirās*), it hangs like a lotus-bud; at its end is a subtle aperture—in that is everything established! In its center is a great Fire, all-flaming, all-facing, consuming first, dividing and distributing nourishment, ageless and wise, warming its own body from sole of foot to crown of head! In the center of that is a tongue of fire, subtler than the subtle, rising upright, shining like a streak of lightning inside a dark blue rain-cloud, slender as the awn of wild rice, yellow-gleaming, exceedingly fine! In the center of that flame abides the Supreme Self (*Paramātman*): He is Brahmā, He is Śiva, He is Indra, He is the Imperishable Supreme Self-sovereign (*Paramaḥ Svarāṭ*)!
 
 ### Explanation
 
@@ -377,7 +377,7 @@ Completing the *Nārāyaṇa Sūkta*, this vivid yogic-anatomical meditation loc
 
 ### Meaning
 
-Cosmic order (*ṛta*), Truth (*satya*), Supreme Brahman, the dark-tawny Person (*puruṣaṃ kṛṣṇapiṅgalam*), chaste (*ūrdhvareta*), odd-eyed (*virūpākṣa*)—to the All-formed One be salutations! [Marker:] 12.
+Homage to the one of every form, cosmic order, truth, supreme Brahman, the dark and tawny Person whose seed goes upward and whose eyes are unlike one another. (12)
 
 ### Explanation
 
@@ -397,7 +397,7 @@ This structural marker introduces Anuvāka 13 (`5.39`).
 
 ### Meaning
 
-That Sun (*Āditya*) who heats this solar orb—therein are the *Ṛc* verses, that is the orb of *Ṛc* verses, that is the world of *Ṛc* verses! And the radiance (*arcis*) that shines within this orb—those are the *Sāman* chants, that is the world of *Sāmans*! And the Person (*Puruṣa*) who is within this radiance in the orb—those are the *Yajus* formulas, that is the orb of *Yajus*, that is the world of *Yajus*! Thus this very threefold Veda (*trayī vidyā*) shines forth—who is this golden Person within the Sun!
+That disk shining there is the sun. The verses are there. That is the circle of verses and the world of verses. The flame shining within the disk is the chants. That is the circle of chants and the world of chants. The Person within the flame inside that disk is the sacrificial formulas. That is the circle of formulas and the world of formulas. What shines is this very threefold knowledge, the golden Person within the sun.
 
 ### Explanation
 
@@ -417,7 +417,7 @@ This structural marker introduces Anuvāka 14 (`5.41`).
 
 ### Meaning
 
-The Sun (*Āditya*) indeed is brilliance, vigor, strength, fame, sight, hearing, self, mind, ardor, Manu, Death, truth, friend, wind, space, breath, world-guardian! Who, what, which, that, truth, food, lifespan, immortal, living soul, all, which, self-existent, Prajāpati, the Year (*Saṃvatsara*)! “The Year” is yonder Sun: he who is this Person is the overlord of beings! One attains union (*sāyujya*) and co-residence (*salokatā*) with Brahman; one attains union, equal rank (*sārṣṭitā*), and the same world with these very deities—whoever knows thus! Thus ends the *Upaniṣad*.
+The Sun (*Āditya*) indeed is brilliance, vigor, strength, fame, sight, hearing, self, mind, anger, Manu, Death, truth, Mitra, wind, space, breath, world-guardian! Who, what, joy, that, truth, food, lifespan, immortal, living soul, all, which, self-existent, Prajāpati, the Year (*Saṃvatsara*)! “The Year” is yonder Sun: he who is this Person is the overlord of beings! One attains union (*sāyujya*) and co-residence (*salokatā*) with Brahman; one attains union, equal rank (*sārṣṭitā*), and the same world with these very deities—whoever knows thus! Thus ends the *Upaniṣad*.
 
 ### Explanation
 
@@ -437,7 +437,7 @@ This structural marker introduces Anuvāka 15 (`5.43`).
 
 ### Meaning
 
-Glow, Sun, Āditya—*Oṃ*—they shine, austerity, truth, they drip honey! That is Brahman, that is the Waters; the Waters, Light, Essence, Immortal, Brahman, *Bhūr Bhuvaḥ Suvar Oṃ*!
+They worship the glowing one, Sūrya, Āditya. Om. Austerity and truth drip sweetness. That is Brahman. That is water. Waters, light, essence, immortality, Brahman. Earth, midregion, heaven. Om.
 
 ### Explanation
 
@@ -477,7 +477,7 @@ First verse block of Anuvāka 17, proclaiming radical non-dual identification of
 
 ### Meaning
 
-What might we utter to wise Rudra, the most bountiful, the mightiest, most blissful to the heart? All this indeed is Rudra; to that Rudra be salutations!
+What could we say to Rudra, discerning, most generous and mighty, that would most soothe his heart? All this is Rudra. Homage to that Rudra.
 
 ### Explanation
 
@@ -497,7 +497,7 @@ This structural marker introduces Anuvāka 18 (`5.49`).
 
 ### Meaning
 
-Salutations to the Golden-armed, to the Lord of Gold, to the Lord of Ambikā, to the Lord of Umā—salutations, salutations!
+Homage to the golden-armed one, lord of gold, husband of Ambikā, husband of Umā. Homage, homage.
 
 ### Explanation
 
@@ -597,7 +597,7 @@ This structural marker introduces Anuvāka 23 (`5.59`).
 
 ### Meaning
 
-May the Waters purify the earth; purified, may the earth purify me! May Brahmaṇaspati purify, may Sacred Wisdom (*brahman*) purify—purified, may they purify me! Whatever leavings (*ucchiṣṭa*), forbidden food (*abhojya*), or misconduct (*duścarita*) of mine, or acceptance of gifts from the wicked (*asatāṃ pratigraha*)—from all that may the Waters purify me, *svāhā*!
+May the waters purify earth. Once pure, may earth purify me. May the lord of prayer purify her. Purified by prayer, may she purify me. Whatever leftovers or forbidden food I ate, whatever wrong I did, whatever I accepted from the wicked, may the waters cleanse me of all of it. Svāhā.
 
 ### Explanation
 
@@ -627,7 +627,7 @@ This secondary section marker in the Wikisource edition appears immediately befo
 
 ### Meaning
 
-May Agni, Ardor (*Manyu*), and the Lords of Ardor protect me from sins committed through anger/ardor! Whatever sin I have done by day—by mind, by speech, by hands, by feet, by belly, or by the generative organ—may Day tear that away! Whatever wrong is in me, this I offer—myself into the womb of immortality, into the Light of Truth, *svāhā*!
+May Agni, Anger and the lords of anger guard me from sins committed in anger. Whatever sin I committed by day with my mind, speech, hands, feet, belly or penis, may day wipe it away. Whatever wrong is in me, here I offer myself in the womb of immortality, in truth, in light. Svāhā.
 
 ### Explanation
 
@@ -647,7 +647,7 @@ This structural marker introduces Anuvāka 25 (`5.64`).
 
 ### Meaning
 
-May Sūrya, Ardor (*Manyu*), and the Lords of Ardor protect me from sins committed through anger/ardor! Whatever sin I have done by night—by mind, by speech, by hands, by feet, by belly, or by the generative organ—may Night tear that away! Whatever wrong is in me, this I offer—myself into the womb of immortality, into Sūrya, the Light, *svāhā*!
+May the sun, Anger and the lords of anger guard me from sins committed in anger. Whatever sin I committed by night with my mind, speech, hands, feet, belly or penis, may night wipe it away. Whatever wrong is in me, here I offer myself in the womb of immortality, in the sun, in light. Svāhā.
 
 ### Explanation
 
@@ -727,11 +727,11 @@ This structural marker introduces Anuvāka 29 (`5.72`).
 
 ### Meaning
 
-*Oṃ*, that is Brahman; *Oṃ*, that is Vāyu; *Oṃ*, that is the Self (*ātman*); *Oṃ*, that is All; *Oṃ*, that is supreme—salutations!
+Om. That is Brahman. Om. That is wind. Om. That is the Self. Om. That is all. Om. That is before us. Homage.
 
 ### Explanation
 
-Anuvāka 29 equates the syllable *Oṃ* successively with Brahman, cosmic Wind, the inner Self, the totality, and the primordial supreme.
+The last phrase reads *puror namaḥ*. Its sense is uncertain. The translation takes it as a reference to what stands before the speaker.
 
 ## 5.73
 
@@ -767,7 +767,7 @@ This structural marker introduces Anuvāka 31 (`5.76`).
 
 ### Meaning
 
-*Oṃ*—You move within the secret heart-cave of beings in manifold cosmic forms! You are Sacrifice, you are Viṣṇu, you are the *Vaṣaṭ* call, you are Rudra, you are Brahmā, you are Prajāpati!
+Om. He moves within beings, in the cave, in every form. You are sacrifice. You are Viṣṇu. You are the cry of vaṣaṭ. You are Rudra. You are Brahmā. You are Prajāpati.
 
 ### Explanation
 
@@ -787,7 +787,7 @@ This structural marker introduces Anuvāka 32 (`5.78`), opening the *Prāṇāgn
 
 ### Meaning
 
-You are the under-spread seat of immortality (*amṛtopastaraṇam asi*)!
+You are the layer beneath the nectar of immortality.
 
 ### Explanation
 
@@ -821,7 +821,7 @@ Entered into *prāṇa*, I offer immortality—enter me auspiciously without bur
 
 ### Explanation
 
-This expanded variant of the five *Prāṇāhutis* adds the prayer *śivo mā viśāpradāhāya* (“enter me benignly, without scorching me”), asking that the digestive fire nourish rather than harm the body.
+The prayer asks the offering to enter without scorching the speaker. In the continuous reading *viśāpradāhāya*, the negative prefix of *apradāhāya* joins the preceding verb. The space in the transcription falls after that vowel.
 
 ## 5.82
 
@@ -837,7 +837,7 @@ This structural marker introduces the closing *āpośana* verse (`5.83`) in the 
 
 ### Meaning
 
-You are the upper covering lid of immortality (*amṛtāpidhānam asi*)!
+You are the cover over the nectar of immortality.
 
 ### Explanation
 
@@ -877,7 +877,7 @@ This structural marker introduces Anuvāka 37 (`5.87`).
 
 ### Meaning
 
-You are the knot of the vital breaths; O Rudra, enter me as the Ender/Terminator—by that food be nourished!
+You are the knot that ties the breaths together. Rudra, ender of life, enter me. Be nourished by that food.
 
 ### Explanation
 
@@ -897,11 +897,11 @@ This structural marker introduces Anuvāka 38 (`5.89`).
 
 ### Meaning
 
-The Person of thumb-size (*aṅguṣṭhamātraḥ puruṣaḥ*), resting in the thumb-sized space [of the heart], Lord of the entire world, Master—the all-enjoyer gratifies all!
+The Person the size of a thumb rests in the thumb. He is master and lord of the whole world. Enjoying all, he gives satisfaction.
 
 ### Explanation
 
-Anuvāka 38 echoes the Upaniṣadic image (*Kaṭha* 2.1.12–13 / *Śvetāśvatara* 3.13) of the inner *Puruṣa* abiding in the thumb-sized cavity of the heart.
+This passage twice mentions the thumb, first as a measure and then as the place where the Person rests.
 
 ## 5.90
 
@@ -917,11 +917,11 @@ This structural marker introduces Anuvāka 39 (`5.91`), the first of the *Medhā
 
 ### Meaning
 
-Goddess Intelligence (*Medhā*) has come to us graciously—all-pervading, auspicious, kindly disposed! Cherished by you and delighting in you, may we—even those who spoke ill—speak lofty wisdom in the assembly, blessed with good heroes! Cherished by you, one becomes a *ṛṣi*, O Goddess; through you one becomes a knower of *Brahman*, and through you fortune comes; cherished by you, one wins bright wealth—so graciously attend us with riches, O Medhā!
+The goddess Insight has come to us, favoring us, turned toward all, auspicious and kindly. With your favor may we who delight in you speak great things in the assembly, rising above ill speech, blessed with brave sons. With your favor one becomes a seer, goddess. Through you one becomes a priest. Through you prosperity comes. With your favor one finds splendid wealth. Favor us with riches, Insight.
 
 ### Explanation
 
-Anuvāka 39 personifies *Medhā* (retentive, luminous intellect) as a Vedic goddess who transforms seekers into *ṛṣis* and eloquent speakers in learned assemblies (*vidatha*).
+The words about ill speech are difficult. The prayer contrasts them with speaking great things in the assembly. The form *na* at the beginning stands for “to us.”
 
 ## 5.92
 
@@ -977,7 +977,7 @@ This structural marker introduces Anuvāka 42 (`5.97`).
 
 ### Meaning
 
-May fragrant Intelligence come to me—all-formed, golden-hued, swift-moving, accessible, rich in vigor, overflowing with milk-sap; may that fair-faced Intelligence cherish me!
+May fragrant Insight come to me, moving in every form, golden in color, rich in nourishment and swelling with milk. May that fair-faced Insight favor me.
 
 ### Explanation
 
@@ -1017,7 +1017,7 @@ This structural marker introduces Anuvāka 44 (`5.101`).
 
 ### Meaning
 
-Salutations to Vāmadeva, salutations to Jyeṣṭha, salutations to Rudra, salutations to Kāla (Time), salutations to Kalavikaraṇa (Causer of Change), salutations to Balavikaraṇa (Disperser of Strength), salutations to Balapramathana (Subduer of Strength), salutations to Sarvabhūtadamana (Tamer of all Beings), salutations to Manonmana (Uplifter of the Mind)!
+Homage to Vāmadeva. Homage to the eldest. Homage to Rudra. Homage to Time. Homage to the one who transforms the parts. Homage to the one who transforms strength. Homage to the one who crushes strength. Homage to the one who subdues all beings. Homage to the one beyond mind.
 
 ### Explanation
 
@@ -1037,7 +1037,7 @@ This structural marker introduces Anuvāka 45 (`5.103`).
 
 ### Meaning
 
-To the gentle/unfearsome (*aghora*) forms, and to the fierce (*ghora*) forms, and to the fierce-fiercer forms—everywhere, O Śarva, to all your Rudra-forms be salutations!
+To the gentle forms, to the terrible and to those more terrible still, from every side, Śarva, homage to all your forms as Rudra.
 
 ### Explanation
 
@@ -1097,11 +1097,11 @@ This structural marker introduces Anuvāka 48 (`5.109`), the first of the three 
 
 ### Meaning
 
-May *brahman* come to me; may honey-sweetness (*madhu*) come to me; may *brahman* itself as honey-sweetness come to me! O Soma, with those progeny-bearing [rays] of yours—with them I am united; O destroyer of evil dreams, hard to endure [for foes]! O Soma, your vital breaths I offer in oblation! One should give this *Trisuparṇa* unasked to a Brahmin. Those Brahmins who recite the *Trisuparṇa* destroy [the sin of] *brahmahatyā* (slaying a Brahmin); they attain Soma; they purify a dining row (*paṅkti*) up to a thousand! *Oṃ*!
+May Brahman come to me. May sweetness come to me. May Brahman itself come to me as sweetness. Soma, yours are the powers rich in offspring. I am he, the destroyer of bad dreams, the dispeller of ill. Soma, I offer those breaths of yours. Give this Trisuparṇa to a Brahmin even without being asked. The Brahmins who recite it destroy the guilt of killing a Brahmin. They attain Soma and purify a row of diners up to a thousand strong. Om.
 
 ### Explanation
 
-Anuvāka 48 presents the first *Trisuparṇa* (“threefold fair-winged”) section, combining a *madhu*/*Soma* prayer with a *phalaśruti* praising its purifying power in *śrāddha* and community rites (*paṅkti-pāvana*).
+The line about Soma and offspring is fragmentary. The word “powers” is supplied. The section closes with the first of three promises about recitation of the Trisuparṇa.
 
 ## 5.110
 
@@ -1117,7 +1117,7 @@ This structural marker introduces Anuvāka 49 (`5.111`).
 
 ### Meaning
 
-*Brahman* with intelligence (*medhayā*); honey-sweetness with intelligence; *brahman* itself as honey-sweetness with intelligence! Today, O god Savitṛ, impel for us progeny and good fortune; drive away evil dreams! All sins, O god Savitṛ, drive far away; whatever is auspicious, impel to us! Sweet blow the winds for the follower of *ṛta*; sweet flow the rivers; sweet may the plants be for us! Sweet be night and dawn, sweet the earthly atmosphere; sweet be Father Heaven to us! Sweet-fruited be our forest tree, sweet be the Sun; sweet-milking be our cows for us! Whoever gives this *Trisuparṇa* unasked to a Brahmin—those Brahmins who recite the *Trisuparṇa* destroy [the sin of] *bhrūṇahatyā*; they attain Soma; they purify a dining row up to a thousand! *Oṃ*!
+*Brahman* with intelligence (*medhayā*); honey-sweetness with intelligence; *brahman* itself as honey-sweetness with intelligence! Today, O god Savitṛ, impel for us progeny and good fortune; drive away evil dreams! All sins, O god Savitṛ, drive far away; whatever is auspicious, impel to us! Sweet blow the winds for the follower of *ṛta*; sweet flow the rivers; sweet may the plants be for us! Sweet be night and dawn, sweet the earthly atmosphere; sweet be Father Heaven to us! Sweet-fruited be our forest tree, sweet be the Sun; sweet-milking be our cows for us! Whoever gives this *Trisuparṇa* unasked to a Brahmin—those Brahmins who recite the *Trisuparṇa* destroy [the sin of] *bhrūṇahatyā* (killing a fetus); they attain Soma; they purify a dining row up to a thousand! *Oṃ*!
 
 ### Explanation
 
@@ -1137,7 +1137,7 @@ This structural marker introduces Anuvāka 50 (`5.113`).
 
 ### Meaning
 
-*Brahman* with *medhavā* (wise speech); honey-sweetness with *medhavā*; *brahman* itself as honey-sweetness with *medhavā*! Brahmā among the gods, guide of poets, *ṛṣi* among the wise, buffalo among wild beasts, falcon among vultures, axe among woods, Soma passes over the strainer singing! The Swan (*Haṃsa*) seated in purity, Vasu seated in the atmosphere, *Hotṛ* seated at the altar, guest seated in the house; seated among humans, seated in the highest, seated in *ṛta*, seated in space—water-born, cow-born, *ṛta*-born, mountain-born, the great *Ṛta*! Whoever gives this *Trisuparṇa* unasked to a Brahmin—those Brahmins who recite the *Trisuparṇa* destroy [the sin of] *vīrahatyā* (slaying a hero/son); they attain Soma; they purify a dining row up to a thousand! *Oṃ*!
+Brahman endowed with insight. Sweetness endowed with insight. Brahman itself as sweetness endowed with insight. Brahmā among the gods, tracker among poets, *ṛṣi* among the wise, buffalo among wild beasts, falcon among vultures, axe among woods, Soma passes through the strainer roaring! The Swan (*Haṃsa*) seated in purity, Vasu seated in the atmosphere, *Hotṛ* seated at the altar, guest seated in the house; seated among humans, seated in the highest, seated in *ṛta*, seated in space—water-born, cow-born, *ṛta*-born, mountain-born, the great *Ṛta*! Whoever gives this *Trisuparṇa* unasked to a Brahmin—those Brahmins who recite the *Trisuparṇa* destroy [the sin of] *vīrahatyā* (slaying a hero); they attain Soma; they purify a dining row up to a thousand! *Oṃ*!
 
 ### Explanation
 
@@ -1177,7 +1177,7 @@ This structural marker introduces Anuvāka 52 (`5.117`).
 
 ### Meaning
 
-May my speech, mind, sight, hearing, tongue, smell, seed, intellect, intention (*ākūti*), and resolve (*saṅkalpa*) be purified; may I become Light, stainless and sinless, *svāhā*!
+May my speech, mind, sight, hearing, tongue, smell, semen, intellect, intention (*ākūti*), and resolve (*saṅkalpa*) be purified; may I become Light, stainless and sinless, *svāhā*!
 
 ### Explanation
 
@@ -1197,7 +1197,7 @@ This structural marker introduces Anuvāka 53 (`5.119`).
 
 ### Meaning
 
-May my head, hands, feet, sides, back, belly, thighs, generative organ, lap, and anus be purified; may I become Light, stainless and sinless, *svāhā*!
+May my head, hands, feet, sides, back, belly, lower legs, penis, genitals and anus be purified. May I become light, free from stain and sin. Svāhā.
 
 ### Explanation
 
@@ -1277,7 +1277,7 @@ This structural marker introduces Anuvāka 57 (`5.127`).
 
 ### Meaning
 
-May my *annamaya*, *prāṇamaya*, *manomaya*, *vijñānamaya*, and *ānandamaya* [selves] be purified; may I become Light, stainless and sinless, *svāhā*!
+May the parts of me made of food, breath, mind, understanding and bliss be purified. May I become light, free from stain and sin. Svāhā.
 
 ### Explanation
 
@@ -1297,11 +1297,11 @@ This structural marker introduces Anuvāka 58 (`5.129`).
 
 ### Meaning
 
-*Viviṭṭi svāhā*!
+Enter. Svāhā.
 
 ### Explanation
 
-Anuvāka 58 is a brief mystical oblation (*viviṭṭi*, interpreted in the commentary tradition as the penetrating/pervading Lord or purifier).
+The isolated form *viviṭṭi* is difficult. The translation takes it as a command to enter.
 
 ## 5.130
 
@@ -1337,11 +1337,11 @@ This structural marker introduces Anuvāka 60 (`5.133`).
 
 ### Meaning
 
-Arise, O tawny Person with red and tawny eyes! Give, give! May the causers-to-give be purified for me; may I become Light, stainless and sinless, *svāhā*!
+Rise, tawny Person with red and tawny eyes. Give, give, you who cause others to give. May they be purified for me. May I become light, free from stain and sin. Svāhā.
 
 ### Explanation
 
-Anuvāka 60 invokes the tawny-eyed cosmic Person for generosity and spiritual radiance, uniting it with the *jyotir ahaṃ virajāḥ* refrain.
+The invocation breaks off before the familiar purification refrain. This passage does not name the things the speaker asks to have purified.
 
 ## 5.134
 
@@ -1377,7 +1377,7 @@ This structural marker introduces Anuvāka 62 (`5.137`).
 
 ### Meaning
 
-Truth (*satya*) is supreme, supreme is Truth; through Truth one never falls from the heavenly world at any time; the Truth of the good indeed—therefore they delight in Truth! Austerity (*tapas*)—there is no austerity higher than fasting (*anaśana*), for that is supreme austerity, hard to assail, hard to bear; therefore they delight in austerity! Self-restraint (*dama*)—restrained indeed are the celibate students (*brahmacārins*); therefore they delight in self-restraint! Tranquility (*śama*)—in the forest are the silent sages (*munis*); therefore they delight in tranquility! Giving (*dāna*)—all beings praise giving; nothing is harder to do than giving; therefore they delight in giving! Righteousness (*dharma*)—by *dharma* all this is held together; nothing is harder to practise than *dharma*; therefore they delight in *dharma*! Procreation (*prajana*)—the multitude are most abundant thereby; therefore very many delight in procreation! “The sacred fires,” it is said; therefore the sacred fires must be established! “The *Agnihotra*,” it is said; therefore they delight in the *Agnihotra*! “Sacrifice (*yajña*),” for sacrifice belongs to the gods, and by sacrifice the gods went to heaven; therefore they delight in sacrifice! “Mental contemplation (*mānasa*),” say the wise; therefore the wise alone delight in mental contemplation! “Renunciation (*nyāsa*),” is Brahmā, for Brahmā is supreme, supreme indeed is Brahmā! Surely renunciation alone surpassed all these lower austerities (*avarāṇi tapāṃsi*)—whoever knows thus! Thus ends the *Upaniṣad*.
+Truth (*satya*) is supreme, supreme is Truth; through Truth one never falls from the heavenly world at any time; the Truth of the good indeed—therefore they delight in Truth! Austerity (*tapas*)—there is no austerity higher than fasting (*anaśana*), for that is supreme austerity, hard to assail, hard to bear; therefore they delight in austerity! Self-restraint (*dama*)—restrained indeed are the celibate students (*brahmacārins*); therefore they delight in self-restraint! Tranquility (*śama*)—in the forest are the silent sages (*munis*); therefore they delight in tranquility! Giving (*dāna*)—all beings praise giving; nothing is harder to do than giving; therefore they delight in giving! Righteousness (*dharma*)—by *dharma* all this is held together; nothing is harder to practise than *dharma*; therefore they delight in *dharma*! Procreation (*prajana*)—through it more and more are born; therefore very many delight in procreation! “The sacred fires,” it is said; therefore the sacred fires must be established! “The *Agnihotra*,” it is said; therefore they delight in the *Agnihotra*! “Sacrifice (*yajña*),” for sacrifice belongs to the gods, and by sacrifice the gods went to heaven; therefore they delight in sacrifice! “Mental contemplation (*mānasa*),” say the wise; therefore the wise alone delight in mental contemplation! “Renunciation (*nyāsa*),” is Brahmā, for Brahmā is supreme, supreme indeed is Brahmā! Surely renunciation alone surpassed all these lower austerities (*avarāṇi tapāṃsi*)—whoever knows thus! Thus ends the *Upaniṣad*.
 
 ### Explanation
 
@@ -1397,7 +1397,7 @@ This structural marker introduces Anuvāka 63 (`5.139`).
 
 ### Meaning
 
-Āruṇi Suparṇeya, descendant of Prajāpati, approached his father Prajāpati and asked, “What, revered sirs, do you declare to be the Supreme?” To him he declared: “By Truth (*satya*) the wind blows; by Truth the sun shines in heaven; Truth is the support of speech; in Truth everything is established—therefore they declare Truth to be the Supreme. By austerity (*tapas*) the gods attained godhead at the beginning; by austerity the *ṛṣis* discovered heaven; by austerity we drive away rivals and foes; in austerity everything is established—therefore they declare austerity to be the Supreme. By self-restraint (*dama*) the disciplined shake off sin; by self-restraint *brahmacārins* went to heaven; self-restraint is unassailable to beings; in self-restraint everything is established—therefore they declare self-restraint to be the Supreme. By tranquility (*śama*) the tranquil practise what is auspicious; by tranquility sages discovered heaven; tranquility is unassailable to beings; in tranquility everything is established—therefore they declare tranquility to be the Supreme. Giving (*dāna*) is the armor of sacrifices; in the world all beings live upon a giver as *dakṣiṇā*; by giving they drove away foes; by giving enemies become friends; in giving everything is established—therefore they declare giving to be the Supreme. *Dharma* is the support of the entire world; in the world people approach the most righteous person; by *dharma* one drives away sin; in *dharma* everything is established—therefore they declare *dharma* to be the Supreme. Procreation (*prajanana*) is indeed a support; stretching forth the thread of progeny properly in the world, one becomes debt-free to the ancestors—that alone is freedom from debt to them—therefore they declare procreation to be the Supreme. The sacred fires are the threefold knowledge, the path leading to the gods (*devayāna*): the *Gārhapatya* is *Ṛc*, Earth, *Rathantara*; the *Anvāhāryapacana* is *Yajus*, Atmosphere, *Vāmadevya*; the *Āhavanīya* is *Sāman*, Heaven, *Bṛhat*—therefore they declare the fires to be the Supreme. The *Agnihotra* morning and evening is the atonement of households, well-offered, well-sacrificed, the entrance to sacrificial rites, the light of the heavenly world—therefore they declare the *Agnihotra* to be the Supreme. Sacrifice (*yajña*) belongs to the gods; by sacrifice the gods went to heaven, by sacrifice they drove off the Asuras, by sacrifice enemies become friends; in sacrifice everything is established—therefore they declare sacrifice to be the Supreme. Mental contemplation (*mānasa*) is Prajāpati’s purifier; by the mental mind one sees rightly; by mental power the *ṛṣis* created offspring; in mental contemplation everything is established—therefore they declare mental contemplation to be the Supreme. Renunciation (*nyāsa*), say the wise, is Brahmā, the universal Brahmā—which is the self-existent Prajāpati, the Year (*Saṃvatsara*)! The Year is yonder Sun: he who is this Person in the Sun is the Supreme Creator (*Parameṣṭhin*), *Brahman*, the Self (*ātman*). With the same rays by which the Sun warms, Parjanya rains; by Parjanya plants and trees are born; from plants and trees comes food; from food, vital breaths; from breaths, strength; from strength, austerity; from austerity, faith; from faith, intelligence; from intelligence, insight (*manīṣā*); from insight, mind; from mind, peace; from peace, thought (*citta*); from thought, memory (*smṛti*); from memory, recollection (*smāra*); from recollection, discernment (*vijñāna*); and by discernment one knows the Self (*ātmānam*). Therefore one who gives food gives all these! From food arise the breaths of beings; from breaths, mind; from mind, discernment; and from discernment, bliss—the source of *Brahman*! That very Person is fivefold, five-selved, in whom all this is woven—Earth, Atmosphere, Heaven, Quarters, and Intermediate Quarters. He indeed is this entire moving world, He is what was and what shall be, framed in inquiry, born of *ṛta*, abiding in wealth, faith, truth, full of greatness, above darkness. Knowing Him thus with mind and heart, O wise one, go no more to death! Therefore they declare renunciation (*nyāsa*) to surpass all these austerities! Treasure (*vasu*), radiant, all-pervading art you; in *prāṇa* you are the uniter; O *Brahman*, you are the all-creator! Giver of luster are you of Agni; giver of radiance are you of the Sun; giver of glory are you of the Moon; held in the ladle are you, for *Brahman*, for *Mahaḥ*! With *Oṃ* yoke the Self! This indeed is the Great *Upaniṣad*, the secret of the gods; whoever knows thus attains the greatness of *Brahman*, therefore [one attains] the greatness of *Brahman*—thus ends the *Upaniṣad*!”
+Āruṇi Suparṇeya, descendant of Prajāpati, approached his father Prajāpati and asked, “What, revered sirs, do you declare to be the Supreme?” To him he declared: “By Truth (*satya*) the wind blows; by Truth the sun shines in heaven; Truth is the support of speech; in Truth everything is established—therefore they declare Truth to be the Supreme. By austerity (*tapas*) the gods attained godhead at the beginning; by austerity the *ṛṣis* discovered heaven; by austerity we drive away rivals and foes; in austerity everything is established—therefore they declare austerity to be the Supreme. By self-restraint (*dama*) the disciplined shake off sin; by self-restraint *brahmacārins* went to heaven; self-restraint is unassailable to beings; in self-restraint everything is established—therefore they declare self-restraint to be the Supreme. By tranquility (*śama*) the tranquil practise what is auspicious; by tranquility sages discovered heaven; tranquility is unassailable to beings; in tranquility everything is established—therefore they declare tranquility to be the Supreme. Giving (*dāna*) is the armor of sacrifices; the sacrificial fee is a gift and all beings in the world live on the giver; by giving they drove away foes; by giving enemies become friends; in giving everything is established—therefore they declare giving to be the Supreme. *Dharma* is the support of the entire world; in the world people approach the most righteous person; by *dharma* one drives away sin; in *dharma* everything is established—therefore they declare *dharma* to be the Supreme. Procreation (*prajanana*) is indeed a support; stretching forth the thread of progeny properly in the world, one becomes debt-free to the ancestors—that alone is freedom from debt to them—therefore they declare procreation to be the Supreme. The sacred fires are the threefold knowledge, the path leading to the gods (*devayāna*): the *Gārhapatya* is *Ṛc*, Earth, *Rathantara*; the *Anvāhāryapacana* is *Yajus*, Atmosphere, *Vāmadevya*; the *Āhavanīya* is *Sāman*, Heaven, *Bṛhat*—therefore they declare the fires to be the Supreme. The *Agnihotra* morning and evening is the atonement of households, well-offered, well-sacrificed, the entrance to sacrificial rites, the light of the heavenly world—therefore they declare the *Agnihotra* to be the Supreme. Sacrifice (*yajña*) belongs to the gods; by sacrifice the gods went to heaven, by sacrifice they drove off the Asuras, by sacrifice enemies become friends; in sacrifice everything is established—therefore they declare sacrifice to be the Supreme. Mental contemplation (*mānasa*) is Prajāpati’s purifier; through contemplation the mind sees rightly; by mental power the *ṛṣis* created offspring; in mental contemplation everything is established—therefore they declare mental contemplation to be the Supreme. Renunciation (*nyāsa*), say the wise, is Brahmā, the universal Brahmā—which is the self-existent Prajāpati, the Year (*Saṃvatsara*)! The Year is yonder Sun: he who is this Person in the Sun is the Supreme Creator (*Parameṣṭhin*), *Brahman*, the Self (*ātman*). With the same rays by which the Sun warms, Parjanya rains; by Parjanya plants and trees are born; from plants and trees comes food; from food, vital breaths; from breaths, strength; from strength, austerity; from austerity, faith; from faith, intelligence; from intelligence, insight (*manīṣā*); from insight, mind; from mind, peace; from peace, thought (*citta*); from thought, memory (*smṛti*); from memory, recollection (*smāra*); from recollection, discernment (*vijñāna*); and by discernment one knows the Self (*ātmānam*). Therefore one who gives food gives all these! From food arise the breaths of beings; from breaths, mind; from mind, discernment; and from discernment, bliss—whose source is Brahman! That very Person is fivefold, five-selved, in whom all this is woven—Earth, Atmosphere, Heaven, Quarters, and Intermediate Quarters. He indeed is this entire moving world, He is what was and what shall be, framed in inquiry, born of *ṛta*, abiding in wealth, faith, truth, full of greatness, above darkness. Knowing Him thus with mind and heart, O wise one, go no more to death! Therefore they declare renunciation (*nyāsa*) to surpass all these austerities! You seek riches and pervade all; in *prāṇa* you are the uniter; O *Brahman*, you are the all-creator! Giver of luster are you of Agni; giver of radiance are you of the Sun; giver of glory are you of the Moon; you have been taken with a support, for *Brahman*, for *Mahaḥ*! With *Oṃ* yoke the Self! This indeed is the Great *Upaniṣad*, the secret of the gods; whoever knows thus attains the greatness of *Brahman*, therefore [one attains] the greatness of *Brahman*—thus ends the *Upaniṣad*!”
 
 ### Explanation
 
@@ -1407,11 +1407,11 @@ Anuvāka 63 unfolds Prajāpati’s comprehensive reply to Āruṇi Suparṇeya, 
 
 ### Meaning
 
-Of the sacrifice of one who knows thus: the Self (*ātman*) is the sacrificer; Faith (*śraddhā*) is the wife; the body is the fuel-kindling; the chest is the altar; body-hairs are the *barhis* grass; the tuft of hair is the *veda*-broom; the heart is the sacrificial post (*yūpa*); desire is the clarified butter; anger is the sacrificial animal; austerity (*tapas*) is the fire; self-control (*śamayitā*) is the slaughterer; generosity is the *dakṣiṇā*; speech is the *Hotṛ*; breath is the *Udgātṛ*; sight is the *Adhvaryu*; mind is the *Brahmā* priest; hearing is the *Āgnīdhra*! As long as he sustains himself, that is his consecration (*dīkṣā*); what he eats and drinks is his Soma-drinking; what he delights in is the *upasad* rites; his walking, sitting, and standing up is the *Pravargya*; his mouth is the *Āhavanīya* fire; his discernment is what he offers; what he eats evening and morning are the kindling-sticks; evening, morning, and midday are the three *Savanas*; day and night are the New- and Full-Moon sacrifices; the half-months and months are the *Cāturmāsyas*; the seasons are the animal sacrifices; the years and cycles are the *Ahargaṇas*; his whole possession is this *sattra* session; death is his final lustral bath (*avabhṛtha*)! This indeed is the lifelong *Agnihotra* ending only in old age and death! Whoever knows thus and departs during the northern course of the sun (*udagayana*) goes to the majesty of the gods and attains union with the Sun; and whoever departs during the southern course (*dakṣiṇāyana*) goes to the majesty of the ancestors and attains union with the Moon. Both these majesties of Sun and Moon the knowing Brahmin conquers; therefore he attains the greatness of *Brahman*, therefore he attains the greatness of *Brahman*—thus ends the *Upaniṣad*! [Marker:] 64.
+Of the sacrifice of one who knows thus: the Self (*ātman*) is the sacrificer; Faith (*śraddhā*) is the wife; the body is the fuel-kindling; the chest is the altar; body-hairs are the *barhis* grass; the tuft of hair is the *veda*-broom; the heart is the sacrificial post (*yūpa*); desire is the clarified butter; anger is the sacrificial animal; austerity (*tapas*) is the fire; the slaughterer is the sacrificial fee; speech is the *Hotṛ*; breath is the *Udgātṛ*; sight is the *Adhvaryu*; mind is the *Brahmā* priest; hearing is the *Āgnīdhra*! As long as he sustains himself, that is his consecration (*dīkṣā*); what he eats and drinks is his Soma-drinking; what he delights in is the *upasad* rites; his walking, sitting, and standing up is the *Pravargya*; his mouth is the *Āhavanīya* fire; his discernment is what he offers; what he eats evening and morning are the kindling-sticks; evening, morning, and midday are the three *Savanas*; day and night are the New- and Full-Moon sacrifices; the half-months and months are the *Cāturmāsyas*; the seasons are the animal sacrifices; the years and cycles are the *Ahargaṇas*; his whole possession is this *sattra* session; death is his final lustral bath (*avabhṛtha*)! This indeed is the lifelong *Agnihotra* ending only in old age and death! Whoever knows thus and departs during the northern course of the sun (*udagayana*) goes to the majesty of the gods and attains union with the Sun; and whoever departs during the southern course (*dakṣiṇāyana*) goes to the majesty of the ancestors and attains union with the Moon. Both these majesties of Sun and Moon the knowing Brahmin conquers; therefore he attains the greatness of *Brahman*, therefore he attains the greatness of *Brahman*—thus ends the *Upaniṣad*! [Marker:] 64.
 
 ### Explanation
 
-Anuvāka 64 brings the *Mahānārāyaṇa Upaniṣad* to a memorable close by mapping every organ, faculty, meal, movement, and phase of the sage’s lifespan onto a continuous lifelong *sattra* sacrifice whose *avabhṛtha* is death itself, leading to solar or lunar union and the majesty of *Brahman*.
+In this lifelong sacrifice the person’s own body supplies the materials, the senses become priests and death serves as the final bath. The short phrase *śamayitā dakṣiṇā* pairs the slaughterer with the fee. The expected words for restraint and generosity do not occur here. The final lines distinguish death during the two courses of the sun.
 
 ## Sources
 

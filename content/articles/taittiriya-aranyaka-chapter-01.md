@@ -24,7 +24,7 @@ In the Sanskrit Wikisource arrangement, `1.1` preserves the full *anuvākānukra
 
 ### Meaning
 
-“Auspicous [ears],” “remembrance” (*smṛti*), “of the co-born” (*sākañjānām*), “eye,” “deep-copper,” “far above,” “steady-eyed,” “Āroga,” “where is this,” “Agni too,” “thousandfold,” “possessing strainers,” “stretch out,” “eight-wombed,” “who is yonder,” “then of Āditya, of Āroga, then of Vāyu, then of Agni,” “in the southeast,” “Indraghoṣās,” “waters,” “waters,” “waters indeed are fourfold,” “knee-deep,” “having led forward the fire,” “these indeed,” “headless,” “to Parjanya,” “again,” “from the waters,” “year”—thirty-two (32). “Auspicious,” “by light,” “in him the king,” “Kaśyapāḥ,” “thousandfold,” “this neuter,” “eight-wombed,” “then of Agni,” “whoever knows thus,” “those nails,” “yonder indeed marshy,” “the thunderbolt indeed,” “to Parjanya,” “with the Mahānāmnīs”—one hundred thirty-one (131). “Auspicious,” [and at the end] “an ascetic becomes meritorious, an ascetic becomes meritorious.” Thus ends the First Praśna in the *Taittirīya Āraṇyaka*.
+“Auspicious,” “remembrance” (*smṛti*), “of the co-born” (*sākañjānām*), “eye,” “deep-copper,” “far above,” “eyes raised high,” “Āroga,” “where is this,” “Agni too,” “thousandfold,” “possessing strainers,” “stretch out,” “eight-wombed,” “who is yonder,” “then of Āditya, of Āroga, then of Vāyu, then of Agni,” “in the southeast,” “Indraghoṣās,” “I have reached,” “who of the waters,” “waters indeed are fourfold,” “knee-deep,” “having led forward the fire,” “these indeed,” “headless,” “to Parjanya,” “again,” “from the waters,” “year”—thirty-two (32). “Auspicious,” “by light,” “in him the king,” “Kaśyapāḥ,” “thousandfold,” “this neuter,” “eight-wombed,” “then of Agni,” “whoever knows thus,” “those nails,” “yonder indeed marshy,” “the thunderbolt indeed,” “to Parjanya,” “with the Mahānāmnīs”—one hundred thirty-one (131). “Auspicious,” [and at the end] “an ascetic becomes meritorious, an ascetic becomes meritorious.” Thus ends the First Praśna in the *Taittirīya Āraṇyaka*.
 
 ### Explanation
 
@@ -44,7 +44,7 @@ Formal editorial invocation marking the start of the *Āruṇapraśna* with *Har
 
 ### Meaning
 
-“From yonder,” “pressed,” “herbs,” and two more. (1)
+“From yonder,” “bring forth,” “herbs,” and two more. (1)
 
 ### Explanation
 
@@ -54,7 +54,7 @@ This *korvai* rubric indexes the subdivisions of Anuvāka 1.
 
 ### Meaning
 
-May we hear with our ears what is auspicious, O gods! May we behold with our eyes what is auspicious, O ones worthy of worship! Praising with firm limbs and bodies, may we attain the lifespan allotted by the gods! May Indra of far-spread renown grant us well-being; may all-knowing Pūṣan grant us well-being; may Tārkṣya of uninjured wheel-rim grant us well-being; may Bṛhaspati bestow well-being upon us! I have attained/purified all waters—from here, from there, from this world and from yonder! `[1]`
+Gods, may we hear with our ears what is auspicious. You who deserve sacrifice, may we see with our eyes what is auspicious. Singing your praises, strong in limb and body, may we live out the span the gods have allotted us. May Indra of great renown grant us well-being. May all-knowing Pūṣan grant us well-being. May Tārkṣya, whose wheel rim is intact, grant us well-being. May Bṛhaspati grant us well-being. I have reached all the waters, from this place and that, from here and from yonder. `[1]`
 
 ### Explanation
 
@@ -64,7 +64,7 @@ Opening Anuvāka 1, this unit gives the famous Vedic peace mantra *Bhadraṃ kar
 
 ### Meaning
 
-Agni, Vāyu, and Sūrya created/fashioned together with insight; having Vāyu's steeds, lords of rays, light-souled, free of guile, goddesses giving birth to the world—press/impel me toward having offspring! The *Mahānāmnī* [waters/verses], great-minded, splendor of splendor, heaven (*svaḥ*), goddesses giving birth to rain-clouds—press/impel me toward having offspring! `[2]`
+Agni, Vāyu and the Sun together made ready with insight. You whose steed is the wind, lords of the rays, whose very being is light, free of deceit, goddesses who give birth to the world, grant me sons! Great in name and great in measure, heaven of mighty splendor, goddesses who give birth to the rain cloud, grant me sons! `[2]`
 
 ### Explanation
 
@@ -74,11 +74,11 @@ Continuing Anuvāka 1, the cosmic triad (Agni, Vāyu, Sūrya) and the *Mahānām
 
 ### Meaning
 
-Away with heat-affliction (*uṣṇi*), away with *rakṣas*; away with heat-affliction, away with sin (*agha*); away with disease (*ghrā*), and away with distress (*ārti*)—drive them hence, O goddesses! The *vajra* [to] the invincible goddesses, bringing forth the world and the gods: upward from the womb they have risen toward the Ādityas and the goddess Aditi! May the divine waters and herbs be propitious and most soothing to us; O Sarasvatī, may we never be separated from your sight (*mā te vyoma sandṛśi*)! `[3]`
+Away with the heat of lightning, away with the demon! Away with the heat of lightning, away with evil! Away with affliction and distress! Goddesses, drive them away from here. The thunderbolt, O goddesses, and the unconquered ones, the world, O mothers of the gods, the Ādityas and the goddess Aditi. From the womb rise upward! May the heavenly waters and the plants be kind to us and bring us the deepest peace. Gracious Sarasvatī, may we never lose sight of you. `[3]`
 
 ### Explanation
 
-Closing Anuvāka 1, these apotropaic formulas banish fever, *rakṣases*, sin, and distress, and conclude with the classic prayer to the divine waters, healing herbs, and Sarasvatī.
+The wording of the opening charm is difficult. The translation takes *aśni* as lightning and *uṣṇi* as heat. The precise force of *ghrā* and the connection of the list beginning with the thunderbolt to the final verb are uncertain.
 
 ## 1.7
 
@@ -94,7 +94,7 @@ This *korvai* header indexes the subdivisions of Anuvāka 2.
 
 ### Meaning
 
-Sacred tradition (*smṛti*), direct perception (*pratyakṣa*), historical/legendary account (*aitihya*), and inference (*anumāna*)—this quartet: by all of these indeed is the solar orb (*ādityamaṇḍala*) established/known. The Sun draws up the ray/moisture from the entire world; by the ripening/maturation (*pākaviśeṣa*) of that [light/heat], the distinction of time (*kālaviśeṣaṇa*) is remembered/taught. Just as some inexhaustible river flows from its source— `[4]`
+There are four means of knowledge. They are remembered tradition, direct perception, received accounts and inference. All four together establish what we know of the disc of the sun. The sun draws a ray from the whole world. Tradition distinguishes times according to the different ways in which that ray ripens. Just as a river flows from an inexhaustible spring— `[4]`
 
 ### Explanation
 
@@ -104,7 +104,7 @@ Opening Anuvāka 2, this famous epistemological passage enumerates four *pramā�
 
 ### Meaning
 
-—to which other rivers come together, and that vast [ocean], remaining wide, does not turn back: so too the divisions of time arising from diverse origins rest in the Year (*saṃvatsara*); both minute and vast, all converge into it. Pervaded by all of them, vast, it does not turn back. One should know the Year at the top (*adhi*)—that indeed is its mark. `[5]`
+—and other rivers flow together into it, and the river, now broad, does not turn back, so the divisions of time, springing from many sources, rest in the year. They converge on it in small units and in great ones. Joined with them all, the year grows broad and does not turn back. One should recognize the year above them. That is its distinguishing mark. `[5]`
 
 ### Explanation
 
@@ -124,7 +124,7 @@ The text introduces the visible signs of the seasons and weather (*paṭara*, *v
 
 ### Meaning
 
-On both sides are the seven faculties/senses (*indriyāṇi*); mere speech/chatter is smeared over, as it were. The bright and dark [halves] belong to the Year, on its right and left sides. Regarding this is the verse declared: “Bright is one of yours, worthy of worship (*yajata*) is the other; like day and night of distinct hues, you are like heaven; all powers (*māyāḥ*) you guard, O self-powered one—may your gift here be auspicious, O Pūṣan!” Here there is no [mere] world, nor Pūṣan, nor cattle—rather, one should directly know the Āditya-Year (*āditya-saṃvatsara*) as dearest! This indeed is the dearest form of the Year: when some great benefit (*mahān arthaḥ*) is about to arise for one, [saying] “Perform this meritorious deed,” he should offer that as an oblation/gift (*āharaṇa*). `[7]`
+On either side are seven faculties. What is uttered is merely plastered over them. The light and dark halves of the year are on its right and left sides. A verse speaks of this. “One of yours is bright, the other worthy of worship. Day and night differ in form. You are like heaven. You who possess your own power guard all wondrous arts. Pūṣan, may your gift here bring good fortune.” Here there is no world, no Pūṣan, no livestock, no sun. One should recognize directly that the year alone is dearest. This is the dearest form of the year. When some great benefit is about to come to a man, he should give it as a gift, saying, “Do this good deed.” `[7]`
 
 ### Explanation
 
@@ -284,19 +284,17 @@ The seasons salute the knower of this ritual dialogue, who gains priestly preemi
 
 ### Meaning
 
-“Down stepped the *Drapsa* onto the Aṃśumatī, moving dark with ten thousand [companions]; Indra by his power (*śacyā*) beheld him blowing/roaring—‘I have loved/favored the manly one...’” By this very [act] Indra, together with the she-wolf (*salāvṛkyā*, or Vāk/Earth), cuts down the Asuras. The Earth (*pṛthivī*) is *Aṃśumatī*; along it stand both the Year and Heaven. Never may a knowing teacher and pupil (*ācāryāntevāsinau*) betray/harm one another! Whoever betrays falls away from the heavenly world!
-
-Thus [end] the seasonal sections (*ṛtumaṇḍalāni*); [now] the solar-orb narratives (*sūryamaṇḍalāny ākhyāyikāḥ*), and hereafter with their etymologies/expositions (*sanirvacanāḥ*). `[19]`
+“Drapsa, dark, advancing with ten thousand, stepped down upon the Aṃśumatī. Indra in his power, the one whirling and blowing. Draw near to him, O hero. Then I hastened.” With this very verse and the she-wolf, Indra cuts down the Asuras. Earth is Aṃśumatī. The year stands along her and heaven. A teacher and pupil who know this should never betray one another. Whoever does so falls from heaven. Here the accounts of the cycles of the seasons end. Next come the stories of the solar discs, with explanations of their names. `[19]`
 
 ### Explanation
 
-Closing Anuvāka 6, the text cites Rigveda 8.96.13 (*ava drapsaḥ...*) identifying *Aṃśumatī* with Earth, adds a solemn ethical injunction against mutual treachery between teacher and student, and marks the transition from the seasonal *maṇḍalas* to the treatise on the multiple solar orbs (*sūryamaṇḍalas*).
+The latter half of the opening verse is obscure in this reading. In particular, the divisions of the words following *dhamantam* and the sense of *drām* are uncertain. The prose identifies Aṃśumatī with earth.
 
 ## 1.28
 
 ### Meaning
 
-“Together,” “Plākṣi,” “who scorch thrice,” “of diverse suns,” “suns,” and nine more. (7)
+“Together,” “Plākṣi,” “those who heat,” “various suns,” “suns,” and nine more. (7)
 
 ### Explanation
 
@@ -316,7 +314,7 @@ Opening Anuvāka 7, this celebrated passage names the seven Suns (*Āroga*, *Bhr
 
 ### Meaning
 
-“—in that [craftsmanship] may we lodge this King [Soma/Agni]!” All those [seven Suns] obtain light from this Kaśyapa; Soma blows them forth out of Kaśyapa, just like a blacksmith (*karmakṛt*) working a bellows (*bhastā*). “Breath (*prāṇa*) is the life-energies, the sense-life-energies; the seven vital breaths in the head (*śīrṣaṇyāḥ prāṇāḥ*) are the Suns”—so say the teachers (*ācāryāḥ*). “I myself have seen these seven Suns,” [said] Pañcakarṇa Vātsyāyana and Saptakarṇa Plākṣi. `[21]`
+“Install this king in it.” All of them receive light for him from Kaśyapa. Soma blows them forth from Kaśyapa as a smith does with his bellows. The teachers say, “Breath is life, the life of the senses. The seven vital breaths in the head are the suns.” Pañcakarṇa Vātsyāyana and Saptakarṇa Plākṣi each said, “I have seen these seven suns myself.” `[21]`
 
 ### Explanation
 
@@ -546,21 +544,21 @@ This *korvai* header indexes Anuvāka 10.
 
 ### Meaning
 
-Thousandfold (*sahasravṛt*) is this earth; thousandfold is the highest heaven (*paraṃ vyoma*). The Aśvins, *Bhujyu* (rescued/enjoyers?), the Nāsatyas, are lords of the entire moving world. The Earth is the wife, Heaven (*Vyoma*) is the husband—as a pair you two have crossed/surpassed (*aturyathuḥ*)! Their son is Bṛhaspati, Rudra; and *Saramā*—thus female and male. “Bright is one of yours, worthy of worship is the other; like day and night of distinct hues you two are like heaven!” `[41]`
+A thousandfold is this earth, a thousandfold the highest heaven. The Aśvins, the two protectors, the Nāsatyas, are lords of all that moves. Earth is the wife and sky the husband. You two have passed beyond that pair. The son is Bṛhaspati, Rudra, and there is Saramā. Thus there are female and male. “One of yours is bright, the other worthy of worship. Day and night differ in form. You two are like heaven.” `[41]`
 
 ### Explanation
 
-Opening Anuvāka 10, the text pairs Earth and Sky as cosmic wife and husband, links them with the Aśvins, Bṛhaspati/Rudra, and Saramā, and adapts the day-and-night verse to the Aśvin pair.
+The form *bhujyū* is dual here and appears to describe the two Aśvins. Its exact sense is uncertain. In the next passage the singular *bhujyum* names the man they rescued.
 
 ## 1.54
 
 ### Meaning
 
-“All powers (*māyāḥ*) you guard, O self-powered one; may your gift here be auspicious, O Pūṣan! Dwellers (*vāsātyau*), wonderful (*citrau*), treasures of the world, Heaven and Earth, you move as true companions! Those Aśvins, whose steeds are asses/swift ones (*rāsabhāśvā*), [hear] my call; O lords of splendor, come hither with Sūryā!” “Tugra indeed abandoned Bhujyu in the water-cloud (*udameghe*), O Aśvins, as a dying man abandons wealth; you bore him safely with living/self-moving ships (*naubhir ātmanvatībhiḥ*), traversing the midspace (*antarikṣapruḍbhiḥ*), waterless (*apodakābhiḥ*)—” `[42]`
+“You who possess your own power guard all wondrous arts. O two Pūṣans, may your gift here bring good fortune. Wonderful pair who dwell together, two repositories of the world, Heaven and Earth, you travel as companions. Aśvins whose steeds are asses, hear my call. Lords of splendor, come here with Sūryā. Aśvins, Tugra left Bhujyu in the rain cloud as a dying man leaves his riches. You bore him away in ships with lives of their own that flew through the air and let in no water.” `[42]`
 
 ### Explanation
 
-Invoking the Aśvins alongside Heaven-and-Earth and Sūryā, then quoting the Rigvedic legend of Bhujyu rescued from the midspace ocean by the Aśvins' flying ships (RV 1.116.3).
+The invocation uses the dual *pūṣaṇau*. The sense of *vāsātyau*, rendered here as a pair dwelling together, is uncertain.
 
 ## 1.55
 
@@ -666,7 +664,7 @@ A striking *advaita*-cosmic riddle in the first person, where the supreme Self/Y
 
 ### Meaning
 
-“Whoever knows those two becomes the father of the father [of Savitṛ]!” “The blind man found the jewel (*andho maṇim avindat*); the fingerless man wove/strung it (*tam anaṅgulir āvayat*); the neckless man put it on (*agrīvaḥ praty amuñcat*); the tongueless praised it (*tam ajihvā asaścata*)!” “With roots above and branches below (*ūrdhvamūlam avākśākham*)—whoever truly knows this tree right now, never would that person believe (*śraddadhyāt*) that Death could slay him!” Laughter, weeping, song— `[52]`
+“Whoever knows these two would be the father of Savitṛ.” A blind man found a jewel. A man without fingers strung it. A man without a neck put it on. One without a tongue praised it. Whoever knows this tree here and now, its roots above and its branches below, would never believe that death could kill him. Laughter, weeping, song— `[52]`
 
 ### Explanation
 
@@ -736,21 +734,21 @@ Quoting the *Subrahmaṇyā* / Indra-chariot call (RV 3.45.1) first in the secon
 
 ### Meaning
 
-“—with rough/impassioned (*nighṛṣvaiḥ*) unequaled [steeds], with time-divisions (*kālaiḥ*) that have attained tawny splendor, come, O Indra, yoked with a thousand! Agni is clothed in blazing radiance (*vibhrāṣṭivasanaḥ*), Vāyu has white *sikadruka* (? dappled steeds), the Year has all colors (*viṣūvarṇaḥ*)—eternal are these attendants of yours! *Subrahmaṇyom, Subrahmaṇyom, Subrahmaṇyom*! Come, O Indra; come, O lord of bay steeds, [guest] of Medhātithi; [became] the ram of Vṛṣaṇaśva, Menā—” `[58]`
+—with impetuous ones unevenly yoked, with periods of time that have taken on a tawny hue, come, Indra, with a thousand in your team! Agni clothed in brilliance, Vāyu with his white *sikadruka*, the year in its many colors, these are your constant companions. *Subrahmaṇyom, Subrahmaṇyom, Subrahmaṇyom!* Come, Indra, come, lord of the bays, ram of Medhātithi, Menā of Vṛṣaṇaśva— `[58]`
 
 ### Explanation
 
-Continuing the classic *Subrahmaṇyāhvāna* litany of the Soma sacrifice, recalling Indra's mythological transformations (Medhātithi's ram, Vṛṣaṇaśva's daughter Menā).
+The repeated call summons Indra under names recalling his transformations. The meaning of *sikadruka* in the description of Vāyu is uncertain.
 
 ## 1.73
 
 ### Meaning
 
-“—O white bull (*gaurāvaskandin*), lover of Ahalyā, O Kauśika Brāhmaṇa calling yourself Gautama!” With ruddy horses the Vasus have come hither, dwellers on earth—the eight space-clad (*digvāsasaḥ*) Agnis, Agni and Jātavedas and the rest. With copper-hued horses, copper-hued chariots, copper-hued, and likewise dark (*asitāḥ*), staff-in-hand (*daṇḍahastāḥ*), tooth-devouring (*khādaggdataḥ*?)—from here the Rudras have gone far away! `[59]`
+—you who mount the white cow, lover of Ahalyā, Kauśika, Brahmin calling yourself Gautama! The Vasus who dwell on earth have come here with ruddy horses. These are the eight fires clothed in the quarters, Agni and Jātavedas and the rest. With copper-colored horses and chariots, themselves copper-colored and also dark, staffs in hand, devouring with their teeth, the Rudras have gone far from here. `[59]`
 
 ### Explanation
 
-Completing the *Subrahmaṇyā* call (invoking Indra's Ahalyā episode as Kauśika/Gautama), then describing the arrival of the earth-dwelling Vasu-Agnis and the departure of the fierce copper-hued Rudras.
+The first line continues the call to Indra. The compound *gaurāvaskandin* suggests mounting or leaping upon something. The identification of its first element as a white cow is uncertain.
 
 ## 1.74
 
@@ -966,7 +964,7 @@ This *korvai* header indexes Anuvāka 20.
 
 ### Meaning
 
-Let the Indraghoṣās set you down in the east with the Vasus! Let the Manojavasas set you down in the south with the Pitṛs! Let Pracetas set you down in the west with the Rudras! Let Viśvakarman set you down in the north with the Ādityas! Let Tvaṣṭṛ set you down above with the Forms (*rūpaiḥ*)! Let Samjñāna [set you down] behind! Āditya is all: Agni on earth, Vāyu in the midspace, Sūrya in heaven, the Moon in the quarters, the *nakṣatras* in their own world! *Evā hy eva*; *Evā hy agne*; *Evā hi vāyo*; *Evā hīndra*; *Evā hi pūṣan*; *Evā hi devāḥ*! `[73]`
+May the Indraghoṣas lay you down in the east with the Vasus. May the swift as thought lay you down in the south with the ancestors. May Pracetas lay you down in the west with the Rudras. May Viśvakarman lay you down in the north with the Ādityas. May Tvaṣṭṛ lay you down above with the forms. May concord lay you down behind. Āditya is all, Agni on earth, Vāyu in the air, the sun in heaven, the moon in the quarters, the stars in their own world. So indeed, just so! So indeed, Agni! So indeed, Vāyu! So indeed, Indra! So indeed, Pūṣan! So indeed, gods! `[73]`
 
 ### Explanation
 
@@ -986,7 +984,7 @@ This *korvai* header indexes Anuvāka 21.
 
 ### Meaning
 
-I have attained/purified all waters—from here, from there, from this world and from yonder! Agni, Vāyu, and Sūrya created together with insight; having Vāyu's steeds, lords of rays, light-souled, free of guile, goddesses giving birth to the world—press/impel me toward having offspring! The *Mahānāmnī* [waters/verses], great-minded, splendor of splendor, heaven (*svaḥ*)— `[74]`
+I have reached all the waters, from this place and that, from here and from yonder. Agni, Vāyu and the Sun together made ready with insight. You whose steed is the wind, lords of the rays, whose very being is light, free of deceit, goddesses who give birth to the world, grant me sons! Great in name and great in measure, heaven of mighty splendor, `[74]`
 
 ### Explanation
 
@@ -996,17 +994,17 @@ Opening Anuvāka 21, the text recapitulates the opening waters and *Mahānāmnī
 
 ### Meaning
 
-—goddesses giving birth to rain-clouds, press/impel me toward having offspring! Away with heat-affliction, away with *rakṣas*; away with heat-affliction, away with sin; away with disease, and away with distress—drive them hence, O goddesses! The *vajra* [to] the invincible goddesses, bringing forth the world and the gods: upward from the womb they have risen toward the Ādityas and the goddess Aditi! `[75]`
+—goddesses who give birth to the rain cloud, grant me sons! Away with the heat of lightning, away with the demon! Away with the heat of lightning, away with evil! Away with affliction and distress! Goddesses, drive them away from here. The thunderbolt, O goddesses, and the unconquered ones, the world, O mothers of the gods, the Ādityas and the goddess Aditi. From the womb rise upward! `[75]`
 
 ### Explanation
 
-Continuing the recapitulation of `1.5`–`1.6`.
+The wording of the opening charm is difficult. The translation takes *aśni* as lightning and *uṣṇi* as heat. The precise force of *ghrā* and the connection of the list beginning with the thunderbolt to the final verb are uncertain.
 
 ## 1.99
 
 ### Meaning
 
-May we hear with our ears what is auspicious, O gods! May we behold with our eyes what is auspicious, O ones worthy of worship! Praising with firm limbs and bodies, may we attain the lifespan allotted by the gods! May Indra of far-spread renown grant us well-being; may all-knowing Pūṣan grant us well-being; may Tārkṣya of uninjured wheel-rim grant us well-being; may Bṛhaspati bestow well-being upon us! The ruddy-rayed ones (*ketavo aruṇāsaḥ*) and the *Vātaraśana* seers—establish us a hundredfold, gathered together for thousandfold support (*sahasradhāyasam*)! May the divine waters and herbs be propitious and most soothing to us; O Sarasvatī, may we never be separated from your sight! `[76]`
+Gods, may we hear with our ears what is auspicious. You who deserve sacrifice, may we see with our eyes what is auspicious. Singing your praises, strong in limb and body, may we live out the span the gods have allotted us. May Indra of great renown grant us well-being. May all-knowing Pūṣan grant us well-being. May Tārkṣya, whose wheel rim is intact, grant us well-being. May Bṛhaspati grant us well-being. The Ketus and the Aruṇas, the seers girded with wind, are gathered together for a hundredfold foundation and a thousandfold support. May the heavenly waters and the plants be kind to us and bring us the deepest peace. Gracious Sarasvatī, may we never lose sight of you. `[76]`
 
 ### Explanation
 
@@ -1026,7 +1024,7 @@ This *korvai* header indexes Anuvāka 22, summarizing the *āyatana* (mutual-sup
 
 ### Meaning
 
-Whoever knows the flower of the waters (*apāṃ puṣpam*) becomes endowed with flowers, offspring, and cattle! The Moon (*Candramas*) is indeed the flower of the waters—whoever knows thus becomes endowed with flowers, offspring, and cattle! Whoever knows the abode/resting-place (*āyatanam*) of the waters becomes endowed with an abode! Agni is indeed the abode of the waters—whoever knows Agni's abode becomes endowed with an abode! `[77]`
+Whoever knows the flower of the waters has flowers, offspring and livestock. The moon is the flower of the waters. Whoever knows this has flowers, offspring and livestock. Whoever knows the abode of the waters has an abode. Fire is the abode of the waters. He has an abode. Whoever knows the abode of fire— `[77]`
 
 ### Explanation
 
@@ -1036,7 +1034,7 @@ Opening Anuvāka 22, the text introduces the celebrated *āyatana-vidyā* (famou
 
 ### Meaning
 
-—becomes endowed with an abode! The waters are indeed the abode of Agni—whoever knows thus becomes endowed with an abode! Whoever knows the abode of the waters becomes endowed with an abode! Vāyu (Wind) is indeed the abode of the waters—whoever knows Vāyu's abode becomes endowed with an abode! `[78]`
+—has an abode. The waters are the abode of fire. Whoever knows this has an abode. Whoever knows the abode of the waters has an abode. Wind is the abode of the waters. He has an abode. Whoever knows the abode of wind has an abode. `[78]`
 
 ### Explanation
 
@@ -1046,7 +1044,7 @@ Continuing the *āyatana* chain: waters as the abode of Agni, and Vāyu as the a
 
 ### Meaning
 
-The waters are indeed the abode of Vāyu—whoever knows thus becomes endowed with an abode! Whoever knows the abode of the waters becomes endowed with an abode! Yonder shining Sun (*asau tapan*) is indeed the abode of the waters—whoever knows the abode of yonder shining Sun becomes endowed with an abode! The waters are indeed the abode of yonder shining Sun— `[79]`
+The waters are the abode of wind. Whoever knows this has an abode. Whoever knows the abode of the waters has an abode. The one who shines yonder is the abode of the waters. He has an abode. Whoever knows the abode of the one who shines yonder has an abode. The waters are the abode of the one who shines yonder. `[79]`
 
 ### Explanation
 
@@ -1056,7 +1054,7 @@ Continuing the mutual *āyatana* correlation between the waters and the Sun.
 
 ### Meaning
 
-—becomes endowed with an abode—whoever knows thus! Whoever knows the abode of the waters becomes endowed with an abode! The Moon (*Candramas*) is indeed the abode of the waters—whoever knows the Moon's abode becomes endowed with an abode! The waters are indeed the abode of the Moon—becomes endowed with an abode! `[80]`
+Whoever knows this has an abode. Whoever knows the abode of the waters has an abode. The moon is the abode of the waters. He has an abode. Whoever knows the abode of the moon has an abode. The waters are the abode of the moon. He has an abode— `[80]`
 
 ### Explanation
 
@@ -1066,7 +1064,7 @@ Correlating the waters and the Moon as mutual *āyatanas*.
 
 ### Meaning
 
-—whoever knows thus! Whoever knows the abode of the waters becomes endowed with an abode! The *nakṣatras* (stars) are indeed the abode of the waters—whoever knows the abode of the *nakṣatras* becomes endowed with an abode! The waters are indeed the abode of the *nakṣatras*—becomes endowed with an abode—whoever knows thus! `[81]`
+—whoever knows this. Whoever knows the abode of the waters has an abode. The stars are the abode of the waters. He has an abode. Whoever knows the abode of the stars has an abode. The waters are the abode of the stars. Whoever knows this has an abode. `[81]`
 
 ### Explanation
 
@@ -1076,7 +1074,7 @@ Correlating the waters and the *nakṣatras* as mutual *āyatanas*.
 
 ### Meaning
 
-Whoever knows the abode of the waters becomes endowed with an abode! Parjanya (the rain-cloud) is indeed the abode of the waters—whoever knows Parjanya's abode becomes endowed with an abode! The waters are indeed the abode of Parjanya—becomes endowed with an abode—whoever knows thus! Whoever knows the abode of the waters— `[82]`
+Whoever knows the abode of the waters has an abode. Parjanya is the abode of the waters. He has an abode. Whoever knows the abode of Parjanya has an abode. The waters are the abode of Parjanya. Whoever knows this has an abode. Whoever knows the abode of the waters— `[82]`
 
 ### Explanation
 
@@ -1086,7 +1084,7 @@ Correlating the waters and Parjanya as mutual *āyatanas*.
 
 ### Meaning
 
-—becomes endowed with an abode! The Year (*saṃvatsara*) is indeed the abode of the waters—whoever knows the Year's abode becomes endowed with an abode! The waters are indeed the abode of the Year—becomes endowed with an abode—whoever knows thus! Whoever knows the boat stationed in the waters (*apsu nāvaṃ pratiṣṭhitām*) stands firmly established (*praty eva tiṣṭhati*)! `[83]`
+—has an abode. The year is the abode of the waters. He has an abode. Whoever knows the abode of the year has an abode. The waters are the abode of the year. Whoever knows this has an abode. Whoever knows the boat established on the waters stands firm himself. `[83]`
 
 ### Explanation
 
@@ -1326,7 +1324,7 @@ Opening Anuvāka 25, the central altar pit receives the lotus leaf (*tapas*), go
 
 ### Meaning
 
-—that he secures! He lays down a Tortoise (*kūrmam*)—thereby he secures the sacrificial essence (*medham*) of the waters, and for the attainment of the heavenly world! “I have purified all waters, from here, from there, from this world and yonder; Agni, Vāyu, and Sūrya created with insight; having Vāyu's steeds, lords of rays—” “Fill the world (*lokaṃ pṛṇa*), fill the gap (*chidraṃ pṛṇa*)!” `[104]`
+—that he secures. He lays down a tortoise. By doing so he secures the sacrificial essence of the waters and gains the heavenly world. “I have reached all the waters, from this place and that, from here and from yonder. Agni, Vāyu and the Sun together made ready with insight. You whose steed is the wind, lords of the rays,—” “Fill the space! Fill the gap!” `[104]`
 
 ### Explanation
 
@@ -1416,11 +1414,11 @@ Completing the list of desired fruits (*tejas*, *yaśas*, *brahmavarcas*, *svarg
 
 ### Meaning
 
-The waters indeed are immortality (*amṛtam*)—so as not to separate from immortality! He should not pass urine or excrement in water; he should not spit in water; he should not bathe completely naked (*na vivasanaḥ snāyāt*). Secret/mystic (*guhyaḥ*) indeed is this Agni—so that this Agni may not burn too fiercely (*anatidāhāya*)! He should not step upon lotus leaves or gold—so as not to mount over this Agni! He should not eat tortoise (*kūrma*)! The waters become non-injurious (*aghātukāni*) to him; non-injurious are the waters—whoever piles this Agni and whoever knows it thus! `[112]`
+The waters are immortality. To keep his share in immortality unbroken, he must neither pass urine or excrement in water nor spit into it. He must never bathe naked. This fire is hidden. These precautions keep it from burning him too fiercely. He must never step on lotus leaves or gold, lest he tread on this fire. He must eat neither tortoise nor anything from the water. Aquatic creatures become harmless to him. The waters are harmless to whoever builds this fire altar and to whoever knows it in this way. `[112]`
 
 ### Explanation
 
-Closing Anuvāka 26 with ecological and ritual taboos honoring the sacredness of water, fire, lotus leaves, gold, and the tortoise—promising in return that waters will never harm the practitioner.
+The words following the ban on eating tortoise are compressed. The translation supplies the verb “eat” again with *na udakasya* and takes *audakāni* to mean creatures of the water.
 
 ## 1.141
 
@@ -1506,7 +1504,7 @@ Closing Anuvāka 27, the aspirant affirms identity with eternal *Brahman*, claim
 
 ### Meaning
 
-“Headless (*viśīrṣṇīm*) and vulture-headed (*gṛdhraśīrṣṇīm*)—drive away Perdition (*Nirṛti*) from here! With the surrounding-oppression (*paribādha*), white-bellied (*śvetakukṣam*), low-shanked (*nijaṅgham*), speckled-bellied (*śabalodaram*)—all those along with slander/calumny (*vācyāyayā saha*), O Agni, destroy out of our sight! Jealousy, malice, hunger, anger, and sorcery (*kṛtyām*) they have aimed/set—with a chariot decked with *kiṃśuka* blossoms, O Agni, destroy them out of our sight!” `[120]` (28)
+Strike away from here, you two, the headless one and the vulture-headed one, Nirṛti! Drive away the white-bellied one, the short-shanked one, the one with the mottled belly. Agni, make them vanish from sight along with slander. They have laid upon us jealousy and malice, hunger, anger and sorcery. Agni, with a chariot decked with kiṃśuka flowers, make them vanish from sight! `[120]` (28)
 
 ### Explanation
 
@@ -1526,11 +1524,11 @@ This *korvai* header indexes Anuvāka 29.
 
 ### Meaning
 
-“Sing forth to Parjanya, the bounteous son of Heaven! May he seek pasture for us! This speech for Parjanya, self-sovereign—may it speed within his heart! May the refreshing wind [blow], may the crops be for all peoples (*viśvakṛṣṭayaḥ*); fruitful (*supippalāḥ*) be the herbs guarded by the gods! He who makes the embryo of herbs, of cows, of steeds—Parjanya, [also] of women (*puruṣīṇām*)!” `[121]`
+Sing to Parjanya, the generous son of heaven. May he seek fodder for us. Let this word for Parjanya, lord in his own right, be within his heart. Ward that off! May the wind bring delight. May all peoples be on our side. May the plants the gods watch over bear good fruit. Parjanya forms the embryo in plants, cows, mares and women. `[121]`
 
 ### Explanation
 
-Anuvāka 29 quotes the Rigvedic rain-hymn to Parjanya (cf. RV 7.101–102 / TS), praying for fertile rains, abundant crops, healthy herds, and human fertility.
+The object of the command *tad yuyota*, “ward that off,” is unclear in the supplied text.
 
 ## 1.152
 
@@ -1606,7 +1604,7 @@ Completing the fire-kindling (*indhana*) and fourfold *svāhā* oblations to Vai
 
 ### Meaning
 
-—or [at the time] presided over by Brāhmaṇas, at that time of day one should employ it! Further, even from a sleeping person, trembling (?): one should never teach a heedless/negligent pupil! All aims succeed for him who knows thus; for those who do not know this, all aims fail while they hunger! “That brother of yours who is an obstructor (*vighātukaḥ*), resting inside my heart—” `[127]`
+—also those who have Brahmins at their head. He should perform it at that time of day or even after people have gone to sleep. He should never teach an inattentive pupil. All the aims of one who knows this succeed. Those who do not know this go hungry and fail to attain all their aims. “That brother of yours who causes hindrance and dwells within my heart—” `[127]`
 
 ### Explanation
 

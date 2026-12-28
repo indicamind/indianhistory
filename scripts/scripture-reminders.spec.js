@@ -28,7 +28,7 @@ describe('Scripture Reminders', () => {
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',
-      'kena-upanishad','mundaka-upanishad','prashna-upanishad',
+      'kena-upanishad','mundaka-upanishad','prashna-upanishad','taittiriya-aranyaka',
       'chandogya-upanishad','kaushitaki-upanishad','shvetashvatara-upanishad',...Object.keys(excerpts)];
     for (const slug of books) {
       const {chapters} = require('../content/scriptures/'+slug+'.json');

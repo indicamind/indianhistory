@@ -36,6 +36,8 @@ The [Gopatha Brāhmaṇa](gopatha-brahmana.json) preserves 257 reader entries. [
 
 The [Maitrāyaṇī Upaniṣad](../articles/maitrayani-upanishad-chapter-01.md) contains three versions at 1.1–56, 1.57–118 and 1.119–232. Keep the differences in wording and section breaks. The 232 entries have English readings and explanations. The 227 entries with words have 21,711 individual meanings for 11,274 written forms. Entries 1.44, 1.106, 1.170, 1.197 and 1.199 contain only section numbers. The word lists label isolated visargas used as punctuation. The note on time at 1.175 belongs to the editor.
 
+The [Taittirīya Āraṇyaka](taittiriya-aranyaka.json) preserves eight praśnas in seven reader chapters. Keep the third praśna with [2.28](../articles/taittiriya-aranyaka-chapter-02.md#228), where the translation follows its 21 sections and 52 numbered units. All 687 entries have English readings and explanations. The 606 entries with words have 27,666 individual meanings for 17,274 written forms. The other 81 entries contain only numbers. The reader omits a stray Latin H at 2.28, 3.7, 3.16, 3.35 and 7.73 and a Wikisource category label at 7.121. The notes identify uncertain readings, including the count of ritual viewings at [7.61](../articles/taittiriya-aranyaka-chapter-07.md#761).
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

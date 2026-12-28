@@ -72,7 +72,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 37,436 have complete passage-specific word meanings and 7,499 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 38,042 have complete passage-specific word meanings and 6,893 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Coverage and notes |
 | --- | ---: | --- |
@@ -83,18 +83,19 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | [Maitrāyaṇī Saṃhitā](../content/articles/maitrayani-samhita-chapter-04.md) | 708 of 708 | All four books have English readings, explanations and individual word meanings through 4.14.18 (reader entry 4.172). |
 | [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-14.md) | 7,723 of 7,723 | All fourteen books, including the chapter headings and the closing colophon at 14.806, have English readings, explanations and individual word meanings. See the notes on the Vasus at 14.520 and the variant on good and evil at 14.597. |
 | [Maitrāyaṇī Upaniṣad](../content/articles/maitrayani-upanishad-chapter-01.md) | 232 of 232 | All three versions have English readings and explanations. Individual meanings cover the 227 entries containing words. Five entries contain only section numbers. |
-| Other 23 works | 12,300 of 12,300 | Check source completeness before describing any edition as a complete Sanskrit text. |
+| [Taittirīya Āraṇyaka](../content/articles/taittiriya-aranyaka-chapter-02.md) | 687 of 687 | All seven reader chapters have English readings and explanations. Entry 2.28 includes all 21 sections of the third praśna. All 606 entries containing words have individual meanings. The remaining 81 contain only numbers. |
+| Other 22 works | 11,613 of 11,613 | Check source completeness before describing any edition as a complete Sanskrit text. |
 
-The remaining word meanings are spread across four works in the Yajurveda collection. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
+The remaining word meanings are spread across three works in the Yajurveda collection. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
 
 | Collection | Works with word meanings pending | Passages left |
 | --- | --- | ---: |
 | Ṛgveda | All six works complete | 0 |
-| Yajurveda | Śukla Yajurveda Saṃhitā (2,028), Taittirīya Saṃhitā (2,870), Taittirīya Brāhmaṇa (1,995), Taittirīya Āraṇyaka (606) | 7,499 |
+| Yajurveda | Śukla Yajurveda Saṃhitā (2,028), Taittirīya Saṃhitā (2,870), Taittirīya Brāhmaṇa (1,995) | 6,893 |
 | Sāmaveda | All six works complete | 0 |
 | Atharvaveda | All five works complete | 0 |
 
-To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published` and `unwritten` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against all eight rows above.
+To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published` and `unwritten` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against all nine rows above.
 
 - [x] Complete the word meanings in the [Taittiriya Upanishad](/scriptures/taittiriya-upanishad/2?lang=en) and expand the Sanskrit commentary in chapters 2 and 3. All 110 entries containing words have contextual meanings. Entry 2.43 is a closing numeral. The notes at 2.33, 2.42, 3.6 and 3.33 explain gaps, damaged forms and word divisions.
 - [x] Make the available English readings accessible without dev mode.

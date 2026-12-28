@@ -27,7 +27,7 @@ This editorial heading introduces the seventh *praśna* of the Wikisource *Taitt
 
 ### Meaning
 
-Salutations to Speech (*Vāc*), both that which is uttered and that which is unuttered—to that Speech be salutations! Salutations to Speech, salutations to the Lord of Speech (*Vācaspati*); salutations to the *ṛṣis*, makers of mantras and lords of mantras! Let not the *ṛṣis*, makers and lords of mantras, abandon me; let me not abandon the *ṛṣis*, makers and lords of mantras! May I speak all-gods-pleasing speech, auspicious, unblamed, cherished by the gods! Peace be to me from Heaven, peace from Earth, peace from this entire universe; peace be Moon and Sun, peace Brahmā and Prajāpati! I will speak what has been, I will speak what is to be, I will speak brilliance, I will speak fame, I will speak austerity, I will speak sacred wisdom (*brahman*), I will speak truth! For that I spread this under-seat; may this under-seat belong to me for progeny and cattle; may I become an under-seat for progeny and cattle! O *prāṇa* and *apāna*, guard me from death; O *prāṇa* and *apāna*, forsake me not! I will think honey, I will beget honey, I will utter honey, I will speak honey! May I speak speech full of honey for the gods, worthy to be heard by humans! Such as I am, may the gods assist me; may the ancestors approve for radiance! *Oṃ*, peace, peace, peace! [Marker:] 1.
+Salutations to Speech (*Vāc*), both that which is uttered and that which is unuttered—to that Speech be salutations! Salutations to Speech, salutations to the Lord of Speech (*Vācaspati*); salutations to the *ṛṣis*, makers of mantras and lords of mantras! Let not the *ṛṣis*, makers and lords of mantras, abandon me; let me not abandon the *ṛṣis*, makers and lords of mantras! May I speak all-gods-pleasing speech, auspicious, unblamed, cherished by the gods! Peace be to me from Heaven, peace from Earth, peace from this entire universe; peace be Moon and Sun, peace Brahmā and Prajāpati! I will speak what has been, I will speak of the world, I will speak brilliance, I will speak fame, I will speak austerity, I will speak sacred wisdom (*brahman*), I will speak truth! For that I spread this support; may this support belong to me for progeny and cattle; may I become a support for progeny and cattle! O *prāṇa* and *apāna*, guard me from death; O *prāṇa* and *apāna*, forsake me not! I will think honey, I will beget honey, I will utter honey, I will speak honey! May I speak speech full of honey for the gods, worthy to be heard by humans! Such as I am, may the gods assist me; may the ancestors approve for radiance! *Oṃ*, peace, peace, peace!
 
 ### Explanation
 
@@ -57,7 +57,7 @@ Opening the *saṃbhāra* ritual, the *adhvaryu* recites the *yunjate manaḥ* v
 
 ### Meaning
 
-Seeking the gods we approach you; let the bountiful Maruts draw near; O Indra, be swift to bless us together! Let Brahmaṇaspati go forward; let Goddess Sūnṛtā (Truthful Gladness) go forward; toward the heroic, manly, fivefold-gifted One! Let the gods lead our sacrifice! Goddesses Heaven and Earth, assent unto me! May I prosper today with the head of Makha!
+Seeking the gods we approach you; let the bountiful Maruts draw near; O Indra, be swift to bless us together! Let Brahmaṇaspati go forward; let Goddess Sūnṛtā (Truthful Gladness) go forward; toward the heroic, manly, one rich in gifts! Let the gods lead our sacrifice! Goddesses Heaven and Earth, assent unto me! May I prosper today with the head of Makha!
 
 ### Explanation
 
@@ -87,7 +87,7 @@ The priest collects the *pūtīka* grass (associated with Indra’s vigor) and g
 
 ### Meaning
 
-For Makha you; for Makha’s head you! Grant lifespan, grant *prāṇa*, grant *apāna*, grant *vyāna*, grant sight, grant hearing, grant mind, grant speech, grant self, grant firm support! Grant to me; place in me! May honey make you sweet (*madhulā*)! You are the head of Makha!
+For Makha you; for Makha’s head you! Grant lifespan, grant *prāṇa*, grant *apāna*, grant *vyāna*, grant sight, grant hearing, grant mind, grant speech, grant self, grant firm support! Give me a place; place in me! May honey make you sweet (*madhulā*)! You are the head of Makha!
 
 ### Explanation
 
@@ -97,7 +97,7 @@ With the five ingredients gathered on the black-antelope skin (*kṛṣṇājina
 
 ### Meaning
 
-You two are the footprints of the sacrifice! With the *Gāyatrī* meter I fashion you; with the *Triṣṭubh* meter I fashion you; with the *Jagatī* meter I fashion you! You are the girdle (*rāsnā*) of Makha! May Aditi grasp your mouth-rim (*bila*)! With the fivefold (*pāṅkta*) meter! Ripen with the heat of the Sun! You are Makha!
+You two are the feet of the sacrifice! With the *Gāyatrī* meter I fashion you; with the *Triṣṭubh* meter I fashion you; with the *Jagatī* meter I fashion you! You are the girdle (*rāsnā*) of Makha! May Aditi grasp your mouth-rim (*bila*)! With the fivefold (*pāṅkta*) meter! Ripen with the heat of the Sun! You are Makha!
 
 ### Explanation
 
@@ -117,7 +117,7 @@ This *korvai* header indexes Anuvāka 3 (`6.11`–`6.13`).
 
 ### Meaning
 
-You are the seat/discharge of the stallion steed! May Varuṇa of firm vows fumigate you with the steadfast law of Mitra and Varuṇa! For flame (*arcis*) you, for glow (*śocis*) you, for light (*jyotis*) you, for heat (*tapas*) you! Beyond this heaven by greatness Mitra became far-spreading, and the earth by renown;—
+You are the dung of a stallion! May Varuṇa of firm vows fumigate you with the steadfast law of Mitra and Varuṇa! For flame (*arcis*) you, for glow (*śocis*) you, for light (*jyotis*) you, for heat (*tapas*) you! Beyond this heaven by greatness Mitra became far-spreading, and the earth by renown;—
 
 ### Explanation
 
@@ -137,7 +137,7 @@ Once baked, the *Mahāvīra* vessel is lifted from the firing-pit in the name of
 
 ### Meaning
 
-Stand upright, firm are you! With the eye of Sūrya I gaze upon you! For the straight (*ṛju*) you, for the good (*sādhu*) you, for fair dwelling (*sukṣiti*) you, for prosperity (*bhūti*) you! Here I surround N.N., descendant of N.N., with the people (*viś*), cattle, and Vedic splendor! With the *Gāyatrī* meter I glaze/seal you; with the *Triṣṭubh* meter I seal you; with the *Jagatī* meter I seal you! Let Speech seal you, let Vigor seal you, let the Oblation seal you! Seal speech, seal vigor, seal the oblation! O forward-going God, may I be united with you!
+Stand upright, firm are you! With the eye of Sūrya I gaze upon you! For the straight (*ṛju*) you, for the good (*sādhu*) you, for fair dwelling (*sukṣiti*) you, for prosperity (*bhūti*) you! Here I surround so-and-so, descendant of so-and-so, with the people (*viś*), cattle, and Vedic splendor! With the *Gāyatrī* meter I coat you; with the *Triṣṭubh* meter I coat you; with the *Jagatī* meter I coat you! Let Speech coat you, let Vigor coat you, let the Oblation coat you! Coat speech, coat vigor, coat the oblation! O forward-going God, may I be united with you!
 
 ### Explanation
 
@@ -187,17 +187,17 @@ Anointing the *Mahāvīra* vessel with ghee and offering seven (extended) *prā�
 
 ### Meaning
 
-Protect the earth from scorching heat (*tapas*)! You are flame (*arcis*), you are glow (*śocis*), you are light (*jyotis*), you are heat (*tapas*)! Sit down together—great are you! Blaze forth, most inviting to the gods! O adorable Agni, send forth smokeless, ruddy, wondrously lovely [flame]! Whom the inspired poets anoint as though spreading out—like a father’s dearest son in his lap, heating the *vapā*-rich one with fire—the *Gharma*, seeking *ṛta*, has sat down upon Agni!
+Protect earth from the heat. You are flame, glow, light and heat. Settle down. You are great. Blaze up, most welcome to the gods. Agni, send forth a smokeless ruddy flame, praised and worth seeing. The inspired singers anoint him as they spread him out, heating him with fire like one covered in fat. Like a father’s dearest son in his lap, the Gharma has settled on Agni, seeking order.
 
 ### Explanation
 
-A piece of gold/silver is placed beneath to shield the earth from the vessel’s intense heat, and the *Mahāvīra* is seated upon the glowing coals amid Rigvedic verses comparing the sacred fire to a father cradling his beloved child.
+The word after “ruddy” is irregular. The translation supplies “flame” from the opening invocations.
 
 ## 6.19
 
 ### Meaning
 
-Unassailable in the east, under the lordship of Agni—grant me lifespan! Rich in sons in the south, under the lordship of Indra—grant me progeny! Fair-seated in the west, under the lordship of god Savitṛ—grant me vital breath! Wide-famed in the north,—
+Unassailable in the east, under the lordship of Agni—grant me lifespan! Rich in sons in the south, under the lordship of Indra—grant me progeny! Fair-seated in the west, under the lordship of god Savitṛ—grant me vital breath! Hearing in the north,—
 
 ### Explanation
 
@@ -217,7 +217,7 @@ Completing the directional *paridhis* with the zenith and touching Mother Earth 
 
 ### Meaning
 
-Become easy to approach for me; harm me not! Burn up, O Agni, the nearest foes; burn the curse of the distant godless one; burn, O radiant One, perceiving, the mindless ones; let your ageless, tireless flames stand wide apart! You are piled, piled around! *Svāhā*, surround yourself with the Maruts! Measure (*mā*) are you, Fore-measure (*pramā*) are you, Counter-measure (*pratimā*) are you,—
+Become easy to approach for me; harm me not! Burn up, O Agni, the nearest foes; burn the curse of the distant man who gives nothing; burn, O radiant One, perceiving, the mindless ones; let your ageless, tireless flames stand wide apart! You are piled, piled around! *Svāhā*, surround yourself with the Maruts! Measure (*mā*) are you, Fore-measure (*pramā*) are you, Counter-measure (*pratimā*) are you,—
 
 ### Explanation
 
@@ -277,7 +277,7 @@ Completing the illumination with the north and zenith, the priest mirrors the *G
 
 ### Meaning
 
-In me is radiance! Tenfold you shine in front, tenfold to the south, tenfold behind, tenfold to the north, tenfold upward you shine, well-disposed—so, O Sovereign, grant us nourishment and vigor! Swift steed, purify yourself for the steed! Radiant is the *Gharma* for radiance!
+In me is radiance! Tenfold you shine in front, tenfold to the south, tenfold behind, tenfold to the north, tenfold upward you shine, well-disposed—so, O Sovereign, grant us nourishment and vigor! Swift steed, purify yourself for the steed! The Gharma shines. May I shine!
 
 ### Explanation
 
@@ -317,7 +317,7 @@ Praising the *Gharma* as the *tapas*-born upholder of all three cosmic tiers, th
 
 ### Meaning
 
-Make this *adhvara* sacrifice go upward; convey the *hotrā* offerings to the gods in heaven! O Lord of all worlds, O Lord of every world, O Lord of every mind, O Lord of every speech, O Lord of every austerity, O Lord of every sacred prayer! Heard by the gods, O god *Gharma*, protect the gods! Grant to us the *tapas*-born [speech/radiance] devoted to the gods!
+Make this *adhvara* sacrifice go upward; convey the *hotrā* offerings to the gods in heaven! O Lord of all worlds, O Lord of every world, O Lord of every mind, O Lord of every speech, O Lord of every austerity, O Lord of every sacred prayer! Heard by the gods, O god *Gharma*, protect the gods! Grant to us the *tapas*-born speech devoted to the gods!
 
 ### Explanation
 
@@ -327,7 +327,7 @@ The priest elevates the sacrifice heavenward and honors the *Gharma* as cosmic s
 
 ### Meaning
 
-Embryo of the gods, father of sacred thoughts, lord of creatures, thought of the poets! The god has striven together with god Savitṛ, he has shone together with Sūrya! Giver of lifespan are you to us, O *Gharma*, giver of luster are you! Our father are you—awaken as our father! Bestower of lifespan, bestower of body, bestower of milk-sap, bestower of luster, bestower of wide room, bestower of wealth!
+Embryo of the gods, father of sacred thoughts, lord of creatures, thought of the poets! The god has striven together with god Savitṛ, he has shone together with Sūrya! Giver of lifespan are you to us, O *Gharma*, giver of luster are you! Our father are you—be our father! Bestower of lifespan, bestower of body, bestower of milk-sap, bestower of luster, bestower of wide room, bestower of wealth!
 
 ### Explanation
 
@@ -337,7 +337,7 @@ Addressing the *Gharma* intimately as “our father” (*pitā no’si pitā no 
 
 ### Meaning
 
-Filler of the atmosphere, wider than the wide! May we attain you; harm me not! You, O Agni, are house-lord of the clans, of all human tribes; with a hundred citadels, O youngest One, protect from distress him who kindles you for a hundred winters! That wealth-bestowing, heart-gladdening [offering]—may gifts be right here! May I, joined with Tvaṣṭṛ’s power, attend you! Fair-seeded, bearing seed, may I behold a hero-son in your presence; let me not be severed from thriving wealth!
+Filler of the atmosphere, wider than the wide! May we attain you; harm me not! You, O Agni, are house-lord of the clans, of all human tribes; with a hundred citadels, O youngest One, protect from distress him who kindles you for a hundred winters! That wealth-bestowing, heart-gladdening [offering]—may gifts be right here! May I, joined with Tvaṣṭṛ’s power, attend you! Fair-seeded, bearing seed, may I obtain a heroic son in your presence; let me not be severed from thriving wealth!
 
 ### Explanation
 
@@ -357,7 +357,7 @@ This *korvai* header indexes Anuvāka 8 (`6.35`–`6.39`).
 
 ### Meaning
 
-On the impulsion of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, I take you up! You are the girdle (*rāsnā*) of Aditi! O Iḍā, come! O Aditi, come! O Sarasvatī, come! O N.N., come! O N.N., come! O N.N., come!
+On the impulsion of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, I take you up! You are the girdle (*rāsnā*) of Aditi! O Iḍā, come! O Aditi, come! O Sarasvatī, come! O so-and-so, come! O so-and-so, come! O so-and-so, come!
 
 ### Explanation
 
@@ -367,17 +367,17 @@ Anuvāka 8 covers the milking of the *Gharma* cow and goat: taking the halter-ro
 
 ### Meaning
 
-You are the turban (*uṣṇīṣa*) of Aditi! You are Vāyu’s Iḍā! May Pūṣan release you [the calf] toward [the udder]; cause [her] to yield [milk] through the Aśvins! “That inexhaustible, refreshing breast of yours, O Sarasvatī, by which you nourish all desirable things—treasure-bearing, wealth-finding, bountiful—place that here for us to suck!” O bull/calf, seek the *Gharma*; O bull/calf, protect the *Gharma*!
+You are the turban (*uṣṇīṣa*) of Aditi! You are Vāyu’s Iḍā! May Pūṣan release you [the calf] toward [the udder]; cause [her] to yield [milk] through the Aśvins! “That resting, joy-giving breast of yours, O Sarasvatī, by which you nourish all desirable things—treasure-bearing, wealth-finding, bountiful—place that here for us to suck!” Bright calf, leave a share for the Gharma. Bright calf, guard the Gharma!
 
 ### Explanation
 
-Tying the calf’s muzzle/bridle, releasing the calf to stimulate milk letdown, and praising the cow with Rigveda 1.164.49 (*yas te stanaḥ śaśayaḥ*).
+The calf is released to the cow. The command to leave a share recurs at the beginning of the next passage.
 
 ## 6.37
 
 ### Meaning
 
-Seek for the *Gharma*! Let Bṛhaspati sit beside you! You are rich in gifts, swelling with nourishment! Everywhere surrounded by the red [blood/vigor]—swell for the Aśvins, swell for Sarasvatī, swell for Pūṣan, swell for Bṛhaspati, swell for Indra, swell for Indra!
+Leave a share for the Gharma! Let Bṛhaspati sit beside you! You are rich in gifts, swelling with nourishment! Everywhere surrounded by the red—swell for the Aśvins, swell for Sarasvatī, swell for Pūṣan, swell for Bṛhaspati, swell for Indra, swell for Indra!
 
 ### Explanation
 
@@ -417,7 +417,7 @@ This *korvai* header indexes Anuvāka 9 (`6.41`–`6.44`).
 
 ### Meaning
 
-To the Ocean you, to the Wind *svāhā*! To the Flood you, to the Wind *svāhā*! To the Unassailable you, to the Wind *svāhā*! To the Irresistible you, to the Wind *svāhā*! To the Helpful you, to the Wind *svāhā*! To the Worship-worthy you, to the Wind *svāhā*! To the Mighty you, to the Wind *svāhā*! To Agni attended by the Vasus *svāhā*! To Soma attended by the Rudras *svāhā*! To Varuṇa attended by the Ādityas *svāhā*!
+To the Ocean you, to the Wind *svāhā*! To the Flood you, to the Wind *svāhā*! To the Unassailable you, to the Wind *svāhā*! To the Irresistible you, to the Wind *svāhā*! To the one seeking help you, to the Wind *svāhā*! To the one offering service you, to the Wind *svāhā*! To the bearer of Śimi you, to the Wind *svāhā*! To Agni attended by the Vasus *svāhā*! To Soma attended by the Rudras *svāhā*! To Varuṇa attended by the Ādityas *svāhā*!
 
 ### Explanation
 
@@ -427,7 +427,7 @@ Anuvāka 9 opens with seven wind-libations followed by offerings to Agni-Vasus, 
 
 ### Meaning
 
-To Bṛhaspati attended by the All-Gods *svāhā*! To Savitṛ attended by the Ṛbhus, the all-pervading, the mighty, the swift-rich *svāhā*! To Yama attended by the Aṅgirases and the Ancestors *svāhā*! Seated to the south across all quarters, He has worshipped all the gods here! Of the *svāhā*-offered *Gharma*, of the sweet honey drink, O Aśvins! *Svāhā* to worshipful Agni with auspicious *Yajus* formulas! O Aśvins, drink the heart-winning *Gharma*—
+To Bṛhaspati attended by the All-Gods *svāhā*! To Savitṛ attended by Ṛbhu, Vibhu, Prabhu and Vāja *svāhā*! To Yama attended by the Aṅgirases and the Ancestors *svāhā*! Seated to the south across all quarters, He has worshipped all the gods here! Of the *svāhā*-offered *Gharma*, of the sweet honey drink, O Aśvins! *Svāhā* to worshipful Agni with auspicious *Yajus* formulas! O Aśvins, drink the heart-winning *Gharma*—
 
 ### Explanation
 
@@ -437,11 +437,11 @@ Completing the offering series to Bṛhaspati, Savitṛ, and Yama, the priest in
 
 ### Meaning
 
-—with daily aids; may Heaven and Earth assent to both of you! *Svāhā* to Indra! *Svāhā* to Indra—*Vaṭ*! You two have drunk the heart-winning *Gharma*, O Aśvins, with daily aids; Heaven and Earth have assented to both of you! May it aid that—according to *Vaṭ*! Salutations to Heaven! Salutations to Earth!
+—with daily aids; may Heaven and Earth assent to both of you! *Svāhā* to Indra! *Svāhā* to Indra—*Vaṭ*! You two have drunk the heart-winning *Gharma*, O Aśvins, with daily aids; Heaven and Earth have assented to both of you! Protect him as is fitting. Vaṭ! Salutations to Heaven! Salutations to Earth!
 
 ### Explanation
 
-The offering is poured into the *Āhavanīya* fire for the Aśvins and Indra, followed by thanksgiving to Heaven and Earth.
+The phrase immediately before the ritual cry *vaṭ* is uncertain. The Aśvins are the two who have just drunk the offering.
 
 ## 6.44
 
@@ -477,17 +477,17 @@ The *pinvana* (“swelling”) formulas pour remaining milk across the offering-
 
 ### Meaning
 
-—swell for the sacrificer; swell for my preeminence (*jyaiṣṭhya*)! For brilliance you, for glory you, for vigor you, for prosperity you! You are Dharma, fair Dharma—uphold *brahman*, uphold *kṣatra*, uphold the people (*viś*) in us! Lest the wind spill you!
+Swell for the sacrificer. Swell for my preeminence. I take you for brilliance, glory, vigor and prosperity. You uphold order, you keep good order. You are a force among us. Sustain our sacred formulas, our powers of rule and our people, lest the wind spill you.
 
 ### Explanation
 
-Returning the vessel to its stand (*samrāḍ-āsandī* / *kharā*), the priest prays for social harmony and steadiness.
+The reading *menyasme* is uncertain. It may refer to a threatening force. The prayer ends with a request to keep the offering from spilling.
 
 ## 6.48
 
 ### Meaning
 
-[Optional curse:] I seat you in the breath of N.N.; together with N.N., go to ruin—he who hates us and whom we hate! To Pūṣan for cream *svāhā*; to the pressing-stones *svāhā*; to the *pratira* breaths *svāhā*; to Heaven and Earth *svāhā*; to the *Gharma*-drinking ancestors *svāhā*; to Rudra of Rudra-oblations *svāhā*!
+I seat you in the breath of so-and-so. Together with that man, go to ruin—he who hates us and whom we hate! To Pūṣan for cream *svāhā*; to the pressing-stones *svāhā*; to those who extend life *svāhā*; to Heaven and Earth *svāhā*; to the *Gharma*-drinking ancestors *svāhā*; to Rudra of Rudra-oblations *svāhā*!
 
 ### Explanation
 
@@ -587,7 +587,7 @@ The *Gharma* is honored as the celestial Gandharva Ranti while the worshipper pr
 
 ### Meaning
 
-Apart be N.N., he who hates us and whom we hate! The tawny bull has bellowed aloud, like great Mitra lovely to behold; he shines together with the Sun! Consciousness (*cit*) are you, ocean-born; the drop (*indu*), skillful, falcon, upholder of *ṛta*, golden-winged swift bird, great and firmly seated in the assembly!
+May that man be separated from these blessings, he who hates us and whom we hate! The tawny bull has bellowed aloud, like great Mitra lovely to behold; he shines together with the Sun! Consciousness (*cit*) are you, ocean-born; the drop (*indu*), skillful, falcon, upholder of *ṛta*, golden-winged swift bird, great and firmly seated in the assembly!
 
 ### Explanation
 
@@ -597,17 +597,17 @@ After a brief protective imprecation against foes, the *Gharma* is lauded with S
 
 ### Meaning
 
-Salutations to you; harm me not! Soma, the Gandharva Viśvāvasu—the gazing waters swelled that with *ṛta*; Indra, speeding, followed them and beheld around the enclosing walls of the Sun! May Viśvāvasu sing that for us—the divine Gandharva, measurer of the realm, both what is true and what we know not!
+I bow to you. Do not harm me. Soma, the waters saw Viśvāvasu the Gandharva and followed the order of things. Indra hastened after them and saw the enclosures of the sun all around. May Viśvāvasu, the heavenly Gandharva who measures the expanse, sing to us of what is true and what we do not know.
 
 ### Explanation
 
-Addressing Soma/Gandharva Viśvāvasu to replenish any omission that occurred during the *Pravargya* ceremony.
+The verb following *ṛtena*, “in accord with truth,” has an uncertain reading. The next line describes Indra following the waters.
 
 ## 6.60
 
 ### Meaning
 
-Impelled of thoughts, may he favor our thoughts; he found the prize at the crossing of the rivers; he opened the doors of the stone-pens; the Gandharva spoke forth those immortals—may Indra recognize our unfailing skill! Thus you, O god *Gharma*, as a god have gone to the gods; here I, a mortal, [return] to mortals! Come after us for the Soma-drinking, with progeny and thriving wealth! May the waters and plants be friendly to us;—
+Impelling thoughts, may he favor our thoughts; he found the prize at the crossing of the rivers; he opened the doors of the stone-pens; the Gandharva spoke forth those immortals—may Indra recognize our unfailing skill! Thus you, O god *Gharma*, as a god have gone to the gods; here I, a mortal, [return] to mortals! Come after us for the Soma-drinking, with progeny and thriving wealth! May the waters and plants be friendly to us;—
 
 ### Explanation
 
@@ -657,11 +657,11 @@ This structural marker introduces Anuvāka 13 (`6.65`).
 
 ### Meaning
 
-Heaven has leaped upon Earth; the young bull has leaped upon the cows; having leaped, let these all-worlds—leaped, let the sacrifice—procreate! It has leaped, has been born, has been generated; from the leap the bull is born; from the leap may we be procreated!
+Heaven leapt upon earth. The young bull leapt upon the cows. These worlds sprang from what was spilled. May the spilled sacrifice bring forth offspring. It spilled, was born and came forth. From what was spilled a bull is born. From it may we beget offspring.
 
 ### Explanation
 
-Anuvāka 13 celebrates cosmic and ritual fertility through the union of Heaven and Earth (*skanna* / seed-pouring).
+The words for leaping and spilling share a root. The verse links the bull mounting the cows with the spilling of the offering.
 
 ## 6.66
 
@@ -737,7 +737,7 @@ This structural marker introduces Anuvāka 17 (`6.73`).
 
 ### Meaning
 
-Up from his vigor the unharmed one bears the Sun, as the wide earth bears its burden; let the bright divine insight go forth like a well-fashioned swift chariot from us! Praising, some discovered the great *Sāman*; thereby they upheld the Sun, thereby they made the Sun shine! That *Gharma*-head is this Agni! You are filling-earth (*purīṣa*)—beloved with progeny and cattle may it be! May Prajāpati seat you; with that deity sit firm like the Aṅgirases!
+From his force a ray rose unhurt. He bears the burden as earth bears the expanse; let the bright divine insight go forth like a well-fashioned swift chariot from us! Praising, some discovered the great *Sāman*; thereby they upheld the Sun, thereby they made the Sun shine! That *Gharma*-head is this Agni! You are filling-earth (*purīṣa*)—beloved with progeny and cattle may it be! May Prajāpati seat you; with that deity sit firm like the Aṅgirases!
 
 ### Explanation
 
@@ -777,7 +777,7 @@ This *korvai* header indexes Anuvāka 19 (`6.77`).
 
 ### Meaning
 
-You are Agni, you are Vaiśvānara; you are *Saṃvatsara*, you are *Parivatsara*, you are *Idāvatsara*, you are *Iduvatsara*, you are *Idvatsara*, you are *Vatsara*! Of you thus, Spring is the head, Summer is the right wing, Rains are the tail, Autumn is the left wing, Winter is the center; the bright fortnights are the brick-layers (*citayaḥ*), the dark fortnights are the soil-filling (*purīṣam*), the days and nights are the bricks (*iṣṭakāḥ*)! May your months and half-months be ordered for you; may the seasons be ordered for you; may the year be ordered for you; may days and nights be ordered for you—*eti*, *preti*, *vīti*, *samiti*, *uditi*! May Prajāpati seat you; with that deity sit firm like the Aṅgirases!
+You are Agni, you are Vaiśvānara; you are *Saṃvatsara*, you are *Parivatsara*, you are *Idāvatsara*, you are *Iduvatsara*, you are *Idvatsara*, you are *Vatsara*! Of you thus, Spring is the head, Summer is the right wing, Rains are the tail, Autumn is the left wing, Winter is the center; the bright fortnights are the brick-layers (*citayaḥ*), the dark fortnights are the soil-filling (*purīṣam*), the days and nights are the bricks (*iṣṭakāḥ*)! May your months and half-months be ordered for you; may the seasons be ordered for you; may the year be ordered for you; may days and nights be ordered for you—“hither,” “forward,” “apart,” “together,” “up”! May Prajāpati seat you; with that deity sit firm like the Aṅgirases!
 
 ### Explanation
 
@@ -797,11 +797,11 @@ This *korvai* header indexes Anuvāka 20 (`6.79`–`6.81`).
 
 ### Meaning
 
-*Bhūr Bhuvaḥ Suvaḥ*! Upright [stand] for our aid; upright guard us from distress! The gray one has swallowed the young moon/hero darting in the gathering of many—behold the poetic wonder of the god: today he died, yesterday he breathed! Before the seams split apart, before the openings pierce through, the bountiful *Maghavan*, abundant in front, is the mender of the joint—
+Earth, midregion, heaven. Rise to help us. Stand upright and guard us from distress. At a gathering of many the gray one swallowed the young one moving swiftly. See the god’s poetic skill and greatness. He died today. Yesterday he was alive. Even without a binding support, before the joint is pierced, the generous one rich in gifts joins it together.
 
 ### Explanation
 
-Anuvāka 20 invokes Agni/Indra (citing Rigveda 1.36.13 and 10.55.5 / 8.1.12) to keep the *Mahāvīra* vessel intact from cracking under intense heat.
+The text runs several words together and breaks others apart. In particular, the sequence rendered “yesterday he was alive” can be divided as *sa hyaḥ sam āna*. The words about joining are uncertain.
 
 ## 6.80
 
@@ -817,7 +817,7 @@ If the *Gharma* pot cracks or threatens harm, these verses appease the wrath of 
 
 ### Meaning
 
-Assist us here, O Mitra and Varuṇa; kindle [kindness] toward us here, O two friends! Let the fierce, hundred-pointed noose/missile of the Ādityas pass us by! [Pratīkas:] “This [prayer] of mine, O Varuṇa…,” “That of yours I implore…,” “Do you to us, O Agni…,” “You indeed to us, O Agni…,” “You, O Agni, are Ayāsya…,” “Up out of darkness…,” “Up that bright…,” “We fair-winged birds…”
+Assist us here, O Mitra and Varuṇa; kindle [kindness] toward us here, O two friends! Let the fierce, hundred-pointed, poisonous snare and missile of the Ādityas pass us by! [Pratīkas:] “This [prayer] of mine, O Varuṇa…,” “That of yours I implore…,” “Do you to us, O Agni…,” “You indeed to us, O Agni…,” “You go, Agni…,” “Up out of darkness…,” “Up that bright…,” “Birds with fine wings…”
 
 ### Explanation
 
@@ -857,11 +857,11 @@ This structural marker introduces Anuvāka 22 (`6.85`), opening a sequence of fi
 
 ### Meaning
 
-Those fierce forms of yours, O Agni—Hunger and Thirst, Non-weeping and Non-offering, Famishing and Parchedness, Decay and Foolishness—those are your fierce forms, O Agni! With them go to yonder person—him who hates us and whom we hate!
+Those fierce forms of yours, O Agni—Hunger and Thirst, Dryness and Lack of Offerings, Famishing and Parchedness, Weakness and Want—those are your fierce forms, O Agni! With them go to yonder person—him who hates us and whom we hate!
 
 ### Explanation
 
-Anuvāka 22 redirects Agni’s destructive manifestations of hunger, thirst, and ruin away from the worshipper toward hostile foes.
+*Asnuk* is obscure. The translation takes it as dryness among other afflictions of hunger and thirst.
 
 ## 6.86
 
@@ -877,11 +877,11 @@ This structural marker introduces Anuvāka 23 (`6.87`).
 
 ### Meaning
 
-Sniffling, Slaying, and Striking; Heat and Cold; Fierce and Fearsome; Sadāmnī, Decay, and Starvation—those are your fierce forms, O Agni! With them go to yonder person—him who hates us and whom we hate!
+Moisture, dampness and wetness, heat and cold, fierceness and terror, Sadāmnī, weakness and lack of food are your terrible forms, Agni. With them go to the man who hates us and whom we hate.
 
 ### Explanation
 
-Anuvāka 23 continues cataloging Agni’s scorching and freezing powers to ward off enemies.
+The first three names are difficult. The translation takes the nearly identical forms as related to moisture. The sense of Sadāmnī is uncertain.
 
 ## 6.88
 
@@ -897,7 +897,7 @@ This structural marker introduces Anuvāka 24 (`6.89`).
 
 ### Meaning
 
-Roarer (*Dhuni*), Darkener (*Dhvānta*), Thunderer (*Dhvana*), Resounder (*Dhvanaya*), Anointing (*Nilimpa*), Smearing (*Vilimpa*), and Scatterer (*Vikṣipa*)!
+Trembling, darkness, noise, echoes, one who smears on, one who smears over, scatterers.
 
 ### Explanation
 
@@ -917,7 +917,7 @@ This structural marker introduces Anuvāka 25 (`6.91`).
 
 ### Meaning
 
-Fierce (*Ugra*), Roarer, Darkener, Thunderer, Resounder; Enduring (*Sahasahvān*), Overpowering (*Sahamāna*), Mighty (*Sahasvān*), Mightier (*Sahīyān*)—having come, having gone forth, Scatterer!
+The fierce one, trembling, darkness, noise, echoes, the one who overpowers force, the conqueror, the mighty and the mightier. Coming and going, scatterers.
 
 ### Explanation
 
@@ -937,7 +937,7 @@ This structural marker introduces Anuvāka 26 (`6.93`).
 
 ### Meaning
 
-Let Day and Night stir you up; let Half-months drive you forth; let Months boil you; let Seasons cook you; let the Year slay you, N.N.!
+Let Day and Night stir you up; let Half-months drive you forth; let Months boil you; let Seasons cook you; let the Year slay you, so-and-so!
 
 ### Explanation
 
@@ -977,7 +977,7 @@ This *korvai* header indexes Anuvāka 28 (`6.97`).
 
 ### Meaning
 
-Enter in, O Indra, watch the roaming ones; seek out the sleeping one rich in cattle; with your thunderbolt awaken yonder ill-minded one; while he sleeps, strike at his enjoyments! O Agni, accord with Agni; O Death, accord with Death! Salutations to you, O Lord! Once to you, O Agni, salutations; twice to you salutations; thrice to you salutations; four times to you salutations; five times to you salutations; ten times to you salutations; a hundred times to you salutations; up to a thousand times to you salutations; countless times to you salutations! Salutations to you—harm me not!
+Go out, Indra, and keep watch as you roam; seek out the sleeping one rich in cattle; with your thunderbolt awaken yonder ill-minded one; while he sleeps, strike at his enjoyments! O Agni, accord with Agni; O Death, accord with Death! Salutations to you, O Lord! Once to you, O Agni, salutations; twice to you salutations; thrice to you salutations; four times to you salutations; five times to you salutations; ten times to you salutations; a hundred times to you salutations; up to a thousand times to you salutations; countless times to you salutations! Salutations to you—harm me not!
 
 ### Explanation
 
@@ -1017,7 +1017,7 @@ This structural marker introduces Anuvāka 30 (`6.101`).
 
 ### Meaning
 
-When, having become a wolf/jackal, O Goddess Speech, you howl at me—howl at him who hates me; lead him, O Death, to Death; let him come to ruin and affliction!
+Speech, goddess, when you take the form of a wolf and howl at me, howl at the man who hates me. Death, lead him to death. May he pass from one affliction to the next.
 
 ### Explanation
 
@@ -1037,11 +1037,11 @@ This structural marker introduces Anuvāka 31 (`6.103`).
 
 ### Meaning
 
-Whether impelled or of its own accord the *bhayeḍaka* (ill-omened bird/beast) utters this cry—may Indra and Agni, in accord with sacred prayer (*brahman*), make it auspicious for us in our homes!
+Whether someone prompts the bhayeḍaka to make this cry or it cries of its own accord, Indra and Agni, united in sacred prayer, make its cry auspicious for us in our homes.
 
 ### Explanation
 
-Anuvāka 31 invokes Indra and Agni to neutralize the cry of the *bhayeḍaka* and turn it into household peace.
+The creature called *bhayeḍaka* is identified here by its cry. Its species is uncertain.
 
 ## 6.104
 
@@ -1097,7 +1097,7 @@ This structural marker introduces Anuvāka 34 (`6.109`).
 
 ### Meaning
 
-When, entering into creatures, you speak the divine speech—speak away those who hate us; lead them, O Death, to Death; let them come to ruin and affliction! May Agni accord with Agni!
+When you enter living creatures and utter this divine speech, drive away with your voice those who hate us. Death, lead them to death. May they pass from one affliction to the next. May Agni converse with Agni.
 
 ### Explanation
 
@@ -1117,11 +1117,11 @@ This structural marker introduces Anuvāka 35 (`6.111`).
 
 ### Meaning
 
-Spreading both thighs you fly, winking the left eye—let it not harm even a little (*mehakasya cana*)!
+You spread your thighs and fly, closing your left eye. May it harm no one here.
 
 ### Explanation
 
-Anuvāka 35 neutralizes the portent of a bird flying overhead or an ill-omened twitching of the left eye.
+The final words are uncertain. This reading divides the closing phrase as *mā iha kasya cana amamat*.
 
 ## 6.112
 
@@ -1157,11 +1157,11 @@ This structural marker introduces Anuvāka 37 (`6.115`).
 
 ### Meaning
 
-Bring, O blameless one—as of a cooked oblation, so is it true! That I place N.N. between the jaws of Yama—so indeed is it! *Khaṇ-phaṇmṛ* are you!
+Let the two of us bring some of the cooked offering today. As surely as that is true, I place that man between Yama’s jaws. So indeed it is. Khaṇ phaṇ mrasi.
 
 ### Explanation
 
-Anuvāka 37 seals an enemy between the jaws of Yama with an abrupt *phat*-like sound formula.
+The opening can be divided as *āharāva adya*. The closing sounds are difficult to interpret.
 
 ## 6.116
 
@@ -1177,7 +1177,7 @@ This structural marker introduces Anuvāka 38 (`6.117`).
 
 ### Meaning
 
-With sacred prayer (*brahman*) I curse you; with the oath of *brahman* I curse you; with the fierce eye of the Bhṛgus I gaze at you; with the terrible mind of the Aṅgirases I brood over you; with the edge of sin/blade I pierce you—fall down beneath me, N.N.!
+I curse you with sacred speech. I curse you with the curse of sacred speech. I look at you with the Bhṛgus’ fierce eye. I think of you with the Aṅgirases’ terrible mind. I pierce you with the sharp edge of evil. Fall beneath me, so-and-so!
 
 ### Explanation
 
@@ -1197,11 +1197,11 @@ This structural marker introduces Anuvāka 39 (`6.119`).
 
 ### Meaning
 
-Drive upward, O *Śimijāvari*! Drive up from the bed, O bed-born! Make them enter along the mountains, drive them toward the sun-rays! As soon as the Sun rises in the east from here, so soon destroy N.N. from here—him who hates us and whom we hate!
+Prod him, Śimijāvarī. Born on the bed, prod him on the bed. Drive him into the mountains. Push him toward the rays. As far as the sun rises eastward from here, so far drive away the man who hates us and whom we hate.
 
 ### Explanation
 
-Anuvāka 39 calls upon *Śimijāvari* (associated with radiant dawn/light) to banish foes at sunrise.
+The command *uttuda* is repeated. The epithet *talpeje* appears to refer to birth on the bed, though the reading is uncertain.
 
 ## 6.120
 
@@ -1267,7 +1267,7 @@ Completing the Heaven-Āditya offering and placing a fourth stick for Prajāpati
 
 ### Meaning
 
-—may I be able to keep it, may it succeed for me! O Vāyu, Lord of Vows, O Āditya, Lord of Vows, O Lord of Vows of Vows (*vratānāṃ vratapate*), I will observe the vow; may I be able to keep it, may it succeed for me! [At the completion of the vow:] Heaven is the kindling-stick; Āditya kindles it; it kindles Āditya; it I kindle; may it, kindled, kindle me with lifespan,—
+May I have the strength to keep it. May I succeed. Vāyu, lord of vows, Āditya, lord of vows, lord over all vows, I will observe the vow. May I have the strength to keep it. May I succeed. Heaven is the kindling stick. Āditya kindles her. She kindles Āditya. I kindle her. Once kindled, may she kindle me with long life, radiance,
 
 ### Explanation
 
@@ -1277,7 +1277,7 @@ After invoking Vāyu, Āditya, and the supreme Lord of Vows at the start of the 
 
 ### Meaning
 
-—radiance, luster, fortune, fame, Vedic splendor, and abundant food—*svāhā*! Atmosphere is the kindling-stick; Vāyu kindles it; it kindles Vāyu; it I kindle; may it, kindled, kindle me with lifespan, radiance, luster, fortune,—
+luster, fortune, fame, Vedic splendor, and abundant food—*svāhā*! Atmosphere is the kindling-stick; Vāyu kindles it; it kindles Vāyu; it I kindle; may it, kindled, kindle me with lifespan, radiance, luster, fortune,—
 
 ### Explanation
 
@@ -1317,7 +1317,7 @@ This *korvai* header indexes Anuvāka 42 (`6.131`–`6.135`), the grand concludi
 
 ### Meaning
 
-Auspiciously let the Wind, Mātariśvan, blow for us; auspiciously let the Sun warm us; auspicious be the days for us; auspiciously let Night be established; auspiciously let Dawn shine forth for us; auspiciously let the Sun rise for us! Propitious and most peaceful be you to us, O gracious Sarasvatī—let us not be out of sight of your expanse! You are the homestead (*vāstu*) of Iḍā, rich in homesteads; may we become rich in homesteads, let us not be cut off from homestead—homesteadless become he who hates us and whom we hate! You are firm support (*pratiṣṭhā*); may we become firmly supported, let us not be cut off from firm support—unsupported become he who hates us and whom we hate! Blow hither healing, O Wind; blow away whatever ill, O Wind! For you move as the all-healing messenger of the gods! These two winds blow from the ocean, from afar—
+May Mātariśvan the wind blow for our good and the sun warm us for our good. May the days bring us good. May night fall for our good. May dawn break and the sun rise for our good. Gracious Sarasvatī, be kind to us and bring us the greatest peace. May we never pass out of your sight. You are Iḍā’s dwelling, rich in dwellings. May we have homes. May we never lose our home. May the man who hates us and whom we hate be homeless. You are a firm foundation. May we stand firm. May we never lose our footing. May the man who hates us and whom we hate have no support. Wind, blow a remedy toward us. Wind, blow illness away. You bring healing to all as you travel on the gods’ errands. Two winds blow hither from the river, from far away.
 
 ### Explanation
 
@@ -1327,7 +1327,7 @@ Anuvāka 42 opens with blessings for benign wind, sun, days, nights, dawns, secu
 
 ### Meaning
 
-—let the one blow skill (*dakṣa*) hither to me, let the other blow away whatever ill! That treasure of immortality which is laid up in your house, O Wind—from that give to us to live, from that grant us medicine, from that bring us greatness; let the Wind blow healing! Auspicious and refreshing to our heart, may he prolong our lifespans! You are Indra’s house—that you I take refuge in, with cattle, with horses, with whatever is mine! *Bhūḥ* I take refuge in, *Bhuvaḥ* I take refuge in, *Suvaḥ* I take refuge in, *Bhūr Bhuvaḥ Suvaḥ* I take refuge in; Vāyu I take refuge in; the uninjured deity I take refuge in; the solid stone (*aśmānam ākhaṇam*) I take refuge in; Prajāpati’s sheath of Brahman, Brahman I take refuge in, *Oṃ* I take refuge in! Atmosphere is my wide, inner, lofty [shield], and fires and mountains: with whatever well-being the Wind is blessed, with that well-being may I be blessed! O *prāṇa* and *apāna*, guard me from death; O *prāṇa* and *apāna*, forsake me not! May Agni place intelligence (*medhā*), progeny, and radiance in me; may Indra place intelligence, progeny, and sensory power (*indriya*) in me; may Sūrya place intelligence, progeny, and brilliance in me!
+—let the one blow skill (*dakṣa*) hither to me, let the other blow away whatever ill! That treasure of immortality which is laid up in your house, O Wind—from that give to us to live, from that grant us medicine, from that bring us greatness; let the Wind blow healing! Auspicious and refreshing to our heart, may he prolong our lifespans! You are Indra’s house—that you I take refuge in, with cattle, with horses, with whatever is mine! *Bhūḥ* I take refuge in, *Bhuvaḥ* I take refuge in, *Suvaḥ* I take refuge in, *Bhūr Bhuvaḥ Suvaḥ* I take refuge in; Vāyu I take refuge in; the uninjured deity I take refuge in; the solid stone (*aśmānam ākhaṇam*) I take refuge in; Prajāpati’s sheath of Brahman, Brahman I take refuge in, *Oṃ* I take refuge in! The midregion gives me wide and ample space, as do the fires and mountains. With whatever well-being the Wind is blessed, with that well-being may I be blessed! O *prāṇa* and *apāna*, guard me from death; O *prāṇa* and *apāna*, forsake me not! May Agni place intelligence (*medhā*), progeny, and radiance in me; may Indra place intelligence, progeny, and sensory power (*indriya*) in me; may Sūrya place intelligence, progeny, and brilliance in me!
 
 ### Explanation
 
@@ -1337,7 +1337,7 @@ Combining *Vāta*’s storehouse of immortality, a comprehensive *prapatti* (tak
 
 ### Meaning
 
-Through days and nights protect us, O Aśvins, with unharmed good fortunes; may Mitra, Varuṇa, Aditi, Sindhu, Earth, and Heaven grant us that! With what aid will the wondrous friend, ever-growing, come to us—with what most mighty host? Who of true exhilarations, most bounteous, will gladden you from the Soma-draught to break open even strongholds of wealth? Exceedingly be our helper of friends and praisers—a hundredfold with aids you become! Like fair-winged birds we, the Priyamedha *ṛṣis*, have approached Indra imploring: uncover the darkness, fill our eyes, release us who are bound as if by a snare!
+Aśvins, guard us by day and by night with blessings that keep us safe. May Mitra, Varuṇa, Aditi, Sindhu, Earth and Heaven grant us this. With what help will our wondrous friend, ever growing, come to us? With what mighty company? Which of the true delights of the Soma draught will gladden you most and let you break open even strongholds to win wealth? Protect us, your friends and singers, with a hundred forms of help. Like birds with fine wings, the Priyamedha seers came to Indra with their plea. Lift the darkness, fill our eyes with light and free us, bound as if in a snare.
 
 ### Explanation
 
@@ -1347,7 +1347,7 @@ Reciting classic Rigvedic protective verses to the Aśvins (RV 1.112.25) and Ind
 
 ### Meaning
 
-May the divine Waters be propitious to us for aid and for drinking; let them flow upon us with peace and blessing! Ruling over desirable things, governing human tribes, I beg healing of the Waters! May the waters and plants be friendly to us; unfriendly may they be to him who hates us and whom we hate! O Waters, you are indeed refreshing—so place us in vigor for great joy and vision! Give us a share here of your most auspicious sap, like loving mothers! To that may we arrive smoothly for you, for whose dwelling you quicken us—
+May the divine waters come to our aid and give us good drink. May they flow toward us with peace and well-being. I ask the waters, who rule over desirable things and govern the peoples, for a remedy. May the waters and plants be good friends to us and bad friends to the man who hates us and whom we hate. Waters, you bring joy. Give us nourishment so we may see great delight. Like loving mothers, give us a share here in your most wholesome sap. Let us readily go to that dwelling toward which you urge us.
 
 ### Explanation
 
@@ -1357,7 +1357,7 @@ Reciting the famous *Āpo hi ṣṭhā* water-blessing hymn (RV 10.9.1–3) alon
 
 ### Meaning
 
-—and generate us, O Waters! Earth is peaceful, pacified by Agni—may she, peaceful, pacify my grief (*śuc*)! Atmosphere is peaceful, pacified by Vāyu—may it, peaceful, pacify my grief! Heaven is peaceful, pacified by Āditya—may it, peaceful, pacify my grief! Peace be Earth, peace Atmosphere, peace Heaven, peace Quarters, peace Intermediate Quarters; peace Agni, peace Vāyu, peace Āditya, peace Moon, peace Constellations; peace Waters, peace Plants, peace Forest Trees; peace Cow, peace Goat, peace Horse, peace Person; peace *Brahman*, peace Brahmin; peace itself be peace—may peace be mine! By that peace, the universal peace, I make peace for myself, for two-footed and four-footed beings—may peace be mine! Hither let Fortune (*śrī*), Modesty (*hrī*), Firmness (*dhṛti*), Austerity (*tapas*), Intelligence (*medhā*), Stability (*pratiṣṭhā*), Faith (*śraddhā*), Truth (*satya*), and *Dharma* rise up after me as I rise! Let not Fortune, Modesty, Firmness, Austerity, Intelligence, Stability, Faith, Truth, and *Dharma* forsake me! With lifespan, with fair lifespan, with the sap of plants, with the vigor of Parjanya we have risen after the immortals! That bright eye ordained by the gods has risen in the east: may we see a hundred autumns, may we live a hundred autumns, may we rejoice a hundred autumns, may we delight a hundred autumns, may we flourish a hundred autumns, may we hear a hundred autumns, may we speak a hundred autumns, may we be unconquered a hundred autumns, and long may we behold the Sun! He who rose from the great ocean, beaming from the middle of the sea—may that red-eyed Bull, the wise Sun, purify me with mind! You are the showerer of *brahman*, the two pins of *brahman*, the vessel of *brahman*: by *brahman* this great Earth is upheld, by it the great Atmosphere; He upheld Heaven and Earth with the gods—what I know, that may I retain; let not my Veda slip away from me! May retentiveness and insight enter me together to win past and future; may I attain my full lifespan, may I attain my full lifespan! With these songs, whatever is lacking to us, swell up, O Lord of Bay Steeds, growing mighty; when you break open the great cow-pens for your praisers, then may we be most abundant sharers in you! We have proclaimed *Brahman*—let not that forsake us! *Oṃ*, peace, peace, peace!
+Waters, give us birth as well! Earth is peaceful, pacified by Agni—may she, peaceful, pacify my grief (*śuc*)! Atmosphere is peaceful, pacified by Vāyu—may it, peaceful, pacify my grief! Heaven is peaceful, pacified by Āditya—may it, peaceful, pacify my grief! Peace be Earth, peace Atmosphere, peace Heaven, peace Quarters, peace Intermediate Quarters; peace Agni, peace Vāyu, peace Āditya, peace Moon, peace Constellations; peace Waters, peace Plants, peace Forest Trees; peace Cow, peace Goat, peace Horse, peace Person; peace *Brahman*, peace Brahmin; peace itself be peace—may peace be mine! By that peace, the universal peace, I make peace for myself, for two-footed and four-footed beings—may peace be mine! Hither let Fortune (*śrī*), Modesty (*hrī*), Firmness (*dhṛti*), Austerity (*tapas*), Intelligence (*medhā*), Stability (*pratiṣṭhā*), Faith (*śraddhā*), Truth (*satya*), and *Dharma* rise up after me as I rise! Let not Fortune, Modesty, Firmness, Austerity, Intelligence, Stability, Faith, Truth, and *Dharma* forsake me! With lifespan, with fair lifespan, with the sap of plants, with the vigor of Parjanya I have risen after the immortals! That bright eye ordained by the gods has risen in the east. May we see a hundred autumns, may we live a hundred autumns, may we rejoice a hundred autumns, may we delight a hundred autumns, may we flourish a hundred autumns, may we hear a hundred autumns, may we speak a hundred autumns, may we be unconquered a hundred autumns, and long may we behold the Sun! He who rose from the great ocean, beaming from the middle of the sea—may that red-eyed Bull, the wise Sun, purify me with mind! You stir sacred knowledge. You two are the pins that secure it. You are its vessel. By *brahman* this great Earth is upheld, by it the great Atmosphere; He upheld Heaven and Earth with the gods—what I know, that may I retain; let not my Veda slip away from me! May retentiveness and insight enter me together to win past and future; may I attain my full lifespan, may I attain my full lifespan! With these songs, whatever is lacking to us, swell up, O Lord of Bay Steeds, growing mighty; when you break open the great cow-pens for your praisers, then may we be most abundant sharers in you! We have proclaimed *Brahman*—let not that forsake us! *Oṃ*, peace, peace, peace!
 
 ### Explanation
 

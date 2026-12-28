@@ -27,7 +27,7 @@ This editorial title marks the fifth *praśna* of the Wikisource *Taittirīya Ā
 
 ### Meaning
 
-“Propitiate us,” “phonetics,” “together with us,” “who of the meters,” “*bhūḥ*,” “he who,” “in the earth,” “*Oṃ*,” “and cosmic order,” “I,” “having recited the Veda,” “propitiate us,” “may it protect us both together,” “the knower of Brahman,” “Bhṛgu” — fifteen (15). “Propitiate us,” “*mahaḥ*,” “thus,” “those who there,” “out of fear of it,” “make food abundant” — forty-two (42). “Propitiate us” — thus ends the *Upaniṣad*. *Oṃ*, peace, peace, peace. *Hariḥ Oṃ*. May this be offered to Śrī Kṛṣṇa. The fifth *praśna* in the *Taittirīya Āraṇyaka* is concluded.
+“Well-being for us,” “phonetics,” “together with us,” “who of the meters,” “*bhūḥ*,” “he who,” “in the earth,” “*Oṃ*,” “and cosmic order,” “I,” “having recited the Veda,” “well-being for us,” “may it protect us both together,” “the knower of Brahman,” “Bhṛgu” — fifteen (15). “Well-being for us,” “*mahaḥ*,” “thus,” “those who there,” “out of fear of it,” “make food abundant” — forty-two (42). “Well-being for us” — thus ends the *Upaniṣad*. *Oṃ*, peace, peace, peace. *Hariḥ Oṃ*. May this be offered to Śrī Kṛṣṇa. The fifth *praśna* in the *Taittirīya Āraṇyaka* is concluded.
 
 ### Explanation
 
@@ -67,7 +67,7 @@ This *korvai* header indexes Anuvāka 2 of the *Śīkṣāvallī*.
 
 ### Meaning
 
-We shall expound phonetics (*śīkṣā*): letter-sound (*varṇa*), pitch-accent (*svara*), quantity/duration (*mātrā*), effort/force (*bala*), modulation (*sāma*), and continuity (*santāna*). Thus is declared the lesson on phonetics (*śīkṣādhyāya*).
+We shall explain phonetics. We shall consider the sounds, their pitch, their duration, the effort of articulation, evenness of delivery and the joining of sounds. This concludes the lesson on phonetics.
 
 ### Explanation
 
@@ -87,7 +87,7 @@ This *korvai* rubric indexes Anuvāka 3 on the *mahāsaṃhitās*.
 
 ### Meaning
 
-Together may fame belong to us both; together may Vedic splendor belong to us both! Now then we shall expound the secret teaching (*upaniṣad*) of conjunction (*saṃhitā*) in five spheres: concerning the worlds (*adhilokam*), concerning the luminaries (*adhijyautiṣam*), concerning knowledge (*adhividyam*), concerning progeny (*adhiprajam*), and concerning the individual self (*adhyātmam*). These they call the Great Conjunctions (*mahāsaṃhitās*). Now concerning the worlds: Earth is the prior form, Heaven is the posterior form, Space (*ākāśa*) is the junction (*sandhi*),—
+May we both share in fame. May we both share in the radiance of sacred learning. Now we shall explain the secret teaching about conjunction in five domains, the worlds, the lights, learning, offspring and the self. These are called the great conjunctions. First, the worlds. Earth is the first element and heaven the second. Space is where they meet—
 
 ### Explanation
 
@@ -137,7 +137,7 @@ This *korvai* header indexes Anuvāka 4.
 
 ### Meaning
 
-He who is the bull of the Vedic meters, all-formed, who sprang from the meters above the immortal—may that Indra gratify me with retentive intelligence (*medhā*)! O God, may I become a bearer of immortality! May my body be keen and active, my tongue exceedingly sweet, and with my ears may I hear abundantly! You are the sheath of Brahman, veiled by worldly intelligence; guard what I have heard! “Bringing hither, spreading forth—”
+The bull among the meters, who takes every form, sprang from the meters, from what is immortal. May that Indra fill me with understanding. God, may I bear immortality. May my body be vigorous and my tongue sweet as honey. May I hear much with both ears. You are the sheath of Brahman, veiled by understanding. Guard what I have heard. Bringing near, spreading out—
 
 ### Explanation
 
@@ -147,7 +147,7 @@ Anuvāka 4 opens with a prayer to *Oṃ* / Indra (as the supreme essence of the 
 
 ### Meaning
 
-“—making clothing for me, cattle for me, food and drink at all times—therefore bring me Fortune (*Śrī*), woolly with cattle, *svāhā*! May celibate students (*brahmacārins*) come to me, *svāhā*! May I be renowned among people, *svāhā*! May I be better than the wealthiest, *svāhā*! Into that You, O Lord, may I enter, *svāhā*! Into me, O Lord, do You enter, *svāhā*! In that You of a thousand branches, O Lord, I wash myself clean, *svāhā*! Just as waters flow downward, just as months flow into the year-maker (*aharjara*), so may *brahmacārins* come to me from every side, O Ordainer, *svāhā*! A shelter/neighbor are you—shine forth upon me, come unto me!”
+—making a garment for me, clothes and cattle for me, food and drink at all times, bring me prosperity rich in wool, together with livestock. Svāhā! May students come to me. Svāhā! May I win renown among people. Svāhā! May I excel even a wealthier man. Svāhā! Bhaga, may I enter you. Svāhā! Bhaga, enter me. Svāhā! Bhaga, in you with your thousand branches I wash myself clean. Svāhā! As waters run downhill, as the months run into the year that wears away the days, so, Ordainer, may students come to me from every side. Svāhā! You are my neighbor. Shine on me. Come to me.
 
 ### Explanation
 
@@ -257,7 +257,7 @@ This *korvai* header indexes Anuvāka 8 on the syllable *Oṃ*.
 
 ### Meaning
 
-*Oṃ* is *Brahman*; *Oṃ* is all this! *Oṃ*—following this [syllable], indeed, they call out “*O śrāvaya*”; with *Oṃ* they sing the *Sāmans*; with *Oṃ Śom* they recite the *Śastras*; with *Oṃ* the *adhvaryu* responds with the *pratigara*; with *Oṃ* the *brahmā* priest gives assent; with *Oṃ* one permits the *Agnihotra*; with *Oṃ* the Brahmin about to expound declares, “May I attain *Brahman*!”—and *Brahman* indeed he attains!
+Om is Brahman. Om is all this. Om is a response of assent. They also give the call “O, make it heard!” With Om they sing the Sāmans. With “Om śom” they recite the praises. With Om the Adhvaryu makes his response. With Om the Brahman priest gives his consent. With Om one authorizes the Agnihotra. A Brahmin about to teach says Om with the wish “May I attain Brahman.” He does indeed attain Brahman.
 
 ### Explanation
 
@@ -457,11 +457,11 @@ Anuvāka 5 completes the *pañcakośa* (five-sheath) analysis with *ānandamaya*
 
 ### Meaning
 
-“Non-existent indeed does he become if he knows Brahman as non-existent; if he knows ‘Brahman exists,’ then they know him as existent.” Of that former one, this very one is the embodied soul. Now thereupon follow supplementary questions (*anupraśnāḥ*): “Does any unknowing person, departing from here, go to yonder world? Or does any knowing person, departing from here, attain it?” He desired: “May I become many, may I be born forth!” He practised austerity (*tapas*); having practised austerity, He created all this—whatsoever exists here. Having created it, into that very thing He entered (*tad evānu prāviśat*). Having entered into it, He became both the manifest (*sat*) and the unmanifest (*tyat*), the defined (*nirukta*) and the undefined (*anirukta*), the supported (*nilayana*) and the unsupported (*anilayana*), the conscious (*vijñāna*) and the non-conscious (*avijñāna*), the true (*satya*) and the false (*anṛta*)—yet Truth alone (*satyam*) He remained, whatsoever exists here! That they call Truth. On that too there is this verse:
+“A man who knows Brahman as nonexistent himself becomes nonexistent. If he knows that Brahman exists, they know him to exist.” This very self is the embodied self of the preceding one. Further questions now arise. Does anyone who lacks this knowledge go to that world after death? Or does anyone who knows reach that world after death? He desired, “May I become many. May I be born.” He practiced austerity. Having done so, he created all this, whatever exists here. Having created it, he entered it. Having entered it, he became both this and that, the defined and the undefined, what has a resting place and what has none, the conscious and the unconscious, truth and falsehood. He became reality, whatever exists here. They call that reality. A verse speaks of this too.
 
 ### Explanation
 
-Anuvāka 6 raises the soteriological questions of the ignorant and the knower upon death, and answers via creation: Brahman’s desire (*so’kāmayata*), *tapas*, emanation, and immanent self-entry (*anupraveśa*) into all dualities while remaining the one Truth (*satyam*).
+The first question reads *utā vidvān* in this transcription. The long final vowel of *utā* is taken to include the initial vowel of *avidvān*, “one who does not know.” The second question explicitly asks about one who knows.
 
 ## 4.46
 
@@ -477,7 +477,7 @@ Anuvāka 7 defines *Brahman* as *rasa*—the joyous essence sustaining every bre
 
 ### Meaning
 
-“Out of fear of It the wind blows; out of fear rises the sun; out of fear of It Agni and Indra [speed], and Death runs as the fifth.” Now this is an inquiry into bliss (*ānandasya mīmāṃsā*): Suppose there were a young man, good, a well-read student, swiftest, firmest, strongest, and this entire earth were full of wealth for him—that is one human bliss. A hundred human blisses are one bliss of human-gandharvas—and also of a learned Vedic sage (*śrotriya*) unsmitten by desire (*akāmahata*). A hundred blisses of human-gandharvas are one bliss of divine-gandharvas—and of a *śrotriya* unsmitten by desire. A hundred blisses of divine-gandharvas are one bliss of the ancestors dwelling in long-enduring worlds—and of a *śrotriya* unsmitten by desire. A hundred blisses of the ancestors are one bliss of gods born as gods (*ājānaja*)—and of a *śrotriya* unsmitten by desire. A hundred blisses of *ājānaja* gods are one bliss of gods by ritual deeds (*karmadeva*)—and of a *śrotriya* unsmitten by desire. A hundred blisses of *karmadeva* gods are one bliss of the gods—and of a *śrotriya* unsmitten by desire. A hundred blisses of the gods are one bliss of Indra—and of a *śrotriya* unsmitten by desire. A hundred blisses of Indra are one bliss of Bṛhaspati—and of a *śrotriya* unsmitten by desire. A hundred blisses of Bṛhaspati are one bliss of Prajāpati—and of a *śrotriya* unsmitten by desire. A hundred blisses of Prajāpati are one bliss of Brahman—and of a *śrotriya* unsmitten by desire! And he who is this [one] in the person, and he who is yonder [one] in the Sun—he is One (*sa ekaḥ*)! Whoever knows thus, departing from this world, reaches this *annamaya* self, reaches this *prāṇamaya* self, reaches this *manomaya* self, reaches this *vijñānamaya* self, reaches this *ānandamaya* self. On that too there is this verse:
+“For fear of him the wind blows. For fear of him the sun rises. For fear of him Agni and Indra run, and Death runs as the fifth.” Now comes the inquiry into bliss. Imagine a good young man, a student of the Veda, full of hope, firm and strong beyond all others. Suppose the whole earth, filled with wealth, belonged to him. That is one measure of human bliss. A hundred measures of human bliss equal one measure of the bliss of the human Gandharvas and of a Vedic scholar untouched by desire. A hundred measures of the bliss of the human Gandharvas equal one of the divine Gandharvas and of a Vedic scholar untouched by desire. A hundred measures of the bliss of the divine Gandharvas equal one of the ancestors who dwell in enduring worlds and of a Vedic scholar untouched by desire. A hundred measures of the bliss of those ancestors equal one of those born as gods and of a Vedic scholar untouched by desire. A hundred measures of the bliss of those born as gods equal one of those who joined the gods by their deeds and of a Vedic scholar untouched by desire. A hundred measures of the bliss of those who became gods by their deeds equal one of the gods and of a Vedic scholar untouched by desire. A hundred measures of the bliss of the gods equal one of Indra and of a Vedic scholar untouched by desire. A hundred measures of the bliss of Indra equal one of Bṛhaspati and of a Vedic scholar untouched by desire. A hundred measures of the bliss of Bṛhaspati equal one of Prajāpati and of a Vedic scholar untouched by desire. A hundred measures of the bliss of Prajāpati equal one of Brahman and of a Vedic scholar untouched by desire. He who is here in a person and he who is there in the sun are one. Whoever knows this, on leaving this world, reaches the self made of food, reaches the self made of breath, reaches the self made of mind, reaches the self made of discernment and reaches the self made of bliss. A verse speaks of this too.
 
 ### Explanation
 
@@ -497,7 +497,7 @@ Anuvāka 9 concludes the *Brahmānandavallī* by stating that the knower of Brah
 
 ### Meaning
 
-[Anukramaṇī of the *Bhṛguvallī*:] “Bhṛgu,” “to him,” “whence,” “enter,” “seek to know that” — thirteen. “Food,” “vital breath,” “mind,” “discernment,” “having known,” “that by austerity” — twelve, twelve. “Bliss” — thus this ten. “Do not revile food,” “*prāṇa* is the body,” “do not spurn food,” “waters,” “light,” “make food abundant,” “earth,” “space” — eleven, eleven. “No one whomsoever” — sixty-one, ten (10).
+“Bhṛgu,” “to him,” “from which,” “they enter,” “seek to know that,” “that” — thirteen. “Food,” “breath,” “mind,” “discernment,” “having understood,” “him,” “through austerity” — twelve each. “Bliss,” “this is that” — ten. “Do not revile food,” “breath,” “body,” “do not reject food,” “waters,” “light,” “make food plentiful,” “earth,” “space” — eleven each. “No one at all” — sixty-one. Ten sections. (10)
 
 ### Explanation
 
@@ -507,7 +507,7 @@ This parenthetical *anuvākānukramaṇī* indexes the ten *anuvākas* of the *B
 
 ### Meaning
 
-Bhṛgu Vāruṇi approached his father Varuṇa, saying: “Teach me, Reverend Sir, Brahman!” To him he declared this: “Food, vital breath, sight, hearing, mind, speech.” To him he said further: “That from which indeed these beings are born, by which when born they live, and into which when departing they enter—seek to know that! That is Brahman!” He practised austerity (*tapas*); having practised austerity,—
+Bhṛgu, son of Varuṇa, approached his father Varuṇa and asked, “Revered sir, teach me about Brahman.” His father told him, “Food, breath, sight, hearing, mind and speech.” He went on, “Seek to know that from which these beings are born, by which they live once born, and into which they enter when they depart. That is Brahman.” Bhṛgu practiced austerity. Having done so—
 
 ### Explanation
 
@@ -517,7 +517,7 @@ Anuvāka 1 of the *Bhṛguvallī* sets out the classic causal definition (*taṭ
 
 ### Meaning
 
-—he understood “Food is Brahman (*annaṃ brahma*)!” For from food indeed these beings are born, by food when born they live, and into food when departing they enter. Having understood that, he approached his father Varuṇa once again, saying: “Teach me, Reverend Sir, Brahman!” To him he said: “Through austerity seek to know Brahman; austerity is Brahman!” He practised austerity; having practised austerity,—
+—he understood that food is Brahman. From food these beings are born. By food they live once born. Into food they enter when they depart. Once he understood this, he approached his father Varuṇa again. “Revered sir, teach me about Brahman.” His father told him, “Through austerity seek to know Brahman. Austerity is Brahman.” Bhṛgu practiced austerity. Having done so—
 
 ### Explanation
 
@@ -527,7 +527,7 @@ Anuvāka 2 records Bhṛgu’s first discovery—*anna* (physical matter/food) a
 
 ### Meaning
 
-—he understood “Vital breath is Brahman (*prāṇo brahma*)!” For from vital breath indeed these beings are born, by vital breath when born they live, and into vital breath when departing they enter. Having understood that, he approached his father Varuṇa once again, saying: “Teach me, Reverend Sir, Brahman!” To him he said: “Through austerity seek to know Brahman; austerity is Brahman!” He practised austerity; having practised austerity,—
+—he understood that breath is Brahman. From breath these beings are born. By breath they live once born. Into breath they enter when they depart. Once he understood this, he approached his father Varuṇa again. “Revered sir, teach me about Brahman.” His father told him, “Through austerity seek to know Brahman. Austerity is Brahman.” Bhṛgu practiced austerity. Having done so—
 
 ### Explanation
 
@@ -537,7 +537,7 @@ Anuvāka 3 advances Bhṛgu’s inquiry from physical matter to *prāṇa*, the 
 
 ### Meaning
 
-—he understood “Mind is Brahman (*mano brahma*)!” For from mind indeed these beings are born, by mind when born they live, and into mind when departing they enter. Having understood that, he approached his father Varuṇa once again, saying: “Teach me, Reverend Sir, Brahman!” To him he said: “Through austerity seek to know Brahman; austerity is Brahman!” He practised austerity; having practised austerity,—
+—he understood that mind is Brahman. From mind these beings are born. By mind they live once born. Into mind they enter when they depart. Once he understood this, he approached his father Varuṇa again. “Revered sir, teach me about Brahman.” His father told him, “Through austerity seek to know Brahman. Austerity is Brahman.” Bhṛgu practiced austerity. Having done so—
 
 ### Explanation
 
@@ -547,7 +547,7 @@ Anuvāka 4 moves inward to *manas* (mind/sensory coordination) as the ground of 
 
 ### Meaning
 
-—he understood “Discernment is Brahman (*vijñānaṃ brahma*)!” For from discernment indeed these beings are born, by discernment when born they live, and into discernment when departing they enter. Having understood that, he approached his father Varuṇa once again, saying: “Teach me, Reverend Sir, Brahman!” To him he said: “Through austerity seek to know Brahman; austerity is Brahman!” He practised austerity; having practised austerity,—
+—he understood that discernment is Brahman. From discernment these beings are born. By discernment they live once born. Into discernment they enter when they depart. Once he understood this, he approached his father Varuṇa again. “Revered sir, teach me about Brahman.” His father told him, “Through austerity seek to know Brahman. Austerity is Brahman.” Bhṛgu practiced austerity. Having done so—
 
 ### Explanation
 
@@ -557,7 +557,7 @@ Anuvāka 5 ascends to *vijñāna* (discerning intellect/self-conscious agency) b
 
 ### Meaning
 
-—he understood “Bliss is Brahman (*ānando brahma*)!” For from bliss indeed these beings are born, by bliss when born they live, and into bliss when departing they enter. This is the wisdom of Bhṛgu and Varuṇa (*bhārgavī vāruṇī vidyā*), established in the highest heaven. Whoever knows thus becomes firmly established, possesses food and eats food, and becomes great in progeny, cattle, Vedic splendor, and great in fame!
+—he understood that bliss is Brahman. From bliss these beings are born. By bliss they live once born. Into bliss they enter when they depart. This is the knowledge that came to Bhṛgu from Varuṇa. Its foundation is in the highest heaven. Whoever knows this stands firm. He has food and eats it. He becomes great through offspring, livestock and the radiance of sacred learning. Great is his fame.
 
 ### Explanation
 
@@ -567,7 +567,7 @@ Anuvāka 6 brings Bhṛgu’s quest to rest in *ānanda* (supreme bliss), matchi
 
 ### Meaning
 
-“Let one never revile food (*annaṃ na nindyāt*)”—that is the vow (*vrata*). Vital breath indeed is food; the body is the eater of food. In vital breath the body is established; in the body vital breath is established. Thus is this food established in food. Whoever knows this food established in food becomes firmly established, possesses food and eats food, and becomes great in progeny, cattle, Vedic splendor, and great in fame!
+Never speak ill of food. That is the vow. Breath is food. The body eats it. The body rests on breath and breath rests on the body. Thus food rests on food. Whoever knows how food rests on food stands firm. He has food and eats it. He becomes great through offspring, livestock and the radiance of sacred learning. Great is his fame.
 
 ### Explanation
 
@@ -577,7 +577,7 @@ Anuvāka 7 initiates a series of ecological and ethical vows (*vratas*) rooted i
 
 ### Meaning
 
-“Let one never spurn food (*annaṃ na paricakṣīta*)”—that is the vow. Waters indeed are food; fire/light (*jyotis*) is the eater of food. In the waters fire is established; in fire the waters are established. Thus is this food established in food. Whoever knows this food established in food becomes firmly established, possesses food and eats food, and becomes great in progeny, cattle, Vedic splendor, and great in fame!
+Never turn food away. That is the vow. The waters are food. Light eats it. Light rests on the waters and the waters rest on light. Thus food rests on food. Whoever knows how food rests on food stands firm. He has food and eats it. He becomes great through offspring, livestock and the radiance of sacred learning. Great is his fame.
 
 ### Explanation
 
@@ -587,7 +587,7 @@ Anuvāka 8 extends the mutual *anna–annāda* principle to the elemental pair o
 
 ### Meaning
 
-“Let one produce abundant food (*annaṃ bahu kurvīta*)”—that is the vow. Earth indeed is food; space (*ākāśa*) is the eater of food. In earth space is established; in space earth is established. Thus is this food established in food. Whoever knows this food established in food becomes firmly established, possesses food and eats food, and becomes great in progeny, cattle, Vedic splendor, and great in fame!
+Make food plentiful. That is the vow. Earth is food. Space eats it. Space rests on earth and earth rests on space. Thus food rests on food. Whoever knows how food rests on food stands firm. He has food and eats it. He becomes great through offspring, livestock and the radiance of sacred learning. Great is his fame.
 
 ### Explanation
 

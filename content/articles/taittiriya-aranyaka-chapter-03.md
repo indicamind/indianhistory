@@ -6,7 +6,7 @@ chapter: 3
 tags:
   - "Scriptures"
   - "Taittiriya Aranyaka"
-textSourceHash: "4249bb9e6fe927a87a763d664bb2d3d446ab1e7a45c21b7232c2487b24d641bf"
+textSourceHash: "75ae5b02581b2e92e1d5610ade74adbdbea1299d341f0d710e2dae5c5efa795b"
 ---
 
 Chapter 3 of this edition corresponds to *Prapāṭhaka* 4 of the Sanskrit Wikisource *Taittirīya Āraṇyaka* (traditionally the *Pitṛmedha* section, often numbered *Prapāṭhaka* 6 in standard recensions). It preserves the complete Krishna Yajurveda funerary and post-funerary mantra collection: the *dahanānuvākas* accompanying the preparation of the corpse, the widow’s symbolic gesture at the pyre, cremation and dispersal of the senses into cosmic elements, cooling of the cremation ground, bone-gathering (*asthisañcayana*) and mound-building (*śmaśāna*), and the final purification and protective boundary (*paridhi*) separating the living from death.
@@ -27,7 +27,7 @@ This opening line marks the start of the fourth *praśna* in the Wikisource text
 
 ### Meaning
 
-“Who has departed,” “well-knowing,” “turn hither,” “the goat-share,” “this indeed” — forty-four. “Who of this,” “your” — five. “With the banner,” “not here,” “in heaven,” “golden-winged bird,” “approach,” “whose,” “who fight,” “by austerity,” “stony,” “wealthy,” “take hold,” “thousand-streamed” — twenty-eight. “Which of you,” “of that,” “stand up,” “this of you,” “arise,” “go forth,” “on the stone,” “which indeed,” “up from darkness,” “this” — twenty-five. “May he come” — thirty. “In Vaiśvānara,” “in that,” “drop,” “this,” “depart,” “with days,” “let them be yoked,” “the inviolable cows,” “O Aditi,” “across,” “swell up” — twenty-seven. “Up for you,” “in the house,” “imperishability,” “to those,” “O Earth,” “the *Ṣaḍḍhotṛ*,” “beyond,” “my,” “auspicious,” “of Earth,” “of Atmosphere” — thirty-two. “With cakes,” “yonder,” “ten,” “hundred,” “ten.” “These to you,” “of you,” “all directions,” “this,” “stone” — twenty. “Ascend,” “for the body,” “cruel did,” “back to death,” “let not follow,” “we place,” “these women,” “around” — twenty-three. “Away from us,” “good-field,” “most cheering,” “when Agni’s,” “forth your,” “you indeed,” “haters,” “he us,” “river,” “waters,” “from slope,” “from upland,” “for joy,” “not indeed there,” “where this” — twenty-four. “We beheld,” “I choose” — twelve; twelve (12). “Who has departed,” “may he come,” “these to you” — twenty-seven (27). “Who has departed,” and at the end “*Oṃ*, let loose!”
+“One who has departed,” “knowing well,” “of the world,” “turn here,” “the goat is the share,” “this indeed.” Forty-four. “Who of this,” “from you.” Five. “Forth with a banner,” “this of yours,” “in heaven,” “the fair-winged bird,” “approach,” “which two of yours,” “those who fight,” “by austerity,” “stony stream,” “rich ones,” “take hold together,” “thousand-streamed.” Twenty-eight. “Which for you,” “what of yours,” “rise from here,” “this of yours,” “rise,” “go forth,” “stone,” “what indeed,” “up we,” “this.” Twenty-five. “May he come.” Thirty. “In Vaiśvānara,” “in that,” “drop,” “this,” “depart,” “with days,” “let them be yoked,” “inviolable cows,” “Aditi,” “across,” “swell.” Twenty-seven. “Up for you,” “in the house,” “imperishability,” “to them,” “earth,” “sixfold invoking priest,” “beyond,” “my,” “auspicious,” “of earth,” “of the middle realm.” Thirty-two. “With cakes,” “yonder,” “ten,” “hundred,” “ten.” “These for you,” “your,” “all directions,” “this,” “stone.” Twenty. “Ascend,” “for the body,” “did a cruel thing,” “again to death,” “may he not follow us,” “we give,” “these women,” “around.” Twenty-three. “Away from us,” “with good fields,” “when the most joyful,” “when Agni’s,” “when yours, Agni,” “you indeed,” “haters,” “he us,” “river,” “waters,” “from the slope,” “up from the wood,” “for joy,” “not indeed there,” “where this.” Twenty-four. “We saw,” “choose.” Twelve. Twelve. “One who departed,” “may he come,” “these for you.” Twenty-seven. From “one who departed” to “Om, release.”
 
 ### Explanation
 
@@ -77,17 +77,20 @@ Based on Rigveda 10.18.7–9, these verses dramatize the widow briefly lying bes
 
 ### Meaning
 
-O Agni, do not overturn this Soma-cup (*camasa*) dear to the gods and to Soma-lovers; this cup is for the gods to drink from—in it let the immortal gods rejoice! Enwrap yourself all around in Agni’s armor from the cattle (*gobhiḥ*—the *anustaraṇī* cow’s hide and caul); cover yourself thoroughly with fat and marrow, lest the bold, blazing Fire, eager to consume, embrace you fiercely! Do not burn him through, O Agni; do not scorch him; do not scatter his skin or his body! When you have matured/cooked him (*śṛtaṃ karavaḥ*), O Jātavedas, then send him forth to the ancestors! When you make him matured, O Jātavedas, then hand him over to the ancestors; when he reaches that spirit-leading path (*asunīti*), then he shall come under the sway of the gods! May your eye go to the Sun, your breath (*ātman*) to the Wind; go to Heaven and to Earth according to law (*dharma*), or go to the waters if that is wholesome for you, and take your stand in the plants with your limbs! The goat (*aja*) is your share; burn that with heat (*tapas*)—let your glow burn that, let your flame burn that! With your auspicious forms, O Jātavedas, bear this one to where the world of the virtuous is! From this fire you were born, and out of you may this one be born again—you are his womb! O Vaiśvānara, son who creates a world for the father, O Jātavedas, bear him to where the world of the virtuous is!
+Agni, do not tip this cup, dear to the gods and those who share in Soma. This cup is for the gods to drink from. Let the immortals delight in it. Wrap yourself in armour against Agni, taken from the cattle. Cover yourself all over with fat and suet, lest the bold one who revels in his heat clasp you as he burns, intent on consuming you.
+Agni, do not burn him through. Do not scorch him. Do not scatter his skin or body. When you have cooked him, Jātavedas, send him on to the ancestors. When you make him ready, Jātavedas, deliver him to the ancestors. When he reaches that guide of life, he will come under the power of the gods.
+May your eye go to the sun, your breath to the wind. Go to heaven and earth according to the law, or to the waters if that is good for you. Take root with your limbs in the plants. The goat is your share. Heat it with your heat. Let your blaze heat it, your flame heat it. Jātavedas, carry this man in your kindly forms to the worlds of those who do good.
+You are this one. From him you came. You are this, and this one indeed is that. You are his womb. Vaiśvānara is the son who makes a world for his father. Jātavedas, carry him to the worlds of those who do good.
 
 ### Explanation
 
-Drawing on Rigveda 10.16, these verses govern the cremation itself: protecting the body with the *anustaraṇī* fat-cover, praying that Agni gently transform (*śṛta*) rather than destroy the deceased, dispersing the bodily faculties into Sun, Wind, Sky, Earth, Waters, and Plants, offering the sacrificial goat as Agni’s portion, and invoking Agni Jātavedas as the womb of rebirth in the world of the virtuous.
+The prayers alternate between addressing Agni and the dead man. The lines just before “You are his womb” are compressed and their pronouns are difficult to assign. Entry 3.9 gives a fuller formula about birth.
 
 ## 3.8
 
 ### Meaning
 
-“Who of this,” “your,” and five more.
+“Who of this,” “from you,” and five.
 
 ### Explanation
 
@@ -107,7 +110,7 @@ Anuvāka 2 offers *āhuti* libations to all named and unnamed guardians along th
 
 ### Meaning
 
-“Bestow,” “later,” “these,” and eight more.
+“Bestow,” “may we cross,” and eight.
 
 ### Explanation
 
@@ -127,11 +130,11 @@ Anuvāka 3 invokes Agni’s threefold light and the celestial *Suparṇa* bird, 
 
 ### Meaning
 
-Broad-nosed, life-satisfying, dark-brown, Yama’s two messengers roam among the people; may they restore to us here auspicious life today, that we may behold the Sun! To those for whom Soma flows pure, to those who sit beside ghee, to those for whom honey streams forth—to those very ones may he go! The heroes who fight in battles, those who cast away their bodies, or those who give a thousand *dakṣiṇās*—to those very ones may he go! Those who are unassailable through austerity (*tapas*), those who have gone to heaven by *tapas*, those who have performed great *tapas*—to those very ones may he go! The stony stream flows onward: hold fast together, stand up, cross over, O friends! Here let us leave behind those who were unkind, and cross over to auspicious powers!
+Broad-nosed and sated with life, Yama’s two mighty messengers roam at will. Give us back good fortune here today so we may see the sun. Soma flows pure for some, some sit beside ghee and honey runs forth for others. Go to them. The heroes who fight in battle, those who give up their bodies, those who give a thousand gifts as fees, go to them. Those whom austerity makes unassailable, those who have gone to heaven through austerity, those who have practiced great austerity, go to them. The stony stream, rich in water! Hold fast to one another, stand up, cross over, friends. Let us leave here those who were unkind. Let us cross to auspicious rewards.
 
 ### Explanation
 
-Continuing from Rigveda 10.14.12 and 10.154, these verses depict the auspicious realms of Soma-offerers, generous patrons, fallen warriors, and ascetics to which the deceased ascends, and conclude with the crossing of the rocky stream (*aśmanvatī*), marking the ritual separation of the living from misfortune.
+The first lines ask Yama’s dogs to return a blessing to the living. The words that follow send the departed to those who have earned rewards. The meaning of the dogs’ epithet *ulumbalau* is uncertain.
 
 ## 3.13
 
@@ -187,21 +190,22 @@ This *korvai* header indexes Anuvāka 5.
 
 ### Meaning
 
-May god Yama come graciously with his aids to our call here, with extended offerings; let him sit upon the well-spread *barhis* grass here for vigor, for conquest, for the slaying of my foes! Coming together like twins while striving, when devout mortals bore you forward, sit down each finding your own world and be comfortable seats for our Soma-drop (*Indu*)! Press Soma for Yama, offer the oblation to Yama! To Yama indeed goes the sacrifice, with Agni as its well-adorned messenger. Offer to Yama the oblation rich in ghee, and step forward; may he prolong for us a long lifespan among the gods to live! Offer to King Yama the sweetest oblation; this homage be to the ancient-born *ṛṣis*, the former path-makers!
+May the god Yama come graciously with his help to the call here, anointed with the offerings held out to him. May he sit here on the grass well laid out, for birth in strength and for the slaying of my enemy. When you two came striving like twins, mortals intent on the gods carried you forward. Sit down, each finding your own place. Be good seats for our drop of Soma.
+Press Soma for Yama. Offer the oblation to Yama. To Yama indeed goes the well-prepared sacrifice with Agni as messenger. Offer Yama the oblation rich in ghee. Step forward. May he extend our span among the gods so that we live long. Offer King Yama the sweetest offering. Homage to the seers born long ago, the first makers of paths.
 
 ### Explanation
 
-Anuvāka 5 shifts to the solemn *Yama* hymn (paralleling Rigveda 10.14.1–6 and 10.13) sung during the *Pitṛmedha* offerings, inviting Yama as the first path-maker to take his seat and grant long life to the living.
+The wording about anointing and the phrase rendered “for birth in strength” are uncertain. The middle lines address a pair who are to serve as seats for Soma.
 
 ## 3.19
 
 ### Meaning
 
-He who is sole ruler of this entire terrestrial world—sing, O Bhaṅgyaśravas, of Yama, who is the unassailable king! Sing of Yama, O Bhaṅgyaśravas, who is the unassailable king—by whom the waters, rivers, and deserts, by whom heaven and earth stand firm! Golden-girthed, well-yoked, golden-eyed, iron-hoofed, never-perishing steeds King Yama bestows upon the giver! Yama upholds the earth, Yama this entire universe; for Yama, all-befriending, stands what is guarded by *prāṇa* and *vāyu*. How five, how six, how fifteen *ṛṣis* [know him]—whoever knows Yama should declare him as the one *ṛṣi* knows him!
+Kauṣṭhya, he alone rules this earthly world. Sing of Yama, Bhaṅgyaśravas, the king whom no one can check. Sing of Yama, Bhaṅgyaśravas, the king whom no one can check, through whom waters, rivers and deserts stand firm, through whom heaven and earth stand firm. King Yama mounts the gift of deathless horses with golden girths, well yoked, golden-eyed and iron-hoofed. Yama upheld the earth, Yama this whole moving world. Everything that breathes, guarded by wind, rests with Yama. As five, as six, as fifteen seers know him, let whoever knows Yama speak as the one seer understands.
 
 ### Explanation
 
-These verses celebrate Yama’s cosmic sovereignty—upholding earth, waters, and the universe—and his rewarding of generous sacrificers with imperishable steeds, while inviting the seers to declare his hidden nature.
+The two opening addresses are taken as names. The words about the gift of horses, the phrase after the second mention of earth and the closing count of seers are uncertain.
 
 ## 3.20
 
@@ -227,31 +231,31 @@ This *korvai* header indexes Anuvāka 6.
 
 ### Meaning
 
-In Vaiśvānara I offer this oblation—this thousandfold, hundred-streamed spring; in this overflowing spring may this one sustain father, grandfather, and great-grandfather! The drop has leaped along earth and sky, along this womb and that which was before; moving along the third womb, I offer the drop along with the seven *hotṛ*s! This ocean, hundred-streamed spring pouring forth in the middle of the world, milking ghee, Aditi for the people—O Agni, harm him not in the highest heaven! Depart, disperse, creep away from here, you who are here, both old and new; may Yama grant a resting-place for this one, marked out with days, waters, and nights! Savitṛ has placed these limbs in the lap of Mother Earth; with them let the inviolable cows be yoked!
+In Vaiśvānara I offer this oblation, this thousandfold spring with its hundred streams. As the spring overflows, may this man sustain his father, grandfather and great-grandfather. The drop has leapt along earth and sky, along this womb and the one before it. As it travels along the third womb I offer the drop with the seven priestly functions. Agni, do no harm in the highest heaven to this ocean, this spring of a hundred streams spreading out in the midst of the world, to Aditi yielding ghee for the people. Leave, scatter, creep away from here, you who are here, old and new alike. May Yama give this man a resting place marked out by days, waters and nights. Savitṛ has laid these bodily remains in the lap of Earth the mother. Let the inviolable cows be yoked with them.
 
 ### Explanation
 
-Anuvāka 6 accompanies the preparation of the burial/ossuary mound (*śmaśāna*): offering the ghee-drop for three generations of ancestors, clearing prior spirits from the ground (`apeta vīta`, RV 10.14.9) so Yama assigns a dedicated resting-place, and committing the bones to Mother Earth.
+The drop of ghee sustains three generations of ancestors. The mourners clear a resting place for the dead and entrust the remains to Earth.
 
 ## 3.23
 
 ### Meaning
 
-Happily let the draft-oxen, happily the men, happily let the plow-share till; happily let the straps be bound; happily ply the goad! O Śunāsīrau, bestow happiness upon us; with that milk which you two made in heaven, sprinkle this earth! O Furrow (*Sītā*), we praise you; turned toward us, become auspicious, so that you may be auspicious for us and fruitful for us! Savitṛ has placed these limbs in the lap of Mother Earth; with them, O Aditi, be propitious! Be unyoked, O inviolable cows, bearers to the gods; we have crossed to the far shore of this darkness; we have attained light; we have reached heaven!
+Good fortune to the draft animals, good fortune to the men. Let the plow turn the soil auspiciously. Bind the straps and raise the goad with good fortune. Śuna and Sīra, bring us good fortune. Śuna and Sīra, heed these words. Sprinkle this earth with the milk you made in heaven. Furrow, we salute you. Turn toward us, fortunate one, that you may bring us good fortune, that you may bear us good fruit. Savitṛ has laid these bodily remains in the lap of Earth the mother. Aditi, bring blessing with them. Be unyoked, inviolable cows who carry us to the gods. We have crossed to the far side of this darkness. We have attained light. We have reached heaven.
 
 ### Explanation
 
-Ritual plowing of the funerary site precedes the deposit of the urn: the *Śunāsīra* and *Sītā* agricultural verses (paralleling Rigveda 4.57) invoke fertility and peace for the soil, after which the oxen are unyoked and the mourners proclaim their passage from darkness to light.
+The mourners plow the burial ground and address the furrow as Sītā. The appeal to Śuna and Sīra has no explicit verb after the prefix vi. “Heed” supplies the sense.
 
 ## 3.24
 
 ### Meaning
 
-The winds blow forth, lightnings flash, plants shoot up, heaven swells; nourishment is born for the whole world when Parjanya favors the earth with seed. Just as the five human tribes scattered earth/mansion (*hārmya*) for Yama, so I scatter this earth-mansion, so that we may be many in the world of the living! You are piled (*citaḥ*), piled around (*paricitaḥ*), piled upward (*ūrdhvacitaḥ*)—take your shelter, O ancestors, O deities! May Prajāpati seat you with that deity! [Pratīka:] “Swell up, together your…”
+The winds blow forth. Lightning flashes. Plants spring up and heaven swells. Food is born for the whole world when Parjanya favors the earth with seed. As the five human tribes heaped up a dwelling for Yama, so I heap up a dwelling, that we may be many in the world of the living. You are piled up, piled all around, piled high. Take shelter, ancestors and deities. May Prajāpati seat you with that deity. “Swell up … together … for you …”
 
 ### Explanation
 
-These verses accompany the leveling and piling of the funerary mound (*hārmya* / *citi*), contrasting the resting-place prepared for the ancestors with the continuity of the living community, and invoking Soma’s nourishing verse (*ā pyāyasva sam etu te*).
+The dwelling is the burial mound. The final words cue a longer invocation.
 
 ## 3.25
 
@@ -267,27 +271,27 @@ This *korvai* header indexes Anuvāka 7.
 
 ### Meaning
 
-I prop up the earth above you; placing this clod upon you, let me not suffer harm; may the ancestors hold firm this pillar for you; there may Yama build your dwelling! Approach this Mother Earth, the wide-extending, gracious Earth! Soft as wool is she, a young maiden for the generous giver—may she guard you from the lap of Perdition (*Nirṛti*)! Arch upward, O Earth, do not press down; become easy of access and easy to recline upon for him; as a mother covers her son with the hem of her garment, O Earth, cover him! Arching upward, O Earth, stand firm; let a thousand supports rest upon you; let those dwellings, dripping with honey, be a refuge for him forever! Variegated, grain-giving, golden, white let the cows be, with sesame-calves, milking nourishment for him, never kicking, forever!
+I prop the earth up clear of you. May I suffer no harm as I assign this place. May the ancestors hold this post firm for you. Here may Yama erect a dwelling for you. Approach this mother, the ground beneath us, the broad and kindly earth. Soft as wool, a young woman rich in gifts, may she guard you in the lap of Nirṛti, the power of ruin. Arch upward, Earth. Do not weigh him down. Make it easy for him to come to you and lie upon you. Cover him, Earth, as a mother covers her son with the hem of her garment. You stand arched above him, Earth. Let a thousand supports rest there. May those homes dripping honey always shelter him here. Let the grains be dappled cows, tawny and white, with calves of sesame seed. May they always yield him nourishment and never kick.
 
 ### Explanation
 
-Adapting Rigveda 10.18.10–13, Anuvāka 7 addresses the grave/urn-covering itself with deep tenderness: asking Mother Earth to arch lightly over the departed like a mother’s garment-hem, supporting a thousand-pillared honey-dripping home with docile wish-cows.
+The passage pictures the grave as a dwelling and the earth above it as a mother’s garment. The reading of the phrase about dappled cows and grain is uncertain.
 
 ## 3.27
 
 ### Meaning
 
-This *svadhā* nourishment is laid up in your dwelling at Yama’s seat; “Imperishability (*Akṣiti*)” is that name of yours! This *barhis* grass we bring forward to the ancestors; as living ones, let us bring the upper *barhis* to the gods! Ascend that, become worthy of the cloud/offering, in accord with Yama and Yamī! Let not the two trees press upon you, nor you, O Mother Earth; for here you go to the ancestors—prosper in Yama’s kingdom! Let not the two trees crush you, nor great Mother Earth; for you go to Vaivasvata—shine in Yama’s kingdom! Embark upon the reed-raft (*naḷaṃ plavam*); follow the paths by this reed; having become a reed-raft, cross over, cross forward, cross beyond!
+Here in your house at Yama’s seat we lay up this ancestral offering for you, called Imperishability, O so-and-so. Let us present this sacrificial grass to the ancestors. We who live will bring the upper layer to the gods. Mount it, O so-and-so. Be ritually pure, in accord with Yama and Yamī. May the two trees give you room, and you too, Mother Earth. For here you go to the ancestors and prosper in Yama’s kingdom. May neither the two trees nor great Mother Earth crowd you. You go to Yama, son of Vivasvat, and shine in his kingdom. Board this raft of reeds. Follow the paths with this reed. Become a raft of reeds yourself and cross over, cross ahead, cross beyond.
 
 ### Explanation
 
-Providing *svadhā* sustenance called *Akṣiti* (“Imperishable”) and *barhis* grass for the ancestors while reserving the upper *barhis* for the gods, these verses bid the departed ascend safely through Yama’s realm and cross the waters on a symbolic reed-raft.
+The officiant names the deceased where the formula says “so-and-so.” The rendering “ritually pure” reads medhya for the transmitted meghya.
 
 ## 3.28
 
 ### Meaning
 
-Savitṛ has placed these limbs in the lap of Mother Earth; to them, O Earth, be propitious! [Pratīka:] “The *Ṣaḍḍhotṛ*…” May your eye go to the Sun, your breath to the Wind; go to Heaven and to Earth according to law, or go to the waters if that is wholesome for you, and take your stand in the plants with your limbs! Go away, O Death, along the far path that is your own, distinct from the path of the gods; to you who have eyes and ears I speak: harm not our progeny, nor our heroes! Peaceful and gentle be the sun-heat for you; peaceful be the plants for you; may the directions be auspicious for me! I seat you in the world of Earth—you are the shelter of N.N., O ancestors, O deities; may Prajāpati seat you with that deity! I seat you in the world of Atmosphere—of Heaven—of the Directions—on the back of the firmament—on the summit of the ruddy sun—you are the shelter of N.N., O ancestors, O deities; may Prajāpati seat you with that deity!
+Savitṛ has laid these bodily remains in the lap of Earth the mother. Earth, be kind to them. “The priest of the sixfold rite …” May your eye go to the sun, your breath to the wind. Go to heaven and earth according to the law, or to the waters if that is good for you. Take root with your limbs in the plants. Death, go away down that distant path of your own, apart from the road of the gods. I speak to you who see and hear. Do not hurt our children or our heroes. May the wind be gentle to you, the sun’s heat gentle too, and the plants kind to you. May the directions be favorable to me. In the world of earth I seat you. You shelter so-and-so. The ancestors are the deities. May Prajāpati seat you with that deity. In the world of midspace I seat you, in heaven, in the directions, on the back of the firmament, on the summit of the ruddy sun. You shelter so-and-so. The ancestors are the deities. May Prajāpati seat you with that deity.
 
 ### Explanation
 
@@ -297,7 +301,8 @@ This section combines the dispersal of the senses, the warning to Death (RV 10.1
 
 ### Meaning
 
-May the rice-porridge (*caru*) rich with cakes (*apūpa*) and ghee sit down here, propping up Earth and Heaven above! You who are womb-makers and path-makers, render service—you among the gods who have ghee as your share here! This *svadhā* is laid up in your dwelling at Yama’s seat, yonder; ten-syllabled (*daśākṣarā*) is she—guard her, protect her; to you I entrust her; let not the ancestors or deities injure you on her account! May Prajāpati seat you with that deity! May the rice-porridge rich with cakes, cooked milk, fresh milk, curds, and honey sit down here, propping up Earth and Heaven above! You who are womb-makers and path-makers, render service—you among the gods who have cooked-milk, fresh-milk, curds, and honey as your shares here! This *svadhā* is laid up in your dwelling at Yama’s seat, yonder; hundred-syllabled, thousand-syllabled, myriad-syllabled, imperishable-syllabled is she—guard her, protect her; to you I entrust her; let not the ancestors or deities injure you on her account! May Prajāpati seat you with that deity!
+Let the porridge offering rich in cakes and ghee rest here, supporting earth and heaven above. You makers of homes and paths, pay homage, all you among the gods here who have a share of ghee. This ancestral offering is laid up for you in your house at Yama’s seat, O so-and-so. It has ten syllables. Guard it, protect it. I entrust it to you. May no one harm you there. The ancestors are the deities. May Prajāpati seat you with that deity.
+Let the porridge offering rich in cakes, boiled milk, fresh milk, curds and honey rest here, supporting earth and heaven above. You makers of homes and paths, pay homage, all you among the gods here who have a share of boiled milk, fresh milk, curds or honey. This ancestral offering is laid up for you in your house at Yama’s seat, O so-and-so. It has a hundred syllables, a thousand syllables, ten thousand syllables, syllables that never fail. Guard it, protect it. I entrust it to you. May no one harm you there. The ancestors are the deities. May Prajāpati seat you with that deity.
 
 ### Explanation
 
@@ -317,7 +322,7 @@ This *korvai* header indexes Anuvāka 9.
 
 ### Meaning
 
-These roasted grains (*dhānāḥ*) which I scatter all around here I make immortal *svadhā* offerings for you; may Yama, in accord with the ancestors, turn them here into wish-fulfilling cows (*kāmadughāḥ*)! The Brahmins indeed know you, O *Arjuna* grass, as the milk of plants; from their midst I take you to cover the *caru* vessels! Bring a tuft of *dūrvā* grass, this dearest plant of mine; let it spread abundantly along this human direction! Bring a tuft of *kāśa* grass for the driving away of *rakṣases*—just as the evil-doers of that direction perished, so may I prevail again! Bring a tuft of *darbha* grass, the dear plant of the ancestors—from its root for life, along its stalk, and then its fruit!
+These roasted grains I scatter about here for you I make into deathless ancestral offerings. Here may Yama, in accord with the ancestors, make them cows that yield whatever you desire. Arjuna, the Brahmin priests know you as the milk of plants. I take you from their midst to cover the porridge vessels. Bring a tuft of dūrvā grass, the plant dearest to me. May it grow thickly along this quarter of humankind. Bring a tuft of kāśa grass to drive the demons away, so that the ill-wishers who perished in this quarter may never return. Bring a tuft of darbha grass, the plant dear to the ancestors. May its root live on, its stalk and then its fruit.
 
 ### Explanation
 
@@ -327,7 +332,8 @@ Anuvāka 9 transitions to the decorative and protective planting around the fune
 
 ### Meaning
 
-[Pratīka:] “Fill the world…”—they are its *sūdadohas*! Peaceful and gentle be the sun-heat for you, and peaceful be the plants! May all the directions be favorable to you! Let me not go hence to another [world], nor let us meet with any affliction! So was it done by the Aśvins, by Mitra and by Varuṇa! Let the *varaṇa* tree, divine lord of the forest, ward off affliction, perdition (*nirṛti*), and hatred! You are *vidhṛti* (separator)—hold far from us sins and hatreds! You are *śamī* (pacifier)—pacify from us sins and hatreds! You are *yava* (barley/averter)—ward off from us sins and hatreds! Go to Earth, go to Atmosphere, go to Heaven, go to the Directions, go to *Svar*; go to *Svar*, go to the Directions, go to Heaven, go to Atmosphere, go to Earth, or go to the waters if that is wholesome for you, and take your stand in the plants with your limbs! [Pratīkas:] “The stony stream…,” “Wealthy…,” “That which of god Savitṛ’s strainer…,” “From a fallen realm…,” “Up out of darkness… May Dhātṛ purify!”
+“Fill the world …” “Those bountiful ones of his …” May the wind be gentle to you, the sun’s heat gentle too, and the plants kind to you. May all the directions favor you. Here alone, no farther from here. May we meet with no distress whatever. So the two Aśvins, Mitra and Varuṇa have arranged it. May the varaṇa tree, divine lord of the forest, ward off distress, ruin and hatred. Lord of the forest, you are a barrier. Keep evil and hatred away from us. Śamī, quell evil and hatred for us. Barley, ward off evil and hatred from us.
+Go to earth, go to midspace, go to heaven, go to the directions, go to the sunlit world. Go to the sunlit world, go to the directions, go to heaven, go to midspace, go to earth, or go to the waters if that is good for you. Take root with your limbs in the plants. “The stony stream …” “Wealthy ones …” “What indeed …” “Of the god Savitṛ …” “The purifier …” “Which … from the fallen realm …” “Up we go out of darkness …” “May Dhātṛ purify.”
 
 ### Explanation
 
@@ -347,17 +353,18 @@ This *korvai* header indexes Anuvāka 10.
 
 ### Meaning
 
-Ascend to lifespan, welcoming old age, striving in due order as many as you are! May Tvaṣṭṛ here, fair-creating and richly jeweled, grant you long life to live! As the days follow in due order, as the seasons proceed well-arranged with the seasons, as the later does not abandon the earlier—even so, O Dhātṛ, arrange the lifespans of these! Truly no mortal has dealt cruelly with your body, O Agni; the monkey devours the reed, and the cow her afterbirth. Burn away our sin thoroughly, O Agni, and purify wealth for us; burn away our sin—to Death *svāhā*! We take hold of the draft-ox for well-being; like Indra for the gods, become a bearer who carries us safely across!
+Rise up to life, welcoming old age, striving in due order, every one of you. Here may Tvaṣṭṛ, the skillful maker rich in treasures, give you a long span of life. As days come in order, as season follows season by appointment, as the later does not forsake the earlier, so, Dhātṛ, order the lifespans of these people. Agni, no mortal has harmed your body. The monkey devours the reed as a cow eats her afterbirth. May our sin burn away. Agni, make our wealth shine. May our sin burn away. Hail to Death. We grasp the draft ox for our welfare. As Indra did for the gods, carry us safely across.
 
 ### Explanation
 
-Anuvāka 10 (adapting Rigveda 10.18.4–6 and 10.155 / 1.97) turns fully to the return of the living from the burial ground: praying for orderly generational succession so parents do not outlive children, dismissing any ritual guilt, and holding the tail of a draft-ox to cross safely back to the village.
+The mourners ask for an orderly succession of generations and take hold of an ox for the crossing home. The image of the monkey and the reed is obscure.
 
 ## 3.35
 
 ### Meaning
 
-These living ones have turned back from the dead; auspicious has been our invocation of the gods today! Forward have we gone to dance and to laughter, prolonging a longer lifespan ahead! When we came wiping out the footprint of Death, prolonging a longer lifespan ahead, thriving with progeny and wealth—clean and purified may you become, worthy of sacrifice! This boundary-stone (*paridhi*) I place for the living, lest another of us go to this far side! Let them live a hundred abundant autumns; we hide Death away behind a mountain! Let these women, non-widows with good husbands, anoint themselves with collyrium (*āñjana*) and clarified butter; tearless, free from sickness, richly adorned, let the wives first step up to the house! That collyrium born on Trikakud upon the Himavat—with that root of immortality we crush our enemies! Just as you sprout up, O plant, upon the earth, so may these sprout up with fame, renown, and Vedic splendor! You are *aja* (goat/unborn/driver)—drive away from us sins and hatreds! You are *yava* (barley)—ward off from us sins and hatreds!
+These living people have turned away from the dead. Our invocation of the gods today has brought good fortune. We went forward to dance and laugh, stretching a longer life out ahead of us. When we came erasing Death’s footprint, stretching a longer life ahead of us, thriving with children and wealth, may you become clean, purified and fit for sacrifice.
+I place this boundary for the living. Let no other one of us follow to this side. May they live a hundred plentiful autumns. We hide Death behind a mountain. Let these women, whose good husbands live, anoint themselves with eye salve and ghee. Free of tears and sickness, let the gracious wives be the first to step up to their place. With the eye salve of Trikakud that comes from the Himavat, that root of immortality, we crush our enemies. As you spring up on earth, plant, so may these people rise in fame, renown and the splendor of sacred knowledge. You are a goat. Drive evil and hatred from us. You are barley. Ward off evil and hatred from us.
 
 ### Explanation
 
@@ -377,17 +384,27 @@ This *korvai* header indexes Anuvāka 11.
 
 ### Meaning
 
-Burn away our sin thoroughly, O Agni, and purify wealth for us—burn away our sin! Seeking good fields, a good path, and wealth, we sacrifice—burn away our sin! Forward goes the most praised among these, and forward go our wise patrons—burn away our sin! Forward go the wise patrons of mighty Agni on every side—burn away our sin! Forward may your wise patrons be born, O Agni, and forward may we be born—burn away our sin!
+May our sin burn away. Agni, make our wealth shine. May our sin burn away.
+We sacrifice in hope of good fields, a good path and wealth. May our sin burn away.
+When the most praiseworthy among them comes forward, and our own generous patrons too, may our sin burn away.
+When the patrons of mighty Agni come forward on all sides, may our sin burn away.
+Agni, may we come forth as your patrons. May we be born for you. May our sin burn away.
 
 ### Explanation
 
-Anuvāka 11 recites the first five verses of the Rigvedic *Apa naḥ śośucad agham* hymn (RV 1.97.1–5), using its refrain (“Burn away our sin thoroughly”) as a fire-purification chant upon returning from the *śmaśāna*.
+The refrain returns after each appeal to Agni. The fifth stanza speaks of the worshippers themselves as his patrons.
 
 ## 3.38
 
 ### Meaning
 
-You indeed face every side, encompassing all on every side—burn away our sin! Carry us across our foes, O All-facing One, as across [a river] by boat—burn away our sin! Carry us safely across as across a river by boat for our well-being—burn away our sin! Like waters rushing down a slope, let sin flow away from us—burn away our sin! Like waters from an upland, let sin flow away from us—burn away our sin! For joy and for delight I have returned to my own home—burn away our sin! Indeed there perishes neither cow, horse, human, nor beast where this sacred chant (*brahman*) is performed as a life-leading boundary (*paridhi*)—burn away our sin!
+You who face all ways encompass us on every side. May our sin burn away.
+You who face all ways, carry us past our foes as in a boat. May our sin burn away.
+Carry us safely across as one crosses a river by boat. May our sin burn away.
+Like water running down a slope, let sin flow away from us. May our sin burn away.
+Like water from higher ground, let sin flow away from us. May our sin burn away.
+For joy and delight I have come back to my own home. May our sin burn away.
+Where this sacred formula is performed as a boundary to preserve life, no cow or horse, human or beast dies. May our sin burn away.
 
 ### Explanation
 
@@ -407,11 +424,13 @@ This *korvai* header indexes the twelfth and final Anuvāka.
 
 ### Meaning
 
-We beheld the young cow coming hither, led alive for the dead—you who are veiled in blind darkness, facing east and downward, weaving for safety from harm! Do not think of me thus; being borne along as a goddess, you go to the world of the ancestors; bringing all boons, moving along the sky, cover both our worlds with nourishing milk! Around the wealth-abiding Agni, the honey-rich wave—with nourishment and flowing milk may we approach you; attend us with wealth and with splendor for our well-being! For those who are living and those who are dead, those who are born and those yet to be born, wetting streams of honey to uphold a stream of ghee for them! Mother of the Rudras, daughter of the Vasus, sister of the Ādityas, navel of immortality—to the discerning folk I have proclaimed: do not slay the guiltless, inviolable Cow, Aditi! Let her drink water and eat grass—*Oṃ*, let her loose!
+We saw the young cow approaching, led around alive for the dead man. You are wrapped in blinding darkness. Facing east and downward, they wove you for safety. May they regard her through me. Borne along as a goddess, when you go to the world of the ancestors, bringing all boons and wrapping the sky around you, cover both our worlds with milk.
+May we approach you with milk, Agni, abode of wealth, full of honey, surging in waves, a source of nourishment. Join us with wealth and splendor for our welfare. For those who live and those who have died, those born and those yet to be born, you pour out streams of honey to sustain the flow of ghee.
+Mother of the Rudras, daughter of the Vasus, sister of the Ādityas, navel of immortality. Now I proclaim to those who understand, “Do not kill the guiltless cow, Aditi.” Let her drink water. Let her eat grass. Om. Release her.
 
 ### Explanation
 
-Anuvāka 12 closes the *Pitṛmedha* *praśna* with the rite of the *anustaraṇī* / *vasā* cow: originally led to the funerary rite, she is here addressed with Rigveda 8.101.15 (*mātā rudrāṇāṃ duhitā vasūnām… mā gām anāgām aditiṃ vadhiṣṭa*) and explicitly set free unharmed (*om utsṛjata*) to drink water and graze, ending the chapter on an affirmation of life.
+The words between the reference to darkness and the journey to the ancestors are difficult. The rendering of the weaving and the speaker’s role is tentative. The passage closes by ordering the release of the cow led around for the dead man.
 
 ## Sources
 

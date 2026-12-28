@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 28 December 2026 through Shatapatha Brahmana Book 12, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 28 December 2026 through Shatapatha Brahmana Book 13, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
-| English readings | 356,418 | 85,981 | 270,437 | 24.12% |
-| Passage-specific word meanings | 354,933 | 59,439 | 295,494 | 16.75% |
+| English readings | 356,418 | 86,411 | 270,007 | 24.24% |
+| Passage-specific word meanings | 354,933 | 59,869 | 295,064 | 16.87% |
 
-The two readers share 1,238,269 individual meanings for 929,043 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,247 passages. Those passages still need a review of each word in context.
+The two readers share 1,251,842 individual meanings for 937,303 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,247 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (20)
 
@@ -29,7 +29,7 @@ The two readers share 1,238,269 individual meanings for 929,043 written forms. A
 | Matsya Purana | 12,367 | 0 | 12,367 | 0 | 12,366 | 1 | 1.1 | 1.1 |
 | Narada Purana | 20,949 | 0 | 20,949 | 0 | 20,944 | 5 | 1.1 | 1.1 |
 | Natyashastra | 4,060 | 0 | 4,060 | 0 | 4,051 | 9 | 1.1 | 1.1 |
-| Shatapatha Brahmana | 7,723 | 6,496 | 1,227 | 6,496 | 1,227 | 0 | 13.10 | 13.10 |
+| Shatapatha Brahmana | 7,723 | 6,926 | 797 | 6,926 | 797 | 0 | 14.10 | 14.10 |
 | Sushruta Samhita | 8,527 | 0 | 8,527 | 0 | 8,512 | 15 | 1.1 | 1.1 |
 | Valmiki Ramayana | 23,592 | 10,561 | 13,031 | 10,561 | 13,031 | 0 | 4.1543 | 4.1543 |
 | Vamana Purana | 4,342 | 0 | 4,342 | 0 | 4,338 | 4 | 1.1 | 1.1 |

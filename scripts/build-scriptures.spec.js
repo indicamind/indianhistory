@@ -24,6 +24,11 @@ describe('Scripture text and commentary release',()=>{
   const books=readBooks(repo);
   const book=books.find(b=>b.slug==='bhagavad-gita');expect(book.chapters.length).toBe(18);expect(book.chapters.reduce((n,c)=>n+c.verses.length,0)).toBe(701);expect(book.chapters[12].verses.length).toBe(35);
   const aryabhattiyam=books.find(b=>b.slug==='aryabhattiyam');expect(aryabhattiyam.chapters.length).toBe(4);expect(aryabhattiyam.chapters.reduce((n,c)=>n+c.verses.length,0)).toBe(121);
+  // The Wikisource copy labels the northern offering 15 and omits the southern one.
+  const closingRites=books.find(b=>b.slug==='shatapatha-brahmana').chapters[11].verses.slice(-16);
+  closingRites.forEach((verse,i)=>expect(verse.transliteration).toContain(`|| 12.9.3.${i+1} ||`));
+  expect(closingRites[13].sanskrit).toContain('उत्तरेऽग्नौ पशुभिः');
+  expect(closingRites[14].sanskrit).toContain('दक्षिणेऽग्नौ सुराग्रहान्');
   for(const chapter of book.chapters)for(const verse of chapter.verses)expect(verse.transliteration).toBe(toIAST(verse.sanskrit));
   expect(book.chapters[0].verses[20].sanskrit.indexOf('अर्जुन उवाच')).toBeGreaterThan(book.chapters[0].verses[20].sanskrit.indexOf('हृषीकेशं'));
  });

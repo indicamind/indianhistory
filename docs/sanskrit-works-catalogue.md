@@ -72,7 +72,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-Of the 45,901 indexed entries in the 30 works under the four Vedas, **43,781 have original English readings and 2,120 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+Of the 45,901 indexed entries in the 30 works under the four Vedas, **44,218 have original English readings and 1,683 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Next passage |
 | --- | ---: | --- |
@@ -81,7 +81,7 @@ Of the 45,901 indexed entries in the 30 works under the four Vedas, **43,781 hav
 | [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-40.md) | 2,686 of 2,686 | All 40 sections have English readings and explanations. All 2,659 entries containing words have individual meanings. The other 27 entries contain only subdivision or reference numbers. |
 | [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 5,771 of 5,771 | All five reader books have English readings and explanations. The 5,048 entries with indexed words have individual meanings. Keep the parallel Mādhyandina and Kāṇva references and the different orders of offerings at 5.400–514. See the [edition notes](../content/scriptures/README.md#vedic-editions). |
 | [Maitrāyaṇī Saṃhitā](../content/articles/maitrayani-samhita-chapter-04.md) | 708 of 708 | All four books have English readings, explanations and individual word meanings through 4.14.18 (reader entry 4.172). |
-| [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-11.md) | 5,602 of 7,722 | All fourteen indexes and Books 1–10 have English readings, explanations and individual word meanings. Resume at 11.1.1.1 (reader entry 11.10). |
+| [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-12.md) | 6,039 of 7,722 | All fourteen indexes and Books 1–11 have English readings, explanations and individual word meanings. Resume at 12.1.1.1 (reader entry 12.11). |
 | Other 24 works | 12,532 of 12,532 | Check source completeness before describing any edition as a complete Sanskrit text. |
 
 To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published` and `unwritten` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against all seven rows above.
@@ -90,7 +90,7 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 - [x] Make the available English readings accessible without dev mode.
 - [x] Split Atharvaveda book 11 into 312 entries and translate all ten hymns.
 - [x] Add 654 Sanskrit readings from the Maitrāyaṇī Saṃhitā and 7,621 from the Śatapatha Brāhmaṇa after the existing indexes. See [source and numbering notes](../content/scriptures/README.md#vedic-editions).
-- [ ] Continue translating the Śatapatha Brāhmaṇa directly from Sanskrit at 11.1.1.1. Add individual word meanings from reader entry 11.10. Check the printed numbering and any damaged readings as each section is translated.
+- [ ] Continue translating the Śatapatha Brāhmaṇa directly from Sanskrit at 12.1.1.1. Add individual word meanings from reader entry 12.11. Check the printed numbering and any damaged readings as each section is translated.
 
 ## English translations in the Ramayana collection
 

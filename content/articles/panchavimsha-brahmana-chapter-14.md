@@ -39,7 +39,7 @@ This opens *Khaṇḍa* 14.1, explaining the name and rationale of the *Chandoma
 
 ### Meaning
 
-"Like swift swans, the groups of bulls have sped toward the delightful voice; the comrades together sound forth the resounding, purifying one, the irresistible song." (*Sāmaveda* 1117)
+"The eager swans in troops of bulls have sped towards the cry, homeward from the raw stalk. Together the friends sing forth the irresistible song of flowing Soma, who merits loud praise." (*Sāmaveda* 1117)
 
 ### Explanation
 
@@ -51,9 +51,9 @@ This is the second verse of the opening Triṣṭubh *tṛca* (*Sāmaveda* 1117 
 
 "He yokes the speed of the wide-striding one; like cows they low toward him sporting at will; the sharp-horned one makes full abundance; by day the tawny one is seen, by night gleaming bright." (*Sāmaveda* 1118)
 
-With "Speaking forth poetic wisdom like Uśanas," they go forward with the form (*rūpa*) of the Gāyatrī. This earth indeed is Gāyatrī; having established themselves firmly on this very earth, they go forward. A Triṣṭubh becomes the *pratipad* (opening verse). Strength and manly vigour are Triṣṭubh; having stepped forward in strength and manly vigour, they go forward. The *stotrīya* is a *tṛca* (triplet), for the securing of the out-breath and in-breath (*prāṇāpāna*). There are verses containing *harivat* ("having bay steeds" / *hari*), for the unfading freshness (*ayātayāmatā*) of the *Chandomas*. They are two twelve-versed groups. Twelve months make the year; thereby he lifts up the year itself to meet the preceding *Ṣaḍaha*, for equal-yoked pairing (*savīvadhatā*). They become twenty-four: twenty-four half-months make the year; thereby he lifts up the year itself to meet the preceding *Ṣaḍaha*, for equal-yoked pairing. Abhipratārin Kākṣaseni spoke thus to Dṛta Aindrota: "Those who reach the top of a great tree—what becomes of them from there? Those with wings fly forth; those without wings fall down." Those who know are the winged ones; those who do not know are the wingless ones. Having made the Trivṛt and Pañcadaśa *stomas* their two wings, they go forward to the heavenly world. The *stoma* is specifically the twenty-four-versed one (*Caturviṃśa*), for splendour (*tejas*) and sacred lustre (*brahmavarcasa*).
+With "Speaking forth poetic wisdom like Uśanas," they go forward with the form (*rūpa*) of the Gāyatrī. This earth indeed is Gāyatrī; having established themselves firmly on this very earth, they go forward. A Triṣṭubh becomes the *pratipad* (opening verse). Strength and manly vigour are Triṣṭubh; having stepped forward in strength and manly vigour, they go forward. The *stotrīya* is a *tṛca* (triplet), for the securing of the out-breath and in-breath (*prāṇāpāna*). There are verses containing *harivat* ("having bay steeds" / *hari*), for the unfading freshness (*ayātayāmatā*) of the *Chandomas*. They are two twelve-versed groups. Twelve months make the year; thereby he lifts up the year itself to meet the preceding *Ṣaḍaha*, for equal-yoked pairing (*savīvadhatā*). They become twenty-four: twenty-four half-months make the year; thereby he lifts up the year itself to meet the preceding *Ṣaḍaha*, for equal-yoked pairing. “Dṛta Aindrota,” Abhipratārin Kākṣaseni asked, “what becomes of those who reach the top of a great tree?” “O king, those with wings fly away. Those without wings fall.” Those who know are the winged ones; those who do not know are the wingless ones. Having made the Trivṛt and Pañcadaśa *stomas* their two wings, they go forward to the heavenly world. The *stoma* is specifically the twenty-four-versed one (*Caturviṃśa*), for splendour (*tejas*) and sacred lustre (*brahmavarcasa*).
 
-**14.2.** "The head of heaven, the steerer of the earth, Vaiśvānara Agni born in *Ṛta*, the sage, the sovereign, the guest of peoples—in their mouth the gods generated him as a vessel." (*Sāmaveda* 1140)
+**14.2.** "The head of heaven, the steerer of the earth, Vaiśvānara Agni born in *Ṛta*, the sage, the sovereign, the guest of peoples—the gods brought him forth as a vessel in our mouth." (*Sāmaveda* 1140)
 
 ### Explanation
 
@@ -67,7 +67,7 @@ Finishing the *stotrīya* *tṛca* with *Sāmaveda* 1118 (*Rigveda* 9.97.9), *Kh
 
 ### Explanation
 
-This is the second verse of the Vaiśvānara Agni *Ājya-stotra* (*Sāmaveda* 1141 = *Rigveda* 6.7.2), celebrating Agni shining forth from Heaven and Earth (*pitarau*).
+This is the second verse of the Vaiśvānara Agni *Ājya-stotra* (*Sāmaveda* 1141 = *Rigveda* 6.7.4), celebrating Agni shining forth from Heaven and Earth (*pitarau*).
 
 ## 14.6
 
@@ -81,7 +81,7 @@ With "The head of heaven, the steerer of the earth," there is the *Ājya-stotra*
 
 ### Explanation
 
-After *Sāmaveda* 1142 (*Rigveda* 6.7.4), the text justifies the *Ājya* hymn to Agni Vaiśvānara because days 7–9 constitute the third *trirātra*—the "head" of the ten-day rite. Using the epithet *Vaiśvānara* invokes Agni's beloved name indirectly. It then begins the *Maitrāvaruṇa* *Ājya-stotra* with *Sāmaveda* 1143.
+After *Sāmaveda* 1142 (*Rigveda* 6.7.2), the text justifies the *Ājya* hymn to Agni Vaiśvānara because days 7–9 constitute the third *trirātra*—the "head" of the ten-day rite. Using the epithet *Vaiśvānara* invokes Agni's beloved name indirectly. It then begins the *Maitrāvaruṇa* *Ājya-stotra* with *Sāmaveda* 1143.
 
 ## 14.7
 
@@ -129,31 +129,31 @@ With "Come, O Indra of wondrous radiance," there is an *Ārbhava* (Ṛbhu-connec
 
 ### Explanation
 
-*Sāmaveda* 1148 (*Rigveda* 1.3.6) completes the Indra *Ājya*, which is linked to the Ṛbhus (*ārbhava*—here associated with *citrabhāno* / the third *Ājya* tradition of Vasiṣṭha/Madhucchandas). Next begins the fourth *Ājya* (Indra-Agni) with *Sāmaveda* 1149 (*Rigveda* 6.60.7).
+*Sāmaveda* 1148 (*Rigveda* 1.3.6) completes the Indra *Ājya*, which is linked to the Ṛbhus (*ārbhava*—here associated with *citrabhāno* / the third *Ājya* tradition of Vasiṣṭha/Madhucchandas). Next begins the fourth *Ājya* (Indra-Agni) with *Sāmaveda* 1149 (*Rigveda* 6.60.10).
 
 ## 14.11
 
 ### Meaning
 
-"The mortal who, when he is kindled, seeks to win the favour of Indra, for splendour, across easy waters to cross." (*Sāmaveda* 1150)
+"For the mortal who seeks Indra’s favour when the fire is kindled, the waters on the way to glory are easy to cross." (*Sāmaveda* 1150)
 
 ### Explanation
 
-This is the second verse of the *Aindrāgna* *Ājya-stotra* (*Sāmaveda* 1150 = *Rigveda* 6.60.8). Note that in the first verse Agni is addressed without naming him explicitly, and Indra is brought in here.
+This is the second verse of the *Aindrāgna* *Ājya-stotra* (*Sāmaveda* 1150 = *Rigveda* 6.60.11). Note that in the first verse Agni is addressed without naming him explicitly, and Indra is brought in here.
 
 ## 14.12
 
 ### Meaning
 
-"Do you two bring us invigorating offerings rich in prizes, swift coursers, to convey Indra and Agni." (*Sāmaveda* 1151)
+"You two, replenish our stores of nourishing food and fill the swift horses with strength to bring Indra and Agni here." (*Sāmaveda* 1151)
 
-With "Praise him who with his flame," there is an indistinctly addressed (*anirukta*) *stotra* belonging to Indra and Agni; in order not to injure the deities, he utters them indistinctly in the first half and leaves them indistinct/unnamed in the latter half—so that the deities do not perish, the *stoma* is thus formed.
+The chant beginning “Praise him who with his flame” is for Indra and Agni. It opens without naming them (*anirukta*) to avoid offending the deities. In the latter part he gives their names so that the deities are not lost. The *stoma* concludes here.
 
 **14.3.** "O bull, clarify yourself in a stream, intoxicating for the Marut-attended Indra, establishing all things by your strength." (*Sāmaveda* 803)
 
 ### Explanation
 
-Closing *Khaṇḍa* 14.2 after *Sāmaveda* 1151 (*Rigveda* 6.60.9), the text notes the *anirukta* (unexpressed/indistinct) mode of the *Aindrāgna* *Ājya*, protecting the deities from exhaustion during the high *Chandoma* *stoma*. It then opens *Khaṇḍa* 14.3 (the seventh day's *Mādhyandina Pavamāna*) with *Sāmaveda* 803 (*Rigveda* 9.61.20).
+Closing *Khaṇḍa* 14.2 after *Sāmaveda* 1151 (*Rigveda* 6.60.12), the text explains why the chant opens without naming the deities. The reading *uttamārdhe ’nirāha* is difficult. The translation follows the sequence of the quoted verses. The first names neither god, the second mentions Indra, and the third names both Indra and Agni. It then opens *Khaṇḍa* 14.3 (the seventh day's *Mādhyandina Pavamāna*) with *Sāmaveda* 803 (*Rigveda* 9.65.10).
 
 ## 14.13
 
@@ -163,7 +163,7 @@ Closing *Khaṇḍa* 14.2 after *Sāmaveda* 1151 (*Rigveda* 6.60.9), the text no
 
 ### Explanation
 
-This is the second verse of the opening Gāyatrī *tṛca* of the *Mādhyandina Pavamāna* (*Sāmaveda* 804 = *Rigveda* 9.65.14), praising Soma as the upholder of the two pressing-boards or worlds (*oṇyoḥ*).
+This is the second verse of the opening Gāyatrī *tṛca* of the *Mādhyandina Pavamāna* (*Sāmaveda* 804 = *Rigveda* 9.65.11), praising Soma as the upholder of the two pressing-boards or worlds (*oṇyoḥ*).
 
 ## 14.14
 
@@ -177,7 +177,7 @@ With "O bull, clarify yourself in a stream," there is a Gāyatrī, for the stead
 
 ### Explanation
 
-After *Sāmaveda* 805 (*Rigveda* 9.65.15), the Brāhmaṇa explains why the midday *Pavamāna* begins with Gāyatrī verses containing the word *vṛṣā* ("bull"): Gāyatrī steadies the day, while *vṛṣan* stamps it with the Triṣṭubh character of the seventh day. Then follows the second *tṛca* opening with *Sāmaveda* 675 (*Rigveda* 9.107.4), in Bṛhatī metre.
+After *Sāmaveda* 805 (*Rigveda* 9.65.12), the Brāhmaṇa explains why the midday *Pavamāna* begins with Gāyatrī verses containing the word *vṛṣā* ("bull"): Gāyatrī steadies the day, while *vṛṣan* stamps it with the Triṣṭubh character of the seventh day. Then follows the second *tṛca* opening with *Sāmaveda* 675 (*Rigveda* 9.107.4), in Bṛhatī metre.
 
 ## 14.15
 
@@ -358,7 +358,7 @@ This is the second verse of the Virāj *tṛca* (*Sāmaveda* 698 = *Rigveda* 9.1
 
 ### Explanation
 
-After *Sāmaveda* 699 (*Rigveda* 9.101.3), the text identifies the Virāj metre with food. It then introduces the *Akṣarapaṅkti* *tṛca* with *Sāmaveda* 1160 (*Rigveda* 9.109.10).
+After *Sāmaveda* 699 (*Rigveda* 9.101.3), the text identifies the Virāj metre with food. It then introduces the *Akṣarapaṅkti* *tṛca* with *Sāmaveda* 1160 (*Rigveda* 9.109.16).
 
 ## 14.28
 
@@ -368,7 +368,7 @@ After *Sāmaveda* 699 (*Rigveda* 9.101.3), the text identifies the Virāj metre 
 
 ### Explanation
 
-This is the second verse of the *Akṣarapaṅkti* *tṛca* (*Sāmaveda* 1161 = *Rigveda* 9.109.11).
+This is the second verse of the *Akṣarapaṅkti* *tṛca* (*Sāmaveda* 1161 = *Rigveda* 9.109.17).
 
 ## 14.29
 
@@ -382,7 +382,7 @@ This is the second verse of the *Akṣarapaṅkti* *tṛca* (*Sāmaveda* 1161 = 
 
 ### Explanation
 
-Completing the *Akṣarapaṅkti* *tṛca* with *Sāmaveda* 1162 (*Rigveda* 9.109.12), the Brāhmaṇa answers the theological riddle of how the *Chandomas* possess a fresh metre after the *Ṣaḍaha* has exhausted the standard metres: the *Akṣarapaṅkti* supplies that fresh metrical source. Then follows the final *tṛca* opening with *Sāmaveda* 1163 (*Rigveda* 9.65.22).
+Completing the *Akṣarapaṅkti* *tṛca* with *Sāmaveda* 1162 (*Rigveda* 9.109.18), the Brāhmaṇa answers the theological riddle of how the *Chandomas* possess a fresh metre after the *Ṣaḍaha* has exhausted the standard metres: the *Akṣarapaṅkti* supplies that fresh metrical source. Then follows the final *tṛca* opening with *Sāmaveda* 1163 (*Rigveda* 9.65.22).
 
 ## 14.30
 
@@ -410,9 +410,9 @@ This is the third verse of the *tṛca* (*Sāmaveda* 1165 = *Rigveda* 9.65.24).
 
 "The Soma juices that have been pressed far away"—as it were, into the far distance (*parāvat*) the sacrifice has now gone; by this they seek to bring it back.
 
-There is the *Dakṣaṇidhana* (*Sāman*). Prajāpati emitted creatures; having been emitted, they hid/drooped away from him as if weak (*abalāḥ*). Into them with this *Sāman*, with the word *dakṣāya* ("for strength/skill"), he placed strength and manly vigour (*ojas*, *vīrya*). In that this *Sāman* occurs, he places strength and manly vigour in himself.
+There is the *Dakṣaṇidhana* (*Sāman*). Prajāpati created the creatures. Once created, they hid from him as though they were weak (*abalāḥ*). Into them with this *Sāman*, with the word *dakṣāya* ("for strength/skill"), he placed strength and manly vigour (*ojas*, *vīrya*). In that this *Sāman* occurs, he places strength and manly vigour in himself.
 
-There is the *Śārkara* (*Sāman*). All beings praised Indra. He approached Śarkara, the dolphin-seer (*śiśumāra ṛṣi*), and said: "Praise me!" Leaping forth into the waters, he said: "So far as this let me praise you." Thereupon he stirred up the rush of the waters, and thought himself inferior/left behind. He saw this *Sāman*, and with it he overtook/pervaded the waters. That indeed was what he then desired. The *Śārkara* is a wish-granting (*kāmasani*) *Sāman*; by it he secures his very desire.
+There is the *Śārkara* (*Sāman*). All beings praised Indra. He approached Śarkara, the dolphin-seer (*śiśumāra ṛṣi*), and said: "Praise me!" Leaping forth into the waters, he said: "So far as this let me praise you." He set the waters rushing and felt he had fallen behind. He saw this *Sāman* and with it caught up with the waters. That indeed was what he then desired. The *Śārkara* is a wish-granting (*kāmasani*) *Sāman*; by it he secures his very desire.
 
 There is the *Plava* ("boat/raft" *Sāman*). "Those who enter upon the *Dvādaśāha* swim out into the ocean," they say; he who enters the ocean without a boat (*aplava*) does not come up out of it. In that the *Plava* occurs, it is for the attainment of the heavenly world. With "May we cross over all difficulties (*ativiśvāni duritā tarema*)"—whatever is ill-sung (*duṣṭuta*) or ill-recited (*duśśasta*) among them, by this they cross over it. It has an eleven-syllable *nidhana*; eleven-syllabled is Triṣṭubh; strength and manly vigour are Triṣṭubh; he establishes himself firmly in strength and manly vigour.
 
@@ -499,7 +499,7 @@ This is the third verse of the second *Uktha* *tṛca* (*Sāmaveda* 1171 = *Rigv
 
 There were Vatsa and Medhātithi, two Kāṇvas. Medhātithi reviled Vatsa, saying: "You are a non-Brahmin, the son of a Śūdra woman!" He said: "Let us walk through fire according to truth (*ṛtena*), whichever of us two is the greater Brahmin!" Vatsa walked through with the *Vātsa* (*Sāman*), Medhātithi with the *Maidhātitha*. Not even a hair of him was singed. That indeed was what he then desired. The *Vātsa* is a wish-granting (*kāmasani*) *Sāman*; by it he secures his very desire.
 
-There is the *Sauśravasa* (*Sāman*). Upagu Sauśravasa was the *purohita* of Kutsa Aurava. That Kutsa laid a curse: "May I not sacrifice to Indra (nor anyone else)!" Indra came to Suśravas and said: "Sacrifice for me, I am as it were hungry." He sacrificed for him. Indra, having eaten the sacrificial cake (*puroḍāśa*), came to Kutsa and said: "They have sacrificed for me! Where has your curse gone?" "Who sacrificed for you?" "Suśravas." That Kutsa Aurava, with a fig-wood staff (*audumbarī*), cut off the head of Upagu Sauśravasa as he was singing as Udgātṛ. Suśravas said to Indra: "On your account indeed such a calamity has come upon me!" With this *Sāman* he raised him up (*samairayat*). That indeed was what he then desired. The *Sauśravasa* is a wish-granting *Sāman*; by it he secures his very desire.
+There is the *Sauśravasa* (*Sāman*). Upagu Sauśravasa was the *purohita* of Kutsa Aurava. Kutsa cursed whoever should sacrifice to Indra. Indra came to Suśravas and said: "Sacrifice for me, I am as it were hungry." He sacrificed for him. Indra, having eaten the sacrificial cake (*puroḍāśa*), came to Kutsa and said: "He has sacrificed to me! What has become of your curse?" "Who sacrificed for you?" "Suśravas." That Kutsa Aurava, with a fig-wood staff (*audumbarī*), cut off the head of Upagu Sauśravasa as he was singing as Udgātṛ. Suśravas said to Indra: "On your account indeed such a calamity has come upon me!" With this *Sāman* he raised him up (*samairayat*). That indeed was what he then desired. The *Sauśravasa* is a wish-granting *Sāman*; by it he secures his very desire.
 
 There is the *Vīṅka* (*Sāman*). Cyavana Dādhīca was dear to the Aśvins. He grew old. With this *Sāman* they rocked/plunged him in the waters (*vyaiṅkayatām*) and made him young again. That indeed was what those two then desired. The *Vīṅka* is a wish-granting *Sāman*; by it he secures his very desire. The *stoma* is specifically the twenty-four-versed one (*Caturviṃśa*), for splendour and sacred lustre.
 
@@ -607,7 +607,7 @@ With "That Indra we urge to strength," there is an Indra *stotra*. By the eighth
 
 ### Explanation
 
-After *Sāmaveda* 1224 (*Rigveda* 8.93.9), the text plays on *vājayāmasi* ("we strengthen/urge on"), stating that the gods fortified Indra on the eighth day in preparation for destroying evil on the ninth. It then begins the *Aindrāgna* *Ājya* with *Sāmaveda* 800 (*Rigveda* 8.38.10 / *KS* parallel).
+After *Sāmaveda* 1224 (*Rigveda* 8.93.9), the text plays on *vājayāmasi* ("we strengthen/urge on"), stating that the gods fortified Indra on the eighth day in preparation for destroying evil on the ninth. It then begins the *Aindrāgna* *Ājya* with *Sāmaveda* 800 (*Rigveda* 7.94.4).
 
 ## 14.47
 
@@ -641,7 +641,7 @@ Closing *Khaṇḍa* 14.8 after *Sāmaveda* 802 with the same *ugragādha* (dang
 
 ### Explanation
 
-This is the second verse of the opening Gāyatrī *tṛca* of the eighth day's *Mādhyandina Pavamāna* (*Sāmaveda* 1226 = *Rigveda* 9.51.2).
+This is the second verse of the opening Gāyatrī *tṛca* of the eighth day's *Mādhyandina Pavamāna* (*Sāmaveda* 1226 = *Rigveda* 9.51.3).
 
 ## 14.50
 
@@ -655,7 +655,7 @@ With "O Adhvaryu, pressed with the stones," there is a Gāyatrī, for the steady
 
 ### Explanation
 
-Following *Sāmaveda* 1227 (*Rigveda* 9.51.3), the text notes the Gāyatrī *dhṛti* in Triṣṭubh guise. It then gives the next *tṛca* opening with *Sāmaveda* 856 (*Rigveda* 9.107.14), in Kakubh/Satobṛhatī rhythm. (Note that the rubricated version at `14.77` and the *Śrautasūtras* also include the *Abhidyumna* Bṛhatī pair in the *Chandoma* midday/afternoon sets; here the unrubricated version passes straight to *abhi somāsa āyavaḥ*.)
+Following *Sāmaveda* 1227 (*Rigveda* 9.51.2), the text notes the Gāyatrī *dhṛti* in Triṣṭubh guise. It then gives the next *tṛca* opening with *Sāmaveda* 856 (*Rigveda* 9.107.14), in Kakubh/Satobṛhatī rhythm. (Note that the rubricated version at `14.77` and the *Śrautasūtras* also include the *Abhidyumna* Bṛhatī pair in the *Chandoma* midday/afternoon sets; here the unrubricated version passes straight to *abhi somāsa āyavaḥ*.)
 
 ## 14.51
 
@@ -669,7 +669,7 @@ With "Toward the intoxicating drink, the swift Soma drops"—*abhi* ("toward") i
 
 ### Explanation
 
-After *Sāmaveda* 857 (*Rigveda* 9.107.15), the Brāhmaṇa points out the dual keywords *abhi* (*Rathantara*) and *bṛhat* (*Bṛhat*), uniting both *Pṛṣṭha* melodies on the eighth day. It then opens the Jagatī *tṛca* with *Sāmaveda* 1228 (*Rigveda* 9.86.3).
+After *Sāmaveda* 857 (*Rigveda* 9.107.15), the Brāhmaṇa points out the dual keywords *abhi* (*Rathantara*) and *bṛhat* (*Bṛhat*), uniting both *Pṛṣṭha* melodies on the eighth day. It then opens the Jagatī *tṛca* with *Sāmaveda* 1228 (*Rigveda* 9.76.1).
 
 ## 14.52
 
@@ -679,7 +679,7 @@ After *Sāmaveda* 857 (*Rigveda* 9.107.15), the Brāhmaṇa points out the dual 
 
 ### Explanation
 
-This is the second verse of the Jagatī *tṛca* (*Sāmaveda* 1229 = *Rigveda* 9.86.2), depicting Soma as an armed warrior-charioteer.
+This is the second verse of the Jagatī *tṛca* (*Sāmaveda* 1229 = *Rigveda* 9.76.2), depicting Soma as an armed warrior-charioteer.
 
 ## 14.53
 
@@ -689,7 +689,7 @@ This is the second verse of the Jagatī *tṛca* (*Sāmaveda* 1229 = *Rigveda* 9
 
 ### Explanation
 
-This is the third verse of the Jagatī *tṛca* (*Sāmaveda* 1230 = *Rigveda* 9.86.4).
+This is the third verse of the Jagatī *tṛca* (*Sāmaveda* 1230 = *Rigveda* 9.76.3).
 
 ## 14.54
 
@@ -711,7 +711,7 @@ There is the *Aiṭata* (*Sāman*). Iṭan Kāvya by this straightway beheld the
 
 There is the *Sākamaśva* (*Sāman*); its *brāhmaṇa* is what has already been stated for the *Sākamaśva*. This they call the *Sāman* of the vital breaths/yoke-poles (*dhurām sāma*); the vital breaths (*prāṇāḥ*) are *dhuraḥ*, for the securing of the vital breaths.
 
-There is the *Vilambasauparṇa* (*Sāman*). This is the body/trunk (*ātman*) of the *Sauparṇas*, in that on the eighth day (it sits in the middle), while those two wings are on either side, namely on the seventh and ninth days. Like a bird, as it were, the inner trunk suspends/spreads out (*lambate*/*vilambate*) the two wings; because the inner trunk spreads out the two wings, therefore it is *Vilambasauparṇa*. For the attainment of the heavenly world the *Sauparṇa* is performed. For this is the second form, namely the *Chandomas* (in the *Vāmadevya* note). Cattle indeed are the *Vāmadevya*, cattle are the *Chandomas*; in cattle themselves he thereby unites cattle.
+There is the *Vilambasauparṇa* (*Sāman*). This is the body/trunk (*ātman*) of the *Sauparṇas*, in that on the eighth day (it sits in the middle), while those two wings are on either side, namely on the seventh and ninth days. The body hangs between the wings. Because it hangs suspended (*vilambate*) between them, the chant is called *Vilambasauparṇa*. For the attainment of the heavenly world the *Sauparṇa* is performed. For this is the second form, namely the *Chandomas* (in the *Vāmadevya* note). Cattle indeed are the *Vāmadevya*, cattle are the *Chandomas*; in cattle themselves he thereby unites cattle.
 
 There is the *Gāyatrapārśva* (*Sāman*). This day sank down; the gods stretched it out with the *Gāyatrapārśva*; therefore it is *Gāyatrapārśva*. The three-day period that fell apart—that they healed with these *Sāmans*: they lifted it up with the *Gāyatrapārśva*, stretched it together with the *Santani*, and put it right with the *Saṃkṛti*. Established firmly are the first two three-day periods, unestablished is this one; in that these very *Sāmans* are performed, it is for the firm establishment of this one.
 
@@ -865,7 +865,7 @@ With "Your dearest guest," the form of the *Ātithya* (guest-reception) itself i
 
 ### Explanation
 
-After *Sāmaveda* 1246 (*Rigveda* 8.84.3), the Brāhmaṇa links *preṣṭhaṃ vo atithim* to the hospitality motif (*Ātithya*) of the *Viśoviśīya* just preceding it. Then starts the second *Uktha* *tṛca* with *Sāmaveda* 1247 (*Rigveda* 8.98.7).
+After *Sāmaveda* 1246 (*Rigveda* 8.84.3), the Brāhmaṇa links *preṣṭhaṃ vo atithim* to the hospitality motif (*Ātithya*) of the *Viśoviśīya* just preceding it. Then starts the second *Uktha* *tṛca* with *Sāmaveda* 1247 (*Rigveda* 8.98.4).
 
 ## 14.63
 
@@ -875,7 +875,7 @@ After *Sāmaveda* 1246 (*Rigveda* 8.84.3), the Brāhmaṇa links *preṣṭhaṃ
 
 ### Explanation
 
-This is the second verse of the second *Uktha* *tṛca* (*Sāmaveda* 1248 = *Rigveda* 8.98.8).
+This is the second verse of the second *Uktha* *tṛca* (*Sāmaveda* 1248 = *Rigveda* 8.98.5).
 
 ## 14.64
 
@@ -889,7 +889,7 @@ With "Come hither to us, O Indra, dear"—this is for the securing of power (*in
 
 ### Explanation
 
-Following *Sāmaveda* 1249 (*Rigveda* 8.98.9), the text notes the securing of *indriya* and *vīrya*, and opens the third *Uktha* *tṛca* with *Sāmaveda* 1250 (*Rigveda* 1.11.4).
+Following *Sāmaveda* 1249 (*Rigveda* 8.98.6), the text notes the securing of *indriya* and *vīrya*, and opens the third *Uktha* *tṛca* with *Sāmaveda* 1250 (*Rigveda* 1.11.4).
 
 ## 14.65
 
@@ -934,7 +934,7 @@ Closing *Khaṇḍa* 14.12 and the unrubricated half of Chapter 14 after *Sāmav
 **14.1.9 Twenty-one-fold *stotrīya* (note):** They are two twelve-versed groups.
 **14.1.10 Twenty-one-fold *stotrīya* (note):** Twelve months make the year; thereby he lifts up the year itself to meet the preceding *Ṣaḍaha*, for equal-yoked pairing.
 **14.1.11 Twenty-one-fold *stotrīya* (note):** They become twenty-four: twenty-four half-months make the year; thereby he lifts up the year itself to meet the preceding *Ṣaḍaha*, for equal-yoked pairing.
-**14.1.12 Illustration of the 24-versed *stoma*:** Abhipratārin Kākṣaseni spoke thus to Dṛta Aindrota: "Those who reach the top of a great tree—what becomes of them from there? Those with wings fly forth; those without wings fall down."
+**14.1.12 Illustration of the 24-versed *stoma*:** “Dṛta Aindrota,” Abhipratārin Kākṣaseni asked, “what becomes of those who reach the top of a great tree?” “O king, those with wings fly away. Those without wings fall.”
 **14.1.13 Statement of winged and wingless:** Those who know are the winged ones; those who do not know are the wingless ones. Having made the Trivṛt and Pañcadaśa *stomas* their two wings, they go forward to the heavenly world.
 **14.1.14 Explicit 24-versed *stoma*:** The *stoma* is specifically the twenty-four-versed one, for splendour and sacred lustre.
 
@@ -951,7 +951,7 @@ Closing *Khaṇḍa* 14.12 and the unrubricated half of Chapter 14 after *Sāmav
 **14.2.3 Appropriateness of the triplet:** With "Vaiśvānara Agni born in *Ṛta*"—Vaiśvānara is Agni's dear abode; with his dear abode itself he indirectly attends upon him.
 **14.2.4 Second *Ājya-stotra*:** With "Sing forth for Mitra," there is the *Maitrāvaruṇa* *stotra* connected with Heaven and Earth; Heaven and Earth are indeed the dear abode of Mitra and Varuṇa; with their dear abode itself he indirectly attends upon them.
 **14.2.5 Praise of the third:** With "Come, O Indra of wondrous radiance," there is an *Ārbhava* chant belonging to Indra; the Ṛbhus are indeed Indra's dear abode; with his dear abode itself he indirectly attends upon him.
-**14.2.6 Prescription of the fourth *Ājya-stotra*:** With "Praise him who with his flame," there is an indistinctly addressed (*anirukta*) *stotra* belonging to Indra and Agni; in order not to injure the deities, he utters them indistinctly in the first half and leaves them indistinct in the latter half—so that the deities do not perish, the *stoma* is thus formed.
+**14.2.6 Prescription of the fourth *Ājya-stotra*:** The chant beginning “Praise him who with his flame” is for Indra and Agni. It opens without naming them (*anirukta*) to avoid offending the deities. In the latter part he gives their names so that the deities are not lost. The *stoma* concludes here.
 
 ### Explanation
 
@@ -1023,9 +1023,9 @@ Closing *Khaṇḍa* 14.12 and the unrubricated half of Chapter 14 after *Sāmav
 **14.5.10 Appropriateness of Jagatī by characteristic mark:** Being Gāyatrīs, they appear with the form of the Jagatī; therefore they are performed in the place of Jagatīs.
 **14.5.11 Prescription of another *Sāman*:** There is the *Gāyatra*; its *brāhmaṇa* is what has already been stated for the *Gāyatra*.
 **14.5.12 Extension of the *brāhmaṇa*:** There is the *Dakṣaṇidhana*.
-**14.5.13 Praise as being the cause of Brahman/strength:** Prajāpati emitted creatures; having been emitted, they hid/drooped away from him as if weak. Into them with this *Sāman*, with the word *dakṣāya*, he placed strength and manly vigour. In that this *Sāman* occurs, he places strength and manly vigour in himself.
+**14.5.13 Praise as being the cause of Brahman/strength:** Prajāpati created the creatures. Once created, they hid from him as though they were weak. Into them with this *Sāman*, with the word *dakṣāya*, he placed strength and manly vigour. In that this *Sāman* occurs, he places strength and manly vigour in himself.
 **14.5.14 Another *Sāman* in another triplet:** There is the *Śārkara*.
-**14.5.15 Cause of attaining all desires:** All beings praised Indra. He approached Śarkara, the dolphin-seer, and said: "Praise me!" Leaping forth into the waters, he said: "So far as this let me praise you." Thereupon he stirred up the rush of the waters, and thought himself inferior. He saw this *Sāman*, and with it he overtook the waters. That indeed was what he then desired. The *Śārkara* is a wish-granting *Sāman*; by it he secures his very desire.
+**14.5.15 Cause of attaining all desires:** All beings praised Indra. He approached Śarkara, the dolphin-seer, and said: "Praise me!" Leaping forth into the waters, he said: "So far as this let me praise you." He set the waters rushing and felt he had fallen behind. He saw this *Sāman* and with it caught up with the waters. That indeed was what he then desired. The *Śārkara* is a wish-granting *Sāman*; by it he secures his very desire.
 **14.5.16 Another *Sāman* in another triplet:** There is the *Plava*.
 **14.5.17 Ocean-nature of the *Dvādaśāha*:** "Those who enter upon the *Dvādaśāha* swim out into the ocean," they say; he who enters the ocean without a boat does not come up out of it. In that the *Plava* occurs, it is for the attainment of the heavenly world.
 **14.5.18 Quotation of the *nidhana*:** With "May we cross over all difficulties"—whatever is ill-sung or ill-recited among them, by this they cross over it.
@@ -1054,11 +1054,11 @@ Closing *Khaṇḍa* 14.12 and the unrubricated half of Chapter 14 after *Sāmav
 **14.6.1 First *stotrīya* triplet of the *Ukthas*:** "May the calf draw your mind hither"—cutoff, as it were, is this sacrificial stem, namely the *Ukthas*; what is thus (said) is for seamless continuity.
 **14.6.2 Second *Uktha-stotrīya* triplet:** "Bring unto us, O Indra"—these are full Kakubhs.
 **14.6.3 Avoidance of falling down (*apabhraṃśa*):** It is as it were a falling down when they pass from a greater *stoma* to a lesser *stoma*; in that these become full Kakubhs, it is in order not to fall down.
-**14.6.4 Third *Uktha-stotrīya* triplet:** "What wondrous gift, O Indra, is here, not given by you, O lord of the pressing-stones—that wealth, O finder of wealth, bring hither with both hands" (*Sāmaveda* 1172–1174 / *Rigveda* 5.39.1); by this he secures success (*rāddhi*).
+**14.6.4 Third *Uktha-stotrīya* triplet:** "O Indra, wielder of the pressing stone, whatever splendid bounty you have to give that I lack here, bring it to us with both hands, O finder of wealth." (*Sāmaveda* 1172–1174 / *Rigveda* 5.39.1); by this he secures success (*rāddhi*).
 **14.6.5 First *Uktha-Sāman*:** There is the *Vātsa*.
 **14.6.6 Means of attaining all desires:** There were Vatsa and Medhātithi, two Kāṇvas. Medhātithi reviled Vatsa, saying: "You are a non-Brahmin, the son of a Śūdra woman!" He said: "Let us walk through fire according to truth, whichever of us two is the greater Brahmin!" Vatsa walked through with the *Vātsa*, Medhātithi with the *Maidhātitha*. Not even a hair of him was singed. That indeed was what he then desired. The *Vātsa* is a wish-granting *Sāman*; by it he secures his very desire.
 **14.6.7 Second *Uktha-Sāman*:** There is the *Sauśravasa*.
-**14.6.8 Its praise:** Upagu Sauśravasa was the *purohita* of Kutsa Aurava. That Kutsa laid a curse: "May I not sacrifice to Indra!" Indra came to Suśravas and said: "Sacrifice for me, I am as it were hungry." He sacrificed for him. Indra, having eaten the sacrificial cake, came to Kutsa and said: "They have sacrificed for me! Where has your curse gone?" "Who sacrificed for you?" "Suśravas." That Kutsa Aurava, with a fig-wood staff, cut off the head of Upagu Sauśravasa as he was singing as Udgātṛ. Suśravas said to Indra: "On your account indeed such a calamity has come upon me!" With this *Sāman* he raised him up. That indeed was what he then desired. The *Sauśravasa* is a wish-granting *Sāman*; by it he secures his very desire.
+**14.6.8 Its praise:** Upagu Sauśravasa was the *purohita* of Kutsa Aurava. Kutsa cursed whoever should sacrifice to Indra. Indra came to Suśravas and said: "Sacrifice for me, I am as it were hungry." He sacrificed for him. Indra, having eaten the sacrificial cake, came to Kutsa and said: "He has sacrificed to me! What has become of your curse?" "Who sacrificed for you?" "Suśravas." That Kutsa Aurava, with a fig-wood staff, cut off the head of Upagu Sauśravasa as he was singing as Udgātṛ. Suśravas said to Indra: "On your account indeed such a calamity has come upon me!" With this *Sāman* he raised him up. That indeed was what he then desired. The *Sauśravasa* is a wish-granting *Sāman*; by it he secures his very desire.
 **14.6.9 Second (third) *Uktha-Sāman*:** There is the *Vīṅka*.
 **14.6.10 Its praise:** Cyavana Dādhīca was dear to the Aśvins. He grew old. With this *Sāman* they rocked/plunged him in the waters and made him young again. That indeed was what those two then desired. The *Vīṅka* is a wish-granting *Sāman*; by it he secures his very desire.
 **14.6.11 Prescription of the *stoma*-arrangement:** The *stoma* is specifically the twenty-four-versed one, for splendour and sacred lustre.
@@ -1126,7 +1126,7 @@ Closing *Khaṇḍa* 14.12 and the unrubricated half of Chapter 14 after *Sāmav
 **14.9.17 Extension of the *brāhmaṇa*:** There is the *Sākamaśva*; its *brāhmaṇa* is what has already been stated for the *Sākamaśva*.
 **14.9.18 Praise in another way:** This they call the *Sāman* of the vital breaths/yoke-poles; the vital breaths are *dhuraḥ*, for the securing of the vital breaths.
 **14.9.19 Indication of another *Sāman*:** There is the *Vilambasauparṇa*.
-**14.9.20 Praise in another way:** This is the trunk of the *Sauparṇas*, in that on the eighth day (it stands in the middle), while those two wings are on either side, namely on the seventh and ninth days. Like a bird, as it were, the inner trunk suspends the two wings; because the inner trunk spreads out the two wings, therefore it is *Vilambasauparṇa*.
+**14.9.20 Praise in another way:** This is the trunk of the *Sauparṇas*, in that on the eighth day (it stands in the middle), while those two wings are on either side, namely on the seventh and ninth days. The body hangs between the wings. Because it hangs suspended (*vilambate*) between them, the chant is called *Vilambasauparṇa*.
 **14.9.21 Praise in another way:** For the attainment of the heavenly world the *Sauparṇa* is performed.
 **14.9.22 Prescription of another *Sāman* in another triplet:** There is the *Vāmadevya* with two *hiṅkāras* (*dvihiṅkāraṃ vāmadevyam*), for the securing of food.
 **14.9.23 Connection completing the number eight:** For this is the second form, namely the *Chandomas*.

@@ -273,7 +273,7 @@ This structural header opens the second *prapāṭhaka* of the *Pūrvārcika*, b
 122. If I, O Indra, were sole lord of wealth like you, my praiser would have cattle as his companion.
 123. O Soma-pressers, run to press the ever-praised Soma for intoxication, for the hero, the champion.
 124. O Vasu, drink this pressed Soma-juice to a well-filled belly; fearing nothing, we have offered it to you.
-125. Up indeed above the famed, cloud-rich bull of manly deeds you rise to set, O Sun.
+125. O Sun, you rise towards the archer, the bull renowned for his bounty and heroic deeds.
 126. Whatever today, O *Vṛtra*-slayer, you have risen upon, O Sun—all that is in your power, O Indra.
 127. He who brought Turvaśa and Yadu safely from afar by good guidance—that Indra is our young friend.
 128. Let not the Sun bring us under hostile sway in the nights; with you as ally may we conquer that.
@@ -1340,11 +1340,11 @@ Corresponding to *Rigveda* 8.96.7 (*Triṣṭubh*), this narrative verse recalls
 
 ### Meaning
 
-Running among the many, the gray-haired one swallowed the Moon who was still young; behold the poetic wisdom of the god by his greatness—today he died, yet yesterday he breathed! (325)
+At the gathering of many, the grey-haired one swallowed the young wanderer as he ran. See the god’s skill in his greatness. Today he died, the very one who was here yesterday. (325)
 
 ### Explanation
 
-A striking cosmic riddle (*Rigveda* 10.55.5, *Triṣṭubh*), referring to the waning/new moon (*vidhu*) swallowed by the sun or night-sky before being reborn.
+A striking cosmic riddle (*Rigveda* 10.55.5, *Triṣṭubh*), plays on the contrast between youth and age. The wanderer (*vidhu*) may be the moon. The last words, *sa hyaḥ samāna*, leave the verb unstated.
 
 ## 5.112
 
@@ -2215,7 +2215,7 @@ To you, O lord of pressing stones, belongs irresistible strength, O thunderbolt-
 
 ### Explanation
 
-Corresponding to *Rigveda* 1.80.7 (*Paṅkti*), referring to Indra using his counter-magic (*māyayā*) to slay the deceptive *mṛga* (Vṛtra/Śuṣṇa).
+Corresponding to *Rigveda* 1.80.7 (*Paṅkti*), referring to Indra using his counter-magic (*māyayā*) to slay the deceptive *mṛga* (Vṛtra/Śuṣṇa). The reading “strength” follows *vīryam* in the parallel at Rigveda 1.80.7. Here the text has *vīkyam*.
 
 ## 5.199
 
@@ -3483,11 +3483,11 @@ Corresponding to *Rigveda* 9.97.10 (*Triṣṭubh*), *vṛjanasya rājā* ("king
 
 ### Meaning
 
-By this purification purify hither these treasures—let not Indra fail to pour in the lake! Speed forth! Whose speed even the red steed (or sun) like the wind—even Purumedha shall give a hero to the swift one! (541)
+With this stream cleanse these treasures. Flow clear, O drop, and race across the lake at Māṃścatva. Even the ruddy steed has the speed of the wind. May Purumedha too provide a man for the race. (541)
 
 ### Explanation
 
-In *Triṣṭubh* meter (*Rigveda* 9.97.52 / *Sāmaveda* variant), invoking Soma's wind-swift flow into Indra's lake (*saras*, the soma vat or Indra's belly).
+In *Triṣṭubh* meter (*Rigveda* 9.97.52 / *Sāmaveda* variant), the opening addresses the flowing Soma. This copy reads *indro* (“Indra”). The translation follows the vocative *indo* (“O drop”) in the repeated verse at 5.762 and in the Rigveda. Māṃścatva appears to be a name. The syntax of the second half is uncertain, particularly the connection of the steed with the runner.
 
 ## 5.326
 
@@ -3941,7 +3941,7 @@ Closing the *Chanda Ārcika* (*Pūrvārcika* proper, verse 585; *Rigveda* 9.108.
 591. Make this bull (enter) into me!
 592. As such, stream around for sacrificing Indra, for Varuṇa, for the Maruts, O finder of wide room!
 593. By this may we, striving to win, conquer all splendors of the noble and of mortals!
-594. I am the firstborn of *ṛta*, earlier than the gods, the navel of immortality! Whoever gives me away, he indeed protects me thus—I, as food, eat him who eats food!
+594. I am the firstborn of *ṛta*, earlier than the gods, the name of immortality! Whoever gives me away, he indeed protects me thus—I, as food, eat him who eats food!
 595. You upheld this bright milk among the black cows, the red cows, and the spotted cows!
 596. He has made the dawns to shine; the foremost dappled bull lows among the worlds, seeking booty; the wondrous-powered ones measured him by his craft, and the all-seeing Fathers placed the embryo!
 597. Indra indeed, with his two bay steeds, united, brought hither by speech—Indra, the golden thunderbolt-bearer!
@@ -3952,7 +3952,7 @@ Closing the *Chanda Ārcika* (*Pūrvārcika* proper, verse 585; *Rigveda* 9.108.
 
 ### Explanation
 
-`5.370` contains the second *daśati* of the *Āraṇyakārcika* (verses 586–601, ending with `iti dvitīyā daśatiḥ || 2 ||`), spanning verses to Indra, Varuṇa (*ud uttamaṃ varuṇa pāśam*, 589), Soma Pavamāna, Food/Brahman (*aham asmi prathamajā ṛtasya*, 594, from *Taittirīya Upaniṣad*/*Brāhmaṇa*), Vasiṣṭha's revelation of the *Rathantara* melody (599), and Vāyu (600).
+`5.370` contains the second *daśati* of the *Āraṇyakārcika* (verses 586–601, ending with `iti dvitīyā daśatiḥ || 2 ||`), spanning verses to Indra, Varuṇa (*ud uttamaṃ varuṇa pāśam*, 589), Soma Pavamāna, Food/Brahman (*aham asmi prathamajā ṛtasya*, 594, from *Taittirīya Upaniṣad*/*Brāhmaṇa*), Vasiṣṭha's revelation of the *Rathantara* melody (599), and Vāyu (600). Verse 594 reads *nāma*, “name”. The parallel at Taittiriya Upanishad 3.33 has a prolonged form of the word for “navel”.
 
 ## 5.371
 
@@ -7816,7 +7816,7 @@ Verse 2 of triplet 15 (*Rigveda* 1.4.2), praising Indra's Soma-joy as *godāḥ*
 
 ### Meaning
 
-(3) Then may we know the nearest of your good thoughts; do not pass us by, come hither! [Triplet 15 (`kau`); tally *dhā.* 11, *u* 1, *sva.* none.] (1) When, O Indra, you filled both worlds like the Dawn—a great one among great ones, sovereign of the peoples—the divine mother bore you, the auspicious mother bore you! [1090] (2) For like a long hook you bear your power, O counselor; with your foremost step, O Maghavan, you guided our vigor like an unborn/goat/driver—the divine mother bore you, the auspicious mother bore you!
+(3) Then may we know the nearest of your good thoughts; do not pass us by, come hither! [Triplet 15 (`kau`); tally *dhā.* 11, *u* 1, *sva.* none.] (1) When, O Indra, you filled both worlds like the Dawn—a great one among great ones, sovereign of the peoples—the divine mother bore you, the auspicious mother bore you! [1090] (2) You carry a spear like a long hook, wise one. With your forefoot, generous lord, you held it down as a goat holds down a branch. The divine mother bore you, the gracious mother bore you.
 
 ### Explanation
 
@@ -7916,31 +7916,31 @@ Verse 2 of triplet 20 (*Rigveda* 9.101.11 / variant), comparing curds-mixed Soma
 
 ### Meaning
 
-(3) Pressed out by the pressing-stones, shining upon the cow-hide, they have resounded round about with nourishment for us, finders of wealth! [Triplet 20 (`vā`); tally *dhā.* 10, *u* none, *sva.* 2.] (1) By this purification purify hither these treasures—let not Indra fail to pour in the lake! Speed forth! Whose speed even the red steed like the wind—even Purumedha shall give a hero to the swift one!
+(3) Pressed out by the pressing-stones, shining upon the cow-hide, they have resounded round about with nourishment for us, finders of wealth! [Triplet 20 (`vā`); tally *dhā.* 10, *u* none, *sva.* 2.] (1) With this stream cleanse these treasures. Flow clear, O drop, and race across the lake at Māṃścatva. Even the ruddy steed has the speed of the wind. May Purumedha too provide a man for the race.
 
 ### Explanation
 
-`5.762` contains verse 3 closing triplet 20 (*Rigveda* 9.101.12), mentioning the *gor adhi tvaci* ("cowhide" beneath the pressing-stones), the accent tally for triplet 21, and verse 1 opening triplet 21 (*Rigveda* 9.97.52, cf. `5.325`).
+`5.762` contains verse 3 closing triplet 20 (*Rigveda* 9.101.12), mentioning the *gor adhi tvaci* ("cowhide" beneath the pressing-stones), the accent tally for triplet 21, and verse 1 opening triplet 21 (*Rigveda* 9.97.52, cf. `5.325`). The name Māṃścatva and the difficult final comparison are discussed at 5.325.
 
 ## 5.763
 
 ### Meaning
 
-And for us by this purifying stream purify yourself at the famed, renowned ford; like a ripe tree, the unerring one shall shake down sixty thousand treasures for battle/delight! (2)
+Flow clear for us through this filter at the famed ford of the celebrated one. May Naiguta shower us with sixty thousand treasures for our delight, as one shakes ripe fruit from a tree. (2)
 
 ### Explanation
 
-Verse 2 of triplet 21 (*Rigveda* 9.97.53), likening Soma's abundance to sixty thousand treasures shaken from a fruit-laden tree (*vṛkṣaṃ na pakvam*).
+Verse 2 of triplet 21 (*Rigveda* 9.97.53), likening Soma's abundance to sixty thousand treasures shaken from a fruit-laden tree (*vṛkṣaṃ na pakvam*). Naiguta is taken here as the donor’s name. Compare the parallel at Rigveda 9.97.53.
 
 ## 5.764
 
 ### Meaning
 
-Great is the name of this bull in his strength, whether in the unfailing (vessel) or in the dapple or in the weapon; the unerring ones put to sleep and melted away the godless foes afar, O unconscious/blazing ones! (3) [Triplet 21 (`ki`).]
+These two great powers of his have the bull’s name, whether in Māṃścatva, in Pṛśana or in Vadhatra. Niguta lulled them to sleep and made them melt away. Heedless one, you drove the enemies far off. (3) [Triplet 21 (`ki`).]
 
 ### Explanation
 
-Verse 3 closing triplet 21 (*Rigveda* 9.97.54), celebrating the triumphant power of Soma's name against godless enemies.
+Verse 3 closing triplet 21 (*Rigveda* 9.97.54), contains several uncertain names. The dual form *śūṣe* suggests two powers. The speaker appears to turn from a report about Niguta to a direct address. The identity of the addressee is uncertain.
 
 ## 5.765
 
@@ -9806,11 +9806,11 @@ Verse 2 of triplet 17 (*Rigveda* 9.106.8), affirming that Soma's *udaprutaḥ* (
 
 ### Meaning
 
-(2) The five self-glorious friends bathe him, pressed by the stones—Indra's dear, desirable one, the waves bathing him! [1330] (3) For Indra, O Soma, to drink, *Vṛtra*-slayer, you are poured around—for the bounteous man and for the hero sitting in the assembly! [Triplet 18 (`jī`); tally *dhā.* 22, *u* 3, *sva.* 4.] (1) Purify yourself, O Soma, for great skill, like a washed prize-winning steed for wealth!
+(2) Twice five friends bathe him in waves. Struck by the pressing stone, he shines with his own glory, dear to Indra and much desired. [1330] (3) For Indra, O Soma, to drink, *Vṛtra*-slayer, you are poured around—for the bounteous man and for the hero sitting in the assembly! [Triplet 18 (`jī`); tally *dhā.* 22, *u* 3, *sva.* 4.] (1) Purify yourself, O Soma, for great skill, like a washed prize-winning steed for wealth!
 
 ### Explanation
 
-`5.951` contains verses 2–3 closing triplet 18 (*Rigveda* 9.98.8 / 9.98.10, cumulative verse 1330), the accent tally for triplet 19, and verse 1 opening triplet 19 (*Rigveda* 9.109.10, cf. `5.215`).
+`5.951` contains verses 2–3 closing triplet 18 (*Rigveda* 9.98.6 and 9.98.10, cumulative verse 1330), the accent tally for triplet 19, and verse 1 opening triplet 19 (*Rigveda* 9.109.10, cf. `5.215`). The opening *dviuyaṃ pañca* is read with *dvir yaṃ pañca* in Rigveda 9.98.6. The ten friends appear to be the fingers of the two hands. The Rigveda calls them sisters.
 
 ## 5.952
 
@@ -10286,11 +10286,11 @@ Verse 2 of triplet 3 (*Rigveda* 9.101.14), combining domestic and amorous simile
 
 ### Meaning
 
-(2) Never do you seek a rich man for friendship—they swell/drink with wine-swollen insolence; when you make a battle-roar and gather (warriors), then you are invoked like a father! [Strophe 4 (`pi`), verse 1390; tally *dhā.* 15, *u* 1, *sva.* 3.] (1) Yoked to your golden chariot in a hundred, a thousand, let your long-maned bay steeds, yoked by *brahman*, bear you hither for the Soma-drinking, O Indra!
+(2) You find no rich man willing to be your friend. The liquor drinkers mock you. When you raise the battle cry and muster the warriors, they call on you as they would a father. [Strophe 4 (`pi`), verse 1390; tally *dhā.* 15, *u* 1, *sva.* 3.] (1) Yoked to your golden chariot in a hundred, a thousand, let your long-maned bay steeds, yoked by *brahman*, bear you hither for the Soma-drinking, O Indra!
 
 ### Explanation
 
-`5.999` contains verse 2 closing strophe 4 (*Rigveda* 8.21.14, famously declaring that Indra scorns arrogant wealthy men and answers the cry of the needy like a father, cumulative verse 1390), the accent tally for triplet 5, and verse 1 opening triplet 5 (*Rigveda* 8.1.24, cf. `5.30`).
+`5.999` contains verse 2 closing strophe 4 (*Rigveda* 8.21.14, where the men who mock Indra call on him in battle, cumulative verse 1390), the accent tally for triplet 5, and verse 1 opening triplet 5 (*Rigveda* 8.1.24, cf. `5.30`).
 
 ## 5.1000
 
@@ -10436,7 +10436,7 @@ Verse 2 of triplet 11 (*Rigveda* 9.90.3), attributing warrior prowess (*tigmāyu
 
 ### Meaning
 
-(3) Making wide pastures and fearlessness, in united (streams) purify abundance for us; seeking to win waters, dawns, and heaven, you have neighed aloud great prizes for us! [Triplet 11 (`5`), verse 1410; tally *dhā.* 30, *u* 1, *sva.* 6.] (1) You, O Indra, are glorious, eager for Soma-dregs, lord of might; you alone strike down irresistible *Vṛtras*, unvanquished from of old, upholder of the peoples!
+(3) Making wide pastures and fearlessness, in united (streams) purify abundance for us; seeking to win waters, dawns, sunlight and cattle, you have neighed aloud great prizes for us! [Triplet 11 (`5`), verse 1410; tally *dhā.* 30, *u* 1, *sva.* 6.] (1) You, O Indra, are glorious, eager for Soma-dregs, lord of might; you alone strike down irresistible *Vṛtras*, unvanquished from of old, upholder of the peoples!
 
 ### Explanation
 
@@ -10766,11 +10766,11 @@ Verse 5 of *stotra* 3 (*Rigveda* 9.11.8), praising Soma as *manaś cin manasas p
 
 ### Meaning
 
-(6) O Pavamāna Soma, bestow hero-rich wealth upon us, with Indra, Indra as our ally! [Strophe 3 (`yū`); tally *dhā.* 32, *u* none, *sva.* 6.] (1) Up indeed above the famed, cloud-rich bull of manly deeds you rise to set, O Sun! [1450] (2) Who shattered nine and ninety strongholds by the might of his two arms, and as *Vṛtra*-slayer slew the serpent (*Ahi*)!
+(6) O Pavamāna Soma, bestow hero-rich wealth upon us, with Indra, Indra as our ally! [Strophe 3 (`yū`); tally *dhā.* 32, *u* none, *sva.* 6.] (1) O Sun, you rise towards the archer, the bull renowned for his bounty and heroic deeds. [1450] (2) Who shattered nine and ninety strongholds by the might of his two arms, and as *Vṛtra*-slayer slew the serpent (*Ahi*)!
 
 ### Explanation
 
-`5.1047` contains verse 6 closing *stotra* 3 (*Rigveda* 9.11.9), the accent tally for triplet 4, and verses 1–2 of triplet 4 (*Rigveda* 8.93.4 / 8.93.2, cf. `5.15.125`, cumulative verse 1450), celebrating Indra's triumph over ninety-nine fortresses and Vṛtra.
+`5.1047` contains verse 6 closing *stotra* 3 (*Rigveda* 9.11.9), the accent tally for triplet 4, and verses 1–2 of triplet 4 (*Rigveda* 8.93.4 / 8.93.2, compare verse 125 in `5.15`, cumulative verse 1450), celebrating Indra's triumph over ninety-nine fortresses and Vṛtra.
 
 ## 5.1048
 
@@ -11173,21 +11173,21 @@ Give us a share in the highest, in the middle prizes; grant us a share of the ne
 
 [Accent tally: *dhā.* 16 | *u.* 2 | *sva.* 6] I have received from my father the wisdom of cosmic order (*ṛta*); I have been born like the sun! (1)
 
+(1500) With ancient birth I adorn songs like *Kaṇva*, through which *Indra* indeed receives vigor. (2)
+
 ### Explanation
 
-Closes triplet 4 (*Rigveda* 8.19.18 / *SV* variant) and opens triplet 5 (*Rigveda* 8.6.10, attributed to *Vatsa Kāṇva*), where the *ṛṣi* declares his solar rebirth through inherited insight into *ṛta*.
+Closes triplet 4 (*Rigveda* 8.19.18 / *SV* variant) and opens triplet 5 (*Rigveda* 8.6.10, attributed to *Vatsa Kāṇva*), where the *ṛṣi* declares his solar rebirth through inherited insight into *ṛta*. The next verse recalls how Kaṇva adorned songs and how Indra gained strength through them.
 
 ## 5.1086
 
 ### Meaning
 
-(1500) With ancient birth I adorn songs like *Kaṇva*, through which *Indra* indeed receives vigor. (2)
-
 Whether the seers have not praised you, O *Indra*, or whether they have praised you—grow great through my praise alone, well-praised! (3)
 
 ### Explanation
 
-Verses 2–3 of triplet 5 (*Rigveda* 8.6.11–12), continuing the *Kaṇva* lineage's assertion that their ancestral *gāyatrī* songs directly augment *Indra*'s strength.
+In the final verse of triplet 5 the poet asks Indra to grow through his song, whatever other seers may have sung.
 
 ## 5.1087
 
@@ -11325,21 +11325,21 @@ Verse 2 of triplet 12 (*Rigveda* 9.66.20), calling *Agni* the *pāñcajanya* *pu
 
 O *Agni*, purify yourself, of good works, bestowing upon us luster, manly strength, wealth, and thriving in me! (3)
 
+[Accent tally: *dhā.* 10 | *u.* 2 | *sva.* 1] (1520) O purifying *Agni*, with your radiant, joyous tongue, O god, bring the gods hither and offer worship! (1)
+
 ### Explanation
 
-Verse 3 of triplet 12 (*Rigveda* 9.66.21), a concise prayer to *Agni Pavamāna* for radiance, progeny, and material prosperity.
+Verse 3 of triplet 12 (*Rigveda* 9.66.21), a concise prayer to *Agni Pavamāna* for radiance, progeny, and material prosperity. Triplet 13 begins with a request that Agni use his bright tongue to bring the gods.
 
 ## 5.1100
 
 ### Meaning
 
-[Accent tally: *dhā.* 10 | *u.* 2 | *sva.* 1] (1520) O purifying *Agni*, with your radiant, joyous tongue, O god, bring the gods hither and offer worship! (1)
-
 As such, gleaming with ghee, we implore you, O wondrous-rayed one, seeing the sun: convey the gods to the sacrificial feast! (2)
 
 ### Explanation
 
-Opening two verses of triplet 13 (*Rigveda* 5.26.1–2), invoking *Agni Pāvaka* ("purifying") to summon the gods to the sacrificial banquet.
+Verse 2 of triplet 13 calls on Agni, glistening with ghee, to bring the gods to the feast.
 
 ## 5.1101
 
@@ -11533,21 +11533,21 @@ Verse 2 of triplet 3 (*Rigveda* 8.43.10 / *SV* variant), offering the ghee-fille
 
 The joyous *Hotṛ*, the *Ṛtvij* priest, wondrous-rayed, rich in light—I praise *Agni*; may he hear! (3)
 
+[Accent tally: *dhā.* 6 | *u.* none | *sva.* 1] Protect us, O *Agni*, with one; protect us also with a second; protect us with three songs, O lord of nourishment; protect us with four, O good one! (1)
+
 ### Explanation
 
-Verse 3 of triplet 3 (*Rigveda* 8.43.20 / *SV* variant), naming *Agni*'s priestly titles (*hotṛ*, *ṛtvij*) and luminous epithets (*citrabhānu*, *vibhāvasu*).
+Verse 3 of triplet 3 (*Rigveda* 8.43.20 / *SV* variant), naming *Agni*'s priestly titles (*hotṛ*, *ṛtvij*) and luminous epithets (*citrabhānu*, *vibhāvasu*). Triplet 4 opens by asking Agni for protection with one song, then two, three and four.
 
 ## 5.1120
 
 ### Meaning
 
-[Accent tally: *dhā.* 6 | *u.* none | *sva.* 1] Protect us, O *Agni*, with one; protect us also with a second; protect us with three songs, O lord of nourishment; protect us with four, O good one! (1)
-
 Protect us from every demon (*rakṣas*) and from the niggardly foe; speed us forward in contests! For you indeed, nearest for divine worship, our kinsman, we approach for growth! (2)
 
 ### Explanation
 
-Triplet 4 (two *Bṛhatī*/*Satobṛhatī* stanzas, *Rigveda* 8.60.9–10 / *SV* variant), invoking *Agni*'s stepped protection through one, two, three, and four ritual chants against *rakṣas* demons and hostile rivals (*arāvṇaḥ*).
+The next verse asks for protection against demons and those who withhold gifts. The singers approach Agni as their nearest kinsman.
 
 ## 5.1121
 
@@ -11589,33 +11589,33 @@ With whose mind may we offer sacrifice, O child of might? What indeed may I utte
 
 (1550) Then surely make for us all good dwellings—make our songs rich in prizes and wealth! (3)
 
+[Accent tally: *dhā.* 18 | *u.* 1 | *sva.* 1] Come hither, O *Agni*, with the fires; we choose you as *Hotṛ*! Let the outstretched, oblation-bearing ladle anoint you, best sacrificer, to sit upon the sacred grass! (1)
+
 ### Explanation
 
-Verses 2–3 of triplet 6 (*Rigveda* 8.84.5–6), asking *Agni* to guide the poet's mental offering and grant secure settlements (*sukṣiti*) and prosperity.
+Verses 2–3 of triplet 6 (*Rigveda* 8.84.5–6), asking *Agni* to guide the poet's mental offering and grant secure settlements (*sukṣiti*) and prosperity. The opening of group 7 chooses Agni as invoking priest and asks that he take his seat on the ritual grass.
 
 ## 5.1125
 
 ### Meaning
 
-[Accent tally: *dhā.* 18 | *u.* 1 | *sva.* 1] Come hither, O *Agni*, with the fires; we choose you as *Hotṛ*! Let the outstretched, oblation-bearing ladle anoint you, best sacrificer, to sit upon the sacred grass! (1)
-
 For toward you, O son of strength, descendant of *Aṅgiras*, the ladles move at the rite; we implore the son of strength, ghee-haired *Agni*, primeval in sacrifices! (2)
+
+[Accent tally: *dhā.* 17 | *u.* none | *sva.* 2] Toward our *Agni* of keen flame let our songs go, fair to behold; toward him with homage let the sacrifices go, to him rich in wealth, praised by many, for aid! (1)
 
 ### Explanation
 
-The two-verse *pragātha* triplet 7 (*Rigveda* 8.60.1–2), calling *Agni* ("ghee-haired", *ghṛtakeśa*) to take his seat upon the *barhis* grass as the sacrificial ladles approach him.
+The singers call on Agni as the ladles approach him. They then turn to the sharp-flamed god for help at the start of group 8.
 
 ## 5.1126
 
 ### Meaning
 
-[Accent tally: *dhā.* 17 | *u.* none | *sva.* 2] Toward our *Agni* of keen flame let our songs go, fair to behold; toward him with homage let the sacrifices go, to him rich in wealth, praised by many, for aid! (1)
-
 *Agni*, son of strength, *Jātavedas*, for the giving of desirable boons—who by twofold birth became immortal among mortals, the most joyous *Hotṛ* in the settlement! (2)
 
 ### Explanation
 
-The two-verse *pragātha* triplet 8 (*Rigveda* 8.71.10–11 / *SV* variant), praising *Agni Jātavedas* as the immortal twice-born priest stationed in human settlements.
+The second verse of group 8 describes Agni as the immortal priest among mortals. His twofold birth places him in the human settlement.
 
 ## 5.1127
 
@@ -11655,21 +11655,21 @@ Closes triplet 9 (*Rigveda* 3.11.6) and opens triplet 10 (*Rigveda* 6.2.4 / *SV*
 
 (1560) Put on an auspicious mind in the shattering of obstructions, whereby in battles you may prevail; slacken the firm bows of the many defiant foes—may we conquer for your aid! (2)
 
+[Accent tally: *dhā.* 4 | *u.* none | *sva.* 3] O *Agni*, ruler of cattle-wealth, child of strength, O *Jātavedas*, grant us great renown! (1)
+
 ### Explanation
 
-Verse 2 of triplet 10 (*Rigveda* 8.19.20 / *SV* variant), invoking *Agni* as a war-patron to unstring enemy bows (*ava sthirā tanuhi*) in battle.
+Verse 2 of triplet 10 (*Rigveda* 8.19.20 / *SV* variant), invoking *Agni* as a war-patron to unstring enemy bows (*ava sthirā tanuhi*) in battle. The opening of triplet 11 asks the lord of cattle-rich prizes for renown.
 
 ## 5.1131
 
 ### Meaning
 
-[Accent tally: *dhā.* 4 | *u.* none | *sva.* 3] O *Agni*, ruler of cattle-wealth, child of strength, O *Jātavedas*, grant us great renown! (1)
-
 Kindled, the wealth-giving sage *Agni*, worthy of praise with song—shine richly for us, O many-faced one! (2)
 
 ### Explanation
 
-First two verses of triplet 11 (*Rigveda* 1.79.4–5), asking *Agni Jātavedas* for fame and shining abundance.
+The second verse asks the kindled Agni to shine abundantly for the singers.
 
 ## 5.1132
 
@@ -11707,21 +11707,21 @@ Verse 2 of triplet 12 (*Rigveda* 5.3.2 / *SV* variant), comparing *Agni* as reci
 
 Most praiseworthy *Jātavedas*, who, when the divine service is raised up, sent the oblations to heaven! (3)
 
+[Accent tally: *dhā.* 13 | *u.* 1 | *sva.* 2] With kindling wood and song I praise the kindled *Agni*, pure, purifying, placed first and steadfast at the rite; the inspired *Hotṛ*, bestowing many boons, guileless—the sage *Jātavedas* we implore for favor! (1)
+
 ### Explanation
 
-Verse 3 of triplet 12 (*Rigveda* 8.74.4 / *SV* variant), summarizing *Agni*'s function of carrying sacrificial offerings upward to heaven.
+Verse 3 of triplet 12 (*Rigveda* 8.74.4 / *SV* variant), summarizing *Agni*'s function of carrying sacrificial offerings upward to heaven. The next hymn opens with the kindling of Agni. Fuel and song accompany the request for his favour.
 
 ## 5.1136
 
 ### Meaning
 
-[Accent tally: *dhā.* 13 | *u.* 1 | *sva.* 2] With kindling wood and song I praise the kindled *Agni*, pure, purifying, placed first and steadfast at the rite; the inspired *Hotṛ*, bestowing many boons, guileless—the sage *Jātavedas* we implore for favor! (1)
-
 Immortal messenger, O *Agni*, age after age, oblation-bearer they established you, praiseworthy guardian; gods and mortals have sat down with homage before the watchful, all-pervading lord of the clans! (2)
 
 ### Explanation
 
-First two *Jagatī* verses of triplet 13 (*Rigveda* 10.21.1 / 1.12.1 / *SV* variants, paralleling *Rigveda* 6.15.7–8), praising *Agni* as the enduring messenger appointed across all ages (*yuge yuge*) by both gods and mortals.
+The second verse calls Agni the messenger appointed in age after age. Gods and mortals honour him as their vigilant guardian.
 
 ## 5.1137
 
@@ -11833,33 +11833,33 @@ Closes hymn 2 (*Rigveda* 3.12.8, highlighting *Indra*-*Agni*'s shared *aptūrya*
 
 You are the increaser of the horse, the abundant maker of cattle, a golden spring, O god! None can neglect your giving; whatever I ask of you, bring that! (2)
 
+[Accent tally: *dhā.* 17 | *u.* 1 | *sva.* 5] (1580) Come hither for the worshiper; find a share for the winning of wealth! Rain down, O *Maghavan*, for cattle-seeking; rain down, O *Indra*, for horse-seeking! (1)
+
 ### Explanation
 
-Verse 2 of triplet 3 (*Rigveda* 8.61.6), calling *Indra* a golden wellspring (*utso hiraṇyayaḥ*) supplying horses and cattle.
+Verse 2 of triplet 3 (*Rigveda* 8.61.6), calling *Indra* a golden wellspring (*utso hiraṇyayaḥ*) supplying horses and cattle. The next group opens with a call to Indra for cattle and horses.
 
 ## 5.1148
 
 ### Meaning
 
-[Accent tally: *dhā.* 17 | *u.* 1 | *sva.* 5] (1580) Come hither for the worshiper; find a share for the winning of wealth! Rain down, O *Maghavan*, for cattle-seeking; rain down, O *Indra*, for horse-seeking! (1)
-
 You have made many thousands and hundreds of herds for giving to the great one; with priest-words we have drawn *Indra*, the stronghold-shatterer (*Purandara*), singing for aid! (2)
+
+[Accent tally: *dhā.* 15 | *u.* 2 | *sva.* none] Who portions out all treasures, the joyous *Hotṛ* of peoples—like the first bowls of the generous patron, let praises go forth to this *Agni*! (1)
 
 ### Explanation
 
-The two-verse triplet 4 (*Rigveda* 8.61.7–8), urging *Indra Purandara* to pour down wealth of cows and horses in response to the priests' chants.
+The singers draw Indra to them by song. The invocation of Agni that follows compares the first hymns to bowls offered at the rite.
 
 ## 5.1149
 
 ### Meaning
 
-[Accent tally: *dhā.* 15 | *u.* 2 | *sva.* none] Who portions out all treasures, the joyous *Hotṛ* of peoples—like the first bowls of the generous patron, let praises go forth to this *Agni*! (1)
-
 Like a chariot-steed, the generous gods-devoted ones groom him with songs; across both children and grandchildren, O wondrous lord of clans, carry across the bounty of the patrons! (2)
 
 ### Explanation
 
-The two-verse *pragātha* triplet 5 (*Rigveda* 8.103.6–7), comparing hymns directed to *Agni* to grooming a chariot horse and praying that patronal wealth endure through generations.
+The singers groom Agni with songs as they would a chariot horse. They ask him to carry the patrons’ bounty across generations.
 
 ## 5.1150
 
@@ -11867,13 +11867,13 @@ The two-verse *pragātha* triplet 5 (*Rigveda* 8.103.6–7), comparing hymns dir
 
 Hear this call of mine, O *Varuṇa*, and show mercy today; longing for aid, I call upon you! (1)
 
-[Accent tally: *dhā.* 5 | *u.* none | *sva.* 1] With what aid do you delight toward us, O bull? With what aid do you bring to your singers? (1/7)
+[Accent tally: *dhā.* 5 | *u.* none | *sva.* 1] With what aid do you delight toward us, O bull? With what aid do you bring to your singers? (7)
 
 [Accent tally: *dhā.* 2 | *u.* none | *sva.* 1] *Indra* alone at the divine service, *Indra* when the sacrifice proceeds; in battle-clashes our poets invoke *Indra*, *Indra* for the winning of booty! (1)
 
 ### Explanation
 
-This entry gathers two single-verse *tṛcas*—triplet 6 (*Rigveda* 1.25.19, a direct plea to *Varuṇa* for mercy) and triplet 7 (*Rigveda* 4.31.1, asking *Indra* how he will aid)—followed by the opening verse of triplet 8 (*Rigveda* 8.3.5 / *SV* variant), declaring *Indra* sole focus of ritual and battle invocations.
+This entry gathers two single verses from group 6 (*Rigveda* 1.25.19, a direct plea to *Varuṇa* for mercy) and group 7 (*Rigveda* 4.31.1, asking *Indra* how he will aid)—followed by the opening verse of triplet 8 (*Rigveda* 8.3.5 / *SV* variant), declaring *Indra* sole focus of ritual and battle invocations. The single stanza of group 7 bears the number 7 in the source.
 
 ## 5.1151
 
@@ -11893,21 +11893,21 @@ Verse 2 of triplet 8 (*Rigveda* 8.3.6), celebrating *Indra*'s cosmogonic deeds o
 
 [Accent tally: *dhā.* 9 | *u.* none | *sva.* 2] With this golden radiance, purifying himself, he crosses all hostilities with his companions, like the sun with his companions; the stream of him who reaches the height shines, the ruddy bay purifying himself, when you encompass all forms with the chanters, with the seven-mouthed chanters! (1)
 
+(1590) Toward the eastern direction he goes, observant; with reins he marshals his fair-looking chariot, his divine fair-looking chariot. The hymns of manly strength have come, gladdening *Indra* for victory—when you and the *vajra* are unshaken, unshaken in battle-clashes! (2)
+
 ### Explanation
 
-Contains the single-verse triplet 9 (*Rigveda* 10.81.6, the celebrated *Viśvakarman* verse bidding the All-Maker offer himself and confound rivals) and opens triplet 10 (*Rigveda* 9.111.1, in complex *Atyaṣṭi*/*Atiśakvarī* rhythm praising *Soma* accompanied by the seven-mouthed *Aṅgiras* singers).
+Contains the single-verse triplet 9 (*Rigveda* 10.81.6, the celebrated *Viśvakarman* verse bidding the All-Maker offer himself and confound rivals) and opens triplet 10 (*Rigveda* 9.111.1, in complex *Atyaṣṭi*/*Atiśakvarī* rhythm praising *Soma* accompanied by the seven-mouthed *Aṅgiras* singers). The second verse of triplet 10 turns eastward with the chariot. The hymns stir Indra to victory.
 
 ## 5.1153
 
 ### Meaning
 
-(1590) Toward the eastern direction he goes, observant; with reins he marshals his fair-looking chariot, his divine fair-looking chariot. The hymns of manly strength have come, gladdening *Indra* for victory—when you and the *vajra* are unshaken, unshaken in battle-clashes! (2)
-
 You indeed found that hidden treasure of the *Paṇis*; you adorn yourself with the mothers in your own house, in the house through thoughts of cosmic order (*ṛta*). Like a *sāman* chant from afar is that where thoughts take delight; with threefold ruddy drops he takes vital strength, shining he takes vital strength! (3)
 
 ### Explanation
 
-Verses 2–3 of triplet 10 (*Rigveda* 9.111.2–3), linking *Soma*'s victorious progress and the recovery of the *Paṇis*' hidden cattle/wealth directly to the delight of the *Sāman* melody sung from afar.
+The closing verse recalls the wealth hidden by the Paṇis and compares the delight of inspired thought to a chant heard from afar.
 
 ## 5.1154
 
@@ -11927,21 +11927,21 @@ Find the fulfillment of the desire of him who toils, O men, who sweats—of him 
 
 [Accent tally: *dhā.* 3 | *u.* none | *sva.* none] Let those who are the sons of the immortal listen to our songs; let them be very gracious to us! (1)
 
+[Accent tally: *dhā.* 5 | *u.* none | *sva.* 1] Forth to you two, great Heaven and Earth, we bring high praise—to the pure ones, for acclaim! (1)
+
 ### Explanation
 
-Two consecutive single-verse *tṛcas*: triplet 12 (*Rigveda* 8.61.4 / *SV* variant, urging fulfillment of the zealous sacrificer's wish) and triplet 13 (*Rigveda* 6.52.9, calling on all the gods, "sons of immortality", to hear kindly).
+Two consecutive single-verse *tṛcas*: triplet 12 (*Rigveda* 8.61.4 / *SV* variant, urging fulfillment of the zealous sacrificer's wish) and triplet 13 (*Rigveda* 6.52.9, calling on all the gods, "sons of immortality", to hear kindly). The next group opens with praise of Heaven and Earth together.
 
 ## 5.1156
 
 ### Meaning
 
-[Accent tally: *dhā.* 5 | *u.* none | *sva.* 1] Forth to you two, great Heaven and Earth, we bring high praise—to the pure ones, for acclaim! (1)
-
 Purifying each other by your own bodies, by your own skill you rule; from of old you uphold cosmic order (*ṛta*)! (2)
 
 ### Explanation
 
-First two verses of triplet 14 (*Rigveda* 1.159.1–2 / *SV* variant), praising *Dyāvāpṛthivī* (Heaven and Earth) as mutually purifying upholders of *ṛta*.
+The pair purify each other and uphold cosmic order through their own skill.
 
 ## 5.1157
 
@@ -11963,21 +11963,21 @@ Lord of praise-gifts (*stotrarādhānām pati*), hero borne by songs (*girvāha*
 
 (1600) Stand upright for our aid in this contest, O *Śatakratu*; let us confer together in others as well! (3)
 
+[Accent tally: *dhā.* 16 | *u.* none | *sva.* 1] Like cows into a well-trough, great are the bounteous gifts of the sacrifice—both ears made of gold! (1)
+
 ### Explanation
 
-Verses 2–3 of triplet 15 (*Rigveda* 1.30.5–6), appealing to *Indra* as *girvāha* ("carried by hymns") for present and future victory.
+Verses 2–3 of triplet 15 (*Rigveda* 1.30.5–6), appealing to *Indra* as *girvāha* ("carried by hymns") for present and future victory. The next group introduces the well and its vessel with two golden ears.
 
 ## 5.1159
 
 ### Meaning
 
-[Accent tally: *dhā.* 16 | *u.* none | *sva.* 1] Like cows into a well-trough, great are the bounteous gifts of the sacrifice—both ears made of gold! (1)
-
 Right onto the *āram* (mortar/spoke) the pressing stones poured the honey into the lotus-bowl at the emptying of the pit! (2)
 
 ### Explanation
 
-First two verses of triplet 16 (*Rigveda* 1.105.7 / 10.101.5 / *SV* variants), employing ritual well-water and golden-eared vessel imagery for the abundant pouring of *Soma* pressed by the stones (*adrayaḥ*).
+The pressing stones and the emptying of the well evoke the pouring of sweet Soma into a bowl.
 
 ## 5.1160
 
@@ -12005,21 +12005,21 @@ Opening verse of triplet 17 (*Rigveda* 8.45.27), affirming confidence in *Indra*
 
 Along his left flank the bull has roared; the giver is not angry at him! Cows mingled with bee-honey—come swiftly, run, and drink! (2)
 
+[Accent tally: *dhā.* 10 | *u.* none | *sva.* 4] Let these songs of mine increase you, O rich in wealth—songs of purifying hue, pure, inspired, which have shouted aloud with praises! (1)
+
 ### Explanation
 
-Verse 2 of triplet 17 (*Rigveda* 8.45.28 / *SV* variant), blending battle/bull imagery with an urgent call for *Indra* to drink *Soma* mixed with milk and honey.
+Verse 2 of triplet 17 (*Rigveda* 8.45.28 / *SV* variant), blending battle/bull imagery with an urgent call for *Indra* to drink *Soma* mixed with milk and honey. The opening of group 18 asks that the singer’s own songs strengthen Indra.
 
 ## 5.1163
 
 ### Meaning
 
-[Accent tally: *dhā.* 10 | *u.* none | *sva.* 4] Let these songs of mine increase you, O rich in wealth—songs of purifying hue, pure, inspired, which have shouted aloud with praises! (1)
-
 He, made strong by a thousand seers, has spread out like the sea; true is this greatness of his, his might is praised at sacrifices in the sovereignty of the inspired poets! (2)
 
 ### Explanation
 
-The two-verse triplet 18 (*Rigveda* 8.3.3–4), comparing *Indra*, magnified by thousands of *ṛṣis*, to an expanding ocean in the realm of poetic sovereignty (*viprarājya*).
+Indra’s expanding might is compared to the ocean. The singer celebrates that power at the sacrifice.
 
 ## 5.1164
 
@@ -12037,21 +12037,21 @@ Opening verse of triplet 19 (*Rigveda* 8.51.9 *Vālakhilya*), stating that all w
 
 Swift, honey-sweet, ghee-dripping praise-song the poets have chanted; among us wealth has spread, manly might—among us are the sounding *Soma* drops! (2)
 
+[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 1] (1610) Rich in cows, O drop (*indu*), rich in horses, pressed, of good skill, like a winner of prizes—maintain a pure hue upon our cattle! (1)
+
 ### Explanation
 
-Verse 2 of triplet 19 (*Rigveda* 8.51.10 *Vālakhilya*), declaring the arrival of wealth and manly strength alongside the chanted *arka* and pressed *Soma*.
+Verse 2 of triplet 19 (*Rigveda* 8.51.10 *Vālakhilya*), declaring the arrival of wealth and manly strength alongside the chanted *arka* and pressed *Soma*. The next group asks the pressed Soma to keep the herd bright and flourishing.
 
 ## 5.1166
 
 ### Meaning
 
-[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 1] (1610) Rich in cows, O drop (*indu*), rich in horses, pressed, of good skill, like a winner of prizes—maintain a pure hue upon our cattle! (1)
-
 As such, O lord of the bay steeds, O drop most delectable to the gods, like a friend to a friend, be manly toward us for splendor! (2)
 
 ### Explanation
 
-First two verses of triplet 20 (*Rigveda* 9.97.28–29 / *SV* variant), asking *Soma* (*indu*) to keep the herd pure and flourishing and act toward the singer like a faithful friend.
+The singer asks Soma to deal with him as one friend would with another.
 
 ## 5.1167
 
@@ -12131,33 +12131,33 @@ Dear to us be the lord of the settlement, the joyous *Hotṛ*, the desirable one
 
 [Accent tally: *dhā.* 11 | *u.* none | *sva.* 4] *Indra* from every side around we invoke away from other peoples; let him be ours alone! (1)
 
+(1620) As such, O bull, ever-giving one, uncover that cauldron for us—for us, unopposed! (2)
+
 ### Explanation
 
-Closes triplet 1 (*Rigveda* 1.26.7) and opens triplet 2 (*Rigveda* 1.7.10), making an exclusive claim on *Indra*'s allegiance against rival clans.
+Closes triplet 1 (*Rigveda* 1.26.7) and opens triplet 2 (*Rigveda* 1.7.10), making an exclusive claim on *Indra*'s allegiance against rival clans. In the second verse the worshippers ask Indra to uncover the pot for them.
 
 ## 5.1175
 
 ### Meaning
 
-(1620) As such, O bull, ever-giving one, uncover that cauldron for us—for us, unopposed! (2)
-
 Like a bull among the herds, irresistible, he stirs up the peoples with vigor—sovereign, unopposed! (3)
+
+[Accent tally: *dhā.* 8 | *u.* none | *sva.* 1] O wondrous *Agni*, with your aid, O good one, urge forth bounties; of this wealth you are the charioteer—find a ford for our offspring and for us! (1)
 
 ### Explanation
 
-Verses 2–3 of triplet 2 (*Rigveda* 8.45.41 / 1.84.10 variant), asking *Indra* to open the figurative cauldron (*caru*) of wealth exclusively for his worshippers.
+Indra stirs the peoples like a bull in the herd. The next group asks Agni, charioteer of wealth, to find a ford for the children.
 
 ## 5.1176
 
 ### Meaning
 
-[Accent tally: *dhā.* 8 | *u.* none | *sva.* 1] O wondrous *Agni*, with your aid, O good one, urge forth bounties; of this wealth you are the charioteer—find a ford for our offspring and for us! (1)
-
 Carry across our children and grandchildren with unharmed, attentive protectors; ward off from us divine wrath and godless forces, O *Agni*, and take them away! (2)
 
 ### Explanation
 
-The two-verse triplet 3 (*Rigveda* 6.48.9–10 / *SV* variant), asking *Agni* to guide the family safely across dangers, avert divine anger (*daivyā heḍāṃsi*), and remove godless hostility.
+The second verse continues the image of crossing. Agni must guide the children safely and ward off both divine anger and hostile forces.
 
 ## 5.1177
 
@@ -12215,21 +12215,21 @@ Verse 2 of triplet 5 (*Rigveda* 4.47.2), inviting the pair *Indra*-*Vāyu* (*Ind
 
 O *Vāyu* and *Indra*, mighty, sharing one chariot, lords of strength—with your team of steeds come hither for our aid to the *Soma*-drinking! (3)
 
+[Accent tally: *dhā.* 19 | *u.* 1 | *sva.* 2] (1630) Then by night, adorned, you plunge into the prize-contests, when the prayers of *Vivasvant* speed the tawny one to go! (1)
+
 ### Explanation
 
-Verse 3 of triplet 5 (*Rigveda* 4.47.3), summoning *Vāyu* and *Indra* in a single chariot (*sarathā*) to the sacrifice.
+Verse 3 of triplet 5 (*Rigveda* 4.47.3), summoning *Vāyu* and *Indra* in a single chariot (*sarathā*) to the sacrifice. The next group opens as the thoughts of Vivasvat speed the tawny Soma on its way.
 
 ## 5.1183
 
 ### Meaning
 
-[Accent tally: *dhā.* 19 | *u.* 1 | *sva.* 2] (1630) Then by night, adorned, you plunge into the prize-contests, when the prayers of *Vivasvant* speed the tawny one to go! (1)
-
 We cleanse this exhilaration of his, which is most fit for *Indra*'s drinking, which the cows and the patrons placed with their mouths of old and now! (2)
 
 ### Explanation
 
-First two verses of triplet 6 (*Rigveda* 9.14.1–2 / *SV* variant), depicting *Soma* cleansed by the prayers of *Vivasvant* and mixed with milk ("cows") for *Indra*.
+In the second verse the singers cleanse the drink for Indra. The cows and the patrons share in preparing it.
 
 ## 5.1184
 
@@ -12293,21 +12293,21 @@ He stretched out the mid-air in the exhilaration of *Soma*—the shining lights�
 
 (1640) Upward he drove the cows for the *Aṅgirases*, revealing those that were hidden; downward he thrust *Vala*! (3)
 
+[Accent tally: *dhā.* 20 | *u.* 1 | *sva.* 4] Him indeed of yours, ever-conquering, sought in all songs, I draw hither for aid! (1)
+
 ### Explanation
 
-Verses 2–3 of triplet 9 (*Rigveda* 8.14.7–8), recounting the *Vala* cave myth: *Indra*, exhilarated by *Soma*, breaks open *Vala* and frees the enclosed cattle/dawns for the *Aṅgiras* seers.
+Verses 2–3 of triplet 9 (*Rigveda* 8.14.7–8), recounting the *Vala* cave myth: *Indra*, exhilarated by *Soma*, breaks open *Vala* and frees the enclosed cattle/dawns for the *Aṅgiras* seers. The following hymn draws the tireless victor to the rite through song.
 
 ## 5.1190
 
 ### Meaning
 
-[Accent tally: *dhā.* 20 | *u.* 1 | *sva.* 4] Him indeed of yours, ever-conquering, sought in all songs, I draw hither for aid! (1)
-
 The fighter, irresistible, *Soma*-drinker, unshaken, the hero of unchecked resolve! (2)
 
 ### Explanation
 
-First two verses of triplet 10 (*Rigveda* 3.37.1, 3 / *SV* variant), praising *Indra* as an unyielding warrior drawn to the sacrifice by chants.
+Verse 2 describes Indra as a steadfast warrior whose resolve no one can thwart.
 
 ## 5.1191
 
@@ -12367,21 +12367,21 @@ Verse 2 of triplet 12 (*Rigveda* 8.75.11 / *SV* variant), asking *Agni Urukṛt*
 
 Do not cast us aside in the great prize-battle, O *Agni*, like a burden-bearer; conqueror, win that wealth! (3)
 
+[Accent tally: *dhā.* 15 | *u.* 1 | *sva.* 1] (1650) Before his wrath all clans and settlements bow down, as rivers to the ocean! (1)
+
 ### Explanation
 
-Verse 3 of triplet 12 (*Rigveda* 8.75.12 / *SV* variant), pleading with *Agni* not to drop his worshippers mid-struggle like a tired porter dropping a load.
+Verse 3 of triplet 12 (*Rigveda* 8.75.12 / *SV* variant), pleading with *Agni* not to drop his worshippers mid-struggle like a tired porter dropping a load. The next group compares the clans bowing before Indra to rivers flowing into the sea.
 
 ## 5.1197
 
 ### Meaning
 
-[Accent tally: *dhā.* 15 | *u.* 1 | *sva.* 1] (1650) Before his wrath all clans and settlements bow down, as rivers to the ocean! (1)
-
 He split wide the head of *Vṛtra* as he shook, with his manly, hundred-edged *vajra*! (2)
 
 ### Explanation
 
-First two verses of triplet 13 (*Rigveda* 8.6.4–5 / *SV* variants), depicting human clans submitting to *Indra* like rivers flowing to the sea, and *Indra* shattering *Vṛtra*'s head with his hundred-jointed bolt.
+The second verse describes Indra striking Vṛtra’s head with the hundred-jointed thunderbolt.
 
 ## 5.1198
 
@@ -12612,7 +12612,7 @@ May we friends and you patrons attain that many-splendored one, rich in prize-fr
 
 ### Explanation
 
-Concludes triplet 8 (*Rigveda* 9.98.12 / 9.38.1, abbreviated) and opens triplet 9 (*Rigveda* 8.69.1 / 1.102.2 / *SV* variant, also abbreviated), emphasizing that *śraddhā* (trust/confidence in *Indra*'s victory) impels the warrior-steed in the contest.
+Concludes triplet 8 (*Rigveda* 9.98.12 / 9.38.1, abbreviated) and opens triplet 9 (*Rigveda* 8.69.1 / 1.102.2 / *SV* variant, also abbreviated), emphasizing that *śraddhā* (trust/confidence in *Indra*'s victory) impels the warrior-steed in the contest. The edition gives no separate numeral for the stanza in parentheses at the end of group 8. It is counted here as the third.
 
 ## 5.1219
 
@@ -12662,33 +12662,33 @@ Closes triplet 10 (*Rigveda* 8.24.18 / *SV* variant) and opens triplet 11 (*Rigv
 
 Praise *Agni* of abundant gifts, inspired, wondrous-flamed, the controller—of this *Soma* sacrifice, O *Sobhari*, bring forth the ancient hymn for the rite! (2)
 
+[Accent tally: *dhā.* 17 | *u.* none | *sva.* 2] Come, O *Soma*, pressed by the stones, through the sheep's wool-strainer! Like a man into a fort, the bay enters the two vessels, taking his seat in the wooden vats! (1)
+
 ### Explanation
 
-Verse 2 of triplet 11 (*Rigveda* 8.19.2), exhorting the *Sobhari* poet-priest to honor *Agni* as director (*yantṛ*) of the *Soma* offering.
+Verse 2 of triplet 11 (*Rigveda* 8.19.2), exhorting the *Sobhari* poet-priest to honor *Agni* as director (*yantṛ*) of the *Soma* offering. The next group compares Soma passing through the wool into the wooden vessels to a man entering a fort.
 
 ## 5.1224
 
 ### Meaning
 
-[Accent tally: *dhā.* 17 | *u.* none | *sva.* 2] Come, O *Soma*, pressed by the stones, through the sheep's wool-strainer! Like a man into a fort, the bay enters the two vessels, taking his seat in the wooden vats! (1)
-
 He has cleansed himself through the fine meshes of the ram's wool, bounteous like a racehorse seeking prize—*Soma*, to be exhilarated by wise sages, by singing poets! (2)
+
+[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 5] (1690) Today just as yesterday we have swelled this wielder of the *vajra* here; to him now at today's pressing bring the pressed juice—now attend to the famed one! (1)
 
 ### Explanation
 
-The two-verse triplet 12 (*Rigveda* 9.107.10–11), depicting pressed *Soma* flowing through the fleece filter into wooden bowls (*camū* / *vana*) like a warrior entering a stronghold.
+Soma passes through the fine wool like a racehorse seeking the prize. The next hymn asks for another pressing for Indra today, as yesterday.
 
 ## 5.1225
 
 ### Meaning
 
-[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 5] (1690) Today just as yesterday we have swelled this wielder of the *vajra* here; to him now at today's pressing bring the pressed juice—now attend to the famed one! (1)
-
 Even the fierce wolf, slayer of sheep, waits attentively at the sacred paths; enjoying this praise-song of ours, come hither, O *Indra*, with wondrous thought! (2)
 
 ### Explanation
 
-The two-verse triplet 13 (*Rigveda* 8.66.7–8 / *SV* variant), urging the priests to swell *Indra* with *Soma* just as yesterday and comparing the eager attention at the rite even to a prowling wolf.
+The wolf that kills sheep comes eagerly to the rite. The singer invites Indra to come and accept the praise.
 
 ## 5.1226
 
@@ -12768,21 +12768,21 @@ The purifying ones have streamed forth from heaven, through the mid-air, upon th
 
 (1700) Swift, gleaming, purifying drops have streamed forth, smiting all hostilities away! (3)
 
+[Accent tally: *dhā.* 15 | *u.* 2 | *sva.* 1] I invoke the two generous *Vṛtra*-slayers, victorious together, unconquered—*Indra* and *Agni*, best winners of prizes! (1)
+
 ### Explanation
 
-Verses 2–3 of triplet 16 (*Rigveda* 9.63.27, 29), tracing *Soma*'s cosmic descent from sky through atmosphere onto the earthly pressing-ridge while driving away foes.
+Verses 2–3 of triplet 16 (*Rigveda* 9.63.27, 29), tracing *Soma*'s cosmic descent from sky through atmosphere onto the earthly pressing-ridge while driving away foes. The next group invokes Indra and Agni as undefeated allies.
 
 ## 5.1234
 
 ### Meaning
 
-[Accent tally: *dhā.* 15 | *u.* 2 | *sva.* 1] I invoke the two generous *Vṛtra*-slayers, victorious together, unconquered—*Indra* and *Agni*, best winners of prizes! (1)
-
 Forth to you both let the hymn-singing singers, skilled in melodies, chant—*Indra* and *Agni*, I choose refreshments! (2)
 
 ### Explanation
 
-First two verses of triplet 17 (*Rigveda* 8.38.2 and 3.12.5 abbreviated), jointly praising *Indra* and *Agni* as undefeated allies.
+The second verse calls on the singers who know the melodies to praise the pair for food.
 
 ## 5.1235
 
@@ -12790,21 +12790,21 @@ First two verses of triplet 17 (*Rigveda* 8.38.2 and 3.12.5 abbreviated), jointl
 
 O *Indra* and *Agni*, ninety strongholds ruled by *Dāsas* you two shook down together in a single deed! (3)
 
+[Accent tally: *dhā.* 8 | *u.* none | *sva.* 1] Toward you of joyful aspect, O strength-born, bringing oblations, O *Agni*, we send forth our songs! (1)
+
 ### Explanation
 
-Verse 3 of triplet 17 (*Rigveda* 3.12.6 abbreviated), recalling the joint destruction of ninety *Dāsa* forts by *Indra* and *Agni*.
+Verse 3 of triplet 17 (*Rigveda* 3.12.6 abbreviated), recalling the joint destruction of ninety *Dāsa* forts by *Indra* and *Agni*. The next group opens with the worshippers sending songs to Agni as they bring their offerings.
 
 ## 5.1236
 
 ### Meaning
 
-[Accent tally: *dhā.* 8 | *u.* none | *sva.* 1] Toward you of joyful aspect, O strength-born, bringing oblations, O *Agni*, we send forth our songs! (1)
-
 Like into shade from burning heat, we have come into your shelter, O *Agni* of golden aspect! (2)
 
 ### Explanation
 
-First two verses of triplet 18 (*Rigveda* 6.16.37–38), using the vivid simile of stepping out of scorching heat into cool shade for entering *Agni*'s protective shelter (*śarman*).
+Entering Agni’s protection is compared to stepping into shade from the scorching heat.
 
 ## 5.1237
 
@@ -12812,21 +12812,21 @@ First two verses of triplet 18 (*Rigveda* 6.16.37–38), using the vivid simile 
 
 Who, fierce like an archer (*śaryahā*), like a sharp-horned bull, O *Agni*, you shattered strongholds! (3)
 
+[Accent tally: *dhā.* 7 | *u.* none | *sva.* 1] True to cosmic order (*ṛtāvan*), *Vaiśvānara*, lord of the light of *ṛta*, the unfailing cauldron (*gharma*) we implore! (1)
+
 ### Explanation
 
-Verse 3 of triplet 18 (*Rigveda* 6.16.39), praising *Agni*'s martial power as a stronghold-breaker alongside his sheltering warmth.
+Verse 3 of triplet 18 (*Rigveda* 6.16.39), praising *Agni*'s martial power as a stronghold-breaker alongside his sheltering warmth. The next group addresses Agni Vaiśvānara as lord of the light of truth.
 
 ## 5.1238
 
 ### Meaning
 
-[Accent tally: *dhā.* 7 | *u.* none | *sva.* 1] True to cosmic order (*ṛtāvan*), *Vaiśvānara*, lord of the light of *ṛta*, the unfailing cauldron (*gharma*) we implore! (1)
-
 Who spread himself out over this, advancing the light (*svar*) of the sacrifice, he sends forth the seasons (*ṛtūn*), the sovereign! (2)
 
 ### Explanation
 
-First two verses of triplet 19 (*Rigveda* 3.3.4 / *SV* variant, addressing *Agni Vaiśvānara*), hailing *Agni* as cosmic light-lord who regulates the sacrificial *svar* and the recurring seasons.
+The second verse links the light of sacrifice to the recurrence of the seasons.
 
 ## 5.1239
 
@@ -12926,13 +12926,13 @@ Verse 2 of triplet 3 (*Rigveda* 3.45.2), stacking *Indra*'s heroic epithets (*V�
 
 ### Meaning
 
-Like deep oceans, you nourish mental power; like cows, like a good herdsman driving to pasture, like rivulets reaching a lake! (3)
+Like deep oceans, you nourish mental power; like cows, like a good herdsman driving to pasture, like rivulets reaching a lake! (2)
 
 [Accent tally: *dhā.* 17 | *u.* 2 | *sva.* 2] (1720) As a wild buffalo (*gaura*), thirsty, goes to a pool prepared in a desert—at our midday or morning pressing come swiftly to us; among the *Kaṇvas* drink heartily together! (1)
 
 ### Explanation
 
-Closes triplet 3 (*Rigveda* 3.45.3, comparing *Indra*'s vast capacity to oceans and lakes) and opens triplet 4 (*Rigveda* 8.4.3), comparing *Indra* hastening to the *Kaṇvas*' *Soma* offering to a thirsty wild ox seeking desert water.
+Closes triplet 3 (*Rigveda* 3.45.3, comparing *Indra*'s vast capacity to oceans and lakes) and opens triplet 4 (*Rigveda* 8.4.3), comparing *Indra* hastening to the *Kaṇvas*' *Soma* offering to a thirsty wild ox seeking desert water. The source numbers the closing verse of group 3 as 2, repeating the number in the preceding entry.
 
 ## 5.1249
 
@@ -12940,21 +12940,21 @@ Closes triplet 3 (*Rigveda* 3.45.3, comparing *Indra*'s vast capacity to oceans 
 
 Let the drops exhilarate you, O bounteous *Indra*, to the giving of wealth for the presser! Drinking the *Soma* pressed in the wooden bowl after drawing it up, you have established supreme strength! (2)
 
+[Accent tally: *dhā.* 21 | *u.* 4 | *sva.* 1] Indeed, O *Indra*, you are the most mighty god to rule over a mortal; there is no other pitier than you, O *Maghavan*—I speak this word to you! (1)
+
 ### Explanation
 
-Verse 2 of triplet 4 (*Rigveda* 8.4.4 / *SV* variant), celebrating *Indra*'s *Soma*-drinking from the *camū* vessel as the basis of his preeminent force.
+Verse 2 of triplet 4 (*Rigveda* 8.4.4 / *SV* variant), celebrating *Indra*'s *Soma*-drinking from the *camū* vessel as the basis of his preeminent force. The next group addresses Indra as the one who shows mercy to the mortal singer.
 
 ## 5.1250
 
 ### Meaning
 
-[Accent tally: *dhā.* 21 | *u.* 4 | *sva.* 1] Indeed, O *Indra*, you are the most mighty god to rule over a mortal; there is no other pitier than you, O *Maghavan*—I speak this word to you! (1)
-
 Let not your bounties, let not your aids ever deceive us, O good one! Measure out to us, O human-minded one, all treasures for our clans! (2)
 
 ### Explanation
 
-The two-verse triplet 5 (*Rigveda* 8.80.1–2 / 8.66.13–14 variant), addressing *Indra* intimately as sole compassionate protector (*marḍitā*) and asking him to apportion wealth to the people.
+The singer asks that Indra’s gifts never fail and that he distribute his wealth among the clans.
 
 ## 5.1251
 
@@ -13080,33 +13080,33 @@ That *Agni* is sung as good, to whom the cows come together, together the swift-
 
 [Accent tally: *dhā.* 16 | *u.* 4 | *sva.* 5] (1740) Awaken us today, O *Uṣas*, to great wealth, bright with heaven—just as you awakened *Satyaśravas*, son of *Vayya*, O nobly born, glad with horses! (1)
 
+You who shone forth upon *Sunītha Śaucadratha*, O Daughter of Heaven—so shine forth today, most mighty one, as upon *Satyaśravas*, son of *Vayya*, O nobly born, glad with horses! (2)
+
 ### Explanation
 
-Closes triplet 10 (*Rigveda* 5.6.3) on *Agni* and opens triplet 11 (*Rigveda* 5.79.1), invoking *Uṣas* with the historic memory of her favor to *Satyaśravas Vāyya*.
+Closes triplet 10 (*Rigveda* 5.6.3) on *Agni* and opens triplet 11 (*Rigveda* 5.79.1), invoking *Uṣas* with the historic memory of her favor to *Satyaśravas Vāyya*. The second verse of triplet 11 also recalls how Dawn shone upon Sunītha Śaucadratha.
 
 ## 5.1263
 
 ### Meaning
 
-You who shone forth upon *Sunītha Śaucadratha*, O Daughter of Heaven—so shine forth today, most mighty one, as upon *Satyaśravas*, son of *Vayya*, O nobly born, glad with horses! (2)
-
 She today has brought wealth; shine forth, O Daughter of Heaven—you who shone forth, most mighty one, as upon *Satyaśravas*, son of *Vayya*, O nobly born, glad with horses! (3)
+
+[Accent tally: *dhā.* 19 | *u.* 1 | *sva.* 5] Toward your dearest chariot, mighty, wealth-conveying—the singer, seer, adorns you with praises, O *Aśvins*: O honey-lovers, hear my call! (1)
 
 ### Explanation
 
-Verses 2–3 closing triplet 11 (*Rigveda* 5.79.2–3), recalling the ancient dawn favors granted to *Sunītha Śaucadratha* and *Satyaśravas Vāyya*.
+The last verse repeats the appeal to Dawn for prosperity. The opening of triplet 12 turns to the Aśvins and their wealth-bearing chariot.
 
 ## 5.1264
 
 ### Meaning
 
-[Accent tally: *dhā.* 19 | *u.* 1 | *sva.* 5] Toward your dearest chariot, mighty, wealth-conveying—the singer, seer, adorns you with praises, O *Aśvins*: O honey-lovers, hear my call! (1)
-
 Come across past all days, O *Aśvins* of old, wonder-workers of golden paths, very gracious, conveyed by rivers: O honey-lovers, hear my call! (2)
 
 ### Explanation
 
-First two verses of triplet 12 (*Rigveda* 5.75.1–2), invoking the *Aśvins* as *mādhvī* ("honey-lovers") riding a wealth-bearing chariot across rivers and days.
+The singer asks the two wonder-workers to come by their golden paths. The appeal to the lovers of honey forms the refrain.
 
 ## 5.1265
 
@@ -13256,21 +13256,21 @@ Verse 2 of triplet 17 (*Rigveda* 1.157.2), asking the *Aśvins* to bless both ro
 
 Hitherward let the three-wheeled, honey-bearing chariot of the *Aśvins*, swift-horsed, come, well-praised—three-seated, bounteous, full of all good fortune; let it bring bliss to our two-footed and four-footed creatures! (3)
 
+[Accent tally: *dhā.* 22 | *u.* 2 | *sva.* 2] (1760) Forth go your unceasing streams like rains from heaven, toward the thousandfold prize! (1)
+
 ### Explanation
 
-Verse 3 of triplet 17 (*Rigveda* 1.157.3), describing the iconic three-wheeled, three-seated (*tricakra*, *trivandhura*) chariot of the *Aśvins* blessing both humans and livestock.
+Verse 3 of triplet 17 (*Rigveda* 1.157.3), describing the iconic three-wheeled, three-seated (*tricakra*, *trivandhura*) chariot of the *Aśvins* blessing both humans and livestock. The next hymn compares the streams of Soma to rain falling from heaven.
 
 ## 5.1280
 
 ### Meaning
 
-[Accent tally: *dhā.* 22 | *u.* 2 | *sva.* 2] (1760) Forth go your unceasing streams like rains from heaven, toward the thousandfold prize! (1)
-
 Beholding all poetic secrets, the bay one rushes forward, brandishing his weapons! (2)
 
 ### Explanation
 
-First two verses of the four-verse hymn 18 (*Rigveda* 9.57.1–2), comparing *Soma Pavamāna*'s continuous streams to heavenly rain and warrior-weapons.
+The tawny Soma sees the works of the poets as he rushes forward brandishing his weapons.
 
 ## 5.1281
 
@@ -13316,7 +13316,7 @@ Verse 2 of triplet 1 (*Rigveda* 9.42.2 / *SV* variant), praising *Soma* as newbo
 
 ### Meaning
 
-Very triumphant, O *Soma*, are those streams of yours, for you as you purify yourself, O lord of vast wealth; swell the sea worthy of hymns! (3)
+Those things are easy for you to overcome as you purify yourself, O Soma, lord of great wealth. Swell the ocean, you who deserve a hymn. (3)
 
 [Accent tally: *dhā.* 12 | *u.* none | *sva.* 3] This is the *Brahmā* who is seasonable—famed by the name *Indra* he is sung! (1)
 
@@ -13340,21 +13340,21 @@ Verse 2 of triplet 2 (*Rigveda* 8.16.8 / *SV* variant), describing focused hymns
 
 Like flowing streams along their paths, O *Indra*, let your gifts come toward us! (3)
 
+[Accent tally: *dhā.* 5 | *u.* 1 | *sva.* 1] (1770) You we turn hither like a chariot for aid and bliss—of mighty deeds, overpowering assault, *Indra*, most mighty lord of the good! (1)
+
 ### Explanation
 
-Verse 3 of triplet 2 (*Rigveda* 8.16.9 / *SV* variant, abbreviated), praying that *Indra*'s bounties flow toward the worshippers like unimpeded rivers.
+Verse 3 of triplet 2 (*Rigveda* 8.16.9 / *SV* variant, abbreviated), praying that *Indra*'s bounties flow toward the worshippers like unimpeded rivers. The singers then turn Indra towards them like a chariot, seeking his aid.
 
 ## 5.1288
 
 ### Meaning
 
-[Accent tally: *dhā.* 5 | *u.* 1 | *sva.* 1] (1770) You we turn hither like a chariot for aid and bliss—of mighty deeds, overpowering assault, *Indra*, most mighty lord of the good! (1)
-
 Of mighty vigor, of mighty resolve, mighty, O you of universal mind—by greatness you have filled the worlds! (2)
 
 ### Explanation
 
-First two verses of triplet 3 (*Rigveda* 8.97.10 abbreviated and 8.97.11 / *SV* variant), summoning *Indra* as an invincible chariot-ally filling all space by his greatness.
+Verse 2 praises the strength and resolve of Indra, whose greatness fills the world.
 
 ## 5.1289
 
@@ -13426,21 +13426,21 @@ O *Agni*, the wondrous bounty of bright Dawn, O immortal one, O *Jātavedas*—c
 
 (1780) For you are the cherished messenger, oblation-bearer, O *Agni*, charioteer of sacrifices; united with the *Aśvins* and *Uṣas*, bestow upon us lofty fame with manly vigor! (2)
 
+[Accent tally: *dhā.* 9 | *u.* none | *sva.* 2] The grey-haired one swallowed the wanderer while he was still young and running in the gathering of many. See the god’s poetic skill in its greatness. Today he died, the very same one as yesterday! (1)
+
 ### Explanation
 
-The two-verse triplet 6 (*Rigveda* 1.44.1–2 / *SV* variant), addressing *Agni* as dawn-messenger bringing the *uṣarbudha* deities to the sacrifice.
+The two verses of group 6 (*Rigveda* 1.44.1–2 / *SV* variant) address *Agni* as dawn-messenger bringing the *uṣarbudha* deities to the sacrifice. The following riddle pictures a grey-haired figure swallowing a youth. Compare the Sanskrit of the Rigveda, reader entry 10.557.
 
 ## 5.1296
 
 ### Meaning
 
-[Accent tally: *dhā.* 9 | *u.* none | *sva.* 2] Running his race in the gathering of many, the gray-haired one swallowed him while still young; behold the poetic skill (*kāvya*) and greatness of the god: today he died, yesterday he breathed! (1)
-
-Strong by power, the ruddy winged bird who is a great hero from his ancient nest—what he perceives, that very thing is true and not vain; he wins and gives desirable wealth! (2)
+Strong by power, the ruddy winged bird who is a great hero nestless from of old—what he perceives, that very thing is true and not vain; he wins and gives desirable wealth! (2)
 
 ### Explanation
 
-First two verses of triplet 7 (*Rigveda* 10.55.5–6, the celebrated *Indra* / lunar-solar *kāvya* riddle), marveling at the cyclical rebirth and aging of the celestial light ("today he died, yesterday he breathed") and its unfailing truth.
+The riddle continues with the ruddy bird that has had no nest since ancient times. What it sees proves true.
 
 ## 5.1297
 
@@ -13488,11 +13488,11 @@ Opening verse of triplet 9 (*Rigveda* 8.101.11), the renowned *Baṭ* solar litu
 
 ### Meaning
 
-Truly, O *Sūrya*, by renown you are great; altogether, O god, you are great! By greatness you are the *Asuras*' chief priest (*purohita*)—pervasive, unassailable light! (2)
+Truly, O *Sūrya*, by renown you are great; altogether, O god, you are great! By greatness you are the gods’ lordly priest (*purohita*)—pervasive, unassailable light! (2)
 
 ### Explanation
 
-Verse 2 of triplet 9 (*Rigveda* 8.101.12), calling *Sūrya* the *purohita* ("chief priest/forerunner") of the *Asuras* (in the older Vedic sense of "mighty divine lords") and unassailable pervasive light.
+The Sun is the priest stationed at the head of the gods. The text here has *asukayaḥ*. The translation follows *asuryaḥ* (“lordly”) in the parallel Rigveda passage, reader entry 8.1676.
 
 ## 5.1302
 
@@ -13546,21 +13546,21 @@ Closes triplet 11 (*Rigveda* 10.50.3 / *SV* variant) and opens triplet 12 (*Rigv
 
 I would grant to him day by day for his magnifying—anywhere to find wealth! For there is no kinsman other than you, O *Maghavan*, no better one, and a father to us! (2)
 
+[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 2] Hear the call of the pressing-stone that drinks deeply; awaken to the insight of the inspired poet who sings! Make our nearest offerings companions! (1)
+
 ### Explanation
 
-Verse 2 of triplet 12 (*Rigveda* 8.14.2 / 8.1.6 variant), continuing the poet's plea and calling *Indra* closer than any other kinsman and a father (*pitā ca naḥ*).
+Verse 2 of triplet 12 (*Rigveda* 8.14.2 / 8.1.6 variant), continuing the poet's plea and calling *Indra* closer than any other kinsman and a father (*pitā ca naḥ*). The next hymn asks Indra to heed the pressing stone and the singer who praises him.
 
 ## 5.1307
 
 ### Meaning
 
-[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 2] Hear the call of the pressing-stone that drinks deeply; awaken to the insight of the inspired poet who sings! Make our nearest offerings companions! (1)
-
 I will not neglect your songs of the swift one, nor the fair praise of this one, knowing him—always I proclaim your self-famed name! (2)
 
 ### Explanation
 
-First two verses of triplet 13 (*Rigveda* 10.171.1 / *SV* variants), urging *Indra* to heed the singing priest and the resounding pressing stone (*adri*).
+The singer promises to keep proclaiming Indra’s name and the fame he has won for himself.
 
 ## 5.1308
 
@@ -13568,21 +13568,21 @@ First two verses of triplet 13 (*Rigveda* 10.171.1 / *SV* variants), urging *Ind
 
 For many are your pressings among mortals; often the wise sage invokes you alone! Do not make us wait long, O *Maghavan*! (3)
 
+(1800) Sing aloud a bold hymn to this chariot-leading *Indra*—who creates room even in close combat, *Vṛtra*-slayer in clashes and battles! Be our awakener! May the bowstrings of all others snap upon their bows! (1)
+
 ### Explanation
 
-Verse 3 closing triplet 13 (marked 31/13 in the edition; *SV* / *RV* variant), asking *Indra* not to delay despite his many simultaneous invitations.
+Verse 3 closing triplet 13 (marked 31/13 in the edition; *SV* / *RV* variant), asking *Indra* not to delay despite his many simultaneous invitations. The next hymn opens with the prayer that the bowstrings of the enemy snap.
 
 ## 5.1309
 
 ### Meaning
 
-(1800) Sing aloud a bold hymn to this chariot-leading *Indra*—who creates room even in close combat, *Vṛtra*-slayer in clashes and battles! Be our awakener! May the bowstrings of all others snap upon their bows! (1)
-
 You released the rivers downward; you slew the serpent (*ahi*)! Without a rival, O *Indra*, you were born; you nourish every desirable thing! As such we embrace you! May the bowstrings of all others snap upon their bows! (2)
 
 ### Explanation
 
-First two verses of triplet 14 (*Rigveda* 10.133.1–2), a martial *Śakvarī*/*Atiśakvarī* war-chant celebrating *Indra*'s dragon-slaying release of the rivers and ending with the famous battle-curse refrain (*nabhantām anyakeṣāṃ jyākā adhi dhanvasu*).
+The second verse recalls the slaying of the serpent and the release of the rivers. It repeats the prayer against the enemy’s bowstrings.
 
 ## 5.1310
 
@@ -13612,21 +13612,21 @@ Verse 2 of triplet 15 (*Rigveda* 8.2.14), playfully chiding *Indra* as if he has
 
 Do not give us over, O *Indra*, to the reviler or the arrogant foe; help us, O lord of might (*Śacīvant*), with your mighty deeds! (3)
 
+[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 3] Come hither, O *Indra*, with your bay steeds to the fair praise of *Kaṇva*—you who rule over yonder heaven, go to heaven, O bright-wealthy one! (1)
+
 ### Explanation
 
-Verse 3 of triplet 15 (*Rigveda* 8.2.15), asking *Indra Śacīvant* to protect the singers from scornful rivals.
+Verse 3 of triplet 15 (*Rigveda* 8.2.15), asking *Indra Śacīvant* to protect the singers from scornful rivals. The next group calls Indra with his bay horses to Kaṇva’s praise.
 
 ## 5.1313
 
 ### Meaning
 
-[Accent tally: *dhā.* 14 | *u.* 1 | *sva.* 3] Come hither, O *Indra*, with your bay steeds to the fair praise of *Kaṇva*—you who rule over yonder heaven, go to heaven, O bright-wealthy one! (1)
-
 Here his wheel-rim scatters them as a wolf scatters a flock of sheep—you who rule over yonder heaven, go to heaven, O bright-wealthy one! (2)
 
 ### Explanation
 
-First two verses of triplet 16 (*Rigveda* 8.34.1–2 / *SV* variant), invoking *Indra* to the *Kaṇva* hymn and picturing his chariot rim scattering enemies like a wolf among sheep.
+The second verse likens the scattering force of the wheel rim to a wolf among sheep.
 
 ## 5.1314
 
@@ -13634,23 +13634,23 @@ First two verses of triplet 16 (*Rigveda* 8.34.1–2 / *SV* variant), invoking *
 
 Hither let the pressing-stone, speaking here, rich in *Soma*, carry you with its sound—you who rule over yonder heaven, go to heaven, O bright-wealthy one! (3)
 
+[Accent tally: *dhā.* 5 | *u.* none | *sva.* 1] Flow pure, O *Soma*, exhilarating, most honeyed for *Indra*! (1)
+
+(1810) Those pressed, inspired ones, bright, have streamed forth to *Vāyu*! (2)
+
 ### Explanation
 
-Verse 3 of triplet 16 (*Rigveda* 8.34.3), attributing magnetic summoning power to the sound (*ghoṣa*) of the *Soma*-pressing stone.
+Verse 3 of triplet 16 (*Rigveda* 8.34.3), attributing magnetic summoning power to the sound (*ghoṣa*) of the *Soma*-pressing stone. The next two verses turn to Soma as he flows for Indra and then for Vāyu.
 
 ## 5.1315
 
 ### Meaning
 
-[Accent tally: *dhā.* 5 | *u.* none | *sva.* 1] Flow pure, O *Soma*, exhilarating, most honeyed for *Indra*! (1)
-
-(1810) Those pressed, inspired ones, bright, have streamed forth to *Vāyu*! (2)
-
 They have streamed forth to the banquet of the gods, winning prizes like chariots! (3)
 
 ### Explanation
 
-The complete triplet 17 (*Rigveda* 9.25.1–3 / 9.24.1–3 variant), praising the swift chariot-like streaming of *Soma Pavamāna* first to *Indra* and *Vāyu* and to the divine banquet (*devavīti*).
+The last verse of group 17 compares the streams running to the gods’ feast to chariots racing for a prize.
 
 ## 5.1316
 
@@ -13676,11 +13676,11 @@ Verse 2 (*Rigveda* 1.127.2), calling *Agni* foremost among the *Aṅgirases*, *�
 
 ### Meaning
 
-For he, shining with abundant, bright-gleaming vigor, becomes the destroyer of malice, like an axe the destroyer of malice—before whose encounter even what is hard bends like trees what stands firm: overpowering, he holds fast and is not bent, like an unyielding bow he is not bent! (3)
+Gleaming with abundant, glittering strength, he overcomes deceit like an axe cutting through wood. At his onset even what is hard and firm gives way like trees. Overpowering, he presses on like an advancing warrior, like an irresistible bowman coming forward. (3)
 
 ### Explanation
 
-Verse 3 closing Section 2.9.1 (*Rigveda* 1.127.3), comparing *Agni*'s relentless force to an axe felling trees and a strong bow that refuses to yield.
+The first *druhantaraḥ* describes the defeat of deceit. The second, beside the axe, suggests cutting through wood. The repeated *nāyate* is taken here as *na āyate*, a comparison with an advancing warrior. Compare Rigveda reader entry 1.1428.
 
 ## 5.1319
 
@@ -13874,21 +13874,21 @@ Verse 2 of triplet 9 (*Rigveda* 8.14.2 variant), asserting how eagerly the poet 
 
 Your milch-cow, O *Indra*, is glad truth (*sūnṛtā*); for the sacrificer who presses *Soma*, swelling with milk, she yields both cow and horse! (3)
 
+[Accent tally: *dhā.* 15 | *u.* 1 | *sva.* 3] O Waters, since you are bliss-bringing, set us into vigor and great joyful vision (*cakṣas*)! (1)
+
 ### Explanation
 
-Verse 3 of triplet 9 (*Rigveda* 8.14.3), declaring that *Indra*'s gracious bounty (*sūnṛtā*) acts like an abundant milch-cow yielding livestock to the presser.
+Verse 3 of triplet 9 (*Rigveda* 8.14.3), declaring that *Indra*'s gracious bounty (*sūnṛtā*) acts like an abundant milch-cow yielding livestock to the presser. The opening of the next hymn invokes the waters to bring vitality and clear sight.
 
 ## 5.1338
 
 ### Meaning
 
-[Accent tally: *dhā.* 15 | *u.* 1 | *sva.* 3] O Waters, since you are bliss-bringing, set us into vigor and great joyful vision (*cakṣas*)! (1)
-
 Of that most auspicious sap of yours, grant us a share right here—like loving mothers! (2)
 
 ### Explanation
 
-First two verses of triplet 10 (*Rigveda* 10.9.1–2), the celebrated *Āpo hi ṣṭhā* purification hymn invoking the Waters (*Āpaḥ*) like caring mothers for vigor and clear sight.
+The waters are asked to share their finest sap as loving mothers would.
 
 ## 5.1339
 
@@ -13898,33 +13898,33 @@ To that one we will go briskly for you, to whose dwelling you impel us; and O Wa
 
 [Accent tally: *dhā.* 10 | *u.* none | *sva.* 2] Let *Vāta* (Wind) blow hither medicine, auspicious, blissful to our heart; let him lengthen our spans of life! (1)
 
+(1840) Both father you are to us, O *Vāta*, and brother, and our friend: make us live! (2)
+
 ### Explanation
 
-Closes triplet 10 (*Rigveda* 10.9.3, praying for spiritual and physical regeneration through the Waters) and opens triplet 11 (*Rigveda* 10.186.1), invoking *Vāta* (Wind/Breath) as healing medicine (*bheṣaja*).
+Closes triplet 10 (*Rigveda* 10.9.3, praying for spiritual and physical regeneration through the Waters) and opens triplet 11 (*Rigveda* 10.186.1), invoking *Vāta* (Wind/Breath) as healing medicine (*bheṣaja*). The second verse addresses the wind as father, brother and friend.
 
 ## 5.1340
 
 ### Meaning
 
-(1840) Both father you are to us, O *Vāta*, and brother, and our friend: make us live! (2)
-
 That treasure of immortality (*amṛta*) which lies hidden in your house, O *Vāta*—grant us of it to live! (3)
+
+[Accent tally: *dhā.* 10 | *u.* 1 | *sva.* none] Toward the birthplace the all-formed steed, the winged bird wearing a golden mantle, clothing himself seasonably in *Sūrya*'s beam—straightway himself generated the pure sacrifice (*medha*)! (1)
 
 ### Explanation
 
-Verses 2–3 closing triplet 11 (*Rigveda* 10.186.2–3), addressing *Vāta* in familial terms (father, brother, friend) and asking for his hidden elixir of life (*amṛta*).
+The singers ask the wind for the gift of immortality hidden in his house. The next group opens with the steed in a golden garment, a bird clothed in the rays of the sun.
 
 ## 5.1341
 
 ### Meaning
 
-[Accent tally: *dhā.* 10 | *u.* 1 | *sva.* none] Toward the birthplace the all-formed steed, the winged bird wearing a golden mantle, clothing himself seasonably in *Sūrya*'s beam—straightway himself generated the pure sacrifice (*medha*)! (1)
-
 In the waters the all-formed seed took shelter, that splendor which came into being upon the earth; measuring out his own greatness in the mid-air, the seed of the vigorous steed neighs aloud! (2)
 
 ### Explanation
 
-First two verses of triplet 12 (*SV* / *Yajurveda* cosmic *Aśva*/*Prajāpati* hymn), contemplating the primordial cosmic steed/bird clothed in *Sūrya*'s rays and originating in the cosmic waters.
+The second verse follows the seed of the steed through the waters, the earth and the space between earth and heaven.
 
 ## 5.1342
 
@@ -13986,21 +13986,21 @@ With the roaring, unblinking conqueror, war-making, unshakable, daring—with th
 
 (1850) He with the arrow-armed, he with the quiver-bearers, controlling, hurling, he *Indra* fighting with his troop—the creator-conqueror, *Soma*-drinker, strong-armed, fierce-bowed, shooter with fitted arrows! (3)
 
+[Accent tally: *dhā.* 40 | *u.* 2 | *sva.* 7] O *Bṛhaspati*, fly around with your chariot, slayer of demons, driving away enemies! Shattering armies, crushing in battle, conquering—be the protector of our chariots! (1)
+
 ### Explanation
 
-Verses 2–3 closing triplet 1 (*Rigveda* 10.103.2–3), exhorting warriors in battle formation to follow *Indra*'s archer-host.
+Verses 2–3 closing triplet 1 (*Rigveda* 10.103.2–3), exhorting warriors in battle formation to follow *Indra*'s archer-host. The next group calls on Bṛhaspati to drive round the chariots and protect them.
 
 ## 5.1348
 
 ### Meaning
 
-[Accent tally: *dhā.* 40 | *u.* 2 | *sva.* 7] O *Bṛhaspati*, fly around with your chariot, slayer of demons, driving away enemies! Shattering armies, crushing in battle, conquering—be the protector of our chariots! (1)
-
 Known by his might, sturdy, foremost hero, victorious, swift, overpowering, fierce—surrounding heroes, surrounding warriors, born of strength, mount the victorious chariot, O *Indra*, cow-winner! (2)
 
 ### Explanation
 
-First two verses of triplet 2 (*Rigveda* 10.103.4–5), summoning *Bṛhaspati* to guard the war-chariots and calling *Indra* to mount his victory car.
+The warriors call on Indra to mount the chariot that brings victory.
 
 ## 5.1349
 
@@ -14008,21 +14008,21 @@ First two verses of triplet 2 (*Rigveda* 10.103.4–5), summoning *Bṛhaspati* 
 
 The breaker of cattle-pens (*gotrabhid*), finder of cows, *vajra*-armed, conquering the battle-line, crushing by might—after this one, O kinsmen, show manly courage; after *Indra*, O companions, take hold together! (3)
 
+[Accent tally: *dhā.* 36 | *u.* none | *sva.* 7] Plunging by force into the cattle-pens, pitiless hero of a hundred furies, *Indra*, unshakable, army-conqueror, hard to fight—may he protect our armies in battles! (1)
+
 ### Explanation
 
-Verse 3 of triplet 2 (*Rigveda* 10.103.6), rallying comrades (*sajātāḥ*, *sakhāyaḥ*) to close ranks behind *Indra Gotrabhid*.
+Verse 3 of triplet 2 (*Rigveda* 10.103.6), rallying comrades (*sajātāḥ*, *sakhāyaḥ*) to close ranks behind *Indra Gotrabhid*. The following group describes Indra forcing his way into cattle pens and calls for his protection in battle.
 
 ## 5.1350
 
 ### Meaning
 
-[Accent tally: *dhā.* 36 | *u.* none | *sva.* 7] Plunging by force into the cattle-pens, pitiless hero of a hundred furies, *Indra*, unshakable, army-conqueror, hard to fight—may he protect our armies in battles! (1)
-
-Let *Indra* be their leader, *Bṛhaspati* the *Dakṣiṇā*, let Sacrifice and *Soma* go in front! Before the crushing, conquering divine armies let the *Maruts* march in the vanguard! (2)
+Let *Indra* be their leader, *Bṛhaspati* on the right, let Sacrifice and *Soma* go in front! Before the crushing, conquering divine armies let the *Maruts* march in the vanguard! (2)
 
 ### Explanation
 
-First two verses of triplet 3 (*Rigveda* 10.103.7–8), placing *Indra*, *Bṛhaspati*, Sacrifice (*Yajña*), *Soma*, and the *Maruts* at the head of the battle host.
+Indra leads the host with Bṛhaspati on the right. Sacrifice and Soma go in front, and the Maruts march at the head of the divine armies. The word *dakṣiṇā* may also name the priestly gift.
 
 ## 5.1351
 
@@ -14060,21 +14060,21 @@ Verse 2 of triplet 4 (*Rigveda* 10.103.11), praying for victory when battle-bann
 
 Yonder army of rivals, O *Maruts*, that advances against us, vying in might—shroud it in ruleless darkness (*tamasāpavratena*), so that one of them may not know another! (3)
 
+[Accent tally: *dhā.* 32 | *u.* 1 | *sva.* 5] (1860) Confounding their minds, seizing their limbs, O Terror (*Apvā*), go forth! Press forward, burn them down in their hearts with griefs—let the enemies be attended by blind darkness! (1)
+
 ### Explanation
 
-Verse 3 of triplet 4 (*Rigveda* 10.103.12), invoking the *Maruts* to blind the opposing army in bewildering darkness (*apavrata tamas*).
+Verse 3 of triplet 4 (*Rigveda* 10.103.12), invoking the *Maruts* to blind the opposing army in bewildering darkness (*apavrata tamas*). The next verse addresses Terror (*Apvā*) directly and commands her to seize the enemy’s limbs and confuse their minds.
 
 ## 5.1355
 
 ### Meaning
 
-[Accent tally: *dhā.* 32 | *u.* 1 | *sva.* 5] (1860) Confounding their minds, seizing their limbs, O Terror (*Apvā*), go forth! Press forward, burn them down in their hearts with griefs—let the enemies be attended by blind darkness! (1)
-
 Advance, conquer, O men! Let *Indra* grant you shelter; fierce be your arms, so that you may be unassailable! (2)
 
 ### Explanation
 
-First two verses of triplet 5 (*Rigveda* 10.103.12–13 / *SV* battle-hymn variant), invoking *Apvā* (battle-panic) to paralyze the enemy while rallying the fighters with *Indra*'s shield.
+The fighters are called to advance. They ask Indra to shield them and give their arms strength.
 
 ## 5.1356
 
@@ -14082,21 +14082,21 @@ First two verses of triplet 5 (*Rigveda* 10.103.12–13 / *SV* battle-hymn varia
 
 Loosed from the bowstring, fly far away, O arrow sharpened by sacred spell (*brahmasaṃśitā*)! Go to the foes, fall upon them—do not spare a single one of them! (3)
 
+[Accent tally: *dhā.* 18 | *u.* 2 | *sva.* 2] Let herons and eagles follow after them; let yonder army become food for vultures! Let none of them escape, not even the sin-bearer, O *Indra*; let birds pursue all of them together! (1)
+
 ### Explanation
 
-Verse 3 of triplet 5 (*Rigveda* 6.75.16), a spell over the released arrow (*śaravyā*), consecrated by *brahman* mantras against enemy ranks.
+Verse 3 of triplet 5 (*Rigveda* 6.75.16), a spell over the released arrow (*śaravyā*), consecrated by *brahman* mantras against enemy ranks. The next group calls down birds upon the enemy and asks that their whole army become food for vultures.
 
 ## 5.1357
 
 ### Meaning
 
-[Accent tally: *dhā.* 18 | *u.* 2 | *sva.* 2] Let herons and eagles follow after them; let yonder army become food for vultures! Let none of them escape, not even the sin-bearer, O *Indra*; let birds pursue all of them together! (1)
-
 Against the hostile army, O *Maghavan*, marching against us in enmity—both *Indra*, *Vṛtra*-slayer, and *Agni*, burn them down in reply! (2)
 
 ### Explanation
 
-First two verses of triplet 6 (*Atharvaveda* / *Yajurveda* war-chant parallel), invoking carrion birds and the twin might of *Indra* and *Agni* against the opposing force.
+The singers call on Indra and Agni together to burn the army advancing against them.
 
 ## 5.1358
 
@@ -14136,33 +14136,33 @@ Verse 2 of triplet 7 (*Rigveda* 10.152.4), requesting that attackers be cast dow
 
 [Accent tally: *dhā.* 29 | *u.* 2 | *sva.* 3] With armor I cover your vital spots (*marmāṇi*); let King *Soma* clothe you with immortality! Wider than wide let *Varuṇa* make for you; as you conquer, let the gods rejoice after you! (1)
 
+(1870) Become blind, O enemies, like headless serpents! Of you driven away by *Agni*, let *Indra* slay the very best! (2)
+
 ### Explanation
 
-Closes triplet 7 (recalling *Indra*'s victory over the *Asuras*) and opens triplet 8 (*Rigveda* 6.75.18), the armor-consecration verse invoking *Soma*, *Varuṇa*, and all gods to shield the warrior's vital points (*marman*).
+Closes triplet 7 (recalling *Indra*'s victory over the *Asuras*) and opens triplet 8 (*Rigveda* 6.75.18), the armor-consecration verse invoking *Soma*, *Varuṇa*, and all gods to shield the warrior's vital points (*marman*). The second verse of group 8 calls for the enemy to become blind and for Indra to kill their best men.
 
 ## 5.1362
 
 ### Meaning
 
-(1870) Become blind, O enemies, like headless serpents! Of you driven away by *Agni*, let *Indra* slay the very best! (2)
-
 Whoever—whether our own kinsman (*svaḥ*) or a stranger (*araṇaḥ*), or an outsider (*niṣṭhyaḥ*)—seeks to slay us, let all the gods destroy him! Sacred prayer (*brahma*) is my innermost armor; shelter is my innermost armor! (3)
+
+[Accent tally: *dhā.* 25 | *u.* none | *sva.* 4] Like a terrifying mountain-dwelling beast prowling far away, from the farthest distance you have come! Having sharpened your spear and sharp wheel-rim, O *Indra*, smite the enemies and thrust away the foes! (1)
 
 ### Explanation
 
-Verses 2–3 closing triplet 8 (*Rigveda* 6.75.19), striking enemies blind like headless snakes and concluding with the famous protective shield: *brahma varma mamāntaram* ("sacred speech is my inmost armor").
+The prayer for protection against enemies ends by calling sacred speech the singer’s inner armour. The last group then opens with an appeal to Indra as a fearsome mountain beast.
 
 ## 5.1363
 
 ### Meaning
 
-[Accent tally: *dhā.* 25 | *u.* none | *sva.* 4] Like a terrifying mountain-dwelling beast prowling far away, from the farthest distance you have come! Having sharpened your spear and sharp wheel-rim, O *Indra*, smite the enemies and thrust away the foes! (1)
-
 With our ears may we hear what is auspicious, O gods; with our eyes may we see what is auspicious, O worthy of worship! With firm limbs and bodies praising you, may we attain the god-allotted span of life! (2)
 
 ### Explanation
 
-First two verses of the closing triplet 9 (*Rigveda* 10.180.2 and the famous *Śānti* prayer *Rigveda* 1.89.8), pairing a lion-like invocation of *Indra* with the classical Vedic benediction for auspicious hearing, clear sight, and full longevity (*bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ*).
+The prayer asks for the blessing of good hearing and sight and for bodily strength throughout the lifespan granted by the gods.
 
 ## 5.1364
 

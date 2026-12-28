@@ -95,6 +95,25 @@ describe('Scripture text and commentary release',()=>{
   const approved=matter.read(path.join(repo,'content/articles/mahabharata-chapter-01.md'));
   expect(compileCommentary(approved,first).verses.length).toBe(approved.data.publishedThroughVerse ?? first.verses.length);
  });
+ it('keeps the Samaveda Uttararcika stanzas with their English readings',()=>{
+  const chapter=readBooks(repo).find(book=>book.slug==='samaveda-samhita').chapters[4];
+  const english=compileCommentary(matter.read(path.join(repo,'content/articles/samaveda-samhita-chapter-05.md')),chapter);
+  const start=chapter.verses.findIndex(v=>v.sanskrit.includes('उत्तरार्चिकः'));
+  assert(start>=0);
+  // A single reader entry can end one group and begin the next. Compare the
+  // stanza numbers within each entry, ignoring the running total (651 onwards).
+  for(let i=start;i<chapter.verses.length;i++){
+   const {id,sanskrit}=chapter.verses[i];
+   const text=sanskrit.replace(/\[[^\]]*\]/g,''); // Exclude accent tallies.
+   const printed=Array.from(text.matchAll(/([।॥])\s*([०-९]{1,2})\s*\1/g),m=>Number(toIAST(m[2])));
+   if(id==='5.385') assert.strictEqual(printed.pop(),4); // Bare group number.
+   if(id==='5.1218') printed.splice(1,0,3); // Parenthesized stanza without its own numeral.
+   // Some stanzas give both printed and sequential numbers, e.g. (1/2).
+   const translated=Array.from(english.verses[i].meaningHtml.matchAll(/\((\d{1,2}(?:\/\d{1,2})?)\)/g),m=>m[1].split('/').map(Number));
+   assert.strictEqual(translated.length,printed.length,'Stanza count at '+id);
+   printed.forEach((n,j)=>assert(translated[j].includes(n),'Stanza '+n+' at '+id));
+  }
+ });
  it('keeps the Panchatantra frame, prose and five books in reading order',()=>{
   const {chapters}=readBooks(repo).find(book=>book.slug==='panchatantra');
   expect(chapters.map(c=>c.transliteration)).toEqual([

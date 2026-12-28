@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 28 December 2026 through Samaveda Samhita 5.16 and chapters 11–12, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 28 December 2026 through Samaveda Samhita chapters 1–5 and 11–12, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
 | English readings | 356,418 | 87,208 | 269,210 | 24.47% |
-| Passage-specific word meanings | 354,933 | 61,047 | 293,886 | 17.20% |
+| Passage-specific word meanings | 354,933 | 62,396 | 292,537 | 17.58% |
 
-The two readers share 1,301,144 individual meanings for 969,014 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,228 passages. Those passages still need a review of each word in context.
+The two readers share 1,323,813 individual meanings for 987,078 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,228 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (19)
 
@@ -89,7 +89,7 @@ The two readers share 1,301,144 individual meanings for 969,014 written forms. A
 | Raghuvamsa | 1,570 | 1,570 | 0 | 170 | 1,400 | 0 | — | 3.1 |
 | Rama Tapani Upanishad | 243 | 243 | 0 | 0 | 243 | 0 | — | 1.1 |
 | Ramarahasya Upanishad | 165 | 165 | 0 | 2 | 163 | 0 | — | 1.1 |
-| Samaveda Samhita | 1,604 | 1,604 | 0 | 147 | 1,457 | 0 | — | 5.17 |
+| Samaveda Samhita | 1,604 | 1,604 | 0 | 1,496 | 108 | 0 | — | 6.1 |
 | Sannyasa Upanishad | 117 | 117 | 0 | 0 | 116 | 1 | — | 1.1 |
 | Sarasvatirahasya Upanishad | 72 | 72 | 0 | 0 | 71 | 1 | — | 1.1 |
 | Shandilya Upanishad | 92 | 92 | 0 | 0 | 89 | 3 | — | 1.1 |

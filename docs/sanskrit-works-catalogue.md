@@ -72,7 +72,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 33,883 have complete passage-specific word meanings and 11,052 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 35,232 have complete passage-specific word meanings and 9,703 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Coverage and notes |
 | --- | ---: | --- |
@@ -90,7 +90,7 @@ The remaining word meanings are spread across ten works. Counts below are passag
 | --- | --- | ---: |
 | Ṛgveda | Aitareya Brāhmaṇa (358), Kauṣītaki Brāhmaṇa (560) | 918 |
 | Yajurveda | Śukla Yajurveda Saṃhitā (2,028), Taittirīya Saṃhitā (2,870), Taittirīya Brāhmaṇa (1,995), Taittirīya Āraṇyaka (606), Maitrāyaṇī Upaniṣad (227) | 7,726 |
-| Sāmaveda | Sāmaveda Saṃhitā (1,457), Pañcaviṃśa Brāhmaṇa (694) | 2,151 |
+| Sāmaveda | Sāmaveda Saṃhitā (108), Pañcaviṃśa Brāhmaṇa (694) | 802 |
 | Atharvaveda | Gopatha Brāhmaṇa (257) | 257 |
 
 To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published` and `unwritten` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against all seven rows above.
@@ -101,7 +101,7 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 - [x] Add 654 Sanskrit readings from the Maitrāyaṇī Saṃhitā and 7,622 from the Śatapatha Brāhmaṇa after the existing indexes. See [source and numbering notes](../content/scriptures/README.md#vedic-editions).
 - [x] Translate and gloss all 7,723 entries of the Śatapatha Brāhmaṇa directly from Sanskrit.
 - [x] Gloss every indexed passage with words in the Aitareya Āraṇyaka (78), Ṣaḍviṃśa Brāhmaṇa (83) and Sāmavidhāna Brāhmaṇa (75). The Aitareya Āraṇyaka also has 42 entries without words.
-- [ ] Continue the [Sāmaveda Saṃhitā](/scriptures/samaveda-samhita/5?lang=en#verse-5-17) at 5.17. Chapters 1–4 and 11–12 and entries 5.1–5.16 have individual meanings. Entries 5.12–5.16 group many verses together, ending at verse 232. The end of verse 149 falls in 5.16.
+- [ ] Continue the [Sāmaveda Saṃhitā](/scriptures/samaveda-samhita/6?lang=en#verse-6-1) at 6.1. Chapters 1–5 and 11–12 have individual meanings for all 1,496 entries. Chapters 6–10 contain the remaining 108 entries. Chapter 5 groups many verses into single entries. Preserve the divisions of the Sanskrit when editing the English. See 5.325 and 5.762 for the variant invocation, 5.370 for the reading “name” and 5.764 for uncertain names.
 - [ ] Complete the remaining Vedic word meanings in the [passage tracker](scripture-progress.md).
 
 ## English translations in the Ramayana collection

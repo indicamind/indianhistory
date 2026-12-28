@@ -72,17 +72,26 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-Of the 45,902 indexed entries in the 30 works under the four Vedas, **45,105 have original English readings and 797 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 33,502 have complete passage-specific word meanings and 11,433 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
-| Work | English entries | Next passage |
+| Work | English entries | Coverage and notes |
 | --- | ---: | --- |
 | [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 10,552 of 10,552 | All ten maṇḍalas have English readings, explanations and individual word meanings through [10.191.4](../content/articles/rigveda-samhita-chapter-10.md) (reader entry 10.1754). See the notes on the names in 10.49, Agni’s terms at 10.51.8, the last two verses of 10.53, and the difficult readings at 10.55.5, 10.55.7, 10.56.2–3, 10.59.1–2 and 10.60.2–6. See the notes on 10.44.4, 10.44.6, 10.44.9, the implied verbs at 10.46.10 and 10.48.4 and the readings at 10.48.6, 10.48.8 and 10.48.10. See the notes on the riddles in 10.31–32 and the simile in 10.33.3. Check the unnamed pair in 10.24 and the changing speakers and riddles in 10.27–28. Compare the prayers for the living in hymn 10.18 with Atharvaveda 12.84–88 and 12.94. See the notes to the dialogue between Yama and Yamī at 10.10.2–3, 6–7, 9 and 13. Maṇḍalas 1–9 are complete through 9.114.4. Check the readings in 9.97.52–54 and 9.108.7. See the note on the lost axe and the mouse at 9.67.30 (reader entry 9.608). See the notes on the riddles in 10.61, 10.106 and 10.114, the prolonged questions at 10.129.5, the difficult readings in 10.132 and the changing voices of 10.183. |
 | [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-20.md) | 5,930 of 5,930 | All 20 books have English readings, explanations and individual word meanings. Keep the combined lines at 6.171 under the source’s single verse number. See the note on *rakṣaḥ* in 11.32. Preserve the pitch numerals that interrupt words at 7.74, 7.156, 7.270 and 7.274. In the last hymn of Book 8 the source gives both 8.236 and 8.237 the number 10 and jumps from 14 to 16 at 8.242. Keep the pitch marks at 9.38 and 9.210 and see the notes on the goat at 9.110 and the animal’s anatomy at 9.209–210. In Book 10 preserve the pitch marks in 10.9, 10.11, 10.60, 10.117–122, 10.216–217, 10.234, 10.246, 10.266, 10.271 and 10.275. See the notes on the chariots at 10.91 and the first line at 10.326. See the notes on 12.34 and 12.106 and the divided words at 12.220, 12.237, 12.243, 12.252, 12.281 and 12.284. Across the pitch numerals in 13.1–2, 13.34, 13.87, 13.93, 13.121–122 and 13.157 read the divided words together. Keep 13.154 in place despite the printed number 2. Check the pitch divisions at 14.21, 14.40 and 14.63, the reading *devṛkāmā* in 14.81–82 and the notes at 14.136 and 14.138. Preserve the order of the twins’ dialogue at 18.1–16 and the repeated measurements at 18.99–106. See the notes on 18.49, 18.59, 18.92, 18.180, 18.198 and 18.260. Keep the readings of the Puruṣa hymn at 19.18, 19.21 and 19.23, where the wording differs from Ṛgveda 10.90. See the notes on the pitch marks at 19.77, 19.125, 19.132, 19.287 and 19.327 and on difficult readings at 19.189, 19.267, 19.331 and 19.429. Book 20 ends with the invitation to the Aśvins at 20.959. The source category label remains at 20.960. See the notes on the damaged readings at 20.497, 20.499, 20.502 and 20.504, the source markers at 20.635 and 20.639, and the tentative readings of the ritual calls and riddles in 20.781–914. |
 | [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-40.md) | 2,686 of 2,686 | All 40 sections have English readings and explanations. All 2,659 entries containing words have individual meanings. The other 27 entries contain only subdivision or reference numbers. |
 | [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 5,771 of 5,771 | All five reader books have English readings and explanations. The 5,048 entries with indexed words have individual meanings. Keep the parallel Mādhyandina and Kāṇva references and the different orders of offerings at 5.400–514. See the [edition notes](../content/scriptures/README.md#vedic-editions). |
 | [Maitrāyaṇī Saṃhitā](../content/articles/maitrayani-samhita-chapter-04.md) | 708 of 708 | All four books have English readings, explanations and individual word meanings through 4.14.18 (reader entry 4.172). |
-| [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-14.md) | 6,926 of 7,723 | All fourteen indexes and Books 1–13 have English readings, explanations and individual word meanings. Resume at 14.1.1.1 (reader entry 14.10). |
+| [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-14.md) | 7,723 of 7,723 | All fourteen books, including the chapter headings and the closing colophon at 14.806, have English readings, explanations and individual word meanings. See the notes on the Vasus at 14.520 and the variant on good and evil at 14.597. |
 | Other 24 works | 12,532 of 12,532 | Check source completeness before describing any edition as a complete Sanskrit text. |
+
+The remaining word meanings are spread across thirteen works. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
+
+| Collection | Works with word meanings pending | Passages left |
+| --- | --- | ---: |
+| Ṛgveda | Aitareya Brāhmaṇa (358), Kauṣītaki Brāhmaṇa (560), Aitareya Āraṇyaka (78) | 996 |
+| Yajurveda | Śukla Yajurveda Saṃhitā (2,028), Taittirīya Saṃhitā (2,870), Taittirīya Brāhmaṇa (1,995), Taittirīya Āraṇyaka (606), Maitrāyaṇī Upaniṣad (227) | 7,726 |
+| Sāmaveda | Sāmaveda Saṃhitā (1,604), Pañcaviṃśa Brāhmaṇa (694), Ṣaḍviṃśa Brāhmaṇa (81), Sāmavidhāna Brāhmaṇa (75) | 2,454 |
+| Atharvaveda | Gopatha Brāhmaṇa (257) | 257 |
 
 To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published` and `unwritten` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against all seven rows above.
 
@@ -90,7 +99,8 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 - [x] Make the available English readings accessible without dev mode.
 - [x] Split Atharvaveda book 11 into 312 entries and translate all ten hymns.
 - [x] Add 654 Sanskrit readings from the Maitrāyaṇī Saṃhitā and 7,622 from the Śatapatha Brāhmaṇa after the existing indexes. See [source and numbering notes](../content/scriptures/README.md#vedic-editions).
-- [ ] Continue translating the Śatapatha Brāhmaṇa directly from Sanskrit at 14.1.1.1. Add individual word meanings from reader entry 14.10. Check the printed numbering and any damaged readings as each section is translated.
+- [x] Translate and gloss all 7,723 entries of the Śatapatha Brāhmaṇa directly from Sanskrit.
+- [ ] Complete the remaining Vedic word meanings in the [passage tracker](scripture-progress.md).
 
 ## English translations in the Ramayana collection
 

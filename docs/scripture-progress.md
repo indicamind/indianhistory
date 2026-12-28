@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 28 December 2026 through all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 28 December 2026 through all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
 | English readings | 356,418 | 87,208 | 269,210 | 24.47% |
-| Passage-specific word meanings | 354,933 | 63,556 | 291,377 | 17.91% |
+| Passage-specific word meanings | 354,933 | 64,116 | 290,817 | 18.06% |
 
-The two readers share 1,518,852 individual meanings for 1,118,811 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,228 passages. Those passages still need a review of each word in context.
+The two readers share 1,600,230 individual meanings for 1,199,221 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,227 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (19)
 
@@ -35,7 +35,7 @@ The two readers share 1,518,852 individual meanings for 1,118,811 written forms.
 | Varaha Purana | 17,706 | 0 | 17,706 | 0 | 17,705 | 1 | 1.1 | 1.1 |
 | Vishnu Purana | 4,862 | 0 | 4,862 | 0 | 4,857 | 5 | 1.1 | 1.1 |
 
-## English readings complete with word meanings in progress (70)
+## English readings complete with word meanings in progress (69)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -60,7 +60,6 @@ The two readers share 1,518,852 individual meanings for 1,118,811 written forms.
 | Gopatha Brahmana | 257 | 257 | 0 | 0 | 257 | 0 | — | 1.1 |
 | Harivamsha Purana | 418 | 418 | 0 | 1 | 417 | 0 | — | 1.1 |
 | Itihasa Upanishad | 81 | 81 | 0 | 0 | 81 | 0 | — | 1.1 |
-| Kaushitaki Brahmana | 560 | 560 | 0 | 0 | 560 | 0 | — | 1.1 |
 | Linga Purana | 7 | 7 | 0 | 0 | 7 | 0 | — | 1.1 |
 | Maha Upanishad | 553 | 553 | 0 | 0 | 553 | 0 | — | 1.1 |
 | Mahanarayana Upanishad | 403 | 403 | 0 | 0 | 390 | 13 | — | 1.1 |
@@ -110,7 +109,7 @@ The two readers share 1,518,852 individual meanings for 1,118,811 written forms.
 | Yogashikha Upanishad | 396 | 396 | 0 | 1 | 395 | 0 | — | 1.1 |
 | Yogatattva Upanishad | 149 | 149 | 0 | 0 | 149 | 0 | — | 1.1 |
 
-## Both complete for the indexed passages (82)
+## Both complete for the indexed passages (83)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -155,6 +154,7 @@ The two readers share 1,518,852 individual meanings for 1,118,811 written forms.
 | Kathaka Samhita | 2,686 | 2,686 | 0 | 2,659 | 0 | 27 | — | — |
 | Katharudra Upanishad | 53 | 53 | 0 | 53 | 0 | 0 | — | — |
 | Kaula Upanishad | 5 | 5 | 0 | 5 | 0 | 0 | — | — |
+| Kaushitaki Brahmana | 560 | 560 | 0 | 560 | 0 | 0 | — | — |
 | Kaushitaki Upanishad | 62 | 62 | 0 | 60 | 0 | 2 | — | — |
 | Kena Upanishad | 45 | 45 | 0 | 45 | 0 | 0 | — | — |
 | Krishna Upanishad | 58 | 58 | 0 | 58 | 0 | 0 | — | — |

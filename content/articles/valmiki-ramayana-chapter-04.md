@@ -1,9 +1,8 @@
 ---
-title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and the Summons to the Vanaras"
-excerpt: "Rama restores Sugriva to his throne. When Lakshmana asks why the search for Sita has yet to begin, Tara speaks for Sugriva and the king summons the vanaras."
+title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and the Search for Sita"
+excerpt: "Rama helps Sugriva win back his kingdom. Four search parties set out to find Sita. On the southern shore, Hanuman prepares to leap across the ocean to Lanka."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 1542
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
@@ -26,7 +25,15 @@ The rains end. Hanuman reminds Sugriva of his promise and the king sends for his
 
 Hanuman tells Sugriva why the brothers are angry. When Lakshmana reaches the palace, Sugriva sends Tara to meet him. [1]
 
-Lakshmana accuses Sugriva of breaking his word. Tara tells him how many warriors are already on their way. Sugriva sends Hanuman to summon the vanaras from every part of the world. This translation covers Kishkindha Kanda 4.1.1–4.37.37, entries 4.1–4.1542 in this reader. [1]
+Lakshmana accuses Sugriva of breaking his word. Tara tells him how many warriors are already on their way. Sugriva sends Hanuman to summon the vanaras from every part of the world. [1]
+
+Sugriva comes to Rama and the vanara chiefs bring their armies. The king sends search parties in all four directions. Before Hanuman sets out with Angada’s party to the south, Rama gives him his ring so that Sita will know who sent him. [1]
+
+Looking for water, the vanaras enter a dark cave. Svayamprabha brings them out, but their time is up. Afraid to go home without news of Sita, they sit down to fast to death. The vulture Sampati hears them speak of his brother Jatayu and tells them where Ravana has taken Sita. [1]
+
+A hundred yojanas of ocean lie between the searchers and Lanka. One by one the chiefs say how far they can leap. Jambavan turns to Hanuman, who has sat apart in silence, and reminds him of the day he tried to catch the sun. [1]
+
+This translation covers all 67 sargas of Kishkindha Kanda, 4.1.1–4.67.49, entries 4.1–4.2461 in this reader. [1]
 
 ## 4.1
 
@@ -15448,6 +15455,9196 @@ Delighted at the news, Sugriva, lord of the leapers, gladly accepted everything 
 
 The king’s acceptance of the offerings closes the messengers’ errand.
 
+## 4.1543
+
+### Meaning
+
+Sugriva accepted the whole gift they had brought, spoke kindly to the vanaras and sent them all away.
+
+### Explanation
+
+The messengers who brought gifts from the mountains have finished their work.
+
+## 4.1544
+
+### Meaning
+
+When he had dismissed those thousands of vanaras who had done their task, he counted both himself and mighty Rama successful.
+
+### Explanation
+
+Sugriva regards the response to his summons as an assurance of success for both allies.
+
+## 4.1545
+
+### Meaning
+
+Lakshmana spoke respectfully to Sugriva, formidable in strength and best of all the vanaras, gladdening him with these words,
+
+### Explanation
+
+Lakshmana has stayed to see the messengers return.
+
+## 4.1546
+
+### Meaning
+
+“Come out of Kishkindha, gentle friend, if it pleases you.” Hearing these gracious words of Lakshmana,
+
+### Explanation
+
+The prince leaves the moment of departure to Sugriva.
+
+## 4.1547
+
+### Meaning
+
+Sugriva was delighted and said, “So be it. Let us go. I must abide by your orders.”
+
+### Explanation
+
+Sugriva treats the courteous invitation as a command.
+
+## 4.1548
+
+### Meaning
+
+Having said this to Lakshmana, whose features bore auspicious marks, Sugriva then dismissed Tara and the other women.
+
+### Explanation
+
+The reading *tārā adyāḥ* is understood as *tārā ādyāḥ*, the women headed by Tara.
+
+## 4.1549
+
+### Meaning
+
+“Come!” Sugriva called out loudly to the foremost vanaras. At his words they came at once,
+
+### Explanation
+
+The king calls for the attendants who will arrange his journey.
+
+## 4.1550
+
+### Meaning
+
+their hands cupped together in greeting, all those who had permission to see the women. When they arrived, the king, radiant as the sun, told them,
+
+### Explanation
+
+Only attendants admitted to the women’s quarters answer the call here.
+
+## 4.1551
+
+### Meaning
+
+“Vanaras, bring my litter quickly.” At his words the swift-footed vanaras
+
+### Explanation
+
+Sugriva orders a conveyance in which the two of them can travel together.
+
+## 4.1552
+
+### Meaning
+
+brought a handsome litter before him. When the lord of the vanaras saw the litter ready,
+
+### Explanation
+
+The repeated verb for bringing the litter up echoes the command just given.
+
+## 4.1553
+
+### Meaning
+
+he said to Sumitra’s son, “Lakshmana, climb in quickly.” With these words, Sugriva mounted the golden conveyance, bright as the sun,
+
+### Explanation
+
+Sugriva invites Lakshmana to take his place in the royal litter.
+
+## 4.1554
+
+### Meaning
+
+together with Lakshmana. Many vanaras bore it. With a white parasol held over his head,
+
+### Explanation
+
+The words *sa lakṣmaṇaḥ* go together here and again at 4.1558. Sugriva boards and alights with Lakshmana.
+
+## 4.1555
+
+### Meaning
+
+white fans of tail hair waving all around him, conches and kettledrums sounding and court bards hailing him,
+
+### Explanation
+
+The parasol, fans and public acclamation mark the journey as a royal procession.
+
+## 4.1556
+
+### Meaning
+
+Sugriva set out in the matchless splendour of the kingship he had won. Many hundreds of fierce vanaras with weapons in hand
+
+### Explanation
+
+Sugriva goes to meet the man who helped him recover that kingship.
+
+## 4.1557
+
+### Meaning
+
+surrounded him as he went to where Rama was staying. When he reached the fine spot that Rama had made his home,
+
+### Explanation
+
+The scene shifts from the royal city to Rama’s quarters on the mountain.
+
+## 4.1558
+
+### Meaning
+
+the radiant king stepped down from the litter with Lakshmana. He went up to Rama and cupped his palms together in greeting.
+
+### Explanation
+
+The king approaches Rama on foot.
+
+## 4.1559
+
+### Meaning
+
+As he stood there with palms joined, the vanaras did the same. Rama saw what looked like a pond full of lotuses in bud,
+
+### Explanation
+
+The many pairs of folded hands resemble unopened lotus flowers.
+
+## 4.1560
+
+### Meaning
+
+the vast army of vanaras, and was pleased with Sugriva. He raised the lord of the vanaras, who had fallen with his head at Rama’s feet,
+
+### Explanation
+
+The first words identify the sight that prompted the comparison with a lotus pond.
+
+## 4.1561
+
+### Meaning
+
+and embraced him with affection and deep respect. Having embraced him, righteous Rama said, “Sit down.”
+
+### Explanation
+
+Rama receives the king’s obeisance with a friend’s embrace.
+
+## 4.1562
+
+### Meaning
+
+When Rama saw him seated on the ground, he said, “A man who pursues duty, material gain and pleasure each at its proper time,
+
+### Explanation
+
+These are the three human aims that Rama will name together at 4.1565.
+
+## 4.1563
+
+### Meaning
+
+always allotting each its share, is a king, brave Sugriva, best of vanaras. But the man who abandons duty and gain to pursue pleasure alone
+
+### Explanation
+
+Rama makes the allocation of a king’s time a test of his fitness to rule.
+
+## 4.1564
+
+### Meaning
+
+is like a man asleep at the top of a tree who wakes only after he has fallen. A king intent on killing his enemies, eager to win friends
+
+### Explanation
+
+The sleeper learns the danger of his position too late.
+
+## 4.1565
+
+### Meaning
+
+and enjoying the fruits of all three aims acts in keeping with his duty. Now the time for action has come, destroyer of enemies.
+
+### Explanation
+
+The season for the expedition has arrived, and Rama counts himself among the friends a king must cultivate.
+
+## 4.1566
+
+### Meaning
+
+Lord of the tawny vanaras, consider the matter with your vanara ministers.” At these words Sugriva said to Rama,
+
+### Explanation
+
+Rama asks Sugriva to take counsel with those who know his forces.
+
+## 4.1567
+
+### Meaning
+
+“Mighty-armed Rama, through your favour I have recovered my lost prosperity and fame and this enduring kingdom of the vanaras.
+
+### Explanation
+
+Sugriva begins his answer by acknowledging what he owes Rama.
+
+## 4.1568
+
+### Meaning
+
+Through your favour, my lord, and your brother’s, best of victors. A man who fails to repay a kindness is a disgrace to mankind.
+
+### Explanation
+
+Sugriva includes Lakshmana in his debt of gratitude. The spelling *prasadāt* is read as *prasādāt*, as in the preceding verse.
+
+## 4.1569
+
+### Meaning
+
+Destroyer of enemies, here are the powerful vanara chiefs who have arrived by the hundred, bringing all the vanaras on earth.
+
+### Explanation
+
+The king points to the first of the leaders to answer his summons.
+
+## 4.1570
+
+### Meaning
+
+There are bears, valiant vanaras and long-tailed monkeys, Rama, fearsome to look at and familiar with the trackless wilderness and the strongholds of the forest.
+
+### Explanation
+
+Knowledge of inaccessible country will matter in the search for Sita.
+
+## 4.1571
+
+### Meaning
+
+Vanaras born to gods and gandharvas, able to take any form they wish, are on the road, Rama, each surrounded by his own troops.
+
+### Explanation
+
+Other contingents are still marching under their own commanders.
+
+## 4.1572
+
+### Meaning
+
+The heroic leapers come surrounded by hundreds, by hundreds of thousands, by crores, by tens of thousands and by shankus, scourge of your foes,
+
+### Explanation
+
+A *śaṅku* here is a large numerical unit. The list does not proceed in ascending order.
+
+## 4.1573
+
+### Meaning
+
+by arbudas, hundreds of arbudas, madhyas and antas. Samudras and parardhas of vanaras, with vanara troop commanders,
+
+### Explanation
+
+The successive names express very large numbers. The passage gives no conversion between the units.
+
+## 4.1574
+
+### Meaning
+
+will come to you, king. Equal to great Indra in valour, they look like clouds and mountains and have made their homes on Meru and Vindhya.
+
+### Explanation
+
+The images of clouds and mountains convey both the size of the warriors and the scale of the gathering.
+
+## 4.1575
+
+### Meaning
+
+They will come to you to fight the rakshasa in battle. They will kill Ravana in combat and bring back the princess of Mithila.”
+
+### Explanation
+
+Sugriva promises Rama that the troops will recover Sita.
+
+## 4.1576
+
+### Meaning
+
+When the mighty son of the lord of the earth saw the preparations of the vanara hero who obeyed his command, joy made his face like a blue lotus in full bloom.
+
+### Explanation
+
+The prince is Rama, son of Dasharatha. The source joins the end of “son” to “in full bloom” across a metrical break.
+
+## 4.1577
+
+### Meaning
+
+Rama, foremost of those who uphold dharma, clasped Sugriva in both arms as he stood speaking with hands joined, and answered him,
+
+### Explanation
+
+Sugriva has just promised to bring Sita back. Rama embraces him a second time.
+
+## 4.1578
+
+### Meaning
+
+“It is no wonder that Indra sends down rain, or that the sun up there with his thousand rays should clear the sky of darkness,
+
+### Explanation
+
+Rama begins his reply with two things the gods do as a matter of course.
+
+## 4.1579
+
+### Meaning
+
+or that the moon should make the night clear with its light, gentle friend, or that a man like you, scourge of your enemies, should bring joy to his friends.
+
+### Explanation
+
+Sugriva’s kindness towards his friends is as much a part of his nature as light is of the moon’s.
+
+## 4.1580
+
+### Meaning
+
+So the good you do, gentle Sugriva, is no surprise in you. I know you always speak words that give pleasure.
+
+### Explanation
+
+Rama acknowledges both Sugriva’s actions and the comfort his promise brings.
+
+## 4.1581
+
+### Meaning
+
+With you to protect me, friend, I shall conquer all my enemies in battle. You are my well-wisher and my ally. You are the one to help me.
+
+### Explanation
+
+Rama calls Sugriva both a personal friend and a partner in war.
+
+## 4.1582
+
+### Meaning
+
+That vilest of rakshasas carried off the princess of Videha by deceit, to his own destruction, just as Anuhlada carried off Shachi, Puloman’s daughter.
+
+### Explanation
+
+The point of comparison is the taking of a woman by trickery.
+
+## 4.1583
+
+### Meaning
+
+It will not be long before I kill that Ravana with my sharp arrows, just as Indra, slayer of enemies and performer of a hundred sacrifices, killed the proud father of Puloman’s daughter.”
+
+### Explanation
+
+The second comparison names Puloman himself as the man Indra killed. Anuhlada figured in the story of the abduction.
+
+## 4.1584
+
+### Meaning
+
+At that very moment dust rose up, veiling the fierce, hot light of the thousand-rayed sun in the sky.
+
+### Explanation
+
+Only a moment ago Rama spoke of the sun clearing the sky.
+
+## 4.1585
+
+### Meaning
+
+Darkness blotted out the quarters so that one could no longer tell them apart. The whole earth shook, mountains, forests, groves and all.
+
+### Explanation
+
+The dust hides the source of the tremor until the army comes into view.
+
+## 4.1586
+
+### Meaning
+
+Then countless leapers, mighty as towering mountains and armed with sharp fangs, covered the whole ground.
+
+### Explanation
+
+The arriving vanaras fill the space that the dust has hidden.
+
+## 4.1587
+
+### Meaning
+
+In the blink of an eye the earth was covered with vanara troop leaders who could take any form at will, each with a retinue of a hundred crores,
+
+### Explanation
+
+A crore is ten million. The count here describes the following of a chief.
+
+## 4.1588
+
+### Meaning
+
+with mighty vanaras from the rivers, the mountains and the sea, whose voices thundered like clouds, and with others who lived in the forests,
+
+### Explanation
+
+The contingents come from the different habitats named in Sugriva’s summons.
+
+## 4.1589
+
+### Meaning
+
+with vanaras the colour of the rising sun, others pale as the moon, others the colour of lotus stamens and white ones who made their homes on Meru.
+
+### Explanation
+
+The eye can now distinguish the different colours of the massed troops.
+
+## 4.1590
+
+### Meaning
+
+Then the glorious vanara hero named Shatabali came into view surrounded by ten thousand crores.
+
+### Explanation
+
+The poem begins to pick out individual commanders and give the size of their forces.
+
+## 4.1591
+
+### Meaning
+
+Next Tara’s valiant father appeared, looking like a mountain of gold, with many thousands upon thousands of crores.
+
+### Explanation
+
+The father of Vali’s widow is identified here through his daughter.
+
+## 4.1592
+
+### Meaning
+
+Sugriva’s mighty father-in-law, the father of Ruma, arrived with another thousand crores.
+
+### Explanation
+
+Ruma is the wife whom Vali took from Sugriva.
+
+## 4.1593
+
+### Meaning
+
+The colour of lotus stamens, his face like the newly risen sun, wise and foremost among the vanaras, the very best of them all,
+
+### Explanation
+
+The description picks up two colours from the earlier view of the army. The next verse names the leader.
+
+## 4.1594
+
+### Meaning
+
+glorious Kesari, Hanuman’s father, came into view with companies of vanaras many thousands strong.
+
+### Explanation
+
+The poet names the father before describing the arrival of his son.
+
+## 4.1595
+
+### Meaning
+
+Gavaksha, the great king of the cow-tailed monkeys, terrible in his prowess, appeared surrounded by a thousand crores of vanaras.
+
+### Explanation
+
+The name for the long-tailed monkeys here describes their tails as resembling those of cattle.
+
+## 4.1596
+
+### Meaning
+
+Dhumra, destroyer of enemies, came up surrounded by two thousand crores of bears of formidable speed.
+
+### Explanation
+
+The bears travel in their own contingent under Dhumra.
+
+## 4.1597
+
+### Meaning
+
+The troop leader named Panasa, a warrior of great prowess, came with three crores of fearsome followers who looked like enormous mountains.
+
+### Explanation
+
+The comparison with mountains describes the warriors around Panasa.
+
+## 4.1598
+
+### Meaning
+
+Then Nila, a troop leader of huge stature, appeared like a heap of blue-black collyrium, surrounded by ten crores.
+
+### Explanation
+
+The dark eye pigment gives a vivid shade to the name Nila, “blue.”
+
+## 4.1599
+
+### Meaning
+
+Next the troop leader Gavaya, golden in appearance and great in prowess, came with five crores around him.
+
+### Explanation
+
+Gavaya’s golden colour sets him apart from the dark Nila.
+
+## 4.1600
+
+### Meaning
+
+Then the powerful troop leader Darimukha advanced with a thousand crores around him and presented himself to Sugriva.
+
+### Explanation
+
+Darimukha goes before the king to report his arrival.
+
+## 4.1601
+
+### Meaning
+
+Mainda and Dvivida, the two mighty sons of the Ashvins, appeared with a thousand times a crore of crores of vanaras.
+
+### Explanation
+
+The Sanskrit repeats *koṭi* before “a thousand.” The count retains both factors.
+
+## 4.1602
+
+### Meaning
+
+The powerful hero Gaja, blazing with splendour, came close to Sugriva with three crores around him.
+
+### Explanation
+
+Gaja is the name of this vanara commander. The word also means “elephant.”
+
+## 4.1603
+
+### Meaning
+
+The radiant king of the bears, known by the name Jambavan, stood at Sugriva’s command with ten crores around him.
+
+### Explanation
+
+Jambavan is the second leader of bears named in the gathering.
+
+## 4.1604
+
+### Meaning
+
+The mighty and splendid Rumana came swiftly, surrounded by a hundred crores of daring vanaras.
+
+### Explanation
+
+The poet gives the size of the force after describing the valour of the warriors who make it up.
+
+## 4.1605
+
+### Meaning
+
+Next came Gandhamadana, followed by a thousand and a hundred groups of a thousand crores of vanaras.
+
+### Explanation
+
+The count takes “a thousand and a hundred” together with the preceding “thousands of crores.”
+
+## 4.1606
+
+### Meaning
+
+Then Crown Prince Angada came, his father’s equal in valour, surrounded by a thousand padmas and a hundred shankus.
+
+### Explanation
+
+The prince’s father is Vali. *Padma* and *śaṅku* are large units in this reckoning of the troops.
+
+## 4.1607
+
+### Meaning
+
+From far away they could see the vanara Tara, radiant as a star and terrible in his prowess, with five crores of vanaras.
+
+### Explanation
+
+The poet plays on the commander’s name *Tāra* and *tārā*, “star.” The commander is distinct from Vali’s widow.
+
+## 4.1608
+
+### Meaning
+
+The heroic vanara commander Indrajanu came into view surrounded by the eleven crores he commanded.
+
+### Explanation
+
+The word for “lord” makes the size of the following a measure of his authority.
+
+## 4.1609
+
+### Meaning
+
+Then Rambha, bright as the rising sun, arrived surrounded by ten thousand, a thousand and a hundred.
+
+### Explanation
+
+The verse names the three units separately, without repeating the word for crores.
+
+## 4.1610
+
+### Meaning
+
+Next the powerful vanara hero named Durmukha, a troop leader, appeared surrounded by two crores.
+
+### Explanation
+
+The count returns to crores with Durmukha’s force.
+
+## 4.1611
+
+### Meaning
+
+Hanuman came into view surrounded by a thousand crores of vanaras terrible in their prowess, each like the peak of Kailasa.
+
+### Explanation
+
+The image of a mountain peak conveys the stature of the warriors who come with Hanuman.
+
+## 4.1612
+
+### Meaning
+
+Mighty Nala too arrived, surrounded by tree dwellers numbering a hundred crores, a thousand and a hundred.
+
+### Explanation
+
+The last two figures stand separately after the count in crores.
+
+## 4.1613
+
+### Meaning
+
+Then glorious Dadhimukha arrived with ten crores around him, cheering the noble Sugriva.
+
+### Explanation
+
+The cheering singles out the king as the troops converge on him.
+
+## 4.1614
+
+### Meaning
+
+Sharabha, Kumuda, Vahni and the vanara Ramhas, these and many other vanaras who could take whatever form they wished,
+
+### Explanation
+
+The closing list gives names without separate figures for their forces.
+
+## 4.1615
+
+### Meaning
+
+came together as troop leaders, covering the whole earth, mountains and forests alike. No one knew how many there were.
+
+### Explanation
+
+Even after the long reckoning, the poet leaves the total beyond calculation.
+
+## 4.1616
+
+### Meaning
+
+All the vanaras had arrived and taken their places on the ground. Leaping up, bounding along and roaring, the leapers moved towards Sugriva like banks of clouds towards the sun.
+
+### Explanation
+
+The sun obscured by dust at the start of the gathering returns as an image for the king.
+
+## 4.1617
+
+### Meaning
+
+Those exceptionally powerful warriors made a great clamour and announced themselves to Sugriva, king of the vanaras, by bowing their heads.
+
+### Explanation
+
+The gesture of submission is visible even through the noise.
+
+## 4.1618
+
+### Meaning
+
+Other leading vanaras assembled, met Sugriva with the courtesies due to him and then stood with their palms joined.
+
+### Explanation
+
+Each company observes the formalities of an audience with its king.
+
+## 4.1619
+
+### Meaning
+
+Sugriva, who knew his duty, quickly presented all those foremost vanaras to Rama. Standing with palms joined, he said,
+
+### Explanation
+
+The king now makes the same gesture to Rama that his followers made to him.
+
+## 4.1620
+
+### Meaning
+
+“The vanara chiefs have duly settled their forces in comfort by the mountain waterfalls and throughout the forests. A man who knows armies can now gauge their strength.”
+
+### Explanation
+
+The wording shifts from the plural “vanara chiefs” to a single judge of military strength. The translation takes the chiefs as the ones who arranged the camps.
+
+## 4.1621
+
+### Meaning
+
+Then King Sugriva, lord of the leapers, his purpose fulfilled, spoke to Rama, tiger among men and crusher of enemy armies.
+
+### Explanation
+
+Having brought his forces together, Sugriva asks what to do with them.
+
+## 4.1622
+
+### Meaning
+
+“The mighty vanara chiefs who live in my dominions have arrived and made camp. They shine like great Indra and can take any form they wish.
+
+### Explanation
+
+Sugriva gives Rama a report on the troops just seen arriving.
+
+## 4.1623
+
+### Meaning
+
+Here they are, fearsome vanaras who look like Daityas and Danavas, accompanied by daring, powerful warriors of terrible prowess.
+
+### Explanation
+
+The two groups of adversaries of the gods supply the comparison for the appearance of the troops.
+
+## 4.1624
+
+### Meaning
+
+They are renowned for their deeds and exploits, powerful warriors who have mastered fatigue, famed for their valour and outstanding in whatever they undertake.
+
+### Explanation
+
+Endurance is among the qualities the search will demand of the vanaras.
+
+## 4.1625
+
+### Meaning
+
+Rama, they travel on land and in water and live on many different mountains. These vanaras have poured in by the crore to serve you.
+
+### Explanation
+
+The word *ogha* describes the vast companies arriving like floods.
+
+## 4.1626
+
+### Meaning
+
+All obey orders. All are devoted to their master’s welfare. They will be able to carry out your wishes, subduer of foes.
+
+### Explanation
+
+Sugriva assures Rama that the army will follow his instructions.
+
+## 4.1627
+
+### Meaning
+
+Here they are, fearsome vanaras who look like Daityas and Danavas, accompanied by countless thousands of warriors of great prowess.
+
+### Explanation
+
+The closing line repeats 4.1623. The first line now gives the scale of the chiefs’ following.
+
+## 4.1628
+
+### Meaning
+
+Tiger among men, tell us what you think the time has come to do. This army is ready and under your control. Give the order.
+
+### Explanation
+
+The king hands the decision on the next move to Rama.
+
+## 4.1629
+
+### Meaning
+
+I know very well what these troops have to do. Even so, you should give the orders as you see fit.”
+
+### Explanation
+
+Sugriva knows the object of the search and asks Rama to choose the means.
+
+## 4.1630
+
+### Meaning
+
+Rama, son of Dasharatha, clasped Sugriva in both arms as he spoke and said to him,
+
+### Explanation
+
+The embrace precedes Rama’s answer, as it did when Sugriva first described his plans.
+
+## 4.1631
+
+### Meaning
+
+“Gentle friend, find out whether the princess of Videha is still alive. Find out too, wise Sugriva, in what country Ravana lives.
+
+### Explanation
+
+Rama gives the searchers two questions to answer. The fate of Sita is still unknown.
+
+## 4.1632
+
+### Meaning
+
+Once we have located the princess of Videha and Ravana’s home, I shall decide with you what the circumstances then call for.
+
+### Explanation
+
+Rama reserves the decision about further action until they have news.
+
+## 4.1633
+
+### Meaning
+
+King of the vanaras, neither Lakshmana nor I am in command of this undertaking. Lord of the leapers, you are the one who makes it possible and the one who commands it.
+
+### Explanation
+
+Rama gives Sugriva responsibility for organising the search.
+
+## 4.1634
+
+### Meaning
+
+You yourself, lord, give the orders that will settle how my business is to be done. You know what must be done for me, hero, beyond all doubt.
+
+### Explanation
+
+Sugriva had just said he knew what the troops must do. Rama takes him at his word.
+
+## 4.1635
+
+### Meaning
+
+You are a friend and companion, brave, wise and able to tell one occasion from another. You are devoted to our welfare, a trusted friend and an excellent judge of practical affairs.”
+
+### Explanation
+
+Rama singles out the ability to recognise the right moment for action.
+
+## 4.1636
+
+### Meaning
+
+At these words Sugriva, in the presence of Rama and wise Lakshmana, addressed a troop leader named Vinata,
+
+### Explanation
+
+Vinata receives the first of the commands to search the four quarters.
+
+## 4.1637
+
+### Meaning
+
+a mighty lord of leapers built like a mountain, with a voice like thunder. “Foremost of vanaras, take with you vanaras who shine like the moon and the sun.
+
+### Explanation
+
+The opening describes Vinata. The comparison with the moon and sun applies to his followers.
+
+## 4.1638
+
+### Meaning
+
+You know how to adapt your plans to place and time and how to decide what must be done. With a hundred thousand swift vanaras around you,
+
+### Explanation
+
+The commander has discretion to judge the terrain and conditions.
+
+## 4.1639
+
+### Meaning
+
+go east, through the mountains, forests and groves. There you must look for Sita, the princess of Videha, and for Ravana’s home,
+
+### Explanation
+
+The instructions pair the search for Sita with the search for Ravana’s dwelling.
+
+## 4.1640
+
+### Meaning
+
+in mountain fastnesses, in forests and along rivers. Search the lovely river Bhagirathi, the Sarayu and the Kaushiki,
+
+### Explanation
+
+Bhagirathi is a name of the Ganga. The long list of places continues through the next verses.
+
+## 4.1641
+
+### Meaning
+
+the beautiful Yamuna called Kalindi, the great mountain Yamuna, the Sarasvati, the Sindhu and the Shona with its jewel-like waters,
+
+### Explanation
+
+The Sanskrit distinguishes the river *Yamunā* from the mountain *Yāmuna* by the vowels of their names.
+
+## 4.1642
+
+### Meaning
+
+the Mahi and the Kalamahi, beautiful with mountains and forests, the lands of the Brahmamalas, the Videhas, the Malavas, Kashi and Kosala,
+
+### Explanation
+
+The itinerary turns from rivers and a mountain to regions named for their peoples.
+
+## 4.1643
+
+### Meaning
+
+Magadha with its great villages, the Pundras and Anga, the land of the silk makers and the land of silver mines.
+
+### Explanation
+
+The last two countries are identified by their products. The attachment of “great villages” to Magadha is uncertain.
+
+## 4.1644
+
+### Meaning
+
+Search all that country from place to place for Sita, Rama’s beloved wife and Dasharatha’s daughter-in-law.
+
+### Explanation
+
+Sugriva brings the list back to the woman the vanaras are to find.
+
+## 4.1645
+
+### Meaning
+
+Search the mountains that plunge into the sea, the port towns and every dwelling on the peak of Mandara.
+
+### Explanation
+
+The eastward journey now reaches the seacoast.
+
+## 4.1646
+
+### Meaning
+
+There are people who use their ears as coverings, people with ears like lips, those with fearsome iron faces and swift runners with only one foot,
+
+### Explanation
+
+The names of the peoples in this part of the itinerary describe their bodies and habits.
+
+## 4.1647
+
+### Meaning
+
+men of unfailing strength and eaters of men, Kiratas with pointed crests, golden in colour and pleasing to see,
+
+### Explanation
+
+The verse sets the beauty of the crested Kiratas beside the fearsome appearance of the other inhabitants.
+
+## 4.1648
+
+### Meaning
+
+island-dwelling Kiratas who eat raw fish and fearsome creatures who move under water, known as man-tigers.
+
+### Explanation
+
+The description distinguishes the islanders’ diet from the movements of the creatures in the water.
+
+## 4.1649
+
+### Meaning
+
+Forest dwellers, search all their haunts, including those reached by way of the mountains, by leaping or by raft.
+
+### Explanation
+
+Sugriva addresses the vanaras as inhabitants of the forest. The paired words *plavana* and *plava* describe two ways of crossing.
+
+## 4.1650
+
+### Meaning
+
+Make every effort to search Yava Island, graced by seven kingdoms, and the island of gold and silver, rich in gold mines.
+
+### Explanation
+
+The first island is distinguished by the number of its kingdoms, the next by its mineral wealth.
+
+## 4.1651
+
+### Meaning
+
+Beyond Yava Island is a mountain called Shishira. Its peak touches the sky, and gods and Danavas frequent it.
+
+### Explanation
+
+The mountain’s name means “cold.”
+
+## 4.1652
+
+### Meaning
+
+All of you together must search the mountain strongholds, precipices and forests of these places for Rama’s illustrious wife.
+
+### Explanation
+
+The whole company is to search even the sheer drops along the mountains.
+
+## 4.1653
+
+### Meaning
+
+Then reach the swift-flowing river called Shona with its red water and go to the far shore of the sea, frequented by siddhas and charanas.
+
+### Explanation
+
+The river’s name evokes the colour red. The Shona was also named earlier at 4.1641.
+
+## 4.1654
+
+### Meaning
+
+Search here and there at its lovely bathing places and in its varied forests for Ravana with the princess of Videha.
+
+### Explanation
+
+The phrase “here and there” calls for repeated searches along the shore.
+
+## 4.1655
+
+### Meaning
+
+Search the rivers that rise in the mountains, the many forbidding enclosed groves, the mountains full of caves and the forests.
+
+### Explanation
+
+The sense of *niṣkuṭa* here is uncertain. It can mean a garden or enclosed plot.
+
+## 4.1656
+
+### Meaning
+
+Then you must look over the fearsome islands of the ocean and the terrible sea itself, roaring with waves stirred up by the wind.
+
+### Explanation
+
+The wording changes from plural islands to a single roaring expanse of water.
+
+## 4.1657
+
+### Meaning
+
+There, with Brahma’s leave, huge-bodied Asuras who have long gone hungry are always seizing shadows.
+
+### Explanation
+
+The shadow itself is what the Asuras can seize.
+
+## 4.1658
+
+### Meaning
+
+Approach that great, roaring ocean by the crossing place alone. It looks like a dark cloud and great serpents haunt it.
+
+### Explanation
+
+*Tīrtha* here denotes a place where the water can be approached or crossed.
+
+## 4.1659
+
+### Meaning
+
+Then, when you reach the dreadful ocean called Lohita, with its blood-red waters, you will see the great Kuta Shalmali tree.
+
+### Explanation
+
+*Lohita* means red, the very colour of the waters here.
+
+## 4.1660
+
+### Meaning
+
+There too is the home of Vinata’s son, built by Vishvakarman. It looks like Mount Kailasa and is decked with jewels of many kinds.
+
+### Explanation
+
+Vinata’s son is Garuda, the great bird.
+
+## 4.1661
+
+### Meaning
+
+There the dreadful rakshasas called Mandehas hang from the mountain peaks. They are as big as mountains themselves and take many terrifying shapes.
+
+### Explanation
+
+The mountains serve both as their perch and as a measure of their size.
+
+## 4.1662
+
+### Meaning
+
+Each day at sunrise they fall into the water, scorched by the sun, and again and again they hang from the peaks.
+
+### Explanation
+
+The fall and the return to the peaks form a daily cycle.
+
+## 4.1663
+
+### Meaning
+
+Day after day the power of sacred utterance strikes the rakshasas down. Then there is the ocean called Kshirauda, like a pale cloud.
+
+### Explanation
+
+*Brahmatejas* gives a second cause for the fall. The pale cloud introduces the sea of milk.
+
+## 4.1664
+
+### Meaning
+
+When you reach it, invincible warriors, you will see how its waves make it look like a string of pearls. In its midst stands a great white mountain named Rishabha.
+
+### Explanation
+
+The row of white waves supplies the image of a pearl necklace.
+
+## 4.1665
+
+### Meaning
+
+Trees thick with blossoms of heavenly fragrance surround it. There is a lake too, with shining silver lotuses whose stamens are gold.
+
+### Explanation
+
+The words for silver and gold distinguish the flowers from their central filaments.
+
+## 4.1666
+
+### Meaning
+
+It is called Sudarshana and teems with royal swans. The gods, charanas, yakshas and kinnaras, together with companies of apsarases,
+
+### Explanation
+
+The list of visitors to the lake continues into the next verse.
+
+## 4.1667
+
+### Meaning
+
+come joyfully to that lotus pool, eager for sport. Once you cross the sea of milk, vanaras, you will soon see
+
+### Explanation
+
+*Nalini*, a pool of lotuses, refers back to Sudarshana.
+
+## 4.1668
+
+### Meaning
+
+the ocean of water, a terror to all creatures. There the great fire born of wrath was given the form of a horse’s mouth.
+
+### Explanation
+
+The sea of water follows the sea of milk. The verse leaves the source of the anger unnamed.
+
+## 4.1669
+
+### Meaning
+
+They say that fire of tremendous force takes the whole world, moving and still, for its food. There you can hear the helpless creatures of the sea shrieking at the sight of that mare’s mouth.
+
+### Explanation
+
+*Odana*, cooked rice, is the image for the meal the fire makes of creation. The horse is now identified as a mare.
+
+## 4.1670
+
+### Meaning
+
+In the northern part of the sea of sweet water, thirteen yojanas on, stands the huge Jatarupashila, gleaming like gold.
+
+### Explanation
+
+The name means ‘rock of gold’. The verse gives the distance without specifying its starting point.
+
+## 4.1671
+
+### Meaning
+
+There, vanaras, you will see the serpent who bears the earth. He is like the moon, with eyes as wide as lotus petals.
+
+### Explanation
+
+The unusual *drakṣyadha* has the sense ‘you will see’, as does *drakṣyatha* elsewhere in these directions.
+
+## 4.1672
+
+### Meaning
+
+Seated on the mountaintop is the thousand-headed god Ananta, dressed in dark blue, to whom all creatures bow.
+
+### Explanation
+
+Ananta is the serpent just described. His name means ‘endless’.
+
+## 4.1673
+
+### Meaning
+
+Set on the summit, that great being’s emblem shines on its platform, a golden palm with three crowns.
+
+### Explanation
+
+*Ketu* is a standard or emblem. The palm itself is described as three-headed.
+
+## 4.1674
+
+### Meaning
+
+The lords of the gods erected that monument in the east. Beyond it stands glorious Mount Udaya, made of gold.
+
+### Explanation
+
+*Udaya* means rising. This is the mountain of sunrise.
+
+## 4.1675
+
+### Meaning
+
+Its heavenly peak of solid gold touches the sky, extends a hundred yojanas and shines with its raised platform.
+
+### Explanation
+
+The hundred yojanas measure the extent of the peak.
+
+## 4.1676
+
+### Meaning
+
+It gleams with flowering sal, palmyra, tamala and karnikara trees, heavenly trees of gold as bright as the sun.
+
+### Explanation
+
+The golden material of the mountain extends even to its trees.
+
+## 4.1677
+
+### Meaning
+
+There stands a solid peak of gold named Saumanasa, one yojana across and ten yojanas high.
+
+### Explanation
+
+The width and height given here belong to the individual peak Saumanasa.
+
+## 4.1678
+
+### Meaning
+
+Long ago, when Vishnu took his three strides, that highest of beings set his first foot there and took his second step on the summit of Meru.
+
+### Explanation
+
+Sugriva locates two of Vishnu’s three great steps on the mountains of his account.
+
+## 4.1679
+
+### Meaning
+
+After rounding Jambudvipa on the north, the sun comes most fully into view at that lofty peak.
+
+### Explanation
+
+*Divakara*, ‘maker of day’, names the sun by the effect of its appearance.
+
+## 4.1680
+
+### Meaning
+
+There you can see the great ascetic seers called Vaikhanasas and Valakhilyas, shining with the colour of the sun.
+
+### Explanation
+
+The two groups of sages share the sun’s brilliance.
+
+## 4.1681
+
+### Meaning
+
+Before that peak this island of Sudarshana shines. On it depend the light and sight of every living creature.
+
+### Explanation
+
+The verse links the appearance of light with the power to see. Here Sudarshana names an island.
+
+## 4.1682
+
+### Meaning
+
+Search everywhere for Ravana with Vaidehi, along the ridges of that mountain, in its ravines and in its forests.
+
+### Explanation
+
+Vaidehi is Sita, the princess of Videha.
+
+## 4.1683
+
+### Meaning
+
+Filled with the radiance of the golden mountain and of the mighty sun, the morning twilight glows red.
+
+### Explanation
+
+The colour of dawn comes from the mingled light of mountain and sun.
+
+## 4.1684
+
+### Meaning
+
+This gate of the earth and the world was made first, and here the sun rises. That is why this quarter is called Purva, the east.
+
+### Explanation
+
+The wordplay links *pūrvam*, ‘first’, with *pūrvā*, the eastern direction.
+
+## 4.1685
+
+### Meaning
+
+Search everywhere for Ravana with Vaidehi, along the ridges of that mountain, at its waterfalls and in its caves.
+
+### Explanation
+
+The renewed order adds waterfalls and caves. The irregular *śalasya* is understood as *śailasya*, ‘of the mountain’, as at 4.1682.
+
+## 4.1686
+
+### Meaning
+
+You can go no farther east than that. The gods fill the region beyond, but there is neither moon nor sun. Darkness shrouds it from sight.
+
+### Explanation
+
+The search ends where the two sources of light disappear.
+
+## 4.1687
+
+### Meaning
+
+Look for Janaki in all those mountains, ravines and forests and in the places I have left unnamed.
+
+### Explanation
+
+Janaki, daughter of Janaka, is Sita. The list leaves the vanaras free to search other places along the way.
+
+## 4.1688
+
+### Meaning
+
+Best of vanaras, this is as far as vanaras can go. We know nothing of the sunless, boundless region beyond.
+
+### Explanation
+
+Sugriva marks the limit of his own knowledge as well as the reach of the party.
+
+## 4.1689
+
+### Meaning
+
+Find Vaidehi and Ravana’s dwelling, go as far as Mount Udaya and turn back when the month is up.
+
+### Explanation
+
+The king fixes both a destination and a time for the return.
+
+## 4.1690
+
+### Meaning
+
+You must stay away no longer than a month. Anyone who stays longer is liable to death at my hands. Find Maithili and come back with your task accomplished.
+
+### Explanation
+
+Maithili means the princess of Mithila. The king himself threatens the penalty for delay.
+
+## 4.1691
+
+### Meaning
+
+Vanaras, search carefully through the quarter dear to great Indra, adorned with groves of trees. Once you have found Sita, beloved of Raghu’s descendant, you will come back happy.”
+
+### Explanation
+
+Indra presides over the east. Raghu’s descendant is Rama, for whom the search is being made.
+
+## 4.1692
+
+### Meaning
+
+Having sent that great vanara army on its way, Sugriva now sent a picked body of vanaras south.
+
+### Explanation
+
+The first army was the one dispatched east under Vinata.
+
+## 4.1693
+
+### Meaning
+
+He chose Nila, son of Agni, the vanara Hanuman and mighty Jambavan, son of the Grandsire.
+
+### Explanation
+
+The Grandsire is Brahma. The two statements of parentage belong to Nila and Jambavan.
+
+## 4.1694
+
+### Meaning
+
+He also chose Suhotra, Sharari, Sharagulma, Gaja, Gavaksha, Gavaya, Sushena and Vrishabha.
+
+### Explanation
+
+Gaja and Vrishabha, words for elephant and bull, are the names of warriors here.
+
+## 4.1695
+
+### Meaning
+
+Mainda and Dvivida, Sushena and Gandhamadana, Ulkamukha and Ananga, both sons of the fire god, went too.
+
+### Explanation
+
+Sushena occurs again in the list. The two sons of Fire are the last pair named.
+
+## 4.1696
+
+### Meaning
+
+The valiant lord of the vanara hosts, who knew the special qualities of each, gave his orders to these swift and mighty heroes headed by Angada.
+
+### Explanation
+
+Sugriva singles out the speed and prowess of the warriors under Angada.
+
+## 4.1697
+
+### Meaning
+
+He put the powerful Angada at the head of these vanara heroes and assigned them the southern quarter.
+
+### Explanation
+
+Angada is the son of Vali, the former king.
+
+## 4.1698
+
+### Meaning
+
+The vanara king named for these chiefs all the places in that direction that were particularly hard to reach.
+
+### Explanation
+
+The directions that follow cover the difficult stretches of the route.
+
+## 4.1699
+
+### Meaning
+
+“Search the thousand peaks of Vindhya, thick with trees and creepers of every kind, and the beautiful river Narmada, haunt of great serpents.
+
+### Explanation
+
+Vindhya is pictured as a single mountain with a thousand heads.
+
+## 4.1700
+
+### Meaning
+
+Then search the lovely Godavari, the great river Krishnaveni and the noble Varada, frequented by great serpents. Search the land of the Mekhalas, Utkala and the cities of Dasharna too.
+
+### Explanation
+
+The list passes from rivers to inhabited territories. The great serpents here belong to the Varada.
+
+## 4.1701
+
+### Meaning
+
+Examine the whole of Abravanti and Avanti, the lands of the Vidarbhas and Rishtikas and the lovely country of the Mahishakas too.
+
+### Explanation
+
+The text gives the similar names Abravanti and Avanti side by side.
+
+## 4.1702
+
+### Meaning
+
+Survey the lands of the Vangas, Kalinga and the Kaushikas on every side. Go through the Dandaka forest with its mountains, rivers and caves,
+
+### Explanation
+
+The command includes the features within the forest as well as the forest itself.
+
+## 4.1703
+
+### Meaning
+
+and search the Godavari river, leaving nothing out. Do the same in the lands of the Andhras, Pundras, Cholas, Pandyas and Keralas.
+
+### Explanation
+
+The Godavari occurs a second time, here in connection with the Dandaka forest.
+
+## 4.1704
+
+### Meaning
+
+You must reach the glorious mountain Ayomukha, decked with minerals, with its many-coloured peaks and its woods bright with flowers.
+
+### Explanation
+
+The mountain’s name means ‘iron-faced’. Minerals and blossoms both contribute to its colour.
+
+## 4.1705
+
+### Meaning
+
+Search that great mountain with its groves of fine sandalwood. Then come the pools of clear water and the heavenly river
+
+### Explanation
+
+The river’s name follows in the next verse. The pools are plural in the text.
+
+## 4.1706
+
+### Meaning
+
+Kaveri, which you will see there, a playground of the apsarases. Seated on the summit of Mount Malaya is the mighty sage
+
+### Explanation
+
+The route leads from the river to the sage’s seat on the mountain.
+
+## 4.1707
+
+### Meaning
+
+Agastya, best of seers, whom you will see shining like the sun. Once that great soul is pleased with you and grants you leave,
+
+### Explanation
+
+Sugriva tells the party to obtain the sage’s permission before crossing the next river.
+
+## 4.1708
+
+### Meaning
+
+you will cross the great river Tamraparni, haunted by crocodiles. Hidden among lovely sandalwood forests, with islands in her waters,
+
+### Explanation
+
+The feminine river becomes the subject of the comparison that follows.
+
+## 4.1709
+
+### Meaning
+
+she plunges into the ocean as a lovely young woman throws herself into her lover’s arms. Then comes a magnificent work of gold, studded with pearls and gems,
+
+### Explanation
+
+The river’s union with the sea is the lovers’ embrace. The golden object is identified in the next line.
+
+## 4.1710
+
+### Meaning
+
+the fitted gate of the Pandyas, which you will see when you arrive, vanaras. On reaching the sea, consider carefully how to carry out your purpose.
+
+### Explanation
+
+The gate marks Pandya territory. At the shore the party must decide how to proceed.
+
+## 4.1711
+
+### Meaning
+
+There in the midst of the sea Agastya set glorious Mahendra, the finest of mountains, with its colourful ridges and trees.
+
+### Explanation
+
+Agastya, whom the vanaras were to meet on Malaya, is credited with setting Mahendra in the sea.
+
+## 4.1712
+
+### Meaning
+
+That splendid mountain of gold plunges into the great ocean, adorned with flowering trees of many kinds and with climbing plants.
+
+### Explanation
+
+*Jātarūpa* is a word for gold, divided here across two written forms.
+
+## 4.1713
+
+### Meaning
+
+The foremost gods, seers and yakshas frequent it, as do the apsarases. Companies of siddhas and charanas are scattered all over that enchanting mountain.
+
+### Explanation
+
+The description moves from the mountain’s vegetation to the beings who visit it.
+
+## 4.1714
+
+### Meaning
+
+At every turn of the lunar calendar the thousand-eyed Indra visits it. On the farther side lies an island a hundred yojanas across.
+
+### Explanation
+
+The repetition of *parvasu* stresses that Indra comes at each lunar observance.
+
+## 4.1715
+
+### Meaning
+
+That radiant island lies beyond human reach. Search it on every side. There in particular you must put your whole heart into the search for Sita.
+
+### Explanation
+
+The human limit makes the vanaras’ ability to reach the island especially important.
+
+## 4.1716
+
+### Meaning
+
+For that is the home of the wicked Ravana, king of the rakshasas, who deserves to die, though he equals the thousand-eyed Indra in splendour.
+
+### Explanation
+
+Sugriva acknowledges Ravana’s radiance even as he calls for his death.
+
+## 4.1717
+
+### Meaning
+
+In the middle of that southern ocean lives a rakshasi known as Angaraka. She seizes a creature’s shadow and devours it.
+
+### Explanation
+
+The shadow gives the rakshasi a hold on her prey.
+
+## 4.1718
+
+### Meaning
+
+Settle every doubtful point in this way. Once your doubts are gone, search for the wife of the king of boundless might.
+
+### Explanation
+
+Three forms built on *saṃśaya*, doubt, mark the change from uncertainty to certainty.
+
+## 4.1719
+
+### Meaning
+
+Beyond it, a hundred yojanas out in the ocean, stands the splendid mountain Pushpitaka, frequented by siddhas and charanas.
+
+### Explanation
+
+The distance places the mountain out at sea, beyond the island just described.
+
+## 4.1720
+
+### Meaning
+
+Resting on the waters of the ocean, it gleams like the rays of the moon and sun. Its broad peaks seem to scratch the sky.
+
+### Explanation
+
+The two lights in the comparison return as visitors to separate peaks.
+
+## 4.1721
+
+### Meaning
+
+It has one peak of gold that the sun visits and another of white silver that the moon visits. The ungrateful, the cruel and those who deny the sacred never see that mountain.
+
+### Explanation
+
+The sun and moon are called the makers of day and night. The final line names those to whom the mountain is invisible.
+
+## 4.1722
+
+### Meaning
+
+Vanaras, bow your heads to that mountain and search it. Beyond that formidable height stands a mountain called Suryavan,
+
+### Explanation
+
+The order to bow comes before the search of Pushpitaka.
+
+## 4.1723
+
+### Meaning
+
+fourteen yojanas away by a path hard to traverse. Pass that too and you come to a mountain called Vaidyuta,
+
+### Explanation
+
+The fourteen yojanas measure the difficult journey to Suryavan.
+
+## 4.1724
+
+### Meaning
+
+with trees lovely in every season that bear whatever fruit one desires. Eat the roots and fruits fit for the best among you,
+
+### Explanation
+
+The trees supply food for the search party throughout the year.
+
+## 4.1725
+
+### Meaning
+
+drink the delicious honey and go on, vanaras. There stands the mountain called Kunjara, a delight to eye and mind.
+
+### Explanation
+
+The order to move on follows the brief stop for food and drink.
+
+## 4.1726
+
+### Meaning
+
+There Vishvakarman built a house for Agastya. It is a yojana wide and rises ten yojanas high,
+
+### Explanation
+
+The figures give the dimensions of Agastya’s dwelling on Kunjara.
+
+## 4.1727
+
+### Meaning
+
+a heavenly dwelling of gold adorned with all manner of jewels. There too is the city called Bhogavati, home of the serpents.
+
+### Explanation
+
+The golden dwelling belongs to Agastya, the city to the serpents.
+
+## 4.1728
+
+### Meaning
+
+Its streets are broad and it is hard to attack, protected on every side. Dreadful serpents with sharp fangs and deadly venom stand guard.
+
+### Explanation
+
+The second line identifies what makes the city so well guarded.
+
+## 4.1729
+
+### Meaning
+
+Vasuki, the fearsome king of serpents, lives there. Go out and search that city of Bhogavati,
+
+### Explanation
+
+Vasuki is the ruler of the serpents who inhabit and guard the city.
+
+## 4.1730
+
+### Meaning
+
+including every enclosed place within it. Beyond that region stands a great mass shaped like a bull,
+
+### Explanation
+
+The shape gives the mountain in the next line its name.
+
+## 4.1731
+
+### Meaning
+
+the glorious mountain called Rishabha, made entirely of jewels. On it grow the sandalwoods called Goshirshaka, Padmaka and Harishyama,
+
+### Explanation
+
+*Ṛṣabha* means bull. The verse distinguishes three varieties of sandalwood.
+
+## 4.1732
+
+### Meaning
+
+heavenly sandalwood, and another as bright as fire. But when you see that sandalwood, never touch it.
+
+### Explanation
+
+The warning concerns even touching the wood. The guards are named next.
+
+## 4.1733
+
+### Meaning
+
+Gandharvas called Rohitas guard that forbidding forest. Five lords of the gandharvas shine there as brightly as the sun,
+
+### Explanation
+
+The Rohitas guard the wood as a group. Five chiefs are singled out by name.
+
+## 4.1734
+
+### Meaning
+
+Shailusha, Gramani, Shiksha, Shuka and Babhru. There dwell those whose deeds are holy and whose forms are like the sun, moon and fire.
+
+### Explanation
+
+The words for bodily appearance stand between the names of the chiefs and the reference to those of holy deeds.
+
+## 4.1735
+
+### Meaning
+
+There at the earth’s end stand the invincible ones who have won heaven. Beyond lies the dreadful world of the ancestors. You must not visit it.
+
+### Explanation
+
+The king forbids his party to enter the realm of the dead.
+
+## 4.1736
+
+### Meaning
+
+It is Yama’s capital, enveloped in terrible darkness. Heroes, best of vanaras, only this far can you search or travel. Beyond this even the swift have no passage.
+
+### Explanation
+
+Yama rules the dead. The boundary holds even for those most able to travel.
+
+## 4.1737
+
+### Meaning
+
+Examine all this and whatever else comes into view. Find out what has become of Vaidehi and then return.
+
+### Explanation
+
+The order covers any places the party discovers on its own.
+
+## 4.1738
+
+### Meaning
+
+Whoever is first to return before the month is out and say, ‘Sita has been seen!’ will equal me in wealth and live happily amid pleasures.
+
+### Explanation
+
+The promised reward goes to the first bearer of the news. The singular month is read here in the light of the deadline already set.
+
+## 4.1739
+
+### Meaning
+
+No one will be dearer to me than he. I will prize him above my own life. Even if he has often wronged me, he will be my kinsman.
+
+### Explanation
+
+Sugriva promises to count the messenger as family whatever past offences lie between them.
+
+## 4.1740
+
+### Meaning
+
+Your strength and valour are boundless and you were born into families rich in virtues. Make that extraordinary effort which will enable you to find the king’s daughter.”
+
+### Explanation
+
+The king’s daughter is Sita, daughter of Janaka. Sugriva closes by calling on the warriors to exert themselves.
+
+## 4.1741
+
+### Meaning
+
+Then, having sent those vanaras south, Sugriva spoke to a vanara named Susheshana, who looked like a cloud.
+
+### Explanation
+
+The western commander’s name is printed *Suśeṣaṇa* here and *Suṣeṇa*, Sushena, at the end of this sarga.
+
+## 4.1742
+
+### Meaning
+
+The king approached Tara’s father, his own father-in-law, a man of formidable prowess. He bowed and addressed him with palms joined.
+
+### Explanation
+
+Sugriva pays his respects to the elder before giving his orders.
+
+## 4.1743
+
+### Meaning
+
+There was also Maricha, the radiant great vanara, son of a great sage. Surrounded by brave chiefs of the vanaras, he shone like mighty Indra.
+
+### Explanation
+
+The name Maricha here denotes descent from the sage Marichi.
+
+## 4.1744
+
+### Meaning
+
+There were the other sons of Marichi, the Marichas, men of wit and daring, as resplendent as Garuda, wreathed in flames and immensely strong.
+
+### Explanation
+
+Garuda is called Vainateya after his mother Vinata. The Sanskrit shifts between singular and plural in this description.
+
+## 4.1745
+
+### Meaning
+
+He assigned all those sons of seers to the west. “Best of vanaras, with two hundred thousand vanaras
+
+### Explanation
+
+Two units of a hundred thousand make up the western force. The command continues in the next verse.
+
+## 4.1746
+
+### Meaning
+
+and with Susheshana at your head, search everywhere for the princess of Videha. Search among the peoples of Saurashtra, the Bahlikas and the Chandrachitras,
+
+### Explanation
+
+Peoples and their territories supply the first landmarks on the western route.
+
+## 4.1747
+
+### Meaning
+
+in their prosperous, lovely districts and great cities, in the valley thick with punnaga trees and crowded with bakulas and uddalakas,
+
+### Explanation
+
+The word for the valley also means the hollow or belly of something.
+
+## 4.1748
+
+### Meaning
+
+and in the groves of screw pines. Search them, foremost of vanaras. There are rivers flowing west with cool, wholesome water,
+
+### Explanation
+
+The current of the rivers follows the direction of the search.
+
+## 4.1749
+
+### Meaning
+
+the forests of ascetics, wildernesses and mountains. There are plains there, mostly desert, and rocks with towering peaks.
+
+### Explanation
+
+Sugriva includes both the inhabited retreats and the barren stretches between them.
+
+## 4.1750
+
+### Meaning
+
+Once you have searched the rugged western region enclosed by a maze of mountains, you must go on to see the western sea.
+
+### Explanation
+
+The mountain ranges form a net across the land.
+
+## 4.1751
+
+### Meaning
+
+When you reach it, vanaras, you will see its waters teeming with enormous sea creatures and crocodiles. Then among the groves of screw pines, the tamala thickets
+
+### Explanation
+
+The next verse completes the description of the vegetation on shore.
+
+## 4.1752
+
+### Meaning
+
+and the coconut woods the vanaras will roam. Search there for Sita and for Ravana’s dwelling,
+
+### Explanation
+
+Finding where Ravana lives is a separate part of the order.
+
+## 4.1753
+
+### Meaning
+
+in the mountains and forests along the shore, in the port of Murachi and the lovely city of Jata,
+
+### Explanation
+
+The route runs through ports as well as the wooded hills along the coast.
+
+## 4.1754
+
+### Meaning
+
+in Avanti and Angalepa, in the hidden forest, in the great kingdoms and in one port after another.
+
+### Explanation
+
+The words for “hidden forest” may also be read as a place name, Alakshita.
+
+## 4.1755
+
+### Meaning
+
+Where the Sindhu meets the ocean stands a great mountain called Hemagiri, with a hundred peaks and mighty trees.
+
+### Explanation
+
+The river’s meeting with the sea marks the approach to the golden mountain.
+
+## 4.1756
+
+### Meaning
+
+Winged lions live on its lovely uplands. They carry great sea creatures, fish and elephants up to their nests.
+
+### Explanation
+
+The final letters of the word for elephants are damaged here. The following verse names the elephants again.
+
+## 4.1757
+
+### Meaning
+
+Those are the lions’ nests. And the elephants that have reached the mountain peak, proud and well fed, trumpeting like thunderclouds,
+
+### Explanation
+
+The verse turns from the winged lions to the elephants on the heights.
+
+## 4.1758
+
+### Meaning
+
+roam all around this broad expanse full of water. Its golden summit touches heaven and bears trees of many colours.
+
+### Explanation
+
+The mountain rises from the water at the mouth of the Sindhu.
+
+## 4.1759
+
+### Meaning
+
+The vanaras who can change shape at will must search it all at once. There in the sea is a golden peak a hundred yojanas in extent,
+
+### Explanation
+
+The word *koṭi* means a summit here. In the next verse it also serves as a large number.
+
+## 4.1760
+
+### Meaning
+
+hard to see, belonging to Mount Pariyatra. When you get there you will see it, vanaras. Twenty-four crores of powerful gandharvas
+
+### Explanation
+
+A crore is ten million. The count gives two hundred and forty million gandharvas.
+
+## 4.1761
+
+### Meaning
+
+live there, fearsome, bright as fire and able to take any shape they please. They gather on every side like flames.
+
+### Explanation
+
+Sugriva compares the individual gandharvas and then the whole gathering to fire.
+
+## 4.1762
+
+### Meaning
+
+Even vanaras of terrible prowess must keep their distance. The leapers must take no fruit whatsoever from that country.
+
+### Explanation
+
+The second prohibition is awkwardly printed with two negatives. The warning about the guardians in the next verse guides the reading.
+
+## 4.1763
+
+### Meaning
+
+Those heroes are indeed hard to approach, spirited and immensely strong. They guard the fruits and roots there with terrible prowess.
+
+### Explanation
+
+The guardians protect the very foods on which the searchers might hope to live.
+
+## 4.1764
+
+### Meaning
+
+Make every effort there to find Janaka’s daughter. Those who keep to the ways of vanaras have nothing to fear from them.
+
+### Explanation
+
+Sugriva maintains the order to search despite the warning against taking fruit.
+
+## 4.1765
+
+### Meaning
+
+There stands a great mountain called Vajra, the colour of beryl and shaped like a thunderbolt, covered with trees and creepers of many kinds.
+
+### Explanation
+
+The mountain takes its name from the weapon whose shape it bears.
+
+## 4.1766
+
+### Meaning
+
+It rises there in splendour to a full hundred yojanas. Search its caves carefully, leapers.
+
+### Explanation
+
+Here the measure is given for the mountain’s rise.
+
+## 4.1767
+
+### Meaning
+
+A quarter of the way across the ocean is a mountain called Chakravan. There Vishvakarma fashioned the discus with a thousand spokes.
+
+### Explanation
+
+The name Chakravan means “possessing a wheel.” The wheel is the divine discus.
+
+## 4.1768
+
+### Meaning
+
+There, after killing Panchajana and the danava Hayagriva, the Supreme Person carried away the discus and the conch.
+
+### Explanation
+
+The Supreme Person is Vishnu, whose weapons and emblems include the discus and conch.
+
+## 4.1769
+
+### Meaning
+
+Search all over its lovely slopes and through its spacious caves for Ravana with the princess of Videha.
+
+### Explanation
+
+Sugriva repeats this same instruction for the next mountain.
+
+## 4.1770
+
+### Meaning
+
+Sixty-four yojanas on, in the unfathomable abode of Varuna, stands the immense mountain Varaha with its golden peak.
+
+### Explanation
+
+Varuna’s abode is the ocean. The verse gives a distance without specifying the points between which it is measured.
+
+## 4.1771
+
+### Meaning
+
+There stands a city made of gold called Pragjyotisha. A wicked danava called Naraka lives in it.
+
+### Explanation
+
+The name Naraka here belongs to the inhabitant of the city.
+
+## 4.1772
+
+### Meaning
+
+Search all over its lovely slopes and through its spacious caves for Ravana with the princess of Videha.
+
+### Explanation
+
+The words of 4.1769 recur here after the description of Varaha.
+
+## 4.1773
+
+### Meaning
+
+Beyond that king of mountains, with gold showing within it, is a mountain all of gold, with streams and waterfalls.
+
+### Explanation
+
+The wording about the gold within the first mountain is irregular. The next mountain is expressly called golden throughout.
+
+## 4.1774
+
+### Meaning
+
+Elephants, wild boars, lions and tigers, roused by the noise, keep roaring at it from all sides.
+
+### Explanation
+
+The roar follows the mention of the falling water.
+
+## 4.1775
+
+### Meaning
+
+The mountain where the gods anointed glorious Indra king, the rider of bay horses and conqueror of Paka, is called Megha.
+
+### Explanation
+
+Megha means “cloud.” The king of the gods is identified by his horses and a victory.
+
+## 4.1776
+
+### Meaning
+
+Beyond that lord of mountains, guarded by great Indra, you will come to sixty thousand golden mountains,
+
+### Explanation
+
+The number counts separate mountains in the range around Meru.
+
+## 4.1777
+
+### Meaning
+
+the colour of the rising sun, shining on every side, adorned with trees of gold in full flower.
+
+### Explanation
+
+Even the trees on the mountains are made of gold.
+
+## 4.1778
+
+### Meaning
+
+In their midst stands their king, Meru, highest of mountains. Long ago the sun, pleased with him, granted the mountain a boon.
+
+### Explanation
+
+The boon accounts for the colour of the entire range.
+
+## 4.1779
+
+### Meaning
+
+He told the lord of mountains, ‘By my favour all who take shelter with you will be golden by day and by night.
+
+### Explanation
+
+The sun addresses Meru as a protector whose dependants share his gift.
+
+## 4.1780
+
+### Meaning
+
+Whatever gods, gandharvas and danavas live on you will be devoted to you and glow with a golden light.’
+
+### Explanation
+
+Even the beings who live on Meru take on the colour of the mountain.
+
+## 4.1781
+
+### Meaning
+
+At evening twilight the Vishvedevas, the Vasus, the Maruts and the other dwellers in heaven come to Meru, highest of mountains,
+
+### Explanation
+
+The gathering takes place on Meru just before the sun disappears.
+
+## 4.1782
+
+### Meaning
+
+and pay homage to the sun. Honoured by them, the sun passes out of sight of all beings and goes to Mount Asta.
+
+### Explanation
+
+Asta is the mountain of sunset.
+
+## 4.1783
+
+### Meaning
+
+The maker of day speeds those ten thousand yojanas to that mass of rock in half a muhurta.
+
+### Explanation
+
+A muhurta is a measure of time. The immense distance makes the speed of the sun apparent.
+
+## 4.1784
+
+### Meaning
+
+On its summit stands a great celestial dwelling like the sun, crowded with groups of palaces, built by Vishvakarma,
+
+### Explanation
+
+The same craftsman earlier made the discus on Chakravan.
+
+## 4.1785
+
+### Meaning
+
+adorned with many-coloured trees alive with birds of every kind. It is the home of great Varuna, who holds the noose in his hand.
+
+### Explanation
+
+The noose identifies the god whose home lies at the western limit.
+
+## 4.1786
+
+### Meaning
+
+Between Meru and Asta shines a magnificent golden palm with ten crowns and a richly patterned platform at its foot.
+
+### Explanation
+
+The ten heads are the crowns at the top of the palm.
+
+## 4.1787
+
+### Meaning
+
+In all those places hard to reach, in lakes and along rivers, search everywhere for Ravana with the princess of Videha.
+
+### Explanation
+
+The order extends to the waters between the mountains.
+
+## 4.1788
+
+### Meaning
+
+There stands one who knows dharma, perfected by his own austerities, known as Merusavarni. He is the equal of Brahma.
+
+### Explanation
+
+At the far limit of the route the searchers are to consult a sage.
+
+## 4.1789
+
+### Meaning
+
+Bow your heads to the ground and ask the great sage Merusavarni, radiant as the sun, for news of the princess of Mithila.
+
+### Explanation
+
+Sugriva prescribes the greeting before the question.
+
+## 4.1790
+
+### Meaning
+
+At night’s end the sun dispels the darkness from this whole expanse of the world of the living and then goes to Mount Asta.
+
+### Explanation
+
+The sun’s course defines the extent of the region Sugriva can describe.
+
+## 4.1791
+
+### Meaning
+
+This far the vanaras can go, foremost of vanaras. We know nothing of what lies beyond, sunless and without bounds.
+
+### Explanation
+
+Sugriva sets a limit to his knowledge as well as to the journey.
+
+## 4.1792
+
+### Meaning
+
+Find the princess of Videha and Ravana’s dwelling. When you have reached Mount Asta, come back by the end of the month.
+
+### Explanation
+
+The western party has one month in which to search and return.
+
+## 4.1793
+
+### Meaning
+
+No one is to stay beyond the month. Whoever stays will deserve death at my hands. My brave father-in-law will go with you.
+
+### Explanation
+
+The king gives the penalty and names the man who accompanies them.
+
+## 4.1794
+
+### Meaning
+
+You must listen to all he says and carry out his orders. This mighty-armed man, my immensely strong father-in-law, is my honoured elder.
+
+### Explanation
+
+Family standing reinforces Sushena’s authority over the expedition.
+
+## 4.1795
+
+### Meaning
+
+All of you are valiant and have authority yourselves. Make him your authority and explore the west.
+
+### Explanation
+
+The repeated word *pramāṇa* marks the transfer of final judgment to the commander.
+
+## 4.1796
+
+### Meaning
+
+When we find the wife of the king of boundless splendour, we shall have done our duty by repaying the service he rendered us.
+
+### Explanation
+
+Sugriva means Rama’s help in restoring him to power.
+
+## 4.1797
+
+### Meaning
+
+Consider together whatever else you might do to further this undertaking, taking account of place, time and purpose.”
+
+### Explanation
+
+The searchers can decide what else the circumstances require.
+
+## 4.1798
+
+### Meaning
+
+The leapers, with Sushena at their head, listened closely to Sugriva’s words. All took leave of the lord of leapers and set out for the region guarded by Varuna.
+
+### Explanation
+
+Varuna’s quarter is the west. The commander’s name here has its usual form, Sushena.
+
+## 4.1799
+
+### Meaning
+
+Then Sugriva, lord of the vanaras, having assigned his father-in-law to the west, turned to a brave vanara named Shatabali.
+
+### Explanation
+
+Sugriva now names the leader of the fourth expedition.
+
+## 4.1800
+
+### Meaning
+
+The king knew all there was to know. Foremost of all vanaras, he spoke words that served both his own interests and Rama’s.
+
+### Explanation
+
+The two allies stand to gain from the search for Sita.
+
+## 4.1801
+
+### Meaning
+
+“With a hundred thousand forest dwellers like yourself around you, together with the sons of Vaivasvata and all the ministers, go
+
+### Explanation
+
+The form printed *praviṣṭha* is unusual. The direction named next suggests a command to enter that region.
+
+## 4.1802
+
+### Meaning
+
+into the northern quarter, brave one, crowned by the snowy mountain. Search everywhere for Rama’s famous wife.
+
+### Explanation
+
+The mountain is pictured as an ornament worn on the head of the north.
+
+## 4.1803
+
+### Meaning
+
+Once this task is finished and we have done what pleases Dasharatha’s son, we shall be free of debt and our purpose accomplished, you who understand such matters best.
+
+### Explanation
+
+The king treats service to Rama as repayment of a debt.
+
+## 4.1804
+
+### Meaning
+
+Great-hearted Rama has done us a kindness. If we can repay it, our lives will have borne fruit.
+
+### Explanation
+
+Rama’s intervention secured the kingdom for Sugriva.
+
+## 4.1805
+
+### Meaning
+
+A man’s birth would bear fruit if he worked to meet the need of a petitioner who had never helped him. How much more so if the man had helped him first!
+
+### Explanation
+
+The contrast with a previous benefactor suggests *akartuḥ*, “of one who has done nothing,” where the text prints *akartum*.
+
+## 4.1806
+
+### Meaning
+
+With that resolve, all of you who wish to please me and further my interests must act so that Janaka’s daughter is found.
+
+### Explanation
+
+Sugriva makes the recovery of Sita the measure of their loyalty to him.
+
+## 4.1807
+
+### Meaning
+
+Rama, best of men and conqueror of enemy cities, deserves the respect of all beings. He has come to feel affection for us.
+
+### Explanation
+
+The king adds a personal bond to the obligation to repay a favour.
+
+## 4.1808
+
+### Meaning
+
+Bring all your intelligence and courage to bear in searching these many difficult places, the rivers and the gaps between mountains.
+
+### Explanation
+
+The mountain passes are to be searched along with the rivers that run through them.
+
+## 4.1809
+
+### Meaning
+
+There search among the Mlecchas and Pulindas, the Shurasenas, Prasthalas, Bharatas and Kurus with the Madrakas,
+
+### Explanation
+
+The northern itinerary opens with a list of peoples.
+
+## 4.1810
+
+### Meaning
+
+the Kambojas and Yavanas, the Shakas and the port towns. After examining the country of the Daradas as well, search the Himalaya.
+
+### Explanation
+
+Himavat, “possessed of snow,” names the mountain range.
+
+## 4.1811
+
+### Meaning
+
+In the groves of lodhra and padmaka trees and the deodar forests, search everywhere for Ravana with the princess of Videha.
+
+### Explanation
+
+The search now moves into the mountain forests.
+
+## 4.1812
+
+### Meaning
+
+Then go to Soma’s hermitage, frequented by gods and gandharvas. From there you will reach a mountain called Kala with a broad summit.
+
+### Explanation
+
+The hermitage marks the approach to Kala.
+
+## 4.1813
+
+### Meaning
+
+Search its great rocks, mountains and caves for the noble and blameless wife of Rama.
+
+### Explanation
+
+The party must search the interior of the mountain as well as its heights.
+
+## 4.1814
+
+### Meaning
+
+Pass beyond that king of mountains, that great mountain with gold in its heart, and go on to the mountain called Sudarshana.
+
+### Explanation
+
+Gold lies within the mountain they must cross.
+
+## 4.1815
+
+### Meaning
+
+Next comes a mountain named Devasakha, home to flying creatures, thronged with birds of many kinds and adorned with all sorts of trees.
+
+### Explanation
+
+The name Devasakha means “friend of the gods.”
+
+## 4.1816
+
+### Meaning
+
+Search its groves, waterfalls and caves everywhere for Ravana with the princess of Videha.
+
+### Explanation
+
+The waterfalls add another place to inspect along this wooded stretch.
+
+## 4.1817
+
+### Meaning
+
+Beyond it lies an open expanse a hundred yojanas in every direction, without mountain, river or tree and devoid of all living things.
+
+### Explanation
+
+The birds and trees of Devasakha give way to a bare expanse.
+
+## 4.1818
+
+### Meaning
+
+Hurry across that wilderness that makes the hair stand on end. You will rejoice when you reach white Kailasa.
+
+### Explanation
+
+The sight of Kailasa marks the end of the frightening crossing.
+
+## 4.1819
+
+### Meaning
+
+There is Kubera’s lovely dwelling, like a white cloud, adorned with fine gold and built by Vishvakarma.
+
+### Explanation
+
+The white of the palace repeats the colour of the mountain.
+
+## 4.1820
+
+### Meaning
+
+There lies a broad lotus pool filled with lotuses and water lilies, crowded with swans and karandava ducks, visited by companies of apsaras.
+
+### Explanation
+
+The pool is part of Kubera’s dwelling on Kailasa.
+
+## 4.1821
+
+### Meaning
+
+There glorious King Vaishravana, giver of wealth and lord of the yakshas, honoured by all beings, takes his pleasure with the Guhyakas.
+
+### Explanation
+
+Vaishravana is Kubera, son of Vishravas. The Guhyakas are his companions.
+
+## 4.1822
+
+### Meaning
+
+Search everywhere on its moon-bright heights and in its caves for Ravana with the princess of Videha.
+
+### Explanation
+
+The moon supplies a second comparison for the whiteness of Kailasa.
+
+## 4.1823
+
+### Meaning
+
+When you reach Mount Krauncha you must enter its nearly inaccessible cavern with great care. It is renowned for the difficulty of its entrance.
+
+### Explanation
+
+Sugriva singles out one cavern before sending them to the others.
+
+## 4.1824
+
+### Meaning
+
+For there live great seers, noble souls as radiant as the sun, godlike in appearance, whom the gods themselves have duly entreated.
+
+### Explanation
+
+The seers are described as looking like the very gods who approach them.
+
+## 4.1825
+
+### Meaning
+
+Search the other caves of Krauncha too, its ridges and peaks, its ravines and lower slopes, place by place.
+
+### Explanation
+
+The search covers the hollows between the heights.
+
+## 4.1826
+
+### Meaning
+
+Search also treeless Mount Kama and Manasa, home of birds. There is no passage there for living beings, gods or rakshasas.
+
+### Explanation
+
+The words for the mountain and Manasa may also describe a single place. The text gives no explanation of how the searchers can enter.
+
+## 4.1827
+
+### Meaning
+
+All of you must search that mountain with its ridges and uplands. Beyond Mount Krauncha stands a mountain named Mainaka.
+
+### Explanation
+
+The instruction to search follows immediately on the warning about access.
+
+## 4.1828
+
+### Meaning
+
+There is the house of the danava Maya, built by his own hand. Search Mainaka with its ridges, uplands and ravines.
+
+### Explanation
+
+Maya is both the builder of the dwelling and its occupant.
+
+## 4.1829
+
+### Meaning
+
+Here and there are the homes of women with horses’ faces. Beyond that region is a hermitage frequented by siddhas.
+
+### Explanation
+
+The siddhas are beings who have attained perfection through spiritual discipline.
+
+## 4.1830
+
+### Meaning
+
+There are accomplished Vaikhanasas and Valakhilya ascetics. Greet those perfected ascetics, free of all stain, with reverence
+
+### Explanation
+
+The two groups of ascetics share the hermitage.
+
+## 4.1831
+
+### Meaning
+
+and ask them humbly for news of Sita. There lies Lake Vaikhanasa, covered with golden lotuses,
+
+### Explanation
+
+The lake takes the same name as one of the groups of ascetics.
+
+## 4.1832
+
+### Meaning
+
+where beautiful wild geese move about, glowing like the rising sun. Kubera’s mount, known as Sarvabhauma,
+
+### Explanation
+
+The colour of the birds recalls the first light of day.
+
+## 4.1833
+
+### Meaning
+
+an elephant, always roams that region with his cows. Beyond that lake the sky has lost both moon and sun. It has no host of stars, no clouds, no sound.
+
+### Explanation
+
+The context suggests “lake” for the printed *sāraḥ*. The last word, *anāaditam*, is difficult and is taken here to indicate silence.
+
+## 4.1834
+
+### Meaning
+
+Yet the region shines as if lit by the sun’s rays, for godlike beings, perfected by austerity, rest there and shine by their own light.
+
+### Explanation
+
+The radiance of the ascetics lights a sky without sun or moon.
+
+## 4.1835
+
+### Meaning
+
+Beyond that region flows a river called Shailoda. Bamboos called kichakas grow on both its banks.
+
+### Explanation
+
+The same kind of bamboo grows on each side of the crossing.
+
+## 4.1836
+
+### Meaning
+
+They carry the siddhas to the farther bank and bring them back. There lie the lands of the Northern Kurus, a refuge for those who have done good deeds.
+
+### Explanation
+
+The bamboos themselves provide passage across the river.
+
+## 4.1837
+
+### Meaning
+
+Rivers flow there by the thousand, their waters formed by lotus pools with golden blooms and a wealth of leaves of blue beryl.
+
+### Explanation
+
+The leaves as well as the flowers are made of precious materials.
+
+## 4.1838
+
+### Meaning
+
+The pools there, adorned with clusters of red water lilies and golden ones, gleam like the rising sun.
+
+### Explanation
+
+The red and gold of the flowers give the water the colours of sunrise.
+
+## 4.1839
+
+### Meaning
+
+Groves of blue water lilies surround that land on every side. Their petals are priceless gems and their stamens gleam like gold.
+
+### Explanation
+
+The colours of the blossoms come from the stones and metal of their parts.
+
+## 4.1840
+
+### Meaning
+
+The rivers there have sandbanks heaped up with matchless pearls, costly gems and gold.
+
+### Explanation
+
+Precious stones accumulate where a river would ordinarily leave sand.
+
+## 4.1841
+
+### Meaning
+
+Magnificent trees dip into them, some made of jewels of every colour, others of gold as bright as fire.
+
+### Explanation
+
+The word for these great growths can also denote mountains. The flowering trees in the next verse favour “trees” here.
+
+## 4.1842
+
+### Meaning
+
+The trees there always bear flowers and fruit and teem with birds. Their scent, taste and touch are heavenly, and they pour forth all one could wish for.
+
+### Explanation
+
+The birds are called “those whose chariots are wings.”
+
+## 4.1843
+
+### Meaning
+
+Other magnificent trees bear garments of many shapes, and ornaments patterned with pearls and beryl, suited to women and to men alike.
+
+### Explanation
+
+Garments and jewellery grow as the fruit of these trees.
+
+## 4.1844
+
+### Meaning
+
+Other fine trees bear things pleasant to use in every season. Still others bear precious things patterned with gems.
+
+### Explanation
+
+The Sanskrit leaves the objects unnamed, describing their use and their value.
+
+## 4.1845
+
+### Meaning
+
+They produce beds with many-coloured coverings. Other trees here bear garlands that charm the heart,
+
+### Explanation
+
+The beds come complete with their coverings.
+
+## 4.1846
+
+### Meaning
+
+costly drinks, foods of many kinds and women endowed with fine qualities and distinguished by beauty and youth.
+
+### Explanation
+
+Women appear at the end of the list of what the trees provide.
+
+## 4.1847
+
+### Meaning
+
+Radiant gandharvas, kinnaras, siddhas, nagas and vidyadharas take their pleasure there together with the women.
+
+### Explanation
+
+The description turns from the gifts of the land to those who enjoy them.
+
+## 4.1848
+
+### Meaning
+
+All have done good deeds. All are devoted to pleasure. All possess wealth and the objects of their desires. They live together with women.
+
+### Explanation
+
+The repeated “all” extends each condition to the whole company.
+
+## 4.1849
+
+### Meaning
+
+There the sound of song and instruments mingled with loud laughter is always heard, delightful to every living being.
+
+### Explanation
+
+Human laughter joins the music.
+
+## 4.1850
+
+### Meaning
+
+No one there is unhappy. No one loves evil. The qualities that delight the heart grow stronger day by day.
+
+### Explanation
+
+The account of the Northern Kurus closes with the daily increase of these virtues.
+
+## 4.1851
+
+### Meaning
+
+Beyond that king of mountains lies the northern ocean. In its midst stands the great golden mountain called Somagiri.
+
+### Explanation
+
+The ocean is called a store of waters. The mountain already crossed is left unnamed here.
+
+## 4.1852
+
+### Meaning
+
+The gods who have gone to Indra’s world, those who have gone to Brahma’s world and those who have reached heaven look upon that king of mountains.
+
+### Explanation
+
+The mountain is visible from all three destinations named here.
+
+## 4.1853
+
+### Meaning
+
+Although that region has no sun, it shines by the mountain’s light. You can recognise it by a solar splendour as if the blazing sun shone there.
+
+### Explanation
+
+Somagiri supplies the light in this part of the north.
+
+## 4.1854
+
+### Meaning
+
+There is the blessed Shambhu, soul of the universe, in his eleven forms. There dwells Brahma, lord of the gods, surrounded by Brahmin seers.
+
+### Explanation
+
+Shambhu is Shiva. The verse names his eleven forms before speaking of Brahma and the seers.
+
+## 4.1855
+
+### Meaning
+
+Under no circumstances are you to go north of the Kurus. Even other beings cannot travel beyond that point.
+
+### Explanation
+
+Sugriva has described more of the north than he permits the party to enter.
+
+## 4.1856
+
+### Meaning
+
+That mountain called Somagiri is hard even for the gods to reach. When you have seen it, turn back at once.
+
+### Explanation
+
+The mountain is a landmark to be sighted from a distance.
+
+## 4.1857
+
+### Meaning
+
+This far the vanaras can go, foremost of vanaras. We know nothing of what lies beyond, sunless and without bounds.
+
+### Explanation
+
+The same words marked the limit of the western expedition at 4.1791.
+
+## 4.1858
+
+### Meaning
+
+Search everything I have described. Give thought also to any place I have left unmentioned.
+
+### Explanation
+
+The itinerary leaves room for the searchers’ own judgment.
+
+## 4.1859
+
+### Meaning
+
+Then, swift as wind and fire, you will have done Dasharatha’s son a great service and me a still greater one by finding the daughter of the king of Videha.
+
+### Explanation
+
+The text runs the comparison with wind and fire together with the name for Sita. The comparison is taken as an address to the vanaras.
+
+## 4.1860
+
+### Meaning
+
+Then, leapers, your task accomplished, you and your kin honoured by me with every delight, your enemies quieted, you will roam the earth with your loved ones, sustaining living beings.”
+
+### Explanation
+
+The closing words about companions and dependants are irregularly joined. The promise extends to the searchers’ families.
+
+## 4.1861
+
+### Meaning
+
+Sugriva explained the task to Hanuman in particular. He was sure that this best of vanaras could accomplish it.
+
+### Explanation
+
+Sugriva has addressed whole companies. Now he speaks to one vanara.
+
+## 4.1862
+
+### Meaning
+
+Delighted, Sugriva, lord of all who dwell in the forest, spoke to Hanuman, the valiant son of the Wind.
+
+### Explanation
+
+Hanuman’s parentage bears directly on the powers Sugriva lists.
+
+## 4.1863
+
+### Meaning
+
+“Foremost of vanaras, I see nothing to bar your way on land, in midair, in the sky, in the home of the immortals or in the waters.
+
+### Explanation
+
+Sugriva distinguishes the air above the earth from the sky and the realm of the gods.
+
+## 4.1864
+
+### Meaning
+
+You know all the worlds with their asuras and gandharvas, their nagas, men and gods, their seas and mountains.
+
+### Explanation
+
+The mountains are literally bearers of the earth.
+
+## 4.1865
+
+### Meaning
+
+Great vanara, in movement, speed, force and agility you resemble your father, hero, the mighty Wind.
+
+### Explanation
+
+Agility adds ease of movement to sheer speed.
+
+## 4.1866
+
+### Meaning
+
+Nor is there any creature on earth your equal in power. Consider for yourself, then, how Sita may be found.
+
+### Explanation
+
+Sugriva leaves the means of finding Sita to Hanuman.
+
+## 4.1867
+
+### Meaning
+
+Hanuman, master of policy, you have strength, intelligence and valour, the ability to adapt to time and place, and a sure grasp of strategy.”
+
+### Explanation
+
+The praise ends with the judgment needed to act in unfamiliar circumstances.
+
+## 4.1868
+
+### Meaning
+
+Seeing that the task had been entrusted to Hanuman and knowing Hanuman himself, Rama reflected,
+
+### Explanation
+
+Rama weighs Sugriva’s choice in the light of his own knowledge of Hanuman.
+
+## 4.1869
+
+### Meaning
+
+“The lord of the vanaras has every confidence in Hanuman. Hanuman himself is even more certain of accomplishing the task.
+
+### Explanation
+
+Rama distinguishes the king’s trust from the envoy’s own conviction.
+
+## 4.1870
+
+### Meaning
+
+Setting out like this, known by his deeds and chosen by his lord, he is sure to bring the undertaking to fruition.”
+
+### Explanation
+
+Past deeds and the king’s backing are Rama’s grounds for confidence.
+
+## 4.1871
+
+### Meaning
+
+At the sight of that supremely resolute vanara, radiant Rama felt as happy as if his aim were already achieved. His senses and his mind rejoiced.
+
+### Explanation
+
+For a moment the sight of Hanuman gives Rama the joy of success.
+
+## 4.1872
+
+### Meaning
+
+Pleased, the scourge of his foes gave him a ring bearing his own name as a token for the princess.
+
+### Explanation
+
+The mark on the ring will identify the sender.
+
+## 4.1873
+
+### Meaning
+
+“Best of vanaras, by this sign Janaka’s daughter will recognize without misgiving that you have come from me.
+
+### Explanation
+
+Sita can recognize Rama’s token even though she has never met his messenger.
+
+## 4.1874
+
+### Meaning
+
+Your resolve, hero, your daring backed by courage, and Sugriva’s charge seem to foretell success to me.”
+
+### Explanation
+
+Rama now voices to Hanuman the confidence he has just expressed to himself.
+
+## 4.1875
+
+### Meaning
+
+The foremost of vanaras took the ring, placed it on his head, joined his palms and bowed at Rama’s feet. Then that bull among leapers set out.
+
+### Explanation
+
+Hanuman receives the ring with a gesture of reverence.
+
+## 4.1876
+
+### Meaning
+
+Leading that great army of vanaras, the heroic son of the Wind looked like the moon, its disc clear in a cloudless sky, adorned by a host of stars.
+
+### Explanation
+
+The host of stars corresponds to the army around Hanuman.
+
+## 4.1877
+
+### Meaning
+
+“Mighty Hanuman, I rely on your strength. Son of the Wind, foremost in valour among vanaras, use your great powers so that Janaka’s daughter may be found.”
+
+### Explanation
+
+The closing appeal returns to Rama’s dependence on Hanuman.
+
+## 4.1878
+
+### Meaning
+
+King Sugriva, foremost of leapers, called the leapers together and addressed them all to bring Rama’s undertaking to success.
+
+### Explanation
+
+The account returns to the assembled search parties.
+
+## 4.1879
+
+### Meaning
+
+“This is how you, the best of vanaras, must conduct the search.” When the foremost vanaras understood their lord’s stern command,
+
+### Explanation
+
+The brief order refers back to the instructions for each direction.
+
+## 4.1880
+
+### Meaning
+
+they set out, covering the earth like locusts. Rama stayed there on Mount Prasravana with Lakshmana,
+
+### Explanation
+
+The brothers remain at the mountain as the companies spread across the earth.
+
+## 4.1881
+
+### Meaning
+
+waiting out the month allowed for finding Sita. Towards the lovely north, ringed by the king of mountains,
+
+### Explanation
+
+The month sets the limit on the brothers’ wait. The king of mountains is the Himalaya.
+
+## 4.1882
+
+### Meaning
+
+the heroic vanara Shatabali set out at once. Vinata, the vanara troop leader, went east.
+
+### Explanation
+
+Two names recall the commands given for the northern and eastern searches.
+
+## 4.1883
+
+### Meaning
+
+The son of the Wind, a leaper and leader of vanara troops, went with Tara, Angada and the rest to the south, the quarter frequented by Agastya.
+
+### Explanation
+
+Tara here is the vanara commander who accompanies Angada. Agastya’s name marks the southern quarter.
+
+## 4.1884
+
+### Meaning
+
+Sushena, lord of leapers and a tiger among vanaras, set out for the formidable west, the quarter guarded by Varuna.
+
+### Explanation
+
+Varuna is named as guardian of the western quarter.
+
+## 4.1885
+
+### Meaning
+
+Once he had sent the commanders of the vanara army off in due order to every quarter, the heroic king rejoiced and took his ease.
+
+### Explanation
+
+Sugriva can rest once each commander has his assignment.
+
+## 4.1886
+
+### Meaning
+
+Urged on by the king, all the leaders of vanara troops hastened off, each heading in his own direction.
+
+### Explanation
+
+The repeated word for their own distributes the directions among the leaders.
+
+## 4.1887
+
+### Meaning
+
+The mighty leapers ran, shouting, raising their voices, roaring, giving battle cries and calling out.
+
+### Explanation
+
+The succession of verbs conveys the noise of the departing army.
+
+## 4.1888
+
+### Meaning
+
+So urged by the king, all the vanara leaders declared, “We shall bring Sita back and kill Ravana!”
+
+### Explanation
+
+The leaders already speak of rescue and battle, though their orders concern the search.
+
+## 4.1889
+
+### Meaning
+
+“I alone will kill Ravana when I meet him in battle. Crushing him at a stroke, I shall carry off Janaka’s daughter!”
+
+### Explanation
+
+A single voice now claims the work of the whole force.
+
+## 4.1890
+
+### Meaning
+
+“You can stay here today, trembling with fatigue!” “I alone will bring Janaki back even from the underworld!”
+
+### Explanation
+
+The form for trembling fits the surrounding words awkwardly. The taunt is followed by a fresh boast.
+
+## 4.1891
+
+### Meaning
+
+“I shall blow the trees away! I shall split the mountains, cleave the earth and churn up the seas!”
+
+### Explanation
+
+The speaker boasts of tearing apart each possible hiding place.
+
+## 4.1892
+
+### Meaning
+
+“I can leap a hundred yojanas, no doubt of that!” “Why, I can leap more than a hundred!”
+
+### Explanation
+
+The repeated measure sounds like one vanara outbidding another.
+
+## 4.1893
+
+### Meaning
+
+“On land or sea, on mountains or in forests, even in the depths of the underworld, nothing can bar my way!”
+
+### Explanation
+
+This vanara claims the freedom of movement Sugriva ascribed to Hanuman.
+
+## 4.1894
+
+### Meaning
+
+So the vanaras, proud of their strength, spoke one by one there in the presence of their king.
+
+### Explanation
+
+The narrator identifies the boasts as individual challenges before Sugriva.
+
+## 4.1895
+
+### Meaning
+
+When the vanara chiefs had gone, Rama asked Sugriva, “How do you know the whole circle of the earth?”
+
+### Explanation
+
+The detailed orders to the four parties prompt Rama’s question.
+
+## 4.1896
+
+### Meaning
+
+Self-possessed, Sugriva bowed and said to Rama, “Listen to what I have to say. I shall tell you everything in detail.
+
+### Explanation
+
+Sugriva will retrace his flight from his brother.
+
+## 4.1897
+
+### Meaning
+
+When Vali was pursuing the danava named Dundubhi, who had the form of a buffalo, towards Mount Malaya,
+
+### Explanation
+
+Here the quarry is Dundubhi. In sarga 9 Sugriva named Mayavi as the one Vali followed into the cave.
+
+## 4.1898
+
+### Meaning
+
+the buffalo went into a cave on Malaya. Vali too went in there on Malaya, intent on killing him.
+
+### Explanation
+
+The pursuit takes both combatants out of Sugriva’s sight.
+
+## 4.1899
+
+### Meaning
+
+I was stationed at the mouth of the cave and obediently stayed there. A year passed and Vali still did not come out.
+
+### Explanation
+
+The length of the wait helps explain Sugriva’s conclusion when he sees blood.
+
+## 4.1900
+
+### Meaning
+
+Then a rush of blood filled the cave. At the sight I was stunned, stricken by the poison of grief for my brother.
+
+### Explanation
+
+Sugriva sees the blood but cannot tell whose it is.
+
+## 4.1901
+
+### Meaning
+
+I lost my wits. ‘Clearly my elder brother has been killed!’ I put a rock as big as a mountain across the mouth of the cave.
+
+### Explanation
+
+The respectful term for the elder refers to Vali.
+
+## 4.1902
+
+### Meaning
+
+‘The buffalo will die, unable to get out.’ Then I went back to Kishkindha, with no hope that my brother was alive.
+
+### Explanation
+
+Sugriva gives his reason for blocking the entrance.
+
+## 4.1903
+
+### Meaning
+
+I gained the vast kingdom and Tara along with Ruma, and lived there surrounded by friends, free of care.
+
+### Explanation
+
+In this telling Sugriva expressly includes Tara among those he gained.
+
+## 4.1904
+
+### Meaning
+
+Then Vali came back, having killed that bull among danavas. Out of respect for him, and driven by fear, I gave the kingdom back.
+
+### Explanation
+
+The epithet for the danava has an unexpected case ending here. The account makes Vali the returning victor.
+
+## 4.1905
+
+### Meaning
+
+His senses in turmoil, wicked Vali wanted to kill me. In his anger he chased me as I ran with my ministers.
+
+### Explanation
+
+The chase explains why Sugriva and his ministers know the same routes.
+
+## 4.1906
+
+### Meaning
+
+Driven to flight with my followers by that Vali, I saw rivers of every kind, forests and cities.
+
+### Explanation
+
+The places Sugriva knows were sights along his escape route.
+
+## 4.1907
+
+### Meaning
+
+The earth looked to me like the face of a mirror, like the circle traced by a whirling firebrand. It had shrunk to the size of a cow’s hoofprint.
+
+### Explanation
+
+The glowing circle suggests rapid movement. The hoofprint gives the measure of the earth as it appeared to the fugitive.
+
+## 4.1908
+
+### Meaning
+
+Going east, I saw trees of many kinds, lovely mountains with caves and all manner of lakes.
+
+### Explanation
+
+Sugriva begins his circuit in the east.
+
+## 4.1909
+
+### Meaning
+
+There I saw Mount Udaya, adorned with minerals, and the Ocean of Milk, the perpetual home of the apsarases.
+
+### Explanation
+
+Udaya is the mountain of sunrise.
+
+## 4.1910
+
+### Meaning
+
+With Vali chasing me, pressing close behind, my lord, I turned abruptly and set off again.
+
+### Explanation
+
+Vali’s approach drives each change of direction.
+
+## 4.1911
+
+### Meaning
+
+From that quarter I set out once more, this time for the south, thick with the trees of the Vindhyas and beautiful with sandalwood trees.
+
+### Explanation
+
+The southern landscape is distinguished by its trees.
+
+## 4.1912
+
+### Meaning
+
+Looking through gaps between trees and mountains, I passed from the south to the next quarter, the west, with Vali close behind.
+
+### Explanation
+
+An irregularly written form for the next quarter is followed by the word for the west.
+
+## 4.1913
+
+### Meaning
+
+I saw many lands and Asta, best of mountains. When I reached that great mountain Asta, I ran north.
+
+### Explanation
+
+Asta, the mountain of sunset, answers to Udaya in the east.
+
+## 4.1914
+
+### Meaning
+
+I saw Himavat, Meru and the northern ocean. When I could find no refuge with Vali close on my heels,
+
+### Explanation
+
+Even at the northern ocean Sugriva has found no place beyond Vali’s reach.
+
+## 4.1915
+
+### Meaning
+
+wise Hanuman said to me, ‘King, now I remember how Vali, lord of the vanaras,
+
+### Explanation
+
+It is Hanuman who remembers a restriction on Vali’s movements.
+
+## 4.1916
+
+### Meaning
+
+was once cursed by Matanga. If Vali were to enter the grounds of this hermitage, his head would split into a hundred pieces.
+
+### Explanation
+
+The curse marks a precise boundary that Vali cannot cross alive.
+
+## 4.1917
+
+### Meaning
+
+We shall live there in comfort, free from fear.’ Then, prince, we reached Mount Rishyamuka.
+
+### Explanation
+
+With the address to the prince, Sugriva resumes his own account to Rama.
+
+## 4.1918
+
+### Meaning
+
+For fear of Matanga, Vali did not enter. That is how I saw the whole circle of the earth with my own eyes, king. Then I came to the cave.”
+
+### Explanation
+
+The circuit ends at Sugriva’s refuge and answers Rama’s question about his knowledge of the earth.
+
+## 4.1919
+
+### Meaning
+
+Sent out in every direction by the vanara king to find Vaidehi, the champions among the vanaras went straight where they were told.
+
+### Explanation
+
+The Sanskrit calls the leading vanaras elephants among their kind.
+
+## 4.1920
+
+### Meaning
+
+They searched all around them, examining lakes, riverside thickets, the sky, cities, places cut off by rivers and mountains.
+
+### Explanation
+
+Rivers figure both as places to search and as barriers to entry.
+
+## 4.1921
+
+### Meaning
+
+All the vanara troop leaders searched the lands Sugriva had described to them, with their mountains, forests and groves.
+
+### Explanation
+
+The search extends from the named landmarks to the woods around them.
+
+## 4.1922
+
+### Meaning
+
+After a day spent thinking how to find Sita, all the vanaras gathered on the ground at night.
+
+### Explanation
+
+The day’s search gives way to a nightly gathering.
+
+## 4.1923
+
+### Meaning
+
+Wherever they went, the vanaras found trees that bore fruit in every season and made their beds for the night. They did this day after day.
+
+### Explanation
+
+Trees offer the parties food as well as a place to sleep.
+
+## 4.1924
+
+### Meaning
+
+Counting that day as the first, the vanara champions returned to Prasravana at the end of a month and met the vanara king, their hopes dashed.
+
+### Explanation
+
+The starting day counts towards the month allowed for the search.
+
+## 4.1925
+
+### Meaning
+
+Mighty Vinata returned without seeing Sita, though he and his ministers had searched the east as directed.
+
+### Explanation
+
+Vinata reports from the first quarter named in the orders.
+
+## 4.1926
+
+### Meaning
+
+Then the great vanara Shatabali, the hero who had searched the whole north, came back with his army.
+
+### Explanation
+
+The northern force returns together.
+
+## 4.1927
+
+### Meaning
+
+Sushena searched the west with his vanaras and, when the month was up, rejoined the others and approached Sugriva.
+
+### Explanation
+
+The southern party alone remains unaccounted for.
+
+## 4.1928
+
+### Meaning
+
+They went up to Sugriva, seated with Rama on the ridge of Prasravana, saluted him and said,
+
+### Explanation
+
+Rama is present to hear the three parties’ report.
+
+## 4.1929
+
+### Meaning
+
+“We have searched all the mountains, forests and thickets, the rivers and the shores of the sea, and every inhabited district.
+
+### Explanation
+
+The report includes settled country as well as wilderness.
+
+## 4.1930
+
+### Meaning
+
+We have searched all the caves you listed and the great bushes overgrown with spreading creepers.
+
+### Explanation
+
+The searchers single out places that might conceal someone.
+
+## 4.1931
+
+### Meaning
+
+In the thickest cover, in inaccessible places and on rough ground, we sought out and killed creatures of enormous size. We searched the dense tracts again and again.
+
+### Explanation
+
+The chiefs stress the effort spent on the hardest ground.
+
+## 4.1932
+
+### Meaning
+
+Hanuman is courageous and nobly born. Through him you will learn of Maithili, king of vanaras. Hanuman, son of the Wind, has taken the very direction Sita went.”
+
+### Explanation
+
+The wording shifts abruptly from Hanuman to the king addressed as ‘you’. The chiefs pin their hopes on the one party still away.
+
+## 4.1933
+
+### Meaning
+
+With Tara and Angada, the vanara Hanuman set off at once for the region Sugriva had indicated.
+
+### Explanation
+
+The narrative turns back to the start of the southern expedition.
+
+## 4.1934
+
+### Meaning
+
+He travelled far with all those foremost vanaras. They searched the caves and thickets of the Vindhya,
+
+### Explanation
+
+The Vindhya range is the first area examined in detail.
+
+## 4.1935
+
+### Meaning
+
+the mountain peaks, places made hard to reach by rivers, lakes, great trees, all kinds of clumps of trees, mountains and forest trees.
+
+### Explanation
+
+The list moves between whole mountains and individual trees.
+
+## 4.1936
+
+### Meaning
+
+Though all those heroic vanaras searched in every direction, they saw no sign of Sita of Mithila, Janaka’s daughter.
+
+### Explanation
+
+The three names and descriptions identify the same woman.
+
+## 4.1937
+
+### Meaning
+
+The formidable vanaras ate roots and fruits of many kinds and stayed now here, now there as they searched.
+
+### Explanation
+
+The party lives on what it finds along the way.
+
+## 4.1938
+
+### Meaning
+
+It was a vast region, hard to search, full of caves and thickets. The wilderness was waterless, uninhabited, empty and dreadful to behold.
+
+### Explanation
+
+The abundance of cover contrasts with the absence of people and water.
+
+## 4.1939
+
+### Meaning
+
+Searching other forests like these as well, they suffered greatly. Vast was that country, hard to search, full of caves and thickets.
+
+### Explanation
+
+The second half repeats almost word for word the description that opened the preceding verse.
+
+## 4.1940
+
+### Meaning
+
+Then all the vanara troop leaders left that country and, fearing nothing, entered another formidable region.
+
+### Explanation
+
+Leaving the caves behind brings the party into a different kind of wilderness.
+
+## 4.1941
+
+### Meaning
+
+There the trees bore no fruit, flowers or leaves. The rivers held no water and even a root was very hard to find.
+
+### Explanation
+
+The roots and fruits on which the party has been living are now scarce or absent.
+
+## 4.1942
+
+### Meaning
+
+There were no buffaloes there, no deer or elephants, no tigers, birds or any other creatures that roam the forest.
+
+### Explanation
+
+Predators and their prey are both missing.
+
+## 4.1943
+
+### Meaning
+
+Here there were no trees, herbs, vines or shrubs. On dry ground there were beds of glossy-leaved lotuses in full bloom,
+
+### Explanation
+
+The text first describes barren trees and then speaks of their absence. The lotus beds appear on dry ground.
+
+## 4.1944
+
+### Meaning
+
+lovely to see and fragrant, yet without a bee. There was an illustrious sage named Kandu, who spoke the truth and whose wealth was his austerity.
+
+### Explanation
+
+The absence of bees even among fragrant blossoms ends the description. The story of Kandu explains the desolation.
+
+## 4.1945
+
+### Meaning
+
+That great seer was exceedingly quick to anger and the power of his vows made him hard to challenge. In that forest his son, a boy of ten,
+
+### Explanation
+
+The boy’s age is given just before the account of his death.
+
+## 4.1946
+
+### Meaning
+
+was lost and died. This enraged the great sage. That righteous man cursed the whole vast forest there,
+
+### Explanation
+
+The account gives no cause for the boy’s death.
+
+## 4.1947
+
+### Meaning
+
+making it a place that offered no shelter, hard to enter and empty of beasts and birds. The vanaras searched the edges of its woods, the mountain ravines
+
+### Explanation
+
+The description of the curse recalls the list of missing animals.
+
+## 4.1948
+
+### Meaning
+
+and the sources of the rivers with close attention. Even there those great souls saw neither Janaka’s daughter
+
+### Explanation
+
+The search follows the rivers back to their sources.
+
+## 4.1949
+
+### Meaning
+
+nor Ravana, her abductor. Eager to please Sugriva, they entered a fearful place hemmed in by vines and bushes
+
+### Explanation
+
+The searchers have two possible leads, the captive and her captor.
+
+## 4.1950
+
+### Meaning
+
+and saw an asura of terrible deeds who feared no god. When the vanaras saw that fearsome asura standing like a mountain,
+
+### Explanation
+
+The figure’s size is clear before the vanaras have identified him.
+
+## 4.1951
+
+### Meaning
+
+they all girded themselves tight at the sight of his mountainlike bulk. The powerful asura told all the vanaras, “You are finished!”
+
+### Explanation
+
+The vanaras brace themselves for combat.
+
+## 4.1952
+
+### Meaning
+
+Furious, he raised a clenched fist and charged. As he came rushing at them, Angada, Vali’s son,
+
+### Explanation
+
+The asura makes the first move.
+
+## 4.1953
+
+### Meaning
+
+took him for Ravana and struck him with his open palm. Hit by Vali’s son, spewing blood from his mouth,
+
+### Explanation
+
+Angada answers the clenched fist with a blow of the palm. The identification is Angada’s own.
+
+## 4.1954
+
+### Meaning
+
+the asura fell to the ground like a toppled mountain. When he had ceased to breathe, the vanaras, flushed with victory,
+
+### Explanation
+
+The mountain to which the standing asura was compared now comes crashing down.
+
+## 4.1955
+
+### Meaning
+
+searched nearly the whole mountain cavern there. Once the search was complete, all those forest dwellers
+
+### Explanation
+
+The death of the asura leaves the search for Sita unfinished.
+
+## 4.1956
+
+### Meaning
+
+entered yet another fearful mountain cavern. They searched again and came out exhausted. Gathering in a quiet spot at the foot of a tree, they sat down, downcast.
+
+### Explanation
+
+The group stops together after a second fruitless search.
+
+## 4.1957
+
+### Meaning
+
+Exhausted himself, the very wise Angada gently reassured all the vanaras and spoke these words to them.
+
+### Explanation
+
+Angada begins by acknowledging the work the whole company has done.
+
+## 4.1958
+
+### Meaning
+
+“We have searched on every side, through forests, mountains, rivers, inaccessible places and thickets, through ravines and mountain caves.
+
+### Explanation
+
+The list recalls the terrain the party has just crossed.
+
+## 4.1959
+
+### Meaning
+
+Nowhere in all our searching together have we seen Janaki or the wicked rakshasa who carried Sita off.
+
+### Explanation
+
+Janaki and Sita are two names for the same woman.
+
+## 4.1960
+
+### Meaning
+
+Much of our time has gone by, and Sugriva is stern in his commands. So join forces and search in every direction.
+
+### Explanation
+
+Angada reminds the company who imposed the time limit.
+
+## 4.1961
+
+### Meaning
+
+Shake off lethargy, grief and the sleep that has come over you. Search so that we may see Sita, Janaka’s daughter.
+
+### Explanation
+
+Weariness and grief both threaten to stop the search.
+
+## 4.1962
+
+### Meaning
+
+They say that refusing to despair, acting with skill and keeping the mind undefeated bring an undertaking to success. That is why I tell you this.
+
+### Explanation
+
+Angada counts perseverance and skill together among the means of success.
+
+## 4.1963
+
+### Meaning
+
+Even today let the forest dwellers search this difficult wood. Let them put aside their weariness and search the whole forest again.
+
+### Explanation
+
+The immediate proposal is to go over the same ground a second time.
+
+## 4.1964
+
+### Meaning
+
+Those who act are sure to see the fruit of their work. It ill becomes us to sink into utter despair and close our eyes.
+
+### Explanation
+
+Closing their eyes recalls the sleep Angada has urged them to shake off.
+
+## 4.1965
+
+### Meaning
+
+Vanaras, King Sugriva is quick to anger and his punishments are harsh. We must always stand in fear of him and of great-hearted Rama.
+
+### Explanation
+
+Angada adds fear of the consequences to his appeal for perseverance.
+
+## 4.1966
+
+### Meaning
+
+I have said this for your good. Do it if it pleases you. Vanaras, speak up and say what would be best for all of us.”
+
+### Explanation
+
+Angada ends by inviting the others to advise him.
+
+## 4.1967
+
+### Meaning
+
+Hearing Angada’s words, Gandhamadana spoke in a voice clear though strained by thirst and fatigue.
+
+### Explanation
+
+The condition of his voice gives some measure of what the party has endured.
+
+## 4.1968
+
+### Meaning
+
+“What Angada has said is worthy of you. His advice is both helpful and agreeable. Let us carry it out.
+
+### Explanation
+
+Gandhamadana answers Angada’s invitation on behalf of the group.
+
+## 4.1969
+
+### Meaning
+
+Let us search the mountains again, the ravine, the rocks, the deserted groves and the mountain springs.
+
+### Explanation
+
+The renewed search includes sources of water as well as places of concealment.
+
+## 4.1970
+
+### Meaning
+
+Let everyone join in searching the forest and the mountain fastnesses, all just as great-hearted Sugriva directed.”
+
+### Explanation
+
+Gandhamadana ties Angada’s proposal to the king’s original orders.
+
+## 4.1971
+
+### Meaning
+
+Then those mighty vanaras rose again and roamed the southern quarter, thick with the forests of the Vindhya.
+
+### Explanation
+
+The party resumes the search together.
+
+## 4.1972
+
+### Meaning
+
+The vanaras climbed a splendid silver mountain, like an autumn cloud, full of peaks and caves.
+
+### Explanation
+
+The autumn cloud suggests the mountain’s shining whiteness.
+
+## 4.1973
+
+### Meaning
+
+There the best of vanaras searched a lovely wood of lodhra trees and groves of seven-leaved saptaparna trees, longing to see Sita.
+
+### Explanation
+
+The name saptaparna literally means seven-leaved.
+
+## 4.1974
+
+### Meaning
+
+Weary though they were, those vanaras of great prowess climbed to its summit. They did not see Vaidehi, Rama’s beloved queen.
+
+### Explanation
+
+The summit gives them no sight of Sita.
+
+## 4.1975
+
+### Meaning
+
+When the vanaras saw a mountain with many ravines come into view, they climbed it, looking all around.
+
+### Explanation
+
+The text describes a further climb without naming the mountain.
+
+## 4.1976
+
+### Meaning
+
+Then they came down to the ground, exhausted and dazed. They stopped there for a moment and took shelter at the foot of a tree.
+
+### Explanation
+
+The pause under a tree recalls the halt before Angada spoke.
+
+## 4.1977
+
+### Meaning
+
+A moment’s rest relieved their fatigue a little, and they were ready once more to search the whole southern quarter.
+
+### Explanation
+
+They recover only part of their strength before setting out again.
+
+## 4.1978
+
+### Meaning
+
+With Hanuman at their head, those foremost of leapers set out. Beginning with the Vindhya itself, they ranged in every direction.
+
+### Explanation
+
+The final verse names Hanuman as leader of the renewed search.
+
+## 4.1979
+
+### Meaning
+
+Joining Tara and Angada, Hanuman the vanara searches the caves and thickets of the Vindhya.
+
+### Explanation
+
+Tara here is the male vanara named again at 4.1984.
+
+## 4.1980
+
+### Meaning
+
+He searches the caves all around, haunts of lions and tigers, and the rough ground at the great waterfalls of that king of mountains.
+
+### Explanation
+
+The search takes Hanuman into the places where beasts of prey shelter.
+
+## 4.1981
+
+### Meaning
+
+They reached the southwestern tip of the mountain. While they stayed there, the time allotted them ran out.
+
+### Explanation
+
+The vanaras are still on the Vindhya when Sugriva’s deadline passes.
+
+## 4.1982
+
+### Meaning
+
+The region was vast and hard to search, full of caves and thickets. There the Wind’s son searched the entire mountain.
+
+### Explanation
+
+The narrator identifies Hanuman by his father as he describes the ground he covered.
+
+## 4.1983
+
+### Meaning
+
+They kept apart, though never far from one another. Gaja, Gavaksha, Gavaya, Sharabha, Gandhamadana,
+
+### Explanation
+
+The searchers spread out while keeping within reach of one another.
+
+## 4.1984
+
+### Meaning
+
+Mainda and Dvivida, Hanuman and Jambavan too, Crown Prince Angada and Tara who ranged the forest,
+
+### Explanation
+
+The crown prince and the forest dweller close the list of searchers.
+
+## 4.1985
+
+### Meaning
+
+after searching the country ringed by mountains, saw the open mouth of a cave as they explored the south.
+
+### Explanation
+
+The opening gives the party a way into the mountain itself.
+
+## 4.1986
+
+### Meaning
+
+It was hard to enter, called Riksha Cave and guarded by a Danava. Exhausted, tormented by hunger and thirst, looking for water,
+
+### Explanation
+
+The name *ṛkṣa* can mean a bear. A Danava is one of the descendants of Danu.
+
+## 4.1987
+
+### Meaning
+
+they saw the great cave overgrown with creepers and trees. Out came krauncha cranes, swans and sarus cranes,
+
+### Explanation
+
+The first sign of a water source comes from the birds leaving the cave.
+
+## 4.1988
+
+### Meaning
+
+and ruddy shelducks wet with water, their bodies reddened by lotus pollen. When the vanaras reached that fragrant cave, so hard to pass,
+
+### Explanation
+
+The pollen tells the searchers that lotuses grow somewhere inside.
+
+## 4.1989
+
+### Meaning
+
+wonder filled the minds of the foremost vanaras. Though doubts arose in them, those best of leapers,
+
+### Explanation
+
+The cave attracts the vanaras even as they question the safety of entering it.
+
+## 4.1990
+
+### Meaning
+
+powerful and full of vigour, approached it eagerly. It teemed with creatures of all kinds and resembled the abode of the king of the Daityas.
+
+### Explanation
+
+The comparison recalls the Danava who guards the cave.
+
+## 4.1991
+
+### Meaning
+
+It seemed almost unbearable to look upon, terrifying and hard to penetrate from any side. Then Hanuman, son of the Wind, looking like a mountain peak,
+
+### Explanation
+
+Hanuman himself appears as large as one of the peaks the party has searched.
+
+## 4.1992
+
+### Meaning
+
+skilled in the ways of wild forest country, addressed the formidable vanaras. “After searching the country ringed by mountains to the south,
+
+### Explanation
+
+Hanuman opens by recalling the work they have already done.
+
+## 4.1993
+
+### Meaning
+
+we are all exhausted and still see no sign of the princess of Mithila. Yet from this cave swans and krauncha cranes, along with sarus cranes
+
+### Explanation
+
+Maithili is Sita. Hanuman turns from the fruitless search to what the birds can tell them.
+
+## 4.1994
+
+### Meaning
+
+and ruddy shelducks, fly out on every side, wet with water. There must be water here, either a well or a pool.
+
+### Explanation
+
+The birds have come from water recently enough to be wet.
+
+## 4.1995
+
+### Meaning
+
+See too how lush the trees are at the mouth of the cave.” At these words they all entered the cave shrouded in darkness.
+
+### Explanation
+
+The trees confirm Hanuman’s inference about water.
+
+## 4.1996
+
+### Meaning
+
+The vanaras saw a place with neither moon nor sun that made their hair stand on end. From it they heard lions and all manner of beasts and birds.
+
+### Explanation
+
+The sounds reach them even where no light enters.
+
+## 4.1997
+
+### Meaning
+
+Those tigers among vanaras entered the cave wrapped in darkness. Nothing checked their sight, their energy or their valour.
+
+### Explanation
+
+The verse attributes the same freedom from hindrance to their sight as to their strength.
+
+## 4.1998
+
+### Meaning
+
+They moved like the wind. Even in that darkness their sight served them. Those elephants among monkeys rushed into the cave
+
+### Explanation
+
+The words *dṛṣṭis tam api vartate* are difficult. The preceding verse suggests that they could still see in the dark.
+
+## 4.1999
+
+### Meaning
+
+and saw a magnificent place, bright and delightful. Then, in that fearsome cave crowded with trees of many kinds,
+
+### Explanation
+
+The bright region comes into view before the party reaches it.
+
+## 4.2000
+
+### Meaning
+
+they clasped one another and went a distance of one yojana. Dazed, thirsty, bewildered and desperate for water,
+
+### Explanation
+
+The party travels a full measure of distance holding together.
+
+## 4.2001
+
+### Meaning
+
+they rushed about in that cave for some time without slackening. The leapers were gaunt, their faces drawn, their strength spent.
+
+### Explanation
+
+The search for water continues even after the march through the dark.
+
+## 4.2002
+
+### Meaning
+
+When the heroes had given up hope of living, they saw light. Reaching that place, those gentle vanaras saw a forest free of darkness.
+
+### Explanation
+
+The light marks the boundary between the dark passage and the forest within it.
+
+## 4.2003
+
+### Meaning
+
+They saw trees of gold shining like a blazing fire, sal trees, fan palms, tamalas, punnagas, vanjulas and dhavas,
+
+### Explanation
+
+The forest gives familiar kinds of trees the brilliance of fire.
+
+## 4.2004
+
+### Meaning
+
+champakas, naga trees and karnikaras in bloom, with dazzling clusters of golden flowers and red young shoots,
+
+### Explanation
+
+The young leaves stand out red against the gold of the flowers.
+
+## 4.2005
+
+### Meaning
+
+with garlands and creepers decked in gold ornaments. The trees resembled the rising sun and had platforms of beryl around them.
+
+### Explanation
+
+The platforms set the trees in what looks like a cultivated garden.
+
+## 4.2006
+
+### Meaning
+
+They saw trees made of gold, radiant in their beauty, and lotus ponds the colour of blue beryl, covered with birds.
+
+### Explanation
+
+The same stone that forms the platforms supplies the colour of the water.
+
+## 4.2007
+
+### Meaning
+
+Great golden trees like the morning sun surrounded the pools, with fish of solid gold and great lotuses in them.
+
+### Explanation
+
+The gold seen in the trees appears even in the fish.
+
+## 4.2008
+
+### Meaning
+
+There they saw lotus pools filled with clear water, and lofty mansions of gold and silver,
+
+### Explanation
+
+The dwellings beyond the pools give the first sign of inhabitants.
+
+## 4.2009
+
+### Meaning
+
+with windows of fine gold draped in nets of pearls, floors of gold and silver and settings of beryl gems.
+
+### Explanation
+
+The architectural details explain why *vimāna* here is read as a lofty residence.
+
+## 4.2010
+
+### Meaning
+
+Everywhere the vanaras saw magnificent houses and trees in flower and fruit that looked like coral and gems,
+
+### Explanation
+
+The account moves between the houses and their surrounding orchards.
+
+## 4.2011
+
+### Meaning
+
+golden bees and honeycombs all around, beds and seats inlaid with jewels and gold.
+
+### Explanation
+
+The bees and their honey appear among the treasures of the garden.
+
+## 4.2012
+
+### Meaning
+
+All around they saw these great furnishings of many kinds, and heaps of vessels of gold, silver and bronze,
+
+### Explanation
+
+The list of furnishings leads to the household’s stores.
+
+## 4.2013
+
+### Meaning
+
+stores of aloeswood and heavenly sandalwood, pure foods, roots and fruits,
+
+### Explanation
+
+The food they need lies among the precious fragrant woods.
+
+## 4.2014
+
+### Meaning
+
+costly beverages and rich honey drinks, great stores of exquisite, precious garments,
+
+### Explanation
+
+The passage distinguishes drinks ready to consume from clothing laid away.
+
+## 4.2015
+
+### Meaning
+
+and piles of patterned blankets and animal skins. Here and there, laid out in heaps bright as blazing fire,
+
+### Explanation
+
+The last description belongs to the gold named in the next verse.
+
+## 4.2016
+
+### Meaning
+
+the vanaras saw gleaming gold. As those radiant vanaras searched here and there in the cave,
+
+### Explanation
+
+The description of brilliance shifts from the gold to the vanaras themselves.
+
+## 4.2017
+
+### Meaning
+
+the brave vanaras saw a woman close by. They saw her there clothed in bark and a black antelope skin,
+
+### Explanation
+
+The first person they meet wears the dress of a forest ascetic.
+
+## 4.2018
+
+### Meaning
+
+an ascetic who kept to a strict diet and seemed to blaze with her own radiance. Amazed, the vanaras stopped all around her. Hanuman asked, “Who are you? Whose cave is this?”
+
+### Explanation
+
+The woman’s own discipline supplies a new source of light within the cave.
+
+## 4.2019
+
+### Meaning
+
+Then Hanuman, tall as a mountain, joined his palms, greeted the elderly woman and asked, “Who are you? Tell us whose dwelling this is, whose cave and whose jewels these are.”
+
+### Explanation
+
+Hanuman repeats his question with a formal greeting and asks about the wealth as well.
+
+## 4.2020
+
+### Meaning
+
+Having said this, Hanuman spoke again to the noble ascetic in the black antelope skin who followed the path of duty.
+
+### Explanation
+
+Before she answers, Hanuman explains what brought the searchers into her dwelling.
+
+## 4.2021
+
+### Meaning
+
+“Worn out by hunger and thirst, utterly spent, we plunged into this cave wrapped in darkness.
+
+### Explanation
+
+Hanuman contrasts the condition of his party with the riches he has just seen.
+
+## 4.2022
+
+### Meaning
+
+Thirst drove us into this great cleft in the earth. At the sight of such a variety of marvellous things
+
+### Explanation
+
+The form *imām* does not agree with the word for the opening. The sense becomes clearer as Hanuman describes his alarm in the next verse.
+
+## 4.2023
+
+### Meaning
+
+we are shaken, bewildered, quite at a loss. Whose are these golden trees like the rising sun,
+
+### Explanation
+
+Hanuman begins his questions with the first sight the party had of the forest.
+
+## 4.2024
+
+### Meaning
+
+the pure foods, roots and fruits, the golden mansions and the silver houses
+
+### Explanation
+
+The catalogue of what they have seen becomes a question of ownership.
+
+## 4.2025
+
+### Meaning
+
+with windows of fine gold hung with nets of gems? These lovely trees in flower and fruit, so sweetly scented,
+
+### Explanation
+
+The two words for ‘ox’ and ‘eyes’ together give *gavākṣa*, a window.
+
+## 4.2026
+
+### Meaning
+
+by whose power are they made of fine gold? And by whose power have golden lotuses sprung up in the clear water?
+
+### Explanation
+
+The question now concerns the power that can produce living things of gold.
+
+## 4.2027
+
+### Meaning
+
+How is it we see golden fish along with tortoises? Whose own might, whose power of austerity is at work here?
+
+### Explanation
+
+Hanuman considers whether the wonders of the cave come from ascetic practice. The wording around *ātmānaḥ* is uncertain.
+
+## 4.2028
+
+### Meaning
+
+Please tell us everything, for none of us knows.” When Hanuman spoke to her in this way, the ascetic who lived by dharma,
+
+### Explanation
+
+Hanuman speaks for the whole party when he asks for an explanation.
+
+## 4.2029
+
+### Meaning
+
+devoted to the welfare of all beings, answered him. “There was a most powerful master of illusion named Maya, foremost of the Danavas.
+
+### Explanation
+
+The name Maya echoes *māyā*, the art by which he created the forest.
+
+## 4.2030
+
+### Meaning
+
+He made this whole forest of gold by magic. Long ago he was a Vishvakarman to the chiefs of the Danavas,
+
+### Explanation
+
+The name of the divine craftsman Vishvakarman describes Maya’s role among the Danavas.
+
+## 4.2031
+
+### Meaning
+
+this maker of the magnificent heavenly palace of gold. After practising great austerities in the forest for thousands of years,
+
+### Explanation
+
+Maya practised austerities in a forest before making this one of gold.
+
+## 4.2032
+
+### Meaning
+
+he received from the Grandsire as a boon all the wealth of Ushanas. Having made everything here, that mighty lord of all he desired
+
+### Explanation
+
+The Grandsire is Brahma. The reading *auśasanam* appears to refer to Ushanas.
+
+## 4.2033
+
+### Meaning
+
+lived happily for some time in this great forest. That foremost of Danavas grew attached to the apsaras Hema.
+
+### Explanation
+
+The ascetic introduces Hema through Maya’s attachment to her.
+
+## 4.2034
+
+### Meaning
+
+Then Lord Indra, destroyer of cities, took up his thunderbolt, attacked and killed him. Brahma gave Hema this magnificent forest,
+
+### Explanation
+
+Purandara, the destroyer of cities, is Indra.
+
+## 4.2035
+
+### Meaning
+
+the perpetual enjoyment of her desires and this golden house. I am Svayamprabha, daughter of Merusavarni.
+
+### Explanation
+
+The ascetic distinguishes the owner of the dwelling from herself.
+
+## 4.2036
+
+### Meaning
+
+Best of vanaras, I guard this dwelling of Hema’s. Hema, skilled in dancing and singing, is my dear friend.
+
+### Explanation
+
+The word for ‘hers’ at the end of the preceding verse is taken with the description of Hema’s house.
+
+## 4.2037
+
+### Meaning
+
+She has granted me a boon, and I guard this great house. What is your business? Why have you entered these wilds?
+
+### Explanation
+
+Having answered Hanuman’s questions, Svayamprabha asks about the searchers.
+
+## 4.2038
+
+### Meaning
+
+How did you find this inaccessible forest? Eat the pure foods, roots and fruits, drink the water and then tell me everything.”
+
+### Explanation
+
+She offers the vanaras food and water before asking them to give their account.
+
+## 4.2039
+
+### Meaning
+
+When all the vanara troop leaders had rested, the ascetic, faithful to her vows and intent on their answer, said to them,
+
+### Explanation
+
+Svayamprabha waits for the travellers to recover.
+
+## 4.2040
+
+### Meaning
+
+“Vanaras, if eating fruit has taken away your weariness and if this is something I may hear, I would like to listen. Tell me.”
+
+### Explanation
+
+She leaves it to the vanaras to decide whether they can speak of their mission.
+
+## 4.2041
+
+### Meaning
+
+Hearing her words, Hanuman, son of the Wind, began to tell her frankly how things stood.
+
+### Explanation
+
+Hanuman answers as the spokesman of the chiefs.
+
+## 4.2042
+
+### Meaning
+
+“Glorious Rama, son of Dasharatha, king of the whole world, the peer of mighty Indra and Varuna, entered the Dandaka forest
+
+### Explanation
+
+Hanuman begins with Rama’s rank and lineage.
+
+## 4.2043
+
+### Meaning
+
+with his brother Lakshmana and his wife, the princess of Videha. Ravana carried his wife away by force from Janasthana.
+
+### Explanation
+
+The place of Sita’s abduction gives the starting point for the search.
+
+## 4.2044
+
+### Meaning
+
+That king has a friend, a heroic vanara named Sugriva, king of the vanara chiefs. It was he who sent us
+
+### Explanation
+
+Rama’s ally is the king who gave the search party its orders.
+
+## 4.2045
+
+### Meaning
+
+to the southern quarter, frequented by Agastya and guarded by Yama. We, with these leading vanaras under Angada,
+
+### Explanation
+
+The source gives the second half twice, first with words joined and then with the words separated. Both readings name Angada as leader.
+
+## 4.2046
+
+### Meaning
+
+were charged, ‘All of you together, seek out the rakshasa Ravana, who can change shape at will, along with Sita, princess of Videha.’
+
+### Explanation
+
+The order names both the captive and the abductor the vanaras must find.
+
+## 4.2047
+
+### Meaning
+
+After we had searched the entire southern quarter, all of us hungry, we took shelter at the foot of a tree.
+
+### Explanation
+
+The source gives *samudram*, ‘ocean,’ beside *samagram*, ‘entire.’ The latter describes the extent of the search.
+
+## 4.2048
+
+### Meaning
+
+Our faces had all lost their colour. Every one of us was deep in thought. Sunk in a great ocean of anxiety, we could find no farther shore.
+
+### Explanation
+
+Hanuman describes their inability to see a way forward as a struggle to reach land.
+
+## 4.2049
+
+### Meaning
+
+Then we let our eyes roam and saw a great cave hidden by creepers and trees and enveloped in darkness.
+
+### Explanation
+
+The cave offered the first prospect of relief.
+
+## 4.2050
+
+### Meaning
+
+From it flew swans wet with water, their wings sprinkled with drops, and other birds, ospreys and sarus cranes.
+
+### Explanation
+
+In telling the story Hanuman singles out the spray on the wings of the swans.
+
+## 4.2051
+
+### Meaning
+
+‘Come, let us go in here,’ I said to the leapers. They had all drawn the same conclusion.
+
+### Explanation
+
+All had inferred from the birds that there was water inside.
+
+## 4.2052
+
+### Meaning
+
+So we all plunged in, eager to get on with our task. Then, taking one another by both hands, we descended deep inside.
+
+### Explanation
+
+The searchers keep hold of one another as they move through the dark.
+
+## 4.2053
+
+### Meaning
+
+We rushed into this cave covered in darkness. That is our task and that is what has brought us here.
+
+### Explanation
+
+Hanuman has brought his account back to the moment of their arrival.
+
+## 4.2054
+
+### Meaning
+
+We came to you worn out and hungry. The roots and fruits you gave in fulfilment of the duty of hospitality
+
+### Explanation
+
+His recital of the mission gives way to thanks for their reception.
+
+## 4.2055
+
+### Meaning
+
+we ate in the grip of hunger. Since you saved us all when we were dying of hunger,
+
+### Explanation
+
+The food has preserved the lives of the whole party.
+
+## 4.2056
+
+### Meaning
+
+tell us what the vanaras can do for you in return.” Thus addressed by those vanaras, Svayamprabha, who knew all things,
+
+### Explanation
+
+Hanuman asks her to name a way to repay the debt.
+
+## 4.2057
+
+### Meaning
+
+answered all the vanara troop leaders. “I am quite satisfied with all you swift vanaras.
+
+### Explanation
+
+She addresses the whole group in accepting their thanks.
+
+## 4.2058
+
+### Meaning
+
+Living as I do by dharma, I have no need of anything here.” When the ascetic had spoken these gracious words in keeping with dharma,
+
+### Explanation
+
+She treats hospitality as part of her own observance.
+
+## 4.2059
+
+### Meaning
+
+Hanuman said to the woman of faultless eyes, “We have all come to you for refuge, for you follow dharma.
+
+### Explanation
+
+Her answer encourages Hanuman to ask for further help.
+
+## 4.2060
+
+### Meaning
+
+The time great Sugriva fixed for us has run out while we wandered in the cave.
+
+### Explanation
+
+The command that sent them south also limited the time they could spend there.
+
+## 4.2061
+
+### Meaning
+
+Please bring us out of this cave. We have overstepped the limit in Sugriva’s order. Our lives are as good as over.
+
+### Explanation
+
+Hanuman speaks as though the sentence for their delay had already been carried out.
+
+## 4.2062
+
+### Meaning
+
+Save us all, trembling as we are for fear of Sugriva. Woman of righteous conduct, we have a great task to perform,
+
+### Explanation
+
+Both their lives and the success of the search depend on an escape.
+
+## 4.2063
+
+### Meaning
+
+and while we have stayed here that task has gone undone.” When Hanuman had spoken, the ascetic answered,
+
+### Explanation
+
+He closes with the duty they still owe to Sugriva.
+
+## 4.2064
+
+### Meaning
+
+“I think it hard for anyone who has entered here to return alive. But by the great power of my austerities, won by keeping my vows,
+
+### Explanation
+
+The discipline Hanuman noticed when he first saw her gives her the power to help.
+
+## 4.2065
+
+### Meaning
+
+I shall bring every vanara out of this cave. Close your eyes, all of you, foremost of vanaras.
+
+### Explanation
+
+She promises that no member of the party will be left behind.
+
+## 4.2066
+
+### Meaning
+
+It is impossible to get out with your eyes open.” Then they all closed their eyes, and with their slender-fingered hands
+
+### Explanation
+
+Svayamprabha gives one condition for the passage out of the cave.
+
+## 4.2067
+
+### Meaning
+
+the delighted vanaras, eager to leave, promptly covered their eyes. With their faces hidden by their hands, those great-hearted vanaras
+
+### Explanation
+
+The searchers cover their eyes as well as closing them.
+
+## 4.2068
+
+### Meaning
+
+were brought out of the cave in the time it takes to blink. There the ascetic who followed dharma spoke to them all.
+
+### Explanation
+
+The measure of time echoes the closing of their eyes.
+
+## 4.2069
+
+### Meaning
+
+Reassuring them now that they were out of danger, she said, “Here is glorious Mount Vindhya, covered with all kinds of trees and creepers.
+
+### Explanation
+
+She tells the vanaras where they are once they can see again.
+
+## 4.2070
+
+### Meaning
+
+Here is Mount Prasavana. Here is the sea, the great expanse of water. Farewell, chiefs of the vanaras. I shall go back to the house.” With these words Svayamprabha entered the splendid cave.
+
+### Explanation
+
+The sea now lies before the party. Their guide returns to the house in her keeping.
+
+## 4.2071
+
+### Meaning
+
+Then they saw the terrible, boundless ocean, the home of Varuna, roaring towards them and tossing with dreadful waves.
+
+### Explanation
+
+The party has come out of the mountain to face a sea whose farther shore they cannot see.
+
+## 4.2072
+
+### Meaning
+
+While they searched the mountain stronghold that Maya had made by magic, the month the king had set as their limit slipped by.
+
+### Explanation
+
+The time spent exploring the cave has cost them their chance to return on time.
+
+## 4.2073
+
+### Meaning
+
+The great-hearted vanaras sat down at the foot of Mount Vindhya, where the trees were in full bloom, and fell into anxious thought.
+
+### Explanation
+
+The flowers around them give the first hint of what troubles them.
+
+## 4.2074
+
+### Meaning
+
+Alarm seized them when they saw the spring trees entwined with hundreds of vines, their crowns bowed under the weight of blossoms.
+
+### Explanation
+
+Two readings give the same description of the treetops, first with the words joined and then with them separated.
+
+## 4.2075
+
+### Meaning
+
+They told one another that spring had come and fell to the ground. They had lost their chance to fulfil their commission in time.
+
+### Explanation
+
+The change of season outside the cave reveals how long they have been away.
+
+## 4.2076
+
+### Meaning
+
+Then, speaking gently to the elders of the vanaras and the distinguished forest dwellers, and duly securing their assent,
+
+### Explanation
+
+The young prince first defers to the senior members of the party.
+
+## 4.2077
+
+### Meaning
+
+the wise vanara Angada, the heir apparent, with the shoulders of a lion or a bull and long, powerful arms, spoke.
+
+### Explanation
+
+The description of Angada’s strength comes just before he admits the danger they face.
+
+## 4.2078
+
+### Meaning
+
+“We all set out at the command of the vanara king. Vanaras, do you not realize that a whole month has gone by while we were in the cave?
+
+### Explanation
+
+Angada measures their absence against the single month allowed for the search.
+
+## 4.2079
+
+### Meaning
+
+We set out in the month of Ashvayuja with a fixed reckoning of the time. Even that month is past. What should we do next?
+
+### Explanation
+
+Angada names the month of departure as he asks the elders for advice.
+
+## 4.2080
+
+### Meaning
+
+You have won our lord’s confidence. You know the ways of statecraft, devote yourselves to his interests and have his trust in every undertaking.
+
+### Explanation
+
+The prince appeals to the judgement of vanaras already trusted by Sugriva.
+
+## 4.2081
+
+### Meaning
+
+All of you are unequalled in action, your valour famed in every quarter. At the urging of the tawny-eyed king you marched out with me at your head.
+
+### Explanation
+
+Angada recalls both Sugriva’s orders and his own command of the party.
+
+## 4.2082
+
+### Meaning
+
+Now that we have failed in our purpose, we must die. Of that there is no doubt. Who could be happy after disobeying the vanara king’s command?
+
+### Explanation
+
+For Angada the failure of the search amounts to disobedience.
+
+## 4.2083
+
+### Meaning
+
+Now that the time Sugriva himself set has passed, all of us forest dwellers should sit down and fast to death.
+
+### Explanation
+
+The prince proposes a deliberate fast in place of the punishment he expects on his return.
+
+## 4.2084
+
+### Meaning
+
+Sugriva is harsh by nature and firmly established as our master. When we return guilty of this offence, he will forgive none of us.
+
+### Explanation
+
+Angada fears both the king’s temper and his power to punish.
+
+## 4.2085
+
+### Meaning
+
+With no news of Sita he is sure to do us harm. We should therefore begin our fast to death here this very day,
+
+### Explanation
+
+Even news of Sita would have given them something to report.
+
+## 4.2086
+
+### Meaning
+
+giving up our sons, our wives, our wealth and our homes. If we turn back from here the king will certainly kill us all.
+
+### Explanation
+
+A fast on this shore means abandoning any hope of seeing their families again.
+
+## 4.2087
+
+### Meaning
+
+Better for us to die right here than to suffer a disgraceful execution. And it was not Sugriva who had me anointed heir apparent.
+
+### Explanation
+
+Angada now gives a personal reason for fearing the king.
+
+## 4.2088
+
+### Meaning
+
+King Rama, who acts without strain, anointed me. The king who has long borne me a grudge will see my transgression
+
+### Explanation
+
+The first king is Rama. The second is Sugriva, whose enmity Angada fears.
+
+## 4.2089
+
+### Meaning
+
+and make up his mind to have me put to death under a harsh sentence. What use are friends to me if they must watch my misery as my life ends? I shall sit down to fast to death here on this sacred seashore.”
+
+### Explanation
+
+Angada chooses where to die so that his friends need never witness his execution.
+
+## 4.2090
+
+### Meaning
+
+Hearing these words of the young prince, the heir apparent, all those foremost vanaras spoke in pitiful tones.
+
+### Explanation
+
+The party now answers Angada together.
+
+## 4.2091
+
+### Meaning
+
+“Sugriva is harsh by nature, and Rama is deeply attached to his beloved. When Sugriva considers that our task is unfinished and the appointed time past,
+
+### Explanation
+
+They share the prince’s fear and add Rama’s longing for his wife as a further danger.
+
+## 4.2092
+
+### Meaning
+
+and sees us back without having found the princess of Videha, he will surely have us killed to please Rama.
+
+### Explanation
+
+They expect Sugriva to punish them for returning without sight of Sita.
+
+## 4.2093
+
+### Meaning
+
+Those who have given offence should hardly go before their master. And we who have gathered here are Sugriva’s chief officers.
+
+### Explanation
+
+Their rank makes them especially answerable to the king for the failure.
+
+## 4.2094
+
+### Meaning
+
+We must find Sita here or at least get news of her. If we go back to that hero otherwise, we shall go to the abode of Yama.”
+
+### Explanation
+
+The wording of the condition is irregular. The party equates returning empty-handed with going to the god of death.
+
+## 4.2095
+
+### Meaning
+
+Hearing the words of the terror-stricken leapers, Tara said, “Enough of despair! If you agree, let us all go into the cave and live there.
+
+### Explanation
+
+Tara, one of the searchers, offers a way of staying alive without going home.
+
+## 4.2096
+
+### Meaning
+
+Made by magic, it is very hard to enter and has trees, water, food and drink in plenty. Here we need fear neither Indra nor Rama nor even the vanara king.”
+
+### Explanation
+
+Tara sees the cave’s inaccessibility as protection against pursuit.
+
+## 4.2097
+
+### Meaning
+
+Delighted to hear that Angada too favoured the plan, all the vanaras said, “Make arrangements for our safety at once, this very day, so that we escape death.”
+
+### Explanation
+
+The party wants immediate action now that the prince has agreed.
+
+## 4.2098
+
+### Meaning
+
+While Tara, radiant as the lord of the stars, was speaking, Hanuman thought that Angada had already seized the kingdom.
+
+### Explanation
+
+The moon is the lord of the stars. Hanuman sees the danger to Sugriva’s rule in the prince’s influence over the party.
+
+## 4.2099
+
+### Meaning
+
+Hanuman judged Vali’s son to possess an eightfold intelligence, four kinds of strength and fourteen virtues.
+
+### Explanation
+
+Hanuman reckons up the prince’s gifts in three groups without listing the members of each.
+
+## 4.2100
+
+### Meaning
+
+He saw him steadily gaining in brilliance, strength and prowess, like the moon growing in splendour at the beginning of the bright fortnight,
+
+### Explanation
+
+The young prince’s powers are still growing, like the waxing moon.
+
+## 4.2101
+
+### Meaning
+
+equal to Brihaspati in intelligence and to his father in valour, eager to listen to Tara as Indra might listen to Shukra.
+
+### Explanation
+
+The last comparison concerns Angada’s readiness to take advice from Tara.
+
+## 4.2102
+
+### Meaning
+
+Then Hanuman, versed in every branch of learning, set about winning over Angada, worn out in his lord’s service.
+
+### Explanation
+
+The long search has left the young commander open to Tara’s proposal.
+
+## 4.2103
+
+### Meaning
+
+Employing the third of the four political measures, he used his eloquence to divide all the vanaras.
+
+### Explanation
+
+The third measure is bheda, sowing division among people who had agreed to act together.
+
+## 4.2104
+
+### Meaning
+
+Once he had divided them all, he frightened Angada with one alarming statement after another, bringing the threat of anger to bear on him.
+
+### Explanation
+
+Hanuman turns from weakening the party’s agreement to intimidating the prince himself.
+
+## 4.2105
+
+### Meaning
+
+“Son of Tara, you are certainly more capable in battle than your father. Like him, you have the strength to hold the kingdom of the vanaras firmly.
+
+### Explanation
+
+Hanuman begins by conceding Angada’s fitness to rule. Here the prince is addressed by his mother’s name.
+
+## 4.2106
+
+### Meaning
+
+But vanaras are always fickle, best of vanaras. Deprived of their children and wives, they will never bear to take orders from you.
+
+### Explanation
+
+Hanuman questions how long the party will endure separation from their families.
+
+## 4.2107
+
+### Meaning
+
+I tell you to your face that these men will never follow you. I mean Jambavan here, Nila and the great vanara Suhotra.
+
+### Explanation
+
+He names three leaders on whose loyalty Angada cannot count.
+
+## 4.2108
+
+### Meaning
+
+Nor will I. You cannot draw any of these men away from Sugriva by persuasion, gifts or any such measures, or by force.
+
+### Explanation
+
+Hanuman adds himself to the list and names other ways of winning allegiance.
+
+## 4.2109
+
+### Meaning
+
+People speak even of a weaker party standing its ground after breaking with a stronger one. But a weak man who means to save himself should avoid such a breach.
+
+### Explanation
+
+Hanuman treats retreat into the cave as a decision to hold out against a stronger enemy.
+
+## 4.2110
+
+### Meaning
+
+As for what you think will shelter you, this much-talked-of cave, it would take little work for Lakshmana’s arrows to split it open.
+
+### Explanation
+
+The strength of the refuge was the chief inducement Tara had offered.
+
+## 4.2111
+
+### Meaning
+
+Indra did little when he hurled his thunderbolt long ago. Lakshmana would split the cave with his sharp arrows as easily as a folded leaf.
+
+### Explanation
+
+Hanuman makes the mountain as fragile in Lakshmana’s hands as a leaf folded into a cup.
+
+## 4.2112
+
+### Meaning
+
+Lakshmana has many iron arrows of that kind. They strike like a thunderbolt or a flash of lightning and can split even mountains.
+
+### Explanation
+
+The danger extends to the entire mountain containing the cave.
+
+## 4.2113
+
+### Meaning
+
+The very moment you settle in your refuge, scourge of foes, all the vanaras will make up their minds to leave you.
+
+### Explanation
+
+Hanuman predicts that the prince will lose his followers as soon as he stops moving.
+
+## 4.2114
+
+### Meaning
+
+Remembering their wives and children, always anxious, hungry and worn out by hard beds, they will turn their backs on you.
+
+### Explanation
+
+Homesickness and the discomforts of camp will erode their resolve.
+
+## 4.2115
+
+### Meaning
+
+Bereft of friends and kinsmen who wish you well, you will start in terror even at a trembling blade of grass.
+
+### Explanation
+
+The lonely prince’s imagined fear contrasts with his courage on the battlefield.
+
+## 4.2116
+
+### Meaning
+
+Lakshmana’s dreadful sharp arrows, flying with tremendous force and speed, will be hard to withstand as they seek your life once you turn against him.
+
+### Explanation
+
+Hanuman gives the pursuing arrows a will to kill.
+
+## 4.2117
+
+### Meaning
+
+But if you go with us and present yourself humbly, Sugriva will set you on the throne in due order of succession.
+
+### Explanation
+
+The prospect of succeeding his uncle gives Angada a reason to return.
+
+## 4.2118
+
+### Meaning
+
+Your uncle is a righteous king who seeks your affection. He is firm in his vows, pure and true to his word. He would never destroy you.
+
+### Explanation
+
+Hanuman answers Angada’s charge that his uncle is looking for a pretext to kill him.
+
+## 4.2119
+
+### Meaning
+
+He wants to please your mother and lives for her sake. He has no other child. So, Angada, let us go.”
+
+### Explanation
+
+Hanuman appeals finally to Sugriva’s affection for Tara and to Angada’s place as his only heir.
+
+## 4.2120
+
+### Meaning
+
+Hearing Hanuman’s respectful words, which accorded with duty and showed regard for his master, Angada replied.
+
+### Explanation
+
+The narrator praises Hanuman’s loyalty just as Angada is about to challenge his account of Sugriva.
+
+## 4.2121
+
+### Meaning
+
+“Steadfastness, purity of person and mind, compassion, honesty, valour and fortitude are nowhere to be found in Sugriva.
+
+### Explanation
+
+The source gives the first part of Angada’s catalogue twice, once joined and once divided into words.
+
+## 4.2122
+
+### Meaning
+
+What a despicable man to take for himself, while his elder brother still lives, that brother’s wife, his beloved queen, whom duty bids him regard as a mother!
+
+### Explanation
+
+Angada accuses Sugriva of violating the obligations owed to an elder brother’s wife.
+
+## 4.2123
+
+### Meaning
+
+How can he know duty, that wicked brother who, entrusted with a post for the battle, closed the mouth of the cave?
+
+### Explanation
+
+Angada recalls the closing of the cave where Vali was fighting and treats it as a betrayal.
+
+## 4.2124
+
+### Meaning
+
+He forgot illustrious Rama, whose hand he had clasped in good faith and who had done the deed for him. Whose kindness would he remember?
+
+### Explanation
+
+The clasping of hands sealed the alliance under which Rama killed Vali.
+
+## 4.2125
+
+### Meaning
+
+Fear of Lakshmana made him order us to search for Sita, no dread of doing wrong. How could there be righteousness in him?
+
+### Explanation
+
+Angada ascribes the dispatch of the search parties to Lakshmana’s intervention.
+
+## 4.2126
+
+### Meaning
+
+What honourable man would ever trust such a wicked ingrate, forgetful and fickle, especially one born into his own family?
+
+### Explanation
+
+In Angada’s view kinship with Sugriva gives him particular reason for mistrust.
+
+## 4.2127
+
+### Meaning
+
+A son should be placed on the throne whether he has merit or lacks it. How will Sugriva let me live when I come of his enemy’s line?
+
+### Explanation
+
+Angada regards himself as the son of Sugriva’s rival, despite Hanuman’s assurance that Sugriva treats him as his own child.
+
+## 4.2128
+
+### Meaning
+
+My plans exposed, guilty of an offence and stripped of power, how could I survive once I reached Kishkindha, weak as a man with no protector?
+
+### Explanation
+
+The divisions Hanuman has created leave Angada with little hope of keeping the plan secret.
+
+## 4.2129
+
+### Meaning
+
+Treacherous, cruel and merciless, Sugriva could punish me in secret by putting me in chains to secure his kingdom.
+
+### Explanation
+
+The prince fears imprisonment as well as execution.
+
+## 4.2130
+
+### Meaning
+
+Better for me to sit down and fast to death than languish in prison and despair. Let all the vanaras give me leave and go home.
+
+### Explanation
+
+Angada releases the others from any obligation to share his fate.
+
+## 4.2131
+
+### Meaning
+
+I give you my word that I will never return to the city. Here I shall sit and fast to death. Death itself is better for me.
+
+### Explanation
+
+The prince binds himself to stay on the shore.
+
+## 4.2132
+
+### Meaning
+
+My greetings and good wishes to the king, and my greetings first of all to the two mighty sons of Raghu.
+
+### Explanation
+
+Angada begins entrusting his companions with messages for those at home.
+
+## 4.2133
+
+### Meaning
+
+Convey my words to my younger father Sugriva, lord of the vanaras. Ask after my mother Ruma’s health and give her my good wishes too.
+
+### Explanation
+
+Angada uses the family titles of father and mother for his father’s younger brother and his wife.
+
+## 4.2134
+
+### Meaning
+
+And you must comfort my mother Tara. The poor woman is tender-hearted by nature and loves her son dearly.
+
+### Explanation
+
+His own mother Tara will need more than a formal greeting.
+
+## 4.2135
+
+### Meaning
+
+When she hears that I have died here, she will surely give up her life.” Having said this and saluted the elders,
+
+### Explanation
+
+Angada anticipates that his mother will die of grief when the news reaches her.
+
+## 4.2136
+
+### Meaning
+
+Angada sat down disconsolate and weeping on darbha grass spread on the ground. As he settled there, the foremost vanaras began to weep,
+
+### Explanation
+
+The ceremonial grass marks the start of the fast.
+
+## 4.2137
+
+### Meaning
+
+grief-stricken, hot tears pouring from their eyes. They condemned Sugriva and praised Vali.
+
+### Explanation
+
+The prince’s distress revives the party’s allegiance to his father.
+
+## 4.2138
+
+### Meaning
+
+Gathering round Angada, they all resolved to sit and fast to death. Having understood the words of Vali’s son, the foremost leapers
+
+### Explanation
+
+The vanaras decide to share the prince’s fate despite his instructions to go home.
+
+## 4.2139
+
+### Meaning
+
+touched water and sat down together on the northern shore, facing east on darbha grass whose tips pointed south.
+
+### Explanation
+
+The verse specifies both the direction of the seated vanaras and the different direction in which they lay the grass.
+
+## 4.2140
+
+### Meaning
+
+Intent on dying, the best of vanaras thought this the right course. They spoke of Rama’s life in the forest, of Dasharatha’s death,
+
+### Explanation
+
+The company goes back over the events that brought them to the seashore.
+
+## 4.2141
+
+### Meaning
+
+the slaughter at Janasthana, the killing of Jatayu, the abduction of the princess of Videha, the killing of Vali and Rama’s anger. As they spoke, fear came over them.
+
+### Explanation
+
+Among the dead remembered by the vanaras is Jatayu, the vulture who tried to save Sita.
+
+## 4.2142
+
+### Meaning
+
+With so many leaping vanaras settling there, each as huge as a mighty mountain peak, the mountain rang deep in its clefts like the sky filled with roaring storm clouds.
+
+### Explanation
+
+The cries of the company echo through the mountain itself.
+
+## 4.2143
+
+### Meaning
+
+The king of the vultures drew near the mountain plateau where all the vanaras sat fasting to death.
+
+### Explanation
+
+The king of birds comes within sight of the whole company.
+
+## 4.2144
+
+### Meaning
+
+His name was Sampati, a long-lived bird, the illustrious brother of Jatayu, famed for his strength and valour.
+
+### Explanation
+
+The reader learns the bird’s kinship with Jatayu before the vanaras do.
+
+## 4.2145
+
+### Meaning
+
+Coming out of a cave in the great Vindhya mountain, he saw the vanaras seated there and said in delight,
+
+### Explanation
+
+The vanaras’ decision to die has given Sampati an unexpected reason for joy.
+
+## 4.2146
+
+### Meaning
+
+“They say fate attends a man in this world according to its design. See how the food allotted to me has come my way at long last!
+
+### Explanation
+
+Sampati sees the arrival of the vanaras as an act of providence.
+
+## 4.2147
+
+### Meaning
+
+I shall eat these vanaras one after another as each one dies.” So spoke the bird as he looked over the leapers.
+
+### Explanation
+
+The repeated word for dead marks out a succession of meals for the vulture.
+
+## 4.2148
+
+### Meaning
+
+Hearing what the bird in his greed for food had said, Angada in great distress spoke to Hanuman.
+
+### Explanation
+
+The prince hears the vulture’s plan for their bodies.
+
+## 4.2149
+
+### Meaning
+
+“Look! Yama himself, the son of Vivasvat, has come here in the guise of a vulture to destroy the vanaras.
+
+### Explanation
+
+Angada sees the god of death in the bird. The name Sita also appears between words here, with no clear role in the sentence.
+
+## 4.2150
+
+### Meaning
+
+Rama’s task lies undone, the king’s command unfulfilled, and suddenly this unforeseen disaster has overtaken the vanaras.
+
+### Explanation
+
+Angada counts the appearance of the vulture as a fresh calamity.
+
+## 4.2151
+
+### Meaning
+
+You have heard in full what Jatayu, king of the vultures, did there for the good of the princess of Videha.
+
+### Explanation
+
+The sight of a vulture brings to mind the bird that tried to save Sita.
+
+## 4.2152
+
+### Meaning
+
+So all creatures, even those born as animals, give up their lives to please Rama, as we do.
+
+### Explanation
+
+Angada places his own party alongside Jatayu among those willing to die for Rama.
+
+## 4.2153
+
+### Meaning
+
+Affection and compassion move creatures to help one another. So give up your lives of your own accord to help him.
+
+### Explanation
+
+Angada appeals to the vanaras to make their sacrifice willingly.
+
+## 4.2154
+
+### Meaning
+
+Jatayu knew his duty and did Rama a kindness. We too have worn ourselves out in Rama’s service and given up our lives.
+
+### Explanation
+
+Angada speaks of their lives as already surrendered now that they have undertaken the fast.
+
+## 4.2155
+
+### Meaning
+
+We entered the wilderness and still do not see the princess of Mithila. Happy the king of the vultures! Slain in battle by Ravana, he is free of the fear of Sugriva and has attained the highest state.
+
+### Explanation
+
+Angada envies Jatayu both his glorious death and his freedom from the king’s wrath.
+
+## 4.2156
+
+### Meaning
+
+The deaths of Jatayu and King Dasharatha and the abduction of the princess of Videha have brought the vanaras into peril.
+
+### Explanation
+
+Angada links their plight to deaths far removed from the present search.
+
+## 4.2157
+
+### Meaning
+
+Rama and Lakshmana’s stay in the forest with Sita, the killing of Vali by Rama’s arrow,
+
+### Explanation
+
+The prince includes the death of his own father in the chain of misfortunes.
+
+## 4.2158
+
+### Meaning
+
+and the slaughter of all the rakshasas in Rama’s wrath, all this calamity came of granting Kaikeyi her boons.”
+
+### Explanation
+
+Angada traces the whole sequence back to the promises Dasharatha made to Kaikeyi.
+
+## 4.2159
+
+### Meaning
+
+At this unhappy account and the sight of the vanaras fallen to the ground, the wise vulture king took great alarm and cried out piteously.
+
+### Explanation
+
+Something in Angada’s story has turned the bird’s delight into distress.
+
+## 4.2160
+
+### Meaning
+
+Hearing those words from Angada’s lips, the sharp-beaked vulture with the mighty voice called out,
+
+### Explanation
+
+The narrator turns from Sampati’s reaction to his actual words.
+
+## 4.2161
+
+### Meaning
+
+“Who is this proclaiming the death of my brother Jatayu, dearer to me than life, and making my very heart tremble?
+
+### Explanation
+
+The vanaras now learn that the vulture who proposed to eat them is Jatayu’s brother.
+
+## 4.2162
+
+### Meaning
+
+How did a rakshasa and a vulture come to fight at Janasthana? After so long, today I have heard my brother’s name again.
+
+### Explanation
+
+For Sampati the first news of his brother in years is the report of a battle.
+
+## 4.2163
+
+### Meaning
+
+I would have you help me down from this inaccessible height. My younger brother knew the worth of others and deserved praise for his valour.
+
+### Explanation
+
+The bird needs assistance even to reach the party below.
+
+## 4.2164
+
+### Meaning
+
+After so very long it gladdens me to hear him mentioned. Best of vanaras, I want to hear how he met his death,
+
+### Explanation
+
+Sampati’s pleasure at hearing his brother named survives even the news of his death.
+
+## 4.2165
+
+### Meaning
+
+that brother of mine, Jatayu, who lived at Janasthana. And how fares Dasharatha, my brother’s friend,
+
+### Explanation
+
+Sampati knows of the friendship between the vulture and the human king.
+
+## 4.2166
+
+### Meaning
+
+whose beloved eldest son Rama is dear to his elders? The sun’s rays have burnt my wings and I cannot move about. Conquerors of foes, I want to come down from this mountain.”
+
+### Explanation
+
+Sampati explains why a great bird must ask the vanaras to bring him down.
+
+## 4.2167
+
+### Meaning
+
+Even when they heard his voice break with grief, the vanara captains did not believe a word of it. His conduct had made them suspicious.
+
+### Explanation
+
+The bird has already declared his intention of eating them.
+
+## 4.2168
+
+### Meaning
+
+As they sat fasting to death and looked at the vulture, a grim thought came to the leapers. “He will eat us all.
+
+### Explanation
+
+The vanaras now consider what would happen if their suspicions proved true.
+
+## 4.2169
+
+### Meaning
+
+If he eats us while we sit here fasting to death, we shall have achieved our purpose in any case and quickly reached our goal.”
+
+### Explanation
+
+A swift death by the vulture would bring the fast to its intended end.
+
+## 4.2170
+
+### Meaning
+
+All the vanara captains came to this conclusion. They helped the vulture down from the mountain peak, and Angada spoke.
+
+### Explanation
+
+Only after accepting the risk do they grant Sampati’s request.
+
+## 4.2171
+
+### Meaning
+
+“Bird, my honoured grandfather was a mighty king of the vanaras named Riksharajas. He had two righteous sons,
+
+### Explanation
+
+Angada introduces himself to Sampati through his grandfather’s royal line.
+
+## 4.2172
+
+### Meaning
+
+Sugriva and Vali, both immensely strong. Vali, my father, famed throughout the world for his deeds, was king.
+
+### Explanation
+
+Angada identifies himself as the son of Vali, the elder of the two brothers.
+
+## 4.2173
+
+### Meaning
+
+Glorious Rama, son of Dasharatha, a great chariot warrior of the Ikshvaku line and king of the whole world, entered the Dandaka forest
+
+### Explanation
+
+Angada gives Rama his royal title even as he describes his exile.
+
+## 4.2174
+
+### Meaning
+
+with his brother Lakshmana and his wife, the princess of Videha. Faithful to his father’s command, he followed the path of duty.
+
+### Explanation
+
+Obedience to his father explains why Rama went to live in the forest.
+
+## 4.2175
+
+### Meaning
+
+Ravana carried his wife away by force from Janasthana. A friend of Rama’s father, the king of the vultures named Jatayu,
+
+### Explanation
+
+The account turns to the friendship Sampati himself has just mentioned.
+
+## 4.2176
+
+### Meaning
+
+saw Sita, princess of Videha, being borne away through the sky. He deprived Ravana of his chariot and set the princess of Mithila down, but old and exhausted, he fell to Ravana in battle.
+
+### Explanation
+
+Jatayu managed to interrupt the abduction before his strength failed.
+
+## 4.2177
+
+### Meaning
+
+So the stronger Ravana killed the vulture. Rama performed his last rites, and he attained the highest state.
+
+### Explanation
+
+Angada assures Sampati that his brother received funeral rites from Rama himself.
+
+## 4.2178
+
+### Meaning
+
+Then Rama made friends with my noble uncle Sugriva and killed my father.
+
+### Explanation
+
+In describing the alliance Angada states plainly what it cost his own family.
+
+## 4.2179
+
+### Meaning
+
+Sugriva and his ministers were at odds with my father. After killing Vali, Rama anointed Sugriva.
+
+### Explanation
+
+Angada explains the quarrel that led to a change of kings.
+
+## 4.2180
+
+### Meaning
+
+Thus Rama established Sugriva, lord of the vanaras, on the throne as king over the vanara chiefs. Sugriva sent us out.
+
+### Explanation
+
+The two acts of authority belong to different men. Rama installs Sugriva, who then dispatches the searchers.
+
+## 4.2181
+
+### Meaning
+
+Sent on Rama’s business, we have searched here and there, but we can no more find the princess of Videha than sunlight at night.
+
+### Explanation
+
+The comparison conveys how hopeless the search now seems.
+
+## 4.2182
+
+### Meaning
+
+We searched the Dandaka forest with our minds fixed on the task, then unwittingly entered a cave that opened in the earth.
+
+### Explanation
+
+Angada describes the entry into the cave as a mistake made despite their vigilance.
+
+## 4.2183
+
+### Meaning
+
+As we explored that cave, made by Maya’s magic, the month the king had allowed us passed there.
+
+### Explanation
+
+The lost month explains why the party has stopped searching.
+
+## 4.2184
+
+### Meaning
+
+All of us obey the vanara king’s orders, but we have overrun the appointed limit. In fear we have sat down to fast to death.
+
+### Explanation
+
+The party professes loyalty to Sugriva even as it refuses to return.
+
+## 4.2185
+
+### Meaning
+
+With Rama, Lakshmana and Sugriva angry, none of us could hope to live even if we made it back there.”
+
+### Explanation
+
+Angada ends by explaining the decision that brought the vanaras to Sampati’s notice.
+
+## 4.2186
+
+### Meaning
+
+Thus addressed in piteous terms by the vanaras who had given up their lives, the loud-voiced vulture answered them in tears.
+
+### Explanation
+
+Sampati has heard both the fate of his brother and the reason the vanaras are fasting.
+
+## 4.2187
+
+### Meaning
+
+“Vanaras, the Jatayu you say was killed in battle by the mightier Ravana was my younger brother.
+
+### Explanation
+
+Sampati now identifies himself as the elder of the two birds.
+
+## 4.2188
+
+### Meaning
+
+Old and wingless, I must bear even this news. I have no strength left today to avenge my brother.
+
+### Explanation
+
+The vulture gives two reasons why he cannot pursue Ravana himself.
+
+## 4.2189
+
+### Meaning
+
+Long ago, when Vritra had been slain, he and I, each bent on victory, flew towards the blazing sun wreathed in rays.
+
+### Explanation
+
+Sampati dates the brothers’ contest to the time of the slaying of Vritra.
+
+## 4.2190
+
+### Meaning
+
+Wheeling through the sky, we climbed towards heaven at great speed. As the sun reached midheaven, Jatayu began to sink.
+
+### Explanation
+
+The decisive moment of the flight comes at midday.
+
+## 4.2191
+
+### Meaning
+
+When I saw my brother suffering under the sun’s rays and utterly overcome, I spread both my wings over him out of love.
+
+### Explanation
+
+The elder brother shields the younger with his own body.
+
+## 4.2192
+
+### Meaning
+
+My wing feathers burnt away and I fell on the Vindhya, best of vanaras. Living on this mountain, I have had no news of my brother.”
+
+### Explanation
+
+The flight explains both Sampati’s injuries and the long separation of the brothers.
+
+## 4.2193
+
+### Meaning
+
+When Sampati, the brother of Jatayu, had spoken, the wise young prince Angada answered him.
+
+### Explanation
+
+Angada now turns to the information the vulture might be able to give the searchers.
+
+## 4.2194
+
+### Meaning
+
+“If you are Jatayu’s brother, you have heard what I told you. Tell me if you know where that rakshasa lives.
+
+### Explanation
+
+Angada first asks for the location of the abductor’s home.
+
+## 4.2195
+
+### Meaning
+
+Or if you know where that shortsighted Ravana, king of the rakshasas, is, near or far, tell us.”
+
+### Explanation
+
+The prince will settle for news of Ravana’s whereabouts even if Sampati cannot name his home.
+
+## 4.2196
+
+### Meaning
+
+Then the radiant elder brother of Jatayu spoke words worthy of himself, filling the vanaras with joy.
+
+### Explanation
+
+The answer changes the mood of the company that had resigned itself to death.
+
+## 4.2197
+
+### Meaning
+
+“Leapers, I am a vulture whose wings have burnt away and whose strength is gone. Yet with words alone I shall give Rama the greatest help.
+
+### Explanation
+
+The bird still has knowledge to offer even though he cannot fly.
+
+## 4.2198
+
+### Meaning
+
+I know the worlds of Varuna and those covered by Vishnu’s three strides, the battle of the gods and asuras and the churning for the nectar of immortality.
+
+### Explanation
+
+Sampati’s knowledge extends to events in the remote past and to realms beyond the earth.
+
+## 4.2199
+
+### Meaning
+
+This work of Rama’s must come first with me, though age has struck down my vigour and my very breath grows weak.
+
+### Explanation
+
+The old vulture gives Rama’s cause priority despite his own decline.
+
+## 4.2200
+
+### Meaning
+
+I saw wicked Ravana carrying off a young woman of great beauty decked in every kind of ornament.
+
+### Explanation
+
+Sampati now reports what he saw for himself.
+
+## 4.2201
+
+### Meaning
+
+The radiant woman was crying, ‘Rama! Rama! Lakshmana!’ She flung away her ornaments and struggled with all her limbs.
+
+### Explanation
+
+Her cries supply the names that help Sampati identify her.
+
+## 4.2202
+
+### Meaning
+
+Her fine silk shone against the dark rakshasa like sunlight on a mountain peak or lightning in a cloud.
+
+### Explanation
+
+Two comparisons recall the flash of the woman’s garment against her captor.
+
+## 4.2203
+
+### Meaning
+
+Because she called repeatedly on Rama, I think she was Sita. Now listen as I tell you where that rakshasa lives.
+
+### Explanation
+
+Sampati distinguishes what he saw from what he inferred about the woman’s identity.
+
+## 4.2204
+
+### Meaning
+
+The rakshasa named Ravana, the very son of Vishravas and brother of Vaishravana, lives in the city of Lanka.
+
+### Explanation
+
+Vaishravana is another name for Kubera, Ravana’s brother.
+
+## 4.2205
+
+### Meaning
+
+On an island in the sea a full hundred yojanas from here stands the lovely city of Lanka, built by Vishvakarman.
+
+### Explanation
+
+The distance to the island gives the searchers the measure of the crossing ahead.
+
+## 4.2206
+
+### Meaning
+
+Ornate gates of fine gold, golden terraces and great palaces the colour of gold adorn the city.
+
+### Explanation
+
+Sampati describes the metal of the gates and terraces and the colour of the palaces.
+
+## 4.2207
+
+### Meaning
+
+A great rampart bright as the sun surrounds it. There lives the sorrowing princess of Videha, clad in silk,
+
+### Explanation
+
+The brilliance of the city surrounds a captive in distress.
+
+## 4.2208
+
+### Meaning
+
+confined in Ravana’s inner apartments, closely guarded by rakshasa women. You will see the princess of Mithila, King Janaka’s daughter, there
+
+### Explanation
+
+Sampati narrows the search to the guarded women’s quarters.
+
+## 4.2209
+
+### Meaning
+
+in Lanka, protected on every side by the sea. Once you reach the far edge of the ocean, a full hundred yojanas away,
+
+### Explanation
+
+The sea itself forms a defence around the fortified city.
+
+## 4.2210
+
+### Meaning
+
+and gain the southern shore, you will see Ravana. Make haste, leapers! Strike out for that very place at once.
+
+### Explanation
+
+The far shore lies to the south of the search party.
+
+## 4.2211
+
+### Meaning
+
+My knowledge lets me see that you will return after seeing her. The first path of flight belongs to sparrows and the other birds that live on grain.
+
+### Explanation
+
+Sampati begins to explain the powers of birds by ranking their paths through the sky.
+
+## 4.2212
+
+### Meaning
+
+The second belongs to birds that eat offerings and those that feed on the fruit of trees. The bhasa birds, cranes and kuraras take the third.
+
+### Explanation
+
+The second group is distinguished by diet, the third by the kinds of birds that fly together at that height.
+
+## 4.2213
+
+### Meaning
+
+Hawks take the fourth path and vultures the fifth. For those endowed with strength and vigour, resplendent in beauty and youth,
+
+### Explanation
+
+Sampati places his own kind one level above the hawks.
+
+## 4.2214
+
+### Meaning
+
+the swans, there is a sixth path. Highest of all is the course of Garuda, son of Vinata. From that son of Vinata we all descend, best of vanaras.
+
+### Explanation
+
+The description of the swans carries over from the preceding verse. Sampati traces his own line to the highest flier.
+
+## 4.2215
+
+### Meaning
+
+Yet a blameworthy deed made us eaters of flesh. And I must avenge the wrong done to my brother.
+
+### Explanation
+
+Sampati mentions the deed behind the vultures’ diet without specifying what it was.
+
+## 4.2216
+
+### Meaning
+
+From where I stand I can see both Ravana and Janaka’s daughter. We too possess the divine power of sight of Suparna.
+
+### Explanation
+
+Suparna is Garuda, whose line Sampati has just claimed as his own.
+
+## 4.2217
+
+### Meaning
+
+So by the strength we draw from our food and by nature, vanaras, we can always see more than a hundred yojanas away.
+
+### Explanation
+
+The range of the vulture’s sight exceeds the distance to Lanka.
+
+## 4.2218
+
+### Meaning
+
+Nature has given us the means of finding our food far away. Birds that fight with their feet find their living right at their feet.
+
+### Explanation
+
+Sampati contrasts the vulture’s distant view of food with the habits of birds that forage on the ground.
+
+## 4.2219
+
+### Meaning
+
+Find some way to leap across the salt waters. Once you reach the princess of Videha, you will go home with your purpose accomplished.
+
+### Explanation
+
+Sampati can point out the destination but leaves the means of crossing to the vanaras.
+
+## 4.2220
+
+### Meaning
+
+I want you to take me to the sea, the home of Varuna. I shall offer water to my noble brother who has gone to heaven.”
+
+### Explanation
+
+Sampati asks the vanaras to help him perform a rite for the dead.
+
+## 4.2221
+
+### Meaning
+
+Then the vanaras of tremendous strength took Sampati, his wings burnt away, to a spot on the shore of the lord of rivers and streams.
+
+### Explanation
+
+The lord of the rivers is the sea, where Sampati wished to make the offering.
+
+## 4.2222
+
+### Meaning
+
+They brought the lord of birds back to the same place again. The vanaras rejoiced at having obtained the news they sought.
+
+### Explanation
+
+The party now has news of Sita and a reason to live.
+
+## 4.2223
+
+### Meaning
+
+When those foremost of the vanaras heard what the vulture king had told them, the words tasted like nectar to them. Their hearts leapt with joy.
+
+### Explanation
+
+Sampati’s news has given the search party a reason to live.
+
+## 4.2224
+
+### Meaning
+
+Jambavan, best of the vanaras, sprang up from the ground with all his companions and said to the king of the vultures,
+
+### Explanation
+
+The vanaras had laid themselves down to fast until death. Now they rise together.
+
+## 4.2225
+
+### Meaning
+
+“Where is Sita? Who saw her? Who is carrying Maithili away? Tell us everything, sir. Be a refuge to us forest dwellers.
+
+### Explanation
+
+Jambavan wants to know how the report reached Sampati as well as where Sita is.
+
+## 4.2226
+
+### Meaning
+
+Who can disregard the force of the arrows of Dasharatha’s son, loosed by Lakshmana himself, that fall with the speed of a thunderbolt?”
+
+### Explanation
+
+The printed *lakṣmaṇam* is difficult with “loosed.” The translation takes Lakshmana as the archer, as if the name were in the instrumental case.
+
+## 4.2227
+
+### Meaning
+
+Pleased to see the vanaras gathered round, intent on news of Sita, he reassured them once more and said,
+
+### Explanation
+
+Sampati answers the questions about the witness first.
+
+## 4.2228
+
+### Meaning
+
+“Listen now to how I heard of Vaidehi’s abduction, who told me of it and where the long-eyed woman is.
+
+### Explanation
+
+Vaidehi and Maithili are both names of Sita, the princess of Videha.
+
+## 4.2229
+
+### Meaning
+
+Long ago I fell on this inaccessible mountain that stretches for many yojanas. I am old now, my strength and my very life ebbing away.
+
+### Explanation
+
+Sampati’s inability to hunt explains why his account begins with his son.
+
+## 4.2230
+
+### Meaning
+
+In this plight I am kept alive by my son Suparshva, the finest of birds. He brings me food at the proper time.
+
+### Explanation
+
+The fixed hour of feeding matters on the day the son is late.
+
+## 4.2231
+
+### Meaning
+
+Gandharvas have fierce desires, serpents a fierce temper. Wild animals feel fear keenly. We vultures feel hunger just as keenly.
+
+### Explanation
+
+The same word for sharpness describes each creature’s strongest impulse.
+
+## 4.2232
+
+### Meaning
+
+One day I was suffering from hunger and longing for food. The sun had gone down when my son came back without any meat.
+
+### Explanation
+
+The delay and the empty return both trouble the hungry bird.
+
+## 4.2233
+
+### Meaning
+
+I was hard on him for keeping me waiting for food. My son, the joy of my heart, soothed me and told me just what had happened.
+
+### Explanation
+
+Sampati now gives the account in Suparshva’s own words.
+
+## 4.2234
+
+### Meaning
+
+‘Father, at the usual hour I sprang into the sky in search of meat. I took up a good position blocking the pass in Mount Mahendra.
+
+### Explanation
+
+The pass gives Suparshva a place to intercept prey in flight.
+
+## 4.2235
+
+### Meaning
+
+There, with my head turned down, I resolved to bar the way single-handed to the thousands of creatures that range over the sea.
+
+### Explanation
+
+Looking down from the pass, the vulture can watch the creatures below.
+
+## 4.2236
+
+### Meaning
+
+I saw someone like a heap of crushed black collyrium going by with a woman whose radiance matched the rising sun.
+
+### Explanation
+
+The comparison sets the dark figure of the abductor beside the light of the woman he carries.
+
+## 4.2237
+
+### Meaning
+
+At the sight of the two I had made up my mind to eat them. But the man politely asked me in gentle words to let him pass.
+
+### Explanation
+
+The request changes the encounter from a hunt to an appeal for passage.
+
+## 4.2238
+
+### Meaning
+
+Even among the lowest people on earth no one strikes those who approach peaceably. How much less would someone like me!
+
+### Explanation
+
+Suparshva explains why he let his intended prey through.
+
+## 4.2239
+
+### Meaning
+
+He went by with such power and speed that he seemed to draw the sky together. Then the beings who move through the air came up and honoured me.
+
+### Explanation
+
+The distance seems to shrink as the traveller crosses it.
+
+## 4.2240
+
+### Meaning
+
+The great seers told me, “By good fortune Sita lives! Somehow that man has gone on his way with the woman. You are certainly safe.”
+
+### Explanation
+
+The text reads *jīvati sīta*, taken here as “Sita lives.” The seers also speak of the danger the vulture has escaped.
+
+## 4.2241
+
+### Meaning
+
+Those radiant siddhas spoke to me like this and told me who the man was. He was Ravana, king of the rakshasas.
+
+### Explanation
+
+Suparshva learns the abductor’s name only after he has let him pass.
+
+## 4.2242
+
+### Meaning
+
+I stood watching Janaka’s daughter, the wife of Rama, son of Dasharatha. Her ornaments and silks had slipped from her and a wave of grief had overcome her.
+
+### Explanation
+
+The description moves from the abductor to the woman seen in his grasp.
+
+## 4.2243
+
+### Meaning
+
+Her hair hung loose and she cried out the names of Rama and Lakshmana. That, father, is why I am late.’ So that most eloquent of speakers,
+
+### Explanation
+
+Suparshva’s account ends with the cries by which he remembers Sita. The last phrase introduces his name in the next verse.
+
+## 4.2244
+
+### Meaning
+
+Suparshva, reported the whole matter to me. Even after hearing it I could see no way to act.
+
+### Explanation
+
+Sampati resumes his own story and explains why he could do nothing then.
+
+## 4.2245
+
+### Meaning
+
+How can a bird without wings undertake any feat? Yet there is something I can do, relying on my powers of speech and thought.
+
+### Explanation
+
+The contrast turns on the name for a bird, *pakṣin*, literally a creature with wings.
+
+## 4.2246
+
+### Meaning
+
+Listen. I will tell you what depends on your courage. With words and counsel I will do you all a good turn.
+
+### Explanation
+
+The vanaras can act on the knowledge the grounded bird can give them.
+
+## 4.2247
+
+### Meaning
+
+Dasharatha’s son has a task to do and it is mine too. Of that there is no doubt. You have fine judgement, strength and resolve.
+
+### Explanation
+
+Sampati makes Rama’s cause his own before assessing the strength of the search party.
+
+## 4.2248
+
+### Meaning
+
+The king of the vanaras has sent you. You are formidable even to the gods. And the sharp arrows of Rama and Lakshmana, fledged with the feathers of the kanka bird,
+
+### Explanation
+
+The description of the arrows leads into the estimate of their power.
+
+## 4.2249
+
+### Meaning
+
+are enough to protect or subdue all three worlds. Granted, the ten-necked one has great energy and strength. But nothing is too hard for such capable warriors as you.
+
+### Explanation
+
+Sampati acknowledges Ravana’s power while assuring the vanaras they can undertake the mission.
+
+## 4.2250
+
+### Meaning
+
+Enough time has gone by. Make up your minds. Wise beings like you do not let the work at hand come to a standstill.”
+
+### Explanation
+
+His appeal brings the party back to the decision they face on the shore.
+
+## 4.2251
+
+### Meaning
+
+When the vulture had bathed and made his offering of water, the vanara captains sat down all round him on the lovely mountain.
+
+### Explanation
+
+Sampati has offered water to his dead brother Jatayu at the seashore.
+
+## 4.2252
+
+### Meaning
+
+Joy gave Sampati confidence. He spoke again to Angada, who sat beside him surrounded by all the vanaras.
+
+### Explanation
+
+Angada, the prince in charge of the southern party, now hears how Sampati came to be on this mountain.
+
+## 4.2253
+
+### Meaning
+
+“Let the vanaras fall silent and listen closely to me. I shall tell you truly how I know of Maithili.
+
+### Explanation
+
+Sampati knows of Sita from an encounter that took place long before Suparshva saw her.
+
+## 4.2254
+
+### Meaning
+
+Blameless prince, long ago I fell on the summit of this Vindhya mountain, my limbs engulfed in the sun’s heat, scorched by its rays.
+
+### Explanation
+
+The vulture points to the very mountain where the listeners have gathered.
+
+## 4.2255
+
+### Meaning
+
+I came to my senses after six nights. Helpless and still reeling, I looked in every direction and recognised nothing.
+
+### Explanation
+
+Consciousness returns before Sampati knows where he is.
+
+## 4.2256
+
+### Meaning
+
+Then as I surveyed the seas, mountains, rivers, all the lakes, the forests and the tracts of land, understanding returned.
+
+### Explanation
+
+The ending of *āgatām* is irregular here. The list describes how Sampati begins to recognise his surroundings.
+
+## 4.2257
+
+### Meaning
+
+I knew for certain that this was Vindhya on the shore of the southern sea, with peaks hollowed out by caves and throngs of joyous birds.
+
+### Explanation
+
+Both the coast and the bird-filled heights help him identify the mountain.
+
+## 4.2258
+
+### Meaning
+
+Here there was a holy hermitage honoured even by the gods. A seer named Nishakara lived in it and practised severe austerities.
+
+### Explanation
+
+Nishakara is the name of the sage whose words Sampati is about to recall.
+
+## 4.2259
+
+### Meaning
+
+Eight thousand years have passed for me here on this mountain since that sage Nishakara, who knew his duty, went to heaven.
+
+### Explanation
+
+The interval given here differs from the count of years later in Sampati’s account at 4.2306.
+
+## 4.2260
+
+### Meaning
+
+Slowly, painfully, I came down from the rugged crest of Vindhya. With great difficulty I reached the ground again, covered with sharp darbha grass.
+
+### Explanation
+
+A descent that would be easy in flight has to be made on the ground.
+
+## 4.2261
+
+### Meaning
+
+Overwhelmed with grief, I longed to see the sage. Jatayu and I had often gone to visit him.
+
+### Explanation
+
+The brothers’ earlier visits explain how the sage can recognise the injured bird.
+
+## 4.2262
+
+### Meaning
+
+Fragrant winds blew near the site of his hermitage. I could see no tree without flowers or fruit.
+
+### Explanation
+
+Sampati remembers the place by its scent and the abundance of the trees.
+
+## 4.2263
+
+### Meaning
+
+When I reached the holy hermitage I took shelter at the foot of a tree and waited, eager to see the venerable Nishakara.
+
+### Explanation
+
+The sage is still away when the vulture arrives.
+
+## 4.2264
+
+### Meaning
+
+Then in the distance I saw the formidable seer blazing with splendour, coming back from his bath with his face turned north.
+
+### Explanation
+
+Here the word for a pouring of water refers to the sage’s bath.
+
+## 4.2265
+
+### Meaning
+
+Bears, srimara deer, tigers, lions and all sorts of creeping creatures crowded round him as living beings gather round a giver.
+
+### Explanation
+
+Predators and prey alike accompany the sage. The precise species called *sṛmara* is uncertain.
+
+## 4.2266
+
+### Meaning
+
+Once they knew the seer had arrived, the creatures dispersed, like a whole army with its ministers when the king has gone inside.
+
+### Explanation
+
+The simile gives the forest creatures the role of a royal escort.
+
+## 4.2267
+
+### Meaning
+
+The sage was pleased to see me. He entered the hermitage, came out again after just a moment and asked what had brought me there.
+
+### Explanation
+
+Nishakara sees the visitor’s condition before he hears his story.
+
+## 4.2268
+
+### Meaning
+
+‘Gentle friend, when I look at the ruin of your plumage I cannot understand it. Both these wings are burnt by fire, yet there is life in your little body!
+
+### Explanation
+
+The sage marvels that the bird survived the burning.
+
+## 4.2269
+
+### Meaning
+
+I have seen two vultures before, brothers who were kings among vultures. They were as swift as the wind and could take whatever shape they wished.
+
+### Explanation
+
+Matarishvan here stands for the wind, the measure of the brothers’ speed.
+
+## 4.2270
+
+### Meaning
+
+You were the elder, Sampati, and Jatayu was your younger brother. You two used to take human form and clasp my feet.
+
+### Explanation
+
+The opening words after “elder” are damaged. The direct address to Sampati and the naming of his younger brother make the identification clear.
+
+## 4.2271
+
+### Meaning
+
+What brought on your affliction? How did you lose your wings? Or has someone inflicted this punishment on you? Tell me everything I ask.’
+
+### Explanation
+
+The sage asks whether someone deliberately caused the injury.
+
+## 4.2272
+
+### Meaning
+
+Then I told the sage the whole story of that terrible feat, so hard to accomplish, which we had rashly undertaken, and how we followed the sun.
+
+### Explanation
+
+Sampati goes back to the challenge that the two brothers set themselves.
+
+## 4.2273
+
+### Meaning
+
+‘Venerable sir, my wounds and my shame have thrown my senses into confusion. I am so exhausted I can scarcely put it into words.
+
+### Explanation
+
+The printed *akula* is taken as *ākula*, “troubled,” describing the speaker’s senses.
+
+## 4.2274
+
+### Meaning
+
+Jatayu and I, rivals blinded by pride, flew far out into the sky to put our strength to the test.
+
+### Explanation
+
+The same verb can describe flying and falling. Here the brothers are still climbing.
+
+## 4.2275
+
+### Meaning
+
+On the summit of Kailasa, in the presence of the sages, we had made a wager. We were to follow the sun all the way to the great mountain where it sets.
+
+### Explanation
+
+The western mountain marks the finish of their race.
+
+## 4.2276
+
+### Meaning
+
+We both reached the same height together. On the earth below we saw city after city, each the size of a chariot wheel.
+
+### Explanation
+
+The apparent size of the cities gives the first measure of their altitude.
+
+## 4.2277
+
+### Meaning
+
+Here came the sound of musical instruments, there the jingle of ornaments. We saw many women dressed in red, singing.
+
+### Explanation
+
+At this stage the brothers can still distinguish human voices and clothing.
+
+## 4.2278
+
+### Meaning
+
+We rose swiftly into the sky and took the path of the sun. Looking down, we saw the forest spread out like a grassy meadow.
+
+### Explanation
+
+A forest has dwindled to a patch of grass in the birds’ sight.
+
+## 4.2279
+
+### Meaning
+
+Mountain ranges looked like pebbles strewn over the ground. Rivers lay like threads wound round the earth.
+
+### Explanation
+
+The view from above reduces both the height of the mountains and the width of the rivers.
+
+## 4.2280
+
+### Meaning
+
+Himavan, Vindhya and the great mountain Meru stood out on the surface of the earth like elephants in a pool.
+
+### Explanation
+
+Only the great masses of the peaks stand out, like the backs of bathing elephants.
+
+## 4.2281
+
+### Meaning
+
+We were sweating profusely, exhausted and afraid. Bewilderment came over us and then a dreadful faintness.
+
+### Explanation
+
+The brothers begin to feel the cost of following the sun.
+
+## 4.2282
+
+### Meaning
+
+We could no longer tell south from southeast or west. The world seemed doomed, struck down and burnt by the fire at the end of an age.
+
+### Explanation
+
+The three directions are named for Yama, Agni and Varuna. The heat recalls the fire that consumes the world at the close of an age.
+
+## 4.2283
+
+### Meaning
+
+My mind was overwhelmed. When my sight steadied again, with great effort I fixed my mind and both eyes upon the sun.
+
+### Explanation
+
+The wording about the recovery of sight is compressed. The effort continues in the next verse.
+
+## 4.2284
+
+### Meaning
+
+With great difficulty I looked at the sun once more. To us it seemed as large as the earth.
+
+### Explanation
+
+At this height the sun fills the brothers’ view as the earth had done below.
+
+## 4.2285
+
+### Meaning
+
+Then, without asking leave of me, Jatayu fell towards the earth. The moment I saw him I let myself drop from the sky.
+
+### Explanation
+
+Sampati deliberately follows his brother down.
+
+## 4.2286
+
+### Meaning
+
+I shielded Jatayu with both wings and he escaped the flames. In my rashness I was burnt there as I fell from the path of the wind.
+
+### Explanation
+
+The wings that saved the younger brother took the full heat of the sun.
+
+## 4.2287
+
+### Meaning
+
+I think Jatayu fell at Janasthana. I came down here on Vindhya, my wings burnt and my body numb.
+
+### Explanation
+
+Sampati is telling the sage what he believed about Jatayu at the time of the fall.
+
+## 4.2288
+
+### Meaning
+
+I have lost my kingdom, my brother, both wings and all my strength. I want only to die. I will throw myself from the mountain peak.’
+
+### Explanation
+
+Having survived one fall, Sampati now proposes to bring about another.
+
+## 4.2289
+
+### Meaning
+
+When I had said this to the great sage I wept bitterly. The venerable man reflected for a moment and told me,
+
+### Explanation
+
+Nishakara pauses before answering Sampati’s declared intention to die.
+
+## 4.2290
+
+### Meaning
+
+‘You will grow new wings and new flight feathers. Your sight, vitality, prowess and strength will all return.
+
+### Explanation
+
+The restoration will include the powers that failed during the flight.
+
+## 4.2291
+
+### Meaning
+
+Long ago I heard in ancient lore of a momentous task yet to come. Through my austerities I have seen it too, and I know the meaning of what I heard.
+
+### Explanation
+
+The sage distinguishes a report handed down to him from what he has seen for himself.
+
+## 4.2292
+
+### Meaning
+
+There will be a king named Dasharatha who will bring glory to the house of Ikshvaku. A son of great splendour named Rama will be born to him.
+
+### Explanation
+
+In Sampati’s recollection, even Rama’s birth still lies in the future.
+
+## 4.2293
+
+### Meaning
+
+At his father’s command that man of unfailing valour will go into the forest with his brother Lakshmana.
+
+### Explanation
+
+The prophecy gives the father’s order as the reason for the journey.
+
+## 4.2294
+
+### Meaning
+
+From Janasthana a demon named Ravana will carry off his wife. He is king of the rakshasas, beyond the power of gods or Danavas to kill.
+
+### Explanation
+
+Janasthana is also the place where Sampati believes his brother fell.
+
+## 4.2295
+
+### Meaning
+
+They will tempt Maithili with pleasures, delicacies and prepared dishes. The noble, renowned woman, sunk in grief, will eat nothing.
+
+### Explanation
+
+The princess’s refusal of food prepares for an offer from a different source.
+
+## 4.2296
+
+### Meaning
+
+Knowing her plight, Indra will give Vaidehi the finest food, like the nectar of immortality and hard even for the gods to obtain.
+
+### Explanation
+
+Vasava is a name of Indra.
+
+## 4.2297
+
+### Meaning
+
+Receiving it, Maithili will realise, “This comes from Indra.” She will take out the first portion and lay it on the ground for Rama.
+
+### Explanation
+
+Sita sets aside a share before taking any for herself.
+
+## 4.2298
+
+### Meaning
+
+“Whether my husband is alive, and Lakshmana my husband’s younger brother, or whether the two have joined the gods, this food is for them.”
+
+### Explanation
+
+Sita has no word of either brother. The offering is for both, whatever their fate.
+
+## 4.2299
+
+### Meaning
+
+Vanaras will come there as Rama’s messengers. Bird, you must tell them about Rama’s queen.
+
+### Explanation
+
+The sage now gives Sampati his own part in the story he has foretold.
+
+## 4.2300
+
+### Meaning
+
+You must on no account leave. Where could you go in this condition? Wait for the right place and time. You will regain your wings.
+
+### Explanation
+
+Sampati must stay where the searchers will find him.
+
+## 4.2301
+
+### Meaning
+
+I could give you wings this very day. But by staying here you will do a deed that benefits the worlds.
+
+### Explanation
+
+The delay in restoring the wings serves a purpose in the prophecy.
+
+## 4.2302
+
+### Meaning
+
+You too must do this work for the two princes, for the Brahmins and their teachers, the sages and Indra.
+
+### Explanation
+
+The task belongs to the bird as well as to the human and divine figures named here.
+
+## 4.2303
+
+### Meaning
+
+I too long to see the brothers Rama and Lakshmana. But I have no wish to cling to life for long. I shall leave this body.’ So spoke the great sage, who saw the truth of things.
+
+### Explanation
+
+The closing words have irregular endings. They appear to describe the seer who has just foretold the brothers’ coming.
+
+## 4.2304
+
+### Meaning
+
+With these words and many more the sage, a master of speech, commended me, took his leave and went inside his dwelling.
+
+### Explanation
+
+Sampati returns to his own account of the meeting.
+
+## 4.2305
+
+### Meaning
+
+Very slowly I crawled out of the mountain cave and climbed Vindhya. Here I have waited for you.
+
+### Explanation
+
+The wingless bird must crawl to the point from which he can watch for the messengers.
+
+## 4.2306
+
+### Meaning
+
+More than a hundred years have passed since then. I took the sage’s words to heart and have been waiting for the right place and time.
+
+### Explanation
+
+The figure here is “a hundred years and more.” In 4.2259 Sampati spoke of eight thousand years since the sage’s death. Both figures are retained.
+
+## 4.2307
+
+### Meaning
+
+When Nishakara set out on his last great journey and went to heaven, grief burned within me and doubts crowded in.
+
+### Explanation
+
+The sage’s death leaves Sampati to decide whether to go on waiting.
+
+## 4.2308
+
+### Meaning
+
+Whenever the thought of death comes to me I turn it back with the sage’s words. The resolve he gave me to preserve my life
+
+### Explanation
+
+Sampati recalls his earlier wish to throw himself from the peak.
+
+## 4.2309
+
+### Meaning
+
+dispels my sorrow as a bright flame dispels the dark. Though I knew the might of the wicked Ravana,
+
+### Explanation
+
+His knowledge of Ravana’s strength makes the reproach he addressed to his son all the sharper.
+
+## 4.2310
+
+### Meaning
+
+I rebuked my son. ‘How could you fail to rescue Maithili?’ I had heard her lament and heard about the two brothers parted from Sita.
+
+### Explanation
+
+The last clause gives only “those two, separated from Sita.” The account of her cries reached Sampati through his son.
+
+## 4.2311
+
+### Meaning
+
+My son did not do me the kindness I wished for out of my affection for Dasharatha.” As he was speaking with the assembled vanaras,
+
+### Explanation
+
+Sampati’s friendship with Rama’s father adds a personal reason for his distress. The narrator takes up the story mid-verse.
+
+## 4.2312
+
+### Meaning
+
+both his wings sprang forth before the eyes of the forest dwellers. Seeing his body clothed in newly grown wings with ruddy feathers,
+
+### Explanation
+
+The change takes place in full view of the party to whom he has passed on the news.
+
+## 4.2313
+
+### Meaning
+
+he felt incomparable joy. He said to the vanaras, “Through the power of Nishakara, that royal sage of boundless energy,
+
+### Explanation
+
+The sight of the new feathers recalls the promise made in 4.2290.
+
+## 4.2314
+
+### Meaning
+
+my two wings, burnt away by the rays of the sun, have returned. The prowess I had in my youth,
+
+### Explanation
+
+Sampati feels a change in his powers as well as in his appearance.
+
+## 4.2315
+
+### Meaning
+
+that very strength and courage I recognise in myself today. Make every effort. You will find Sita.
+
+### Explanation
+
+His own recovery gives Sampati confidence in the other part of the prophecy.
+
+## 4.2316
+
+### Meaning
+
+Let the return of my wings give you confidence in your success.” Having said this to all the vanaras, Sampati, foremost of birds,
+
+### Explanation
+
+The restoration of the wings is the part of Nishakara’s prediction the searchers can see for themselves.
+
+## 4.2317
+
+### Meaning
+
+flew up from the mountain peak, eager to test his flight. When they heard his words the tigers among the vanaras were overjoyed and eager to put their rising strength to use.
+
+### Explanation
+
+The first test of the restored wings coincides with a revival of courage among the searchers.
+
+## 4.2318
+
+### Meaning
+
+Then those foremost leapers, equal in prowess to the wind, regained their courage and set out towards Abhijit, intent on finding Janaka’s daughter.
+
+### Explanation
+
+The text names *Abhijit* as the point they face. Its precise bearing here is uncertain. The next scene places them on the northern shore of the southern sea.
+
+## 4.2319
+
+### Meaning
+
+At the vulture king’s account the vanaras, valiant as lions, leapt up, gathered together and roared with delight.
+
+### Explanation
+
+The opening *ākhyātā* is difficult in isolation. What the vulture king has described becomes clear in the next verse.
+
+## 4.2320
+
+### Meaning
+
+Having heard from Sampati where Ravana lived, the vanaras came joyfully to the ocean, eager for a sight of Sita.
+
+### Explanation
+
+The desire to see Sita draws them to the edge of the sea that separates them from her.
+
+## 4.2321
+
+### Meaning
+
+As those warriors of terrible prowess approached the spot, they saw the ocean lying before them like a reflection of the whole vast world.
+
+### Explanation
+
+The comparison conveys the extent of the water that fills their view.
+
+## 4.2322
+
+### Meaning
+
+Reaching the northern shore of the southern sea, the best of the vanaras made camp together.
+
+### Explanation
+
+The shore marks the end of their journey over land.
+
+## 4.2323
+
+### Meaning
+
+In one place the sea seemed asleep, in another at play, and elsewhere it was covered with masses of water the size of mountains.
+
+### Explanation
+
+The sea changes character from one stretch of the coast to the next.
+
+## 4.2324
+
+### Meaning
+
+It teemed with mighty Danavas who live in the depths of Patala. The sight made their hair stand on end and the foremost vanaras lost heart.
+
+### Explanation
+
+The mountain-high waves are only one of the dangers of the crossing.
+
+## 4.2325
+
+### Meaning
+
+As they looked at the ocean, as hard to cross as the sky, the vanaras all gave way to dismay. “What are we to do?” they asked together.
+
+### Explanation
+
+The comparison with the sky anticipates the kind of leap the crossing will require.
+
+## 4.2326
+
+### Meaning
+
+When the foremost vanara saw how the sight of the ocean had disheartened the army, he comforted his frightened companions.
+
+### Explanation
+
+The speaker is Angada, who will consult the elders again in the morning.
+
+## 4.2327
+
+### Meaning
+
+“Do not let your minds dwell on despair. There is great harm in it. Despair kills a man as an angry serpent kills a child.
+
+### Explanation
+
+The simile makes a warrior who gives in to despair as helpless as a child.
+
+## 4.2328
+
+### Meaning
+
+When the moment comes to act, a man whom despair overpowers loses his spirit and fails to achieve his purpose.”
+
+### Explanation
+
+Angada fears that the sight of the sea will prevent anyone from attempting the crossing.
+
+## 4.2329
+
+### Meaning
+
+When the night had passed, Angada met the vanaras and took counsel again with the elders of their company.
+
+### Explanation
+
+A night in camp separates the first sight of the ocean from the council about crossing it.
+
+## 4.2330
+
+### Meaning
+
+The army of the vanaras stood round Angada and shone like the host of the Maruts surrounding Indra.
+
+### Explanation
+
+The troop leaders around the prince are compared to the storm gods gathered round their king.
+
+## 4.2331
+
+### Meaning
+
+Who else apart from Vali’s son and Hanuman could have steadied that army of vanaras?
+
+### Explanation
+
+The narrator singles out two figures who can hold the company together.
+
+## 4.2332
+
+### Meaning
+
+Glorious Angada, subduer of enemies, won the assent of the vanara elders and the army and spoke these weighty words,
+
+### Explanation
+
+The prince addresses those who must judge the reach of their own leaps.
+
+## 4.2333
+
+### Meaning
+
+“Who among you has the power to leap across the ocean now? Who will make Sugriva, conqueror of his enemies, true to his pledge?
+
+### Explanation
+
+The search party can enable Sugriva to keep his promise to Rama.
+
+## 4.2334
+
+### Meaning
+
+Who is the hero who can leap a hundred yojanas, my vanaras? Who can free all these troop leaders from their great fear?
+
+### Explanation
+
+Angada turns the immense expanse of water into a definite distance.
+
+## 4.2335
+
+### Meaning
+
+Thanks to whom shall we return from here happy, our purpose achieved, to see our wives, our sons and our homes again?
+
+### Explanation
+
+He asks each warrior to think of the families waiting for the whole party.
+
+## 4.2336
+
+### Meaning
+
+Thanks to whom shall we go back rejoicing to Rama, to mighty Lakshmana and to mighty Sugriva?
+
+### Explanation
+
+The prospect of a joyful return contrasts with the punishment they fear for failure.
+
+## 4.2337
+
+### Meaning
+
+If any vanara among you can leap across the sea, let him give us here and now the holy gift of freedom from fear.”
+
+### Explanation
+
+The word *dakṣiṇā* treats the offer to cross as a gift to the whole assembly.
+
+## 4.2338
+
+### Meaning
+
+When they heard Angada’s words no one said a thing. The whole vanara army seemed to have gone still.
+
+### Explanation
+
+No one has yet offered to cover the full hundred yojanas.
+
+## 4.2339
+
+### Meaning
+
+Again Angada, best of the vanaras, addressed them. “You are all the strongest of the strong, steadfast in valour, born into distinguished families and honoured time and again.
+
+### Explanation
+
+Angada appeals to the warriors’ reputations before putting the question differently.
+
+## 4.2340
+
+### Meaning
+
+Surely nothing could ever hold any of you back on a journey. Foremost of vanaras, tell me how far each of you can leap.”
+
+### Explanation
+
+Each warrior can now answer even if he cannot cross the whole sea.
+
+## 4.2341
+
+### Meaning
+
+Hearing Angada’s words, the vanara chiefs each declared in turn how far he felt able to go. They were Gaja, Gavaksha, Gavaya, Sharabha, Gandhamadana, Mainda, Dvivida, Sushena and Jambavan.
+
+### Explanation
+
+The chiefs speak in the order given here.
+
+## 4.2342
+
+### Meaning
+
+Hearing Angada’s words, the vanara chiefs each declared in turn how far he felt able to go. They were Gaja, Gavaksha, Gavaya, Sharabha, Gandhamadana, Mainda, Dvivida, Sushena and Jambavan.
+
+### Explanation
+
+The source repeats the roster in full under a second number.
+
+## 4.2343
+
+### Meaning
+
+Gaja spoke up. “I could leap ten yojanas.” Gavaksha said, “I shall go twenty yojanas.”
+
+### Explanation
+
+The first two estimates differ by ten yojanas.
+
+## 4.2344
+
+### Meaning
+
+Gavaya told the vanaras, “Leapers, I shall go thirty yojanas.” Sharabha, foremost of vanaras, told them, “Leapers, I shall go forty yojanas.” Radiant Gandhamadana said, “I shall go fifty yojanas without a doubt.” Mainda told the vanaras, “I can leap sixty yojanas at most.” Radiant Dvivida replied, “I shall go seventy yojanas, no question of it.” And radiant Sushena told the best of the vanaras, “Lords of the leapers, I could leap eighty yojanas.”
+
+### Explanation
+
+The source gives these six speeches together here and repeats the group under the next five numbers. Gavaya takes the estimate up to thirty.
+
+## 4.2345
+
+### Meaning
+
+Gavaya told the vanaras, “Leapers, I shall go thirty yojanas.” Sharabha, foremost of vanaras, told them, “Leapers, I shall go forty yojanas.” Radiant Gandhamadana said, “I shall go fifty yojanas without a doubt.” Mainda told the vanaras, “I can leap sixty yojanas at most.” Radiant Dvivida replied, “I shall go seventy yojanas, no question of it.” And radiant Sushena told the best of the vanaras, “Lords of the leapers, I could leap eighty yojanas.”
+
+### Explanation
+
+The six speeches recur in full. Sharabha, the second speaker here, adds ten yojanas to Gavaya’s offer.
+
+## 4.2346
+
+### Meaning
+
+Gavaya told the vanaras, “Leapers, I shall go thirty yojanas.” Sharabha, foremost of vanaras, told them, “Leapers, I shall go forty yojanas.” Radiant Gandhamadana said, “I shall go fifty yojanas without a doubt.” Mainda told the vanaras, “I can leap sixty yojanas at most.” Radiant Dvivida replied, “I shall go seventy yojanas, no question of it.” And radiant Sushena told the best of the vanaras, “Lords of the leapers, I could leap eighty yojanas.”
+
+### Explanation
+
+In this repeated group Gandhamadana is the first to claim he can cover half the distance to Lanka.
+
+## 4.2347
+
+### Meaning
+
+Gavaya told the vanaras, “Leapers, I shall go thirty yojanas.” Sharabha, foremost of vanaras, told them, “Leapers, I shall go forty yojanas.” Radiant Gandhamadana said, “I shall go fifty yojanas without a doubt.” Mainda told the vanaras, “I can leap sixty yojanas at most.” Radiant Dvivida replied, “I shall go seventy yojanas, no question of it.” And radiant Sushena told the best of the vanaras, “Lords of the leapers, I could leap eighty yojanas.”
+
+### Explanation
+
+The source repeats the group. Mainda expressly sets an upper limit of sixty yojanas.
+
+## 4.2348
+
+### Meaning
+
+Gavaya told the vanaras, “Leapers, I shall go thirty yojanas.” Sharabha, foremost of vanaras, told them, “Leapers, I shall go forty yojanas.” Radiant Gandhamadana said, “I shall go fifty yojanas without a doubt.” Mainda told the vanaras, “I can leap sixty yojanas at most.” Radiant Dvivida replied, “I shall go seventy yojanas, no question of it.” And radiant Sushena told the best of the vanaras, “Lords of the leapers, I could leap eighty yojanas.”
+
+### Explanation
+
+In the repeated sequence Dvivida is as certain of seventy yojanas as Gandhamadana was of fifty.
+
+## 4.2349
+
+### Meaning
+
+Gavaya told the vanaras, “Leapers, I shall go thirty yojanas.” Sharabha, foremost of vanaras, told them, “Leapers, I shall go forty yojanas.” Radiant Gandhamadana said, “I shall go fifty yojanas without a doubt.” Mainda told the vanaras, “I can leap sixty yojanas at most.” Radiant Dvivida replied, “I shall go seventy yojanas, no question of it.” And radiant Sushena told the best of the vanaras, “Lords of the leapers, I could leap eighty yojanas.”
+
+### Explanation
+
+This is the last occurrence of the six speeches. Sushena’s eighty still leaves twenty yojanas to cross.
+
+## 4.2350
+
+### Meaning
+
+As they spoke, Jambavan, the oldest among them, acknowledged them all and replied,
+
+### Explanation
+
+The last speaker on the list has heard every other estimate.
+
+## 4.2351
+
+### Meaning
+
+“In our day we too had some prowess in covering ground. Now we have reached the far end of life.
+
+### Explanation
+
+Jambavan speaks of his own age in the plural.
+
+## 4.2352
+
+### Meaning
+
+Even as things stand, we cannot neglect this task on which the king of the vanaras and Rama have set their hearts.
+
+### Explanation
+
+Both kings have committed themselves to finding Sita.
+
+## 4.2353
+
+### Meaning
+
+Hear how far I can go now that times have changed. I shall go ninety yojanas without a doubt.”
+
+### Explanation
+
+Jambavan’s estimate exceeds even Sushena’s.
+
+## 4.2354
+
+### Meaning
+
+Then Jambavan spoke again to all those vanara chiefs. “My power to travel was certainly once greater than this.
+
+### Explanation
+
+He measures his present range against a journey in his youth.
+
+## 4.2355
+
+### Meaning
+
+Long ago, at Mahabali’s sacrifice, I circled eternal Vishnu, keeping him on my right, as he took his three great strides.
+
+### Explanation
+
+Jambavan recalls moving around Vishnu while the god himself was striding across the worlds.
+
+## 4.2356
+
+### Meaning
+
+Now I am old and slow to leap. In my youth no one could match my strength.
+
+### Explanation
+
+Age has changed the speed of his leap.
+
+## 4.2357
+
+### Meaning
+
+This is as far as I reckon my strength will carry me now. That much will never see the task through.”
+
+### Explanation
+
+His ninety yojanas fall ten short of the far shore.
+
+## 4.2358
+
+### Meaning
+
+Then wise Angada paid his respects to the great vanara Jambavan and gave a generous reply.
+
+### Explanation
+
+The young prince waits for his elder to finish.
+
+## 4.2359
+
+### Meaning
+
+“I shall go that great distance of a hundred yojanas. Whether I shall have the strength to come back I cannot say.”
+
+### Explanation
+
+Angada is the first to offer the full outward journey.
+
+## 4.2360
+
+### Meaning
+
+Jambavan, skilled in speech, told that foremost vanara, “We know how far you can go, best of vanaras and bears.
+
+### Explanation
+
+Jambavan takes Angada’s ability for granted.
+
+## 4.2361
+
+### Meaning
+
+Granted, you could go a hundred or even a thousand yojanas and come back. That would hardly be the proper course.
+
+### Explanation
+
+Jambavan now considers who should undertake the risk.
+
+## 4.2362
+
+### Meaning
+
+My child, the master who sends others must never be sent himself. Best of leapers, this whole company is yours to send.
+
+### Explanation
+
+Angada commands the expedition and can assign the journey to any of his followers.
+
+## 4.2363
+
+### Meaning
+
+You stand in the position of master and are therefore in our care. An army must protect its lord. That is the way of things, scourge of enemies.
+
+### Explanation
+
+The term *kalatra* evokes a member of one’s household who depends on one’s protection.
+
+## 4.2364
+
+### Meaning
+
+Besides, subduer of enemies, you are the root of this undertaking. So, my child, we must always guard you as we would one of our own.
+
+### Explanation
+
+Jambavan gives a second reason for protecting the prince.
+
+## 4.2365
+
+### Meaning
+
+Those who understand affairs follow this rule. Protect the root of an enterprise. While the root lives, its benefits come to fruition like flowers and fruit.
+
+### Explanation
+
+The root sustains all the growth that follows.
+
+## 4.2366
+
+### Meaning
+
+You have both judgement and courage, scourge of enemies. With your proven valour you are the very reason this undertaking can succeed.
+
+### Explanation
+
+The image of the root applies to Angada’s leadership.
+
+## 4.2367
+
+### Meaning
+
+Best of vanaras, you are our master and our master’s son. We can accomplish our purpose because we have you to rely on.”
+
+### Explanation
+
+The son of Vali commands men who once served his father.
+
+## 4.2368
+
+### Meaning
+
+When wise Jambavan had spoken, the great vanara Angada, son of Vali, answered him.
+
+### Explanation
+
+The speaker is identified by the very relationship Jambavan has just invoked.
+
+## 4.2369
+
+### Meaning
+
+“If I do not go and no other vanara champion goes, we shall surely have to sit down once more and fast to death.
+
+### Explanation
+
+The prospect of finding Sita had interrupted their earlier fast.
+
+## 4.2370
+
+### Meaning
+
+Even if we go back there, I see no way to save our lives unless we carry out the wise vanara king’s command.
+
+### Explanation
+
+Returning empty-handed still means death to Angada.
+
+## 4.2371
+
+### Meaning
+
+That lord of the vanaras goes to extremes in favour and in anger alike. To go back in defiance of his command would be our ruin.
+
+### Explanation
+
+Angada fears the force of Sugriva’s anger as much as he knows the reach of his favour.
+
+## 4.2372
+
+### Meaning
+
+You have seen how things go. You yourself must think how to keep this undertaking from going astray.”
+
+### Explanation
+
+Angada calls on the elder to find a way out of the dilemma.
+
+## 4.2373
+
+### Meaning
+
+When Angada answered him in this way, the heroic Jambavan, foremost of leapers, spoke these words in reply to Angada.
+
+### Explanation
+
+Jambavan now has someone in mind.
+
+## 4.2374
+
+### Meaning
+
+“Hero, your undertaking lacks nothing. I shall rouse the very one who will accomplish the task.”
+
+### Explanation
+
+The next passage identifies the warrior who has yet to speak.
+
+## 4.2375
+
+### Meaning
+
+Then Jambavan looked over the dejected army of many hundreds of thousands of vanaras and spoke to Hanuman.
+
+### Explanation
+
+The whole army is waiting for one warrior to speak.
+
+## 4.2376
+
+### Meaning
+
+“Hanuman, hero of the vanara world, foremost of all who know the treatises, why have you gone off to one side and sat silent? Why do you say nothing?
+
+### Explanation
+
+Jambavan appeals first to Hanuman’s learning.
+
+## 4.2377
+
+### Meaning
+
+Hanuman, in splendour and strength you are the equal of Sugriva, king of the vanaras, and of Rama and Lakshmana too.
+
+### Explanation
+
+The comparison includes both the king and the brothers he serves.
+
+## 4.2378
+
+### Meaning
+
+You are like mighty Garuda, son of Arishtanemi and Vinata, renowned as the best of all birds.
+
+### Explanation
+
+The name *Vainateya* identifies Garuda through his mother Vinata.
+
+## 4.2379
+
+### Meaning
+
+Often I have seen that mighty, swift and famous bird pluck serpents from the ocean.
+
+### Explanation
+
+Jambavan has watched Garuda in flight over the very water the vanaras must cross.
+
+## 4.2380
+
+### Meaning
+
+Your arms have as much strength as his two wings. You fall no whit short of him in prowess or speed.
+
+### Explanation
+
+The comparison pairs Hanuman’s arms with Garuda’s wings.
+
+## 4.2381
+
+### Meaning
+
+Best of vanaras, your strength, intelligence, splendour and spirit set you apart among all beings. Why do you not ready yourself?
+
+### Explanation
+
+Jambavan expects Hanuman to put these gifts to use.
+
+## 4.2382
+
+### Meaning
+
+Foremost of the celestial nymphs was the famous Punjikasthala, widely known as Anjana, wife of the vanara Kesarin.
+
+### Explanation
+
+Jambavan gives the two names of Hanuman’s mother.
+
+## 4.2383
+
+### Meaning
+
+Famous in the three worlds, unequalled on earth in beauty, she became a vanara through a curse, my child, with the power to take any form she wished.
+
+### Explanation
+
+Even in her new condition she retained a choice of shape.
+
+## 4.2384
+
+### Meaning
+
+The daughter of the great vanara lord Kunjara once took human form, radiant with youth and beauty.
+
+### Explanation
+
+The account identifies Anjana’s father before describing her walk on the mountain.
+
+## 4.2385
+
+### Meaning
+
+Wearing linen, bright garlands and ornaments, she wandered on a mountaintop that looked like a rain cloud in the monsoon.
+
+### Explanation
+
+The likeness to a dark cloud belongs to the summit.
+
+## 4.2386
+
+### Meaning
+
+As the wide-eyed woman stood on the summit, the Wind slowly drew away her lovely yellow garment with its red fringe.
+
+### Explanation
+
+The Wind is now an actor in the story.
+
+## 4.2387
+
+### Meaning
+
+He saw her rounded, firm thighs, her full breasts set close together and her lovely, finely formed face.
+
+### Explanation
+
+The account follows the Wind’s gaze.
+
+## 4.2388
+
+### Meaning
+
+At the very sight of that glorious woman, broad of hip and slender of waist, lovely in every limb, desire overpowered the Wind.
+
+### Explanation
+
+The force expressed by *balāt* is taken here with the onset of desire.
+
+## 4.2389
+
+### Meaning
+
+Love possessed him in every limb. Beside himself, the Wind clasped that blameless woman in his long arms.
+
+### Explanation
+
+The narrator expressly calls Anjana blameless.
+
+## 4.2390
+
+### Meaning
+
+Alarmed, that virtuous woman spoke at once. ‘Who wishes to break my vow of fidelity to one husband?’
+
+### Explanation
+
+Anjana challenges the unseen being who has embraced her.
+
+## 4.2391
+
+### Meaning
+
+Hearing Anjana’s words, the Wind replied, ‘I do you no harm, fair-hipped woman. Let no fear enter your mind.
+
+### Explanation
+
+The last letters of the word for mind are irregular in the source.
+
+## 4.2392
+
+### Meaning
+
+Glorious woman, since I have embraced you and known you in thought, you will have a valiant son endowed with intelligence.
+
+### Explanation
+
+The Wind describes his union with Anjana as taking place in thought.
+
+## 4.2393
+
+### Meaning
+
+Great in spirit and splendour, strength and prowess, he will equal me in leaping and crossing great distances.’
+
+### Explanation
+
+The Wind’s promise directly concerns the journey facing Hanuman.
+
+## 4.2394
+
+### Meaning
+
+Reassured by these words, your mother gave birth to you, a great vanara, in a cave, mighty-armed champion of leapers.
+
+### Explanation
+
+Jambavan returns to addressing Anjana’s son.
+
+## 4.2395
+
+### Meaning
+
+As a child in the great forest you saw the rising sun. Thinking it a fruit and eager to seize it, you sprang up and flew towards heaven.
+
+### Explanation
+
+The source gives the end of the line twice, first joined and then divided into words after *yadvā*, “or”.
+
+## 4.2396
+
+### Meaning
+
+Great vanara, you travelled three hundred yojanas. Even when the sun’s heat drove you back you did not lose heart.
+
+### Explanation
+
+As a child he had already covered three times the distance to Lanka.
+
+## 4.2397
+
+### Meaning
+
+Great vanara, you had swiftly reached the upper air when Indra, seized with anger, hurled his thunderbolt at you with all his might.
+
+### Explanation
+
+Indra intervenes in the child’s flight.
+
+## 4.2398
+
+### Meaning
+
+There on a mountain peak your left jaw broke. That is how you came to be called Hanuman.
+
+### Explanation
+
+Jambavan connects the name Hanuman with *hanu*, the jaw.
+
+## 4.2399
+
+### Meaning
+
+When the Wind himself, bearer of scents, saw you struck down, he flew into a rage. That great gale ceased to blow through the three worlds.
+
+### Explanation
+
+The father’s anger brings the movement of air to a halt.
+
+## 4.2400
+
+### Meaning
+
+As the three worlds fell into turmoil, all the alarmed gods, lords of the worlds, sought to appease the angry Wind.
+
+### Explanation
+
+The consequences of the blow reach the gods themselves.
+
+## 4.2401
+
+### Meaning
+
+When the Wind was appeased, Brahma granted you a boon, my child of proven valour. No weapon could kill you in battle.
+
+### Explanation
+
+The protection concerns death by weapons in combat.
+
+## 4.2402
+
+### Meaning
+
+The thousand-eyed god saw you free of pain after the thunderbolt struck. Delighted, he gave you a splendid boon too.
+
+### Explanation
+
+The description *virujam*, free of pain or injury, stands alongside the earlier account of the broken jaw.
+
+## 4.2403
+
+### Meaning
+
+‘You shall die only at your own choosing.’ Lord of terrible prowess, you are Kesarin’s son by birth to his wife,
+
+### Explanation
+
+Indra’s gift leaves the choice of death to Hanuman. The term *kṣetraja* distinguishes one kind of sonship.
+
+## 4.2404
+
+### Meaning
+
+and the Wind’s son by his own begetting, equal to him in splendour. Child, you are the Wind’s son and his equal in leaping too.
+
+### Explanation
+
+The word *aurasa* identifies the father who begot him.
+
+## 4.2405
+
+### Meaning
+
+Today the life has gone out of us. Here among us now you stand like a second king of the vanaras, gifted with skill and valour.
+
+### Explanation
+
+The contrast is between the army’s exhaustion and Hanuman’s resources.
+
+## 4.2406
+
+### Meaning
+
+My child, when Vishnu took his three strides, I circled the earth with all its mountains, forests and groves twenty-one times, keeping it on my right.
+
+### Explanation
+
+Jambavan counts the circuits as three times seven.
+
+## 4.2407
+
+### Meaning
+
+At the gods’ command we also gathered the herbs with which the nectar of immortality was to be churned out. Great was our strength in those days.
+
+### Explanation
+
+The herbs were ingredients in the churning for nectar.
+
+## 4.2408
+
+### Meaning
+
+Now I am old and my prowess has ebbed. In this hour of ours you have every gift.
+
+### Explanation
+
+The elder turns from his own past to the warrior before him.
+
+## 4.2409
+
+### Meaning
+
+So stretch yourself to your full height, valiant one. You are the greatest of leapers. This whole vanara army longs to see your strength.
+
+### Explanation
+
+Jambavan calls for a visible display of Hanuman’s power.
+
+## 4.2410
+
+### Meaning
+
+Rise, tiger among vanaras, and leap across the great ocean. Hanuman, your power of movement surpasses that of every creature.
+
+### Explanation
+
+The call to rise answers the opening picture of Hanuman sitting apart.
+
+## 4.2411
+
+### Meaning
+
+Hanuman, all the vanaras are despondent. Why do you stand by? Swift one, stride out as Vishnu did when he took his three strides.”
+
+### Explanation
+
+The feat Jambavan witnessed in his youth becomes his example for Hanuman.
+
+## 4.2412
+
+### Meaning
+
+At the urging of that foremost vanara, the Wind’s son, a vanara of proven speed, made his body immense, filling the army of vanara warriors with joy.
+
+### Explanation
+
+The transformation begins before Hanuman speaks.
+
+## 4.2413
+
+### Meaning
+
+They saw the best of vanaras stretch himself to cross a hundred yojanas, his body suddenly swelling with the force of his speed.
+
+### Explanation
+
+The distance that silenced the company now has a champion.
+
+## 4.2414
+
+### Meaning
+
+In an instant they cast off grief. Filled with delight, they roared and sang the praises of mighty Hanuman.
+
+### Explanation
+
+The army responds with both a cry and words of praise.
+
+## 4.2415
+
+### Meaning
+
+Delighted and amazed, they gazed at him from every side as creatures gazed at Narayana when he gathered his resolve for the three strides.
+
+### Explanation
+
+The vanaras see in Hanuman the likeness of Vishnu that Jambavan invoked.
+
+## 4.2416
+
+### Meaning
+
+As they praised him, mighty Hanuman grew. Whirling his tail in delight, he drew near the army.
+
+### Explanation
+
+The word *balam* is taken here as the assembled force.
+
+## 4.2417
+
+### Meaning
+
+As all the vanara champions praised him and he filled with splendour, his form was beyond compare.
+
+### Explanation
+
+The growing body now shines with energy.
+
+## 4.2418
+
+### Meaning
+
+As a lion stretches in the open mouth of a mountain cave, so the Wind’s own son now stretches himself.
+
+### Explanation
+
+The repeated verb brings the lion and Hanuman together in a single movement.
+
+## 4.2419
+
+### Meaning
+
+As wise Hanuman stretched himself, his face shone like a glowing brazier, bright as a smokeless fire.
+
+### Explanation
+
+The second comparison makes clear the fierce glow of the first.
+
+## 4.2420
+
+### Meaning
+
+Hanuman rose among the vanaras, the hairs on his body standing on end with joy. He saluted the elders and said,
+
+### Explanation
+
+Hanuman greets the elders before making his own estimate.
+
+## 4.2421
+
+### Meaning
+
+“The Wind, friend of Fire, breaks the peaks of mountains. Powerful beyond measure, he ranges through the sky.
+
+### Explanation
+
+Hanuman begins with the power of his father.
+
+## 4.2422
+
+### Meaning
+
+I am the very son of that great Wind, swift in his rush, swift on his way. I am his equal in leaping.
+
+### Explanation
+
+Hanuman claims the power Jambavan has just attributed to him.
+
+## 4.2423
+
+### Meaning
+
+I could circle vast Mount Meru a thousand times over without hindrance, though it seems to scrape the sky.
+
+### Explanation
+
+The height of Meru gives a scale for the circuit.
+
+## 4.2424
+
+### Meaning
+
+With the sea driven before the sweep of my arms I could flood the world, mountains, rivers, lakes and all.
+
+### Explanation
+
+His arms alone could set the sea in motion.
+
+## 4.2425
+
+### Meaning
+
+The rush of my thighs and shanks will lift the ocean, Varuna’s home, and its great crocodiles will rise with it.
+
+### Explanation
+
+The motion of his legs reaches the creatures beneath the surface.
+
+## 4.2426
+
+### Meaning
+
+I could circle Vinata’s son a thousand times as that eater of serpents flies through the sky where birds range.
+
+### Explanation
+
+Hanuman imagines circling Garuda while the bird is himself in flight.
+
+## 4.2427
+
+### Meaning
+
+I could catch up with the blazing sun, garlanded with rays, once he sets out from the place of sunrise and before he sets.
+
+### Explanation
+
+The race spans the daylight journey of the sun.
+
+## 4.2428
+
+### Meaning
+
+And from there I could come back without touching the ground, by sheer force of my great and terrible speed, champions of the vanaras.
+
+### Explanation
+
+The return would be part of the same flight.
+
+## 4.2429
+
+### Meaning
+
+I could overtake all who range the sky. I shall dry up the ocean and split the earth.
+
+### Explanation
+
+Hanuman moves from racing other travellers to the effects of his speed.
+
+## 4.2430
+
+### Meaning
+
+Leapers, I shall crush mountains to powder as I fly. The sweep of my thighs in flight will carry away the great ocean.
+
+### Explanation
+
+The thighs that could raise the water could carry it away altogether.
+
+## 4.2431
+
+### Meaning
+
+As I leap through the air today, flowers of every kind from vines and trees on every side will follow me.
+
+### Explanation
+
+The flowers will mark his passage through the air.
+
+## 4.2432
+
+### Meaning
+
+My path will be like the path of the star Svati across the sky. As I move through the terrible expanse of sky and rise into flight,
+
+### Explanation
+
+The thought continues with the witnesses to his flight.
+
+## 4.2433
+
+### Meaning
+
+and as I come down, all creatures will see me, vanaras. Leapers, you will see me like great Mount Meru,
+
+### Explanation
+
+Meru now gives the measure of Hanuman’s own size.
+
+## 4.2434
+
+### Meaning
+
+covering the heavens as I go, as though swallowing the sky. I shall scatter rain clouds, shake mountains and dry up the ocean as I leap with my mind intent.
+
+### Explanation
+
+His vast form fills the view from below.
+
+## 4.2435
+
+### Meaning
+
+Vinata’s son has that power, or I, or the Wind. Apart from Garuda the king and the mighty Wind, I see no creature that could keep up with me once I leap.
+
+### Explanation
+
+Only the two beings with whom Jambavan compared him could follow.
+
+## 4.2436
+
+### Meaning
+
+In the blink of an eye I shall plunge through the empty sky like lightning springing from a cloud.
+
+### Explanation
+
+Lightning gives an image of sudden descent through unsupported space.
+
+## 4.2437
+
+### Meaning
+
+As I leap the ocean I shall look as Vishnu did when he took those three strides.
+
+### Explanation
+
+Hanuman takes up the example of Vishnu in his own words.
+
+## 4.2438
+
+### Meaning
+
+My judgement tells me so and my heart says the same. I shall see the princess of Videha. Rejoice, leapers!
+
+### Explanation
+
+His confidence now extends to finding Sita.
+
+## 4.2439
+
+### Meaning
+
+Equal to the Wind in speed and to Garuda in swiftness, I reckon I could travel ten thousand yojanas.
+
+### Explanation
+
+His estimate is a hundred times the distance to Lanka.
+
+## 4.2440
+
+### Meaning
+
+I could rush forward and bring the nectar of immortality here from the very hand of Indra with his thunderbolt, or from the hand of Brahma, the Self-born.
+
+### Explanation
+
+Even the gods guarding the nectar would be within his reach.
+
+## 4.2441
+
+### Meaning
+
+Or I could lift Lanka itself and carry it away. That is what I think.” As that foremost vanara of boundless radiance roared these words,
+
+### Explanation
+
+Hanuman ends by imagining the whole island in his grasp.
+
+## 4.2442
+
+### Meaning
+
+the vanaras looked on in delight and amazement. Hearing those words that swept away the grief of his kin,
+
+### Explanation
+
+The narrative turns from the watching company to its elder.
+
+## 4.2443
+
+### Meaning
+
+Jambavan, lord of leapers, spoke in great joy. “Hero, son of Kesarin, swift son of the Wind,
+
+### Explanation
+
+Jambavan again names both fathers.
+
+## 4.2444
+
+### Meaning
+
+my child, you have dispelled the great grief of your kin. The vanara chiefs assembled here wish you well.
+
+### Explanation
+
+Hanuman has already done one service for the company.
+
+## 4.2445
+
+### Meaning
+
+They will concentrate their minds and perform a rite for the success of your mission. With the favour of the sages, the assent of the vanara elders
+
+### Explanation
+
+The chiefs will seek good fortune for the journey.
+
+## 4.2446
+
+### Meaning
+
+and the blessing of your teachers, leap across the great ocean. We shall stand on one foot until you return.
+
+### Explanation
+
+Standing on one foot is the discipline the company undertakes while it waits.
+
+## 4.2447
+
+### Meaning
+
+The lives of all the forest dwellers rest with you.” Then that tiger among vanaras said to those forest dwellers,
+
+### Explanation
+
+The forest dwellers here are the members of the search party.
+
+## 4.2448
+
+### Meaning
+
+“Who in the world could bear the force of my leap? Here are the peaks of this mountain, thick with masses of rock,
+
+### Explanation
+
+Hanuman looks for ground that can withstand the thrust of his feet.
+
+## 4.2449
+
+### Meaning
+
+the great firm peaks of Mahendra. On those peaks of Mahendra I shall gather speed,
+
+### Explanation
+
+The name is that of the mountain from which he will leap.
+
+## 4.2450
+
+### Meaning
+
+among trees of many kinds, where the peaks gleam with trickles of mineral ore. These great peaks will bear the force
+
+### Explanation
+
+The description follows the slopes up to the place of departure.
+
+## 4.2451
+
+### Meaning
+
+of my leap of a hundred yojanas from here.” Then the vanara, like the Wind himself, the Wind’s son and crusher of foes, climbed Mahendra, best of mountains,
+
+### Explanation
+
+The mountain’s name is misspelled here but is clear from the preceding lines.
+
+## 4.2452
+
+### Meaning
+
+ringed with flowers of every kind, its grass frequented by deer, thick with flowering vines, its trees always in flower and fruit,
+
+### Explanation
+
+The description of Mahendra continues across several numbered passages.
+
+## 4.2453
+
+### Meaning
+
+roamed by lions and tigers, frequented by elephants in rut, loud with flocks of excited birds and full of gushing springs.
+
+### Explanation
+
+The sound of the flocks joins the movement of the water.
+
+## 4.2454
+
+### Meaning
+
+That mighty chief of vanaras, equal in prowess to great Indra, ranged over Mahendra with its high towering peaks.
+
+### Explanation
+
+The repeated name refers first to the mountain and then to the god. The comparison takes *sāma* in the sense of *sama*, equal.
+
+## 4.2455
+
+### Meaning
+
+Pressed by the arms of that great being, the huge mountain roared like a mighty elephant in rut struck by a lion.
+
+### Explanation
+
+The sound comes from the pressure of Hanuman’s arms.
+
+## 4.2456
+
+### Meaning
+
+The mass of rock sent out scattered jets of water. Deer and elephants took fright and the great trees shook.
+
+### Explanation
+
+The springs and animals just described respond to the pressure.
+
+## 4.2457
+
+### Meaning
+
+As Gandharva couples boisterous with drink, birds taking flight and bands of Vidyadharas
+
+### Explanation
+
+The source gives this line in joined and divided forms. The next passage gives the action shared by all three groups.
+
+## 4.2458
+
+### Meaning
+
+deserted its broad slopes, great serpents hid away and rocks sprang loose from the peaks of the great mountain.
+
+### Explanation
+
+The creatures of the air flee while the serpents take shelter.
+
+## 4.2459
+
+### Meaning
+
+With those hissing serpents halfway out of their holes, the mountain looked as though it flew banners.
+
+### Explanation
+
+The protruding snakes suggest streaming flags. Both joined and divided readings are preserved.
+
+## 4.2460
+
+### Meaning
+
+Deserted by sages distraught with fear, the mountain sank like a traveller left behind by his caravan in a great wilderness.
+
+### Explanation
+
+The source repeats the opening in divided words. The sinking mountain is likened to a traveller losing heart.
+
+## 4.2461
+
+### Meaning
+
+Swift Hanuman, the vanara champion and slayer of enemy heroes, gathered himself for the rush. That mighty, resolute warrior concentrated his mind and went to Lanka in thought.
+
+### Explanation
+
+The last words place Hanuman in Lanka in his mind while his body is still on Mahendra.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–37. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–67. The English translation follows the Devanagari text in this reader.

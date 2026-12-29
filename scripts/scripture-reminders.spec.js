@@ -30,11 +30,11 @@ describe('Scripture Reminders', () => {
   });
 
   it('covers each source form in the completed books and excerpts', () => {
-    const excerpts = {'valmiki-ramayana':627, 'mahabharata':400, 'rigveda-samhita':629, 'panchatantra':79, 'raghuvamsa':170, 'ramcharitmanas':30, 'taittiriya-brahmana':1246, 'taittiriya-upanishad':42};
+    const excerpts = {'valmiki-ramayana':627, 'mahabharata':400, 'rigveda-samhita':629, 'panchatantra':79, 'raghuvamsa':170, 'ramcharitmanas':30, 'taittiriya-upanishad':42};
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',
-      'kena-upanishad','mundaka-upanishad','prashna-upanishad','taittiriya-aranyaka','taittiriya-samhita','shukla-yajurveda-samhita',
+      'kena-upanishad','mundaka-upanishad','prashna-upanishad','taittiriya-aranyaka','taittiriya-brahmana','taittiriya-samhita','shukla-yajurveda-samhita',
       'chandogya-upanishad','kaushitaki-upanishad','shvetashvatara-upanishad',...Object.keys(excerpts)];
     for (const slug of books) {
       const {chapters} = require('../content/scriptures/'+slug+'.json');

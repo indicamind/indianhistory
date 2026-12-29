@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 29 December 2026 through all seven books of the Taittiriya Samhita, Books 1 and 2 of the Taittiriya Brahmana, all 40 chapters of the Shukla Yajurveda Samhita, all seven reader chapters of the Taittiriya Aranyaka, all three versions of the Maitrayani Upanishad, both chapters of the Gopatha Brahmana, all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 29 December 2026 through all seven books of the Taittiriya Samhita, all three books of the Taittiriya Brahmana, all 40 chapters of the Shukla Yajurveda Samhita, all seven reader chapters of the Taittiriya Aranyaka, all three versions of the Maitrayani Upanishad, both chapters of the Gopatha Brahmana, all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
 | English readings | 356,418 | 87,208 | 269,210 | 24.47% |
-| Passage-specific word meanings | 354,933 | 71,350 | 283,583 | 20.10% |
+| Passage-specific word meanings | 354,933 | 72,099 | 282,834 | 20.31% |
 
-The two readers share 1,884,125 individual meanings for 1,393,421 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,223 passages. Those passages still need a review of each word in context.
+The two readers share 1,912,522 individual meanings for 1,412,062 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,219 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (19)
 
@@ -35,7 +35,7 @@ The two readers share 1,884,125 individual meanings for 1,393,421 written forms.
 | Varaha Purana | 17,706 | 0 | 17,706 | 0 | 17,705 | 1 | 1.1 | 1.1 |
 | Vishnu Purana | 4,862 | 0 | 4,862 | 0 | 4,857 | 5 | 1.1 | 1.1 |
 
-## English readings complete with word meanings in progress (64)
+## English readings complete with word meanings in progress (63)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -93,7 +93,6 @@ The two readers share 1,884,125 individual meanings for 1,393,421 written forms.
 | Skanda Purana | 416 | 416 | 0 | 0 | 416 | 0 | — | 1.1 |
 | Subala Upanishad | 89 | 89 | 0 | 0 | 89 | 0 | — | 1.1 |
 | Surya Upanishad | 91 | 91 | 0 | 0 | 91 | 0 | — | 1.1 |
-| Taittiriya Brahmana | 1,995 | 1,995 | 0 | 1,246 | 749 | 0 | — | 3.1 |
 | Tarasara Upanishad | 26 | 26 | 0 | 0 | 26 | 0 | — | 1.1 |
 | Tejobindu Upanishad | 477 | 477 | 0 | 0 | 477 | 0 | — | 1.1 |
 | Trishikhibrahmana Upanishad | 182 | 182 | 0 | 0 | 182 | 0 | — | 1.1 |
@@ -104,7 +103,7 @@ The two readers share 1,884,125 individual meanings for 1,393,421 written forms.
 | Yogashikha Upanishad | 396 | 396 | 0 | 1 | 395 | 0 | — | 1.1 |
 | Yogatattva Upanishad | 149 | 149 | 0 | 0 | 149 | 0 | — | 1.1 |
 
-## Both complete for the indexed passages (88)
+## Both complete for the indexed passages (89)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -187,6 +186,7 @@ The two readers share 1,884,125 individual meanings for 1,393,421 written forms.
 | Shvetashvatara Upanishad | 125 | 125 | 0 | 125 | 0 | 0 | — | — |
 | Skanda Upanishad | 20 | 20 | 0 | 20 | 0 | 0 | — | — |
 | Taittiriya Aranyaka | 687 | 687 | 0 | 606 | 0 | 81 | — | — |
+| Taittiriya Brahmana | 1,995 | 1,995 | 0 | 1,995 | 0 | 0 | — | — |
 | Taittiriya Samhita | 2,873 | 2,873 | 0 | 2,870 | 0 | 3 | — | — |
 | Taittiriya Upanishad | 111 | 111 | 0 | 110 | 0 | 1 | — | — |
 | Tripura Tapani Upanishad | 49 | 49 | 0 | 48 | 0 | 1 | — | — |

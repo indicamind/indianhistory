@@ -72,7 +72,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 44,186 have complete passage-specific word meanings and 749 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** All 44,935 entries containing words have passage-specific meanings. The other 967 entries have no indexed words. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Coverage and notes |
 | --- | ---: | --- |
@@ -86,19 +86,20 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | [Taittirīya Āraṇyaka](../content/articles/taittiriya-aranyaka-chapter-02.md) | 687 of 687 | All seven reader chapters have English readings and explanations. Entry 2.28 includes all 21 sections of the third praśna. All 606 entries containing words have individual meanings. The remaining 81 contain only numbers. |
 | [Śukla Yajurveda Saṃhitā](../content/articles/shukla-yajurveda-samhita-chapter-40.md) | 2,029 of 2,029 | All 40 chapters have English readings, explanations and individual word meanings. The final chapter gives the seventeen verses of the Īśāvāsya Upaniṣad in the Mādhyandina order. |
 | [Taittirīya Saṃhitā](../content/articles/taittiriya-samhita-chapter-01.md) | 2,873 of 2,873 | All seven books have English readings. Books 1, [2](../content/articles/taittiriya-samhita-chapter-02.md), [3](../content/articles/taittiriya-samhita-chapter-03.md), [4](../content/articles/taittiriya-samhita-chapter-04.md), [5](../content/articles/taittiriya-samhita-chapter-05.md), [6](../content/articles/taittiriya-samhita-chapter-06.md) and [7](../content/articles/taittiriya-samhita-chapter-07.md) have individual word meanings for all 2,870 entries with words, including the indexes. Three more entries contain only section numbers. See the discussion of Iḍā at 1.356–359 and the dispute between Speech and Mind at 2.372–373. |
-| [Taittirīya Brāhmaṇa](../content/articles/taittiriya-brahmana-chapter-01.md) | 1,995 of 1,995 | All three books have English readings. Books 1 and [2](../content/articles/taittiriya-brahmana-chapter-02.md) have individual word meanings for all 1,246 entries, including the mnemonic indexes. The next entry is [3.1](../content/articles/taittiriya-brahmana-chapter-03.md). |
+| [Taittirīya Brāhmaṇa](../content/articles/taittiriya-brahmana-chapter-01.md) | 1,995 of 1,995 | All 1,995 entries in Books 1, [2](../content/articles/taittiriya-brahmana-chapter-02.md) and [3](../content/articles/taittiriya-brahmana-chapter-03.md) have English readings and individual word meanings, including the mnemonic indexes. |
 | Other 19 works | 4,716 of 4,716 | Check source completeness before describing any edition as a complete Sanskrit text. |
 
-Only the Taittirīya Brāhmaṇa in the Yajurveda collection still needs individual word meanings. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
+The collection totals include headings and fragments. The last column counts entries that have no words to gloss.
 
-| Collection | Works with word meanings pending | Passages left |
-| --- | --- | ---: |
-| Ṛgveda | All six works complete | 0 |
-| Yajurveda | Taittirīya Brāhmaṇa [Book 3](../content/articles/taittiriya-brahmana-chapter-03.md) | 749 |
-| Sāmaveda | All six works complete | 0 |
-| Atharvaveda | All five works complete | 0 |
+| Collection | Works | English readings | With word meanings | No indexed words |
+| --- | ---: | ---: | ---: | ---: |
+| Ṛgveda | 6 | 11,760 | 11,653 | 107 |
+| Yajurveda | 13 | 25,101 | 24,260 | 841 |
+| Sāmaveda | 6 | 2,631 | 2,612 | 19 |
+| Atharvaveda | 5 | 6,410 | 6,410 | 0 |
+| Total | 30 | 45,902 | 44,935 | 967 |
 
-To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published` and `unwritten` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against all eleven rows above.
+To refresh the totals, run `node scripts/scripture-progress.js` and sum the `published`, `glossed`, `needsGlosses` and `noForms` columns for works assigned to `rigveda`, `yajurveda`, `samaveda` or `atharvaveda` in [the scripture catalogue](../src/app/data/scriptures.ts). Check the totals against the tables above.
 
 - [x] Complete the word meanings in the [Taittiriya Upanishad](/scriptures/taittiriya-upanishad/2?lang=en) and expand the Sanskrit commentary in chapters 2 and 3. All 110 entries containing words have contextual meanings. Entry 2.43 is a closing numeral. The notes at 2.33, 2.42, 3.6 and 3.33 explain gaps, damaged forms and word divisions.
 - [x] Make the available English readings accessible without dev mode.
@@ -111,7 +112,7 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 - [x] Complete the [Kauṣītaki Brāhmaṇa](/scriptures/kaushitaki-brahmana/8?lang=en#verse-8-4). All 560 entries across 30 chapters have individual word meanings. The reader preserves repeated passages and gives the English for the quoted openings of hymns. At 8.4 and 8.13 the Brāhmaṇa says “he bears” where Ṛgveda 2.33.10 says “you bear”.
 - [x] Complete the [Aitareya Brāhmaṇa](/scriptures/aitareya-brahmana/8?lang=en#verse-8-28). All 360 entries containing words across eight chapters have individual meanings. The other 63 entries are numerical markers. The notes at 8.23–24 trace how three prayers interrupt the words of Ṛgveda 9.110.1–3. At 8.28 the priest states the terms of the oath and the king answers him.
 - [x] Complete the [Pañcaviṃśa Brāhmaṇa](/scriptures/panchavimsha-brahmana/25?lang=en#verse-25-19). All 700 entries containing words across 25 chapters have individual meanings. The other 19 entries are numerical markers. In 10.3 the Sanskrit calls the initiate the fifteenth but lists groups totalling twenty-five. Both readings (10.1 and 10.4 in the reader) preserve the wording and explain the discrepancy.
-- [ ] Complete the remaining Vedic word meanings in the [passage tracker](scripture-progress.md).
+- [x] Complete the Vedic word meanings in the [passage tracker](scripture-progress.md).
 
 ## English translations in the Ramayana collection
 

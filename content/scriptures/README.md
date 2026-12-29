@@ -80,6 +80,8 @@ The complete Adi Parva (1.1.1–1.260.21) contains 11,076 original English readi
 
 In Sabha Parva the supplied numbering goes from 23 to 25 in chapter 2.23, at reader entry 2.23.24. The duration of the wrestling in 2.24.33–34, the repeated division of Jarasandha in 2.25.11–20 and the northern itinerary in 2.27–28 follow this text.
 
+In 2.34.24 the introduction and Ghatotkacha’s first words form a single entry. The source numbers the next passage 26. The English notes retain the different accounts of Chitrangada’s father in 1.235.17 and 2.33.29, and mark uncertain names and divisions in the catalogue of plants at 2.57.44–57.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

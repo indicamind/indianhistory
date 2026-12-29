@@ -44,8 +44,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
 - [x] Complete the [Ādi Parva](/scriptures/mahabharata/1?lang=en) in English with individual word meanings, 1.1.1–1.260.21. Its 11,076 passages end with [Agni’s farewell to Krishna and Arjuna](/scriptures/mahabharata/260?lang=en).
-- [x] Continue the Mahābhārata through [Sabhā Parva 28](/scriptures/mahabharata/288?lang=en), 2.28.29, in English with individual word meanings.
-- [ ] **Resume at 2.29.1.** Chapter 289 contains 80 passages.
+- [x] Continue the Mahābhārata through [Sabhā Parva 60](/scriptures/mahabharata/320?lang=en), 2.60.38, in English with individual word meanings.
+- [ ] **Resume at 2.61.1.** Chapter 321 contains 34 passages.
 - [ ] Continue the original English translation through parvas 2–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
@@ -53,7 +53,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
 | 1. Ādi | 260 | — | 1.1.1–1.260.21 |
-| 2. Sabhā | 103 | — | 2.1.1–2.28.29 |
+| 2. Sabhā | 103 | — | 2.1.1–2.60.38 |
 | 3. Āraṇyaka | 315 | — | Pending |
 | 4. Virāṭa | 78 | — | Pending |
 | 5. Udyoga | 196 | — | Pending |

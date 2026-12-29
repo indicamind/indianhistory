@@ -88,6 +88,8 @@ The complete Sabha Parva contains 4,364 entries (2.1.1–2.103.39). In 2.92 the 
 
 Aranyaka Parva preserves the bracketed material and repeated names in the solar hymn at 3.3. The notes at 3.12.76–77 compare the names of Draupadi’s sons with 1.64.253–254 and 1.247.75–76. Her account of Bhima’s poisoning follows 1.61.11–14 and differs from 1.138.27. At 3.15.1 the request for more of Krishna’s account is read alongside 1.62.3 and 2.27.1.
 
+In Aranyaka Parva 28 the source breaks off at 3.28.15 and repeats a pair of lines in 3.28.17. At 3.37.8 it groups what appear to be two units before number 10. At 3.40.25 a clause about Shiva touching Arjuna breaks off before a command that occurs again at 3.40.26. These divisions and repetitions remain in place, with the alternatives explained beside the Sanskrit.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

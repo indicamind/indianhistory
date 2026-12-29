@@ -44,17 +44,18 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
 - [x] Complete the [Ādi Parva](/scriptures/mahabharata/1?lang=en) in English with individual word meanings, 1.1.1–1.260.21. Its 11,076 passages end with [Agni’s farewell to Krishna and Arjuna](/scriptures/mahabharata/260?lang=en).
-- [x] Continue the Mahābhārata through [Sabhā Parva 90](/scriptures/mahabharata/350?lang=en), 2.90.92, in English with individual word meanings.
-- [ ] **Resume at 2.91.1.** Chapter 351 contains 21 passages.
-- [ ] Continue the original English translation through parvas 2–18. Publish each English batch after review and verification.
+- [x] Complete the [Sabhā Parva](/scriptures/mahabharata/261?lang=en) in English with individual word meanings, 2.1.1–2.103.39. Its 4,364 passages end with [Dhritarashtra’s admission to Sanjaya](/scriptures/mahabharata/363?lang=en).
+- [x] Continue the Mahābhārata through [Āraṇyaka Parva 15](/scriptures/mahabharata/378?lang=en), 3.15.22, in English with individual word meanings.
+- [ ] **Resume at 3.16.1.** Chapter 379 contains 33 passages.
+- [ ] Continue the original English translation through parvas 3–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
 
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
 | 1. Ādi | 260 | — | 1.1.1–1.260.21 |
-| 2. Sabhā | 103 | — | 2.1.1–2.90.92 |
-| 3. Āraṇyaka | 315 | — | Pending |
+| 2. Sabhā | 103 | — | 2.1.1–2.103.39 |
+| 3. Āraṇyaka | 315 | — | 3.1.1–3.15.22 |
 | 4. Virāṭa | 78 | — | Pending |
 | 5. Udyoga | 196 | — | Pending |
 | 6. Bhīṣma | 122 | — | Pending |

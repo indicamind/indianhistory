@@ -84,6 +84,10 @@ In 2.34.24 the introduction and Ghatotkacha’s first words form a single entry.
 
 The accounts of Duryodhana’s fall and those who laughed differ at 2.74.6–9, 2.76.44–45 and 2.77.31–32. The game retains its repeated declarations of victory, including the clipped word at 2.85.33. The reading follows Draupadi’s question about the order of the stakes at 2.89.19–22, the appearances of new garments at 2.90.49–50 and the break after “mother” in Prahlada’s answer at 2.90.88.
 
+The complete Sabha Parva contains 4,364 entries (2.1.1–2.103.39). In 2.92 the source numbering skips 43, 49 and 61–62. The corresponding reader entries 2.92.43, 2.92.48 and 2.92.59 retain source numbers 44, 50 and 63. The broken line at 2.103.28 is read alongside Draupadi’s requests in 2.93.27 and 2.93.31.
+
+Aranyaka Parva preserves the bracketed material and repeated names in the solar hymn at 3.3. The notes at 3.12.76–77 compare the names of Draupadi’s sons with 1.64.253–254 and 1.247.75–76. Her account of Bhima’s poisoning follows 1.61.11–14 and differs from 1.138.27. At 3.15.1 the request for more of Krishna’s account is read alongside 1.62.3 and 2.27.1.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

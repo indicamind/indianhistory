@@ -40,6 +40,8 @@ The [Taittirīya Āraṇyaka](taittiriya-aranyaka.json) preserves eight praśnas
 
 The [Śukla Yajurveda Saṃhitā](shukla-yajurveda-samhita.json) has 2,029 entries in 40 chapters. All have English readings, explanations and individual meanings, with 41,001 glosses for 38,767 written forms. Printed numbers can differ from reader IDs where headings have their own entries. In [40.1](../articles/shukla-yajurveda-samhita-chapter-40.md#401) the heading and first verse share an entry. Preserve the Mādhyandina order and the references to the Kāṇva recension. The text retains the captions of 24 links embedded in the Wikisource text and omits their markup. At 2.4, the two parallel lines supply the reading ऽ ईडितः in place of a stray Latin vowel. The reader keeps ꣳ and ꣷ in the source and renders them as ं for word lookup and ṃ in transliteration. See also the notes on the readings at 38.15 and 39.9.
 
+The [Taittirīya Saṃhitā](taittiriya-samhita.json) includes mnemonic indexes among its numbered entries. In [Book 1](../articles/taittiriya-samhita-chapter-01.md) keep the catchwords and counts with each index. The source splits a single number with a space at 1.180 and joins words across a boundary at 1.207. Keep the original spacing and see the notes at both entries. The 475 entries have 16,976 individual meanings for 11,822 written forms. Check the prohibitions in 1.16 and 1.22 and the exchange between Saśravas and Tumiñja in 1.356–359. Their discussion distinguishes the body, food and foundation of Iḍā from Iḍā herself, identified as rain.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

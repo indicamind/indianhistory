@@ -3,7 +3,7 @@ title: "Valmiki Ramayana — Yuddha Kanda, The March to Lanka and the Siege"
 excerpt: "Rama gives Vibhishana refuge and leads the vanaras across the sea. As Lanka comes under siege, Sita sees what appears to be Rama’s severed head. Indrajit strikes from concealment."
 scriptureChapterFor: valmiki-ramayana
 chapter: 6
-publishedThroughVerse: 2241
+publishedThroughVerse: 3383
 tags: [Scriptures, Ramayana, Valmiki, Yuddha Kanda]
 textSourceHash: 5dfd0e40aa03af51a48d204b7b368ac6132b51d9055d852bcab76a068d81c0c5
 ---
@@ -22,7 +22,13 @@ Indrajit fights from concealment. Rama and Lakshmana lie bound by his arrows unt
 
 Prahasta reminds Ravana that he urged him to return Sita. Now he offers to give his life for his king. At the eastern gate he leads a third of Lanka’s army out to battle, where he faces Nila. [1]
 
-This translation covers the first 58 sargas of Yuddha Kanda, 6.1.1–6.58.60, entries 6.1–6.2241 in this reader. The source gives two accounts of Vibhishana’s reception in sargas 18 and 19. It repeats sarga 24 as 25 and sarga 30 as 31. Both sets of numbers are retained in each case. [1]
+Ravana rides out to fight. Rama breaks his bow and sends him back to Lanka to rest. The rakshasas wake Kumbhakarna, who reproaches his brother for ignoring good advice and then takes the field for him. [1]
+
+After Kumbhakarna falls, Ravana remembers Vibhishana’s warning. Atikaya challenges Rama’s army. Lakshmana answers him. The text here passes from Lakshmana’s challenge to the news of Atikaya’s death. [1]
+
+Indrajit invokes Brahma’s weapon and disappears into the sky. That night Hanuman and Vibhishana search among the fallen by torchlight. Jambavan sends Hanuman to find four herbs on a mountain between Rishabha and Kailasa. [1]
+
+This translation covers the first 74 sargas of Yuddha Kanda, 6.1.1–6.74.79, entries 6.1–6.3383 in this reader. The source gives two accounts of Vibhishana’s reception in sargas 18 and 19. It repeats sarga 24 as 25 and sarga 30 as 31. Both sets of numbers are retained in each case. [1]
 
 ## 6.1
 
@@ -22434,6 +22440,11426 @@ Mighty Nila, the victorious troop leader, won praise for his own deed. When he j
 
 The account ends with the vanara commander back among his allies.
 
+## 6.2242
+
+### Meaning
+
+When the foremost of the vanaras killed the rakshasa commander in battle, the rakshasa king’s army broke and fled. It had carried fearsome weapons and charged with the force of the ocean.
+
+### Explanation
+
+The commander was Prahasta. His killer Nila is called the bull among the vanaras, a way of marking him as their champion.
+
+## 6.2243
+
+### Meaning
+
+They went and told the lord of the rakshasas that the son of Fire had killed his general. At their report anger took possession of him.
+
+### Explanation
+
+The title “son of Fire” identifies Nila by his father, the god Agni.
+
+## 6.2244
+
+### Meaning
+
+Grief struck Ravana when he heard that Prahasta had fallen in battle. His mind consumed by anger, he addressed those leading rakshasa warriors as Indra would address the foremost warriors of the gods.
+
+### Explanation
+
+The comparison gives Ravana the same place among his commanders that Indra holds among the immortals.
+
+## 6.2245
+
+### Meaning
+
+“We must take this enemy seriously. They have killed my commander, who laid waste to Indra’s forces, along with his followers and elephants.
+
+### Explanation
+
+Ravana measures the vanaras’ strength by the army Prahasta himself once defeated.
+
+## 6.2246
+
+### Meaning
+
+To destroy the enemy and win victory, I myself will go without hesitation to the very front of that extraordinary battle.
+
+### Explanation
+
+Ravana has been sending his commanders out from Lanka. He now announces that he will lead the attack in person.
+
+## 6.2247
+
+### Meaning
+
+Today I will burn up that host of vanaras, Rama and Lakshmana with them, with torrents of arrows, as blazing fires consume a forest.”
+
+### Explanation
+
+The image joins a flood of missiles to a spreading fire. Ravana intends to engulf the entire force at once.
+
+## 6.2248
+
+### Meaning
+
+With these words the enemy of the king of the gods mounted his chariot. The finest of horses drew it, and its gleaming body blazed like fire.
+
+### Explanation
+
+Calling Ravana Indra’s enemy recalls his claim about Prahasta’s exploits against the gods.
+
+## 6.2249
+
+### Meaning
+
+Conches, kettledrums and small drums sounded as the foremost of rakshasa kings set out. Warriors slapped their arms, shouted challenges and roared like lions. Sacred hymns of praise honoured him as he went.
+
+### Explanation
+
+The men make some of the noise themselves. Slapping the upper arms is a warrior’s gesture of challenge.
+
+## 6.2250
+
+### Meaning
+
+Flesh-eaters huge as mountains and storm clouds, their eyes ablaze like fire, ringed the foremost of rakshasa kings. That lord of asuras shone like Rudra surrounded by his spirits.
+
+### Explanation
+
+The Sanskrit places the title “lord of asuras” beside the comparison with Rudra. The two retinues, flesh-eaters and spirits, mirror each other.
+
+## 6.2251
+
+### Meaning
+
+Bursting out of the city, the mighty king saw the terrible vanara army ready for battle, trees and rocks in hand, thundering like the ocean and the clouds.
+
+### Explanation
+
+The vanaras’ weapons come from the landscape. Their battle cry has the combined sound of surf and thunder.
+
+## 6.2252
+
+### Meaning
+
+Rama, resplendent, his arms like mighty serpents, saw that ferocious rakshasa host. With his army behind him he addressed Vibhishana, foremost among those who bear arms.
+
+### Explanation
+
+The point of view crosses the battlefield. Rama has beside him a warrior who knows Lanka’s commanders by sight.
+
+## 6.2253
+
+### Meaning
+
+“Whose unshakable army is this, arrayed with flags, standards and weapons of every kind, bristling with lances, swords and spears, filled with elephants like the king of elephants and manned by fearless warriors?”
+
+### Explanation
+
+The same Sanskrit ending, juṣṭam, recurs four times as Rama picks out the army’s equipment, animals and men.
+
+## 6.2254
+
+### Meaning
+
+Hearing Rama’s question, Vibhishana, Indra’s equal in valour, told Rama who stood foremost in that force of great rakshasa champions.
+
+### Explanation
+
+Vibhishana answers by pointing out individual warriors. Mounts, weapons and standards make each one recognizable at a distance.
+
+## 6.2255
+
+### Meaning
+
+“King, see that great warrior riding high on an elephant’s shoulders, his face copper-red as the rising sun. He comes on, making the elephant’s head sway. Know him as Akampana.
+
+### Explanation
+
+The text names Akampana here even though sarga 56 described Hanuman killing a rakshasa of that name. It does not explain the recurrence.
+
+## 6.2256
+
+### Meaning
+
+There is Indrajit, foremost of champions, waving a bow bright as Indra’s rainbow from a chariot with a lion on its standard. With those terrible fangs bared he looks like a tusker.
+
+### Explanation
+
+Three emblems distinguish him. The lion marks his chariot, the rainbow describes his bow, and the tusks evoke his teeth.
+
+## 6.2257
+
+### Meaning
+
+That mighty archer standing in a chariot, huge as Vindhya, Asta or Mahendra, is a master of chariot warfare. Hear him twang that bow of matchless size. His enormous frame gives him the name Atikaya.
+
+### Explanation
+
+The three names are mountains. Atikaya means “of immense body,” a sense echoed in the last words of the verse.
+
+## 6.2258
+
+### Meaning
+
+That great warrior with eyes copper-red as the newly risen sun, roaring harshly on an elephant whose bells ring out, is the hero Mahodara.
+
+### Explanation
+
+The rider’s roar and the bells on his mount give Rama two sounds to listen for.
+
+## 6.2259
+
+### Meaning
+
+There is Pishacha, swift as a thunderbolt, raising a lance wreathed in light. His horse wears a richly patterned gold harness and looks like a mountain of cloud at dusk.
+
+### Explanation
+
+Pishacha is the rider’s name here. The golden harness against the great mass of the horse suggests light on a bank of cloud.
+
+## 6.2260
+
+### Meaning
+
+That warrior riding towards us on a magnificent bull as big as a mountain, holding a sharp spear that flashes like lightning and strikes with the force of a thunderbolt, is the renowned Trishiras.
+
+### Explanation
+
+The spear’s gleam and force are clear. The word kiṅkara, usually “attendant,” is difficult to interpret in the compound describing its speed.
+
+## 6.2261
+
+### Meaning
+
+There stands Kumbha, dark as a rain cloud, with a broad, powerful, well-formed chest. Intent on his task, he cuts a splendid figure as he brandishes his bow and makes it ring. His standard bears the king of serpents.
+
+### Explanation
+
+The serpent on the standard distinguishes Kumbha from Indrajit with his lion emblem.
+
+## 6.2262
+
+### Meaning
+
+That one coming with a smoking, blazing iron bar set with gold and diamonds is Nikumbha. His astonishing, terrible deeds have made him a banner for the rakshasa host.
+
+### Explanation
+
+The warrior himself is called a banner. His visible presence gives the troops a point to rally around.
+
+## 6.2263
+
+### Meaning
+
+Towering above his chariot, bright as fire, with pennants flying and bows, swords and heaps of arrows aboard, is Narantaka. He fights with mountain peaks.
+
+### Explanation
+
+The arsenal on the chariot makes the last detail striking. Narantaka can wield a whole peak as a weapon.
+
+## 6.2264
+
+### Meaning
+
+And see that one surrounded by wide-eyed spirits of every terrible shape, with the faces of tigers, camels, great elephants, deer and horses. He breaks the pride even of the gods.
+
+### Explanation
+
+Vibhishana reaches the most powerful figure in the procession. He draws attention first to the strange faces around him.
+
+## 6.2265
+
+### Meaning
+
+Where that magnificent white parasol with its slender ribs shines like the moon, there is the great lord of the rakshasas. He looks like Rudra surrounded by his spirits.
+
+### Explanation
+
+The white parasol marks the king’s place. Vibhishana now uses the same comparison with Rudra that the narrator used as Ravana set out.
+
+## 6.2266
+
+### Meaning
+
+There he is, crowned, earrings swinging against his face, his formidable body like Vindhya, king of mountains. The lord of the rakshasas, who humbled great Indra and Yama, shines like the sun.”
+
+### Explanation
+
+Vaivasvata means “son of Vivasvat” and designates Yama, lord of the dead. The unusual form calu in the description of the earrings appears to indicate movement.
+
+## 6.2267
+
+### Meaning
+
+Rama then replied to Vibhishana, conqueror of enemies, “How brightly Ravana, lord of the rakshasas, blazes! What splendour he has!
+
+### Explanation
+
+Rama’s first response to the sight of his enemy is wonder. The exclamation aho carries that surprise.
+
+## 6.2268
+
+### Meaning
+
+Ravana shines with rays like the sun, painful to look upon. Yet I can see his figure quite distinctly, wrapped in radiance.
+
+### Explanation
+
+Rama can make out the king himself through the glare, extending Vibhishana’s final comparison with the sun.
+
+## 6.2269
+
+### Meaning
+
+No hero among the gods or the Danavas could have a body like this form of the rakshasa king that shines before us.
+
+### Explanation
+
+Rama draws on both sides of the celestial wars to find a match for Ravana’s appearance.
+
+## 6.2270
+
+### Meaning
+
+His mighty warriors are all like mountains, all fight with mountains and all carry blazing weapons.
+
+### Explanation
+
+The repeated “all” builds a threefold impression of their size, their strength and the arms they carry.
+
+## 6.2271
+
+### Meaning
+
+Surrounded by blazing spirits of dreadful prowess, fierce and clothed in bodily form, that rakshasa king looks like Death himself.
+
+### Explanation
+
+Rama sees the spirits in tangible bodies. Their leader recalls Antaka, the one who brings life to an end.
+
+## 6.2272
+
+### Meaning
+
+Good fortune has brought that wicked man within my sight today. Today I will unleash the anger born of Sita’s abduction.”
+
+### Explanation
+
+The repeated “today” turns Rama’s attention from the spectacle before him to the chance to strike at Sita’s abductor.
+
+## 6.2273
+
+### Meaning
+
+With these words valiant Rama took up his bow, drew out a choice arrow and stood ready with Lakshmana at his side.
+
+### Explanation
+
+Rama has drawn an arrow from his supply. The verse leaves him poised to shoot.
+
+## 6.2274
+
+### Meaning
+
+Then the great lord of the rakshasas addressed his powerful troops. “Stay at your posts without anxiety or fear, at the gates, the guardhouses and the gate towers.
+
+### Explanation
+
+Ravana turns to the defences behind him even as he prepares to attack.
+
+## 6.2275
+
+### Meaning
+
+If the forest-dwellers realize I have come out here with you, they may see their opening. They could mass together, overwhelm the empty city, hard as it is to take, and storm it in a rush.”
+
+### Explanation
+
+Lanka’s strength depends on men holding its entrances. Ravana sees how the vanaras could exploit his own sortie.
+
+## 6.2276
+
+### Meaning
+
+He dismissed the assembled troops. Once the rakshasas had gone to their appointed posts, he tore through the surging sea of vanaras like a great fish cleaving the ocean at full tide.
+
+### Explanation
+
+The sea now represents the vanaras. Ravana’s movement through their packed ranks leaves a gap like the wake of a great fish.
+
+## 6.2277
+
+### Meaning
+
+Seeing the rakshasa king charge suddenly into battle with gleaming bow and arrows, the lord of the vanaras tore off a great mountain summit and rushed at him.
+
+### Explanation
+
+Sugriva, the vanara king, meets Ravana’s advance himself. The two commanders now face each other.
+
+## 6.2278
+
+### Meaning
+
+He lifted the mountain peak, its slopes thick with trees, and hurled it at the night-roamer. Seeing it come hurtling towards him, Ravana split it apart with gold-fletched arrows.
+
+### Explanation
+
+The trees still standing on the slopes give a measure of what Sugriva has torn loose.
+
+## 6.2279
+
+### Meaning
+
+When the peak with its fine tall trees lay shattered on the ground, the lord of the rakshasa world took up an arrow like a great serpent, like Death himself.
+
+### Explanation
+
+Ravana has used several arrows to break the peak. He selects a single deadly shaft for Sugriva.
+
+## 6.2280
+
+### Meaning
+
+In his fury he took that arrow, swift as the wind, bright as a fire throwing off sparks, and shot it with the force of great Indra’s thunderbolt to kill Sugriva.
+
+### Explanation
+
+The wind gives the arrow its speed, fire its appearance and the thunderbolt its impact.
+
+## 6.2281
+
+### Meaning
+
+The sharp-tipped shaft from Ravana’s arm looked like Indra’s thunderbolt. It struck Sugriva and tore through him as the terrible spear hurled by Guha pierced Mount Krauncha.
+
+### Explanation
+
+Guha is Skanda, the wielder of the spear. Sugriva’s body takes the place of the mountain his spear broke through.
+
+## 6.2282
+
+### Meaning
+
+The hero reeled in pain from the arrow and fell groaning to the earth. When the rakshasas saw him lying unconscious on the ground, they roared with delight on the battlefield.
+
+### Explanation
+
+Sugriva has lost consciousness. His enemies celebrate at the sight of their opposing king down.
+
+## 6.2283
+
+### Meaning
+
+Then the huge vanaras Gavaksha, Gavaya, Sudamshtra, Rishabha, Jyotimukha and Nabhas lifted rocks and charged the rakshasa king.
+
+### Explanation
+
+Six champions take up Sugriva’s attack together. Nabhas, a word also used for the sky, occurs here in the list of names.
+
+## 6.2284
+
+### Meaning
+
+The lord of the rakshasas foiled their blows with volleys of sharp-tipped shafts. He pierced the vanara chiefs themselves with a net of arrows whose feathered ends glittered with gold.
+
+### Explanation
+
+Ravana shoots first to intercept the incoming blows and then to wound the men delivering them.
+
+## 6.2285
+
+### Meaning
+
+Pierced by the arrows of the gods’ enemy, those huge vanara chiefs fell to the ground. Then he blanketed the fearsome vanara army with volleys of arrows.
+
+### Explanation
+
+The attack widens from six individual champions to the entire host behind them.
+
+## 6.2286
+
+### Meaning
+
+Struck down and crying out again and again, the vanara champions suffered from Ravana’s arrows and the dart of fear. They sought refuge with Rama, who could give them shelter.
+
+### Explanation
+
+Fear is a second missile driven into the wounded vanaras. The paired words śaraṇyam and śaraṇam bring protector and protection together.
+
+## 6.2287
+
+### Meaning
+
+At once the great archer Rama took up his bow and went forward. Lakshmana approached with joined palms and spoke to him with a high purpose in mind.
+
+### Explanation
+
+Lakshmana makes a formal request before stepping into a fight Rama is already moving to take up.
+
+## 6.2288
+
+### Meaning
+
+“My noble brother, you are more than a match for this wicked man. Let me destroy the wretch. Grant me leave, my lord.”
+
+### Explanation
+
+Lakshmana acknowledges Rama’s power to kill Ravana before asking to undertake the task himself.
+
+## 6.2289
+
+### Meaning
+
+Radiant Rama, whose valour never failed, answered him.
+
+### Explanation
+
+This short verse gives only the introduction to Rama’s reply. His instructions follow.
+
+## 6.2290
+
+### Meaning
+
+“Go, Lakshmana, and give the fight your full attention. Ravana has tremendous strength and extraordinary prowess in battle. In his fury he would be hard even for the three worlds together to withstand. Of that there is no doubt.
+
+### Explanation
+
+Rama grants leave at once. His warning puts the danger in terms of what all the inhabitants of the three worlds could do together.
+
+## 6.2291
+
+### Meaning
+
+Look for openings in his defence and watch for gaps in your own. Keep your mind steady and guard yourself carefully with your eyes and your bow.”
+
+### Explanation
+
+Rama pairs observation with action. Lakshmana’s eyes must catch an opening or a threat in time for his bow to answer it.
+
+## 6.2292
+
+### Meaning
+
+Having heard Rama, the son of Sumitra embraced him, paid him honour and bowed to him. Then he went to battle.
+
+### Explanation
+
+The embrace belongs to the brothers’ affection. The salute also acknowledges Rama’s authority to send Lakshmana into combat.
+
+## 6.2293
+
+### Meaning
+
+Lakshmana, his arms like elephant trunks, saw Ravana with his terrible gleaming bow raised, showering arrows over the torn and scattered bodies of the vanaras.
+
+### Explanation
+
+The scene is now seen through Lakshmana’s eyes as he approaches the fighting.
+
+## 6.2294
+
+### Meaning
+
+Seeing Ravana, the radiant Hanuman, son of the Wind, beat back the volleys of arrows and charged him.
+
+### Explanation
+
+Hanuman intervenes while Lakshmana is advancing. The fight moves from volleys at a distance to a challenge at close quarters.
+
+## 6.2295
+
+### Meaning
+
+The discerning Hanuman reached Ravana’s chariot, raised his right arm to threaten him and spoke.
+
+### Explanation
+
+The gesture prepares for the specific weapon Hanuman is about to name, his own hand.
+
+## 6.2296
+
+### Meaning
+
+“You have won the privilege that no god, Danava, Gandharva, Yaksha or rakshasa can kill you. You have the vanaras to fear.
+
+### Explanation
+
+Hanuman draws attention to a gap in the protection Ravana obtained. None of the groups he names includes the vanaras.
+
+## 6.2297
+
+### Meaning
+
+This right arm of mine, raised high with its five branches, will drive from your body the spirit that has lived there so long.”
+
+### Explanation
+
+The five branches are Hanuman’s fingers. He threatens to kill Ravana with a single blow of the open hand.
+
+## 6.2298
+
+### Meaning
+
+When Ravana of terrible prowess heard Hanuman’s words, his eyes went red with anger and he said to him,
+
+### Explanation
+
+Ravana’s eyes give the first sign of how deeply the threat has angered him. His reply follows.
+
+## 6.2299
+
+### Meaning
+
+“Strike at once without fear and win lasting fame. Once I know the measure of your strength, vanara, I will destroy you.”
+
+### Explanation
+
+Ravana offers Hanuman the first blow as a test. The fame he promises would outlive the vanara.
+
+## 6.2300
+
+### Meaning
+
+Hearing Ravana, the son of the Wind answered, “I have struck before. Remember your son Aksha.”
+
+### Explanation
+
+Hanuman reminds Ravana of the son he killed during his earlier expedition to Lanka. Ravana already has evidence of his power.
+
+## 6.2301
+
+### Meaning
+
+At those words the mighty, radiant king of the rakshasas struck the son of the Wind on the chest with his palm.
+
+### Explanation
+
+Ravana had invited Hanuman to strike first. The mention of Aksha prompts Ravana himself to deliver the next blow.
+
+## 6.2302
+
+### Meaning
+
+Struck by that palm, Hanuman staggered again and again. The radiant, quick-witted vanara paused a moment, steadied himself and in a fury struck the enemy of the gods with his own open hand.
+
+### Explanation
+
+Hanuman first regains his balance and then answers Ravana with precisely the same kind of blow.
+
+## 6.2303
+
+### Meaning
+
+The blow of the great vanara’s palm shook the ten-necked king as an earthquake shakes a mountain.
+
+### Explanation
+
+The Sanskrit calls a mountain acala, “the unmoving one,” even as it shudders. The isolated final syllable tiḥ has no clear place in the sentence.
+
+## 6.2304
+
+### Meaning
+
+Seeing Ravana struck like that in battle, the sages, vanaras, Siddhas and gods raised a shout, and the asuras joined them.
+
+### Explanation
+
+Even gods and asuras, usually adversaries, greet the sight with one cry.
+
+## 6.2305
+
+### Meaning
+
+Then the radiant Ravana caught his breath and spoke.
+
+### Explanation
+
+The pause to recover answers Hanuman’s own brief pause after the first blow.
+
+## 6.2306
+
+### Meaning
+
+“Well struck, vanara! Your strength makes you an enemy I can admire.” The son of the Wind answered Ravana,
+
+### Explanation
+
+Ravana praises an opponent who has just made him stagger. Hanuman judges his own blow by a harsher standard.
+
+## 6.2307
+
+### Meaning
+
+“Shame on my strength if you are still alive, Ravana! Strike once now, fool. Why boast? Then my fist will take you to Yama’s abode.”
+
+### Explanation
+
+Yama rules the dead. Hanuman promises a fatal blow and now speaks of a clenched fist.
+
+## 6.2308
+
+### Meaning
+
+The words of the son of the Wind set Ravana’s anger ablaze. “… now, fool, why boast?” His eyes blood-red, the powerful king raised his right fist with all his might and drove it into the vanara’s chest.
+
+### Explanation
+
+A broken repetition of Hanuman’s taunt interrupts the account of Ravana’s blow. The text gives no fresh indication of a speaker there.
+
+## 6.2309
+
+### Meaning
+
+Hanuman reeled again and again from the blow to his broad chest.
+
+### Explanation
+
+This short line completes the action of the preceding verse. The repeated movement shows how hard the fist struck.
+
+## 6.2310
+
+### Meaning
+
+Seeing the mighty Hanuman dazed, the master chariot warrior drove swiftly at Nila.
+
+### Explanation
+
+Ravana turns on the vanara commander while Hanuman is still recovering.
+
+## 6.2311
+
+### Meaning
+
+The formidable ten-necked lord of the rakshasas set Nila, commander of the vanara army, ablaze with dreadful serpent-like arrows that pierced deep into an enemy’s vital points.
+
+### Explanation
+
+The arrows combine the look of snakes with a burning effect. Nila is himself the son of Fire.
+
+## 6.2312
+
+### Meaning
+
+Hard pressed by that flood of arrows, Nila, commander of the vanaras, hurled a mountain peak at the rakshasa lord with one hand.
+
+### Explanation
+
+The detail of a single hand conveys Nila’s strength even under a sustained attack.
+
+## 6.2313
+
+### Meaning
+
+Meanwhile the radiant, great-hearted Hanuman had recovered. Looking about, eager to fight, he said angrily,
+
+### Explanation
+
+Hanuman is ready to resume his duel. What he sees when he looks for Ravana checks his advance.
+
+## 6.2314
+
+### Meaning
+
+“Ravana, lord of the rakshasas, is engaged with Nila. It would be wrong to rush at a man already fighting someone else.”
+
+### Explanation
+
+Hanuman applies a restraint on attacking an occupied opponent even in the heat of his own anger.
+
+## 6.2315
+
+### Meaning
+
+With seven keen-pointed arrows the radiant Ravana struck the peak. It shattered and fell.
+
+### Explanation
+
+The seven arrows intercept the missile Nila hurled before the account turned briefly to Hanuman.
+
+## 6.2316
+
+### Meaning
+
+When the vanara commander saw the shattered mountain peak, that slayer of enemy champions blazed with anger like the fire at the end of time.
+
+### Explanation
+
+The image of the fire that consumes the world at its end gives Nila’s anger cosmic scale. The unusual krodhona appears to stand for krodhena, “with anger.”
+
+## 6.2317
+
+### Meaning
+
+Nila hurled ashvakarna and dhava trees, sal and mango trees in full bloom, and many other kinds of trees into the fight.
+
+### Explanation
+
+The list brings the forest into the battle in detail, down to the blossoms still on the uprooted trees.
+
+## 6.2318
+
+### Meaning
+
+Ravana met those trees and cut them apart. He showered the son of Fire with a terrible rain of arrows.
+
+### Explanation
+
+The trees are cut down in flight, leaving Nila exposed to the answering volley.
+
+## 6.2319
+
+### Meaning
+
+Drenched in arrows like a great mountain under a rain cloud, Nila made himself small and landed on the tip of Ravana’s standard.
+
+### Explanation
+
+Nila changes his size to turn the height of Ravana’s own chariot to his advantage.
+
+## 6.2320
+
+### Meaning
+
+At the sight of Fire’s son perched on the tip of his standard, Ravana blazed with rage. Nila let out a roar.
+
+### Explanation
+
+The standard that normally identifies a warrior now carries his roaring opponent.
+
+## 6.2321
+
+### Meaning
+
+Lakshmana, Hanuman and Rama watched in amazement as the vanara appeared on the tip of the standard, on the end of the bow and on top of Ravana’s crown.
+
+### Explanation
+
+The three perches take Nila closer and closer to Ravana himself, right up to the royal crown.
+
+## 6.2322
+
+### Meaning
+
+Even radiant Ravana marvelled at the vanara’s agility. He called up the wondrous, blazing weapon of Agni.
+
+### Explanation
+
+Ravana chooses the weapon of the very god whose son he is fighting. That relationship will matter when the arrow hits.
+
+## 6.2323
+
+### Meaning
+
+Seeing Ravana confused in battle by Nila’s agility, the vanaras shouted for joy. They had got what they wanted.
+
+### Explanation
+
+Nila has broken Ravana’s concentration in full view of the army he had been overwhelming.
+
+## 6.2324
+
+### Meaning
+
+The vanaras’ roar infuriated Ravana. Confusion seized his heart and for a moment he could think of nothing to do.
+
+### Explanation
+
+The noise of the onlookers becomes part of the fight, adding to the disorientation Nila has caused.
+
+## 6.2325
+
+### Meaning
+
+Then Ravana the night-roamer took an arrow charged with Agni’s weapon and looked up at Nila standing atop the standard. The radiant lord of the rakshasas spoke.
+
+### Explanation
+
+The narrative distinguishes the physical shaft in Ravana’s hand from the divine power he has joined to it.
+
+## 6.2326
+
+### Meaning
+
+“Vanara, this extraordinary magic of yours has made you nimble. Now save your life if you can!
+
+### Explanation
+
+Ravana attributes Nila’s speed and changes of size to māyā, a power to assume extraordinary appearances.
+
+## 6.2327
+
+### Meaning
+
+You keep giving yourself one form after another.
+
+### Explanation
+
+The repetition of tāni, “these and those,” imitates the succession of forms that has baffled Ravana.
+
+## 6.2328
+
+### Meaning
+
+Even so, as you struggle to save your life, the arrow I have fitted to my bow, driven by the divine weapon, will strip you of it.”
+
+### Explanation
+
+The Sanskrit returns to the word for life at the end of the threat. The first occurrence appears in the shortened form jīvataṃ.
+
+## 6.2329
+
+### Meaning
+
+With those words the mighty-armed rakshasa king Ravana fitted the arrow charged with the weapon to his bow and struck the commander.
+
+### Explanation
+
+Ravana finally finds a target in Nila after the rapid changes of position.
+
+## 6.2330
+
+### Meaning
+
+Struck in the chest by the arrow charged with that power, Nila fell suddenly to the ground, his body burning.
+
+### Explanation
+
+The fire weapon takes effect on impact. Nila’s descent from the standard ends his display of agility.
+
+## 6.2331
+
+### Meaning
+
+Through his share in his father’s great power and through his own strength, he came down on his knees and kept his life.
+
+### Explanation
+
+Two powers save Nila, his inheritance from Agni and his own energy. The fire has hurt him, but he survives.
+
+## 6.2332
+
+### Meaning
+
+Seeing the vanara unconscious, the ten-necked king, eager for battle, drove at the son of Sumitra in a chariot that thundered like a cloud.
+
+### Explanation
+
+Lakshmana, identified through his mother Sumitra, now faces the charge he asked Rama’s leave to meet.
+
+## 6.2333
+
+### Meaning
+
+Meeting his opponent in the thick of battle, he barred the way and stood blazing. He twanged his bow as though he would shake the earth.
+
+### Explanation
+
+The following verse identifies Ravana as the one sounding his bow. The challenge is loud enough to suggest a tremor underfoot.
+
+## 6.2334
+
+### Meaning
+
+Undaunted, the son of Sumitra called to Ravana as he twanged that immense bow. “Come straight at me, lord of the night-roamers! You should be fighting me instead of the vanaras.”
+
+### Explanation
+
+Lakshmana calls Ravana away from the battered vanara ranks and offers himself as the opponent.
+
+## 6.2335
+
+### Meaning
+
+The rakshasa king heard the full, ringing voice and the fierce snap of a bowstring. In anger he came up to the son of Sumitra, who stood his ground, and spoke.
+
+### Explanation
+
+Lakshmana answers sound with sound. His voice and bowstring both reach Ravana before the two exchange arrows.
+
+## 6.2336
+
+### Meaning
+
+“How lucky for me, descendant of Raghu, that you have come within my sight! Your wits are astray and you are headed for your end. This very instant my volleys of arrows will bring you down and send you to the realm of death.”
+
+### Explanation
+
+Ravana addresses Lakshmana as Raghava. Both brothers belong to Raghu’s line and can bear that name.
+
+## 6.2337
+
+### Meaning
+
+Unimpressed by Ravana’s roar and his upturned, white-tipped fangs, the son of Sumitra replied, “King, men of great power have no need to roar. You boast, foremost of evildoers!
+
+### Explanation
+
+Lakshmana turns a respectful form of address into an insult by naming the group in which Ravana ranks first.
+
+## 6.2338
+
+### Meaning
+
+I know your valour, rakshasa king, your strength, your majesty and your prowess. Here I stand with bow and arrows in hand. Come on! What use are empty boasts?”
+
+### Explanation
+
+Lakshmana acknowledges each of Ravana’s formidable qualities and still invites him to attack.
+
+## 6.2339
+
+### Meaning
+
+Angered at these words, the lord of the rakshasas let fly seven well-fletched arrows. Lakshmana cut them apart with keen-edged shafts whose feathered ends were ornamented with gold.
+
+### Explanation
+
+Seven arrows had shattered Nila’s peak. Lakshmana intercepts a volley of the same size in midair.
+
+## 6.2340
+
+### Meaning
+
+When the lord of Lanka saw them sliced through in an instant, like great serpents with their coils cut apart, anger mastered him. He loosed more sharp arrows.
+
+### Explanation
+
+The image of severed coils catches the way the parts of the arrows fall away from one another.
+
+## 6.2341
+
+### Meaning
+
+Rama’s younger brother sent a fierce shower of arrows from his bow. With razor heads, crescents, fine barbed shafts and broadheads he cut down Ravana’s arrows without wavering.
+
+### Explanation
+
+The verse names several shapes of arrowhead. Their edges and barbs give the reader a close view of Lakshmana’s equipment.
+
+## 6.2342
+
+### Meaning
+
+Seeing volley after volley wasted, the king who was the gods’ enemy marvelled at Lakshmana’s dexterity and fired more sharp arrows.
+
+### Explanation
+
+The repeated tāni tāni marks the successive volleys. Ravana has already marvelled at Nila’s agility, and now he meets its equal in archery.
+
+## 6.2343
+
+### Meaning
+
+Lakshmana swiftly fitted to his bow keen-tipped arrows bright as fire and as forceful as great Indra’s thunderbolt. He released them to kill the lord of the rakshasas.
+
+### Explanation
+
+Having cut down Ravana’s arrows, Lakshmana now shoots directly at the king.
+
+## 6.2344
+
+### Meaning
+
+The rakshasa king cut those shafts apart. Then he struck Lakshmana in the forehead with an arrow given him by the Self-born, bright as the fire at the end of time.
+
+### Explanation
+
+The Self-born is Brahma. Ravana draws on a divine gift to break through Lakshmana’s defence.
+
+## 6.2345
+
+### Meaning
+
+Wounded by Ravana’s arrow, Lakshmana staggered, his grip on his bow slackening. With difficulty he recovered his senses and cut through the bow of Indra’s enemy.
+
+### Explanation
+
+The two bows tell the course of the exchange. One nearly slips from Lakshmana’s hand and the other breaks under his answering shot.
+
+## 6.2346
+
+### Meaning
+
+Having severed the king’s bow, Dasharatha’s son then struck him with three sharp-tipped arrows. The king reeled in pain and only with difficulty regained his senses.
+
+### Explanation
+
+Ravana now experiences the same staggering loss of awareness Lakshmana has just overcome. The form śitāgraḥ appears to describe the arrows despite its unusual ending.
+
+## 6.2347
+
+### Meaning
+
+His bow severed, his body pierced by arrows, wet with fat and drenched in blood, the immensely powerful enemy of the gods took up in battle the spear given him by the Self-born.
+
+### Explanation
+
+Śakti means both “power” and “spear.” The wounded king still has the strength to wield Brahma’s gift.
+
+## 6.2348
+
+### Meaning
+
+The lord of the rakshasa realm hurled that blazing spear with all his might at the son of Sumitra. It looked like smokeless fire and spread terror through the vanara ranks.
+
+### Explanation
+
+The lack of smoke leaves the full glare of the approaching weapon visible.
+
+## 6.2349
+
+### Meaning
+
+Bharata’s younger brother struck the oncoming spear with fierce arrows that blazed like sacrificial fires fed with offerings. Even so, it entered the broad chest of Dasharatha’s son.
+
+### Explanation
+
+Both family titles designate Lakshmana. His arrows hit the spear but fail to turn it aside.
+
+## 6.2350
+
+### Meaning
+
+Mighty though he was, the champion of Raghu’s house blazed again and again where the spear had struck him. As he reeled, the king rushed up and seized him forcefully in both arms.
+
+### Explanation
+
+The play on śakti returns. Lakshmana has great power, yet the weapon of that name has left him staggering.
+
+## 6.2351
+
+### Meaning
+
+Those arms could have lifted the Himalaya, Mandara, Meru, even the three worlds with the immortals in them. In battle they could not lift Bharata’s younger brother.
+
+### Explanation
+
+The list grows from mountains to the whole inhabited cosmos. One wounded man proves heavier for Ravana than all of them.
+
+## 6.2352
+
+### Meaning
+
+Though Brahma’s spear had struck him in the chest, the son of Sumitra recalled his own nature as an inconceivable portion of Vishnu.
+
+### Explanation
+
+The narrator explains Lakshmana’s immovability by telling what he remembers about his divine identity.
+
+## 6.2353
+
+### Meaning
+
+The scourge of the gods pressed the son of Sumitra hard in both arms and found himself unable to lift him. This destroyer of the Danavas’ pride was a portion of Vishnu dwelling in a human body.
+
+### Explanation
+
+Ravana is the thorn in the gods’ side. Lakshmana is the one who humbles the Danavas. The closing phrase repeats the reason Ravana cannot move him.
+
+## 6.2354
+
+### Meaning
+
+Then the enraged son of the Wind charged Ravana. In his fury he struck him on the chest with a fist like a thunderbolt.
+
+### Explanation
+
+Hanuman returns to the fight at the moment Ravana has both arms around Lakshmana.
+
+## 6.2355
+
+### Meaning
+
+The blow of that fist drove Ravana, lord of the rakshasas, to his knees on the ground. He swayed and fell.
+
+### Explanation
+
+Two stages of collapse are given separately, the knees striking the earth and then the whole body falling.
+
+## 6.2356
+
+### Meaning
+
+Blood poured in great quantities from his mouths, eyes and ears.
+
+### Explanation
+
+The plural “mouths” recalls Ravana’s many heads. The line gives the full physical effect of Hanuman’s punch.
+
+## 6.2357
+
+### Meaning
+
+Reeling and helpless, he sank onto the seat of his chariot. He lost consciousness in a faint and could not regain his feet.
+
+### Explanation
+
+The chariot seat supports a king who can no longer stand to fight.
+
+## 6.2358
+
+### Meaning
+
+Seeing the fearsome Ravana unconscious on the battlefield, the sages, all the vanaras and the gods with Indra raised a shout.
+
+### Explanation
+
+The spectators who acclaimed Hanuman’s open-handed blow now see the effect of his fist.
+
+## 6.2359
+
+### Meaning
+
+Meanwhile radiant Hanuman gathered the wounded Lakshmana in both arms and carried him close to Rama.
+
+### Explanation
+
+Hanuman uses both arms just as Ravana did. This time Lakshmana rises easily from the ground.
+
+## 6.2360
+
+### Meaning
+
+Though his enemies could not budge him, Lakshmana grew light for the vanara through the friendship and deep devotion of the son of the Wind.
+
+### Explanation
+
+The narrator attributes the difference to Hanuman’s affection and devotion. Lakshmana’s weight changes with the person trying to carry him.
+
+## 6.2361
+
+### Meaning
+
+The spear left the son of Sumitra, so hard to defeat in battle, and returned to its place in Ravana’s chariot.
+
+### Explanation
+
+The weapon withdraws on its own. Its return explains how Lakshmana is freed of the shaft.
+
+## 6.2362
+
+### Meaning
+
+Free of the spear, Lakshmana, destroyer of enemies, recovered as he recalled that he was a portion of Vishnu beyond the reach of thought.
+
+### Explanation
+
+The divine identity Lakshmana recalled in Ravana’s grip remains in his awareness as he recovers.
+
+## 6.2363
+
+### Meaning
+
+Radiant Ravana too regained consciousness in that great battle. He took sharp arrows and seized a great bow.
+
+### Explanation
+
+Lakshmana has severed Ravana’s earlier bow. The king now arms himself again.
+
+## 6.2364
+
+### Meaning
+
+When Rama saw the vanara army fleeing, its great champions struck down, he charged Ravana on the battlefield.
+
+### Explanation
+
+Rama had first stepped forward before Lakshmana asked to go in his place. The retreat brings him into the fight himself.
+
+## 6.2365
+
+### Meaning
+
+Hanuman approached him and said, “Climb on my back and punish the rakshasa,
+
+### Explanation
+
+The word printed pṛṣṭaṃ is understood as pṛṣṭham, “back.” Hanuman offers Rama a mount from which to face a chariot warrior.
+
+## 6.2366
+
+### Meaning
+
+just as Vishnu, intent on his purpose, mounts mighty Garuda.” Hearing the words of the Wind god’s son, the great hero Rama climbed onto the powerful vanara.
+
+### Explanation
+
+Garuda is Vishnu’s mount. Hanuman likens his service to Garuda’s, and the repeated word “powerful” links the two bearers.
+
+## 6.2367
+
+### Meaning
+
+The lord of men saw Ravana standing in his chariot on the battlefield.
+
+### Explanation
+
+Rama now faces Ravana from Hanuman’s back. The verse places the two kings on their respective mounts before Rama speaks.
+
+## 6.2368
+
+### Meaning
+
+… Rama … the words spoken by the son of the Wind. At the sight of Ravana, radiant Rama charged in anger like Vishnu advancing on Virochana’s son with weapon raised.
+
+### Explanation
+
+The opening has a detached vowel and repeats part of the line about Hanuman’s words. The sentence resumes with Rama’s charge. Virochana’s son is Bali.
+
+## 6.2369
+
+### Meaning
+
+He made his bowstring ring out with a fierce crash like the impact of a thunderbolt.
+
+### Explanation
+
+The snap of Rama’s bow gives Ravana an audible challenge before the words that follow.
+
+## 6.2370
+
+### Meaning
+
+In a deep voice Rama addressed the king of the rakshasas.
+
+### Explanation
+
+The passage shifts from the crash of the bowstring to the depth of Rama’s voice.
+
+## 6.2371
+
+### Meaning
+
+“Stand! Stand your ground! After doing me such an injury, where will you go to escape me, tiger among rakshasas?
+
+### Explanation
+
+The repeated command challenges Ravana to face the consequences of the wrong he has done Rama.
+
+## 6.2372
+
+### Meaning
+
+Go to Indra, Yama or the Sun, to Brahma, Agni or Shiva, or go in any of the ten directions. Wherever you go today, you will never escape me.
+
+### Explanation
+
+Rama names six divine powers who might grant refuge. The ten directions cover the eight points around the horizon and the regions above and below.
+
+## 6.2373
+
+### Meaning
+
+King of the rakshasa hosts, the very man you struck with your spear today, who of his own will suddenly gave way to distress, is death to you, your sons and your wife in today’s battle.
+
+### Explanation
+
+Rama speaks of Lakshmana. The difficult word icchan, “willing,” suggests a voluntary submission to the blow in light of what the narrator has just said about Vishnu.
+
+## 6.2374
+
+### Meaning
+
+This very one slew with arrows fourteen thousand rakshasas of astonishing appearance who had made their home in Janasthana and taken up their finest weapons.”
+
+### Explanation
+
+The Sanskrit etena, “by this one,” follows the reference to Lakshmana. Aranya Kanda 26.35 and 32.1 both credit Rama alone with killing the fourteen thousand.
+
+## 6.2375
+
+### Meaning
+
+Hearing Rama’s words, the rakshasa king struck the mighty son of the Wind, the great vanara carrying Rama into battle, with sharp arrows like flames of the fire at the end of time.
+
+### Explanation
+
+Ravana attacks the bearer first, directing his arrows at Hanuman beneath Rama.
+
+## 6.2376
+
+### Meaning
+
+Though the rakshasa’s arrows struck him in battle, the energy that was Hanuman’s by nature grew still greater.
+
+### Explanation
+
+The word tejas can mean both radiance and vigour. The wounds intensify what Hanuman already possesses.
+
+## 6.2377
+
+### Meaning
+
+Then radiant Rama saw the wounds Ravana had inflicted on that tiger among the vanaras, and anger seized him.
+
+### Explanation
+
+Hanuman grows stronger under fire, yet the visible wounds on his bearer provoke Rama’s immediate response.
+
+## 6.2378
+
+### Meaning
+
+Rama advanced on Ravana’s chariot and cut it to pieces with well-fletched shafts, wheels, horses, standard, parasol, great pennant, driver, thunderbolt, spear and sword together.
+
+### Explanation
+
+The inventory follows the destruction of the vehicle, its crew, the marks of kingship and the weapons on board.
+
+## 6.2379
+
+### Meaning
+
+Then he struck Indra’s enemy hard in the broad, well-formed chest with an arrow like a thunderbolt, as Lord Indra might strike Mount Meru with his vajra.
+
+### Explanation
+
+The comparison makes Ravana as massive as Meru and gives Rama’s arrow the force of Indra’s own weapon.
+
+## 6.2380
+
+### Meaning
+
+That heroic king had never flinched or stirred under the crash of thunderbolts and lightning. Now Rama’s arrow hurt him so badly that he staggered and let his bow fall.
+
+### Explanation
+
+The bow slipping from Ravana’s hand shows the effect of a blow that surpasses the thunderbolt in the comparison.
+
+## 6.2381
+
+### Meaning
+
+Seeing him reel, great-hearted Rama took up a gleaming crescent-headed arrow. With it he sliced off the rakshasa lord’s sun-bright crown in an instant.
+
+### Explanation
+
+The curved cutting edge allows Rama to aim at the crown while leaving the king’s head intact.
+
+## 6.2382
+
+### Meaning
+
+With the crest of his crown cut away and his splendour gone, the rakshasa king looked like a venomous snake drained of venom, like the sun with its fire quenched and its light gone. Rama addressed him on the battlefield.
+
+### Explanation
+
+Rama had marvelled at Ravana’s solar brilliance when he first saw him. The image returns with the light extinguished.
+
+## 6.2383
+
+### Meaning
+
+“You have done a great and terrible deed. You have struck down my champions. You seem exhausted from the effort. Know that I will not bring you under the power of death with my arrows now.
+
+### Explanation
+
+Rama acknowledges what Ravana has done to the vanara leaders and gives his exhaustion as the reason to spare him for the moment.
+
+## 6.2384
+
+### Meaning
+
+Go, I give you leave. Battle has battered you, king of the night-roamers. Go into Lanka, recover your strength and come out again with chariot and bow. Then, standing in your chariot, you will see my strength.”
+
+### Explanation
+
+The reprieve includes a challenge to return fully armed. Rama leaves Ravana no doubt that their combat will resume.
+
+## 6.2385
+
+### Meaning
+
+At these words the king hurried into Lanka, his pride and joy shattered, his bow cut through, his horses and driver dead, his body wounded by arrows and his great crown shorn away.
+
+### Explanation
+
+The losses are counted again as Ravana retreats. The list opens with his broken spirit and ends with the visible loss of his crown.
+
+## 6.2386
+
+### Meaning
+
+Once the mighty lord of the night-roamers, enemy of Danavas and gods, had gone inside, Rama freed the vanaras and Lakshmana of their embedded shafts at the front of that great battlefield.
+
+### Explanation
+
+Rama turns to the wounded. Brahma’s spear has already withdrawn from Lakshmana, who had also taken arrow wounds.
+
+## 6.2387
+
+### Meaning
+
+When the enemy of the king of the gods was beaten back, gods and asuras rejoiced, the hosts of spirits, the quarters of the world and the oceans, the sages and great serpents, and all creatures of land and water.
+
+### Explanation
+
+The sarga closes with joy spreading beyond the spectators to the very directions and seas of the world.
+
+## 6.2388
+
+### Meaning
+
+Back inside the city of Lanka, the king was tormented by fear of Rama’s arrows. His pride was broken and his senses were in turmoil.
+
+### Explanation
+
+The new sarga follows Ravana into the city after the public spectacle of his defeat.
+
+## 6.2389
+
+### Meaning
+
+Great-hearted Rama had overpowered the king as a lion overpowers an elephant or Garuda a serpent.
+
+### Explanation
+
+The first image pits a lion against an animal of immense size. The second puts a serpent within reach of its great enemy Garuda.
+
+## 6.2390
+
+### Meaning
+
+The lord of the rakshasas trembled as he remembered Rama’s arrows, like Brahma’s rod of punishment and bright as lightning.
+
+### Explanation
+
+The arrows are present to Ravana’s memory in two ways, as instruments of punishment and as flashes of light.
+
+## 6.2391
+
+### Meaning
+
+Ravana took his place on his magnificent throne of gold. Looking about at the rakshasas, he spoke.
+
+### Explanation
+
+The golden throne restores the setting of royal authority even as Ravana prepares to admit his defeat.
+
+## 6.2392
+
+### Meaning
+
+“All the extreme austerities I practised have come to nothing. I, the equal of great Indra, have been defeated by a human being.
+
+### Explanation
+
+Ravana measures his defeat against the power he earned through austerities and the divine rival he considers his equal.
+
+## 6.2393
+
+### Meaning
+
+Those terrible words of Brahma have overtaken me. ‘Know that danger will come to you from human beings.’ So it has.
+
+### Explanation
+
+Ravana now recognizes a warning in the words of the same god who gave him powerful weapons.
+
+## 6.2394
+
+### Meaning
+
+I won immunity from death at the hands of gods, Danavas, Gandharvas, Yakshas, rakshasas and serpents. I never asked for it against human beings.
+
+### Explanation
+
+Ravana gives the exact limit of the protection he sought. Earlier Hanuman drew his attention to another omission, the vanaras.
+
+## 6.2395
+
+### Meaning
+
+I think Rama, Dasharatha’s son, is the man foreseen long ago by Anaranya, lord of Ikshvaku’s line, when he said,
+
+### Explanation
+
+Ravana connects the warning about human beings to a prediction made by an earlier king of Rama’s own dynasty.
+
+## 6.2396
+
+### Meaning
+
+‘Lowest of rakshasas, a man will be born in my line who will kill you in battle, you fool, disgrace to your house, along with your sons, ministers, army, horses and charioteers.’
+
+### Explanation
+
+Anaranya’s prediction reaches beyond Ravana to his household and the whole force that sustains his rule.
+
+## 6.2397
+
+### Meaning
+
+Vedavati too cursed me when I assaulted her long ago. She has been born as this blessed Sita, daughter of Janaka.
+
+### Explanation
+
+Ravana himself identifies Sita with Vedavati and links her earlier curse to his present danger.
+
+## 6.2398
+
+### Meaning
+
+Uma, Nandishvara, Rambha and Varuna’s daughter too, just as was said. What the sage uttered through the power of austerity has come to pass. It was no lie.
+
+### Explanation
+
+The Sanskrit compresses a list of names and a statement about a sage’s words into one difficult line. It gives no separate account here of what each said.
+
+## 6.2399
+
+### Meaning
+
+Recognize what has come upon us and act with all your strength. Let the rakshasas take up positions on the watch posts and the tops of the gate towers.
+
+### Explanation
+
+Ravana moves from recalling the warnings to giving orders for the immediate defence of Lanka.
+
+## 6.2400
+
+### Meaning
+
+And wake Kumbhakarna, unmatched in depth, breaker of the pride of gods and Danavas, who lies overcome by Brahma’s curse.”
+
+### Explanation
+
+Brahma’s curse explains why a warrior of such stature is absent when Lanka needs him.
+
+## 6.2401
+
+### Meaning
+
+Knowing that he himself had suffered defeat and that Prahasta was dead, the powerful king issued orders to his formidable rakshasa army.
+
+### Explanation
+
+The narrator brings together the loss of the commander and the defeat of the king that followed it.
+
+## 6.2402
+
+### Meaning
+
+“Keep close watch at the gates. Man the rampart. Wake Kumbhakarna, who has fallen under the power of sleep.
+
+### Explanation
+
+The order to wake one warrior stands alongside the orders for the defence of the whole city.
+
+## 6.2403
+
+### Meaning
+
+He sleeps comfortably without a care, his awareness overcome by Time. That rakshasa sleeps for nine months, six, seven or eight at a stretch.
+
+### Explanation
+
+Ravana lists several possible lengths of sleep. The sequence begins with nine months and then counts up from six.
+
+## 6.2404
+
+### Meaning
+
+It is only the ninth day since he took counsel with us and went to sleep. Wake mighty Kumbhakarna at once.
+
+### Explanation
+
+Ravana contrasts the few days since Kumbhakarna last took counsel with the months he could ordinarily sleep.
+
+## 6.2405
+
+### Meaning
+
+That mighty-armed warrior, foremost of all rakshasas, will quickly kill the vanaras and both princes in battle.
+
+### Explanation
+
+The princes are Rama and Lakshmana. Ravana expects one fighter to dispose of both brothers and their army.
+
+## 6.2406
+
+### Meaning
+
+He is our supreme banner in battle, the foremost of all rakshasas. Yet there lies Kumbhakarna, always asleep, stupefied and devoted to coarse pleasures.
+
+### Explanation
+
+Ravana’s praise turns to irritation. The warrior who should be a rallying point is still in bed.
+
+## 6.2407
+
+### Meaning
+
+Rama has driven me back in this dreadful battle. Once Kumbhakarna is awake, my grief will be over.
+
+### Explanation
+
+Ravana openly admits the cause of his distress and pins his hopes on his brother’s awakening.
+
+## 6.2408
+
+### Meaning
+
+What use is a man with the strength of Indra if he cannot help when a calamity like this has come upon us?”
+
+### Explanation
+
+The standard of strength is again Indra. Ravana now judges that strength by whether it can save Lanka in time.
+
+## 6.2409
+
+### Meaning
+
+Hearing their king’s words, the rakshasas went in great agitation to Kumbhakarna’s residence.
+
+### Explanation
+
+The duty of waking Kumbhakarna now passes from the king giving orders to the troops who must carry them out.
+
+## 6.2410
+
+### Meaning
+
+At Ravana’s command those eaters of flesh and blood hastily gathered perfumes, garlands and food and set out.
+
+### Explanation
+
+They prepare to greet the sleeper with fragrant offerings and a meal. The description of their own diet anticipates what they will bring him.
+
+## 6.2411
+
+### Meaning
+
+They entered Kumbhakarna’s lovely cave with its enormous doorway. It stretched a yojana in every direction, and every kind of fragrance streamed out of it.
+
+### Explanation
+
+A yojana is a measure of travel distance. Using it for the dimensions of a sleeping chamber gives a first sense of the sleeper’s scale.
+
+## 6.2412
+
+### Meaning
+
+Mighty as they were, Kumbhakarna’s breath blew them back. They struggled to find their footing and forced their way into the cave.
+
+### Explanation
+
+The approach is told a second time to show the resistance they face at the entrance every time Kumbhakarna breathes out.
+
+## 6.2413
+
+### Meaning
+
+Inside the beautiful, splendid cave with its pavement of gold, they saw that tiger among rakshasas lying there, terrible to behold.
+
+### Explanation
+
+The gleaming floor and fragrant air lead to the first close view of the sleeper himself.
+
+## 6.2414
+
+### Meaning
+
+They joined forces to rouse the monstrous Kumbhakarna, deep asleep, sprawled like a mountain across the ground.
+
+### Explanation
+
+The verb describes their attempt. The scene that follows shows how far they are from actually waking him.
+
+## 6.2415
+
+### Meaning
+
+There he lay, a terrible sight, hair bristling all over his body. He breathed like a serpent, terrifying them with each great breath.
+
+### Explanation
+
+The breaths they felt as gusts at the door now have the menacing sound of a serpent close at hand.
+
+## 6.2416
+
+### Meaning
+
+His nostrils were fearsome, his mouth as vast as the netherworld. His whole body rested on the bed and smelled of fat and blood.
+
+### Explanation
+
+The smell of Kumbhakarna’s body cuts through the perfumes of his chamber. Patala, the world below, supplies the measure of his mouth.
+
+## 6.2417
+
+### Meaning
+
+They saw mighty Kumbhakarna, tiger among rakshasas and subduer of enemies, wearing a crown, golden armlets clasped around his limbs.
+
+### Explanation
+
+Even in bed the sleeper wears the ornaments of a royal warrior.
+
+## 6.2418
+
+### Meaning
+
+Then those great warriors built up before Kumbhakarna a heap of meat like Mount Meru, a feast to satisfy him completely.
+
+### Explanation
+
+Meru gives the size of the first heap. The attendants have brought food in proportion to the sleeper.
+
+## 6.2419
+
+### Meaning
+
+Those tigers among rakshasas made heaps of deer, buffaloes and wild boars, and an astonishing mound of food besides.
+
+### Explanation
+
+The single mountain of meat resolves into separate heaps arranged by the kinds of animals.
+
+## 6.2420
+
+### Meaning
+
+Then came jars of blood and many kinds of liquor.
+
+### Explanation
+
+This short line names the drinks. The next verse says where the attendants put them.
+
+## 6.2421
+
+### Meaning
+
+The enemies of the gods set them in front of Kumbhakarna. They rubbed the tormentor of enemies with the finest sandalwood paste.
+
+### Explanation
+
+After arranging the food and drink within reach, the attendants turn to the sleeper’s body.
+
+## 6.2422
+
+### Meaning
+
+They covered him with heavenly garlands and sweet perfumes, sent fragrant incense into the air and sang the praises of that scourge of his enemies.
+
+### Explanation
+
+Garlands, scented paste, incense and praise give the first attempt to wake him the form of an elaborate welcome.
+
+## 6.2423
+
+### Meaning
+
+The rakshasas thundered like rain clouds on every side. They blew conches bright as the moon and, growing impatient, raised a deafening shout all at once.
+
+### Explanation
+
+The noise starts from scattered points around the cave and swells into a single concerted cry.
+
+## 6.2424
+
+### Meaning
+
+The night-roamers roared, slapped their arms and flung things about. They made a tremendous din to wake Kumbhakarna.
+
+### Explanation
+
+The Sanskrit says they threw things without naming an object. The rest of the line emphasizes the sound they made.
+
+## 6.2425
+
+### Meaning
+
+Hearing conches, kettledrums and small drums, the slap of arms, battle cries and lions’ roars, birds scattered across the sky in every direction and suddenly fell.
+
+### Explanation
+
+The din has an immediate effect on creatures outside the chamber while the intended listener sleeps on.
+
+## 6.2426
+
+### Meaning
+
+When even their desperate cries failed to rouse the sleeping Kumbhakarna, all those bands of rakshasas seized heavy clubs, pestles and maces.
+
+### Explanation
+
+The attendants have exhausted the effect of their voices. Implements for pounding now join the weapons of war.
+
+## 6.2427
+
+### Meaning
+
+The fierce rakshasas struck Kumbhakarna as he slept comfortably on the ground. They used mountain peaks, pestles, maces, trees, open hands, mallets and fists.
+
+### Explanation
+
+The list ranges from entire mountain peaks to bare hands. The word for comfortable sleep persists through the beating.
+
+## 6.2428
+
+### Meaning
+
+Even the strongest rakshasas could not stand in front of Kumbhakarna because of the wind of his breath.
+
+### Explanation
+
+His breathing still drives back the very men striking him. Their efforts have yet to disturb its rhythm.
+
+## 6.2429
+
+### Meaning
+
+Then the rakshasas of fearsome prowess girded themselves tightly.
+
+### Explanation
+
+They fasten their clothing for the exertion ahead. The account pauses on this preparation before numbering them.
+
+## 6.2430
+
+### Meaning
+
+Ten thousand rakshasas at once sounded double-headed drums, small drums, kettledrums, conches and ranks of pots all around him.
+
+### Explanation
+
+Pots join the instruments. Ten thousand players surround the sleeper to make the noise reach him from every side.
+
+## 6.2431
+
+### Meaning
+
+Looking like great heaps of black eye pigment, they struck him and roared to wake him. He was aware of none of it.
+
+### Explanation
+
+The dark masses of rakshasas are compared to heaps of añjana, the black pigment used to line the eyes.
+
+## 6.2432
+
+### Meaning
+
+When they found they could not wake him, they embarked on an even more violent and brutal attempt.
+
+### Explanation
+
+The escalation now extends beyond the men, their instruments and the sleeping giant.
+
+## 6.2433
+
+### Meaning
+
+They beat horses, camels, donkeys and elephants with sticks, whips and goads. With all their strength they sounded kettledrums, conches and double-headed drums.
+
+### Explanation
+
+The attendants drive the animals to add their cries to the uproar of the instruments.
+
+## 6.2434
+
+### Meaning
+
+They battered his limbs with great wooden implements, mallets and pestles lifted with all their might.
+
+### Explanation
+
+The exact implement called kaṭaṅkara is uncertain here. The other terms make clear that the men are delivering heavy pounding blows.
+
+## 6.2435
+
+### Meaning
+
+The great noise filled the whole of Lanka, mountains and forests included. Still he would not wake.
+
+### Explanation
+
+The sound now reaches the entire island while Kumbhakarna, at its centre, remains asleep.
+
+## 6.2436
+
+### Meaning
+
+Then a thousand kettledrums hung all around him were struck at once with beaters of polished gold.
+
+### Explanation
+
+The text specifies both the number of drums and the material of the beaters used for this concerted stroke.
+
+## 6.2437
+
+### Meaning
+
+Even then, held fast by the curse in his excessive sleep, he would not wake. All those formidable night-roamers lost their temper and flew into a great rage.
+
+### Explanation
+
+Brahma’s curse comes back into view as the reason a thousand drums have failed. The attendants’ impatience has become fury.
+
+## 6.2438
+
+### Meaning
+
+Others determined to wake the rakshasa put forth all their strength.
+
+### Explanation
+
+The short verse introduces several different efforts made by separate groups.
+
+## 6.2439
+
+### Meaning
+
+The night-roamers were furious. Some beat kettledrums, others made a great noise. Some tore out his hair and others bit his ears.
+
+### Explanation
+
+The opening repeats part of the line about the angry night-roamers with a stray initial consonant. Their attack now reaches the sleeper’s hair and ears.
+
+## 6.2440
+
+### Meaning
+
+Others poured hundreds of jars of water into his ears. Kumbhakarna, in the grip of deep sleep, did not stir.
+
+### Explanation
+
+Even an assault directed inside the ears that have resisted so much noise fails to produce a movement.
+
+## 6.2441
+
+### Meaning
+
+Other strong rakshasas took up sledgehammers and mallets and brought them down on his head, chest and limbs.
+
+### Explanation
+
+The doubled list of tools follows the blows from the weapons in their hands to the parts of Kumbhakarna’s body they strike.
+
+## 6.2442
+
+### Meaning
+
+Though they battered him from every side with heavy shataghni weapons secured by ropes, the enormous rakshasa did not wake.
+
+### Explanation
+
+The name shataghni means “hundred-killer.” Here the attackers bind the weapons with ropes to bring them against one sleeper.
+
+## 6.2443
+
+### Meaning
+
+Then they drove a thousand elephants at a run over his body. Kumbhakarna woke. He had felt only a touch.
+
+### Explanation
+
+The verse sets the weight of a thousand running elephants against what the sleeper actually registers on his skin.
+
+## 6.2444
+
+### Meaning
+
+He paid no heed to the heavy blows from the mountain peaks and trees they were dropping on him. His sleep spent and the dread of hunger upon him, he yawned, stretched and suddenly sprang up.
+
+### Explanation
+
+The blows continue as he moves. The narrator gives the end of his sleep and the pressure of hunger as the immediate causes of his rising.
+
+## 6.2445
+
+### Meaning
+
+The night-roamer flung out both arms, huge as serpent coils and mountain peaks, solid as the peaks themselves. His mouth opened like the mare’s mouth of fire beneath the sea, and he gave a grotesque yawn.
+
+### Explanation
+
+Vadavamukha, the mare’s mouth, names the great submarine fire. The comparison gives his gaping mouth the scale of a fiery opening in the ocean.
+
+## 6.2446
+
+### Meaning
+
+As he yawned wide, his mouth, vast as the netherworld, came into view like the sun rising over the summit of Meru.
+
+### Explanation
+
+The depth of the open mouth suggests Patala. Its appearance high above the watchers recalls sunrise over the great mountain.
+
+## 6.2447
+
+### Meaning
+
+The immensely strong night-roamer was awake and yawning. His breath came out like wind sweeping down a mountain.
+
+### Explanation
+
+The wind that kept the rakshasas at a distance now pours out of his open mouth.
+
+## 6.2448
+
+### Meaning
+
+As Kumbhakarna rose, he looked like a cloud attended by cranes, pouring down rain at the end of the hot season.
+
+### Explanation
+
+The cranes pick out the outline of the great rain cloud. The image brings the change from summer heat to the rains into the chamber.
+
+## 6.2449
+
+### Meaning
+
+His two enormous eyes, like blazing fires and bright as lightning, came into view like two great planets aflame.
+
+### Explanation
+
+The lightning belongs to the preceding image of a rain cloud. The paired planets give the eyes a place high in the watchers’ sky.
+
+## 6.2450
+
+### Meaning
+
+Then they showed him all the many kinds of food. The mighty Kumbhakarna devoured the boars and buffaloes.
+
+### Explanation
+
+The attendants can at last offer the food they laid out before beginning the uproar.
+
+## 6.2451
+
+### Meaning
+
+Hungry, the enemy of Indra ate meat. Thirsty, he drank blood. Then he drank jars of fat and liquor as well.
+
+### Explanation
+
+The paired participles match hunger with flesh and thirst with blood before the list adds what else he drank.
+
+## 6.2452
+
+### Meaning
+
+When the night-roamers saw he had eaten his fill, they sprang up, bowed their heads before him and gathered around him on every side.
+
+### Explanation
+
+The attendants wait for his appetite to be satisfied before approaching him with the reason for their visit.
+
+## 6.2453
+
+### Meaning
+
+His eyes still heavy with sleep and his sight clouded, he looked all around and saw the night-roamers.
+
+### Explanation
+
+An irregular break divides the description of his eyes across two written forms. The following phrase confirms that his vision is blurred.
+
+## 6.2454
+
+### Meaning
+
+The foremost of rakshasas soothed them all. Surprised that they had woken him, he said to them,
+
+### Explanation
+
+Kumbhakarna’s first words reassure the attendants who have just subjected him to such a beating.
+
+## 6.2455
+
+### Meaning
+
+“Why have you taken such pains to wake me? Is all well with the king? Has he anything to fear?
+
+### Explanation
+
+He asks first about Ravana’s safety. The extraordinary effort to rouse him implies a royal emergency.
+
+## 6.2456
+
+### Meaning
+
+Surely some great danger from outside has made you wake me in such haste.
+
+### Explanation
+
+The word anyebhyaḥ, “from others,” directs his suspicion towards an enemy.
+
+## 6.2457
+
+### Meaning
+
+Today I will tear out the root of the rakshasa king’s fear. I will bring down great Indra or strike down Agni himself.
+
+### Explanation
+
+Kumbhakarna imagines opponents among the gods. Anala here names Fire, the god Agni.
+
+## 6.2458
+
+### Meaning
+
+My elder would never have me woken for a trifle. Tell me exactly what has brought you to wake me.”
+
+### Explanation
+
+He calls Ravana his guru, the elder whose authority he acknowledges in the family.
+
+## 6.2459
+
+### Meaning
+
+The king’s minister Yupaksha joined his palms and addressed the mighty Kumbhakarna, who spoke with such agitation.
+
+### Explanation
+
+A minister now answers the demand for a precise account of the danger.
+
+## 6.2460
+
+### Meaning
+
+“My lord, we never have any cause to fear the gods. It is the terrible fear of a human being that weighs upon us.
+
+### Explanation
+
+Yupaksha immediately corrects Kumbhakarna’s expectation that he will have to fight Indra or Agni.
+
+## 6.2461
+
+### Meaning
+
+Neither Daityas nor Danavas have ever inspired in us such fear as this human danger that has overtaken us, my lord.
+
+### Explanation
+
+The minister extends the comparison to two more formidable groups against whom the rakshasas have fought.
+
+## 6.2462
+
+### Meaning
+
+Vanaras as big as mountains surround Lanka. We are in terrible fear of Rama, who burns with anguish over Sita’s abduction.
+
+### Explanation
+
+Yupaksha separates the visible force surrounding the city from the man whose anger drives the attack.
+
+## 6.2463
+
+### Meaning
+
+One vanara alone burned this great city earlier. Prince Aksha fell with his followers and elephants.
+
+### Explanation
+
+The vanara is Hanuman. The minister reaches back to his first visit to Lanka to convey what even one member of the invading army could do.
+
+## 6.2464
+
+### Meaning
+
+Even the lord of the rakshasas himself, scion of Pulastya and scourge of the gods, was left for dead in battle by Rama, bright as the sun.
+
+### Explanation
+
+“Left for dead” conveys Yupaksha’s report. In the preceding sarga Rama spoke directly to the defeated Ravana and gave him leave to return to Lanka.
+
+## 6.2465
+
+### Meaning
+
+Here Rama reduced the king to a plight no god, Daitya or Danava had ever brought him to. He let him go with his life hanging in the balance.”
+
+### Explanation
+
+Yupaksha makes Ravana’s survival itself a sign of defeat. His life depended on his opponent’s decision to release him.
+
+## 6.2466
+
+### Meaning
+
+When Kumbhakarna heard from Yupaksha how his brother had been defeated in battle, his eyes opened wide and he answered him,
+
+### Explanation
+
+The eyes that were clouded with sleep are wide open at the news of Ravana’s defeat.
+
+## 6.2467
+
+### Meaning
+
+“Yupaksha, this very day I will kill the entire vanara army, Rama and Lakshmana in battle. Afterwards I will see Ravana.
+
+### Explanation
+
+Kumbhakarna proposes to deal with the fighting before reporting to his brother. That order of events prompts the objection that follows.
+
+## 6.2468
+
+### Meaning
+
+I will feast the rakshasas on the flesh and blood of the vanaras. I myself will drink the blood of Rama and Lakshmana.”
+
+### Explanation
+
+He assigns the vanaras to the army’s feast and reserves the blood of the two princes for himself.
+
+## 6.2469
+
+### Meaning
+
+Hearing this boast, all the more reckless for the anger behind it, Mahodara, a chief among the rakshasa warriors, joined his palms and spoke.
+
+### Explanation
+
+The narrator marks the fault in Kumbhakarna’s plan before Mahodara challenges it with a respectful gesture.
+
+## 6.2470
+
+### Meaning
+
+“Mighty warrior, hear what Ravana has to say and weigh the advantages and dangers. There will still be time afterwards to defeat your enemies in battle.”
+
+### Explanation
+
+Mahodara questions the timing of the attack while allowing Kumbhakarna his confidence in victory.
+
+## 6.2471
+
+### Meaning
+
+Hearing Mahodara’s words, the radiant and powerful Kumbhakarna prepared to set out, surrounded by rakshasas.
+
+### Explanation
+
+Kumbhakarna accepts the pause for consultation. Messengers go ahead to ask what the king wants him to do.
+
+## 6.2472
+
+### Meaning
+
+Having roused that fearsome-eyed warrior, terrible in appearance and in prowess, the rakshasas hurried to the palace of the ten-necked king.
+
+### Explanation
+
+The narrative follows the attendants back to Ravana after their long struggle to wake his brother.
+
+## 6.2473
+
+### Meaning
+
+They approached the ten-necked king seated on his great throne. All the night-roamers cupped their joined hands and spoke.
+
+### Explanation
+
+The folded hands mark the formal delivery of their report at court.
+
+## 6.2474
+
+### Meaning
+
+“Foremost of rakshasas, your brother Kumbhakarna is awake. What should he do? Should he march straight out from there, or will you see him here first?”
+
+### Explanation
+
+The attendants put the choice between immediate battle and a royal audience to Ravana himself.
+
+## 6.2475
+
+### Meaning
+
+Delighted, Ravana answered the rakshasas before him, “I want to see him here. Let him receive the honours due to him.”
+
+### Explanation
+
+Ravana’s answer settles the route. Kumbhakarna’s first destination will be the palace.
+
+## 6.2476
+
+### Meaning
+
+“So be it,” the rakshasas said. At Ravana’s command they all went back and delivered this message to Kumbhakarna.
+
+### Explanation
+
+The messengers make a return journey from the royal throne to the sleeping chamber.
+
+## 6.2477
+
+### Meaning
+
+“The king, foremost of all rakshasas, longs to see you. Make up your mind to go and bring joy to your brother.”
+
+### Explanation
+
+The appeal shifts from royal command to the comfort a brother’s presence can bring.
+
+## 6.2478
+
+### Meaning
+
+On learning his brother’s command, the formidable, mighty-armed Kumbhakarna said, “So be it,” and sprang from his bed.
+
+### Explanation
+
+The account returns to the bedside for the moment of departure. Kumbhakarna answers with the same words of assent the messengers used.
+
+## 6.2479
+
+### Meaning
+
+In high spirits he washed his face, bathed and put on his finest ornaments. Then, thirsty, he called at once for a drink to stir his strength.
+
+### Explanation
+
+Bathing and adornment prepare him for court. The request for a strengthening drink comes after the meal he has already consumed.
+
+## 6.2480
+
+### Meaning
+
+At Ravana’s command the rakshasas hurried to have jars of various liquors brought to him at once.
+
+### Explanation
+
+The repeated words for haste show how quickly the king’s attendants supply what his brother wants.
+
+## 6.2481
+
+### Meaning
+
+After drinking two thousand jars he set out. Flushed with drink and a little excited, full of vigour and strength, Kumbhakarna strode forth in high spirits, looking like Yama, the ender of life at the appointed hour.
+
+### Explanation
+
+The enormous count of jars is set against the slight excitement they produce. His own delight accompanies an appearance as dreadful as the lord of death.
+
+## 6.2482
+
+### Meaning
+
+With troops of rakshasas around him, Kumbhakarna made the earth shake at every step on his way to his brother’s palace.
+
+### Explanation
+
+The force that had been felt in his sleeping breath now passes through his feet into the ground.
+
+## 6.2483
+
+### Meaning
+
+His body lit up the royal road as the thousand-rayed sun lights the earth. Surrounded by a garland of folded hands, he went on like Indra approaching the home of the Self-born.
+
+### Explanation
+
+The people lining the road hold their palms together in salute. Their hands form the garland, and Ravana’s palace takes the place of Brahma’s dwelling.
+
+## 6.2484
+
+### Meaning
+
+Outside the city the forest-dwellers suddenly caught sight of that destroyer of enemies on the royal road. At his immeasurable bulk, like a mountain peak, the vanara troop leaders trembled.
+
+### Explanation
+
+Kumbhakarna is still on a street inside Lanka, yet his height makes him visible to the commanders outside.
+
+## 6.2485
+
+### Meaning
+
+Some sought shelter with Rama, their protector. Some fell in distress, others fled in every direction and still others lay on the ground stricken with terror.
+
+### Explanation
+
+Four successive groups show the different effects of panic, from deliberate flight to complete helplessness.
+
+## 6.2486
+
+### Meaning
+
+The forest-dwellers saw that astonishing, gigantic figure, crowned and tall as a mountain peak, seeming to touch the sun with his own brilliance. Seized with fear, they scattered in every direction.
+
+### Explanation
+
+The sarga ends with the sight that breaks the vanara ranks. Kumbhakarna has caused a rout before striking a blow.
+
+## 6.2487
+
+### Meaning
+
+Then the valiant, radiant Rama took up his bow and saw the crowned, enormous figure of Kumbhakarna.
+
+### Explanation
+
+The watchers have been fleeing. Rama’s first response is to take up his bow. The unusual opening of bhahātejā appears to stand for mahātejā, “of great splendour.”
+
+## 6.2488
+
+### Meaning
+
+They saw that foremost rakshasa towering like a mountain, like Lord Narayana of old striding across the sky. He looked like a cloud heavy with rain and wore armlets of gold.
+
+### Explanation
+
+The comparison recalls Vishnu’s great strides across the worlds. The gold against the dark cloud prepares for Rama’s image of lightning.
+
+## 6.2489
+
+### Meaning
+
+At the sight of him the great vanara army took to flight again.
+
+### Explanation
+
+The short line supplies the subject of the preceding description and returns to the panic at the close of the last sarga.
+
+## 6.2490
+
+### Meaning
+
+Seeing his army in flight and the rakshasa looming ever larger, Rama spoke in wonder to Vibhishana.
+
+### Explanation
+
+Rama turns again to the one man on his side who can name the warriors of Lanka and explain their powers.
+
+## 6.2491
+
+### Meaning
+
+“Hero, who is that crowned, tawny-eyed figure, huge as a mountain, visible in Lanka like a rain cloud shot through with lightning?
+
+### Explanation
+
+Rama singles out the crown and eyes against the great dark shape that has startled his army.
+
+## 6.2492
+
+### Meaning
+
+There he stands alone, so huge he seems to be a banner raised above the earth. At the sight of him all the vanaras scatter in every direction.
+
+### Explanation
+
+A battlefield standard rises high enough for a whole force to see. This figure seems to serve that purpose for the earth itself.
+
+## 6.2493
+
+### Meaning
+
+Tell me who that giant is. Is he a rakshasa or perhaps an asura? I have never seen a creature like him before.”
+
+### Explanation
+
+Rama has fought rakshasas before, yet the size of this one makes him ask what kind of being he faces.
+
+## 6.2494
+
+### Meaning
+
+Questioned by Prince Rama, who carried out his tasks without weariness, the wise Vibhishana answered that descendant of Kakutstha,
+
+### Explanation
+
+Kakutstha is an ancestor of Rama. The family title identifies the prince to whom Vibhishana gives his account.
+
+## 6.2495
+
+### Meaning
+
+“That is mighty Kumbhakarna, son of Vishravas. He defeated both Yama and Indra in battle. No other rakshasa matches him in size.
+
+### Explanation
+
+The two defeated gods are named by their titles Vaivasvata and Vasava. Vibhishana gives the giant’s parentage before describing his exploits.
+
+## 6.2496
+
+### Meaning
+
+Rama, in battle he has routed gods and Danavas, Yakshas, serpents, flesh-eaters, Gandharvas, Vidyadharas and Kinnaras by the thousand.
+
+### Explanation
+
+The long list ranges from divine armies to flesh-eaters like the rakshasas themselves. The final count applies across the groups.
+
+## 6.2497
+
+### Meaning
+
+The gods could not kill mighty, strange-eyed Kumbhakarna with his spear in hand. Bewildered, they thought, ‘This is Death himself.’
+
+### Explanation
+
+The fear his appearance has just inspired among the vanaras once seized even the gods.
+
+## 6.2498
+
+### Meaning
+
+Kumbhakarna has his vigour and tremendous strength by nature. The other rakshasa chiefs owe their strength to the boons they were granted.
+
+### Explanation
+
+Vibhishana traces Kumbhakarna’s power to birth. The story of his first act follows immediately.
+
+## 6.2499
+
+### Meaning
+
+The instant he was born, that huge being was tormented by hunger and devoured many thousands of creatures.
+
+### Explanation
+
+His first use of his strength was to feed an appetite already large enough to threaten the living world.
+
+## 6.2500
+
+### Meaning
+
+As he went on devouring them, the terrified creatures sought shelter with Indra and told him what was happening.
+
+### Explanation
+
+The appeal of the surviving creatures brings Indra into the story as their protector.
+
+## 6.2501
+
+### Meaning
+
+Furious, great Indra, wielder of the thunderbolt, struck Kumbhakarna with its keen edge. The mighty rakshasa staggered under Indra’s blow and roared aloud in anger.
+
+### Explanation
+
+Indra’s weapon moves Kumbhakarna but leaves him able to answer. The first response is a roar.
+
+## 6.2502
+
+### Meaning
+
+Already terrified, the earth trembled still more when she heard the tremendous sound of wise Kumbhakarna roaring again and again.
+
+### Explanation
+
+The earth herself feels the fear that first drove her creatures to seek Indra’s aid.
+
+## 6.2503
+
+### Meaning
+
+There in his anger mighty Kumbhakarna wrenched a tusk from great Indra’s elephant Airavata and struck Indra in the chest with it.
+
+### Explanation
+
+Kumbhakarna makes a weapon of the tusk of Indra’s own mount and turns it on the rider.
+
+## 6.2504
+
+### Meaning
+
+Indra blazed with the pain of Kumbhakarna’s blow. The gods, the Brahmarshis and the Danavas suddenly lost heart.
+
+### Explanation
+
+Brahmarshis are sages of high spiritual attainment. Even those witnesses and the Danavas share the gods’ dismay at the blow.
+
+## 6.2505
+
+### Meaning
+
+Indra went with the creatures to the abode of the Self-born. Together they told the lord of creatures of Kumbhakarna’s wickedness.
+
+### Explanation
+
+The Self-born and the lord of creatures are both Brahma. Indra now joins the appeal of those who first came to him.
+
+## 6.2506
+
+### Meaning
+
+They told how he devoured living beings, assaulted the gods, destroyed hermitages and repeatedly abducted other men’s wives.
+
+### Explanation
+
+The complaint extends beyond the hunger that began the story to attacks on the gods, ascetics and households.
+
+## 6.2507
+
+### Meaning
+
+‘If he keeps eating living beings like this every day, the world will soon be empty.’
+
+### Explanation
+
+The next line identifies Indra as the speaker. His warning asks Brahma to consider the survival of the whole creation.
+
+## 6.2508
+
+### Meaning
+
+Hearing Indra’s words, the grandsire of all the worlds summoned the rakshasas and saw Kumbhakarna.
+
+### Explanation
+
+Brahma acts as the ancestor of the very beings whose continued existence is at risk.
+
+## 6.2509
+
+### Meaning
+
+The mere sight of Kumbhakarna frightened the lord of creatures. Having looked upon him and given reassurance, the Self-born spoke,
+
+### Explanation
+
+Even Brahma feels the fear the giant causes. The Sanskrit leaves the recipient of his reassurance unstated.
+
+## 6.2510
+
+### Meaning
+
+‘Pulastya’s son must have created you for the destruction of the world. From this day on you shall lie as though dead.’
+
+### Explanation
+
+Pulastya’s son is Vishravas, Kumbhakarna’s father. Brahma’s sentence imposes a deathlike stillness on the voracious giant.
+
+## 6.2511
+
+### Meaning
+
+Overcome by Brahma’s curse, Kumbhakarna fell before the lord. Then Ravana, greatly alarmed, spoke up,
+
+### Explanation
+
+The curse takes effect in Brahma’s presence. Seeing his brother fall moves Ravana to intervene.
+
+## 6.2512
+
+### Meaning
+
+‘A golden tree has grown to maturity and is cut down just when it should bear fruit! Lord of creatures, it is wrong to curse your own grandson this way.
+
+### Explanation
+
+Ravana compares the curse to felling a tree before the family can enjoy its fruit. Naptṛ can also mean a more distant descendant, here in the line through Pulastya and Vishravas.
+
+## 6.2513
+
+### Meaning
+
+Your word cannot be false. He will sleep, beyond a doubt. But set a term for his sleeping and for his waking.’
+
+### Explanation
+
+Ravana asks for a limit on the duration of the curse while accepting that Brahma’s pronouncement must take effect.
+
+## 6.2514
+
+### Meaning
+
+Hearing Ravana’s plea, the Self-born replied,
+
+### Explanation
+
+The brief introduction gives the answer to Brahma himself. The exact periods of sleep and waking follow.
+
+## 6.2515
+
+### Meaning
+
+‘He will sleep six months and stay awake for one day. But in that single day this hungry warrior, roaming the earth with jaws wide open, could devour the worlds like a raging fire.’
+
+### Explanation
+
+Brahma fixes a six-month term here. Earlier Ravana listed several possible spans of sleep, ranging from six to nine months.
+
+## 6.2516
+
+### Meaning
+
+Now King Ravana, overtaken by disaster and afraid of your prowess, has had Kumbhakarna awakened.
+
+### Explanation
+
+Vibhishana’s account returns from the origin of the curse to the reason Ravana has interrupted his brother’s sleep today.
+
+## 6.2517
+
+### Meaning
+
+There he is, that warrior of fearsome strength, out of his camp and running about in a fury, devouring vanaras.
+
+### Explanation
+
+Vibhishana describes the threat in the present tense. The appetite that endangered the worlds is now turned on Rama’s army.
+
+## 6.2518
+
+### Meaning
+
+Today the vanaras have fled at the mere sight of Kumbhakarna. How will they hold him back when he is angry in battle?
+
+### Explanation
+
+Vibhishana sees fear as the immediate obstacle to putting a force in the giant’s way.
+
+## 6.2519
+
+### Meaning
+
+Tell every vanara, ‘This is a machine raised up high.’ Once they understand it that way, the vanaras here will lose their fear.”
+
+### Explanation
+
+Vibhishana proposes a deliberate deception. A towering siege device might look less frightening than a living warrior of that size.
+
+## 6.2520
+
+### Meaning
+
+Having heard Vibhishana’s well-reasoned words, spoken with a friendly countenance, Rama addressed Nila, commander of the army.
+
+### Explanation
+
+The narrative moves directly to Rama’s orders for deployment. It leaves open whether anyone passed on the story about the machine.
+
+## 6.2521
+
+### Meaning
+
+“Go, son of Fire. Draw up all the troops, take control of Lanka’s gates, patrol paths and crossings, and hold your ground.
+
+### Explanation
+
+Rama addresses Nila by his father Agni. The order puts the army along the approaches through which Lanka’s force could advance.
+
+## 6.2522
+
+### Meaning
+
+Gather mountain peaks, trees and boulders. Let all the vanaras stand armed and ready with rocks in their hands.”
+
+### Explanation
+
+The vanaras are to assemble a stock of missiles and have a weapon in every fighter’s hand.
+
+## 6.2523
+
+### Meaning
+
+At Rama’s command Nila, the vanara commander, an elephant among his kind, duly gave the orders to the vanara host.
+
+### Explanation
+
+Calling Nila an elephant among vanaras marks him as a leader of conspicuous strength.
+
+## 6.2524
+
+### Meaning
+
+Then Gavaksha, Sharabha, Hanuman and Angada, themselves like mountains, seized mountain peaks and went up to the gate.
+
+### Explanation
+
+Four champions lead the return to the gate. Their size matches the missiles they carry.
+
+## 6.2525
+
+### Meaning
+
+Hearing Rama’s words, the heroic vanaras, confident of victory, battered the enemy army with trees.
+
+### Explanation
+
+The troops that scattered at the sight of Kumbhakarna have recovered enough confidence to attack.
+
+## 6.2526
+
+### Meaning
+
+Then that formidable vanara host, hands gleaming as they held rocks aloft, shone like a vast, threatening mass of great rain clouds gathered near a mountain.
+
+### Explanation
+
+A single giant first appeared as a rain cloud. The closing image gives the whole rallied army the force of a bank of storm clouds.
+
+## 6.2527
+
+### Meaning
+
+So ends the sixty-first sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+This closing formula names the book and marks the end of the sarga in which Vibhishana explains Kumbhakarna’s power and sleep.
+
+## 6.2528
+
+### Meaning
+
+Still dazed with sleep, Kumbhakarna, that tiger among rakshasas and a warrior of immense prowess, went down the splendid royal road.
+
+### Explanation
+
+Even on the way to the palace Kumbhakarna is in the grip of what the poet calls the intoxication of sleep.
+
+## 6.2529
+
+### Meaning
+
+Thousands of rakshasas surrounded the all but invincible warrior as he went, and flowers rained on him from the houses.
+
+### Explanation
+
+People hail him from the houses along the road while a great crowd escorts him on foot.
+
+## 6.2530
+
+### Meaning
+
+He saw the vast and lovely residence of the lord of the rakshasas, covered in golden latticework and radiant as the sun.
+
+### Explanation
+
+The open pattern of gold spreads across the palace, giving the building its dazzling appearance.
+
+## 6.2531
+
+### Meaning
+
+He entered the rakshasa lord’s residence like the sun entering a bank of clouds. In the distance he saw his elder brother on his throne, as Indra might see the Self-born seated on his.
+
+### Explanation
+
+The second comparison gives Ravana the seat of Brahma, the Self-born creator, and Kumbhakarna the part of Indra approaching him.
+
+## 6.2532
+
+### Meaning
+
+As Kumbhakarna walked up to his brother’s hall, crowded with rakshasas, the earth shook each time he set his foot down.
+
+### Explanation
+
+The focus shifts from what Kumbhakarna can see at a distance to the weight of his own approach.
+
+## 6.2533
+
+### Meaning
+
+He reached his brother’s house and passed into the inner court. There he saw his elder seated in the aerial car Pushpaka, deeply troubled.
+
+### Explanation
+
+The word guru marks the respect Kumbhakarna owes his elder brother. Even in the royal car Ravana’s anxiety shows.
+
+## 6.2534
+
+### Meaning
+
+At the sight of Kumbhakarna before him, the delighted ten-necked king rose quickly and drew him close.
+
+### Explanation
+
+Ravana breaks the formality of the audience by rising to meet his younger brother.
+
+## 6.2535
+
+### Meaning
+
+Mighty Kumbhakarna bowed at the feet of his brother seated on the couch and asked, “What is to be done?”
+
+### Explanation
+
+Kumbhakarna makes his submission to the king and asks at once for his orders.
+
+## 6.2536
+
+### Meaning
+
+Ravana sprang up for joy and embraced Kumbhakarna. Held close by his brother and given the welcome due to him,
+
+### Explanation
+
+The second half describes the embrace from Kumbhakarna’s side. The sentence continues with his acceptance of the seat offered to him.
+
+## 6.2537
+
+### Meaning
+
+Kumbhakarna took a fine seat of heavenly beauty. Once seated, the mighty warrior turned to Ravana, his eyes red with anger, and spoke.
+
+### Explanation
+
+The courtesy of the reception leaves Kumbhakarna’s anger at the summons very much in evidence.
+
+## 6.2538
+
+### Meaning
+
+“King, why did you take such pains to wake me? Tell me whom you fear. Who is to die today?”
+
+### Explanation
+
+Kumbhakarna already takes it for granted that the person threatening Ravana will be dead by the end of the day.
+
+## 6.2539
+
+### Meaning
+
+With his eyes turned a little aside, Ravana addressed his angry brother Kumbhakarna, who was there before him.
+
+### Explanation
+
+The text has kuddha here, apparently a spelling of kruddha, “angry.” The slight movement of the eyes accompanies Ravana’s reply.
+
+## 6.2540
+
+### Meaning
+
+“Mighty one, you have been asleep a very long time. While you rested at ease you knew nothing of the danger Rama has brought upon me.
+
+### Explanation
+
+The long sleep explains why Ravana must tell his brother about events that have overtaken Lanka.
+
+## 6.2541
+
+### Meaning
+
+Powerful Rama, Dasharatha’s son, has crossed the sea with Sugriva and his army. He is cutting us off at the root.
+
+### Explanation
+
+Ravana sees the invasion as a threat to the very survival of his people. The bridge in the next verse explains the crossing.
+
+## 6.2542
+
+### Meaning
+
+Look at the woods and gardens of Lanka! The vanaras have come easily over the bridge and turned the whole place into one vast sea of vanaras.
+
+### Explanation
+
+The image of a new sea on land follows immediately upon the crossing of the real sea.
+
+## 6.2543
+
+### Meaning
+
+The vanaras have killed the very best of the rakshasas in battle. Yet I never see the ranks of the vanaras grow any thinner in the fighting.
+
+### Explanation
+
+Ravana measures the losses of his own leading warriors against an enemy force that seems undiminished.
+
+## 6.2544
+
+### Meaning
+
+Nor have the vanaras ever been beaten in battle.
+
+### Explanation
+
+This short line stands alone in the text. It completes Ravana’s assessment of the fighting so far.
+
+## 6.2545
+
+### Meaning
+
+Such is the danger that has arisen. Save this city, mighty one! Destroy these foes today. That is why we woke you.
+
+### Explanation
+
+The feminine “this” anticipates the name of the city in the next plea. Ravana finally answers the question about the summons.
+
+## 6.2546
+
+### Meaning
+
+Come to my aid, for my whole treasury is spent. Save this city of Lanka, where only children and the old remain.
+
+### Explanation
+
+In pleading for help Ravana pictures a city stripped both of its wealth and of those able to fight.
+
+## 6.2547
+
+### Meaning
+
+Mighty-armed one, do this exceedingly difficult deed for your brother. Surely I have never spoken to you like this before, brother, scourge of foes!
+
+### Explanation
+
+The repeated appeal to brotherhood underscores how unusual it is for Ravana to plead for a service.
+
+## 6.2548
+
+### Meaning
+
+I love you and hold you in the highest esteem. Bull among rakshasas, many a time in the wars of the gods and asuras you have faced the gods in battle array and overcome the asuras in combat.
+
+### Explanation
+
+Ravana recalls his brother’s experience against both parties in the wars of the gods and asuras.
+
+## 6.2549
+
+### Meaning
+
+Bring all that strength to bear now, you of terrible prowess. Among all living beings no warrior can be found to match you.
+
+### Explanation
+
+The earlier battles supply the measure of the strength Ravana wants deployed against Rama.
+
+## 6.2550
+
+### Meaning
+
+You love battle and are dear to your kin. Do me this greatest kindness and service in whatever way you please. Scatter the enemy army with your own might as a great wind rises and scatters an autumn cloud.”
+
+### Explanation
+
+Ravana plays on the word priya, “dear” or “pleasing,” linking what his brother enjoys in battle with the favour he seeks for himself.
+
+## 6.2551
+
+### Meaning
+
+So ends the sixty-second sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The sarga closes with Ravana’s appeal. Kumbhakarna has yet to answer his brother’s account of the war.
+
+## 6.2552
+
+### Meaning
+
+Hearing the lament of the king of the rakshasas, Kumbhakarna laughed and said these words.
+
+### Explanation
+
+The laugh answers Ravana’s extravagant praise. Kumbhakarna begins by reminding him of an earlier warning.
+
+## 6.2553
+
+### Meaning
+
+“Here is the very trouble we foresaw long ago when the council came to its decision. You have brought it on yourself by disregarding those who wished you well.
+
+### Explanation
+
+The plural “we” places Kumbhakarna among those who saw the danger when the policy was discussed.
+
+## 6.2554
+
+### Meaning
+
+The fruit of your evil deed has come upon you quickly indeed, as a man who does evil plunges into the hells.
+
+### Explanation
+
+The speed with which the deed bears fruit is part of the rebuke. Ravana is already suffering for it.
+
+## 6.2555
+
+### Meaning
+
+Great king, you gave this undertaking no thought at the outset. Sheer pride in your strength kept you from considering what would follow.
+
+### Explanation
+
+The first failure came before the deed itself, when Ravana could still have weighed its consequences.
+
+## 6.2556
+
+### Meaning
+
+A man invested with sovereign power who does last what should come first and first what should come last knows nothing of good policy or bad.
+
+### Explanation
+
+Kumbhakarna makes the order of deliberation and action a test of a ruler’s judgment.
+
+## 6.2557
+
+### Meaning
+
+Deeds done in the wrong order, with no regard for place or time, are spoiled like offerings made among the ritually impure.
+
+### Explanation
+
+Just as an offering requires the proper ritual conditions, an undertaking can fail through the circumstances of its performance.
+
+## 6.2558
+
+### Meaning
+
+A man who understands the five ways of applying the three kinds of action and comes to an agreement with his ministers walks the proper path.
+
+### Explanation
+
+The verse names a threefold and a fivefold classification without spelling out their members. It also requires a decision shared with the ministers.
+
+## 6.2559
+
+### Meaning
+
+A king who wishes to frame an agreement in keeping with received teaching uses his judgment to assess his ministers and see who his friends are.
+
+### Explanation
+
+A minister’s appointment gives him access to the council. The king still has to judge his loyalty.
+
+## 6.2560
+
+### Meaning
+
+Lord of the rakshasas, a man should pursue duty, prosperity and pleasure in due season, whether one at a time, all together or in any of the three possible pairs.
+
+### Explanation
+
+The pairs are duty with prosperity, duty with pleasure, and prosperity with pleasure. Which to pursue depends on the occasion.
+
+## 6.2561
+
+### Meaning
+
+If a king or a royal officer hears which of these three is best and fails to grasp it, all his learning is wasted.
+
+### Explanation
+
+The question is which aim deserves priority in the particular circumstances the ruler faces.
+
+## 6.2562
+
+### Meaning
+
+Best of rakshasas, consider gifts, conciliatory words, sowing dissension and the timely use of force. Consider how to apply them and distinguish sound policy from bad.
+
+### Explanation
+
+The Sanskrit gives the means of policy as a list, leaving the action of considering them to be understood from the surrounding advice.
+
+## 6.2563
+
+### Meaning
+
+A self-controlled man who consults his ministers and pursues duty, prosperity and pleasure at their proper times will meet with no calamity in this world.
+
+### Explanation
+
+Kumbhakarna joins self-command to consultation. Together they govern when a ruler should seek each of the three ends.
+
+## 6.2564
+
+### Meaning
+
+A king survives by taking counsel with ministers who understand the real state of affairs. Together they must weigh what he should do or leave undone and what benefit will follow.
+
+### Explanation
+
+The king must ask about the consequences of both acting and refraining from action.
+
+## 6.2565
+
+### Meaning
+
+Men with the wits of beasts, once admitted to the inner council, presume to speak without understanding the teachings of the treatises.
+
+### Explanation
+
+Kumbhakarna now turns on the advisers whose judgment the king relies on in private.
+
+## 6.2566
+
+### Meaning
+
+Ignore the harmful advice of men who crave great wealth yet know neither the teachings nor the science of government.
+
+### Explanation
+
+The term artha carries two related senses here. The advisers covet wealth while remaining ignorant of how a kingdom’s affairs are managed.
+
+## 6.2567
+
+### Meaning
+
+Watch for men who brazenly talk of harmful measures as though they were beneficial. Keep such wreckers of undertakings out of the council.
+
+### Explanation
+
+An adviser’s proposal can sound attractive. Its likely effect is what the king must examine before granting him further access.
+
+## 6.2568
+
+### Meaning
+
+Ministers in league with clever enemies bring their lord to ruin by inducing him to take the very measures that work against him.
+
+### Explanation
+
+The king may carry out the damaging measures himself, with his enemies directing the choice through ministers.
+
+## 6.2569
+
+### Meaning
+
+When settling policy, the ruler should recognise by their conduct those ministers in collusion with the enemy, foes in the guise of friends.
+
+### Explanation
+
+The earlier instruction to identify true friends now has a practical test in the ministers’ conduct.
+
+## 6.2570
+
+### Meaning
+
+Others find an opening in the affairs of a fickle man who rushes headlong into his projects, as birds find their own passage through Mount Krauncha.
+
+### Explanation
+
+The image turns on chidra, both an opening in a mountain and a vulnerability. The “twice-born” here are birds, born first as eggs and again at hatching.
+
+## 6.2571
+
+### Meaning
+
+A man who fails to understand his enemy and takes no precautions for his own safety meets with disasters and is driven from his position.
+
+### Explanation
+
+The passage ends its warning with the loss of the very power that allows a king to act so freely.
+
+## 6.2572
+
+### Meaning
+
+Carry out what your younger brother told you here before. That alone will serve us well. Do as you wish.”
+
+### Explanation
+
+The younger brother is Vibhishana, who urged the return of Sita. Kumbhakarna leaves the decision with Ravana.
+
+## 6.2573
+
+### Meaning
+
+On hearing Kumbhakarna’s words, the ten-necked king knitted his brows and addressed him in anger.
+
+### Explanation
+
+Ravana’s frown answers the reminder of Vibhishana’s advice.
+
+## 6.2574
+
+### Meaning
+
+“Why do you lecture me like a venerable elder or a teacher? Why wear yourself out talking like this? Let what is fitting be done.
+
+### Explanation
+
+Ravana resents being instructed by his younger brother, who has just bowed at his feet.
+
+## 6.2575
+
+### Meaning
+
+Whatever course I failed to take through error, confusion of mind or reliance on strength and prowess, there is no use talking it over again now.
+
+### Explanation
+
+Ravana takes up his brother’s charge of pride in his strength as one possible reason for the missed decision.
+
+## 6.2576
+
+### Meaning
+
+Let us do now what suits this moment. People do not mourn what is gone. What is past is past.
+
+### Explanation
+
+Ravana turns the argument about timing back on Kumbhakarna. The time for deliberating over the original decision has passed.
+
+## 6.2577
+
+### Meaning
+
+Put right by your valour the harm my misjudgment has caused, if you have any love for me, if you know your strength, or if in your heart you count this task your most pressing duty.
+
+### Explanation
+
+Ravana acknowledges a fault in his own policy and offers three reasons for Kumbhakarna to repair it.
+
+## 6.2578
+
+### Meaning
+
+A friend comes to the aid of a man in distress whose plans have failed. A kinsman stands ready to help when mistakes have been made.”
+
+### Explanation
+
+For Ravana the test of kinship comes precisely when a man has brought trouble upon himself.
+
+## 6.2579
+
+### Meaning
+
+Hearing those firm, harsh words, Kumbhakarna thought, “He is angry,” and answered him softly and gently.
+
+### Explanation
+
+Kumbhakarna reads the anger behind his brother’s definition of loyalty and changes his tone.
+
+## 6.2580
+
+### Meaning
+
+Seeing how deeply his brother was shaken, Kumbhakarna spoke quietly to soothe him.
+
+### Explanation
+
+The repeated reference to his soft voice prepares for the reassurance that follows.
+
+## 6.2581
+
+### Meaning
+
+“Enough of this distress, great king of the rakshasas. Let go of your anger too and recover your composure.
+
+### Explanation
+
+Kumbhakarna addresses both the grief of Ravana’s first appeal and the anger of his reply.
+
+## 6.2582
+
+### Meaning
+
+King, you need take none of this to heart while I am alive. I will destroy the man on whose account you suffer.
+
+### Explanation
+
+The man is Rama. Kumbhakarna makes his own life the pledge of his brother’s safety.
+
+## 6.2583
+
+### Meaning
+
+Yet whatever the circumstances, I am bound to tell you what will serve you well. I spoke as your kinsman and out of brotherly love, king.
+
+### Explanation
+
+Kumbhakarna claims the same family loyalty for his frank warning that Ravana has claimed for help in battle.
+
+## 6.2584
+
+### Meaning
+
+Now watch me do in battle what a loving kinsman ought to do at such a time. Watch me slaughter your enemies.
+
+### Explanation
+
+Having defended his right to speak, Kumbhakarna accepts the task his brother has set him.
+
+## 6.2585
+
+### Meaning
+
+Mighty-armed one, today you will see the enemy army flee when I kill Rama and his brother at the very front of the battle.
+
+### Explanation
+
+The brother alongside Rama is Lakshmana. Kumbhakarna expects the fall of both princes to break the army behind them.
+
+## 6.2586
+
+### Meaning
+
+Rejoice today, mighty-armed one, when you see Rama’s head brought back by me from battle. Let Sita grieve!
+
+### Explanation
+
+Kumbhakarna imagines the same sight bringing opposite fortunes to the captor and his captive. The two vowel marks before “brought” belong to the transmitted spelling.
+
+## 6.2587
+
+### Meaning
+
+Today let all your rakshasas in Lanka whose kin have been slain see what will delight them most, the death of Rama.
+
+### Explanation
+
+The promised spectacle is now offered to every bereaved family in Lanka as well as to Ravana.
+
+## 6.2588
+
+### Meaning
+
+Today, by destroying the enemy in battle, I will wipe away the tears of those who grieve for their slaughtered kin.
+
+### Explanation
+
+Kumbhakarna offers revenge as the means of ending the survivors’ grief.
+
+## 6.2589
+
+### Meaning
+
+See Sugriva, foremost of the leaping vanaras, huge as a mountain, torn apart in battle today like a cloud with the sun in it.
+
+### Explanation
+
+The first comparison gives Sugriva his size. The second pictures the scattering of a sunlit cloud.
+
+## 6.2590
+
+### Meaning
+
+Blameless one, how can you be killed here when these rakshasas and I guard you, all of us eager to kill Dasharatha’s son?
+
+### Explanation
+
+The question puts Kumbhakarna and the other warriors between Rama and the king.
+
+## 6.2591
+
+### Meaning
+
+If Rama kills me first and then kills you, lord of the rakshasas, I shall feel no reproach within myself.
+
+### Explanation
+
+Kumbhakarna’s pledge is to fall before his brother can be harmed. Having died in his defence, he would have fulfilled that pledge.
+
+## 6.2592
+
+### Meaning
+
+Give me your orders even now, scourge of foes, if you please. You need send no one else to battle, warrior of matchless prowess.
+
+### Explanation
+
+Kumbhakarna offers to go alone, the particular proposal Mahodara will challenge.
+
+## 6.2593
+
+### Meaning
+
+I will wipe out your enemies, mighty one.
+
+### Explanation
+
+The brief pledge leads into a list of opponents Kumbhakarna claims he could face.
+
+## 6.2594
+
+### Meaning
+
+Whether they be Indra or Yama, Fire or Wind, I will fight them, even Kubera and Varuna.
+
+### Explanation
+
+The boast reaches beyond Ravana’s human foes to the gods themselves, including the lords of death, wealth and the waters.
+
+## 6.2595
+
+### Meaning
+
+Even Indra, breaker of strongholds, would fear me roaring, my body as big as a mountain, my fangs sharp, a whetted spear in my hand.
+
+### Explanation
+
+Purandara, “breaker of strongholds,” recalls the destructive power of the very god Kumbhakarna expects to frighten.
+
+## 6.2596
+
+### Meaning
+
+Or let me throw away my weapons and crush my foes by sheer force. No one who wants to live could stand face to face with me.
+
+### Explanation
+
+Kumbhakarna now imagines facing his opponents without even the spear he has just described.
+
+## 6.2597
+
+### Meaning
+
+I need no dart, no mace, no sword or sharp arrows. In my fury I will kill even the wielder of the thunderbolt with my two hands alone.
+
+### Explanation
+
+Indra keeps his distinctive weapon in the comparison. Kumbhakarna claims his bare hands are sufficient.
+
+## 6.2598
+
+### Meaning
+
+If Rama can stand the force of my fist today, then torrents of arrows shall drink the blood of that son of Raghu.
+
+### Explanation
+
+The promise allows for a second attack if the first blow fails. The arrows appear as thirsty living things.
+
+## 6.2599
+
+### Meaning
+
+Why let anxiety torment you, king, while I stand here? I am ready to march out and destroy your enemy.
+
+### Explanation
+
+The speech returns from imaginary battles with the gods to the king’s immediate fear.
+
+## 6.2600
+
+### Meaning
+
+Cast off your fear of Rama, king. Here in battle I will kill Raghava, Lakshmana, mighty Sugriva and that slayer of rakshasas, Hanuman, who set Lanka ablaze.
+
+### Explanation
+
+Raghava is Rama’s family name. Hanuman is singled out for the destruction he has already wrought inside Lanka.
+
+## 6.2601
+
+### Meaning
+
+I will kill the vanaras drawn up for battle too. I want to give you great and unrivalled glory.
+
+### Explanation
+
+Kumbhakarna promises to destroy the troops along with their leaders and give the credit for victory to Ravana.
+
+## 6.2602
+
+### Meaning
+
+And if, king, your danger comes from Indra or even from the Self-born Brahma,
+
+### Explanation
+
+The short conditional line leaves the outcome suspended until the next verse.
+
+## 6.2603
+
+### Meaning
+
+even the gods shall lie on the ground when I am angry. I will lay Yama to rest and devour Fire. I will bring the sun down to earth along with the stars.
+
+### Explanation
+
+The words Yamam and shamayishyami echo each other as Kumbhakarna promises to put the lord of death himself to rest.
+
+## 6.2604
+
+### Meaning
+
+I will kill Indra of the hundred sacrifices and drink dry the abode of Varuna. I will grind the mountains to dust and split the earth apart.
+
+### Explanation
+
+Varuna’s abode is the ocean. The boast embraces the sea, the mountains and the very ground beneath them.
+
+## 6.2605
+
+### Meaning
+
+Let living creatures everywhere see today the prowess of Kumbhakarna, who has slept so long, as I devour them!
+
+### Explanation
+
+The creatures summoned to witness his strength are themselves to be his food.
+
+## 6.2606
+
+### Meaning
+
+Why, the whole of heaven would scarcely make me a meal!
+
+### Explanation
+
+The reference to food carries on the image of a ravenous Kumbhakarna freshly awakened.
+
+## 6.2607
+
+### Meaning
+
+You deserve happiness. I am going to bring it to you by killing Dasharatha’s son. Once I have killed Rama and Lakshmana, I will eat all the chiefs of the vanara troops.
+
+### Explanation
+
+The speech descends from a meal of all heaven to the particular feast he expects on the battlefield.
+
+## 6.2608
+
+### Meaning
+
+Enjoy yourself as you please, drink the finest liquor and attend to your affairs. Let your fever pass. Once I send Rama to Yama’s abode today, Sita will be in your power for a long time to come.”
+
+### Explanation
+
+Yama’s abode is the realm of the dead. Kumbhakarna offers Ravana continued possession of Sita as the reward for Rama’s death.
+
+## 6.2609
+
+### Meaning
+
+So ends the sixty-third sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+Kumbhakarna closes with a promise to kill Rama despite having urged Ravana to heed Vibhishana’s advice.
+
+## 6.2610
+
+### Meaning
+
+Mahodara heard these words of Kumbhakarna, the powerful, mighty-armed warrior of enormous size, and spoke.
+
+### Explanation
+
+The description of Kumbhakarna’s physique sets up Mahodara’s attack on his judgment.
+
+## 6.2611
+
+### Meaning
+
+“Kumbhakarna, born into a noble family, you are brazen and see things like a common man. Your conceit keeps you from knowing what to do in every circumstance.
+
+### Explanation
+
+Mahodara opens by setting Kumbhakarna’s lineage against the low opinion he has of his intelligence.
+
+## 6.2612
+
+### Meaning
+
+The king knows perfectly well what makes for good policy and bad, Kumbhakarna. You are brash in your immaturity and simply want to hear yourself speak.
+
+### Explanation
+
+Mahodara throws back the charge of presumptuous speech that Kumbhakarna levelled at incompetent ministers.
+
+## 6.2613
+
+### Meaning
+
+That bull among rakshasas understands how circumstances vary with place and time. He can tell when his own power or his enemies’ is holding steady, growing or declining.
+
+### Explanation
+
+Mahodara credits Ravana with the very attention to circumstances that Kumbhakarna demanded of a king.
+
+## 6.2614
+
+### Meaning
+
+A strong man of common intelligence who has never waited on his elders might act like that. What wise man would?
+
+### Explanation
+
+Waiting on elders gives a young man the opportunity to learn from their experience.
+
+## 6.2615
+
+### Meaning
+
+You speak of duty, prosperity and pleasure as resting on separate foundations. You show no sign of understanding their true nature.
+
+### Explanation
+
+Mahodara picks up the three aims of life from Kumbhakarna’s advice and disputes the way he has distinguished them.
+
+## 6.2616
+
+### Meaning
+
+Action itself sets all the causes to work, and here even evil actions may bear good fruit.
+
+### Explanation
+
+Mahodara disputes a fixed correspondence between the moral quality of an act and the advantage it brings.
+
+## 6.2617
+
+### Meaning
+
+Duty and prosperity yield the highest good, and so too may their opposites. Conversely, the outcome may be unrighteousness and misfortune.
+
+### Explanation
+
+The compressed reference to “the other two” takes up the opposites of dharma and artha. Mahodara allows the result to run either way.
+
+## 6.2618
+
+### Meaning
+
+Men engage in action for this world and the next. Even a man bent on pleasure may come to perform good deeds.
+
+### Explanation
+
+The word kalyani is read here with “deeds” in the sense of auspicious or beneficial acts. Pleasure is the third aim in Mahodara’s argument.
+
+## 6.2619
+
+### Meaning
+
+The king conceived this course of action in his heart and we approved it. What fault can there be in a bold stroke against an enemy?
+
+### Explanation
+
+Mahodara uses his argument about uncertain consequences to defend the king’s conduct and the council’s approval of it.
+
+## 6.2620
+
+### Meaning
+
+Now I will tell you what is unsound and wrong in the reason you have given for going on the attack alone.
+
+### Explanation
+
+The speech turns from a defence of Ravana’s judgment to the risk of Kumbhakarna’s proposed expedition.
+
+## 6.2621
+
+### Meaning
+
+How will you alone conquer that son of Raghu who once killed so many immensely powerful rakshasas at Janasthana?
+
+### Explanation
+
+Rama’s earlier victory at Janasthana supplies Mahodara with a concrete measure of his strength.
+
+## 6.2622
+
+### Meaning
+
+Even today you can see in the city how frightened all those mighty rakshasas are whom he once defeated at Janasthana.
+
+### Explanation
+
+Mahodara appeals to the fear still visible among those who survived the earlier defeat.
+
+## 6.2623
+
+### Meaning
+
+Rama, Dasharatha’s son, is like an enraged lion. In your ignorance you want to rouse him as you might a sleeping snake.
+
+### Explanation
+
+The lion suggests the violence of Rama’s anger. The snake points to the folly of deliberately provoking him.
+
+## 6.2624
+
+### Meaning
+
+He blazes with power at all times, and in anger he is hard to approach. Who can face him, irresistible as death?
+
+### Explanation
+
+The question challenges Kumbhakarna’s confidence that even the lord of death would fall before him.
+
+## 6.2625
+
+### Meaning
+
+Everything here is at stake when we confront this enemy. I strongly disapprove of one man going out there alone.
+
+### Explanation
+
+The danger of the encounter concerns the fate of the whole kingdom, whoever goes to fight.
+
+## 6.2626
+
+### Meaning
+
+What man short of resources, unless resolved to give up his life, would try to subdue a richly equipped enemy as though he were an ordinary foe?
+
+### Explanation
+
+Mahodara considers the resources on each side along with the fighting strength of the two opponents.
+
+## 6.2627
+
+### Meaning
+
+Best of rakshasas, how do you hope to fight a man who has no equal among men and is a match for Indra and the Sun?”
+
+### Explanation
+
+Mahodara puts Rama on a level with two of the gods Kumbhakarna has just named in his boasts.
+
+## 6.2628
+
+### Meaning
+
+Having spoken thus to Kumbhakarna, the agitated Mahodara turned in the midst of the rakshasas to Ravana, who makes the worlds cry out.
+
+### Explanation
+
+The epithet loka-ravana repeats the king’s name in describing the cries he wrings from the worlds.
+
+## 6.2629
+
+### Meaning
+
+“Now that you have the princess of Videha, why go on talking? If you wish it, Sita will come under your power.
+
+### Explanation
+
+Mahodara distinguishes having Sita in captivity from compelling her to submit to Ravana.
+
+## 6.2630
+
+### Meaning
+
+I have seen a way to make Sita come to you. Lord of the rakshasas, hear it and judge for yourself whether it appeals to you.
+
+### Explanation
+
+The plan that follows depends on what Sita can be made to believe about Rama.
+
+## 6.2631
+
+### Meaning
+
+Have it proclaimed that Dvijihva, Samhradi, Kumbhakarna, Vitardana and I, five in all, are marching out to kill Rama.
+
+### Explanation
+
+Mahodara includes himself in the announced force. Four others are to accompany the warrior who offered to go alone.
+
+## 6.2632
+
+### Meaning
+
+Then we will go out and give him battle with all our might. If we defeat your enemies, we shall have no need of stratagems.
+
+### Explanation
+
+The five are to make a real attempt at victory before resorting to deception.
+
+## 6.2633
+
+### Meaning
+
+But if our enemy still lives after we have fought, we shall carry out the plan I have thought through.
+
+### Explanation
+
+The survival of Rama after the encounter is the condition for putting the ruse into effect.
+
+## 6.2634
+
+### Meaning
+
+We will tear our own bodies with sharp arrows bearing Rama’s name and come back here from battle spattered with blood.
+
+### Explanation
+
+The wounds are to be self-inflicted. Rama’s name on the arrows will support the story of a desperate encounter.
+
+## 6.2635
+
+### Meaning
+
+We will clasp your feet and say, ‘We have devoured Rama and Lakshmana!’ Then fulfil our wish.
+
+### Explanation
+
+The false report accounts for the absence of the princes’ bodies. The rewards Ravana is to grant will lend the story public credibility.
+
+## 6.2636
+
+### Meaning
+
+Then, king, have it proclaimed throughout the city from the back of an elephant, ‘Rama has been killed along with his brother and his army!’
+
+### Explanation
+
+The herald on an elephant will carry the report beyond those who hear it in the palace.
+
+## 6.2637
+
+### Meaning
+
+Then feign delight, subduer of enemies. Have your servants rewarded with luxuries, retinues, wealth and whatever else they desire.
+
+### Explanation
+
+Ravana is to play the part of a victorious king rewarding those who have served him.
+
+## 6.2638
+
+### Meaning
+
+Give the heroes garlands, clothes and scented ointments, and the warriors plenty to drink. Join them in drinking joyfully yourself.
+
+### Explanation
+
+Visible celebration by both king and troops is part of the evidence Mahodara wants the city to see.
+
+## 6.2639
+
+### Meaning
+
+Then, when the rumour has spread everywhere and it is common knowledge that the rakshasas have eaten Rama and his friends,
+
+### Explanation
+
+This line gives the moment at which Ravana is to act. The actual instructions follow in the next verse.
+
+## 6.2640
+
+### Meaning
+
+go in and reassure Sita. Speak soothingly to her in private and tempt her with wealth and grain, with pleasures and jewels.
+
+### Explanation
+
+The plan moves from public celebration to a private encounter in which Ravana alone will offer Sita consolation.
+
+## 6.2641
+
+### Meaning
+
+King, through this deception, with the fear and grief it brings, Sita, deprived of her husband, will come under your power against her will.
+
+### Explanation
+
+Mahodara explicitly calls Sita unwilling. He intends fear and grief over Rama’s supposed death to compel her submission.
+
+## 6.2642
+
+### Meaning
+
+Once she believes the husband she should please is dead, despair and a woman’s fickleness will bring her under your power.
+
+### Explanation
+
+Mahodara bases this prediction on his own judgment of women and on the despair he expects the false report to produce.
+
+## 6.2643
+
+### Meaning
+
+She grew up in comfort and deserves comfort. Wasted by suffering now, she will surely come to you when she learns that her happiness depends on you.
+
+### Explanation
+
+Mahodara expects the contrast between Sita’s upbringing and her present misery to make Ravana’s offers effective.
+
+## 6.2644
+
+### Meaning
+
+In my view this is sound policy. The mere sight of Rama might bring disaster. Have no anxiety. Right here you will gain great happiness without a battle.
+
+### Explanation
+
+Mahodara promises Ravana personal safety in Lanka while the five warriors undertake the hazardous encounter.
+
+## 6.2645
+
+### Meaning
+
+A king who defeats his foes without battle, his army unseen and his safety never in doubt, long enjoys glory, great merit, prosperity and renown, lord of the earth.”
+
+### Explanation
+
+Mahodara ends his proposal with a general maxim praising a ruler who wins without exposing his forces.
+
+## 6.2646
+
+### Meaning
+
+So ends the sixty-fourth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+This closing formula follows Mahodara’s plan. The supplied text then repeats the end of the preceding sarga before sarga 65 begins.
+
+## 6.2647
+
+### Meaning
+
+“See Sugriva, foremost of the leaping vanaras, huge as a mountain, torn apart in battle today like a cloud with the sun in it.
+
+### Explanation
+
+After the closing formula of sarga 64, the text repeats Kumbhakarna’s speech from sarga 63, verse 38, beginning with the image of Sugriva scattered like a cloud.
+
+## 6.2648
+
+### Meaning
+
+Blameless one, how can you be killed here when these rakshasas and I guard you, all of us eager to kill Dasharatha’s son?
+
+### Explanation
+
+The speaker of this repeated passage is Kumbhakarna. “These rakshasas and I” are the warriors he counts on to defend Ravana.
+
+## 6.2649
+
+### Meaning
+
+If Rama kills me first and then kills you, lord of the rakshasas, I shall feel no reproach within myself.
+
+### Explanation
+
+The order of the two deaths matters. Kumbhakarna would have spent his life in Ravana’s service before Rama reached the king.
+
+## 6.2650
+
+### Meaning
+
+Give me your orders even now, scourge of foes, if you please. You need send no one else to battle, warrior of matchless prowess.
+
+### Explanation
+
+The offer to fight alone is precisely what Mahodara questioned earlier in this sarga.
+
+## 6.2651
+
+### Meaning
+
+I will wipe out your enemies, mighty one.
+
+### Explanation
+
+This single line gives the promise in its shortest form before the list of gods begins.
+
+## 6.2652
+
+### Meaning
+
+Whether they be Indra or Yama, Fire or Wind, I will fight them, even Kubera and Varuna.
+
+### Explanation
+
+Shakra is Indra, Pavaka is Fire and Maruta is Wind. The six gods illustrate how far Kumbhakarna extends his challenge.
+
+## 6.2653
+
+### Meaning
+
+Even Indra, breaker of strongholds, would fear me roaring, my body as big as a mountain, my fangs sharp, a whetted spear in my hand.
+
+### Explanation
+
+Kumbhakarna pictures himself from his adversary’s point of view, with the spear and the sharp fangs both in sight.
+
+## 6.2654
+
+### Meaning
+
+Or let me throw away my weapons and crush my foes by sheer force. No one who wants to live could stand face to face with me.
+
+### Explanation
+
+Even if Kumbhakarna laid his weapons aside, the whole weight of his mountainous body would remain at his disposal.
+
+## 6.2655
+
+### Meaning
+
+I need no dart, no mace, no sword or sharp arrows. In my fury I will kill even the wielder of the thunderbolt with my two hands alone.
+
+### Explanation
+
+Shakti here is a throwing weapon, the first in the list of arms Kumbhakarna says he can dispense with.
+
+## 6.2656
+
+### Meaning
+
+If Rama can stand the force of my fist today, then torrents of arrows shall drink the blood of that son of Raghu.
+
+### Explanation
+
+The second mention of Raghava in the same verse brings the threat back to Rama’s own blood.
+
+## 6.2657
+
+### Meaning
+
+Why let anxiety torment you, king, while I stand here? I am ready to march out and destroy your enemy.
+
+### Explanation
+
+After naming the gods and their weapons, Kumbhakarna addresses the fear that drove Ravana to wake him.
+
+## 6.2658
+
+### Meaning
+
+Cast off your fear of Rama, king. Here in battle I will kill Raghava, Lakshmana, mighty Sugriva and that slayer of rakshasas, Hanuman, who set Lanka ablaze.
+
+### Explanation
+
+The list moves from the two brothers to the vanara king and finally to Hanuman, whose burning of Lanka the rakshasas have witnessed.
+
+## 6.2659
+
+### Meaning
+
+I will kill the vanaras drawn up for battle too. I want to give you great and unrivalled glory.
+
+### Explanation
+
+The repeated speech promises the king the fame of a victory won by his brother.
+
+## 6.2660
+
+### Meaning
+
+And if, king, your danger comes from Indra or even from the Self-born Brahma,
+
+### Explanation
+
+The mention of the Self-born, Brahma, takes the challenge beyond Indra. The threat itself follows in the next line.
+
+## 6.2661
+
+### Meaning
+
+even the gods shall lie on the ground when I am angry. I will lay Yama to rest and devour Fire. I will bring the sun down to earth along with the stars.
+
+### Explanation
+
+The verbs reverse the ordinary powers of these gods. Death will be stilled and Fire itself eaten.
+
+## 6.2662
+
+### Meaning
+
+I will kill Indra of the hundred sacrifices and drink dry the abode of Varuna. I will grind the mountains to dust and split the earth apart.
+
+### Explanation
+
+Indra appears under the title Shatakratu. Varuna appears through the ocean that Kumbhakarna threatens to drink.
+
+## 6.2663
+
+### Meaning
+
+Let living creatures everywhere see today the prowess of Kumbhakarna, who has slept so long, as I devour them!
+
+### Explanation
+
+Kumbhakarna names himself here, making the identity of the speaker in the repeated passage explicit.
+
+## 6.2664
+
+### Meaning
+
+Why, the whole of heaven would scarcely make me a meal!
+
+### Explanation
+
+One short line measures the hunger left by Kumbhakarna’s long sleep against all of heaven.
+
+## 6.2665
+
+### Meaning
+
+You deserve happiness. I am going to bring it to you by killing Dasharatha’s son. Once I have killed Rama and Lakshmana, I will eat all the chiefs of the vanara troops.
+
+### Explanation
+
+The killing of the two princes and the eating of the vanara leaders are distinct parts of the promise.
+
+## 6.2666
+
+### Meaning
+
+Enjoy yourself as you please, drink the finest liquor and attend to your affairs. Let your fever pass. Once I send Rama to Yama’s abode today, Sita will be in your power for a long time to come.”
+
+### Explanation
+
+The close of Kumbhakarna’s speech imagines Sita in Ravana’s power through Rama’s actual death. Mahodara’s proposal earlier in this sarga depended on a false report.
+
+## 6.2667
+
+### Meaning
+
+So ends the sixty-third sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The closing words and the numeral 63 repeat the end of sarga 63, although the verse marker reads 6.64.58. The next passage begins sarga 65.
+
+## 6.2668
+
+### Meaning
+
+Thus addressed, Kumbhakarna rebuked Mahodara and then spoke to his brother Ravana, foremost of the rakshasas.
+
+### Explanation
+
+The narrative resumes the exchange with Mahodara, who had opposed Kumbhakarna’s offer to march out alone.
+
+## 6.2669
+
+### Meaning
+
+“Today I will wipe away your terrible fear by killing that evil-minded Rama. Be happy, free of your enemy.
+
+### Explanation
+
+Kumbhakarna returns to his original promise of killing Rama in person.
+
+## 6.2670
+
+### Meaning
+
+Brave men do not thunder in vain like clouds that hold no rain. Watch me make good my boast by what I do in battle.
+
+### Explanation
+
+Thunder promises rain just as a warrior’s roar promises action. An empty cloud supplies the image of an empty boast.
+
+## 6.2671
+
+### Meaning
+
+A brave man does not put up with an affront, nor does he sing his own praises. Heroes do what is hard to do without putting themselves on display.
+
+### Explanation
+
+The opening leaves the object of “put up with” unstated. The second half makes the point about accomplishing a difficult deed without show.
+
+## 6.2672
+
+### Meaning
+
+Mahodara, the king has brought things to this pass by listening to faint-hearted fools like you who fancy themselves wise.
+
+### Explanation
+
+Kumbhakarna turns from assuring Ravana to naming the adviser he holds responsible for the crisis.
+
+## 6.2673
+
+### Meaning
+
+You cowards in battle have ruined this enterprise by always following the king’s lead and telling him what he likes to hear.
+
+### Explanation
+
+The plural accusation extends beyond Mahodara to the other advisers who sided with the king.
+
+## 6.2674
+
+### Meaning
+
+This band of enemies in the guise of friends has gained access to the king. Lanka has been left with the king alone, the treasury is empty and the army destroyed.
+
+### Explanation
+
+Kumbhakarna repeats Ravana’s account of the exhausted treasury and lays the ruin of Lanka at the advisers’ door.
+
+## 6.2675
+
+### Meaning
+
+Here I go into battle, resolved to defeat the enemy and put your bad policy right in combat today.”
+
+### Explanation
+
+Ravana had asked Kumbhakarna to repair his own error by valour. Kumbhakarna now assigns the error to the ministers.
+
+## 6.2676
+
+### Meaning
+
+When wise Kumbhakarna had spoken these words, the lord of the rakshasas answered with a smile.
+
+### Explanation
+
+Ravana’s smile marks the relief that follows his brother’s renewed promise.
+
+## 6.2677
+
+### Meaning
+
+“Mahodara here is terrified of Rama, no doubt about it. He has no taste for battle, my dear brother, expert in war.
+
+### Explanation
+
+Ravana dismisses Mahodara’s objections by attributing them to personal fear of Rama.
+
+## 6.2678
+
+### Meaning
+
+No one equals you in affection for me or in strength. Go, Kumbhakarna, kill the enemy and win victory.
+
+### Explanation
+
+The king joins the loyalty of a brother with the power of a warrior in choosing Kumbhakarna.
+
+## 6.2679
+
+### Meaning
+
+That is why I woke you, to rid me of fear. Now is the time for the rakshasas’ friends to act, subduer of foes.
+
+### Explanation
+
+The summons now becomes an appeal to everyone bound by friendship to the rakshasas.
+
+## 6.2680
+
+### Meaning
+
+Go then, spear in hand, like Death with his noose. Devour the vanaras and the two princes radiant as the sun.
+
+### Explanation
+
+The spear in Kumbhakarna’s hand corresponds to the noose with which the god of death takes his victims.
+
+## 6.2681
+
+### Meaning
+
+At the sight of your form the vanaras will scatter, and even the hearts of Rama and Lakshmana will burst.”
+
+### Explanation
+
+Ravana pictures the army breaking before Kumbhakarna has struck a blow. The dual verb refers to the two princes’ hearts.
+
+## 6.2682
+
+### Meaning
+
+Having spoken thus to mighty Kumbhakarna, the great king, foremost of the rakshasas, felt as though he had been born again.
+
+### Explanation
+
+The danger had seemed mortal to Ravana. His brother’s assurance gives him the sensation of a new life.
+
+## 6.2683
+
+### Meaning
+
+Well acquainted with Kumbhakarna’s strength and knowing his prowess, the king grew joyful, his face clear as the unclouded moon.
+
+### Explanation
+
+The moon is called the hare-marked one from the shape seen on its face. The absence of cloud mirrors the lifting of Ravana’s fear.
+
+## 6.2684
+
+### Meaning
+
+Delighted to be addressed in this way, the mighty warrior went out.
+
+### Explanation
+
+The short line announces the departure in advance. The poet next describes the weapon, the arming and the farewells.
+
+## 6.2685
+
+### Meaning
+
+At the king’s words Kumbhakarna made ready and swiftly seized his sharp spear, the destroyer of enemies.
+
+### Explanation
+
+The description of the spear extends over the next two verses before Kumbhakarna speaks again.
+
+## 6.2686
+
+### Meaning
+
+Made entirely of black iron and ornamented with refined gold, it shone, terrible as Indra’s thunderbolt and equal to that bolt in weight.
+
+### Explanation
+
+The black iron forms the body of the weapon. Its gold is the contrasting decoration.
+
+## 6.2687
+
+### Meaning
+
+It slew gods, danavas, gandharvas, yakshas and kinnaras. Red garlands hung from it, and in its great brilliance it gave off flames of its own.
+
+### Explanation
+
+The weapon is credited with the slaughter of five classes of celestial beings and pictured as a source of fire.
+
+## 6.2688
+
+### Meaning
+
+Taking up that sharp spear stained with his enemies’ blood, radiant Kumbhakarna spoke to Ravana.
+
+### Explanation
+
+The blood left on the spear recalls the earlier combats for which the weapon has just been praised.
+
+## 6.2689
+
+### Meaning
+
+“I will go alone. Let my troops stay here. In my fury today I will devour those vanaras in their confusion.” Hearing Kumbhakarna’s words, Ravana replied,
+
+### Explanation
+
+The proposal to leave the troops behind gives Ravana a chance to qualify his earlier order to march.
+
+## 6.2690
+
+### Meaning
+
+“Go surrounded by troops with spears and clubs in their hands. The vanaras have great spirit. They are swift and resolute.
+
+### Explanation
+
+Ravana credits the vanaras with qualities that make them dangerous even to a much larger opponent.
+
+## 6.2691
+
+### Meaning
+
+They could tear a lone man or a careless one to death with their teeth. So go surrounded by troops exceedingly hard to overcome. Wipe out the entire force ranged against the rakshasas.”
+
+### Explanation
+
+Ravana’s objection concerns the vulnerability of a warrior separated from his support. The vanaras’ teeth alone could kill him.
+
+## 6.2692
+
+### Meaning
+
+Then Ravana of great splendour sprang up from his seat and fastened on Kumbhakarna a garland set at intervals with jewels.
+
+### Explanation
+
+The king takes part in the arming himself, beginning with a jewelled garland.
+
+## 6.2693
+
+### Meaning
+
+On that great warrior he fastened armlets, finger rings and exquisite ornaments, and a necklace bright as the moon.
+
+### Explanation
+
+The separate mention of the fingers brings out the care with which Ravana adorns his brother.
+
+## 6.2694
+
+### Meaning
+
+Ravana added strings of fragrant heavenly flowers and hung splendid earrings from his brother’s ears.
+
+### Explanation
+
+The flowers add fragrance to the display of jewels. The earrings lead into the next description of Kumbhakarna.
+
+## 6.2695
+
+### Meaning
+
+Decked in golden armlets, upper arm bands, neck ornaments and other jewels, great-eared Kumbhakarna shone like a fire well fed with offerings.
+
+### Explanation
+
+The epithet “great-eared” plays on karna, the word for an ear and the second part of Kumbhakarna’s name.
+
+## 6.2696
+
+### Meaning
+
+With a great dark blue belt about his hips he shone like Mount Mandara bound with the serpent at the making of the nectar of immortality.
+
+### Explanation
+
+In the churning of the ocean, Mandara served as the churning staff and the serpent as the rope. The belt around Kumbhakarna gives the comparison its shape.
+
+## 6.2697
+
+### Meaning
+
+They fastened his close-fitting golden armour on him. Strong enough to withstand great strain, it flashed like lightning and seemed ablaze with its own light. He shone like the king of mountains wrapped in clouds at dusk.
+
+### Explanation
+
+The gleam of the armour suggests the colour of evening clouds. The unusual spelling of the verb is understood from the action of binding on the armour.
+
+## 6.2698
+
+### Meaning
+
+With every limb decked in ornaments and his spear in hand, the rakshasa shone like Narayana gathering his strength for the three strides.
+
+### Explanation
+
+The comparison is to Vishnu at the moment he prepares to stride across the worlds. Kumbhakarna too is about to set out.
+
+## 6.2699
+
+### Meaning
+
+The mighty warrior embraced his brother, walked round him keeping him on his right, bowed his head to him and set out.
+
+### Explanation
+
+Circling Ravana with the right side turned towards him and bowing the head are the final acts of respect before departure.
+
+## 6.2700
+
+### Meaning
+
+Ravana sent him off with auspicious blessings as he rushed out, huge in body, roaring mightily and great in strength.
+
+### Explanation
+
+The threefold description brings together the warrior’s immense size, the sound of his departure and his power.
+
+## 6.2701
+
+### Meaning
+
+Amid the blare of conches and the boom of kettledrums, with troops bearing the finest weapons, with elephants, horses and chariots that rumbled like thunderclouds,
+
+### Explanation
+
+The Sanskrit holds the verb until the next verse, letting the sounds and ranks of the procession go before it.
+
+## 6.2702
+
+### Meaning
+
+the chariot warriors followed that great warrior, the best of all who fight from chariots.
+
+### Explanation
+
+This short line completes the long account of the forces accompanying Kumbhakarna.
+
+## 6.2703
+
+### Meaning
+
+Others followed formidable, mighty Kumbhakarna with serpents and camels, asses and horses, lions, elephants, wild beasts and birds.
+
+### Explanation
+
+The list widens the procession beyond the usual horses and elephants to the extraordinary animals of the rakshasa host.
+
+## 6.2704
+
+### Meaning
+
+Showered with flowers, a parasol held above him and a sharp spear in hand, the enemy of danavas and gods marched out, wild with intoxication and maddened by the smell of blood.
+
+### Explanation
+
+The ceremonial flowers and parasol accompany a warrior already stirred by the scent of blood.
+
+## 6.2705
+
+### Meaning
+
+Many rakshasas on foot followed too, roaring loudly, immensely strong and terrible, with fearsome eyes and weapons in their hands.
+
+### Explanation
+
+After the chariot fighters and mounted escort, the poet brings the foot soldiers into view.
+
+## 6.2706
+
+### Meaning
+
+Red-eyed, enormous in body, like heaps of blue-black collyrium, they held aloft spears, swords and whetted battleaxes,
+
+### Explanation
+
+Collyrium is the dark pigment used to line the eyes. Its colour sets off the red of the soldiers’ eyes.
+
+## 6.2707
+
+### Meaning
+
+iron bars many arm spans long, maces, pestles and great trunks of palm trees, hard to withstand when hurled.
+
+### Explanation
+
+The vyama measures the distance between the fingertips of the outstretched arms. Several such spans give the scale of the iron bars.
+
+## 6.2708
+
+### Meaning
+
+Then Kumbhakarna, mighty and radiant, assumed another form, terrible enough to make the hair stand on end, and rushed out.
+
+### Explanation
+
+The measurements that follow belong to this new form the rakshasa has assumed.
+
+## 6.2709
+
+### Meaning
+
+He measured a hundred bow lengths round and stood six hundred high, a fearsome figure with eyes like cartwheels, huge as a great mountain.
+
+### Explanation
+
+A bow length is the unit for both girth and height. The wheels give a separate measure of the size of his eyes.
+
+## 6.2710
+
+### Meaning
+
+Great Kumbhakarna, with his enormous mouth, loomed like a burnt mountain. Gathering with the rakshasas, he laughed and said,
+
+### Explanation
+
+The scorched mountain suggests the dark colour as well as the mass of his altered body.
+
+## 6.2711
+
+### Meaning
+
+“In my fury today I will burn up the troops of those vanara chiefs one by one, as fire burns up moths.
+
+### Explanation
+
+The troops are pictured as separate swarms that the warrior can consume in succession.
+
+## 6.2712
+
+### Meaning
+
+I grant you, the forest-roaming vanaras have done me no wrong. Their kind adorn the city gardens of folk like us.
+
+### Explanation
+
+Kumbhakarna imagines the vanaras in a peaceful setting familiar to the inhabitants of Lanka.
+
+## 6.2713
+
+### Meaning
+
+But the root of the siege of our city is Rama, with Lakshmana beside him. Kill Rama and all are slain. I will kill him in battle.”
+
+### Explanation
+
+Kumbhakarna identifies Rama as the one indispensable leader. His death, he expects, would end the siege.
+
+## 6.2714
+
+### Meaning
+
+As Kumbhakarna spoke, the rakshasas raised a roar so terrible that they seemed to shake the ocean.
+
+### Explanation
+
+The sound now comes from the assembled troops answering their leader.
+
+## 6.2715
+
+### Meaning
+
+As wise Kumbhakarna rushed out, omens of dreadful aspect appeared on every side.
+
+### Explanation
+
+The account of his progress pauses for a series of signs in the sky, on earth and finally in his own body.
+
+## 6.2716
+
+### Meaning
+
+Clouds took on the ruddy hue of an ass, with meteors and thunderbolts among them. The earth shook with its seas and forests.
+
+### Explanation
+
+The strange colour of the clouds accompanies disturbances that reach from the sky to the sea.
+
+## 6.2717
+
+### Meaning
+
+Hideous jackals howled with mouthfuls of flame, and birds traced circles against the sun’s course.
+
+### Explanation
+
+The birds turn counterclockwise, reversing the auspicious direction in which Kumbhakarna had circled Ravana.
+
+## 6.2718
+
+### Meaning
+
+A vulture swooped down like a garland across his path as he went. His eye twitched and his left arm trembled.
+
+### Explanation
+
+The text compares the descending vulture to a garland. It specifies the left side for the arm alone.
+
+## 6.2719
+
+### Meaning
+
+Then a blazing meteor fell with a dreadful roar. The sun lost its radiance and no pleasant breeze blew.
+
+### Explanation
+
+The glare of the falling meteor gives way to a dim sun and a change in the air.
+
+## 6.2720
+
+### Meaning
+
+Paying no heed to the great, hair-raising portents that had arisen, Kumbhakarna marched out, driven by the power of Death.
+
+### Explanation
+
+Kritanta, the one who brings life to an end, is the power now urging the warrior forward.
+
+## 6.2721
+
+### Meaning
+
+Vaulting the rampart on foot, the mountain-like warrior saw the extraordinary army of vanaras, like a dense bank of clouds.
+
+### Explanation
+
+The cloud mass first appears as a single body of troops seen from the wall.
+
+## 6.2722
+
+### Meaning
+
+When the vanaras saw that foremost of rakshasas, as big as a mountain, they scattered in all directions like clouds driven by the wind.
+
+### Explanation
+
+The cloud image changes with the movement of the army as its formation breaks apart.
+
+## 6.2723
+
+### Meaning
+
+Kumbhakarna saw that ferocious army of vanaras fleeing in all directions like a shattered mass of clouds. Himself dark as a cloud, he roared again for joy like thunder.
+
+### Explanation
+
+The repeated word ghana connects the warrior’s appearance with the sound of his voice.
+
+## 6.2724
+
+### Meaning
+
+When they heard his terrible roar, like a rain cloud thundering in the sky, many of the leaping vanaras fell to the ground like sal trees cut at the root.
+
+### Explanation
+
+The vanaras who can ordinarily spring through the air now topple as heavily as felled trees.
+
+## 6.2725
+
+### Meaning
+
+Great Kumbhakarna, bearing a huge iron bar, had come out to destroy his foes. He struck dreadful fear into the vanara hosts, like the Lord with his attendants and his rod at the end of an age.
+
+### Explanation
+
+The weapon here is called a parigha, an iron bar. The rod and attendants in the comparison evoke the lord of death at the world’s dissolution.
+
+## 6.2726
+
+### Meaning
+
+So ends the sixty-fifth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The sarga closes on the panic at Kumbhakarna’s appearance. The fighting has yet to begin between him and the scattered vanaras.
+
+## 6.2727
+
+### Meaning
+
+Mighty Kumbhakarna, vast as a mountain peak, leapt the rampart and was out of the city in an instant.
+
+### Explanation
+
+The new sarga takes up the leap over Lanka’s wall again, this time from the beginning of the encounter.
+
+## 6.2728
+
+### Meaning
+
+He gave a great roar that made the sea resound, as though he were raising thunderclaps and blowing mountains apart.
+
+### Explanation
+
+The ocean echoes the sound. The two comparisons convey the force the vanaras hear in it.
+
+## 6.2729
+
+### Meaning
+
+The vanaras fled in disorder when they saw the fierce-eyed warrior approaching. Neither Indra nor Yama nor Varuna could kill him.
+
+### Explanation
+
+The reading madhavata here appears to stand for Maghavata, “by Indra,” beside the names of Yama and Varuna.
+
+## 6.2730
+
+### Meaning
+
+Seeing them scatter, Angada, son of Vali, called to Nala, Nila, Gavaksha and powerful Kumuda,
+
+### Explanation
+
+Angada directs his first appeal to four named leaders who can rally the vanaras behind them.
+
+## 6.2731
+
+### Meaning
+
+“Where are you going, terrified like common vanaras? Have you forgotten who you are, the deeds you have done and the houses you come from?
+
+### Explanation
+
+Angada appeals both to what the chiefs have achieved themselves and to the standing they inherit.
+
+## 6.2732
+
+### Meaning
+
+Come, my good friends, turn back! Why are you so intent on saving your lives? This rakshasa is no match for us in battle. This is a great show to frighten us.
+
+### Explanation
+
+Angada tries to separate the alarm caused by Kumbhakarna’s appearance from the strength he will show in combat.
+
+## 6.2733
+
+### Meaning
+
+We will dispel by our valour this great terror the rakshasas have raised. Turn back, you mighty leapers!”
+
+### Explanation
+
+The repeated order to turn around gives the chiefs an immediate action to take against their fear.
+
+## 6.2734
+
+### Meaning
+
+With difficulty the vanaras recovered their breath. They gathered from all sides and advanced to the field of battle with trees and mountains in their hands.
+
+### Explanation
+
+The scattered fighters first collect themselves and then come together again as a force.
+
+## 6.2735
+
+### Meaning
+
+The forest dwellers came raging back like elephants in rut and struck Kumbhakarna with all their fury.
+
+### Explanation
+
+Angada’s appeal has turned the rush away from the rakshasa into a charge straight at him.
+
+## 6.2736
+
+### Meaning
+
+Though struck with lofty mountain peaks, rocks and trees in flower at the crown, the mighty warrior did not stir.
+
+### Explanation
+
+The size of the missiles makes the stillness of their target all the more striking.
+
+## 6.2737
+
+### Meaning
+
+The rocks that struck his limbs shattered into hundreds of pieces. The trees with their flowering crowns broke and fell to the ground.
+
+### Explanation
+
+The blows destroy the weapons themselves. Even the flowers at the tree tips are still visible as the trunks fall.
+
+## 6.2738
+
+### Meaning
+
+Kumbhakarna in turn, furious and exerting all his strength, crushed the ranks of the powerful vanaras like a fire flaring up in a forest.
+
+### Explanation
+
+The attack answers the shower of trees with the image of a fire consuming whole forests.
+
+## 6.2739
+
+### Meaning
+
+Many leading vanaras lay struck down on the ground, drenched in blood like fallen trees covered in copper-coloured flowers.
+
+### Explanation
+
+The colour of the blood supplies the blossom in this comparison with the broken trees.
+
+## 6.2740
+
+### Meaning
+
+The vanaras leapt and ran without looking back.
+
+### Explanation
+
+The short line signals a second rout after the failure of the counterattack.
+
+## 6.2741
+
+### Meaning
+
+Under the blows of the stronger rakshasa, some of those warriors fell into the sea and others took to the sky.
+
+### Explanation
+
+The flight splits in opposite directions, down into the sea and up into the air.
+
+## 6.2742
+
+### Meaning
+
+They fled back along the very path by which they had crossed the ocean.
+
+### Explanation
+
+The route of invasion across the bridge now becomes a road of retreat.
+
+## 6.2743
+
+### Meaning
+
+Their faces downcast with fear, they scattered over high ground and low. The bears climbed trees, and some sought refuge on a mountain.
+
+### Explanation
+
+The bears, who fight alongside the vanaras, are singled out here among the fleeing troops.
+
+## 6.2744
+
+### Meaning
+
+Some sank into the sea and some took shelter in caves. Some vanaras sat down and others could not stop running. Seeing the vanaras routed, Angada said to them,
+
+### Explanation
+
+The responses range from collapse to ceaseless flight. Angada now has to rally the army a second time.
+
+## 6.2745
+
+### Meaning
+
+“Stand fast! Let us fight. Turn back, leaping vanaras! Even if I went all round this earth I could see no refuge for you in defeat. Turn back, all of you! Why cling to life?
+
+### Explanation
+
+Angada argues that running farther cannot produce the safety the vanaras are looking for.
+
+## 6.2746
+
+### Meaning
+
+You whose speed and prowess know no check, your wives will laugh at you if you flee without your weapons. That is death for a man still alive.
+
+### Explanation
+
+Angada turns the thought of returning home alive into a prospect of public shame beginning in the household.
+
+## 6.2747
+
+### Meaning
+
+We were all born into great and far-flung families. Where are you going, terrified like common vanaras?
+
+### Explanation
+
+The question from Angada’s first appeal returns, now with the inclusive “we” of a shared inheritance.
+
+## 6.2748
+
+### Meaning
+
+You act like men of no honour when you throw away your courage and run in fear.
+
+### Explanation
+
+Angada uses anarya to condemn the conduct of warriors who have just been reminded of their high birth.
+
+## 6.2749
+
+### Meaning
+
+Where now are all those great, lofty boasts you made before the assembly of the people?
+
+### Explanation
+
+The public setting of the earlier boasts means there are witnesses who can measure them against the retreat.
+
+## 6.2750
+
+### Meaning
+
+People cry ‘Coward!’ after a man who lives on in disgrace. Follow the path taken by good men. Cast off fear!
+
+### Explanation
+
+The form jiviti appears to carry the sense of jivati, “lives.” Angada is describing the name a survivor of a shameful flight will have to bear.
+
+## 6.2751
+
+### Meaning
+
+We may be struck down and lie on the earth, our lives cut short, or, slain in battle, we may reach the world of Brahma, so hard to attain.
+
+### Explanation
+
+Angada sets the sight of a fallen body on earth beside the prospect of the slain warrior’s destination beyond it.
+
+## 6.2752
+
+### Meaning
+
+Or we may win fame by killing the enemy in combat. Vanaras, let us be ready to give up life, that treasure of the world of heroes.
+
+### Explanation
+
+The compressed closing words call life vasu, “wealth,” the precious thing the warriors must be prepared to surrender.
+
+## 6.2753
+
+### Meaning
+
+Once Kumbhakarna sees Rama of Kakutstha’s line, he will no more escape alive than a moth that flies into a blazing fire.
+
+### Explanation
+
+Kumbhakarna had pictured the vanaras as moths. Angada puts the rakshasa himself in the moth’s place, with Rama as the flame.
+
+## 6.2754
+
+### Meaning
+
+We may save our lives by running, but the flight will mark us. So many of us routed by one man! Our glory will perish.”
+
+### Explanation
+
+The contrast in numbers gives the accusation of cowardice its force. One opponent has scattered a whole army.
+
+## 6.2755
+
+### Meaning
+
+As brave Angada of the golden armlets spoke, the fleeing vanaras answered him in words that heroes would scorn.
+
+### Explanation
+
+The name Angada and the word angada for an armlet sound alike in the Sanskrit description.
+
+## 6.2756
+
+### Meaning
+
+“The rakshasa Kumbhakarna has made a dreadful slaughter among us. This is no time to stand our ground. Let us go! Our lives are dear to us.”
+
+### Explanation
+
+They answer Angada’s appeal to honour with what they have just seen happen to their companions.
+
+## 6.2757
+
+### Meaning
+
+With that brief reply all the vanara troop leaders saw the terrible, fierce-eyed warrior advancing and fled in every direction.
+
+### Explanation
+
+The spelling mimaksha here appears to repeat the description bhimaksha, “fierce-eyed,” from the opening of the sarga.
+
+## 6.2758
+
+### Meaning
+
+Yet with gentle words and arguments Angada turned back all those fleeing warriors, the wrinkle-faced vanaras.
+
+### Explanation
+
+Angada changes his manner again, adding reassurance and reasons to the reproaches the chiefs have resisted.
+
+## 6.2759
+
+### Meaning
+
+The wise son of Vali lifted their spirits, and all the vanara troop leaders stood awaiting orders.
+
+### Explanation
+
+The chiefs who said there was no time to stand their ground are standing still again in readiness to obey.
+
+## 6.2760
+
+### Meaning
+
+Rishabha, Sharabha, Mainda, Dhumra, Nila, Kumuda, Sushena, Gavaksha, Rambha, Tara, Dvivida and Panasa, with Hanuman the Wind’s son foremost among them, hurried straight into battle.
+
+### Explanation
+
+The long roll of names shows which commanders have rallied. The last is named by his parentage as the son of the Wind.
+
+## 6.2761
+
+### Meaning
+
+So ends the sixty-sixth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+Here the account of Angada rallying the chiefs closes. In the supplied text a passage from the end of sarga 65 follows this formula.
+
+## 6.2762
+
+### Meaning
+
+Others followed formidable, mighty Kumbhakarna with serpents and camels, asses and horses, lions, elephants, wild beasts and birds.
+
+### Explanation
+
+After the closing formula of sarga 66 the text repeats sarga 65 from verse 36. The animals here belong to Kumbhakarna’s escort as he leaves Lanka.
+
+## 6.2763
+
+### Meaning
+
+Showered with flowers, a parasol held above him and a sharp spear in hand, the enemy of danavas and gods marched out, wild with intoxication and maddened by the smell of blood.
+
+### Explanation
+
+The repeated account returns to the flowers, parasol and spear that marked the warrior’s departure from the palace.
+
+## 6.2764
+
+### Meaning
+
+Many rakshasas on foot followed too, roaring loudly, immensely strong and terrible, with fearsome eyes and weapons in their hands.
+
+### Explanation
+
+These are the foot soldiers of the escort Ravana insisted his brother take with him.
+
+## 6.2765
+
+### Meaning
+
+Red-eyed, enormous in body, like heaps of blue-black collyrium, they held aloft spears, swords and whetted battleaxes,
+
+### Explanation
+
+The blue-black heaps in the comparison are of anjana, the dark substance used as an eye cosmetic.
+
+## 6.2766
+
+### Meaning
+
+iron bars many arm spans long, maces, pestles and great trunks of palm trees, hard to withstand when hurled.
+
+### Explanation
+
+The list continues from the preceding verse. The last weapons are sections of palm trunk large enough to hurl at the enemy.
+
+## 6.2767
+
+### Meaning
+
+Then Kumbhakarna, mighty and radiant, assumed another form, terrible enough to make the hair stand on end, and rushed out.
+
+### Explanation
+
+Kumbhakarna assumes this terrifying form after the poet has described the size and weapons of his followers.
+
+## 6.2768
+
+### Meaning
+
+He measured a hundred bow lengths round and stood six hundred high, a fearsome figure with eyes like cartwheels, huge as a great mountain.
+
+### Explanation
+
+Both measurements refer to the enlarged body. Its height is six times its girth, each expressed in bow lengths.
+
+## 6.2769
+
+### Meaning
+
+Great Kumbhakarna, with his enormous mouth, loomed like a burnt mountain. Gathering with the rakshasas, he laughed and said,
+
+### Explanation
+
+The image of a blackened mountain introduces the words Kumbhakarna speaks to his own troops before the battle.
+
+## 6.2770
+
+### Meaning
+
+“In my fury today I will burn up the troops of those vanara chiefs one by one, as fire burns up moths.
+
+### Explanation
+
+This is the earlier boast that gives special point to Angada’s image of Kumbhakarna as a moth flying into fire.
+
+## 6.2771
+
+### Meaning
+
+I grant you, the forest-roaming vanaras have done me no wrong. Their kind adorn the city gardens of folk like us.
+
+### Explanation
+
+The forest dwellers would ordinarily be a welcome sight in the city gardens, in Kumbhakarna’s account.
+
+## 6.2772
+
+### Meaning
+
+But the root of the siege of our city is Rama, with Lakshmana beside him. Kill Rama and all are slain. I will kill him in battle.”
+
+### Explanation
+
+In naming Rama as the source of the siege, Kumbhakarna explains whom he most wants to kill in the coming fight.
+
+## 6.2773
+
+### Meaning
+
+As Kumbhakarna spoke, the rakshasas raised a roar so terrible that they seemed to shake the ocean.
+
+### Explanation
+
+The roar belongs to the rakshasas who hear the promise, and its force is measured against the surrounding sea.
+
+## 6.2774
+
+### Meaning
+
+As wise Kumbhakarna rushed out, omens of dreadful aspect appeared on every side.
+
+### Explanation
+
+The account passes from the cheering of the troops to the warnings that accompanied Kumbhakarna’s march.
+
+## 6.2775
+
+### Meaning
+
+Clouds took on the ruddy hue of an ass, with meteors and thunderbolts among them. The earth shook with its seas and forests.
+
+### Explanation
+
+The shaking takes in the forests and oceans along with the land. Above them the clouds change colour.
+
+## 6.2776
+
+### Meaning
+
+Hideous jackals howled with mouthfuls of flame, and birds traced circles against the sun’s course.
+
+### Explanation
+
+The howling jackals seem to have fire in their mouths. The birds circle in a direction ill-omened for the departing army.
+
+## 6.2777
+
+### Meaning
+
+A vulture swooped down like a garland across his path as he went. His eye twitched and his left arm trembled.
+
+### Explanation
+
+The vulture crosses the path of the marching warrior. The warnings now reach his own eye and arm.
+
+## 6.2778
+
+### Meaning
+
+Then a blazing meteor fell with a dreadful roar. The sun lost its radiance and no pleasant breeze blew.
+
+### Explanation
+
+This meteor is heard as well as seen, its roar preceding the loss of the sun’s brilliance.
+
+## 6.2779
+
+### Meaning
+
+Paying no heed to the great, hair-raising portents that had arisen, Kumbhakarna marched out, driven by the power of Death.
+
+### Explanation
+
+The force named here is Kritanta, Death, who impels Kumbhakarna past all these warnings.
+
+## 6.2780
+
+### Meaning
+
+Vaulting the rampart on foot, the mountain-like warrior saw the extraordinary army of vanaras, like a dense bank of clouds.
+
+### Explanation
+
+At the instant he crosses the wall Kumbhakarna sees the vanaras still massed together like a bank of clouds.
+
+## 6.2781
+
+### Meaning
+
+When the vanaras saw that foremost of rakshasas, as big as a mountain, they scattered in all directions like clouds driven by the wind.
+
+### Explanation
+
+Ravana had predicted this scattering of the vanaras at the first sight of his brother.
+
+## 6.2782
+
+### Meaning
+
+Kumbhakarna saw that ferocious army of vanaras fleeing in all directions like a shattered mass of clouds. Himself dark as a cloud, he roared again for joy like thunder.
+
+### Explanation
+
+The image of a broken cloud bank describes the scattered army, while a single thundercloud suggests the warrior who has dispersed it.
+
+## 6.2783
+
+### Meaning
+
+When they heard his terrible roar, like a rain cloud thundering in the sky, many of the leaping vanaras fell to the ground like sal trees cut at the root.
+
+### Explanation
+
+The fall of the vanaras is compared to the sudden toppling of tall sal trees when their roots are cut through.
+
+## 6.2784
+
+### Meaning
+
+Great Kumbhakarna, bearing a huge iron bar, had come out to destroy his foes. He struck dreadful fear into the vanara hosts, like the Lord with his attendants and his rod at the end of an age.
+
+### Explanation
+
+The rod carried by the lord at the end of an age answers to the great iron bar in Kumbhakarna’s hands.
+
+## 6.2785
+
+### Meaning
+
+So ends the sixty-fifth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The repeated closing formula names sarga 65 and bears the numeral 65. Its verse marker in this second occurrence is 6.66.59.
+
+## 6.2786
+
+### Meaning
+
+At Angada’s words the huge vanaras turned back. All of them had made up their minds to stand firm and were eager for battle.
+
+### Explanation
+
+The verb “turned back” marks the end of their flight. Angada has persuaded them to face Kumbhakarna again.
+
+## 6.2787
+
+### Meaning
+
+Angada’s words rallied the wrinkle-faced vanaras, rousing their courage and stirring them to daring deeds. They advanced joyfully, ready to die. They had given up all thought of saving their lives and fought a tumultuous battle.
+
+### Explanation
+
+The text joins the rally and the fighting in one long passage. The shortened कृतश्चयाः appears to mean that they had resolved to face death.
+
+## 6.2788
+
+### Meaning
+
+Angada’s words rallied the wrinkle-faced vanaras, rousing their courage and stirring them to daring deeds. They advanced joyfully, ready to die. They had given up all thought of saving their lives and fought a tumultuous battle.
+
+### Explanation
+
+The manuscript repeats the whole preceding passage under this number. “Wrinkle-faced” is a name for the vanaras.
+
+## 6.2789
+
+### Meaning
+
+The great-bodied vanaras quickly lifted trees and enormous mountain tops and ran at Kumbhakarna.
+
+### Explanation
+
+The heights of mountains serve the vanaras as weapons they can pick up and carry into the charge.
+
+## 6.2790
+
+### Meaning
+
+Mighty Kumbhakarna flew into a rage. Raising his mace, the giant sought out his enemies and scattered them on every side.
+
+### Explanation
+
+Kumbhakarna can break up the attack all around him with a single weapon.
+
+## 6.2791
+
+### Meaning
+
+Seven hundred vanaras, eight hundred, even thousands, lay strewn across the ground, struck down by Kumbhakarna.
+
+### Explanation
+
+The count rises from hundreds to thousands. The unusual final word पोधिताः appears to describe the effect of Kumbhakarna’s blows.
+
+## 6.2792
+
+### Meaning
+
+He gathered them in both arms, sixteen at a time, eight, ten, twenty, thirty. In a fury he ran about eating them, devouring them as Garuda devours serpents.
+
+### Explanation
+
+The damaged sequence after “ten” appears to give two more numbers. Garuda, the great bird that preys on serpents, supplies the image for the slaughter.
+
+## 6.2793
+
+### Meaning
+
+With difficulty the vanaras caught their breath. They came together from here and there and took their stand at the front of the battle with trees and rocks in their hands.
+
+### Explanation
+
+After Kumbhakarna scatters them, the survivors manage to form a fighting line again.
+
+## 6.2794
+
+### Meaning
+
+Then Dvivida, a bull among the leaping vanaras, tore up a mountain and charged like a low-hanging rain cloud at the giant who looked like a mountain peak.
+
+### Explanation
+
+The cloud in motion is Dvivida. Kumbhakarna is the peak toward which it moves.
+
+## 6.2795
+
+### Meaning
+
+The vanara leapt up and hurled the mountain at Kumbhakarna. It fell short of the giant and landed among his troops.
+
+### Explanation
+
+The pronoun तम् opens both halves of the verse. First it means the mountain Dvivida throws, then the opponent he misses.
+
+## 6.2796
+
+### Meaning
+
+The great mountain crushed horses, elephants and chariots. It crushed those rakshasas and others besides. Another mountain top did the same.
+
+### Explanation
+
+The last few syllables are disordered. They appear to refer to another mountain summit falling with the same effect.
+
+## 6.2797
+
+### Meaning
+
+Under the force of that rock the great battlefield lay drenched in the blood of rakshasas, its horses and charioteers dead.
+
+### Explanation
+
+The verse surveys the ground after the impact, singling out the horses and drivers on whom the chariot warriors depend.
+
+## 6.2798
+
+### Meaning
+
+With a terrible din the chariot warriors suddenly carried off the heads of the roaring vanara chiefs with arrows as deadly as Time the Destroyer.
+
+### Explanation
+
+The warriors still mounted on chariots answer the hail of rocks with arrows. Time appears here as the power that ends life.
+
+## 6.2799
+
+### Meaning
+
+The great-hearted vanaras uprooted huge trees and struck down chariots, horses, elephants, camels and rakshasas.
+
+### Explanation
+
+The irregular opening of the second line appears to name chariots and horses separately. Camels now join the list of animals caught in the fighting.
+
+## 6.2800
+
+### Meaning
+
+From his station in the sky Hanuman rained mountain peaks, boulders and trees of every kind upon Kumbhakarna’s head.
+
+### Explanation
+
+Hanuman takes the fight overhead, where he can drop his weapons directly on the giant.
+
+## 6.2801
+
+### Meaning
+
+Mighty Kumbhakarna split those mountain peaks with his spear and broke up the shower of trees.
+
+### Explanation
+
+The spear can shatter even the mountain tops in midair, leaving Hanuman’s target free to advance.
+
+## 6.2802
+
+### Meaning
+
+Then, grasping his sharp spear, he charged that fierce army of vanaras. Hanuman took up a mountain peak and stood directly in his path.
+
+### Explanation
+
+Hanuman places himself between Kumbhakarna and the ranks behind him.
+
+## 6.2803
+
+### Meaning
+
+In anger Hanuman struck Kumbhakarna with all his force. The giant, whose terrible bulk rivalled the greatest of mountains, reeled under the blow, his limbs wet with fat and drenched in blood.
+
+### Explanation
+
+The description of blood and exposed fat shows how deeply the blow has torn Kumbhakarna’s flesh.
+
+## 6.2804
+
+### Meaning
+
+Kumbhakarna took up his spear, bright as lightning. Like a mountain with its summit ablaze, he struck the Wind’s son in the chest, as Guha struck Mount Krauncha with his terrible lance.
+
+### Explanation
+
+Guha is the god Skanda. His feat of piercing Krauncha gives the measure of the thrust into Hanuman’s chest, literally the space between his arms.
+
+## 6.2805
+
+### Meaning
+
+The spear pierced the broad chest between Hanuman’s mighty arms. Reeling and vomiting blood, he gave a terrible roar on the battlefield like the thunder of a cloud at the end of an age.
+
+### Explanation
+
+The damaged word स्न्तित appears to stand for स्तनित, “thunder.” The comparison evokes the storm that accompanies cosmic dissolution.
+
+## 6.2806
+
+### Meaning
+
+At the sight of him in pain the delighted hosts of rakshasas let out a sudden shout. The vanaras, distraught and terrified, fled from Kumbhakarna on the battlefield.
+
+### Explanation
+
+Both armies react to the wound of the one warrior who stood in Kumbhakarna’s way.
+
+## 6.2807
+
+### Meaning
+
+Then powerful Nila rallied the army and hurled a mountain top at wise Kumbhakarna.
+
+### Explanation
+
+Nila gives the retreating troops a point around which to rally by taking up the attack himself.
+
+## 6.2808
+
+### Meaning
+
+Seeing it come at him, Kumbhakarna struck it with his fist. The mountain top shattered under the punch and fell to the ground in sparks and flame.
+
+### Explanation
+
+Here the force of Kumbhakarna’s bare fist produces the flash of fire as the rock breaks apart.
+
+## 6.2809
+
+### Meaning
+
+Rishabha, Sharabha, Nila, Gavaksha and Gandhamadana, five tigers among the vanaras, rushed at Kumbhakarna.
+
+### Explanation
+
+Nila is joined by four named chiefs. The slightly different spelling कुम्बुकर्णम् still refers to the giant.
+
+## 6.2810
+
+### Meaning
+
+The five mighty warriors fell upon enormous Kumbhakarna from every side with rocks, trees, open hands, feet and fists.
+
+### Explanation
+
+The distinction between an open palm and a clenched fist matters when Kumbhakarna returns their blows.
+
+## 6.2811
+
+### Meaning
+
+Their blows felt like mere touches to him. He felt no pain and caught swift Rishabha in both arms.
+
+### Explanation
+
+The irregular वेद्वयानो seems to describe how Kumbhakarna felt the blows. The comparison with light touches makes sense of his lack of pain.
+
+## 6.2812
+
+### Meaning
+
+Crushed between Kumbhakarna’s arms, formidable Rishabha, a bull among the vanaras, fell vomiting blood.
+
+### Explanation
+
+The same word, ऋषभ, names the warrior and means “bull” in the praise of his strength.
+
+## 6.2813
+
+### Meaning
+
+In battle Indra’s enemy struck Sharabha with his fist, Nila with his knee and Gavaksha with his palm. In a fury he kicked Gandhamadana with great force.
+
+### Explanation
+
+“Indra’s enemy” is Kumbhakarna. The damaged तुलेन seems to preserve तु तलेन, giving the palm as the weapon used against Gavaksha.
+
+## 6.2814
+
+### Meaning
+
+In battle Indra’s enemy struck Sharabha with his fist, Nila with his knee and Gavaksha with his palm. In a fury he kicked Gandhamadana with great force.
+
+### Explanation
+
+This repeats the preceding account of the four blows. Together with Rishabha, the four chiefs struck here make up the original party of five.
+
+## 6.2815
+
+### Meaning
+
+Racked with pain from the blows and spattered with blood, they lost consciousness and fell to the earth like felled kinshuka trees.
+
+### Explanation
+
+The kinshuka’s flame-red blossoms give the comparison its colour as the blood-covered warriors fall.
+
+## 6.2816
+
+### Meaning
+
+Once those great-hearted vanara chiefs had fallen, thousands of vanaras rushed at Kumbhakarna.
+
+### Explanation
+
+The mass of the army takes up the fight where the five chiefs fell.
+
+## 6.2817
+
+### Meaning
+
+Those mighty bulls among the leapers, each like a mountain himself, sprang up and climbed Kumbhakarna as they would a mountain, biting him as they went.
+
+### Explanation
+
+The vanaras are enormous by any ordinary measure. They still have to climb their opponent.
+
+## 6.2818
+
+### Meaning
+
+Those foremost leapers tore at mighty-armed Kumbhakarna with claws and teeth and battered him with fists and arms.
+
+### Explanation
+
+Close enough to cling to Kumbhakarna, the attackers can bring claws and teeth into play.
+
+## 6.2819
+
+### Meaning
+
+Unconquered by thousands of mountain-sized vanaras, that tiger among rakshasas stood out like a mountain covered in the trees that grow on its slopes.
+
+### Explanation
+
+The reading अजितः means “unconquered.” The vanaras clinging to the giant’s body look like trees growing out of a mountainside.
+
+## 6.2820
+
+### Meaning
+
+In a rage the mighty giant gathered all the vanaras in both arms and devoured them as Garuda devours serpents.
+
+### Explanation
+
+The image of Garuda returns as Kumbhakarna plucks the attackers off his own body.
+
+## 6.2821
+
+### Meaning
+
+Vanaras whom Kumbhakarna threw into his mouth, vast as the netherworld, came out through his nostrils and even through his ears.
+
+### Explanation
+
+The size of the giant’s head offers some of the vanaras an escape once they are inside his mouth.
+
+## 6.2822
+
+### Meaning
+
+Mountainous in size and furious beyond measure, the foremost of rakshasas went on eating the vanaras and crushing them all in his rage.
+
+### Explanation
+
+The verb बभञ्ज means “broke” or “crushed.” Kumbhakarna can kill the vanaras in his grasp even as some escape through his nostrils and ears.
+
+## 6.2823
+
+### Meaning
+
+The rakshasa strode through the vanara armies, soaking the earth with flesh and blood, like the fire of Time swelling into a blaze.
+
+### Explanation
+
+Two damaged groups in the second line appear to refer to the vanara armies and the fire that consumes the world at the end of time.
+
+## 6.2824
+
+### Meaning
+
+Spear in hand, mighty Kumbhakarna shone in battle like Indra with his thunderbolt or Death with his noose.
+
+### Explanation
+
+The word for “in hand” recurs with each of the three weapons. Each identifies the power that wields it.
+
+## 6.2825
+
+### Meaning
+
+As fire burns through dry forests in summer, so Kumbhakarna consumed the vanara armies.
+
+### Explanation
+
+The season explains how quickly destruction travels from one part of the host to the next.
+
+## 6.2826
+
+### Meaning
+
+As the slaughter went on, their bands destroyed and their leaders gone, the vanaras cried out loudly in hoarse, terrified voices.
+
+### Explanation
+
+The breakdown of the troops can be heard in cries that have lost their usual pitch.
+
+## 6.2827
+
+### Meaning
+
+Kumbhakarna was killing them in great numbers. In anguish, their spirit broken, the vanaras went to Rama for refuge.
+
+### Explanation
+
+The name Raghava identifies Rama by his descent from Raghu. It is to him that the survivors turn for protection.
+
+## 6.2828
+
+### Meaning
+
+Seeing the vanaras routed, the grandson of the wielder of the thunderbolt raced at Kumbhakarna in the thick of battle.
+
+### Explanation
+
+Indra wields the thunderbolt. His son is Vali, and Vali’s son is Angada, who rallied the vanaras earlier.
+
+## 6.2829
+
+### Meaning
+
+Angada seized a huge mountain peak. Roaring again and again, he terrified all the rakshasas who followed in Kumbhakarna’s steps and hurled the summit at Kumbhakarna’s head.
+
+### Explanation
+
+The roar reaches the whole following of rakshasas while the missile is aimed at their leader alone.
+
+## 6.2830
+
+### Meaning
+
+Struck on the head by that rock, Kumbhakarna, Indra’s enemy, blazed with fury and charged at Vali’s son, a warrior who would brook no affront.
+
+### Explanation
+
+The two family references bring Indra’s enemy face to face with Indra’s grandson.
+
+## 6.2831
+
+### Meaning
+
+Struck on the head by that rock, Kumbhakarna, Indra’s enemy, blazed with fury and charged at Vali’s son, a warrior who would brook no affront.
+
+### Explanation
+
+The same charge appears under two consecutive numbers in this text. Both include the blow that provokes Kumbhakarna.
+
+## 6.2832
+
+### Meaning
+
+Mighty Kumbhakarna gave a great roar that terrified all the vanaras and angrily hurled his spear at Angada.
+
+### Explanation
+
+Kumbhakarna answers Angada’s roar and throw with a roar and a throw of his own.
+
+## 6.2833
+
+### Meaning
+
+The powerful vanara chief knew the ways of battle. Sensing the spear coming, he dodged it with a quick movement.
+
+### Explanation
+
+The initial त joins the next म् to give तम्, “it.” The verb for escaping is shortened in this line, but Angada’s agility and escape are clear.
+
+## 6.2834
+
+### Meaning
+
+Angada sprang up and struck him hard on the chest with his palm. Under that angry blow the mountain-like giant lost consciousness.
+
+### Explanation
+
+Having sidestepped the spear, Angada closes the distance and strikes with an open hand.
+
+## 6.2835
+
+### Meaning
+
+When the powerful rakshasa came to, he swung his fist and sent Angada flying with a backhand blow. Angada fell unconscious.
+
+### Explanation
+
+The subject changes at the end. Kumbhakarna recovers his senses just as his blow robs Angada of his.
+
+## 6.2836
+
+### Meaning
+
+Once that tiger among leapers lay unconscious on the ground, Kumbhakarna retrieved his spear and charged Sugriva.
+
+### Explanation
+
+The spear that missed Angada is now in Kumbhakarna’s hand again as he turns on the vanara king.
+
+## 6.2837
+
+### Meaning
+
+When he saw mighty Kumbhakarna charging, heroic Sugriva, king of the vanaras, sprang up.
+
+### Explanation
+
+Sugriva takes his turn after Kumbhakarna has wounded Hanuman and knocked Sugriva’s nephew Angada unconscious.
+
+## 6.2838
+
+### Meaning
+
+Mighty Sugriva lifted a mountain top, swung it round and raced at mighty Kumbhakarna.
+
+### Explanation
+
+The same epithet for great strength stands at the end of each line, once for each opponent.
+
+## 6.2839
+
+### Meaning
+
+Seeing the vanara charging, Kumbhakarna stood facing the king of the vanaras, his whole body exposed.
+
+### Explanation
+
+Kumbhakarna halts his own charge and offers Sugriva a clear target.
+
+## 6.2840
+
+### Meaning
+
+Sugriva saw Kumbhakarna standing there, his limbs smeared with monkey blood, eating the leaping vanaras. Sugriva spoke.
+
+### Explanation
+
+The sight of the slaughter prompts the king to draw the attack onto himself.
+
+## 6.2841
+
+### Meaning
+
+Sugriva saw Kumbhakarna standing there, his limbs smeared with monkey blood, eating the leaping vanaras. Sugriva spoke.
+
+### Explanation
+
+This introduction to Sugriva’s challenge occurs twice in succession. The speech itself follows once.
+
+## 6.2842
+
+### Meaning
+
+“Leave that vanara army alone. What business have you with common soldiers? Withstand one blow from this mountain of mine, rakshasa!”
+
+### Explanation
+
+The imperative at the opening appears as त्वज, read here as त्यज, “leave alone.” Sugriva challenges the giant to single combat.
+
+## 6.2843
+
+### Meaning
+
+Hearing the vanara king speak with such courage and composure, Kumbhakarna, a tiger among rakshasas, replied.
+
+### Explanation
+
+The narrator praises Sugriva’s steadiness even as Kumbhakarna prepares to mock his roar.
+
+## 6.2844
+
+### Meaning
+
+“You are Prajapati’s grandson and the son of Riksharajas. Your valour is famous. Why do you roar, vanara?”
+
+### Explanation
+
+Kumbhakarna recites the king’s ancestry before questioning his need to boast. The father’s name appears here as रक्षरजस्.
+
+## 6.2845
+
+### Meaning
+
+At Kumbhakarna’s words Sugriva whirled the rock and suddenly let it fly. With that rock, hard as a thunderbolt, he struck Kumbhakarna in the chest.
+
+### Explanation
+
+Sugriva answers the taunt by delivering the single blow he promised.
+
+## 6.2846
+
+### Meaning
+
+The mountain peak shattered at once against his broad chest. The vanaras sank down in dismay and the hosts of rakshasas shouted for joy.
+
+### Explanation
+
+The broad space between Kumbhakarna’s arms takes the full impact and the rock itself gives way.
+
+## 6.2847
+
+### Meaning
+
+Enraged by the blow of the mountain peak, Kumbhakarna opened his mouth wide and roared in fury. He swung his spear, bright as lightning, and hurled it to kill the lord of vanaras and bears.
+
+### Explanation
+
+The intended victim is Sugriva. His title here includes the bears who fight alongside the vanaras.
+
+## 6.2848
+
+### Meaning
+
+The Wind’s son sprang up swiftly, caught in both arms the sharp, gold-banded spear hurled by Kumbhakarna’s arm and snapped it by sheer force.
+
+### Explanation
+
+Hanuman reappears in the fight in time to intercept the same weapon that earlier pierced his chest.
+
+## 6.2849
+
+### Meaning
+
+The great spear was made of black iron and weighed a thousand loads. The delighted vanara laid it across his knee and broke it.
+
+### Explanation
+
+A bhara is a load used as a measure of weight. The verse supplies the scale of the feat and tells how Hanuman broke the spear.
+
+## 6.2850
+
+### Meaning
+
+When the vanara army saw that Hanuman had broken the spear, it roared again and again for joy and rushed forward on all sides.
+
+### Explanation
+
+The breaking of the spear reverses the dismay that followed the shattering of Sugriva’s missile.
+
+## 6.2851
+
+### Meaning
+
+The rakshasa took fright and turned away. The forest dwellers roared like lions in their delight and honoured the Wind’s son when they saw what had become of the spear.
+
+### Explanation
+
+“Forest dwellers” refers to the vanaras celebrating Hanuman’s intervention.
+
+## 6.2852
+
+### Meaning
+
+The great rakshasa chief grew angry at the sight of his broken spear. He tore a peak from Mount Malaya on Lanka, came up to Sugriva and struck him with it.
+
+### Explanation
+
+Deprived of his spear, Kumbhakarna adopts the vanaras’ own way of fighting with pieces of mountain.
+
+## 6.2853
+
+### Meaning
+
+Struck by the mountain peak, the vanara king fell unconscious to the ground in battle. Seeing him lying there senseless, the rakshasas shouted in delight.
+
+### Explanation
+
+Sugriva is still alive as the rakshasas celebrate his fall. His loss of consciousness leaves him open to capture.
+
+## 6.2854
+
+### Meaning
+
+Kumbhakarna approached the vanara king of marvellous and terrible strength, seized him on the battlefield and carried Sugriva off as a furious wind carries off a cloud.
+
+### Explanation
+
+The opening म् appears to be the tail of a pronoun referring to Sugriva. The wind and cloud show how easily Kumbhakarna lifts him.
+
+## 6.2855
+
+### Meaning
+
+Lifting Sugriva, whose shape was like a great cloud, Kumbhakarna strode across the battlefield. He was the very image of Mount Meru with a fearsome peak rising high above it.
+
+### Explanation
+
+Sugriva adds to the outline of his captor, like a summit towering over the already immense Meru.
+
+## 6.2856
+
+### Meaning
+
+The hero carried him away amid the praises of the rakshasa chiefs on the field. He could hear the outcry of the dwellers in heaven, astonished at the vanara king’s capture.
+
+### Explanation
+
+Praise rises from the rakshasa ranks and a separate cry of astonishment comes from above.
+
+## 6.2857
+
+### Meaning
+
+The enemy of Indra was as strong as Indra himself. As he carried off the vanara king, Indra’s equal, he thought, “If I kill him, this entire army will be destroyed, Rama and all.”
+
+### Explanation
+
+The name Indra runs through the descriptions of captive and captor. Kumbhakarna counts on the death of the king to destroy the alliance.
+
+## 6.2858
+
+### Meaning
+
+Wise Hanuman, son of the Wind, saw the vanara army fleeing in every direction and saw that Kumbhakarna had captured Sugriva. He began to think.
+
+### Explanation
+
+The account now turns from Kumbhakarna’s expectations to Hanuman’s assessment of the same crisis.
+
+## 6.2859
+
+### Meaning
+
+“Now that Sugriva has been captured like this, what ought I to do? Whatever it is right for me to do, I shall certainly do. I shall grow as large as a mountain and destroy the rakshasa.
+
+### Explanation
+
+Hanuman’s first thought is to use his power of increasing his size and rescue the king by force.
+
+## 6.2860
+
+### Meaning
+
+Now that Sugriva has been captured like this, what ought I to do? Whatever it is right for me to do, I shall certainly do. I shall grow as large as a mountain and destroy the rakshasa.
+
+### Explanation
+
+This number repeats the opening of Hanuman’s deliberation. His thoughts continue into the next verse.
+
+## 6.2861
+
+### Meaning
+
+Once I have killed mighty Kumbhakarna in battle, shattering his body with my fist, and set the vanara king free, let all the leapers rejoice!
+
+### Explanation
+
+Hanuman pictures the result of his proposed intervention, even down to the response of the troops.
+
+## 6.2862
+
+### Meaning
+
+Or perhaps the king will free himself. He could do so even if the gods, the asuras and the serpents together had seized him.
+
+### Explanation
+
+The word अथवा introduces a second possibility. Hanuman remembers what Sugriva himself is capable of.
+
+## 6.2863
+
+### Meaning
+
+I think the vanara king has yet to come to his senses after the blow Kumbhakarna dealt him with the rock in battle.
+
+### Explanation
+
+Hanuman attributes Sugriva’s failure to resist so far to the blow that stunned him.
+
+## 6.2864
+
+### Meaning
+
+In a moment Sugriva will regain consciousness in this great battle and do what is best for himself and for the vanaras.
+
+### Explanation
+
+The short interval Hanuman allows for recovery explains his willingness to wait.
+
+## 6.2865
+
+### Meaning
+
+If I set great-hearted Sugriva free, he might be bitterly displeased and his reputation would suffer lasting harm.
+
+### Explanation
+
+Hanuman weighs the lasting cost to the king’s standing of having a subordinate rescue him in full view of both armies.
+
+## 6.2866
+
+### Meaning
+
+So I shall wait a moment for the king to show his strength. Meanwhile I shall rally the scattered vanara army.”
+
+### Explanation
+
+Hanuman decides on a task that will help the army while leaving Sugriva free to act for himself.
+
+## 6.2867
+
+### Meaning
+
+Having thought it through, Hanuman, son of the Wind, steadied the great army of vanaras once again.
+
+### Explanation
+
+The narration resumes with Hanuman carrying out the second part of his decision.
+
+## 6.2868
+
+### Meaning
+
+Kumbhakarna entered Lanka carrying the great vanara, who was beginning to stir. People on lofty buildings, walkways, houses and gateway towers showered Kumbhakarna with choice flowers.
+
+### Explanation
+
+From the streets and rooftops the entry looks like a triumph. A movement from the prisoner hints at what is coming.
+
+## 6.2869
+
+### Meaning
+
+Sprinkled with showers of parched grain and fragrant water, and cooled by the royal avenue, mighty Sugriva gradually came to his senses.
+
+### Explanation
+
+The welcome meant for the victor helps revive the captive in his arms.
+
+## 6.2870
+
+### Meaning
+
+With difficulty Sugriva regained consciousness. Held between the arms of his stronger captor, the great-hearted king surveyed the city’s royal road and pondered his situation again and again.
+
+### Explanation
+
+The damaged पुरसाजमार्गं appears to refer to the city’s main royal thoroughfare, the avenue of the preceding verse.
+
+## 6.2871
+
+### Meaning
+
+“Held fast like this, how can I possibly act now? I shall see to it that what I do serves both the wishes and the welfare of the vanaras.”
+
+### Explanation
+
+Sugriva considers his army’s interests while still in his captor’s grip, just as Hanuman expected.
+
+## 6.2872
+
+### Meaning
+
+Suddenly the vanara king closed with Kumbhakarna, enemy of the king of the gods. He tore at both ears with his sharp fingertips and bit his nose and flanks.
+
+### Explanation
+
+The next verse names both teeth and nails and makes clear the extent of the injury to the ears and nose.
+
+## 6.2873
+
+### Meaning
+
+Sugriva had torn off Kumbhakarna’s ears and nose and gashed him with teeth and nails. His limbs wet with blood, Kumbhakarna flew into a rage, swung Sugriva round and dashed him to the ground.
+
+### Explanation
+
+Kumbhakarna’s violent response finally breaks the hold that kept Sugriva trapped against his chest.
+
+## 6.2874
+
+### Meaning
+
+Though smashed against the ground with terrible force and beaten by the enemies of the gods, Sugriva took to the sky, sped away and rejoined Rama.
+
+### Explanation
+
+A group of letters after “enemies of the gods” is corrupt. The main action is clear as Sugriva escapes the rakshasas by air.
+
+## 6.2875
+
+### Meaning
+
+Without his ears and nose, mighty Kumbhakarna stood bathed in blood like a mountain streaked with streams.
+
+### Explanation
+
+The blood running down the giant’s body takes the place of the streams on a mountainside.
+
+## 6.2876
+
+### Meaning
+
+Drenched in blood, the huge rakshasa of fearsome prowess turned towards battle. The terrible night-roamer had made up his mind. Dark as a heap of blue-black eye paint, Ravana’s younger brother spewed blood in fury and gleamed like a rain cloud at dusk.
+
+### Explanation
+
+The damaged word for twilight fits the play of colour here. Red blood against Kumbhakarna’s dark skin resembles sunset light on a cloud.
+
+## 6.2877
+
+### Meaning
+
+Drenched in blood, the huge rakshasa of fearsome prowess turned towards battle. The terrible night-roamer had made up his mind. Dark as a heap of blue-black eye paint, Ravana’s younger brother spewed blood in fury and gleamed like a rain cloud at dusk.
+
+### Explanation
+
+The manuscript repeats both the decision to return to battle and the cloud comparison. The word for eye paint is anjana.
+
+## 6.2878
+
+### Meaning
+
+After Sugriva had gone, the enemy of the king of the gods rushed angrily back to battle. “I am unarmed,” the fierce giant thought, and found himself a dreadful war hammer.
+
+### Explanation
+
+The hammer replaces the spear Hanuman broke before Sugriva’s capture.
+
+## 6.2879
+
+### Meaning
+
+The great rakshasa Kumbhakarna burst out of the city and devoured that fierce vanara host in battle as the blazing fire at the end of an age devours living beings.
+
+### Explanation
+
+The damaged form अनगि again appears in a comparison with fire. Here the whole population of the world stands for the army in its path.
+
+## 6.2880
+
+### Meaning
+
+Hungry and craving blood and flesh, Kumbhakarna plunged into that fierce vanara host. In his confusion he ate rakshasas, vanaras, pishachas and bears on the battlefield. He devoured the vanara chiefs as Death carries creatures away at the end of an age.
+
+### Explanation
+
+The unusual spellings in the opening suggest blood and entry into the army. His hunger has become so indiscriminate that he eats combatants on his own side.
+
+## 6.2881
+
+### Meaning
+
+One, two, three, many at once, he snatched up vanaras together with rakshasas in a single hand and hurriedly flung them into his mouth.
+
+### Explanation
+
+The quick count follows the motion of a single hand as Kumbhakarna feeds himself.
+
+## 6.2882
+
+### Meaning
+
+Fat and blood streamed from the mighty giant. Even as the vanaras pounded him with the summits of the highest mountains, he kept on eating them.
+
+### Explanation
+
+The attack continues at close quarters, with the vanaras themselves still within reach of their opponent.
+
+## 6.2883
+
+### Meaning
+
+As he devoured them, the vanaras turned to Rama for refuge. Furious Kumbhakarna ran on, eating monkeys.
+
+### Explanation
+
+Rama is called their gati, the one to whom they can go when all other help fails.
+
+## 6.2884
+
+### Meaning
+
+He ran about eating them, sweeping them into his arms in groups of seven hundred, eight hundred, twenty or thirty.
+
+### Explanation
+
+The count drops abruptly from hundreds to tens. The damaged final words appear to repeat the earlier description of the giant running as he eats.
+
+## 6.2885
+
+### Meaning
+
+His limbs were smeared with fat, grease and blood, a knotted garland of entrails hanging from his hand. The sharp-fanged giant rained down spears like Time grown mighty at the end of an age.
+
+### Explanation
+
+The compound describing the entrails is damaged where it seems to place them on his hand. The garland is made from the bodies of his victims.
+
+## 6.2886
+
+### Meaning
+
+Just then Lakshmana, son of Sumitra, crusher of enemy armies and conqueror of hostile cities, angrily took up the fight.
+
+### Explanation
+
+The focus narrows from the slaughter of whole ranks to the challenge of a single bowman.
+
+## 6.2887
+
+### Meaning
+
+Mighty Lakshmana drove seven arrows into Kumbhakarna’s body, took up others and let them fly.
+
+### Explanation
+
+The unusual निचखाद seems to describe the arrows lodging deep in the body. The second flight follows immediately.
+
+## 6.2888
+
+### Meaning
+
+The rakshasa was under attack. That special weapon … Then the mighty son who brought joy to Sumitra grew angry.
+
+### Explanation
+
+The first line breaks off without saying what the rakshasa did with the weapon or how it affected him. The anger in the second line belongs to Lakshmana.
+
+## 6.2889
+
+### Meaning
+
+Then Lakshmana covered Kumbhakarna’s lovely, gleaming armour of fine gold with arrows as the wind covers a twilight cloud.
+
+### Explanation
+
+The comparison turns on the broad expanse of shining gold disappearing under a moving mass of shafts.
+
+## 6.2890
+
+### Meaning
+
+Dark as a heap of blue-black eye paint, Kumbhakarna shone untroubled by the gold-decked arrows, like the radiant sun untroubled by clouds.
+
+### Explanation
+
+The negative form अपीड्यमानः indicates that the arrows leave him untroubled even as they cover his armour.
+
+## 6.2891
+
+### Meaning
+
+Then the terrible rakshasa, his voice like the rumble of a mass of clouds, spoke contemptuously to Lakshmana, the joy of Sumitra.
+
+### Explanation
+
+The narrator calls attention to the contempt in Kumbhakarna’s voice before he begins to praise Lakshmana’s courage.
+
+## 6.2892
+
+### Meaning
+
+“You have shown your courage by fighting me without fear. Why, in battle I could defeat Death himself without difficulty!
+
+### Explanation
+
+The boast gives Kumbhakarna’s own measure of the opponent Lakshmana has dared to face.
+
+## 6.2893
+
+### Meaning
+
+When I stand here in the great battle with weapon raised, like Death himself, anyone who so much as stands before me deserves honour. How much more one who offers battle!
+
+### Explanation
+
+Kumbhakarna distinguishes holding one’s ground from actually taking the offensive against him.
+
+## 6.2894
+
+### Meaning
+
+Even Lord Indra, mounted on Airavata with his army about him and all the immortals at his side, has never stood his ground before me in battle.
+
+### Explanation
+
+Airavata is Indra’s elephant. Kumbhakarna claims that even the king of the gods in full strength gave way to him.
+
+## 6.2895
+
+### Meaning
+
+Son of Sumitra, you are only a boy, yet what you have done today has pleased me. I wish to take leave of you and go to Rama.
+
+### Explanation
+
+The words नापि पराक्रमैः sit awkwardly beside the praise. The next line explicitly credits Lakshmana’s fighting prowess with pleasing Kumbhakarna.
+
+## 6.2896
+
+### Meaning
+
+Though your prowess, strength and daring in battle have pleased me, it is Rama alone I wish to kill. Once he is dead, all is lost.
+
+### Explanation
+
+The Sanskrit ends abruptly with “when he is killed, killed.” The implied loss is that of the whole army, as the following challenge suggests.
+
+## 6.2897
+
+### Meaning
+
+Once I have killed Rama here, I shall use my own crushing strength against whoever else stands his ground in battle.”
+
+### Explanation
+
+Kumbhakarna names the order in which he intends to fight, leaving any survivors until after Rama’s death.
+
+## 6.2898
+
+### Meaning
+
+To the rakshasa who had spoken thus, Sumitra’s son replied on the battlefield, almost laughing. His words were more terrible still, though mingled with praise.
+
+### Explanation
+
+Lakshmana’s half-laugh gives an edge to the compliment that opens his answer.
+
+## 6.2899
+
+### Meaning
+
+“You have gained such might that even the greatest, Indra and the rest, cannot withstand you. True enough, hero. I have seen your prowess today. Here stands Rama, Dasharatha’s son, immovable as a mountain.”
+
+### Explanation
+
+Lakshmana grants Kumbhakarna’s claim about Indra and then points out the opponent who has yet to move.
+
+## 6.2900
+
+### Meaning
+
+At those words the mighty night-roamer Kumbhakarna ignored Lakshmana, passed Sumitra’s son and charged straight at Rama, seeming to shake the earth.
+
+### Explanation
+
+The two names refer to the same warrior. Kumbhakarna now acts on his declared intention to fight Rama first.
+
+## 6.2901
+
+### Meaning
+
+At those words the mighty night-roamer Kumbhakarna ignored Lakshmana, passed Sumitra’s son and charged straight at Rama, seeming to shake the earth.
+
+### Explanation
+
+This verse repeats the preceding charge. The earth seems to shake beneath the giant while Rama stands unmoved.
+
+## 6.2902
+
+### Meaning
+
+Then Rama, Dasharatha’s son, employed Rudra’s weapon and sent sharp arrows at Kumbhakarna’s heart.
+
+### Explanation
+
+The irregular दाशरथीं identifies Rama as Dasharatha’s son. Raudra is the name of the weapon he invokes.
+
+## 6.2903
+
+### Meaning
+
+As Kumbhakarna charged headlong, pierced by Rama’s shafts, flames mixed with glowing embers burst from his angry mouth.
+
+### Explanation
+
+The reading अङ्गाल appears to represent अङ्गार, a live coal, here carried out on the flames.
+
+## 6.2904
+
+### Meaning
+
+Pierced by Rama’s weapon, the foremost of rakshasas roared terribly and rushed on in fury, putting the vanaras to flight on the battlefield.
+
+### Explanation
+
+The shafts reach Kumbhakarna’s body without stopping his advance among the troops.
+
+## 6.2905
+
+### Meaning
+
+Those arrows feathered with peacock plumes sank deep in his chest. His mace slipped from his hand and fell to the earth.
+
+### Explanation
+
+The weapon that falls is called a gada, a mace, here. Earlier Kumbhakarna picked up a mudgara, a heavy hammer.
+
+## 6.2906
+
+### Meaning
+
+All his weapons lay scattered on the ground. When the mighty giant found himself unarmed, he wreaked great slaughter with both fists and both feet.
+
+### Explanation
+
+The paired forms of “fists” and “feet” bring out the use of all four limbs in the attack.
+
+## 6.2907
+
+### Meaning
+
+Arrows pierced deep into his limbs, spattering him with blood. He poured out blood as a mountain pours out a stream.
+
+### Explanation
+
+The mountain comparison now describes blood welling from the many arrow wounds.
+
+## 6.2908
+
+### Meaning
+
+Dazed by the blood and overcome with rage, he ran about devouring vanaras, rakshasas and bears.
+
+### Explanation
+
+Again the victims include his own rakshasas. Lakshmana will point to the smell of blood as the cause of his frenzy.
+
+## 6.2909
+
+### Meaning
+
+Then the mighty warrior of terrible prowess, a match for Death, swung a fearsome mountain peak round and hurled it straight at Rama.
+
+### Explanation
+
+A piece of the landscape supplies a missile after Kumbhakarna loses his weapons.
+
+## 6.2910
+
+### Meaning
+
+Before it could reach him, Rama fitted arrows to his bow again and cut the mountain peak apart in midair with seven straight-flying shafts.
+
+### Explanation
+
+The word अन्तरा places the interception between the thrower and his target, over the heads of the vanaras.
+
+## 6.2911
+
+### Meaning
+
+Then righteous Rama, a bull among men, cut apart the great peak Kumbhakarna had thrown, using arrows with shafts patterned in gold.
+
+### Explanation
+
+The account returns to the cutting of the peak and adds the gold ornament on the arrows.
+
+## 6.2912
+
+### Meaning
+
+As it fell, that mass shaped like the summit of Meru, seeming to gleam in all its splendour, brought down two hundred vanaras.
+
+### Explanation
+
+Rama has diverted the danger from himself, but the falling mass still strikes the army beneath it.
+
+## 6.2913
+
+### Meaning
+
+Just then righteous Lakshmana spoke to Rama. Intent on killing Kumbhakarna, he had been considering many ways to do it.
+
+### Explanation
+
+The heavy casualties on the ground make the protection of the vanaras part of Lakshmana’s plan.
+
+## 6.2914
+
+### Meaning
+
+“King, he can no longer tell vanaras from rakshasas. Mad with the smell of blood, he eats his own and his enemies alike.
+
+### Explanation
+
+The separated न belongs to गन्धेन, “by the smell.” Joining the syllables explains the statement that he eats both sides.
+
+## 6.2915
+
+### Meaning
+
+Let the best vanaras climb onto him from every side, and let the troop commanders take their places in order of rank …
+
+### Explanation
+
+The command to climb is confirmed by what the vanaras do. The line ends mid-word after the instruction to the commanders to stay in position.
+
+## 6.2916
+
+### Meaning
+
+Perhaps in time that witless rakshasa will fall to the ground under the crushing weight and kill no more vanaras.”
+
+### Explanation
+
+Lakshmana hopes to bring Kumbhakarna down by concentrating the weight of the army on his body.
+
+## 6.2917
+
+### Meaning
+
+Delighted to hear the wise prince’s suggestion, the leaping vanaras climbed onto Kumbhakarna.
+
+### Explanation
+
+The troops immediately put Lakshmana’s proposal to the test.
+
+## 6.2918
+
+### Meaning
+
+Furious at the vanaras climbing over him, Kumbhakarna shook them off violently, like a rogue elephant shaking off its keepers.
+
+### Explanation
+
+The keepers in the comparison are the very people who would ordinarily bring the elephant under control.
+
+## 6.2919
+
+### Meaning
+
+When Rama saw them shaken off, he thought, “What a vicious rakshasa!” He sprang up at once and took his excellent bow.
+
+### Explanation
+
+Rama’s word for “vicious” echoes the word for the rogue elephant that has just thrown off its keepers.
+
+## 6.2920
+
+### Meaning
+
+His eyes red with anger, seeming to burn everything up with his gaze, heroic Rama sped furiously at the rakshasa, gladdening all the troop leaders who had been in terror of Kumbhakarna.
+
+### Explanation
+
+The commanders who failed to bring down the giant take heart as Rama moves forward himself.
+
+## 6.2921
+
+### Meaning
+
+His eyes red with anger, seeming to burn everything up with his gaze, heroic Rama sped furiously at the rakshasa, gladdening all the troop leaders who had been in terror of Kumbhakarna.
+
+### Explanation
+
+The whole description occurs again under this number, including the fear and relief of the troop leaders.
+
+## 6.2922
+
+### Meaning
+
+Rama took up his formidable bow, curved like a serpent, stoutly strung and inlaid with gold. With his fine quiver and arrows fastened on, he reassured the vanaras and sprang forward.
+
+### Explanation
+
+The details of the string and quiver show Rama ready for the sustained archery that follows.
+
+## 6.2923
+
+### Meaning
+
+Surrounded by those companies of vanaras and followed by Lakshmana, mighty Rama advanced, all but impossible to defeat.
+
+### Explanation
+
+The vanaras have regrouped around Rama. Lakshmana accompanies him as he moves to meet Kumbhakarna.
+
+## 6.2924
+
+### Meaning
+
+He saw mighty Kumbhakarna, the great-hearted, crowned subduer of enemies, covered in blood, his eyes red.
+
+### Explanation
+
+A sequence of descriptions begins here, all governed by Rama’s act of seeing the approaching giant.
+
+## 6.2925
+
+### Meaning
+
+Surrounded by rakshasas, he rushed at everyone like an enraged elephant that guards a quarter of the world, hunting the vanaras in his fury.
+
+### Explanation
+
+The elephants of the directions are imagined on a scale appropriate to the immense figure advancing on Rama.
+
+## 6.2926
+
+### Meaning
+
+He resembled the mountains Vindhya and Mandara and wore golden armlets. Blood poured from his mouth like rain from a cloud that had risen high.
+
+### Explanation
+
+The opening name has its letters out of order. Its pairing with Mandara suggests a comparison with Mount Vindhya.
+
+## 6.2927
+
+### Meaning
+
+His eyes were blood-red. He ran his tongue round the corners of his mouth as he crushed the vanara army like Time, the Destroyer, Yama himself.
+
+### Explanation
+
+The names of the powers of death converge on the figure Rama sees licking the blood from his lips.
+
+## 6.2928
+
+### Meaning
+
+Seeing that foremost rakshasa radiant as a blazing fire, Rama, a bull among men, made his bow resound.
+
+### Explanation
+
+Rama ends the long scrutiny of his opponent with the sound of his bowstring.
+
+## 6.2929
+
+### Meaning
+
+The twang of Rama’s bow angered that bull among rakshasas. Unable to endure the sound, he charged Rama.
+
+### Explanation
+
+The same title, “bull,” is given in succession to the foremost man and the foremost rakshasa.
+
+## 6.2930
+
+### Meaning
+
+Then Rama addressed Kumbhakarna as he rushed on, like a cloud driven by the wind, his arms like the great coils of the king of serpents, his bulk like the earth itself.
+
+### Explanation
+
+The final comparison is uncertain. The damaged धरणीराभम् seems to compare Kumbhakarna’s size to the earth.
+
+## 6.2931
+
+### Meaning
+
+“Come on, lord of rakshasas! Do not lose heart. Here I stand with bow raised. Know me for the destroyer of the rakshasa line. In a moment you will be …”
+
+### Explanation
+
+The text breaks off after the future verb “will be.” Rama’s threat is plain, but its closing words are missing.
+
+## 6.2932
+
+### Meaning
+
+Recognizing him, Kumbhakarna thought, “This is Rama!” He gave a grotesque laugh and charged in fury, scattering the vanaras on the field.
+
+### Explanation
+
+The laugh answers Rama’s challenge before Kumbhakarna makes his own claim.
+
+## 6.2933
+
+### Meaning
+
+His strange and terrible laugh, like the thunder of a cloud, seemed to make the hearts of all the forest dwellers drop. Then mighty Kumbhakarna spoke to Rama.
+
+### Explanation
+
+The vanaras hear the laugh as a peal of thunder. The damaged स्न्तित again appears to mean “thunder.”
+
+## 6.2934
+
+### Meaning
+
+“Do not take me for Viradha or Kabandha, Khara, Vali or Maricha. It is Kumbhakarna who has come!
+
+### Explanation
+
+Kumbhakarna names opponents Rama has already overcome and challenges him to reckon with a new adversary.
+
+## 6.2935
+
+### Meaning
+
+Look at this great and terrible hammer of mine, made entirely of black iron. With it I conquered gods and Danavas long ago.
+
+### Explanation
+
+The hammer reappears in Kumbhakarna’s hand. The text gives no account of his retrieving it after the weapons fell.
+
+## 6.2936
+
+### Meaning
+
+You should never despise me because I have lost my ears and nose. The loss of my ears and nose causes me not the slightest pain.
+
+### Explanation
+
+Both references to the missing features have damaged spellings. They point back to the wounds Sugriva inflicted while escaping.
+
+## 6.2937
+
+### Meaning
+
+Be quick, tiger of Ikshvaku’s line. Show your prowess on these limbs of mine! Once I have seen what strength and courage you possess, I shall eat you.”
+
+### Explanation
+
+Kumbhakarna offers his own body as the test of Rama’s strength, confident of surviving it.
+
+## 6.2938
+
+### Meaning
+
+On hearing Kumbhakarna’s words Rama let fly well-feathered shafts. Though they struck with the force of the thunderbolt, the enemy of the gods neither flinched nor felt pain.
+
+### Explanation
+
+Kumbhakarna’s response to the arrows seems to bear out his boast that he can feel no pain.
+
+## 6.2939
+
+### Meaning
+
+The arrows that had cut through the finest sal trees and slain Vali, foremost of vanaras, now caused no pain to Kumbhakarna’s diamond-hard body.
+
+### Explanation
+
+Two earlier demonstrations of Rama’s archery give a measure of the extraordinary resistance of Kumbhakarna’s body.
+
+## 6.2940
+
+### Meaning
+
+The enemy of great Indra drank in the arrows through his body like streams of water. Swinging that weapon with terrible force, he beat back the rush of Rama’s shafts.
+
+### Explanation
+
+The damaged end of this line leaves the swinging weapon unnamed. The next line identifies it as the hammer.
+
+## 6.2941
+
+### Meaning
+
+Then the blood-smeared rakshasa, terror of the great armies of the gods, swung that hammer with tremendous force and put the army to flight.
+
+### Explanation
+
+The army now being routed is the vanara host. The mention of the gods recalls Kumbhakarna’s boast about the hammer.
+
+## 6.2942
+
+### Meaning
+
+Then Rama took the great weapon of Vayu and launched it at the night-roamer. With it he struck off the arm that held the hammer. As his arm was cut away, Kumbhakarna gave a tremendous roar.
+
+### Explanation
+
+The weapon of the Wind severs the arm and sends the hammer down with it.
+
+## 6.2943
+
+### Meaning
+
+Like a mountain peak, that arm of his, cut off by Rama’s arrow and still holding the hammer, fell among the vanara king’s troops and struck down the ranks of vanaras.
+
+### Explanation
+
+The falling arm does further harm to the army, just as the shattered mountain peak did.
+
+## 6.2944
+
+### Meaning
+
+Battered and dismayed, the vanaras who survived the rout and slaughter took shelter at the edges of the field and watched the terrible clash between the king of men and the lord of rakshasas.
+
+### Explanation
+
+The damaged ending seems to name the encounter between the two chiefs. The surviving troops withdraw far enough to watch it.
+
+## 6.2945
+
+### Meaning
+
+With his arm cut off by the weapon, Kumbhakarna resembled a mighty mountain whose peak a great sword had sheared away. He uprooted a tree with his hand and charged the king of men in battle.
+
+### Explanation
+
+Kumbhakarna immediately puts his remaining hand to use, replacing the lost hammer with a tree.
+
+## 6.2946
+
+### Meaning
+
+Rama struck off that upraised arm, like the coil of a serpent, together with the palmyra tree, using an arrow decorated with fine gold and charged with Indra’s weapon.
+
+### Explanation
+
+The first arm fell to Vayu’s weapon. For the second Rama invokes the power of Indra.
+
+## 6.2947
+
+### Meaning
+
+Kumbhakarna’s severed arm, huge as a mountain, fell to the ground. Writhing there, it crushed trees, crags, stones, vanaras and rakshasas.
+
+### Explanation
+
+The arm continues to move after it falls. Warriors on both sides are caught beneath it.
+
+## 6.2948
+
+### Meaning
+
+Seeing the giant rushing upon him with arms cut off and roaring aloud, Rama took two sharp crescent-headed arrows and severed both the rakshasa’s feet in battle.
+
+### Explanation
+
+The half-moon shape describes the cutting heads of the two arrows, one for each foot.
+
+## 6.2949
+
+### Meaning
+
+His two feet crashed down, making the four quarters and the spaces between them, the mountain caves, the great ocean, Lanka and the ranks of monkeys and rakshasas resound.
+
+### Explanation
+
+The crash carries from the troops immediately around the giant to the limits of the surrounding world.
+
+## 6.2950
+
+### Meaning
+
+With both arms cut off and both feet severed, he opened a mouth like the maw of the fire beneath the sea. Roaring, he lunged at Rama as Rahu rushes at the moon in the sky.
+
+### Explanation
+
+The open mouth is now his weapon. The image of Rahu swallowing the moon evokes an eclipse.
+
+## 6.2951
+
+### Meaning
+
+Rama filled his mouth with sharp-pointed arrows bound with gold at their feathered ends. His mouth full, Kumbhakarna could no longer speak. He groaned with difficulty and fainted.
+
+### Explanation
+
+The roar of the last verse dwindles to a groan as the arrows stop Kumbhakarna’s mouth.
+
+## 6.2952
+
+### Meaning
+
+Then Rama took up an unfailing arrow of Indra, sharp and well feathered, swift as the wind, bright as a ray of the sun and like Brahma’s staff, Death and Time itself.
+
+### Explanation
+
+The damaged काकल seems to stand for Kala, Time. The comparisons place the arrow among the powers that bring life to an end.
+
+## 6.2953
+
+### Meaning
+
+Rama launched it at the night-roamer. Diamond and fine gold adorned its lovely feathered end. It shone like the blazing sun and fire and sped with the force of great Indra’s thunderbolt.
+
+### Explanation
+
+The description moves along the arrow from its ornamented tail to the force with which Rama sends it.
+
+## 6.2954
+
+### Meaning
+
+Driven by Rama’s arm, the arrow sped on, lighting the ten directions with its own radiance, terrible to behold as smokeless fire and endowed with the might and force of Indra’s thunderbolt.
+
+### Explanation
+
+The ten directions include the sky above and the space below as well as the eight points around the horizon.
+
+## 6.2955
+
+### Meaning
+
+It cut off the rakshasa lord’s head, huge as the summit of a great mountain, its fangs bared and lovely earrings swinging, just as Indra once cut off Vritra’s head.
+
+### Explanation
+
+The use of Indra’s weapon leads into a comparison with Indra’s own victory over Vritra. The poem describes earrings despite the earlier loss of Kumbhakarna’s ears.
+
+## 6.2956
+
+### Meaning
+
+Kumbhakarna’s great head, adorned with earrings, shone like the moon in mid-sky at night when the sun had risen.
+
+### Explanation
+
+The unusual wording puts night and sunrise together. The image centres on the severed head shining high like the moon.
+
+## 6.2957
+
+### Meaning
+
+Struck by Rama’s arrow, the mountain-like head of the rakshasa fell. It smashed walkways, houses and gateway towers and brought down that high rampart.
+
+### Explanation
+
+The head crashes into the built defences of Lanka. The next verse follows the body in a different direction.
+
+## 6.2958
+
+### Meaning
+
+The immense, imposing body of the rakshasa fell into the ocean. It crushed great crocodiles, the largest fish and serpents and sank into the earth beneath them.
+
+### Explanation
+
+Even after death Kumbhakarna’s sheer mass brings destruction all the way down to the seabed.
+
+## 6.2959
+
+### Meaning
+
+When mighty Kumbhakarna, enemy of Brahmins and gods, was slain in battle, the earth and all its mountains shook and the gods raised a tumultuous cry of joy.
+
+### Explanation
+
+The word for mountains literally calls them bearers of the earth. They shake together with the ground they sustain.
+
+## 6.2960
+
+### Meaning
+
+Divine sages, great seers, serpents, gods, spirits, Suparnas and Guhyakas, together with hosts of yakshas and gandharvas, rejoiced in the sky at Rama’s prowess.
+
+### Explanation
+
+The gathering overhead extends well beyond the gods to many orders of beings who witness the victory.
+
+## 6.2961
+
+### Meaning
+
+At Kumbhakarna’s death the proud kinsmen of the rakshasa king looked on the best of Raghu’s line and cried out in anguish, like stricken asuras at the sight of Hari.
+
+### Explanation
+
+The wording of the comparison is damaged. It appears to set the rakshasas facing Rama beside asuras facing Hari, or Vishnu.
+
+## 6.2962
+
+### Meaning
+
+As the sun freed from Rahu’s mouth dispels the darkness of the world of the gods, so Rama shone amid the vanara host after slaying Kumbhakarna in battle.
+
+### Explanation
+
+The eclipse image returns. The giant earlier rushed like Rahu at the moon, and now the sun has emerged from Rahu’s jaws.
+
+## 6.2963
+
+### Meaning
+
+The vanaras rejoiced, their faces like lotuses in full bloom. With their terribly powerful enemy slain, they honoured unassailable Rama, who had achieved his aim.
+
+### Explanation
+
+The damaged words around “vanaras” and “enemy” leave some details uncertain. The open lotuses complete the image of the sun shining on the victorious army.
+
+## 6.2964
+
+### Meaning
+
+When the rakshasas saw that great-hearted Rama had killed Kumbhakarna, they reported it to Ravana, king of the rakshasas.
+
+### Explanation
+
+The scene shifts to the court in Lanka, where the outcome of the duel must be put into words for Kumbhakarna’s brother.
+
+## 6.2965
+
+### Meaning
+
+“King, he was like Death itself, doing Death’s own work. He routed the vanara army and devoured the vanaras.
+
+### Explanation
+
+Kala, or Death, appears twice in the opening. The messengers begin with what the warrior accomplished before they tell of his fall.
+
+## 6.2966
+
+### Meaning
+
+He blazed for a moment and then Rama’s might quenched him. Half his body has sunk into the terrible ocean.
+
+### Explanation
+
+The paired verbs of blazing and going out liken Kumbhakarna’s brief time on the field to the life of a fire.
+
+## 6.2967
+
+### Meaning
+
+His neck, thighs and arms severed, blood pouring out in torrents, he lies like a mountain, his body blocking the gate of Lanka.
+
+### Explanation
+
+The messengers describe the body as blocking the gate. The battle narrative placed the head at the city defences and the body in the sea.
+
+## 6.2968
+
+### Meaning
+
+Your brother Kumbhakarna, struck by the arrows of Kakutstha’s descendant, has been reduced to a disfigured stump, like a tree burnt in a forest fire.”
+
+### Explanation
+
+Kakutstha’s descendant is Rama. The comparison to a burnt tree suggests the sense “stump” for the unusual word लगण्ड.
+
+## 6.2969
+
+### Meaning
+
+When Ravana heard that mighty Kumbhakarna had been killed in battle, he fainted from grief and fell.
+
+### Explanation
+
+The report ends with Kumbhakarna’s name and kinship. The news immediately brings Ravana to the ground.
+
+## 6.2970
+
+### Meaning
+
+Seeing their father’s brother slain, Devantaka, Narantaka, Trishiras and Atikaya wept in anguish.
+
+### Explanation
+
+The four sons of Ravana are named together as mourners before they take up the fight themselves.
+
+## 6.2971
+
+### Meaning
+
+Seeing their brother slain by Rama, tireless in action, Mahodara and Mahaparshva were both overcome with grief.
+
+### Explanation
+
+The word for the dead man here is “brother.” It distinguishes the two mourners from the nephews just named.
+
+## 6.2972
+
+### Meaning
+
+With difficulty Ravana, foremost among rakshasas, regained consciousness. Desolate at Kumbhakarna’s death, he began to lament.
+
+### Explanation
+
+Ravana’s first words on recovering are addressed directly to his dead brother.
+
+## 6.2973
+
+### Meaning
+
+“Alas, heroic Kumbhakarna, mighty breaker of your enemies’ pride! Fate has taken you from me to the abode of Yama.
+
+### Explanation
+
+Yama’s dwelling is the realm of the dead. Ravana begins by blaming fate for the separation.
+
+## 6.2974
+
+### Meaning
+
+Mighty one, you scorched the enemy army single-handed. Yet you leave me and go without pulling out the thorn that torments me and my kin.
+
+### Explanation
+
+Ravana calls the continuing threat to his family a thorn still lodged in their flesh.
+
+## 6.2975
+
+### Meaning
+
+Now I am finished. My right arm has fallen. With that arm to lean on, I feared neither god nor asura.
+
+### Explanation
+
+Ravana speaks of losing his own right arm to express how completely he depended on Kumbhakarna’s strength.
+
+## 6.2976
+
+### Meaning
+
+How could Rama have killed such a hero in battle, the destroyer of the pride of gods and Danavas, the very image of Rudra and the fire of Time?
+
+### Explanation
+
+Ravana measures Rama’s victory against the powers his brother had faced and the destructive force he seemed to embody.
+
+## 6.2977
+
+### Meaning
+
+The crushing blow of the thunderbolt could never have harmed you. How can you lie asleep on the ground, stricken by Rama’s arrows?
+
+### Explanation
+
+Calling death “sleep” recalls the long slumber from which Kumbhakarna was roused for this battle.
+
+## 6.2978
+
+### Meaning
+
+There in the sky stand the hosts of gods with the sages. They see you slain in battle and shout for joy.
+
+### Explanation
+
+The irregular ऋष्टिभिः appears to refer to the sages in the celestial gathering described at the end of the duel.
+
+## 6.2979
+
+### Meaning
+
+Today itself the jubilant vanaras, having found their mark, will surely scale the fortifications and the gates of Lanka on every side.
+
+### Explanation
+
+Ravana sees what the loss of his strongest defender may mean for the city’s walls.
+
+## 6.2980
+
+### Meaning
+
+What use is my kingdom to me? What shall I do with Sita? Without Kumbhakarna I take no pleasure in life.
+
+### Explanation
+
+Ravana questions the worth of both the power he holds and the woman over whom he has fought the war.
+
+## 6.2981
+
+### Meaning
+
+If I cannot kill Rama, my brother’s slayer, in battle, surely death is better for me than this pointless life.
+
+### Explanation
+
+The possibility of avenging Kumbhakarna becomes Ravana’s remaining reason to live.
+
+## 6.2982
+
+### Meaning
+
+Today I shall go to the place where my younger brother is. I cannot bear to live a moment having left my brothers behind.
+
+### Explanation
+
+The first line singles out Kumbhakarna. The damaged भ्रातऽन् in the second appears to use the plural “brothers.”
+
+## 6.2983
+
+### Meaning
+
+The gods will laugh when they see me, the one who harmed them in the past. How am I to conquer Indra now that you are dead, Kumbhakarna?
+
+### Explanation
+
+Ravana imagines the reversal of his standing among enemies he had once humiliated.
+
+## 6.2984
+
+### Meaning
+
+Now Vibhishana’s good counsel has come home to me. In my ignorance I refused to listen to that great-hearted man.
+
+### Explanation
+
+The lament turns from fate to Ravana’s own refusal to heed his other brother.
+
+## 6.2985
+
+### Meaning
+
+Vibhishana’s words have come to this. The terrible destruction of Kumbhakarna and Prahasta puts me to shame.
+
+### Explanation
+
+The link to Vibhishana’s warning is compressed in the first line. Ravana now sees the deaths of two great defenders together as grounds for shame.
+
+## 6.2986
+
+### Meaning
+
+This sorrow has come to me as the ripened fruit of my own deed. I drove out righteous, illustrious Vibhishana.”
+
+### Explanation
+
+Ravana identifies the act whose consequences he believes he is suffering. He had banished the brother who counselled him.
+
+## 6.2987
+
+### Meaning
+
+So the ten-faced king, his heart in turmoil, lamented Kumbhakarna most piteously in many ways. Knowing that his younger brother, Indra’s enemy, was dead, he fell in deep anguish.
+
+### Explanation
+
+The lament closes with a second collapse, echoing Ravana’s first response to the news.
+
+## 6.2988
+
+### Meaning
+
+So ends the sixty-eighth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The closing formula places Ravana’s lament in the Book of War and calls the Ramayana the Adikavya, the first poem.
+
+## 6.2989
+
+### Meaning
+
+Trishiras heard wicked Ravana lamenting in the heat of his grief and spoke to him.
+
+### Explanation
+
+One of Kumbhakarna’s grieving nephews now speaks as a son trying to rouse his father to action.
+
+## 6.2990
+
+### Meaning
+
+“It is as you say. Our mighty uncle, the middle brother, has been slain. Yet worthy men, O king, do not lament as you do.
+
+### Explanation
+
+Trishiras acknowledges the loss before reproaching Ravana for the way he has given himself up to mourning.
+
+## 6.2991
+
+### Meaning
+
+Lord, you are surely a match for all three worlds. How can a man such as you grieve over himself like an ordinary mortal?
+
+### Explanation
+
+Trishiras appeals to Ravana’s sense of his own exceptional standing and power.
+
+## 6.2992
+
+### Meaning
+
+You have a lance given by Brahma, armour, arrow and bow, and a great chariot that rumbles like a thundercloud, drawn by a thousand asses.
+
+### Explanation
+
+The setting among weapons suggests “lance” for shakti. Trishiras draws attention to the formidable equipment still at Ravana’s disposal.
+
+## 6.2993
+
+### Meaning
+
+Time and again you cut down gods and Danavas with no weapon in your hand. Equipped now with every weapon, you can certainly punish Rama.
+
+### Explanation
+
+The similar sounds of विशस्त्रेण and विशस्ता bring together Ravana’s lack of weapons and the wounds he inflicted.
+
+## 6.2994
+
+### Meaning
+
+Still, stay here if you will, great king. I shall go out to battle. I shall pluck up your enemies as Garuda plucks up serpents.
+
+### Explanation
+
+After assuring his father of his strength, Trishiras volunteers to take the field in his place.
+
+## 6.2995
+
+### Meaning
+
+As Shambara fell to the king of the gods and Naraka to Vishnu, so Rama will lie today, struck down by me in battle.”
+
+### Explanation
+
+Trishiras assigns himself the part of each divine victor in turn and Rama the fate of their defeated foes.
+
+## 6.2996
+
+### Meaning
+
+Hearing Trishiras speak, Ravana, lord of the rakshasas, felt as if he had been born again. Time was driving him on.
+
+### Explanation
+
+The narrator sets the king’s renewed confidence beside the working of Kala, the power of time and fate.
+
+## 6.2997
+
+### Meaning
+
+At the words of Trishiras, Devantaka, Narantaka and radiant Atikaya thrilled at the prospect of battle.
+
+### Explanation
+
+The other three princes now share the eagerness of the brother who spoke first.
+
+## 6.2998
+
+### Meaning
+
+Then Ravana’s heroic sons, bulls among rakshasas and equals of Indra in prowess, roared over one another, “I will! I will!”
+
+### Explanation
+
+The repeated “I” gives the sound of several princes each claiming the right to go first.
+
+## 6.2999
+
+### Meaning
+
+All could move through the sky. All were masters of illusion. All had broken the pride of the gods, and all were hard to conquer in battle.
+
+### Explanation
+
+Each quarter of the verse repeats “all,” extending the same praise to every one of the brothers.
+
+## 6.3000
+
+### Meaning
+
+All possessed tremendous strength, and the fame of all had travelled far. No one had ever heard of them being beaten in battle, even by the gods with the gandharvas, kinnaras and great serpents at their side.
+
+### Explanation
+
+The phrase “no one had ever heard” measures their reputation against the stories of the gods and their allies.
+
+## 6.3001
+
+### Meaning
+
+All were learned heroes, all skilled in war, all men of outstanding knowledge, and all had received boons.
+
+### Explanation
+
+Mastery of warfare and the possession of boons complete the list of advantages shared by the princes.
+
+## 6.3002
+
+### Meaning
+
+Surrounded by those sons, radiant as the sun and able to crush enemy armies, the king shone like Indra surrounded by the immortals who destroy the pride of the great Danavas.
+
+### Explanation
+
+The likeness to Indra rests on the brilliance of the warriors gathered round the king as much as on the king himself.
+
+## 6.3003
+
+### Meaning
+
+He drew his sons close, decked them with ornaments and sent them into battle with auspicious blessings.
+
+### Explanation
+
+The public display of military strength gives way to a father’s embrace before the sons depart.
+
+## 6.3004
+
+### Meaning
+
+Ravana also sent the two brothers Yuddhonmatta and Matta into battle to protect the princes.
+
+### Explanation
+
+These are the names given to the escorts here. The list of six a few lines later names Mahodara and Mahaparshva alongside the four princes.
+
+## 6.3005
+
+### Meaning
+
+The huge warriors saluted mighty Ravana, who made his enemies cry out. They walked around him keeping him on their right and set out.
+
+### Explanation
+
+The respectful circuit is a pradakshina. The phrase for making enemies cry out also plays on the name Ravana.
+
+## 6.3006
+
+### Meaning
+
+Anointed with all kinds of herbs and perfumes, these six mighty warriors, the best of the rakshasas, went forth eager for battle.
+
+### Explanation
+
+The count of six includes the four sons and the two men sent to guard them.
+
+## 6.3007
+
+### Meaning
+
+Trishiras and Atikaya, Devantaka and Narantaka, Mahodara and Mahaparshva went out, driven by Time.
+
+### Explanation
+
+The roll call gives the last two places to Mahodara and Mahaparshva. The text does not explain its change of names for the escorts.
+
+## 6.3008
+
+### Meaning
+
+Then Mahodara mounted an elephant named Sudarshana, dark as a storm cloud and born of Airavata’s line.
+
+### Explanation
+
+The comparison with Indra continues through the ancestry of the mount. Airavata is the elephant of the king of the gods.
+
+## 6.3009
+
+### Meaning
+
+Mounted on the elephant, which carried every sort of weapon and was handsomely decked with quivers, Mahodara shone like the sun on the crest of the western mountain.
+
+### Explanation
+
+The dark bulk of Sudarshana forms the mountain beneath the bright figure of his rider at sunset.
+
+## 6.3010
+
+### Meaning
+
+Ravana’s son Trishiras mounted a splendid chariot drawn by the best horses and laden with weapons of every kind.
+
+### Explanation
+
+The account moves from Mahodara’s elephant to the first of the princes’ chariots.
+
+## 6.3011
+
+### Meaning
+
+Bow in hand upon his chariot, Trishiras shone like a cloud on a mountain peak, streaked with lightning and meteors and bearing Indra’s bow.
+
+### Explanation
+
+Indra’s bow is the rainbow. Its arc above the cloud answers to the shape of the warrior’s bow.
+
+## 6.3012
+
+### Meaning
+
+With his three crowns Trishiras shone on that fine chariot like Himavan, king of mountains, with three mountains of gold.
+
+### Explanation
+
+The name Trishiras means “three-headed.” Each head has its own crown in the comparison with the golden peaks.
+
+## 6.3013
+
+### Meaning
+
+Then radiant Atikaya, son of the rakshasa king and foremost of all bowmen, also mounted an excellent chariot.
+
+### Explanation
+
+The repeated word for “best” matches Atikaya’s standing among archers with the quality of his chariot.
+
+## 6.3014
+
+### Meaning
+
+It had fine wheels, a strong axle, a well-harnessed team, sturdy timbers beneath and a sound pole. It gleamed with quivers and bows and was packed with spears, swords and iron bars.
+
+### Explanation
+
+The first line surveys the working parts of the vehicle. The second lists what it carries for combat at a distance and at close quarters.
+
+## 6.3015
+
+### Meaning
+
+With his gleaming crown patterned in gold and all his ornaments, Atikaya shone like Meru shedding rays of light.
+
+### Explanation
+
+The golden radiance makes the prince himself resemble Mount Meru.
+
+## 6.3016
+
+### Meaning
+
+Surrounded on that chariot by tigers among the rakshasas, the mighty prince shone like the wielder of the thunderbolt surrounded by immortals.
+
+### Explanation
+
+The thunderbolt identifies Indra. The same comparison earlier pictured Ravana surrounded by his sons.
+
+## 6.3017
+
+### Meaning
+
+Narantaka mounted a great white horse decked with gold, swift as thought and the image of Uchchaihshravas.
+
+### Explanation
+
+The comparison with the celestial horse Uchchaihshravas singles out the speed and splendour of Narantaka’s mount.
+
+## 6.3018
+
+### Meaning
+
+Holding a spear bright as a meteor, Narantaka shone like radiant Guha mounted on his peacock with lance in hand.
+
+### Explanation
+
+The horse and spear of the prince correspond to the peacock and lance of Guha, the warrior god Skanda.
+
+## 6.3019
+
+### Meaning
+
+Devantaka took up a diamond-studded iron bar and looked like Vishnu clasping a mountain in both arms.
+
+### Explanation
+
+The irregular गिरीं appears to refer to the mountain in the comparison. Devantaka’s two-handed grip on the bar gives him the pose of Vishnu.
+
+## 6.3020
+
+### Meaning
+
+Mighty, huge-bodied Mahaparshva took up his mace and shone in battle like Kubera, mace in hand.
+
+### Explanation
+
+The last of the six is distinguished by a weapon he shares with Kubera, the god of wealth.
+
+## 6.3021
+
+### Meaning
+
+Those great warriors set out surrounded by matchless troops, like the gods leaving Amaravati surrounded by their matchless troops.
+
+### Explanation
+
+The phrase describing the escort is repeated word for word on both sides of the comparison. Amaravati is Indra’s city.
+
+## 6.3022
+
+### Meaning
+
+Mighty rakshasas bearing the finest weapons followed them on elephants and horses and in chariots rumbling like thunderclouds.
+
+### Explanation
+
+The following army combines all three kinds of mount or vehicle just described for the leaders.
+
+## 6.3023
+
+### Meaning
+
+Crowned and splendid, those great princes, radiant as the sun, shone like bright planets in the sky.
+
+### Explanation
+
+Seen together, the crowned riders appear as separate points of light across the field.
+
+## 6.3024
+
+### Meaning
+
+The white row of weapons they held aloft gleamed like an autumn cloud, like a line of swans in the sky.
+
+### Explanation
+
+Both comparisons draw on the bright whiteness of the raised blades, while the swans also suggest their orderly line.
+
+## 6.3025
+
+### Meaning
+
+They had settled on one of two ends, their own death or the defeat of their enemies.
+
+### Explanation
+
+The short line gives the content of the resolution. The next numbered line supplies the action taken on it.
+
+## 6.3026
+
+### Meaning
+
+With this resolve the heroes marched out in search of battle.
+
+### Explanation
+
+The opening “thus” carries forward the choice between dying and defeating their enemies.
+
+## 6.3027
+
+### Meaning
+
+As they went out, those heroes wild for battle roared and shouted. They loosed arrows and took up more.
+
+### Explanation
+
+The two verbs for handling arrows suggest the repeated motion of shooting and taking up another shaft.
+
+## 6.3028
+
+### Meaning
+
+The earth shook with their war cries and the sound of hands striking arms. The sky seemed to burst with the lion roars of the rakshasas.
+
+### Explanation
+
+The two halves give the uproar a separate effect below on the ground and overhead in the sky.
+
+## 6.3029
+
+### Meaning
+
+Those mighty rakshasa chiefs marched out in high spirits and saw the vanara army with stones and trees raised aloft.
+
+### Explanation
+
+The first sight of the enemy is a line of improvised weapons already lifted for the attack.
+
+## 6.3030
+
+### Meaning
+
+The great-hearted vanaras in turn saw the rakshasa force, packed with elephants, horses and chariots and ringing with hundreds of little bells.
+
+### Explanation
+
+The bells add a higher sound to the rumble of the vehicles and the warriors’ cries.
+
+## 6.3031
+
+### Meaning
+
+It looked like a dark storm cloud, great weapons lifted high, surrounded on all sides by rakshasas who gleamed like blazing fire and thunderbolts.
+
+### Explanation
+
+The whole army is the dark mass of cloud, while individual warriors stand out as flashes of light.
+
+## 6.3032
+
+### Meaning
+
+Seeing the force approach, the mighty leapers found their mark. They lifted huge rocks and shouted together. Unable to bear the rakshasas’ challenge, the vanaras roared in answer.
+
+### Explanation
+
+The answer comes from the army as a whole. The next cry will come from the rakshasas.
+
+## 6.3033
+
+### Meaning
+
+The mighty bands of rakshasas heard the loud cry of the vanara troop leaders. Unable to bear the enemy’s fierce exultation, they roared more terribly still.
+
+### Explanation
+
+The account makes each side’s joy in battle a provocation to the other.
+
+## 6.3034
+
+### Meaning
+
+The vanara troop leaders plunged into the terrible rakshasa army and moved about with rocks raised like mountains bearing lofty peaks.
+
+### Explanation
+
+The raised rocks form the peaks of what look like moving mountains among the enemy ranks.
+
+## 6.3035
+
+### Meaning
+
+Some of the leaping vanaras took to the air while others stayed on the ground. Furious, they ranged through the rakshasa armies with trees and stones as weapons.
+
+### Explanation
+
+The split between air and ground allows the vanaras to attack at different heights.
+
+## 6.3036
+
+### Meaning
+
+The foremost vanaras seized trees with massive trunks. A terrible battle developed, with rakshasas and vanaras crowded together.
+
+### Explanation
+
+The word skandha can mean a shoulder or a tree trunk. Here it gives a sense of the girth of the trees the vanaras wield.
+
+## 6.3037
+
+### Meaning
+
+Though torrents of arrows held them back, the vanaras of terrible prowess sent down an unmatched rain of trees, stones and crags.
+
+### Explanation
+
+The damaged वायमाणाः seems to describe the checking effect of the arrows. The vanaras answer one downpour with another.
+
+## 6.3038
+
+### Meaning
+
+Vanaras and rakshasas roared like lions in battle. The leaping vanaras crushed rakshasas with rocks.
+
+### Explanation
+
+The verb for crushing suggests grinding something to powder under the stones.
+
+## 6.3039
+
+### Meaning
+
+In their fury some struck down warriors clad in armour and ornaments, whether they rode in chariots or on elephants and horses.
+
+### Explanation
+
+All three mounted divisions seen approaching the field are now within reach of the vanaras.
+
+## 6.3040
+
+### Meaning
+
+The vanaras sprang suddenly upon the rakshasas and struck them down. Mountain peaks piled over the warriors’ limbs and blows of fists drove out their eyes.
+
+### Explanation
+
+The repeated vowel mark before “springing” appears accidental. The wounded warriors described in the second half are named in the next verse.
+
+## 6.3041
+
+### Meaning
+
+The rakshasa champions staggered about, fell and cried out there. Other rakshasas pierced the mightiest monkeys with sharp arrows.
+
+### Explanation
+
+The first verbs complete the account of the wounded rakshasas. The archers then strike back at the vanara champions.
+
+## 6.3042
+
+### Meaning
+
+They struck with spears, hammers, swords, javelins and lances. Each side sought to master the other, and they brought one another down.
+
+### Explanation
+
+The list of forged weapons belongs to the rakshasas. The last line takes in the fighting on both sides.
+
+## 6.3043
+
+### Meaning
+
+Vanaras and rakshasas alike had their limbs smeared with the blood of their enemies. Then rocks and swords flew from the hands of vanaras and rakshasas.
+
+### Explanation
+
+The account moves from the blood on the fighters to the objects that soon cover the battlefield.
+
+## 6.3044
+
+### Meaning
+
+In a moment the earth was covered with them and flooded with blood. The ground was full of rakshasas like mountains strewn about, crushers of enemies possessed by the frenzy of battle.
+
+### Explanation
+
+The opening words refer back to the rocks and swords. The scattered masses of rakshasas complete the picture of the ground.
+
+## 6.3045
+
+### Meaning
+
+The vanaras seized them and flung them about and broke their spears. Still the rakshasas closed in again and fought an astonishing battle with their own limbs.
+
+### Explanation
+
+Once the spears break, the warriors fight at arm’s length with whatever strength remains in their bodies.
+
+## 6.3046
+
+### Meaning
+
+The night-roamers struck vanaras with other vanaras, and the vanaras struck rakshasas with other rakshasas.
+
+### Explanation
+
+The matching wording makes the reversal exact. Each side picks up members of the opposing force to use as weapons.
+
+## 6.3047
+
+### Meaning
+
+The rakshasas snatched up the vanaras’ own stones and struck down the vanaras. The vanaras in turn seized the rakshasas’ weapons and killed their owners.
+
+### Explanation
+
+The exchange extends from bodies to the weapons normally associated with each side.
+
+## 6.3048
+
+### Meaning
+
+They struck one another down and pierced one another with rocks, spears and missiles. Vanaras and rakshasas roared like lions in battle.
+
+### Explanation
+
+The line about the lion roars returns as the fighting reaches the point where the two sides are using each other’s arms.
+
+## 6.3049
+
+### Meaning
+
+Struck by the vanaras, their armour and body coverings cut through, the rakshasas shed blood as trees shed their rich sap.
+
+### Explanation
+
+The broken armour exposes the body as a cut through bark exposes the sap beneath.
+
+## 6.3050
+
+### Meaning
+
+They struck chariot with chariot and elephant with elephant.
+
+### Explanation
+
+The pairs continue in the next line, which supplies the verb and identifies the attackers as vanaras.
+
+## 6.3051
+
+### Meaning
+
+Some vanaras also struck horse with horse in battle. All were elated, with red stones held high.
+
+### Explanation
+
+The term manahshila denotes a red mineral. Here the vanaras hold up pieces of it as missiles.
+
+## 6.3052
+
+### Meaning
+
+The vanaras also struck the rakshasas with trees spreading into many branches. The battle grew terrible, with rakshasas and vanaras packed together.
+
+### Explanation
+
+The great spread of the branches makes these trees especially destructive in the crush of the two armies.
+
+## 6.3053
+
+### Meaning
+
+With razor-headed, crescent-headed and broad-headed shafts and other sharp arrows, the rakshasas cut apart the trees and rocks of the vanara chiefs.
+
+### Explanation
+
+The shapes of the arrowheads help explain their use in cutting through the weapons coming at the archers.
+
+## 6.3054
+
+### Meaning
+
+The earth became hard to cross, strewn with mountain tops, broken trees and the bodies of monkeys and rakshasas slain in battle.
+
+### Explanation
+
+Weapons that have been broken or thrown now obstruct movement across the field.
+
+## 6.3055
+
+### Meaning
+
+Proud and jubilant in their movements, the vanaras entered the fray and cast off their fear. Armed in many different ways and undaunted in spirit, all fought the rakshasas.
+
+### Explanation
+
+The verse describes the vanaras at the height of their confidence, just before a mounted warrior disrupts their attack.
+
+## 6.3056
+
+### Meaning
+
+As the tumultuous struggle raged, the wrinkle-faced vanaras exulted and the rakshasas fell. The great sages and the hosts of gods shouted aloud.
+
+### Explanation
+
+The cry comes from the witnesses overhead in response to the turn of the fighting below.
+
+## 6.3057
+
+### Meaning
+
+Then Narantaka, mounted on a horse as swift as the wind and grasping a sharpened lance, entered the army of the vanara king as a fish enters the great ocean.
+
+### Explanation
+
+The vast army offers the mounted warrior the same freedom of movement that water offers a fish.
+
+## 6.3058
+
+### Meaning
+
+The hero pierced seven hundred vanaras with his blazing spear. In a single instant that mighty enemy of Indra struck down the army of the vanara chiefs.
+
+### Explanation
+
+The count of seven hundred and the single instant together measure the speed of Narantaka’s attack.
+
+## 6.3059
+
+### Meaning
+
+The vidyadharas and great sages saw the mighty warrior seated firmly on horseback as he ranged through the vanara ranks.
+
+### Explanation
+
+From above the observers can follow one rider moving through the mass of troops.
+
+## 6.3060
+
+### Meaning
+
+The path he took could be seen as a mire of flesh and blood covered with fallen vanaras as large as mountains.
+
+### Explanation
+
+The casualties mark the rider’s course even after he has passed.
+
+## 6.3061
+
+### Meaning
+
+By the time the foremost leapers made up their minds to attack, Narantaka had already swept past and pierced them.
+
+### Explanation
+
+The paired time expressions set the warriors’ decision against a stroke already delivered.
+
+## 6.3062
+
+### Meaning
+
+Raising his blazing spear at the front of the battle, Narantaka burnt through the vanara armies as fire burns through forests.
+
+### Explanation
+
+The name Vibhavasu denotes fire here, carrying forward the blaze of the raised spear.
+
+## 6.3063
+
+### Meaning
+
+By the time the forest dwellers had torn up trees and rocks, they fell under the spear like mountains cut down by the thunderbolt.
+
+### Explanation
+
+The time it takes to tear up a weapon proves long enough for Narantaka to strike.
+
+## 6.3064
+
+### Meaning
+
+Mighty Narantaka ranged in every direction, crushing everything around him in battle like the wind in the rainy season.
+
+### Explanation
+
+The sweep of a monsoon wind suggests an assault that seems to come from every quarter.
+
+## 6.3065
+
+### Meaning
+
+Fear left the warriors unable to run, stand their ground or even stir. Whether a vanara leapt up, stood still or made off, the powerful rider pierced them all.
+
+### Explanation
+
+The three positions cover the choices open to the vanaras. None gets them beyond the spear’s reach.
+
+## 6.3066
+
+### Meaning
+
+A single spear, like Death itself and radiant as the sun, pierced the vanara ranks and brought them to the ground.
+
+### Explanation
+
+One weapon is set against whole divisions of troops as the rider continues his passage among them.
+
+## 6.3067
+
+### Meaning
+
+The vanaras could not withstand the downward stroke of the spear, like the crushing impact of a thunderbolt. They raised a great cry.
+
+### Explanation
+
+The word for the spear’s impact evokes a blow descending from the height of the mounted warrior.
+
+## 6.3068
+
+### Meaning
+
+As the vanara heroes fell, they looked like mountains toppling after the thunderbolt had split their highest peaks.
+
+### Explanation
+
+The thunderbolt comparison now extends from the stroke to the great bodies falling under it.
+
+## 6.3069
+
+### Meaning
+
+The foremost vanaras whom Kumbhakarna had struck down earlier had now recovered and gathered around Sugriva.
+
+### Explanation
+
+This return of the wounded chiefs brings the vanara king back into the account just as Narantaka threatens his army.
+
+## 6.3070
+
+### Meaning
+
+Looking around, Sugriva saw the vanara army fleeing in every direction in terror of Narantaka.
+
+### Explanation
+
+The king’s first view is of the effect of the attack. He must look again to identify the attacker.
+
+## 6.3071
+
+### Meaning
+
+As he watched the army scatter, he saw Narantaka coming towards him, spear in hand, seated firmly on horseback.
+
+### Explanation
+
+The repeated description of the rider’s firm seat underlines how much control he retains amid the rout.
+
+## 6.3072
+
+### Meaning
+
+Then glorious Sugriva, ruler of the vanaras, addressed the heroic prince Angada, Indra’s equal in prowess.
+
+### Explanation
+
+Sugriva chooses the son of Vali to meet the rider. The comparison with Indra also recalls Angada’s divine grandfather.
+
+## 6.3073
+
+### Meaning
+
+“Go, hero! Quickly take the life of that rakshasa on horseback who is throwing the vanara force into confusion.”
+
+### Explanation
+
+Sugriva gives Angada a single target, the mounted warrior responsible for scattering the army.
+
+## 6.3074
+
+### Meaning
+
+At his lord’s command Angada sprang out of the cloud-like host as the radiant sun emerges from a bank of clouds.
+
+### Explanation
+
+The same word for a mass or host describes the army and the bank of clouds from which the sun appears.
+
+## 6.3075
+
+### Meaning
+
+Angada, foremost of vanaras, was like a great mass of rock. With armlets fastened on him he shone like a mountain veined with minerals.
+
+### Explanation
+
+Angada’s name and the word for his armlets sound alike. Their gleam suggests the bands of ore running through a mountain.
+
+## 6.3076
+
+### Meaning
+
+Vali’s radiant son advanced on Narantaka unarmed, with only his claws and fangs, and spoke.
+
+### Explanation
+
+Angada faces a mounted spearman on foot. His challenge will offer his own chest as a target.
+
+## 6.3077
+
+### Meaning
+
+“Stop! What business have you with these ordinary vanaras? Hurl that spear of yours, whose touch is like a thunderbolt, here at my chest!”
+
+### Explanation
+
+Angada takes up the challenge Sugriva had used against Kumbhakarna, drawing a dangerous attacker away from the ranks.
+
+## 6.3078
+
+### Meaning
+
+At Angada’s words Narantaka flew into a rage. He bit his lip and hissed like a serpent.
+
+### Explanation
+
+The hiss and the teeth pressed into the lip give the first signs of Narantaka’s response.
+
+## 6.3079
+
+### Meaning
+
+Furious, Narantaka closed in on Angada, Vali’s son.
+
+### Explanation
+
+The short line gives the approach. The act of throwing the spear follows under the next number.
+
+## 6.3080
+
+### Meaning
+
+Then he whirled the blazing spear and suddenly let it fly at Angada. It broke against the diamond-hard chest of Vali’s son and fell to the ground.
+
+### Explanation
+
+The same word vajra evokes the thunderbolt in Angada’s challenge and the hardness of his chest when the spear strikes it.
+
+## 6.3081
+
+### Meaning
+
+The broken spear looked like the coils of a serpent cut apart by Garuda. Seeing it, Vali’s son raised his open hand and struck Narantaka’s horse on the head.
+
+### Explanation
+
+The serpent image shifts from the rider’s hiss to his shattered weapon. Angada now takes away his advantage of speed.
+
+## 6.3082
+
+### Meaning
+
+That mountain-like horse fell to the ground, its palate caved in, the pupils of its eyes burst, its tongue hanging out and its head shattered by the blow of Angada’s palm.
+
+### Explanation
+
+The verse specifies the injuries left by a single open-handed blow.
+
+## 6.3083
+
+### Meaning
+
+Seeing his horse lying dead, Narantaka gave way to fury. The powerful warrior raised his fist and struck Vali’s son on the head in battle.
+
+### Explanation
+
+Dismounted and without his spear, Narantaka answers the blow to his horse with a blow to Angada’s head.
+
+## 6.3084
+
+### Meaning
+
+His head split by the punch, Angada bled profusely, the blood intensely hot. He flared up again and again and lost consciousness. When he came to, he was astonished.
+
+### Explanation
+
+The verb for blazing up echoes the heat of the blood. The text records Angada’s astonishment without saying what surprised him.
+
+## 6.3085
+
+### Meaning
+
+Then great-hearted Angada, Vali’s son, clenched a fist like a mountain peak and brought it down on Narantaka’s chest with the force of a thunderbolt.
+
+### Explanation
+
+The contest returns to a blow on the chest. This time Angada delivers it with his fist.
+
+## 6.3086
+
+### Meaning
+
+The punch crushed Narantaka’s chest and split it open. Blood gushed like flame and smeared his limbs. He fell to the ground like a mountain broken by a thunderbolt.
+
+### Explanation
+
+The image that earlier described the vanaras falling before the spear now describes the fall of the spearman himself.
+
+## 6.3087
+
+### Meaning
+
+When Vali’s son slew that foremost hero Narantaka in battle, a great shout went up from the foremost gods in the sky and from the forest dwellers.
+
+### Explanation
+
+The acclaim joins the celestial witnesses and the vanaras whose ranks Narantaka had devastated.
+
+## 6.3088
+
+### Meaning
+
+Angada had accomplished a feat of extraordinary difficulty that gladdened Rama’s heart. Even he, for all his strength and daring, was amazed. Once more he rejoiced in battle.
+
+### Explanation
+
+Angada’s wonder at his own feat gives way to renewed delight in fighting as the episode ends.
+
+## 6.3089
+
+### Meaning
+
+So ends the sixty-ninth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The closing formula marks the end of the sarga in which Ravana’s sons go out to fight and Angada kills Narantaka.
+
+## 6.3090
+
+### Meaning
+
+When they saw Narantaka slain, the foremost rakshasas cried out, Devantaka, the three-headed Trishiras and Mahodara of Pulastya’s line.
+
+### Explanation
+
+The name Narantaka also occurs among Prahasta’s four advisers at 6.2200–01. Here the next verses speak of Devantaka’s brother.
+
+## 6.3091
+
+### Meaning
+
+Valiant Mahodara, mounted on a lordly elephant that looked like a cloud, charged Vali’s powerful son.
+
+### Explanation
+
+Vali’s son is Angada, who has just killed Narantaka.
+
+## 6.3092
+
+### Meaning
+
+Tormented by his brother’s death, mighty Devantaka likewise took up a blazing iron bar and rushed at Angada.
+
+### Explanation
+
+Devantaka attacks with a weapon he can swing.
+
+## 6.3093
+
+### Meaning
+
+Then brave Trishiras mounted a chariot bright as the sun, drawn by the finest horses, and advanced on Vali’s son.
+
+### Explanation
+
+The third attacker comes in a chariot.
+
+## 6.3094
+
+### Meaning
+
+As these three rakshasa chiefs who had broken the pride of the gods charged him, Angada tore up a tree with great spreading boughs.
+
+### Explanation
+
+Angada takes on the three together.
+
+## 6.3095
+
+### Meaning
+
+In an instant the hero Angada flung that huge tree with its great branches at Devantaka, as Indra hurls a blazing thunderbolt.
+
+### Explanation
+
+The comparison makes the entire tree a single missile.
+
+## 6.3096
+
+### Meaning
+
+Trishiras cut it to pieces with arrows like venomous snakes. Seeing the tree cut down, Angada sprang into the air.
+
+### Explanation
+
+Trishiras intercepts a missile meant for his brother.
+
+## 6.3097
+
+### Meaning
+
+From there the elephant among vanaras rained trees and mountains on them. Enraged, Trishiras cut them apart with sharp arrows.
+
+### Explanation
+
+Angada continues his attack from above.
+
+## 6.3098
+
+### Meaning
+
+The destroyer of the gods smashed the trees with the end of his iron bar, and Trishiras came at brave Angada with arrows.
+
+### Explanation
+
+The name *Surāntaka* has the same sense as Devantaka, the wielder of the iron bar.
+
+## 6.3099
+
+### Meaning
+
+Mahodara charged Vali’s son on his elephant and in his fury struck him in the chest with darts like thunderbolts.
+
+### Explanation
+
+The elephant carries Mahodara close enough to use his darts.
+
+## 6.3100
+
+### Meaning
+
+Swift Devantaka came up in a rage, struck Angada with his iron bar and quickly drew back.
+
+### Explanation
+
+Devantaka withdraws as soon as he lands his blow.
+
+## 6.3101
+
+### Meaning
+
+Though three of the foremost rakshasas charged him at once, Vali’s son, radiant and formidable, never flinched.
+
+### Explanation
+
+All three concentrate their attacks on Angada.
+
+## 6.3102
+
+### Meaning
+
+Swift and all but invincible, Angada gathered speed, leapt high and struck Mahodara’s great elephant with his palm.
+
+### Explanation
+
+Angada directs his counterstroke at the mount.
+
+## 6.3103
+
+### Meaning
+
+That blow of his knocked both eyes out of the lordly elephant in battle. The animal trumpeted in pain.
+
+### Explanation
+
+Here *nāga* refers to the elephant, also called *vāraṇa* in the same verse.
+
+## 6.3104
+
+### Meaning
+
+Mighty Angada pulled out one of its tusks, sprang at Devantaka and struck him with it in battle.
+
+### Explanation
+
+The tusk taken from Mahodara’s mount serves against another of the three attackers.
+
+## 6.3105
+
+### Meaning
+
+All Devantaka’s limbs shook like a tree tossed by the wind. Blood the colour of liquid lac streamed from his mouth.
+
+### Explanation
+
+The liquid dye made from lac supplies the deep red of the comparison.
+
+## 6.3106
+
+### Meaning
+
+Then powerful, radiant Devantaka recovered with difficulty. He swung his terrible iron bar and struck Angada.
+
+### Explanation
+
+Devantaka manages to bring the bar round again after the blow from the tusk.
+
+## 6.3107
+
+### Meaning
+
+The blow from the iron bar brought the vanara king’s son to his knees on the ground, but he sprang straight back up.
+
+### Explanation
+
+The reference to the king recalls Angada’s father Vali.
+
+## 6.3108
+
+### Meaning
+
+As he sprang up, Trishiras struck the vanara lord’s son in the forehead with three terrible arrows that flew straight to their mark.
+
+### Explanation
+
+The archer catches Angada in the act of rising.
+
+## 6.3109
+
+### Meaning
+
+When Hanuman and Nila saw that the three rakshasa champions had surrounded Angada, they both set out.
+
+### Explanation
+
+Two more vanara chiefs now enter the fight.
+
+## 6.3110
+
+### Meaning
+
+Nila hurled a mountain peak at Trishiras. Ravana’s quick-witted son split it with sharp arrows.
+
+### Explanation
+
+The word for the peak begins with *śela* here, read as *śaila*, mountain.
+
+## 6.3111
+
+### Meaning
+
+Pierced by a hundred arrows, its rock face shattered, the mountain peak came down in sparks and flames.
+
+### Explanation
+
+The form *giraḥ* is understood here as *gireḥ*, “of the mountain”.
+
+## 6.3112
+
+### Meaning
+
+Delighted at the sight of this feat, Devantaka charged the Wind’s son with his iron bar.
+
+### Explanation
+
+The display that heartens Devantaka is Trishiras breaking up the peak.
+
+## 6.3113
+
+### Meaning
+
+As Devantaka rushed at him, Hanuman, son of the Wind, sprang up and struck him on the head with a fist like a thunderbolt.
+
+### Explanation
+
+Hanuman meets the charge before the bar can fall.
+
+## 6.3114
+
+### Meaning
+
+As he struck the blow, that great vanara, the mighty and heroic son of the Wind, made the rakshasas tremble with his roar.
+
+### Explanation
+
+Sound carries the force of the blow to the other warriors.
+
+## 6.3115
+
+### Meaning
+
+His skull crushed and scattered by the fist, his teeth and eyes knocked out and his tongue hanging loose, Devantaka, son of the rakshasa king, fell dead to the ground in an instant.
+
+### Explanation
+
+The description of the shattered head precedes the fallen warrior’s name.
+
+## 6.3116
+
+### Meaning
+
+When that mighty leader of the rakshasa warriors, that enemy of the gods, fell in battle, furious Trishiras poured a fierce shower of sharp-pointed arrows onto Nila’s chest.
+
+### Explanation
+
+Trishiras renews his attack on Nila after Devantaka’s death.
+
+## 6.3117
+
+### Meaning
+
+In a rage Mahodara quickly climbed back onto his mountain of an elephant, like the sun rising over Mount Mandara.
+
+### Explanation
+
+The text again places Mahodara on the elephant wounded at 6.3103.
+
+## 6.3118
+
+### Meaning
+
+Then he let a rain of arrows fall on Nila’s chest, as a cloud girt with lightning and bearing a rainbow pours rain on a mountain.
+
+### Explanation
+
+The bow of the archer has its counterpart in the bow in the sky.
+
+## 6.3119
+
+### Meaning
+
+Drenched in torrents of arrows, his body pierced, Nila, commander of the vanara army, went limp, held motionless by his mighty assailant.
+
+### Explanation
+
+Nila has come under fire from both Trishiras and Mahodara.
+
+## 6.3120
+
+### Meaning
+
+Recovering consciousness, Nila tore up a mountain with its grove of trees. He sprang up with tremendous force and struck Mahodara on the head with it.
+
+### Explanation
+
+The trees still stand on the mass of rock as Nila lifts it.
+
+## 6.3121
+
+### Meaning
+
+Broken by the fall of that mighty mountain and crushed by the great elephant, Mahodara fell lifeless to the ground like a mountain struck by the thunderbolt.
+
+### Explanation
+
+The warrior struck by a mountain is himself compared to one as he falls.
+
+## 6.3122
+
+### Meaning
+
+When Trishiras saw his father’s brother killed, he took up his bow and in his fury pierced Hanuman with sharp arrows.
+
+### Explanation
+
+The kinship term identifies Mahodara as Trishiras’s paternal uncle here.
+
+## 6.3123
+
+### Meaning
+
+The Wind’s son angrily hurled a mountain peak. Powerful Trishiras split it into many pieces with his keen arrows.
+
+### Explanation
+
+Hanuman’s peak meets the same fate as Nila’s at 6.3110.
+
+## 6.3124
+
+### Meaning
+
+Seeing that the peak had failed him, the great vanara sent a shower of trees at Ravana’s son in that battle.
+
+### Explanation
+
+Hanuman tries a mass of missiles against the archer.
+
+## 6.3125
+
+### Meaning
+
+Mighty Trishiras cut apart the shower of trees as it came through the sky. Then he roared.
+
+### Explanation
+
+The verb of approach in the first line appears to have lost a syllable.
+
+## 6.3126
+
+### Meaning
+
+Hanuman leapt up in fury and tore open Trishiras’s horses with his nails as the king of beasts tears open a great elephant.
+
+### Explanation
+
+Hanuman attacks the team that draws the archer’s chariot.
+
+## 6.3127
+
+### Meaning
+
+Then Trishiras, son of Ravana, took up a lance and hurled it at the Wind’s son, as Death might hurl the night of destruction.
+
+### Explanation
+
+The deadly night itself becomes a weapon in the comparison.
+
+## 6.3128
+
+### Meaning
+
+Like a meteor flung from the sky the lance came at him. Before it struck, the tiger among vanaras caught it, snapped it and roared.
+
+### Explanation
+
+Hanuman breaks the lance in mid-flight.
+
+## 6.3129
+
+### Meaning
+
+When the vanara troops saw that Hanuman had broken the fearsome lance, they roared for joy like thunderclouds.
+
+### Explanation
+
+The roar of the assembled vanaras answers Hanuman’s own.
+
+## 6.3130
+
+### Meaning
+
+Then Trishiras, foremost of rakshasas, raised his sword and struck the Wind’s son on his broad chest.
+
+### Explanation
+
+The loss of the lance brings Trishiras within sword range.
+
+## 6.3131
+
+### Meaning
+
+Struck by the sword, mighty Hanuman, son of the Wind, hit Trishiras in the chest with the palm of his hand.
+
+### Explanation
+
+Hanuman answers the armed blow with an open hand.
+
+## 6.3132
+
+### Meaning
+
+Struck by that palm, radiant Trishiras lost consciousness and fell to the ground, his weapon slipping from his hand.
+
+### Explanation
+
+The falling sword passes into Hanuman’s hands in the next verse.
+
+## 6.3133
+
+### Meaning
+
+The mountain-like vanara snatched the sword from him as he fell and roared, terrifying all the rakshasas.
+
+### Explanation
+
+Hanuman now has the sword that struck his chest.
+
+## 6.3134
+
+### Meaning
+
+Unable to bear the roar, the night-rover sprang up. As he leapt he struck Hanuman with his fist.
+
+### Explanation
+
+The name Hanuman is misspelt in the second line.
+
+## 6.3135
+
+### Meaning
+
+That punch infuriated the great vanara. In anger he seized the champion of the rakshasas by the crown.
+
+### Explanation
+
+The crown gives Hanuman a hold on his opponent.
+
+## 6.3136
+
+### Meaning
+
+Furious, the Wind’s son cut off his crowned heads, earrings and all, with the sharp sword, as Indra once cut off the heads of Tvashtar’s son.
+
+### Explanation
+
+The comparison turns on the multiple heads of both victims.
+
+## 6.3137
+
+### Meaning
+
+The heads of Indra’s enemy, huge as mountains, with long eyes blazing like fire, fell to earth like lights loosed from the path of the sun.
+
+### Explanation
+
+The heads with their blazing eyes become falling celestial bodies.
+
+## 6.3138
+
+### Meaning
+
+When Hanuman, mighty as Indra, killed that three-headed enemy of the gods, the leapers roared, the earth shook and the rakshasas fled in every direction.
+
+### Explanation
+
+The three heads give Trishiras his name.
+
+## 6.3139
+
+### Meaning
+
+At the sight of Trishiras and Mahodara dead, and those two formidable warriors Devantaka and Narantaka slain as well,
+
+### Explanation
+
+The four deaths together provoke the next warrior to attack.
+
+## 6.3140
+
+### Meaning
+
+Matta, the hot-tempered champion of the rakshasas, flew into a rage. He seized a splendid, terrible mace, blazing bright and made entirely of iron.
+
+### Explanation
+
+The Sanskrit *mattaḥ* is taken as a name here, as in the list at 6.3154.
+
+## 6.3141
+
+### Meaning
+
+Bands of gold encircled it. It foamed with flesh and blood and gleamed in all its beauty, stained with the blood of enemies.
+
+### Explanation
+
+The gold bands and the blood are visible together on the iron.
+
+## 6.3142
+
+### Meaning
+
+Its tip blazed with light. Red garlands adorned it. It struck terror into Airavata, Mahapadma and Sarvabhauma.
+
+### Explanation
+
+The three named elephants give a measure of the mace’s power.
+
+## 6.3143
+
+### Meaning
+
+The rakshasa champion Matta took up the mace and charged the vanaras in his fury, blazing like the fire at the end of an age.
+
+### Explanation
+
+The blaze at the tip of the weapon now seems to envelop its wielder.
+
+## 6.3144
+
+### Meaning
+
+Then the strong vanara Rishabha sprang up, approached Ravana’s younger brother Mattanika and stood directly in front of him.
+
+### Explanation
+
+The preceding verse calls him Matta. The form *mattānīka* here and at 6.3148 is read as a longer name for the same warrior.
+
+## 6.3145
+
+### Meaning
+
+Seeing the mountain-like vanara standing before him, the enraged rakshasa struck him in the chest with his thunderbolt of a mace.
+
+### Explanation
+
+Rishabha takes the full force of the weapon head on.
+
+## 6.3146
+
+### Meaning
+
+Struck by him with that mace, the foremost vanara reeled, his chest split open, blood pouring from him.
+
+### Explanation
+
+The blow leaves Rishabha unconscious for some time.
+
+## 6.3147
+
+### Meaning
+
+At length Rishabha, bull among vanaras, came to his senses and rushed straight at the mighty warrior’s mace.
+
+### Explanation
+
+The name Rishabha and the word for a bull in the epithet are the same.
+
+## 6.3148
+
+### Meaning
+
+He seized the fearsome mace, swung it round and round and struck down mighty Mattanika at the battle front.
+
+### Explanation
+
+Rishabha has turned his opponent’s weapon against him.
+
+## 6.3149
+
+### Meaning
+
+Crushed by his own mace, his teeth and eyes shattered, Matta fell like a mountain struck by the thunderbolt.
+
+### Explanation
+
+The simile repeats the image of the thunderbolt used for the mace at 6.3145.
+
+## 6.3150
+
+### Meaning
+
+When the rakshasa fell to the ground with his eyes smashed and his strength and life gone, the rakshasa army scattered.
+
+### Explanation
+
+The description follows the effect of one warrior’s fall on the entire force.
+
+## 6.3151
+
+### Meaning
+
+With Ravana’s brother slain, that ocean of rakshasas threw away its weapons and fled for its life, like a sea torn apart.
+
+### Explanation
+
+The army is compared first to the sea in its vastness and then to the sea breaking apart.
+
+## 6.3152
+
+### Meaning
+
+So ends the seventieth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The source counts this closing formula as 6.70.63.
+
+## 6.3153
+
+### Meaning
+
+He saw his own army shaken in a hair-raising tumult. He saw his brothers slain, men whose valour equalled Indra’s.
+
+### Explanation
+
+The form for “brothers” is damaged. The warrior who sees them is named two verses later.
+
+## 6.3154
+
+### Meaning
+
+He saw his two paternal uncles too, the brothers Yuddhonmatta and Matta, those bulls among rakshasas, struck down in battle.
+
+### Explanation
+
+The names given here differ from the preceding account, where the narrator calls Mahodara Trishiras’s uncle and the mace-bearer is called both Matta and Mattanika.
+
+## 6.3155
+
+### Meaning
+
+Then radiant Atikaya, as huge as a mountain, grew angry in battle. Brahma had granted him a boon. He had broken the pride of gods and Danavas.
+
+### Explanation
+
+The description returns to the warrior surveying his dead kinsmen.
+
+## 6.3156
+
+### Meaning
+
+That enemy of Indra mounted a chariot as brilliant as a thousand suns together and charged the vanaras.
+
+### Explanation
+
+The first thing seen of the chariot is its dazzling light.
+
+## 6.3157
+
+### Meaning
+
+Wearing a crown and polished earrings, he drew his great bow taut, proclaimed his name and roared at the top of his voice.
+
+### Explanation
+
+The challenge includes a declaration of the warrior’s identity.
+
+## 6.3158
+
+### Meaning
+
+He terrified the vanaras with that lion’s roar, the shout of his name and the dreadful twang of the bowstring.
+
+### Explanation
+
+The three sounds reach the vanaras together.
+
+## 6.3159
+
+### Meaning
+
+Seeing his immense body, all the vanaras clung to one another in terror. “Kumbhakarna has risen again!”
+
+### Explanation
+
+His size makes them think a fallen enemy has returned.
+
+## 6.3160
+
+### Meaning
+
+The sight of his form, like Vishnu’s when he took his three strides, sent those bands of vanaras fleeing in all directions out of fear.
+
+### Explanation
+
+The comparison recalls Vishnu expanding to stride across the worlds.
+
+## 6.3161
+
+### Meaning
+
+Bewildered at their encounter with Atikaya, the vanaras ran for refuge in battle to Lakshmana’s elder brother, the protector of those who seek him.
+
+### Explanation
+
+The related words *śaraṇya* and *śaraṇa* link Rama’s protection to the refuge the vanaras seek.
+
+## 6.3162
+
+### Meaning
+
+From afar Rama saw Atikaya, a mountain of an archer standing in his chariot, roaring like a dark storm cloud.
+
+### Explanation
+
+The descendant of Kakutstha is Rama.
+
+## 6.3163
+
+### Meaning
+
+Raghava marvelled at the sight of that mighty warrior. He reassured the vanaras and spoke to Vibhishana.
+
+### Explanation
+
+Rama turns again to Vibhishana to identify an adversary.
+
+## 6.3164
+
+### Meaning
+
+“Who is that mountain of a bowman with tawny eyes, standing in a vast chariot drawn by a thousand horses?
+
+### Explanation
+
+Rama’s question opens a detailed account of the warrior and his equipment.
+
+## 6.3165
+
+### Meaning
+
+Surrounded by sharp pikes, keen spears and darts blazing with light, he shines like the great god Shiva in the midst of his spirits.
+
+### Explanation
+
+The weapons take the place of Shiva’s retinue.
+
+## 6.3166
+
+### Meaning
+
+He gleams among the chariot lances, bright as the tongue of Death, like a rain cloud wreathed in lightning.
+
+### Explanation
+
+The sharp flashes around the dark warrior come from the lances.
+
+## 6.3167
+
+### Meaning
+
+His strung bows, backed with gold, adorn the splendid chariot on every side as Indra’s bow adorns the sky.
+
+### Explanation
+
+Indra’s bow is the rainbow.
+
+## 6.3168
+
+### Meaning
+
+Who is this tiger among rakshasas, foremost of chariot fighters, who comes lighting up the battlefield in a chariot bright as the sun?
+
+### Explanation
+
+Rama repeats his question as the chariot approaches.
+
+## 6.3169
+
+### Meaning
+
+Rahu at the tip of his standard lends him splendour as he lights the ten directions with arrows like rays of the sun.
+
+### Explanation
+
+The sign of Rahu, who seizes the sun in eclipse, rises above the sunlike arrows.
+
+## 6.3170
+
+### Meaning
+
+His ornamented bow shines like the bow of Indra. It has three bends and a back of gold and it sounds like thunder.
+
+### Explanation
+
+The likeness to the rainbow returns in the description of the bow he carries.
+
+## 6.3171
+
+### Meaning
+
+His great chariot has a standard, a pennant, a trailing timber and four riders. It rumbles like a thundercloud.
+
+### Explanation
+
+The *anukarṣa* is a piece of wood drawn along behind the chariot.
+
+## 6.3172
+
+### Meaning
+
+Twenty quivers, ten more and another eight are set on his chariot, with fearsome bows and tawny-gold bowstrings.
+
+### Explanation
+
+The quivers come to thirty-eight in all.
+
+## 6.3173
+
+### Meaning
+
+Two swords gleam at the sides of the chariot. Each has a hilt four cubits long and plainly measures ten cubits in length.
+
+### Explanation
+
+The line gives a separate measurement for the hilts.
+
+## 6.3174
+
+### Meaning
+
+With a red cord round his neck he stands firm like a great mountain. Dark, with a huge mouth like Death’s, he is like the sun in a cloud.
+
+### Explanation
+
+Rama sees the brilliance of the sun in the dark figure.
+
+## 6.3175
+
+### Meaning
+
+With those arms bound in golden armlets he shines like Himavan, highest of mountains, with two towering peaks.
+
+### Explanation
+
+The pair of arms is matched by the pair of peaks.
+
+## 6.3176
+
+### Meaning
+
+Between the earrings his handsome, lovely-eyed face shines like the full disc of the moon between the two stars of Punarvasu.
+
+### Explanation
+
+The earrings frame the face as the twin stars frame the moon.
+
+## 6.3177
+
+### Meaning
+
+Mighty-armed friend, tell me about this foremost rakshasa at whose sight all the vanaras fled in terror in every direction.”
+
+### Explanation
+
+Rama ends by asking Vibhishana to account for the terror he has seen.
+
+## 6.3178
+
+### Meaning
+
+Thus questioned by Prince Rama of boundless splendour, radiant Vibhishana answered Raghava.
+
+### Explanation
+
+The reply begins with the warrior’s family.
+
+## 6.3179
+
+### Meaning
+
+“The ten-necked king, radiant with energy, is the younger brother of Vaishravana. He is Ravana, lord of the rakshasas, a man of terrible deeds and immense vigour.
+
+### Explanation
+
+Vaishravana is Kubera. The next verse identifies the archer through his father Ravana.
+
+## 6.3180
+
+### Meaning
+
+He had a valiant son, his equal in battle, who served his elders, remembered all he heard and excelled among those versed in every weapon.
+
+### Explanation
+
+The portrait combines an obedient student’s memory with a warrior’s skill.
+
+## 6.3181
+
+### Meaning
+
+He was held in esteem on horseback, in a chariot, on an elephant, with the sword and in drawing the bow, in dividing opponents, winning them over and giving gifts, in policy and in counsel.
+
+### Explanation
+
+His training includes the means of dealing with an adversary before battle.
+
+## 6.3182
+
+### Meaning
+
+This is Atikaya, known as the son of Dhanyamalini. Relying on his two arms, Lanka lives without fear.
+
+### Explanation
+
+Vibhishana now gives both the warrior’s name and his mother’s.
+
+## 6.3183
+
+### Meaning
+
+Through austerities he disciplined himself and won Brahma’s favour. He acquired weapons and defeated his enemies.
+
+### Explanation
+
+The discipline of Atikaya’s austerities precedes his divine gifts.
+
+## 6.3184
+
+### Meaning
+
+The Self-born gave him immunity from death at the hands of gods or asuras, this divine armour and this chariot bright as the sun.
+
+### Explanation
+
+Vibhishana names the two classes of beings covered by Brahma’s boon.
+
+## 6.3185
+
+### Meaning
+
+He has defeated gods and Danavas by the hundred, protected the rakshasas and slain the yakshas.
+
+### Explanation
+
+The list distinguishes the beings he defeated from those he killed.
+
+## 6.3186
+
+### Meaning
+
+With his arrows he stopped wise Indra’s thunderbolt. In battle he also turned back the noose of the lord of waters.
+
+### Explanation
+
+The lord of waters is Varuna, whose weapon is a noose.
+
+## 6.3187
+
+### Meaning
+
+This is mighty Atikaya, bull among rakshasas, Ravana’s clever son, breaker of the pride of gods and Danavas.
+
+### Explanation
+
+The epithet that introduced Atikaya returns at the end of his history.
+
+## 6.3188
+
+### Meaning
+
+Best of men, act quickly against him before he destroys the vanara armies with his arrows.”
+
+### Explanation
+
+Vibhishana urges Rama to intervene while the army can still be saved.
+
+## 6.3189
+
+### Meaning
+
+Then powerful Atikaya entered the vanara ranks, twanged his bow and roared again and again.
+
+### Explanation
+
+The twang and the roar that first frightened the vanaras now sound within their ranks.
+
+## 6.3190
+
+### Meaning
+
+When the foremost of the forest dwellers saw that terrifying figure in his chariot, the best of chariot fighters, the great-hearted chiefs rushed at him.
+
+### Explanation
+
+The chiefs break from the general flight to confront Atikaya.
+
+## 6.3191
+
+### Meaning
+
+Kumuda, Dvivida, Mainda, Nila and Sharabha charged him together with trees and mountain peaks.
+
+### Explanation
+
+The five coordinate a single assault.
+
+## 6.3192
+
+### Meaning
+
+Radiant Atikaya, foremost among masters of weapons, cut their trees and mountains to pieces with gold-decked arrows.
+
+### Explanation
+
+The shots break up the missiles before they can reach him.
+
+## 6.3193
+
+### Meaning
+
+Facing them in battle, the mighty night-rover with the terrible body pierced all those vanaras with arrows made entirely of iron.
+
+### Explanation
+
+The iron arrows follow the gold-decked ones used against the missiles.
+
+## 6.3194
+
+### Meaning
+
+Battered by the shower of arrows, their limbs broken, the leapers could do nothing to retaliate against Atikaya in that great battle.
+
+### Explanation
+
+The five attackers can no longer return his fire.
+
+## 6.3195
+
+### Meaning
+
+The rakshasa terrified that army of vanara warriors as an angry lion in the pride of youth terrifies a herd of deer.
+
+### Explanation
+
+The word *hari*, often a vanara here, also names the lion in the comparison.
+
+## 6.3196
+
+### Meaning
+
+In the midst of the vanara army that rakshasa chief struck no one who was not fighting. With bow and quiver he approached Rama and spoke proudly.
+
+### Explanation
+
+Atikaya chooses whom he will engage.
+
+## 6.3197
+
+### Meaning
+
+“Here I stand in my chariot, bow and arrow in hand. I fight no common man. Whoever has the determination, let him give me battle here and now!”
+
+### Explanation
+
+Atikaya addresses Rama but opens his challenge to anyone prepared to meet it.
+
+## 6.3198
+
+### Meaning
+
+Hearing him speak, Sumitra’s son, the slayer of enemies, grew angry. Unable to bear those words, he sprang up, smiled and took his bow.
+
+### Explanation
+
+Lakshmana’s smile accompanies an angry acceptance of the challenge.
+
+## 6.3199
+
+### Meaning
+
+In his anger Sumitra’s son leapt up, plucked an arrow from his quiver and drew his great bow in front of Atikaya.
+
+### Explanation
+
+The account repeats the leap and follows it through to the drawing of the bow.
+
+## 6.3200
+
+### Meaning
+
+The fierce twang of Lakshmana’s bowstring filled the earth, the mountains, the sky, the ocean and all the quarters, terrifying the night-rovers.
+
+### Explanation
+
+The rakshasas now experience the terror Atikaya’s bow inspired in the vanaras.
+
+## 6.3201
+
+### Meaning
+
+The powerful, radiant son of the rakshasa king marvelled at the terrifying sound of Lakshmana’s bow.
+
+### Explanation
+
+Atikaya hears the answer to his challenge before he hears Lakshmana speak.
+
+## 6.3202
+
+### Meaning
+
+When angry Atikaya saw Lakshmana standing there, he took a sharp arrow and spoke these words.
+
+### Explanation
+
+Atikaya has the shaft in hand throughout his warning.
+
+## 6.3203
+
+### Meaning
+
+“Son of Sumitra, you are a boy with no experience of feats of arms. Go away! Why do you wish to fight me, the equal of Death?
+
+### Explanation
+
+Atikaya appeals to Lakshmana’s youth as a reason to withdraw.
+
+## 6.3204
+
+### Meaning
+
+Even Himavan cannot withstand the force of the weapons my arm lets fly. Nor can the sky or the earth.
+
+### Explanation
+
+The mountain, the sky and the earth together convey the reach of his claim.
+
+## 6.3205
+
+### Meaning
+
+Would you wake the fire of the end of time as it sleeps in peace? Lay down your bow and turn back. Do not throw away your life by coming at me.
+
+### Explanation
+
+Atikaya compares his own power at rest to a sleeping fire.
+
+## 6.3206
+
+### Meaning
+
+Or if you are stubborn and refuse to turn back, stand there! You will give up your life and go to Yama’s abode.
+
+### Explanation
+
+The alternative to withdrawal is a journey to the lord of the dead.
+
+## 6.3207
+
+### Meaning
+
+Look at my keen arrows, breakers of the pride of enemies, like the weapon of the Lord and adorned with burnished gold.
+
+### Explanation
+
+The intended weapon of the Lord is left unnamed.
+
+## 6.3208
+
+### Meaning
+
+This serpent-like arrow will drink your blood as an angry lion drinks the blood of a lordly elephant.” With these words the enraged warrior fitted an arrow to his bow.
+
+### Explanation
+
+The shaft resembles a serpent in shape and a lion in its thirst for blood.
+
+## 6.3209
+
+### Meaning
+
+Hearing Atikaya’s angry, boastful words in battle, the powerful and illustrious prince grew furious and gave a weighty reply.
+
+### Explanation
+
+The prince is Lakshmana, who has yet to answer in words.
+
+## 6.3210
+
+### Meaning
+
+“Words alone do not make you the best. Men do not earn their worth by boasting. Here I stand, an archer with arrow in hand. Show your own strength, you wretch!
+
+### Explanation
+
+Lakshmana invites Atikaya to prove his claim against an armed opponent.
+
+## 6.3211
+
+### Meaning
+
+Show who you are by what you do. You ought to leave off boasting. A man earns the name of hero by his valour.
+
+### Explanation
+
+The question is what entitles someone to the name *śūra*, hero.
+
+## 6.3212
+
+### Meaning
+
+You stand in a chariot, a bowman equipped with every weapon. Show your prowess with arrows or any other missiles.
+
+### Explanation
+
+Lakshmana lets his opponent choose his weapons.
+
+## 6.3213
+
+### Meaning
+
+Then I shall bring your head down with sharp arrows as the wind brings a ripe palmyra fruit down from its stalk.
+
+### Explanation
+
+The moment of ripeness makes even a tall palm ready to yield its fruit.
+
+## 6.3214
+
+### Meaning
+
+Today my arrows, decked with burnished gold, will drink the blood that wells up from your body between the embedded arrowheads.”
+
+### Explanation
+
+Lakshmana turns Atikaya’s threat at 6.3208 back on him. The Sanskrit here ends the sarga with this challenge and passes directly to the news of Atikaya’s death.
+
+## 6.3215
+
+### Meaning
+
+When the king heard that mighty Lakshmana had killed Atikaya, he was deeply shaken and spoke these words.
+
+### Explanation
+
+Ravana learns the outcome of the fight. The intervening combat is absent from this text.
+
+## 6.3216
+
+### Meaning
+
+“Dhumraksha, the furious archer, foremost of those who bear arms, Akampana, Prahasta and Kumbhakarna too,
+
+### Explanation
+
+The source spells Dhumraksha’s name with *bh* in place of *m* here.
+
+## 6.3217
+
+### Meaning
+
+those mighty rakshasa heroes, eager for battle, conquerors of enemy armies whom no foe had ever beaten,
+
+### Explanation
+
+Ravana recalls the record of the four champions before naming their fate.
+
+## 6.3218
+
+### Meaning
+
+those giants of immense valour, skilled in all manner of weapons, have been killed by Rama, tireless in action. Many other great-hearted heroes have fallen too.
+
+### Explanation
+
+Ravana attributes the losses to Rama collectively. At 6.3222 he speaks of the vanaras who killed his warriors.
+
+## 6.3219
+
+### Meaning
+
+My son Indrajit, famed for strength and valour, bound those two heroic brothers with arrows granted him as a boon.
+
+### Explanation
+
+Ravana recalls the binding of Rama and Lakshmana.
+
+## 6.3220
+
+### Meaning
+
+All the gods together, the mighty asuras, the yakshas, gandharvas and kinnaras could not have undone that terrible bond.
+
+### Explanation
+
+The long list of beings stresses how secure Ravana thought the bonds were.
+
+## 6.3221
+
+### Meaning
+
+Yet the brothers Rama and Lakshmana escaped the bonds of arrows. Was it by their powers, by magic or by bewildering others? I do not know.
+
+### Explanation
+
+Ravana can only speculate about the means of their release.
+
+## 6.3222
+
+### Meaning
+
+All the brave rakshasa warriors who marched out at my command have been killed in battle by vanaras of immense strength.
+
+### Explanation
+
+Ravana acknowledges the prowess of the vanaras themselves.
+
+## 6.3223
+
+### Meaning
+
+Today I see no one on the battlefield who could subdue heroic Rama with Lakshmana, his army, Sugriva and Vibhishana beside him.
+
+### Explanation
+
+Rama’s allies figure prominently in the king’s reckoning.
+
+## 6.3224
+
+### Meaning
+
+How powerful Rama is! How great the force of his weapons! The rakshasas have met their deaths in facing his might.
+
+### Explanation
+
+A question about who can face Rama gives way to an exclamation of wonder.
+
+## 6.3225
+
+### Meaning
+
+I think heroic Raghava is Narayana himself, untouched by any ill. Fear of him has shut the gates and archways of Lanka.
+
+### Explanation
+
+Ravana presents the identification with Narayana as his own conclusion.
+
+## 6.3226
+
+### Meaning
+
+Vigilant men under cover must guard this city everywhere.
+
+### Explanation
+
+The king turns to orders for the city’s defence.
+
+## 6.3227
+
+### Meaning
+
+We must know of every entry into the ashoka grove where Sita is guarded and every departure from it.
+
+### Explanation
+
+The order covers those leaving the grove as well as those entering.
+
+## 6.3228
+
+### Meaning
+
+Wherever there is a guard post, take up your stations there again and again on every side, each of you surrounded by his own troops.
+
+### Explanation
+
+The individual commanders are to remain with their own forces.
+
+## 6.3229
+
+### Meaning
+
+Night-rovers, look on every side for traces of the vanaras at dusk, at midnight and at first light.
+
+### Explanation
+
+Ravana names three times at which to search for signs of movement.
+
+## 6.3230
+
+### Meaning
+
+Never underestimate the vanaras there. How can an enemy force ready to attack and already advancing stay still forever?”
+
+### Explanation
+
+The final question warns against counting on a lull in the assault.
+
+## 6.3231
+
+### Meaning
+
+All the mighty rakshasas heard the lord of Lanka’s words and carried out every order exactly as he directed.
+
+### Explanation
+
+The shift back to narration marks the end of the instructions.
+
+## 6.3232
+
+### Meaning
+
+Having given them all their orders, the rakshasa king Ravana went unhappily into his own house, carrying a barb of grief in his heart.
+
+### Explanation
+
+The word *manyu* joins sorrow to the anger that follows.
+
+## 6.3233
+
+### Meaning
+
+The fire of anger blazed up in the mighty lord of the night-rovers. Again and again he sighed as his thoughts returned to the calamity that had befallen his son.
+
+### Explanation
+
+The death of Atikaya occupies Ravana even after he has arranged the defences.
+
+## 6.3234
+
+### Meaning
+
+So ends the seventy-second sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+This closing line has its own number, 6.72.20.
+
+## 6.3235
+
+### Meaning
+
+The surviving rakshasas hurried to tell Ravana of the deaths of those champions, Devantaka and the others, Trishiras and Atikaya.
+
+### Explanation
+
+The account returns to the moment when news of the losses reaches the king.
+
+## 6.3236
+
+### Meaning
+
+On hearing suddenly that they were dead, the king swooned, his eyes flooded with tears. He brooded long over the loss of his sons and the terrible slaughter of his brothers.
+
+### Explanation
+
+The king’s grief embraces two generations of his family.
+
+## 6.3237
+
+### Meaning
+
+Seeing the king in misery, tossed about in an ocean of grief, his son Indrajit, a bull among chariot fighters, spoke to him.
+
+### Explanation
+
+Indrajit sees his father struggling to regain his composure.
+
+## 6.3238
+
+### Meaning
+
+“Father, lord of the rakshasas, you must not give way to despair while Indrajit lives. No one struck by an arrow of Indra’s enemy can save his life in battle.
+
+### Explanation
+
+Indrajit calls himself by a name that recalls his victory over Indra.
+
+## 6.3239
+
+### Meaning
+
+Today you will see Rama lying dead on the ground with Lakshmana beside him, his body pierced and torn apart by my arrows, every limb studded with sharp shafts.
+
+### Explanation
+
+Indrajit promises his father a sight that will end his doubts.
+
+## 6.3240
+
+### Meaning
+
+Hear the firm vow of Indra’s foe, backed by human effort and by fate. This very day I shall give Rama and Lakshmana their fill of arrows that never miss.
+
+### Explanation
+
+Indrajit claims both *pauruṣa*, personal effort, and *daiva*, the power of fate, for his undertaking.
+
+## 6.3241
+
+### Meaning
+
+Today let Indra, Yama, Vishnu, Mitra, the Sadhyas, the Ashvins, Agni, the Moon and the Sun behold my boundless prowess, fierce as Vishnu’s in Bali’s sacrificial enclosure.”
+
+### Explanation
+
+The challenge calls on the gods themselves to witness a feat comparable to Vishnu’s at Bali’s sacrifice.
+
+## 6.3242
+
+### Meaning
+
+With these words the undaunted enemy of the lord of the gods took leave of the king and mounted a chariot swift as the wind, yoked to the finest asses.
+
+### Explanation
+
+The description explicitly names asses as the draught animals here.
+
+## 6.3243
+
+### Meaning
+
+Aboard that chariot, the equal of Hari’s, the radiant subduer of foes went straight to the scene of battle.
+
+### Explanation
+
+The repeated account of mounting the chariot adds a comparison with a divine one.
+
+## 6.3244
+
+### Meaning
+
+As he set out, many powerful warriors followed him in high spirits, fine bows in their hands.
+
+### Explanation
+
+The bowmen escort Indrajit out of the city.
+
+## 6.3245
+
+### Meaning
+
+Some rode on the shoulders of elephants, others on fine horses. They carried spears, hammers, swords, battleaxes and maces.
+
+### Explanation
+
+The mounted escort carries weapons for close combat as well as for throwing.
+
+## 6.3246
+
+### Meaning
+
+Amid the full blasts of conches and the booming of kettledrums, Indra’s enemy rode on as the night-rovers sang his praises.
+
+### Explanation
+
+The praise of the rakshasas joins the sounds of the procession.
+
+## 6.3247
+
+### Meaning
+
+Beneath a parasol white as a conch or the moon, the slayer of foes shone like the sky with the full moon in it.
+
+### Explanation
+
+The round white parasol takes the place of the moon in the comparison.
+
+## 6.3248
+
+### Meaning
+
+Attendants fanned the hero, foremost of all archers, with the finest and loveliest of golden fly whisks adorned with gold.
+
+### Explanation
+
+The gold of the whisks stands out beside the white parasol.
+
+## 6.3249
+
+### Meaning
+
+With Indrajit, the champion whose radiance matched the sun’s, Lanka shone like the sky with the bright sun in it.
+
+### Explanation
+
+The image widens from the warrior beneath his parasol to the whole city.
+
+## 6.3250
+
+### Meaning
+
+Reaching the battlefield, the radiant subduer of enemies stationed rakshasas all around his chariot.
+
+### Explanation
+
+The troops form a ring around the place of the offering.
+
+## 6.3251
+
+### Meaning
+
+Then the foremost rakshasa, bright as the fire that consumes offerings, made an offering to that fire with mantras and according to rule.
+
+### Explanation
+
+Two names for fire in the verse both mean “eater of the offering”.
+
+## 6.3252
+
+### Meaning
+
+There the mighty rakshasa chief offered preparations of parched grain to the fire, first presenting garlands and perfumes.
+
+### Explanation
+
+The garlands and fragrances precede the grain offering.
+
+## 6.3253
+
+### Meaning
+
+There were weapons, arrow feathers, vibhītaka sticks for fuel, red garments and a ladle of black iron.
+
+### Explanation
+
+The list puts the equipment of battle beside that of sacrifice. *Śarapatra* can also denote a reed leaf.
+
+## 6.3254
+
+### Meaning
+
+He spread arrow feathers and darts around the fire there and grasped a living black goat by the throat.
+
+### Explanation
+
+The goat is still alive when he takes hold of it.
+
+## 6.3255
+
+### Meaning
+
+The fire caught at once, smokeless and high-flaming. Signs appeared that foretold victory.
+
+### Explanation
+
+The ease with which the fire catches is part of the favourable omen.
+
+## 6.3256
+
+### Meaning
+
+Fire himself appeared, his flame curling to the right, his ornaments of glowing gold, and accepted that offering.
+
+### Explanation
+
+The god who receives the offering is visible in the flame.
+
+## 6.3257
+
+### Meaning
+
+Then Indra’s enemy had Brahma’s weapon brought to him. There he recited mantras over everything, his bow and his own chariot too.
+
+### Explanation
+
+The consecration extends to the equipment he will take into battle.
+
+## 6.3258
+
+### Meaning
+
+As the weapon was invoked and the offering made in the fire, the whole expanse of sky trembled, planets, moon and stars together.
+
+### Explanation
+
+The paired verbs distinguish invoking the weapon from offering in the fire.
+
+## 6.3259
+
+### Meaning
+
+Having made his offering to Fire, radiant as fire himself and equal in power to great Indra, he concealed his inconceivable form in the sky, bow, arrows, sword, chariot, horses and driver with him.
+
+### Explanation
+
+The list here includes horses, though 6.3242 describes the team as asses.
+
+## 6.3260
+
+### Meaning
+
+Then the rakshasa army came out, crowded with horses and chariots, splendid with pennants and standards, roaring in its eagerness for battle.
+
+### Explanation
+
+The army advances in full view while its leader remains hidden.
+
+## 6.3261
+
+### Meaning
+
+In battle they struck down the vanaras with many kinds of decorated arrows flying at tremendous speed, with darts and with goads.
+
+### Explanation
+
+Even the hooked goads used by riders serve as weapons.
+
+## 6.3262
+
+### Meaning
+
+Then Ravana’s angry son looked upon the night-rovers. “Fight with glad hearts, intent on killing the vanaras!”
+
+### Explanation
+
+The order to the troops follows directly upon Indrajit’s glance at them.
+
+## 6.3263
+
+### Meaning
+
+All the rakshasas roared, eager for victory, and drenched the formidable vanaras with showers of arrows.
+
+### Explanation
+
+The troops answer the order with a massed volley.
+
+## 6.3264
+
+### Meaning
+
+Surrounded by rakshasas in the fight, Indrajit cut the vanaras apart with reed shafts and iron arrows, maces and pestle clubs.
+
+### Explanation
+
+The verse pairs two kinds of shafts and two heavy striking weapons.
+
+## 6.3265
+
+### Meaning
+
+Under attack in battle, those vanaras, armed with trees, charged together at Ravana’s son, fierce in combat.
+
+### Explanation
+
+The vanaras concentrate their counterattack on the leader.
+
+## 6.3266
+
+### Meaning
+
+Then radiant Indrajit, Ravana’s mighty son, scattered the bodies of the vanaras in his fury.
+
+### Explanation
+
+The force of the attack breaks up their ranks.
+
+## 6.3267
+
+### Meaning
+
+With a single arrow the enraged warrior cut through nine vanaras, or five, or seven at a time, to the delight of the rakshasas.
+
+### Explanation
+
+The three numbers give the toll of individual shots.
+
+## 6.3268
+
+### Meaning
+
+That hero, all but invincible, crushed the vanaras in battle with arrows bright as the sun and adorned with gold.
+
+### Explanation
+
+The glitter of gold lends the shafts the brightness of sunlight.
+
+## 6.3269
+
+### Meaning
+
+Their limbs pierced in battle, tormented by arrows, their resolve broken, the vanaras fell like great asuras struck down by the gods.
+
+### Explanation
+
+The damaged *śapa* is taken as *śara*, “arrow”, in keeping with the attack.
+
+## 6.3270
+
+### Meaning
+
+The enraged vanara chiefs rushed at him in battle as he blazed like the sun, his terrible arrows its rays.
+
+### Explanation
+
+The arrows that resembled suns now radiate from a single blazing figure.
+
+## 6.3271
+
+### Meaning
+
+Then all the vanaras fled, their bodies pierced and spattered with blood, bewildered and in pain.
+
+### Explanation
+
+The charge dissolves into flight.
+
+## 6.3272
+
+### Meaning
+
+But the vanaras who had fought for Rama, ready to give their lives, turned back to the battle roaring, armed with rocks.
+
+### Explanation
+
+Their willingness to die for Rama brings them back to face the enemy.
+
+## 6.3273
+
+### Meaning
+
+Closing in on all sides, the leapers showered Ravana’s son with trees, mountain peaks and rocks in battle.
+
+### Explanation
+
+The attackers form a ring around their target.
+
+## 6.3274
+
+### Meaning
+
+Radiant Ravana’s son, victorious in battle, swept aside that great deadly rain of trees and rocks.
+
+### Explanation
+
+The barrage fails to stop Indrajit.
+
+## 6.3275
+
+### Meaning
+
+Then the mighty warrior pierced the vanara divisions with arrows like venomous snakes, blazing like fire.
+
+### Explanation
+
+The next verses count the arrows that reach individual commanders.
+
+## 6.3276
+
+### Meaning
+
+He pierced Gandhamadana with eighteen sharp arrows and Nala, who stood some distance off, with nine.
+
+### Explanation
+
+Distance affords Nala little protection.
+
+## 6.3277
+
+### Meaning
+
+The mighty warrior struck Mainda with seven shafts that tore into vital spots and Gaja with five arrows in the fight.
+
+### Explanation
+
+Gaja here is the name of a vanara chief.
+
+## 6.3278
+
+### Meaning
+
+He struck Jambavan with ten, Nila with thirty, and with those dreadful sharp arrows granted him as a boon he left Sugriva, Rishabha, Angada and Dvivida without breath.
+
+### Explanation
+
+The count stops after Nila. The last four are described together as breathless.
+
+## 6.3279
+
+### Meaning
+
+Furious as the swelling fire at the end of time, he tormented other leading vanaras too with many arrows.
+
+### Explanation
+
+The attack extends beyond the chiefs just named.
+
+## 6.3280
+
+### Meaning
+
+With well-aimed, swift-flying arrows bright as suns, he crushed the vanara divisions in that great battle.
+
+### Explanation
+
+The description returns from the chiefs to the ranks they commanded.
+
+## 6.3281
+
+### Meaning
+
+He gazed with intense delight at the vanara army in disarray, bewildered by the web of arrows and spattered with blood.
+
+### Explanation
+
+Indrajit can see the damage his arrows have done.
+
+## 6.3282
+
+### Meaning
+
+Once more the powerful, radiant son of the rakshasa king let loose a rain of arrows and a terrible rain of other weapons. Mighty Indrajit hurried on, crushing the vanara force.
+
+### Explanation
+
+The second rain includes weapons besides arrows.
+
+## 6.3283
+
+### Meaning
+
+Leaving his own army, he swiftly closed in on the vanara ranks in the great battle. Unseen, he rained a terrible net of arrows down on them as a dark cloud pours down water.
+
+### Explanation
+
+The shafts cross so closely that they seem to form a net.
+
+## 6.3284
+
+### Meaning
+
+Their bodies shattered by the arrows of Indra’s conqueror, struck down by his magic, the mountain-like vanaras fell shrieking in battle like great peaks struck by Indra’s thunderbolt.
+
+### Explanation
+
+The simile gives Indra’s conqueror the destructive power of Indra himself.
+
+## 6.3285
+
+### Meaning
+
+All they saw among the vanara ranks in battle were the sharp-pointed arrows. They could not see the rakshasa, enemy of the lord of the gods, veiled and hidden by magic.
+
+### Explanation
+
+The visible arrows give them no clear target.
+
+## 6.3286
+
+### Meaning
+
+That great rakshasa chief covered every quarter with volleys of sharp-pointed arrows bright as the sun, filling the vanara chiefs with despair.
+
+### Explanation
+
+The fire comes from every direction.
+
+## 6.3287
+
+### Meaning
+
+He whirled pikes, swords and battleaxes like blazing fire, bright with sparks and flames, and rained them down fiercely on the army of the king of the leapers.
+
+### Explanation
+
+The shower of other weapons mentioned at 6.3282 is described in detail.
+
+## 6.3288
+
+### Meaning
+
+Struck by the fiery shafts of Indra’s conqueror, the vanara troop leaders looked like kimshuka trees in full bloom.
+
+### Explanation
+
+Red blossoms suggest the many wounds on the chiefs.
+
+## 6.3289
+
+### Meaning
+
+Pierced by the rakshasa chief’s weapons, the foremost vanaras crept towards one another, shrieked and fell.
+
+### Explanation
+
+The wounded leaders try to reach their companions.
+
+## 6.3290
+
+### Meaning
+
+Some looked up into the sky and took arrows in the eyes. They stumbled into one another and fell to the ground.
+
+### Explanation
+
+Looking for the invisible archer exposes their eyes to his shafts.
+
+## 6.3291
+
+### Meaning
+
+Hanuman, Sugriva, Angada, Gandhamadana, Jambavan, Sushena and Vegadarshin,
+
+### Explanation
+
+A list of the vanaras struck by Indrajit begins here. The verb comes at 6.3294.
+
+## 6.3292
+
+### Meaning
+
+Mainda, Dvivida, Nila, Gavaksha, Gaja and Gomukha, Kesari, Hariloma and the vanara Vidyuddamshtra,
+
+### Explanation
+
+The spelling of Vidyuddamshtra in this line is irregular.
+
+## 6.3293
+
+### Meaning
+
+Suryanana, Jyotimukha, the vanara Dadhimukha, Pavakaksha, Nala and the vanara Kumuda,
+
+### Explanation
+
+These six complete the list of warriors.
+
+## 6.3294
+
+### Meaning
+
+all these tigers among vanaras Indrajit, foremost of rakshasas, pierced with lances, pikes and sharp arrows charged with mantras.
+
+### Explanation
+
+Indrajit’s name and the means of attack follow the long list of those struck.
+
+## 6.3295
+
+### Meaning
+
+After breaking through the vanara troop leaders with maces and gold-trimmed arrows, he covered Rama and Lakshmana with shower upon shower of arrows like the rays of the sun.
+
+### Explanation
+
+The brothers now come directly under the barrage.
+
+## 6.3296
+
+### Meaning
+
+Under those showers of arrows, Rama of wondrous splendour gave them as little thought as falling rain. Looking about him, he said to Lakshmana,
+
+### Explanation
+
+Rama takes stock of the battlefield while the arrows keep falling.
+
+## 6.3297
+
+### Meaning
+
+“Lakshmana, that rakshasa chief, the enemy of Indra, has resorted again to Brahma’s weapon. Having brought down the formidable vanara army, he is pelting us relentlessly with arrows.
+
+### Explanation
+
+Rama recognises the power behind the attack.
+
+## 6.3298
+
+### Meaning
+
+That mighty Indrajit has a boon from the Self-born. He stands in the sky, his fearsome body hidden. How can we kill him in battle today when he has vanished from sight with weapon raised?
+
+### Explanation
+
+The brothers have no way to aim at the archer.
+
+## 6.3299
+
+### Meaning
+
+I hold the blessed Self-born to be beyond thought. This weapon is his and he is its source. Wise Lakshmana, keep your mind steady and endure the falling arrows here with me.
+
+### Explanation
+
+Rama asks Lakshmana to face the force of Brahma’s weapon without panic.
+
+## 6.3300
+
+### Meaning
+
+The rakshasa chief is covering every quarter with sheets of arrows. All the splendour has gone out of the vanara king’s army, its best heroes fallen.
+
+### Explanation
+
+Rama looks beyond the attack on the two of them to the state of their allies.
+
+## 6.3301
+
+### Meaning
+
+Once he sees us both fallen unconscious and out of the fight, his fury and excitement will subside. Having won the glory of the battle front, he will surely return to the city of the gods’ enemies.”
+
+### Explanation
+
+Rama expects Indrajit to withdraw when he believes he has won.
+
+## 6.3302
+
+### Meaning
+
+Then the two were cut down there by the web of Indrajit’s weapons. The rakshasa chief showed them lying there and roared with joy in battle.
+
+### Explanation
+
+The verb for showing has the two brothers as its object. The text does not say to whom he showed them.
+
+## 6.3303
+
+### Meaning
+
+Having thus dismayed the vanara army and Rama and Lakshmana in battle, he swiftly entered the city guarded by the arms of the ten-necked king.
+
+### Explanation
+
+Indrajit returns to Lanka as Rama predicted.
+
+## 6.3304
+
+### Meaning
+
+So ends the seventy-third sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The closing formula is numbered 6.73.70.
+
+## 6.3305
+
+### Meaning
+
+When the two brothers were struck down at the battle front, the army of vanara champions was stunned. Sugriva, Nila, Angada and Jambavan could make nothing of what had happened.
+
+### Explanation
+
+The bewilderment extends to the senior commanders.
+
+## 6.3306
+
+### Meaning
+
+Seeing the army in despair, Vibhishana, foremost among men of understanding, reassured the heroic leaders of the tree dwellers with these incomparable words.
+
+### Explanation
+
+Vibhishana addresses those who still have charge of the vanaras.
+
+## 6.3307
+
+### Meaning
+
+“Do not be afraid. This is no time for despair. The two noble princes lie helpless and downcast, struck down by the net of Indrajit’s weapons because they are upholding the word of the Self-born.
+
+### Explanation
+
+Vibhishana explains the brothers’ submission in terms of Brahma’s promise.
+
+## 6.3308
+
+### Meaning
+
+The Self-born gave him this supreme weapon of Brahma, unfailing in its force. The princes fell in battle out of respect for it. What occasion is there here for grief?”
+
+### Explanation
+
+Vibhishana identifies the gift that the princes have chosen to honour.
+
+## 6.3309
+
+### Meaning
+
+Wise Hanuman, son of the Wind, paid homage to Brahma’s weapon. Hearing Vibhishana’s words, he answered him,
+
+### Explanation
+
+Hanuman himself acknowledges the authority of the weapon.
+
+## 6.3310
+
+### Meaning
+
+“Let us go through this stricken army of powerful vanaras and comfort every one of them who is still breathing.”
+
+### Explanation
+
+Hanuman proposes a search for survivors.
+
+## 6.3311
+
+### Meaning
+
+Together the two heroes, Hanuman and the foremost rakshasa, went about the battle front that night with torches in their hands.
+
+### Explanation
+
+They must search the field after dark.
+
+## 6.3312
+
+### Meaning
+
+Tails, hands, thighs, feet, fingers and necks were broken. Blood oozed from wounded limbs and streamed out here and there.
+
+### Explanation
+
+The torchlight reveals the injuries of the fallen vanaras.
+
+## 6.3313
+
+### Meaning
+
+They saw the ground covered with fallen vanaras the size of mountains and with gleaming weapons that lay where they had fallen.
+
+### Explanation
+
+The two searchers see bodies and weapons strewn together.
+
+## 6.3314
+
+### Meaning
+
+Sugriva, Angada, Nila, Sharabha, Gandhamadana, Gavaksha, Sushena, Vegadarshin and Ahuka,
+
+### Explanation
+
+The list identifies the fallen chiefs by name.
+
+## 6.3315
+
+### Meaning
+
+Mainda, Nala, Jyotimukha, Dvivida and Panasa too, all these and others the two heroes saw struck down in battle.
+
+### Explanation
+
+Hanuman and Vibhishana are the two who recognise them.
+
+## 6.3316
+
+### Meaning
+
+In the remaining fifth of the day, the favourite of the Self-born had struck down sixty-seven crores of powerful vanaras.
+
+### Explanation
+
+The count is 670 million. The form for the remaining fifth is irregular. The favourite of Brahma is Indrajit.
+
+## 6.3317
+
+### Meaning
+
+Seeing that formidable army, vast as a surge of the sea, battered by arrows, Hanuman went with Vibhishana in search of Jambavan.
+
+### Explanation
+
+The search now focuses on the oldest of the commanders.
+
+## 6.3318
+
+### Meaning
+
+The aged hero, son of Prajapati, worn by the natural course of age and covered with hundreds of arrows, was like a dying fire.
+
+### Explanation
+
+The comparison suggests how little of Jambavan’s strength is visible.
+
+## 6.3319
+
+### Meaning
+
+Seeing him, Vibhishana of Pulastya’s line drew near and said, “Venerable sir, have those keen arrows spared your life?”
+
+### Explanation
+
+Vibhishana’s question seeks some sign of life.
+
+## 6.3320
+
+### Meaning
+
+At the sound of Vibhishana’s words, Jambavan, foremost of bears, forced out this reply with difficulty,
+
+### Explanation
+
+Speaking itself costs Jambavan effort.
+
+## 6.3321
+
+### Meaning
+
+“Mighty lord of rakshasas, I know you by your voice. Tormented by the sharp arrows, I cannot see you with my eyes.
+
+### Explanation
+
+His hearing enables him to recognise Vibhishana.
+
+## 6.3322
+
+### Meaning
+
+Tell me, rakshasa, is Hanuman, foremost of vanaras, still alive somewhere, the son who has so blessed Anjana and the Wind?”
+
+### Explanation
+
+Matarishvan is the Wind, Hanuman’s father. Jambavan cannot see that Hanuman is beside him.
+
+## 6.3323
+
+### Meaning
+
+Hearing Jambavan, Vibhishana asked, “Why do you pass over the two noble princes and ask about the Wind’s son?
+
+### Explanation
+
+Vibhishana is surprised by the order of Jambavan’s concerns.
+
+## 6.3324
+
+### Meaning
+
+Venerable sir, you have shown greater affection for the son of the Wind than for King Sugriva, Angada or even Rama.”
+
+### Explanation
+
+Vibhishana takes the question as a sign of personal attachment.
+
+## 6.3325
+
+### Meaning
+
+At Vibhishana’s words Jambavan replied, “Listen, tiger among rakshasas, and I shall tell you why I ask about the Wind’s son.
+
+### Explanation
+
+Jambavan answers the question about his priorities.
+
+## 6.3326
+
+### Meaning
+
+If that hero lives, our army lives even when struck down. If Hanuman has given up his life, we are dead even while we breathe.
+
+### Explanation
+
+Jambavan makes the life of the entire army depend on one survivor.
+
+## 6.3327
+
+### Meaning
+
+Dear friend, if the Wind’s son, swift as the Wind and equal in might to Fire, still lives, then there is hope of life for us.”
+
+### Explanation
+
+The comparison invokes the two powers needed for the task ahead, speed and strength.
+
+## 6.3328
+
+### Meaning
+
+Then Hanuman, son of the Wind, approached the elder, took Jambavan’s feet in his hands and saluted him in the prescribed way.
+
+### Explanation
+
+Hanuman makes his presence known with a gesture of respect.
+
+## 6.3329
+
+### Meaning
+
+When the chief of bears heard Hanuman’s voice, though his senses were still afflicted, he felt as if he had been born again.
+
+### Explanation
+
+Jambavan himself feels the return of life he has just predicted for the army.
+
+## 6.3330
+
+### Meaning
+
+Then radiant Jambavan spoke to Hanuman.
+
+### Explanation
+
+The elder turns from Vibhishana to the vanara whose voice he has recognised.
+
+## 6.3331
+
+### Meaning
+
+“Come, tiger among vanaras! You must save the vanaras. No one else has the strength for it. You are their greatest friend.
+
+### Explanation
+
+Jambavan calls on Hanuman’s friendship as well as his strength.
+
+## 6.3332
+
+### Meaning
+
+Now is the time to show your prowess. I see no one else. Cheer the ranks of the bear and vanara heroes. Free Rama and Lakshmana lying there from the shafts embedded in them.
+
+### Explanation
+
+The task includes both armies and the two fallen princes.
+
+## 6.3333
+
+### Meaning
+
+Hanuman, you must travel a great distance high above the ocean and reach Himavan, foremost of mountains.
+
+### Explanation
+
+Jambavan gives the route from Lanka before describing the landmarks at the destination.
+
+## 6.3334
+
+### Meaning
+
+Then, slayer of foes, you will see the towering golden mountain Rishabha and the peak of Kailasa.
+
+### Explanation
+
+The two named heights mark the boundaries of the search.
+
+## 6.3335
+
+### Meaning
+
+Between those two peaks, hero, you will see the mountain of herbs. Every herb grows on it and it blazes with a light beyond compare.
+
+### Explanation
+
+The mountain can be recognised by its position and its light.
+
+## 6.3336
+
+### Meaning
+
+Tiger among vanaras, on its summit you will see four brilliant herbs lighting up all ten directions.
+
+### Explanation
+
+The four herbs are distinguished by their radiance even on this shining mountain.
+
+## 6.3337
+
+### Meaning
+
+Mritasanjivani, which revives the dead, Vishalyakarani, which frees the body of shafts, Savarnyakarani, which restores its colour, and Sandhanakarani, which joins what has been severed.
+
+### Explanation
+
+The names distinguish four powers. Jambavan asks for all four together.
+
+## 6.3338
+
+### Meaning
+
+Hanuman, gather them all and come back quickly. Son of the bearer of scents, restore the vanaras to life and give them comfort.”
+
+### Explanation
+
+The title for the Wind, “bearer of scents”, anticipates the part played by the fragrance of the herbs.
+
+## 6.3339
+
+### Meaning
+
+Hearing Jambavan’s words, Hanuman, foremost of vanaras, filled with surges of strength as the ocean fills with rushing waters.
+
+### Explanation
+
+The surge begins as soon as Hanuman hears what is needed.
+
+## 6.3340
+
+### Meaning
+
+Standing at the top of the slope, pressing down on that great mountain, heroic Hanuman looked like a second mountain.
+
+### Explanation
+
+The shape of Hanuman above the summit doubles the mountain below.
+
+## 6.3341
+
+### Meaning
+
+Broken beneath the vanara’s feet, the mountain sank. So great was the pressure that it could no longer support its own weight.
+
+### Explanation
+
+The subject of the reflexive “itself” is the mountain.
+
+## 6.3342
+
+### Meaning
+
+Its trees fell to the ground and burst into flame at the force of the vanara’s movement. Its peaks shattered under Hanuman’s weight.
+
+### Explanation
+
+The word *naga* here denotes a tree, while the peaks belong to the mountain.
+
+## 6.3343
+
+### Meaning
+
+As that mighty mountain reeled under the pressure, its trees and its rocky surface broken, the vanaras could no longer keep their footing.
+
+### Explanation
+
+The movement of the ground reaches the army around Hanuman.
+
+## 6.3344
+
+### Meaning
+
+Lanka’s great gates shook, its houses and gate towers broke apart. In the panic of that night the city itself seemed to move.
+
+### Explanation
+
+The disturbance is felt within the fortifications.
+
+## 6.3345
+
+### Meaning
+
+Like a mountain himself, the Wind’s son pressed down on the mountain and shook the whole earth along with the sea.
+
+### Explanation
+
+Two different Sanskrit compounds for mountain both mean “bearer of the earth”.
+
+## 6.3346
+
+### Meaning
+
+From there the vanara climbed Mount Malaya, a mountain like Meru and Mandara, full of springs,
+
+### Explanation
+
+The text here names Malaya as the height from which Hanuman will leap.
+
+## 6.3347
+
+### Meaning
+
+covered with many kinds of trees and creepers, its lotuses and water lilies in bloom. Gods and gandharvas frequented it. It rose sixty yojanas high.
+
+### Explanation
+
+The height is given in the poem’s own unit of distance.
+
+## 6.3348
+
+### Meaning
+
+Vidyadharas, bands of sages and apsaras visited it. Herds of many kinds of animals crowded it and its many caves lent it beauty.
+
+### Explanation
+
+The description moves from the mountain’s visitors to its wildlife and caves.
+
+## 6.3349
+
+### Meaning
+
+There Hanuman, son of the Wind, grew to the size of a cloud, throwing all the yakshas, gandharvas and kinnaras into confusion.
+
+### Explanation
+
+The inhabitants respond to the sight of Hanuman expanding before the leap.
+
+## 6.3350
+
+### Meaning
+
+He pressed the mountain down with both feet, opened his dreadful mouth like the mouth of the submarine fire and roared aloud as if to terrify the rakshasas.
+
+### Explanation
+
+The Sanskrit *vaḍavāmukha*, “mare’s mouth”, names the fire beneath the sea.
+
+## 6.3351
+
+### Meaning
+
+When the rakshasas in Lanka heard the extraordinary sound of his repeated roars, fear held every one of them motionless.
+
+### Explanation
+
+The sound reaches the city from Mount Malaya.
+
+## 6.3352
+
+### Meaning
+
+Then the Wind’s son of fearsome prowess bowed to Rama. That scorcher of enemies undertook the great deed for Raghava’s sake.
+
+### Explanation
+
+Hanuman salutes Rama before setting out on the mission Jambavan gave him.
+
+## 6.3353
+
+### Meaning
+
+He raised his serpent-like tail, arched his back, folded his ears back and opened his mouth wide like the mouth of the submarine fire. With tremendous speed he sprang into the sky.
+
+### Explanation
+
+The description follows the preparation for the leap from tail to head.
+
+## 6.3354
+
+### Meaning
+
+His force carried groves of trees, mountains, rocks and ordinary vanaras along with him. Swept up and driven forward by the rush of his arms and thighs, they fell into the water as their momentum failed.
+
+### Explanation
+
+The things carried up in Hanuman’s wake soon drop away.
+
+## 6.3355
+
+### Meaning
+
+He…
+
+### Explanation
+
+Only the pronoun *sa* stands under the number 6.74.51 in this text.
+
+## 6.3356
+
+### Meaning
+
+Stretching out both arms like the coils of serpents, the Wind’s son, mighty as the foe of serpents, flew towards Meru, foremost king of mountains, as if drawing the quarters of the sky along with him.
+
+### Explanation
+
+The enemy of serpents is Garuda. The destination named here is Meru, while at 6.3361 Hanuman sights Himavan.
+
+## 6.3357
+
+### Meaning
+
+He looked down on the ocean, its rows of waves whirling and all its creatures violently spun about. He sped on like a discus released from Vishnu’s fingertips.
+
+### Explanation
+
+The sea turns below him as the spinning discus flashes across the sky.
+
+## 6.3358
+
+### Meaning
+
+He sped on as fast as his father, looking down at mountains, stands of trees, lakes, rivers, ponds, splendid cities and prosperous settlements.
+
+### Explanation
+
+The view below now includes populated country as well as water and mountains.
+
+## 6.3359
+
+### Meaning
+
+Taking the path of the sun, heroic Hanuman, his father’s equal in prowess, hurried on without fatigue.
+
+### Explanation
+
+The sun’s path places his flight high in the sky.
+
+## 6.3360
+
+### Meaning
+
+Swift as the Wind himself, the Wind’s son, that tiger among vanaras, swept on at great speed, filling every quarter with sound.
+
+### Explanation
+
+The likeness between father and son comes through in the paired names *Māruti* and *Māruta*.
+
+## 6.3361
+
+### Meaning
+
+Remembering Jambavan’s words as he flew with the speed of the wind, the great vanara suddenly caught sight of Himavan.
+
+### Explanation
+
+Hanuman reaches the region described in Jambavan’s directions.
+
+## 6.3362
+
+### Meaning
+
+He reached that finest of mountains, with its many springs, caves and waterfalls, its handsome peaks like banks of white cloud and its adornment of trees of every kind.
+
+### Explanation
+
+The whiteness of the peaks stands out against the wooded slopes.
+
+## 6.3363
+
+### Meaning
+
+Coming up to the great king of mountains with its fearsome peaks towering high above, he saw great sacred hermitages frequented by the foremost companies of gods and seers.
+
+### Explanation
+
+The view of the heights gives way to the places Hanuman recognises there.
+
+## 6.3364
+
+### Meaning
+
+He saw Brahma’s treasury, the abode of silver, Indra’s dwelling, the place where Rudra loosed his arrow, the Horse’s Face, the radiant Head of Brahma and the attendants of Yama.
+
+### Explanation
+
+The list mixes named sights with divine beings. Several of the names can also be read as descriptions.
+
+## 6.3365
+
+### Meaning
+
+He saw the abode of the thunderbolt, Kubera’s dwelling, the Sun’s Radiance, the place where the sun is tethered, Brahma’s seat, Shankara’s bow and the navel of the earth.
+
+### Explanation
+
+The names preserve the images of the sun bound in place and the earth with a centre like a navel.
+
+## 6.3366
+
+### Meaning
+
+He saw lofty Kailasa, the rock of Himavan and Rishabha, foremost of golden mountains. He saw the king of herb-bearing mountains ablaze with the light of all its shining herbs.
+
+### Explanation
+
+The two landmarks and the light of the herbs match Jambavan’s description at 6.3334–36.
+
+## 6.3367
+
+### Meaning
+
+The son of Indra’s messenger marvelled at the sight of it blazing with rays of fire. He circled the king of herb-bearing mountains and searched there for the herbs.
+
+### Explanation
+
+The messenger of Indra here is the Wind, Hanuman’s father.
+
+## 6.3368
+
+### Meaning
+
+Having crossed thousands of yojanas, the great vanara, son of the Wind, ranged over the mountain that bore the divine herbs.
+
+### Explanation
+
+The long flight is over. Finding the individual herbs still requires a search.
+
+## 6.3369
+
+### Meaning
+
+Then all the mighty herbs on that great mountain recognised that someone was coming in search of them and vanished from sight.
+
+### Explanation
+
+The herbs themselves recognise the seeker and withdraw.
+
+## 6.3370
+
+### Meaning
+
+Unable to see them, great-hearted Hanuman grew angry and roared with rage. His eyes like fire, he could bear it no longer and addressed that king of mountains,
+
+### Explanation
+
+Hanuman holds the mountain answerable for the disappearance of the herbs.
+
+## 6.3371
+
+### Meaning
+
+“King of mountains, why are you so firmly resolved to show Rama no compassion? Now see yourself scattered in pieces, overpowered by the strength of my arms!”
+
+### Explanation
+
+Hanuman treats the mountain’s failure to give up the herbs as a deliberate choice.
+
+## 6.3372
+
+### Meaning
+
+He seized its peak with its trees, serpents, gold and thousands of minerals, its scattered crags and blazing upper slopes, and in one swift movement wrenched it free.
+
+### Explanation
+
+The adjacent words *sanagam* and *sanāgam* differ in vowel length. The second is read here of serpents, though *nāga* can also mean an elephant.
+
+## 6.3373
+
+### Meaning
+
+Tearing it up, he leapt into the sky, terrifying the worlds and the lords of gods and asuras alike. Praised by many who travel the sky, he flew with the fierce speed of Garuda.
+
+### Explanation
+
+The comparison with the great bird returns as Hanuman sets off with the peak.
+
+## 6.3374
+
+### Meaning
+
+Following the path of the sun and holding up the sun-bright peak, he shone like the sun himself, a second sun beside the first.
+
+### Explanation
+
+The Sanskrit repeats *bhāskara*, “maker of light”, four times as the image of a second sun takes shape.
+
+## 6.3375
+
+### Meaning
+
+The Wind’s son, himself like a mountain, shone magnificently with that mountain in the sky, like Vishnu holding out his fiery, thousand-edged discus.
+
+### Explanation
+
+Earlier Hanuman in flight resembled the discus. Here he resembles its wielder.
+
+## 6.3376
+
+### Meaning
+
+The vanaras saw him and roared aloud. Seeing them, he too roared for joy. At the sound of their united cry, the inhabitants of Lanka raised an even more terrible roar.
+
+### Explanation
+
+The answering cries carry news of his return across the lines.
+
+## 6.3377
+
+### Meaning
+
+Then he came down on that great mountain in the midst of the vanara army. He bowed his head to the foremost vanaras and embraced Vibhishana there.
+
+### Explanation
+
+Vibhishana had accompanied Hanuman on the search for survivors.
+
+## 6.3378
+
+### Meaning
+
+As soon as the two human princes breathed in the fragrance of the great herbs, they were free of the embedded shafts. The other vanara champions rose too.
+
+### Explanation
+
+The brothers receive the benefit of the herbs through their scent.
+
+## 6.3379
+
+### Meaning
+
+In an instant all the vanara heroes were free of shafts and pain. Even those who had been killed awoke at the fragrance of those excellent herbs like sleepers at the end of the night.
+
+### Explanation
+
+The comparison with waking from sleep extends explicitly to the slain.
+
+## 6.3380
+
+### Meaning
+
+Ever since the vanaras and rakshasas began fighting at Lanka, for the sake of honour and by Ravana’s order,
+
+### Explanation
+
+The account now explains the absence of the rakshasa dead from the field.
+
+## 6.3381
+
+### Meaning
+
+all the rakshasas killed there in battle by the mightiest of the vanaras have been thrown into the sea as soon as they were slain.
+
+### Explanation
+
+The repeated word *hatāḥ* conveys the disposal of the dead as each fell.
+
+## 6.3382
+
+### Meaning
+
+Then the vanara of extraordinary strength, son of the bearer of scents, swiftly carried the mountain of herbs back to Himavan itself and rejoined Rama.
+
+### Explanation
+
+Hanuman makes a second journey to return the mountain before coming back to Rama.
+
+## 6.3383
+
+### Meaning
+
+So ends the seventy-fourth sarga of the glorious Yuddha Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The closing formula is numbered 6.74.79.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Yuddha Kanda, sargas 1–58. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Yuddha Kanda, sargas 1–74. The English translation follows the Devanagari text in this reader.

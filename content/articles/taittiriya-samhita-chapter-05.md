@@ -10,28 +10,30 @@ chapter: 5
 tags:
   - Scriptures
   - Taittiriya Samhita
-textSourceHash: "369fe037f403fcc99ea2ae153247712d0250eb20a03c00696b494af9d0517413"
+textSourceHash: "8f531a06e02ca77aebc677c615c12cd1475d889e92f2a611ab1832712b0fe7a0"
 ---
 
-*Kāṇḍa* 5 (Chapter 5) of the *Taittirīya Saṃhitā* spans seven *Prapāṭhakas* (*Praśnas*) that supply the *Brāhmaṇa* (ritual-theological prose exposition) corresponding to the *Agnicayana* (construction of the great Vedic fire-altar) mantras of *Kāṇḍa* 4, together with supplementary *mantras* and victim catalogs for the *Aśvamedha* (horse sacrifice). *Prapāṭhakas* 1 through 4 trace the entire *Agnicayana* sequence from the *Sāvitra* offerings, the bamboo spade, the fetching of clay on the horse and he-ass, the fashioning and firing of the *ukhā* (fire-pan), and the *Viṣṇukrama* strides, through the laying of all five brick layers (*citayas*)—with the golden man, living tortoise, animal and human heads, *prāṇabhṛt*, *ṛtavyā*, *nakṣatra*, and *lokampṛṇā* bricks—down to the *Śatarudrīya* appeasement, the *Vasordhārā* stream of ghee, the *Vājaprasavīya* and *Rāṣṭrabhṛt* oblations, optional altar forms (*śyenacit*, *rathacakracit*, *droṇacit*, etc.), and the *Punaściti*.
+Book 5 of the Taittirīya Saṃhitā explains the building of Agni’s fire altar. The work begins with offerings to Savitṛ. The builders dig clay, shape and fire a pan, carry the fire and lay down successive layers of bricks. The text explains how the altar can stand for a bird, a human body, the year and the worlds themselves.
 
-*Prapāṭhakas* 5 through 7 add further *Brāhmaṇa* rules, cosmological accounts, *Apāṃ Grahāḥ* (water-drawing formulas), *rājasūya*-linked consecration offerings, *dīkṣā* durations, and protective atonements, interwoven with the *Aśvamedha* liturgical blocks: the mantras for covering and dissecting the sacrificial horse (*Prapāṭhaka* 2), the Soma-day chants (*Prapāṭhaka* 4), the vast lists of wild and domestic animals assigned to the sacrificial posts (*Prapāṭhakas* 5 and 6), and the detailed anatomical homologization of the horse's body parts with cosmic and divine powers (*Prapāṭhaka* 7). As in the rest of this Sanskrit Wikisource edition, *Prapāṭhaka*-level and *Anuvāka*-level *Padapāṭha* *koṣṭhaka* (mnemonic catchword and word-count) entries appear alongside the prose and mantras. Every **Meaning** renders the Sanskrit entry directly, and every **Explanation** clarifies its ritual actions, deities, technical terms, and context within *Kāṇḍa* 5.
+The seven lessons also give rules for consecration, offerings to Rudra, the stream of ghee and rites to repair a break in the ritual. In the horse sacrifice the text assigns animals to deities by their markings and age. It then pairs the parts of the horse with gods, creatures, seasons and parts of the world.
+
+The numbered entries include recitation indexes. Each gives words by which to find a passage or a count for the reciter. Five damaged headings appear in brackets, supplied from the combined indexes at 5.354 and 5.360. The two successive groups marked section 7 at 5.475 and 5.482 keep the numbering of the transcription.
 
 ## 5.1
 
 ### Meaning
 
-(*agniṣṭvā*, *vām*, *aśvaḥ*, and forty-two [extra words] `|| 11 ||`.)
+The index for section 11 gives “Agni, you,” “of you two” and “horse.” It counts forty-two additional words.
 
 ### Explanation
 
-Closing *koṣṭhaka* catchwords for *Prapāṭhaka* 1, *Anuvāka* 11 (or *Prapāṭhaka*-level mnemonic header fragment in the Wikisource division), recording the three *pañcikā* catchwords—*agniṣṭvā*, *vām*, and *aśvaḥ*—plus forty-two extra words in the eleventh section.
+This counting note for section 11 also occurs at 5.67 before the horse hymn. The source places a copy here before the index for section 1.
 
 ## 5.2
 
 ### Meaning
 
-(*kāmayeta*, *gāyatro 'rdhayā iti* [and] *ca*, and twenty-seven [extra words] `|| 1 ||`.)
+The index for section 1 gives “he might wish,” “of the Gāyatrī,” “make prosper” and “and.” It counts twenty-seven additional words.
 
 ### Explanation
 
@@ -41,7 +43,7 @@ Traditional *koṣṭhaka* (catchword and *pañcikā* index) for *Prapāṭhaka*
 
 ### Meaning
 
-He offers the *Sāvitra* oblations for impulse/impulsion (*prasūti*). He offers with a fourfold-taken ladle (*caturgṛhīta*): cattle are four-footed—verily he secures cattle; the quarters are four—verily he stands firm in the quarters. The meters (*chandāṃsi*) departed from the gods, saying, "Not without a share shall we carry your oblation!" For them they set aside this fourfold-taken [ghee]: for the *puronuvākyā* (invitatory verse), for the *yājyā* (offering verse), for the deity, and for the *vaṣaṭkāra* (exclamation). In that he offers the fourfold-taken [ghee], he thereby gratifies the meters; gratified, they carry his oblation to the gods. Whomever he may desire...
+He makes the offerings to Savitṛ to set the work in motion. He offers ghee drawn in four portions. Cattle have four feet, so he secures cattle. There are four quarters, so he stands firm in the quarters. The metres withdrew from the gods, saying, “We will not carry your oblation without a share.” The gods set aside this fourfold portion for them, one part for the invitation verse, one for the offering verse, one for the deity and one for the cry of vaṣaṭ. By offering the fourfold portion he pleases the metres. Pleased, they carry his oblation to the gods. If he wishes of someone,
 
 ### Explanation
 
@@ -51,7 +53,7 @@ He offers the *Sāvitra* oblations for impulse/impulsion (*prasūti*). He offers
 
 ### Meaning
 
-..."May he become worse!"—for him let him offer each one [separately]; by the oblations indeed he cuts him off, and he becomes worse. Whomever he may desire, "May he become better!"—for him let him offer all [the formulas] running straight through (*anudrutya*); by the oblation itself he causes him to stride forward, and he becomes better—and moreover this is the forward-striding (*abhikrānti*) of the sacrifice. Truly he departs from the mouth of the sacrifice and from thriving who departs from Agni as deity. There are eight of these *Sāvitra* [oblations]; the *Gāyatrī* has eight syllables, and Agni is of *Gāyatrī* nature (*gāyatraḥ*)...
+“May he be worse off,” he should make the offerings for him one at a time. He holds him back with the offerings and the man becomes worse off. If he wishes of someone, “May he be better off,” he should recite all the formulas for him in one run and make a single offering. With the offering he makes him step forward and the man becomes better off. This also advances the sacrifice. Whoever departs from Agni as his deity departs from the opening of the sacrifice and from prosperity. There are eight formulas for Savitṛ. The Gāyatrī has eight syllables to a line and Agni belongs to the Gāyatrī.
 
 ### Explanation
 
@@ -61,7 +63,7 @@ Distinguishes sorcery/hostile ritual modulation (*abhicāra*) from auspicious pe
 
 ### Meaning
 
-...verily thereby he does not depart from the mouth of the sacrifice, from thriving, nor from Agni as deity. There are eight *Sāvitra* [formulas], and the oblation is the ninth: verily he arranges the threefold (*trivṛt*) [order] at the mouth of the sacrifice. If he should desire, "May I endow the meters with the glory of the sacrifice," let him place a *ṛc* (stanza) last; verily he endows the meters with the glory of the sacrifice. If he should desire, "May I endow the sacrificer with the glory of the sacrifice," let him place a *yajus* (prose formula) last; verily he endows the sacrificer with the glory of the sacrifice. "With the *ṛc* make the *stoma* prosper"...
+By this means he stays with the opening of the sacrifice, with prosperity and with Agni as his deity. There are eight formulas for Savitṛ and the offering makes nine. Thus he sets out the ninefold Trivṛt at the opening of the sacrifice. If he wishes, “May I endow the metres with the glory of the sacrifice,” he should put a verse last. He endows the metres with sacrificial glory. If he wishes, “May I endow the sacrificer with the glory of the sacrifice,” he should put a prose formula last. He endows the sacrificer with sacrificial glory. “With a verse make the chant prosper,”
 
 ### Explanation
 
@@ -71,7 +73,7 @@ The eight *Sāvitra* formulas plus the actual *āhuti* make nine (3 × 3, the *t
 
 ### Meaning
 
-...he says, for prosperity. With four [formulas] he takes up the spade (*abhri*); four are the meters—verily with the meters [he takes it]. "At the impulse of the god Savitṛ, [I take] you," he says, for impulsion (*prasūti*). Agni hid away from the gods; he entered the bamboo (*veṇu*), and he followed that hollow (*ūti*) which is the cavity of the bamboo: the spade is hollow (*suṣirā*), so that it may share the same womb (*sayonitva*). Wherever he dwelt, that became black: it is variegated/spotted (*kalmāṣī*), for perfection of form. It is sharp on both sides (*ubhayataḥkṣṇūḥ*), for securing the *arka* (sacred fire/chant) from this world and from yonder world. It is a fathom (*vyāma*) in measure; so great indeed is the vigor in a man—it is measured by vigor; [or] it is unmeasured, for securing the unmeasured. What among trees is fruit-grasping (*phalagrahi*), that among them is vigorous: the bamboo is fruit-grasping—it is made of bamboo, for securing vigor.
+he says, for success. He takes up the spade with four formulas. There are four metres, so he takes it with the metres. “At the impulse of the god Savitṛ I take you,” he says, to set the work in motion. Agni hid from the gods. He entered a bamboo and moved along the passage inside it. The spade is hollow so as to share his birthplace. Wherever he stayed turned black. The spade is mottled to match his appearance. It is sharp at both ends to secure the sacred fire from here and from the world beyond. It measures one span of the outstretched arms. Such is the extent of a man’s strength, so the spade is measured by his strength. Or it is left unmeasured to secure the immeasurable. Among trees the one that bears fruit has vigour. Bamboo bears fruit. The spade is made of bamboo to secure vigour.
 
 ### Explanation
 
@@ -81,7 +83,7 @@ Explains the taking up of the *abhri* (wooden digging spade used to dig the clay
 
 ### Meaning
 
-(*āha*, *pāpīyān*, *rudrād eva*, *yenāgram*, *vajrī vai*, and seventeen [extra words] `|| 2 ||`.)
+The index for section 2 gives “he says,” “worse off,” “from Rudra himself,” “by which the forefront” and “indeed the wielder of the thunderbolt.” It counts seventeen additional words.
 
 ### Explanation
 
@@ -91,7 +93,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 2 (`5.8`–`5.13`),
 
 ### Meaning
 
-That part of the sacrifice is defective (*vyṛddha*) which is performed without a *yajus* formula. "They grasped this halter of truth (*ṛta*)," with this he takes up the horse's halter (*aśvābhidhānī*), to furnish it with a *yajus*, for the prosperity of the sacrifice. "Speedily, O steed, run hither!"—with this he puts [the halter] on the horse; verily he declares this form and greatness of it. "Yoke the he-ass, you two!"—with this [he halters] the ass (*gardabha*); verily he establishes the ass in non-being (*asat*), therefore the ass is inferior to (*asattara*) the horse. "Stronger at every yoking (*yoge-yoge*)" he says...
+Whatever is done without a sacrificial formula leaves the sacrifice defective. With “They grasped this halter of sacred order” he takes up the horse’s bridle to supply the formula and bring the sacrifice to fulfilment. With “Run here quickly, steed” he puts it on the horse, declaring its form and greatness. With “You two, yoke the ass” he bridles the ass. He sets the ass in non-being. That is why the ass is of less account than the horse. “Stronger at every yoking,” he says.
 
 ### Explanation
 
@@ -101,7 +103,7 @@ That part of the sacrifice is defective (*vyṛddha*) which is performed without
 
 ### Meaning
 
-...verily at every yoking he yokes it. "At every contest (*vāje-vāje*) we invoke [him]," he says: *vāja* indeed is food—verily he secures food. "As friends, Indra for aid," he says: verily he secures Indra-power (*indriya*). Agni hid away from the gods; Prajāpati found him out: the horse pertains to Prajāpati (*prājāpatya*)—with the horse he gathers [Agni], for discovery (*anuvitti*). Truly a reversal of better and worse (*pāpavasyasa*) is committed when they perform the same rite with a better and a worse [creature]: inferior...
+He yokes it at every yoking. “At every contest we call,” he says. The prize is food, so he secures food. “Friends, we call on Indra for aid,” he says, securing Indra’s power. Agni hid from the gods. Prajāpati found him. The horse belongs to Prajāpati. He gathers Agni with the horse so as to find him. When men do the same work with a superior and an inferior animal, they confuse their ranks. The ass is inferior
 
 ### Explanation
 
@@ -111,17 +113,17 @@ Explains why the horse precedes the ass: Prajāpati originally tracked down the 
 
 ### Meaning
 
-...indeed is the ass to the horse: they lead the horse in front, to avert the reversal of better and worse; therefore the worse follows behind the better. Many indeed are the rivals of one who thrives—and he who piles the fire-altar thrives, as it were. The horse is a thunderbolt (*vajrin*): "Stepping swiftly, come hither, treading down curses!" he says; verily with the thunderbolt he treads down the evil rival. "From Rudra's troop-lordship (*gāṇapatya*)," he says: cattle belong to Rudra; verily from Rudra...
+to the horse. They lead the horse first to keep the two ranks distinct. Hence the inferior follows behind the superior. A prosperous man has many rivals, and the man who builds the fire altar is as good as prosperous. The horse wields the thunderbolt. “Come quickly, treading down curses,” he says. With the thunderbolt he treads down evil in the form of his rival. “From Rudra’s lordship over the host,” he says. Livestock belong to Rudra. From Rudra himself
 
 ### Explanation
 
-The horse, identified as a living *vajra*, marches ahead to crush rivals and curses, while the formula begs Rudra—lord of all animal troops (*gaṇas*)—to release the livestock safely for the sacrificer's use.
+The horse goes first. The text calls it *vajrin*, the wielder of the thunderbolt, and treats the hoof that tramples the enemy as the weapon.
 
 ## 5.11
 
 ### Meaning
 
-...having begged off the cattle, he performs the rite for himself. "Together with Pūṣan as ally," he says: Pūṣan indeed is the guide along paths, for attainment (*samaṣṭi*). Having *purīṣa* (loose earth/clay) as his seat (*purīṣāyatana*) indeed is this Agni; the Aṅgirases first among the deities gathered him together: "From the gathering-place of the earth, go toward Agni of the clay like the Aṅgirases!" he says—verily he gathers him with his seat and with the deities. "Toward Agni of the clay we go like the Aṅgirases!" he says: with whom...
+he requests the animals and performs the rite for himself. “Together with Pūṣan, yoked as your companion,” he says. Pūṣan guides travellers along the paths. This is to reach the goal. Agni has his seat in loose earth. The Aṅgirases were the first of the gods to gather him. “From the gathering place of the earth go to Agni of the loose soil as the Aṅgirases did,” he says. He gathers him with his seat and with the gods. “Let us go to Agni of the loose soil as the Aṅgirases did,” he says. Whoever
 
 ### Explanation
 
@@ -131,7 +133,7 @@ Pūṣan guides the procession safely to the clay-pit. Calling Agni *purīṣya*
 
 ### Meaning
 
-...he meets, his *vāja* (vigor/food) he appropriates. "Having announced to Prajāpati, Agni is to be gathered," they say: this [earth] is Prajāpati, and this is her ear, namely the anthill (*valmīka*). "Agni of the clay we will bear like the Aṅgirases!"—with this he worships the anthill-mound (*valmīkavapā*): visibly indeed, having announced to Prajāpati, he gathers Agni. "Agni of the clay we bear like the Aṅgirases!" he says: with whom he meets, his *vāja* he appropriates. "Agni has looked along the forefront of the dawns"...
+he meets, he takes that one’s nourishment. “One must announce it to Prajāpati before gathering Agni,” they say. This earth is Prajāpati and the anthill is her ear. With “We shall carry Agni of the loose soil as the Aṅgirases did” he approaches the top of the anthill in reverence. Having announced it directly to Prajāpati, he gathers Agni. “Let us carry Agni of the loose soil as the Aṅgirases did,” he says. Whoever he meets, he takes that one’s nourishment. “Agni, along the forefront of the dawns…
 
 ### Explanation
 
@@ -141,7 +143,7 @@ An anthill (*valmīka*) on the way to the clay serves as the "ear" of Mother Ear
 
 ### Meaning
 
-...he says, for looking along (*anukhyāti*). "Having come, O steed, over the paths..." [and] "Having stepped, O steed, upon the earth..." he says: with the former he seeks him, with the latter he finds him; with two [stanzas] he causes [the horse] to step upon [the clay], for firm standing (*pratiṣṭhiti*)—they are corresponding (*anurūpa*), therefore corresponding cattle are born. "Heaven is your back, earth your gathering-place," he says: from these worlds Prajāpati brought him together—verily he declares this form and greatness of his. Truly a thunderbolt is this horse: with teeth [on both jaws] he is superior to those with teeth on one jaw only, and with hair [of his tail/mane] to those with teeth on both jaws. Whomever he hates, on him let him meditate as under [the horse's] foot: verily with the thunderbolt he lays him low.
+…looked,” he says, to follow him with his eyes. “The steed, having come from the road” and “Having stepped on the earth, steed,” he says. With the first verse he seeks him, with the second he finds him. With two verses he makes the horse step on the ground to give firm footing. The verses match, so livestock bear young like themselves. “Heaven is your back, earth your gathering place,” he says. Prajāpati brought him together from these worlds. He declares his form and greatness. The horse wields the thunderbolt. His teeth give him an advantage over animals with teeth in only one jaw and his hair over those with teeth in both jaws. He should picture the man he hates under the horse’s hoof. With the thunderbolt he strikes him down.
 
 ### Explanation
 
@@ -151,7 +153,7 @@ Having arrived at the clay lump, the priest makes the horse step onto it to mark
 
 ### Meaning
 
-(*andho 'dhvaryuḥ*, *mahān bhavati*, *triṣṭubhā*, *tejo vai gāyatrī*, and thirteen [extra words] `|| 3 ||`.)
+The index for section 3 gives “the Adhvaryu blind,” “he grows great,” “with the Triṣṭubh” and “the Gāyatrī is brilliance.” It counts thirteen additional words.
 
 ### Explanation
 
@@ -161,7 +163,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 3 (`5.15`–`5.19`)
 
 ### Meaning
 
-"Step off! It has stepped off!"—with two [formulas] he causes [the horse] to step away, for firm standing; they are corresponding (*anurūpa*), therefore corresponding cattle are born. He pours water [onto the spot]: wherever waters reach, there plants stand firm; upon the plants standing firm, cattle stand firm; upon cattle, the sacrifice; upon the sacrifice, the sacrificer; upon the sacrificer, offspring—therefore he pours water, for firm standing. If the *Adhvaryu* should offer an oblation where there is no fire (*anagnau*), blind would the *Adhvaryu*...
+“Step away” and “He has stepped away.” With two verses he makes the horse step away to give firm footing. The verses match, so livestock bear young like themselves. He releases water. Wherever water reaches, plants take root. When plants stand firm, livestock stand firm after them, the sacrifice after the livestock, the sacrificer after the sacrifice and his offspring after him. That is why he releases water, for stability. If the Adhvaryu were to offer an oblation where there is no fire, the Adhvaryu would go blind
 
 ### Explanation
 
@@ -171,7 +173,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 3 (`5.15`–`5.19`)
 
 ### Meaning
 
-...become, and the *rakṣases* would slay the sacrifice. Having cast down gold (*hiraṇya*), he offers: verily he offers in what possesses fire (*agnivat*)—the *Adhvaryu* does not become blind, nor do the *rakṣases* slay the sacrifice. "I sprinkle Agni with mind and ghee," he says: with the mind indeed a man approaches the sacrifice. "Looking out upon all beings," he says: for he looks out upon everything. "Broad, across, vast with vigor/age," he says: for he, though born small, great...
+and demons would destroy the sacrifice. He lays down gold and offers. He thus offers where fire is present. The Adhvaryu does not go blind and demons do not destroy the sacrifice. “I sprinkle Agni with my mind and with ghee,” he says, for a man approaches the sacrifice with his mind. “Facing all beings,” he says, for Agni dwells facing them all. “Broad across, great in vigour,” he says, for although small at birth he grows great.
 
 ### Explanation
 
@@ -181,7 +183,7 @@ Gold—the luminous, immortal seed of Agni—is placed on the clay so the priest
 
 ### Meaning
 
-...becomes. "Knowing the widest, impetuous food," he says: verily he sweetens (*svadayati*) food for him—everything tastes sweet to him who knows thus. "I sprinkle you with speech and ghee," he says: therefore what a man approaches with the mind, that he speaks with speech. "Free from *rakṣases*," he says, for the smiting away of *rakṣases*. "Youthful in splendor, of enviable hue is Agni," he says: verily he places honor/reverence (*apaciti*) in him—he becomes honored who knows thus...
+“Finding abundant, invigorating food,” he says. He makes food savoury for him. Everything tastes good to a man who knows this. “I sprinkle you with speech and ghee,” he says. Hence a man expresses in speech what he approaches in thought. “Free from demons,” he says, to drive the demons away. “Agni, splendid as a young man, of enviable colour,” he says. He confers honour on him. A man gains honour who
 
 ### Explanation
 
@@ -191,7 +193,7 @@ Explains the second ghee-sprinkling mantra (*vācasā ghṛtena*, following *man
 
 ### Meaning
 
-...knows. With the mind indeed one is able to attain that [oblation] which the *Adhvaryu* offers where there is no fire: he offers with two [stanzas] containing the word *manas* ("mind"), for obtaining the two oblations; with two, for firm standing. At every opening of the sacrifice (*yajñamukhe-yajñamukhe*) being performed, the *rakṣases* seek to slay the sacrifice; now indeed is this the opening of the sacrifice, when the oblation reaches it: he draws a line around (*pari likhati*), for the smiting away of the *rakṣases*. With three [formulas] he draws a line around: threefold (*trivṛt*) indeed is Agni—so great as Agni is, from him he smites away the *rakṣases*.
+knows this. With the mind one can reach the oblation the Adhvaryu offers where there is no fire. He offers with two verses that mention the mind to secure both offerings. He uses two for stability. At every opening of a sacrifice the demons seek to destroy it. This is just such an opening, when the offering reaches the spot. He traces a line around it to drive off the demons. He traces it with three verses. Agni is threefold, so he drives the demons away from Agni in his full extent.
 
 ### Explanation
 
@@ -201,7 +203,7 @@ Just before cutting the earth, the *Adhvaryu* draws three protective furrows aro
 
 ### Meaning
 
-With a *Gāyatrī* he draws a line around: *Gāyatrī* indeed is brilliance (*tejas*)—verily with brilliance he encompasses him. With a *Triṣṭubh* he draws a line around: *Triṣṭubh* indeed is Indra-power (*indriya*)—verily with Indra-power he encompasses him. With an *Anuṣṭubh* he draws a line around: *Anuṣṭubh* is all the meters—encompassing, for complete attainment (*paryāpti*). In the middle with the *Anuṣṭubh*: speech indeed is *Anuṣṭubh*, therefore in the middle [of the body] we speak with speech. With the *Gāyatrī* first he draws a line around, then with the *Anuṣṭubh*, then with the *Triṣṭubh*: *Gāyatrī* is brilliance, *Anuṣṭubh* is the sacrifice, *Triṣṭubh* is Indra-power—verily on both sides he encompasses the sacrifice with brilliance and with Indra-power.
+He traces the boundary with a Gāyatrī verse. Gāyatrī is brilliance, so he encloses him in brilliance. He traces it with a Triṣṭubh verse. Triṣṭubh is power, so he encloses him in power. He traces it with an Anuṣṭubh verse. Anuṣṭubh encompasses all the metres. He uses it for completeness. The Anuṣṭubh comes in the middle. Anuṣṭubh is speech, so we speak from the middle of the body. He traces the boundary first with a Gāyatrī, then an Anuṣṭubh, then a Triṣṭubh. Gāyatrī is brilliance, Anuṣṭubh the sacrifice and Triṣṭubh power. He encloses the sacrifice on either side with brilliance and power.
 
 ### Explanation
 
@@ -211,7 +213,7 @@ Explains the order of the three enclosing lines: *Gāyatrī* (brilliance) first,
 
 ### Meaning
 
-(*aiva paśūn iti*, *gṛṇāti*, *hotar iti*, and twenty-seven [extra words] `|| 4 ||`.)
+The index for section 4 gives “right here,” “animals,” “he praises” and “O Hotṛ.” It counts twenty-seven additional words.
 
 ### Explanation
 
@@ -221,7 +223,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 4 (`5.21`–`5.25`)
 
 ### Meaning
 
-"At the impulse of the god Savitṛ..."—with this he digs, for impulsion; and moreover thereby he generates smoke. "You, O Agni, possessed of light, of fair aspect," he says: thereby he generates light. That Agni, when born, afflicted creatures with burning pain (*śuc*); him the gods appeased with a half-verse (*ardharcena*): "Auspicious to creatures, unharming," he says—verily he appeases him for creatures. With two [formulas] he digs, for firm standing. "You are the back of the waters,"—with this he brings the lotus leaf (*puṣkaraparṇa*)...
+“At the impulse of the god Savitṛ I dig you up.” With these words he digs, to set the work in motion. By this he also produces smoke. “You, Agni, full of light, of fair aspect,” he says. By this he produces light. At birth Agni afflicted creatures with burning pain. The gods soothed him with half a verse. “Kind to creatures, doing no harm,” he says. He soothes him for the creatures’ sake. He digs with two verses for stability. “You are the back of the waters.” With these words he brings a lotus leaf.
 
 ### Explanation
 
@@ -231,7 +233,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 4 (`5.21`–`5.25`)
 
 ### Meaning
 
-...forth. Truly this is the back of the waters, namely the lotus leaf: by its very form he brings it forth. With the lotus leaf he gathers [Agni]: the womb of Agni indeed is the lotus leaf—verily he gathers Agni together with his womb. With the black antelope skin he gathers [him]: the black antelope skin indeed is the sacrifice—verily with the sacrifice he gathers the sacrifice. If he were to gather [him] with the hide of domestic animals (*grāmyāṇāṃ paśūnām*), he would afflict domestic animals with burning pain; he gathers with the black antelope skin—verily on wild animals (*āraṇyān paśūn*)...
+The lotus leaf is the back of the waters. He brings it in its own true form. He gathers Agni with the lotus leaf. The lotus leaf is Agni’s womb. He gathers Agni with his womb. He gathers him with a black antelope skin. The black antelope skin is the sacrifice. With the sacrifice he gathers the sacrifice. If he gathered him with the hide of a domestic animal he would afflict domestic animals with burning pain. He gathers him with the black antelope skin, so it is the wild animals
 
 ### Explanation
 
@@ -241,7 +243,7 @@ Why a wild black antelope skin is used rather than cowhide or sheepskin: heat (*
 
 ### Meaning
 
-...he inflicts burning pain; therefore, though animals reproduce equally, wild animals are fewer, for they are seized by burning pain. He gathers [the clay] on the hairy side, for from that side it is fit for sacrifice (*medhya*). He spreads out both the black antelope skin and the lotus leaf: this [earth] is the black antelope skin, yonder [sky/waters] is the lotus leaf—verily by these two he encompasses him on both sides. Agni hid away from the gods; him Atharvan discovered. "Atharvan first churned you forth, O Agni"...
+he afflicts with burning pain. Hence, though animals breed at the same rate, wild animals are fewer, for burning pain afflicts them. He gathers him on the hairy side because that is the side fit for sacrifice. He spreads out the black antelope skin and the lotus leaf. This earth is the black antelope skin and yonder heaven the lotus leaf. With these two he encloses him on both sides. Agni hid from the gods. Atharvan discovered him. “Atharvan was the first to churn you out, Agni,”
 
 ### Explanation
 
@@ -251,17 +253,17 @@ Explains the folklore observation that wild game are scarcer than domestic lives
 
 ### Meaning
 
-...he says: by him who discovered him, by him indeed he gathers him. "You, O Agni, from out of the lotus," he says, for upon the lotus leaf he found him resting. "And you, O Dadhyañc the seer," he says: Dadhyañc Ātharvaṇa was full of brilliance (*tejasvin*)—verily he places brilliance in him. "And you, O Pāthya Vṛṣan," he says: what was already uttered before, that he praises after with a subsequent [stanza].
+he says. He gathers Agni through the very man who discovered him. “You, Agni, from the lotus,” he says, for Atharvan found him resting on a lotus leaf. “And you the seer Dadhyañc,” he says. Dadhyañc, son of Atharvan, was brilliant. Thus he puts brilliance into him. “And you Pāthya the bull,” he says. With the next verse he praises what was said before.
 
 ### Explanation
 
-Traces the mythic seers connected with Agni's recovery from the waters—Atharvan, his son Dadhyañc (renowned for fiery *tejas*), and Pāthya Vṛṣan—repeating the theme in the subsequent verse for emphasis.
+The verses recall the recovery of Agni through Atharvan, his son Dadhyañc and Pāthya. Each verse of praise takes up the preceding verse.
 
 ## 5.25
 
 ### Meaning
 
-With four [stanzas] he gathers [the clay]: four are the meters—verily with the meters [he gathers it]. With *Gāyatrī* stanzas for a *Brāhmaṇa*, for the *Brāhmaṇa* is of *Gāyatrī* nature; with *Triṣṭubh* stanzas for a *Rājanya*, for the *Rājanya* is of *Triṣṭubh* nature; for whomever he may desire, "May he become better!"—for him let him gather with both, placing brilliance (*tejas*) and Indra-power (*indriya*) united together in him. With eight he gathers: the *Gāyatrī* has eight syllables, and Agni is of *Gāyatrī* nature—so great as Agni is, him he gathers. "Sit down, O *Hotṛ*!" he says: verily he seats the deities for him; "Down, O *Hotṛ*!"—[he seats] men; "Sit down together!"—[he seats] birds. "Be born, O victorious one, in the forefront of the days!" he says: verily he generates gods and men seated together for him.
+He gathers him with four verses. There are four metres, so he gathers him with the metres. He uses Gāyatrī verses for a Brahmin, for the Brahmin belongs to Gāyatrī, and Triṣṭubh verses for a Rājanya, for the Rājanya belongs to Triṣṭubh. If he wishes of someone, “May he be better off,” he should gather with both kinds of verse. He puts brilliance and power together in him. He gathers with eight verses. Gāyatrī has eight syllables to a line and Agni belongs to Gāyatrī. He gathers Agni in his full extent. “Sit, Hotṛ,” he says, seating the gods for him. With “Down, the Hotṛ” he seats men and with “Sit together” the birds. “Be born victorious at the dawn of days,” he says. He brings forth gods and men seated together for him.
 
 ### Explanation
 
@@ -271,7 +273,7 @@ Specifies the varṇa-based meter choice (*Gāyatrī* for a *Brāhmaṇa*, *Tri�
 
 ### Meaning
 
-(*astu*, *anuṣṭub asi*, *sādayati*, *ārūḍhaḥ*, *patveti*, *garbham*, *asau*, *modadhvam*, and forty-two [extra words] `|| 5 ||`.)
+The index for section 5 gives “let it be,” “you are Anuṣṭubh,” “he sets down,” “mounted,” “let him speed,” “embryo,” “yonder” and “rejoice.” It counts forty-two additional words.
 
 ### Explanation
 
@@ -281,7 +283,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 5 (`5.27`–`5.36`)
 
 ### Meaning
 
-Cruel, as it were, is what he does to this [earth] when he digs [it]: he pours water [into the hole]; waters indeed are appeased (*śāntāḥ*)—verily with the appeased ones he appeases her burning pain. "May Vāyu Mātariśvan unite your..." he says: Vāyu indeed is breath (*prāṇa*)—verily with breath he unites her breath. "May Vāyu..." he says; therefore, stirred by Vāyu, rain rushes forth from the sky. "To that [Vāyu], O goddess, be *vaṣaṭ*!"...
+He does something cruel to this earth when he digs into her. He pours in water. The waters are calm, and with these calm waters he soothes her burning pain. “May Vāyu Mātariśvan join together for you,” he says. Vāyu is breath. With breath he restores her breath. “May Vāyu join for you,” he says. That is why rain comes rushing from heaven when the wind stirs it. “For him, goddess, and for you let there be vaṣaṭ,”
 
 ### Explanation
 
@@ -291,7 +293,7 @@ Cruel, as it were, is what he does to this [earth] when he digs [it]: he pours w
 
 ### Meaning
 
-..."to you," he says: six indeed are the seasons—verily in the seasons he places rain, therefore it rains in all seasons. If he were to utter *vaṣaṭ* [directly], the *rakṣases* would slay the sacrifice: "*vaṭ*," he says—cryptically (*parokṣam*) he utters *vaṣaṭ*; his *vaṣaṭkāra* does not become stale (*yātayāma*), nor do the *rakṣases* slay the sacrifice. "Well-born with light,"—with an *Anuṣṭubh* he ties [the bundle]: *Anuṣṭubh*...
+he says. There are six seasons. He places rain in the seasons. That is why it rains in every season. If he called out vaṣaṭ, demons would destroy the sacrifice. He says vaṭ, uttering vaṣaṭ indirectly. His vaṣaṭ call keeps its force and the demons do not destroy the sacrifice. “Well born together with light.” With this Anuṣṭubh verse he ties up the bundle. Anuṣṭubh
 
 ### Explanation
 
@@ -301,7 +303,7 @@ Substituting the shortened syllable *vaṭ* for the full *vaṣaṭ* protects th
 
 ### Meaning
 
-...is all the meters: the meters indeed are Agni's dear body—verily with his dear body he wraps him around; he becomes one who regularly obtains garments (*veduko vāsaḥ*) who knows thus. Bound by Varuṇa (*vāruṇa*) indeed is Agni when tied up: "Rise up, O lord of fair rites!" [and] "Upward, indeed, for our aid!"—with two *Sāvitra* stanzas he rises; impelled by Savitṛ, he releases upward his Varuṇic wrath (*varuṇameni*); with two, for firm standing. "Being born, you are the embryo"...
+comprises all the metres. The metres are Agni’s dear body. He wraps him in his own dear body. A man who knows this finds clothing readily. When tied up, Agni belongs to Varuṇa. “Rise up, performer of fair rites” and “Up now to our aid.” With these two verses to Savitṛ he rises. Impelled by Savitṛ, he lets the wrath of Varuṇa rise away from him. He uses two for stability. “Once born, you are the embryo
 
 ### Explanation
 
@@ -311,7 +313,7 @@ Tying up the clay bundle brings it under Varuṇa's binding power (*pāśa*); ri
 
 ### Meaning
 
-..."of the two worlds (*rodasyoḥ*)," he says: these two [heaven and earth] are the two worlds, and of them this Agni is the embryo—therefore he speaks thus. "O Agni, lovely, borne apart among plants," he says: when they bear him apart, then he becomes lovelier. "From the mothers, neighing aloud, you have gone forth," he says: plants indeed are his mothers—from them he causes him to stir forth. "Become firm, strong-limbed!"—with this he places [it] upon the ass (*gardabha*)...
+of the two worlds,” he says. Heaven and earth are the two worlds, and Agni is their embryo. That is why he says this. “Agni, lovely when distributed among the plants,” he says, for when they distribute him he becomes lovelier. “Crying aloud, you have gone forth from your mothers,” he says. The plants are his mothers and he moves him away from them. With “Stand firm, strong-limbed one” he sets him on the ass.
 
 ### Explanation
 
@@ -321,17 +323,17 @@ Agni in the clay is greeted as the cosmic child of Heaven and Earth and loaded o
 
 ### Meaning
 
-...verily he binds him together with this [verse] for steadiness (*stheman*). With an ass he gathers [him]: therefore the ass is the greatest burden-bearer among animals. With an ass he gathers [him]: therefore the ass, even on [poor/scanty?] grazing (*anāleśā*?), thrives more than other animals, for with it they gather the *arka* (food/fire). With an ass he gathers [him]: therefore the ass, though having double seed (*dviretāḥ*, capable of siring horses and mules), begets the smallest/fewest among animals, for Agni burns up its womb. Upon creatures indeed has he now mounted...
+With this verse he ties him fast for steadiness. He gathers him with an ass. That is why the ass bears the heaviest burdens of all animals. He gathers him with an ass. That is why even on scant fare the ass grows fatter than other animals, for with it they gather the sacred fire that is food. He gathers him with an ass. That is why the ass, though its seed is twofold, has the fewest offspring of all animals, for Agni burns its womb. Agni has now mounted living creatures.
 
 ### Explanation
 
-Three *aetiologies* of the donkey's traits derived from carrying the *ukhya* clay: its endurance under heavy loads, its ability to fatten on rough fodder, and its low fertility (supposedly scorched by Agni's heat).
+The passage traces the ass’s endurance, fatness and low fertility to its role in carrying the clay. The sense of *anāleśe*, rendered here as “on scant fare,” is uncertain.
 
 ## 5.32
 
 ### Meaning
 
-...he is apt to burn creatures with heat (*śuc*): "Be auspicious to creatures!" he says—verily he appeases him for creatures. "To the human [creatures], O Aṅgiras," he says: for human (*mānavyaḥ*) are the creatures. "Do not scorch heaven and earth, nor the midspace, nor the trees!" he says—verily he appeases him from these worlds. "Let the steed go forth, neighing aloud!" he says, for a steed (*vājin*) is he; "Brays the ass (*rāsabha*), flying!"...
+He may scorch creatures with his heat. “Be kind to creatures,” he says. He soothes him for the creatures’ sake. “To human beings, Aṅgiras,” he says, for these creatures descend from Manu. “Do not scorch heaven and earth, the middle air or the trees,” he says. He soothes him for these worlds. “Let the steed go forth crying aloud,” he says, for he is a steed. “Let the ass speed along braying,”
 
 ### Explanation
 
@@ -341,7 +343,7 @@ Pacifies Agni in transit so his heat harms neither humanity nor heaven, air, and
 
 ### Meaning
 
-...he says, for *rāsabha* ("brayer") is what the seers called him. "Bearing Agni of the clay," he says, for Agni indeed he bears. "May he not fall before his full lifespan!" he says: verily he places lifespan (*āyus*) in him—therefore the ass lives out its full lifespan, and therefore people fear when an ass dies before its lifespan. "The bull bearing the bull Agni," he says, for a bull is he, a bull is Agni; "the embryo of the waters,"...
+he says, for the seers called this animal *rāsabha*. “Bearing Agni of the loose earth,” he says, for he bears Agni. “May he not fall before his time,” he says. He puts life into him. That is why an ass lives out its full term and why people are afraid when an ass dies before its time. “The bull bearing Agni the bull,” he says, for the ass is a bull and Agni is a bull. “The embryo of the waters,
 
 ### Explanation
 
@@ -351,7 +353,7 @@ Explains the prayer *mā pādy āyuṣaḥ purā*—why donkeys are long-lived a
 
 ### Meaning
 
-..."oceanic (*samudriya*)," he says: for the embryo of the waters is this Agni. "O Agni, come for enjoyment (*vītaye*)!"—these two worlds indeed went apart; in that he says, "O Agni, come for enjoyment!" [it is] for the enjoyment/union (*vīti*) of these two worlds. Displaced indeed is he from his seat, not yet come to a resting-place; he now thinks upon the *Adhvaryu* and the sacrificer: "Truth (*ṛta*), reality (*satya*)," he says—this [earth] is *ṛta*, yonder [sky] is *satya*...
+sprung from the ocean,” he says, for Agni is the embryo of the waters. “Agni, come for enjoyment.” With these words the two worlds moved apart. When he says “Agni, come for enjoyment,” it is for the enjoyment of these two worlds. Agni has left his seat and has yet to reach a firm footing. He now turns his thoughts to the Adhvaryu and the sacrificer. “Sacred order, truth,” he says. This earth is sacred order and yonder heaven is truth.
 
 ### Explanation
 
@@ -361,7 +363,7 @@ Returning to the sacrificial ground, the priest stabilizes the uprooted clay-Agn
 
 ### Meaning
 
-...in these two he establishes him firmly; neither the *Adhvaryu* nor the sacrificer comes to harm. As Varuṇa indeed does he come toward the sacrificer—this Agni when tied up. "O plants, receive this Agni!" he says, for appeasement (*śānti*). "Casting away all distresses and hostilities," he says, for the smiting away of the *rakṣases*. "Sitting down, may he smite away our ill-will," he says, for firm standing. "O plants, rejoice"...
+He establishes him firmly in these two. Neither the Adhvaryu nor the sacrificer comes to harm. When tied up, Agni approaches the sacrificer as Varuṇa. “Plants, receive this Agni,” he says, for peace. “Scattering all distress and hostility,” he says, to drive away the demons. “As he sits down, may he strike ill will away from us,” he says, for stability. “Plants, rejoice at
 
 ### Explanation
 
@@ -371,7 +373,7 @@ Unloading the clay onto prepared plants at the sacrificial ground invokes the pl
 
 ### Meaning
 
-..."in him!" he says: plants indeed are Agni's allotted share—verily with them he causes him to thrive. "Rich in blossoms, rich in good fruits," he says: therefore plants bear fruit. "This your seasonal embryo has sat down in his ancient seat," he says: from whichever [plants] he caused him to stir forth, in those very ones he establishes him firmly. With two [stanzas] he brings him down, for firm standing.
+him,” he says. The plants are Agni’s allotted portion. With them he makes him prosper. “Full of flowers and rich in good fruit,” he says. That is why plants bear fruit. “This embryo of yours, born in due season, has settled in its ancient seat,” he says. He establishes him in the very plants from which he moved him. He lowers him with two verses for stability.
 
 ### Explanation
 
@@ -381,7 +383,7 @@ Closes *Anuvāka* 5: the plants' welcoming blessing accounts for why vegetation 
 
 ### Meaning
 
-(*tenaiva*, *lomabhiḥ*, *samete*, *abhicarataḥ*, and twenty-one [extra words] `|| 6 ||`.)
+The index for section 6 gives “by him,” “with hairs,” “the two brought together” and “for one practising sorcery.” It counts twenty-one additional words.
 
 ### Explanation
 
@@ -391,7 +393,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 6 (`5.38`–`5.41`)
 
 ### Meaning
 
-Bound by Varuṇa indeed is Agni when tied up: "With broadness (*vi pājasā*)..."—with this he unties [the bundle]; impelled by Savitṛ, he releases his Varuṇic wrath in every direction. He pours water [onto the clay]: waters indeed are appeased—verily with the appeased ones he appeases his burning pain. With three [formulas] he pours: threefold (*trivṛt*) indeed is Agni—so great as Agni is, his burning pain he appeases. "Mitra having mingled the earth," he says: Mitra indeed is the auspicious (*śiva*) among the gods—verily by him...
+When tied up, Agni belongs to Varuṇa. With “Apart, with force” he loosens the bundle. Impelled by Savitṛ, he disperses the wrath of Varuṇa in all directions. He pours in water. The waters are calm. With the calm waters he soothes Agni’s burning pain. He pours with three verses. Agni is threefold, so he soothes Agni’s burning pain in its full extent. “Mitra, having mixed the earth,” he says. Mitra is the kindly one among the gods. Through him
 
 ### Explanation
 
@@ -401,7 +403,7 @@ Bound by Varuṇa indeed is Agni when tied up: "With broadness (*vi pājasā*)..
 
 ### Meaning
 
-...he mingles him, for appeasement. If he were to mingle [the clay] with potsherds of domestic vessels, he would afflict domestic vessels with burning pain; he mingles it with potsherds from ruined/ancient sites (*armakapālaiḥ*)—these indeed are unfit for livelihood (*anupajīvanīya*), them alone he afflicts with burning pain. He mingles it with pebbles (*śarkarābhiḥ*), for steadiness, and also for auspiciousness (*śaṃtva*). He mingles it with goat's hair (*ajālomaiḥ*): this indeed is Agni's dear body, namely the goat—verily with his dear body he mingles him, and also with brilliance (*tejas*). With the hair of the black antelope skin...
+he mixes the clay to bring peace. If he mixed it with shards of household vessels he would afflict household vessels with burning pain. He mixes it with potsherds from ruins. No one depends on these for a living. It is these alone that he afflicts with burning pain. He mixes in pebbles to hold it together and to bring well-being. He mixes in goat hair. The she-goat is Agni’s dear body. Thus he mixes him with his own dear body and also with brilliance. He mixes in hair from the black antelope skin.
 
 ### Explanation
 
@@ -411,7 +413,7 @@ Details the tempers mixed into the potter's clay to make the *ukhā* crack-resis
 
 ### Meaning
 
-...he mingles [it]: the black antelope skin indeed is the sacrifice—verily with the sacrifice he mingles the sacrifice. "The Rudras having gathered the earth," he says: these deities first gathered him together—with them he gathers him. "You are the head of Makha," he says: Makha indeed is the sacrifice, and this is its head, namely the *ukhā*—therefore he speaks thus. "You are the two feet of the sacrifice," he says: for these two are the feet of the sacrifice...
+The black antelope skin is the sacrifice. He mixes sacrifice with sacrifice. “The Rudras, having gathered the earth,” he says. These gods first gathered him. He gathers him with their help. “You are the head of Makha,” he says. Makha is the sacrifice and the fire pan is its head. That is why he says this. “You are the two feet of the sacrifice,” he says, for these are its
 
 ### Explanation
 
@@ -421,7 +423,7 @@ Identifies the *ukhā* with the head of Makha (the sacrifice) and models its bas
 
 ### Meaning
 
-...and also for firm standing. With some [formulas] he draws [the clay] forward, with others he recites along, for pairing (*mithunatva*). He makes it of three tiers (*tryuddhi*): three are these worlds—for obtaining these worlds. With the meters he makes it: the meters indeed are vigor—verily with vigor he makes it. With a *yajus* he makes the rim/opening (*bila*), for distinction (*vyāvṛtti*). He makes it of such-and-such size, measured by Prajāpati, the mouth of the sacrifice. He makes it two-breasted (*dvistanā*) for the milking of heaven and earth, four-breasted (*catusstanā*) for the milking of cattle, eight-breasted (*aṣṭāstanā*) for the milking of the meters; nine-cornered (*navāśri*) should he make it for one practicing sorcery (*abhicarataḥ*)—having gathered a threefold *vajra*, he hurls it at his rival, to lay him low. "Having made her the great *ukhā*,"—with this he sets it down: verily in the deities he establishes it firmly.
+two feet. This also gives stability. With some formulas he draws the clay forward and with others he recites over it, forming a pair. He makes three tiers to gain the three worlds. He makes the pan with the metres. The metres are vigour, so he makes it with vigour. He makes the opening with a prose formula to distinguish it. He makes it this large, measured by Prajāpati, the mouth of the sacrifice. He makes it with two breasts to milk heaven and earth, with four to milk livestock, with eight to milk the metres. For one practising sorcery he should make it with nine corners. He assembles a threefold thunderbolt and hurls it at his rival to strike him down. With “Having made the great fire pan, she…” he sets it down. He establishes it among the gods.
 
 ### Explanation
 
@@ -431,7 +433,7 @@ Describes shaping the *ukhā* in three superimposed clay coils (representing ear
 
 ### Meaning
 
-(*āha*, *devānāṃ vai*, *patnīḥ*, *pṛṇaiṣā*, and six [extra words] `|| 7 ||`.)
+The index for section 7 gives “he says,” “indeed of the gods,” “wives,” “fill” and “this one.” It counts six additional words.
 
 ### Explanation
 
@@ -441,7 +443,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 7 (`5.43`–`5.46`)
 
 ### Meaning
 
-With seven [formulas] he fumigates [the *ukhā*]: seven indeed are the breaths in the head; this is the head of the sacrifice, namely the *ukhā*—verily in the head of the sacrifice he places the breaths, therefore there are seven breaths in the head. He fumigates it with horse-dung (*aśvaśaka*): the horse pertains to Prajāpati (*prājāpatya*), so that it may share the same womb. "Let Aditi [dig] you," he says: this [earth] is Aditi—verily with Aditi he digs in Aditi, so as not to wound her, for one's own self does not injure one's own self. "The wives of the gods [place] you," he says: the wives of the gods...
+He fumigates it with seven formulas. There are seven breaths in the head. The fire pan is the head of the sacrifice. He puts the breaths in the head of the sacrifice. Hence there are seven breaths in the head. He fumigates it with horse dung. The horse belongs to Prajāpati. This gives them a common origin. “Aditi digs you,” he says. This earth is Aditi. With Aditi he digs into Aditi to avoid hurting her, for one does not hurt one’s own. “The wives of the gods place you,” he says. The wives of the gods
 
 ### Explanation
 
@@ -451,7 +453,7 @@ With seven [formulas] he fumigates [the *ukhā*]: seven indeed are the breaths i
 
 ### Meaning
 
-...first made this [pan]—with them he places it. "The *Dhiṣaṇās* [kindle] you," he says: the *Dhiṣaṇās* indeed are branches of knowledge (*vidyāḥ*)—verily with branches of knowledge he kindles it. "The *Gnās* [heat] you," he says: the *Gnās* indeed are the meters—verily with the meters he heats it. "The *Varūtrīs* [cook] you," he says: the *Varūtrīs* indeed are the *Hotrā* invocations—verily with the *Hotrās* he cooks it. "The *Janayas* [cook] you," he says: the wives of the gods indeed are the *Janayas*...
+first made this pan. He sets it down with their help. “The Dhiṣaṇās kindle fire around you,” he says. The Dhiṣaṇās are branches of knowledge. With knowledge he kindles fire around it. “The divine women heat you,” he says. The divine women are the metres. With the metres he heats it. “The protectresses fire you,” he says. The protectresses are the priestly invocations. With these invocations he fires it. “The wives fire you,” he says. The wives are those of the gods.
 
 ### Explanation
 
@@ -461,17 +463,17 @@ Links the successive groups of female divine powers (*Devānāṃ Patnīḥ*, *D
 
 ### Meaning
 
-...with them he cooks it. With six [formulas] he cooks it: six indeed are the seasons—verily with the seasons he cooks it. "Twice let them cook!" he says: therefore twice in the year the crop ripens. Bound by Varuṇa is the *ukhā* when kindled; it emerges pertaining to Mitra (*maitrī*), for appeasement. "Let the god Savitṛ lift you out!" he says: impelled by Savitṛ, he lifts it out with sacred formula (*brahman*) and the deities. "Unfalling, O earth, fill the regions and quarters!"...
+With them he fires it. He fires it with six formulas. There are six seasons, so he fires it with the seasons. He says “Let them fire it” twice. That is why crops ripen twice a year. When fire is kindled around the pan it belongs to Varuṇa. He approaches it with a verse to Mitra to bring peace. “May the god Savitṛ lift you out,” he says. Impelled by Savitṛ, he lifts it out with sacred speech and the gods. “Without falling, earth, fill the regions and the quarters,”
 
 ### Explanation
 
-Firing the *ukhā* with six verses mirrors the six seasons, and repeating "cook twice" accounts for the double annual harvest (winter and monsoon crops). The newly baked pan passes from Varuṇa's peril to Mitra's peace when lifted out at Savitṛ's impulse.
+The six formulas correspond to the six seasons. Repeating *pacantu*, “let them fire it,” twice accounts for the two harvests in a year. The verse to Mitra brings peace before the pan is lifted out.
 
 ## 5.46
 
 ### Meaning
 
-...he says: therefore Agni shines forth along all the quarters. "Arise, become lofty; stand upright, steadfast!" he says, for firm standing. An *asura* vessel (*asuryaṃ pātram*) is an unanointed/unpierced (*anācchṛṇṇa*) one; he anoints/saturates (*ā cchṛṇatti*) it—he makes it belong to the gods (*devatrā*). With goat's milk (*ajakṣīra*) he saturates it: highest indeed is this milk, namely goat's milk—verily with the highest milk he saturates it. With a *yajus*, for distinction; with the meters he saturates it: with the meters indeed this [pan] is made—verily with the meters he saturates the meters.
+he says. That is why Agni shines out in every direction. “Rise, grow tall, stand upright and firm,” he says, for stability. An uncoated vessel belongs to the Asuras. He coats it, placing it among the gods. He coats it with goat’s milk. Goat’s milk is the finest milk, so he coats it with the finest milk. He uses a prose formula to distinguish it. He coats it with the metres. The metres went into the making of this pan, so he coats the metres with the metres.
 
 ### Explanation
 
@@ -481,7 +483,7 @@ Unpainted or unseasoned earthenware is associated with the *asuras*; quenching a
 
 ### Meaning
 
-(*yāvanto 'sya*, *mukhataḥ*, *cityasya*, *vardhayati*, *ādityaḥ*, and twenty-eight [extra words] `|| 8 ||`.)
+The index for section 8 gives “as many as his,” “at the outset,” “of the fire altar,” “he increases” and “the sun.” It counts twenty-eight additional words.
 
 ### Explanation
 
@@ -491,7 +493,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 8 (`5.48`–`5.53`)
 
 ### Meaning
 
-With twenty-one *māṣa* beans he goes for a human head (*puruṣaśīrṣa*): impure (*amedhya*) are *māṣa* beans, impure is a human head—verily by the impure having bought off its impurity, having made it pure (*medhya*), he brings it. There are twenty-one: twenty-onefold is man (*puruṣa*)—for obtaining the man. Truly destitute of breaths and impure is this, namely a human head: he sets it down upon a sevenfold-pierced anthill-mound (*valmīkavapā*)—seven indeed are the breaths in the head; verily he endows it with breaths, for purity. So many...
+With twenty-one black gram beans he goes to fetch a human head. Black gram is impure and a human head is impure. With impure things he buys off its impurity, makes it fit for sacrifice and carries it away. There are twenty-one beans. Man is twenty-onefold. This is to secure the man. A human head is deprived of breaths and unfit for sacrifice. He sets it against the top of an anthill pierced in seven places. There are seven breaths in the head. He endows it with breaths so that it may be fit for sacrifice. Over all who
 
 ### Explanation
 
@@ -501,27 +503,27 @@ With twenty-one *māṣa* beans he goes for a human head (*puruṣaśīrṣa*): 
 
 ### Meaning
 
-...indeed as are akin to death (*mṛtyubandhavaḥ*), over them Yama attained overlordship: he sings around [it] with *Yama-gāthās*—verily from Yama he appropriates it. With three he sings around: three are these worlds—verily from these worlds he appropriates it; therefore one should not give to a singer, for by a *gāthā* one appropriates that. He offers animals to the Fires (*Agnibhyaḥ*): fires indeed are desires (*kāmāḥ*)—verily he secures desires. If he were not to offer animals, unsecured would his...
+are kin to death Yama gained lordship. He sings songs of Yama around the head. He takes it away from Yama himself. He sings three songs around it. There are three worlds, so he takes it from these worlds. That is why one should give nothing to a singer, for a song takes it away. He takes animals for sacrifice to the fires. The fires are desires. He secures his desires. If he took no animals for sacrifice, his
 
 ### Explanation
 
-Singing three *Yama-gāthās* redeems the skull from Yama's jurisdiction (prompting a side rule against paying professional *gāthā*-singers, since singing takes rather than earns). Then the five *paśu* victims (or their substitutes) are consecrated for the five fires so their heads may be placed in the altar.
+The songs transfer the head out of Yama’s power. From the power ascribed to song the text draws a rule against giving to a singer. It then turns to the animals taken for the fires.
 
 ## 5.50
 
 ### Meaning
 
-...animals be; if he were to release them after merely carrying fire around them (*paryagnikṛta*), he would cause havoc to the sacrifice; if he were to complete [all five] (*saṃsthāpayet*), the heads would become stale (*yātayāma*). In that he offers the animals, thereby he secures the animals; in that he releases them after carrying fire around them, [it is] for the non-staleness of the heads. With a *Prājāpatya* [victim] he brings [the animal rite] to completion: Prajāpati indeed is the sacrifice—verily in the sacrifice he establishes the sacrifice. Prajāpati emitted creatures; he deemed himself emptied out; he beheld these *Āprī* [stanzas]—by them indeed from the front...
+livestock would remain unsecured. If he let the animals go after circling them with fire, he would ruin the sacrifice. If he completed the rite with them, their heads would lose their potency. By taking the animals for sacrifice he secures livestock. He releases them after circling them with fire to keep the heads fresh. He completes the rite with the victim for Prajāpati. Prajāpati is the sacrifice. He establishes the sacrifice in the sacrifice itself. Prajāpati created living beings and thought himself emptied out. He saw these Āprī verses. With them, beginning at the front,
 
 ### Explanation
 
-Resolves a liturgical dilemma: all five animals are consecrated so their heads remain ritually valid, yet only one (*Prājāpatya* he-goat, or the horse/human substitute protocol) is actually brought to full sacrificial completion while the wild or other consecrated victims are released after *paryagnikaraṇa*. This transitions to the *Āprī* verses of Prajāpati.
+The rite requires both securing the animals and preserving the potency of their heads. The text distinguishes the animals released after the fire passes round them from the victim for Prajāpati with which the rite concludes.
 
 ## 5.51
 
 ### Meaning
 
-...he gratified himself. In that these *Āprī* [stanzas] are used, Prajāpati indeed is the sacrifice—verily with them he gratifies the sacrifice from the front. They are of unmeasured meters (*aparimitachandasaḥ*): unmeasured is Prajāpati—for obtaining Prajāpati. Deficient and redundant (*ūnātirikta*), paired, for procreation. *Lomaśa* ("hairy/fleecy") by name is this meter: Prajāpati's cattle are hairy (*lomaśāḥ*)—verily he secures cattle. All forms indeed are these: all forms are made in the piled fire-altar (*agnau citye*), therefore these belong to the piled fire-altar.
+he satisfied himself. That is why these Āprī verses are used. Prajāpati is the sacrifice. With these verses he satisfies the sacrifice at the outset. Their metres are unmeasured. Prajāpati is unmeasured. This is to attain Prajāpati. The short and overlong verses form pairs for procreation. This metre is called Lomaśa, “hairy.” Prajāpati’s cattle are hairy, so he secures cattle. These verses take every form. Every form is fashioned in the fire altar under construction. That is why these verses belong to that altar.
 
 ### Explanation
 
@@ -531,7 +533,7 @@ Explains the special *Āprī* verses (*Kāṇḍa* 4.1.8 / `5.68`–`5.71`) used
 
 ### Meaning
 
-He recites twenty-one *Sāmidhenī* (kindling) verses: twenty-onefold indeed is brilliance (*ruc*)—he attains brilliance, and also firm standing, for twenty-one is firm standing. [Or] he recites twenty-four: twenty-four are the half-months, the year; the year is Agni Vaiśvānara—visibly indeed he secures Vaiśvānara. He recites them in forward order (*parācīḥ*): forward-going, as it were, is the heavenly world. "May the years, O Agni, the seasons increase you!" he says: with the years he increases Agni...
+He recites twenty-one kindling verses. The twenty-onefold chant is brilliance. He gains brilliance and also firm footing, for the twenty-onefold chant is a foundation. Or he recites twenty-four. The twenty-four half-months make a year. The year is Agni Vaiśvānara. He secures Vaiśvānara directly. He recites the verses in forward order, for heaven lies ahead, as it were. “May the years and seasons make you grow, Agni,” he says. With the years he makes Agni grow,
 
 ### Explanation
 
@@ -541,7 +543,7 @@ Discusses the number of kindling verses (*Sāmidhenīs*)—21 for *pratiṣṭh�
 
 ### Meaning
 
-...with the seasons, the year. "Shine forth upon all the regions of the earth!" he says: therefore Agni shines forth along all the quarters. "Drive away, O Aśvins, death from this one!" he says: verily he thrusts death away from him. "Up out of darkness," he says: darkness indeed is evil (*pāpman*)—verily he smites evil away from him. "We have come to the highest light," he says: yonder sun (*āditya*) indeed is the highest light—verily he attains union (*sāyujya*) with the sun. Neither the year stands still, nor does his prosperity stand still, for whom these are performed. He recites one containing "light" (*jyotiṣmatī*) as the last: verily he places light above him, for looking out upon the heavenly world.
+and with the seasons the year. “Shine over all the regions of earth,” he says. That is why Agni shines out in all directions. “May the Aśvins drive death back from him,” he says. He drives death away from him. “Up out of the darkness we…” he says. Darkness is evil. He strikes evil away from him. “We have reached the highest light,” he says. The highest light is the sun up there. He attains union with the sun. The year never stands still, and neither does the prosperity of the man for whom these rites are performed. He recites a verse mentioning light last. He sets light above him so that he may see the heavenly world.
 
 ### Explanation
 
@@ -551,7 +553,7 @@ Concludes *Anuvāka* 8 by commenting on the closing *Sāmidhenī* stanzas (*Ṛg
 
 ### Meaning
 
-(*prajāpatiḥ*, *ṛcchet*, *svām eva*, *annam*, *tejasā*, and thirty-four [extra words] `|| 9 ||`.)
+The index for section 9 gives “Prajāpati,” “he might meet,” “his very own,” “food” and “with brilliance.” It counts thirty-four additional words.
 
 ### Explanation
 
@@ -561,7 +563,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 9 (`5.55`–`5.60`)
 
 ### Meaning
 
-With six [stanzas] he consecrates (*dīkṣayati*) him: six indeed are the seasons—verily with the seasons he consecrates him. With seven he consecrates him: seven are the meters—verily with the meters he consecrates him. With "Of the all-knowing god Savitṛ," an *Anuṣṭubh* as the last, he offers: speech indeed is *Anuṣṭubh*, therefore among the breaths speech is the highest. From one syllable the first quarter-verse (*pada*) is unobtained (*anāpta*, deficient by one syllable): therefore whatever of speech is unattained, on that men subsist. With a full [stanza] he offers: full, as it were, is Prajāpati...
+He consecrates him with six verses. There are six seasons, so he consecrates him with the seasons. He consecrates him with seven verses. There are seven metres, so he consecrates him with the metres. He offers last with the Anuṣṭubh beginning “All… of the god who guides.” Anuṣṭubh is speech. That is why speech is the highest of the breaths. The first quarter of the verse falls one syllable short. Hence people live on what remains unattained in speech. He offers with a full verse. Prajāpati is full, as it were.
 
 ### Explanation
 
@@ -571,7 +573,7 @@ With six [stanzas] he consecrates (*dīkṣayati*) him: six indeed are the seaso
 
 ### Meaning
 
-...for obtaining Prajāpati. With a deficient [stanza] he offers: from the deficient indeed Prajāpati emitted creatures—for the emission of creatures. If he were to place [the *ukhā*] on the flame (*arciṣi*), he would secure what has already been (*bhūtam*); if on the embers (*aṅgāreṣu*), what is to be (*bhaviṣyat*): he places it on the embers—verily he secures what is to be, for what is to be is greater than what has been. With two [stanzas] he places it: two-footed is the sacrificer, for firm standing. By sacred formula (*brahman*) and *yajus* indeed is this gathered, namely the *ukhā*; if it were to break, he would come to ruin...
+This is to attain Prajāpati. He offers with a deficient verse, for Prajāpati created beings from a deficiency. This is to bring creatures into being. If he set the fire pan on the flame he would secure the past, if on the embers, the future. He sets it on the embers. He secures the future, for what is to come is greater than what has been. He sets it on with two verses. The sacrificer has two feet. This gives stability. The fire pan has been prepared with sacred speech and a sacrificial formula. If it broke, harm would befall
 
 ### Explanation
 
@@ -581,17 +583,17 @@ Explains both why the *ukhā* is set over glowing embers (representing future ab
 
 ### Meaning
 
-...the sacrificer, and his sacrifice would be destroyed. "O Mitra, heat this *ukhā*!" he says: Mitra indeed is *brahman*—verily in *brahman* he establishes it firmly; the sacrificer does not come to ruin, nor is his sacrifice destroyed. If it should break, let him mingle [clay] with those very potsherds: that is the expiation (*prāyaścitti*) therefrom. One whose prosperity has departed (*gataśrī*), having churned [new fire], should deposit it therein: he has already come into being (*bhūta*)—he approaches his own...
+the sacrificer and his sacrifice would be destroyed. “Mitra, heat this fire pan,” he says. Mitra is sacred speech, so he establishes it in sacred speech. The sacrificer comes to no harm and his sacrifice is not destroyed. If the pan should break, he should mix the very same potsherds into the clay. That is the expiation. For a man who has attained prosperity he should kindle fire by friction and place it in the pan. This man has already prospered. He approaches his own
 
 ### Explanation
 
-Mitra's formula stabilizes the *ukhā* against breakage; if it still breaks, its own sherds are re-kneaded into a replacement. Next, the text distinguishes how fire is placed in the *ukhā* depending on the patron's status: someone seeking to recover lost fortune uses newly churned fire.
+The same pieces of the broken pan go into the new one. The expression *gataśrī* is understood here as one who has attained prosperity, in keeping with the description *bhūta* and the next case of a person still seeking prosperity.
 
 ## 5.58
 
 ### Meaning
 
-...deity. Whoever is desirous of prosperity (*bhūtikāma*), whatever [fire] originates from the *ukhā* itself [via the embers/spontaneous ignition?], let that alone be his: from that indeed he comes into being; this indeed is by name the Self-Born (*svayambhū*)—he prospers indeed. Whomever he may desire, "May I generate a rival for him!"—having brought [fire] from elsewhere, let him deposit it for him: visibly indeed he generates a rival for him. From a frying-pan (*ambarīṣa*) let him deposit it for one desirous of food: in a frying-pan indeed food is borne—verily he secures food together with its womb...
+deity. For a man who desires prosperity, let his fire be the one that springs from the pan itself. From this the fire comes into being. It is called the Self-born. The man prospers. If he wishes of someone, “May I raise up a rival against him,” he should fetch fire from elsewhere and place it in the pan for him. He directly raises up a rival against him. For one who desires food he should put in fire from a roasting pan. A roasting pan holds food. He secures food with its source.
 
 ### Explanation
 
@@ -601,7 +603,7 @@ Prescribes distinct sources of fire for the *ukhā*: fire generated directly on 
 
 ### Meaning
 
-...he secures. He deposits *muñja* grass [inside the *ukhā*]: *muñja* indeed is vigor (*ūrj*)—verily he adds vigor to him. Agni hid away from the gods; he entered the *krumuka* wood: he deposits *krumuka* [kindling]—whatever of him was deposited there, that he secures. He moistens it with ghee (*ājya*): this indeed is Agni's dear abode (*dhāma*), namely ghee—verily with his dear abode he causes him to thrive, and also with brilliance (*tejas*).
+He puts in muñja grass. Muñja is nourishment, so he supplies him with nourishment as well. Agni hid from the gods and entered the krumuka tree. He puts in krumuka wood and secures the part of Agni lodged there. He mixes it with ghee. Ghee is Agni’s dear abode. He endows him with his dear abode and with brilliance too.
 
 ### Explanation
 
@@ -611,7 +613,7 @@ Details the kindling placed inside the *ukhā*: *muñja* grass (for *ūrj*), *kr
 
 ### Meaning
 
-He puts on [kindling] of *vikaṅkata* wood: verily he secures splendor (*bhā*). He puts on [kindling] of *śamī* wood, for appeasement (*śānti*). "Sit down in the lap of this mother!"—with three [stanzas] he worships [Agni] when born: three are these worlds—verily in these worlds he finds recognition (*āvida*); and also he places the breaths in himself.
+He adds a stick of vikaṅkata wood and secures radiance. He adds a stick of śamī wood for peace. “Sit in the lap of this mother.” With three verses he pays homage to the newborn Agni. There are three worlds. He gains recognition in these worlds and also puts the breaths in himself.
 
 ### Explanation
 
@@ -621,7 +623,7 @@ Closes *Anuvāka* 9 with *vikaṅkata* (*bhā*, luster) and *śamī* (*śānti*,
 
 ### Meaning
 
-(*rakṣāṃsi*, *audumbarī*, *ādityaḥ*, *udyatya*, *sañ*, and twenty-four [extra words] `|| 10 ||`.)
+The index for section 10 gives “demons,” “of fig wood,” “the sun,” “having lifted” and “together.” It counts twenty-four additional words.
 
 ### Explanation
 
@@ -631,7 +633,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 10 (`5.62`–`5.66`
 
 ### Meaning
 
-Formerly indeed Agni did not burn what was not cut with an axe (*aparaśuvṛkṇa*); that the seer sweetened for him right at the performance (*prayoge*): "O Agni, whatsoever [sticks]..."—with this he puts on a kindling-stick; verily he sweetens for him even what is not cut with an axe—everything tastes sweet to him who knows thus. He puts on [a stick] of *udumbara* wood: *udumbara* indeed is vigor (*ūrj*)—verily he adds vigor to him. Prajāpati emitted Agni; him, when emitted, the *rakṣases*...
+Agni once refused to burn wood uncut by an axe. The seer Prayoga himself made it savoury for him. With “Agni, whatever sticks…” he adds a stick of fuel. He makes wood uncut by an axe savoury for him. Everything tastes good to a man who knows this. He adds a stick of udumbara wood. Udumbara is nourishment, so he supplies him with nourishment as well. Prajāpati created Agni. As soon as he was created, demons
 
 ### Explanation
 
@@ -641,7 +643,7 @@ Formerly indeed Agni did not burn what was not cut with an axe (*aparaśuvṛk�
 
 ### Meaning
 
-...sought to slay: he beheld this *rakṣas*-slaying [formula], and by it indeed he smote away the *rakṣases*. In that the *rakṣas*-slaying [formula] is used, thereby he smites away the *rakṣases* from Agni when born. He puts on [a stick] of *aśvattha* wood: *aśvattha* indeed among trees is rival-overcoming (*sapatnasāha*)—for victory. He puts on [a stick] of *vikaṅkata* wood: verily he secures splendor (*bhā*). He puts on [a stick] of *śamī* wood, for appeasement. "Sharpened is my *brahman*," [and] "Raise up their two arms!"—the last two of *udumbara* wood...
+sought to kill him. He saw this demon-slaying formula and drove the demons away with it. By using the demon-slaying formula he drives the demons away from the newborn Agni. He adds a stick of holy fig wood. Among trees the holy fig overcomes rivals. This is for victory. He adds a stick of vikaṅkata wood and secures radiance. He adds a stick of śamī wood for peace. “My sacred power is sharpened” and “I raised their arms.” For the last two sticks of udumbara wood
 
 ### Explanation
 
@@ -651,7 +653,7 @@ Assigns symbolic wood types (*udumbara* = vigor, *aśvattha* = conquest, *vika�
 
 ### Meaning
 
-...he causes [the sacrificer] to recite: verily with *brahman* he sharpens *kṣatra*, and with *kṣatra*, *brahman*; therefore a *Brāhmaṇa* who has a *Rājanya* excels another *Brāhmaṇa*, and therefore a *Rājanya* who has a *Brāhmaṇa* excels another *Rājanya*. Death indeed is this, namely Agni; immortality (*amṛta*) is gold: he hangs a gold disc (*rukma*) within [around his neck]—verily he places immortality between himself and death. It has twenty-one studs (*ekaviṃśatinirbādha*): twenty-one indeed are the worlds of the gods—twelve months, five seasons, these three worlds, and yonder sun...
+he has the sacrificer recite these words. With sacred power he sharpens royal power and with royal power he sharpens sacred power. Hence a Brahmin allied with a nobleman excels another Brahmin, and a nobleman allied with a Brahmin excels another nobleman. Agni is death and gold is immortality. He wears a gold disc on the inside. He puts immortality between himself and death. The disc has twenty-one studs. There are twenty-one worlds of the gods, the twelve months, five seasons, these three worlds and yonder sun
 
 ### Explanation
 
@@ -661,7 +663,7 @@ States the classic Vedic interdependence of priestly power (*brahman*) and royal
 
 ### Meaning
 
-...as the twenty-first. So many indeed are the worlds of the gods—from them he shuts out his rival. By means of studs/repellers (*nirbādhaiḥ*) the gods put the *asuras* in a state of repulsion (*nirbādhe*): that is the repeller-nature of the repellers—he becomes repellent (*nirbādhī*) and puts his rivals in a state of repulsion. With a *Sāvitrī* [stanza] he puts it on, for impulsion. "Night and Dawn,"—with the next [stanza] he lifts [the *ukhā*] up with day and night. "The gods upheld Agni, bestower of wealth," he says: the gods bestowing wealth indeed are the breaths—having lifted him up with day and night...
+as the twenty-first. Such is the number of the gods’ worlds. He shuts his rival out of them. With the studs the gods pressed back the Asuras. That is how the studs came to have the power to repel. He gains this power and presses back his rivals. He puts the disc on with a verse to Savitṛ to set the work in motion. “Night and Dawn.” With the next verse he lifts Agni with day and night. “The gods, givers of wealth, upheld Agni,” he says. The gods who give wealth are the breaths. Having lifted him with day and night,
 
 ### Explanation
 
@@ -671,7 +673,7 @@ Interprets the twenty-one bosses (*nirbādha*) through a pun on *nir-bādh* ("to
 
 ### Meaning
 
-...he upholds him with the breaths. Seated he puts it on: therefore seated creatures are born. The black antelope skin is on top: gold is brilliance (*tejas*), the black antelope skin is *brahman*—verily on both sides he encompasses him with brilliance and with *brahman*. The sling (*śikya*) has six cords (*ṣaḍudyāma*): six indeed are the seasons—verily with the seasons he lifts him up; if it has twelve cords, with the year indeed. It is made of *muñja* grass: *muñja* indeed is vigor (*ūrj*)—verily with vigor he causes him to thrive. "You are the fair-winged Garutman!"—with this he gazes upon it: verily he declares this form and greatness of his. "Go to heaven, fly to the sky!" he says: verily he makes him go to the heavenly world.
+he supports him with the breaths. He puts it on while seated. That is why creatures are born seated. The black antelope skin goes on top. Gold is brilliance and the black antelope skin is sacred power. He encloses him on either side with brilliance and sacred power. The sling has six cords. There are six seasons, so he lifts him with the seasons. If there are twelve cords, he lifts him with the year. The sling is made of muñja grass. Muñja is nourishment. He endows him with nourishment. “You are Garutmat, the fair-winged bird.” With these words he looks down at him and declares his form and greatness. “Go to heaven, fly to the world of light,” he says. He sends him to the heavenly world.
 
 ### Explanation
 
@@ -681,7 +683,7 @@ Closes *Anuvāka* 10: wearing the gold disc below and the antelope skin above, s
 
 ### Meaning
 
-(*agniṣṭvā*, *vām*, *aśvaḥ*, and forty-two [extra words] `|| 11 ||`.)
+The index for section 11 gives “Agni, you,” “of you two” and “horse.” It counts forty-two additional words.
 
 ### Explanation
 
@@ -691,7 +693,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 1, *Anuvāka* 11 (`5.68`–`5.71`
 
 ### Meaning
 
-Kindled, anointing the storehouse of thoughts, pouring forth honeyed ghee, O Agni—a steed bearing the steed, O *Jātavedas*, carry him to the dear gathering-place of the gods! Anointing with ghee along the paths leading to the gods, let the knowing steed go unto the gods! Let the seven regions attend upon you; bestow *svadhā* (self-strength/oblation) upon this sacrificer! Praiseworthy are you and adorable, O steed; swift are you and fit for sacrifice, O courser (*sapte*)! Agni...
+Kindled Agni, anointing the storehouse of thoughts and pouring out honeyed ghee, Jātavedas, a steed bearing the steed, bring him to the gods’ dear gathering place. Anointing with ghee the paths that lead to the gods, knowing them well, may the steed reach the gods. Courser, may the quarters follow you. Give this sacrificer his own sustenance. Steed, you deserve praise and homage. Courser, you are swift and fit for sacrifice. May Agni
 
 ### Explanation
 
@@ -701,17 +703,17 @@ Kindled, anointing the storehouse of thoughts, pouring forth honeyed ghee, O Agn
 
 ### Meaning
 
-...in concord with the Vasus and the gods, let *Jātavedas* carry you, the pleased conveyer! The strewn *barhis* grass, rejoicing in the fair strewing, wide and broad, spreading over the earth—yoked with the gods, may Aditi in concord, making it soft (*syona*), place [us] in well-being! These auspicious, all-formed [doors], opening apart with their leaves/wings on high—lofty, adorning their openings—may the divine Doors be easy of passage! Moving between Mitra and Varuṇa, both consenting to the mouth of sacrifices, Night and Dawn, you two...
+Jātavedas, of one mind with the divine Vasus, carry you, the contented bearer. The grass is strewn, a fair bed, wide and broad, spreading over the earth. May Aditi delight in it, joined in accord with the gods, make it comfortable and set it in a fortunate place. These blessed Doors of yours, of many forms, open wide with their wings raised. Tall, their frames shining, may the divine Doors give easy passage. Night and Dawn, moving between Mitra and Varuṇa, going together towards the mouth of the sacrifices, you two
 
 ### Explanation
 
-Continues the *Aśvamedha Āprī* series through the *Iḍ* (or *Narāśaṃsa*), *Barhis*, *Devīr Dvāraḥ* (Divine Doors), and *Uṣāsānaktā* (Night and Dawn) stanzas.
+The hymn passes from the horse to the sacred grass, the divine Doors and the two figures of Night and Dawn. The readings “fair bed” for *suṣṭarīmā* and “frames” for *kavaṣaḥ* are uncertain.
 
 ## 5.70
 
 ### Meaning
 
-...fair-decked in gold, fair-crafted, I seat here in the womb of truth (*ṛta*)! First of you two, with one chariot, golden, two gods looking upon all beings—I have gratified the two instigators, measuring out, the two *Hotṛs* pointing out the light by their direction! With the Ādityas may Bhāratī desire our sacrifice; may Sarasvatī together with the Rudras favor us! O Iḍā, invoked in concord with the Vasus, O goddesses, place our sacrifice among the immortals! Tvaṣṭṛ begot the hero desirous of the gods; from Tvaṣṭṛ is born the swift steed, the courser...
+adorned with gold and finely fashioned, I seat here in the womb of sacred order. I have satisfied you two foremost gods, golden, sharing a chariot and surveying all the worlds, the two Hotṛs who measure out the impulses and point the way to the light. May Bhāratī with the Ādityas desire our sacrifice. May Sarasvatī with the Rudras help us. Iḍā is invoked in accord with the Vasus. Goddesses, place our sacrifice among the immortals. Tvaṣṭṛ begot the hero who longs for the gods. From Tvaṣṭṛ the swift racing horse was born.
 
 ### Explanation
 
@@ -721,7 +723,7 @@ Continues through the *Daivyau Hotārau* (Divine *Hotṛ* priests), *Tisro Devī
 
 ### Meaning
 
-...Tvaṣṭṛ begot this entire universe: sacrifice here, O *Hotṛ*, to the maker of much! Let the horse, self-anointed with ghee, go by itself unto the gods' abode in due season! Let the Tree (*Vanaspati*, sacrificial post), knowing the world of the gods, carry the oblations sweetened by Agni! Growing great by Prajāpati's austerity (*tapas*), immediately upon birth you received the sacrifice, O Agni: with the oblation consecrated by *svāhā*, going in front, proceed—let the *Sādhya* gods eat the oblation!
+Tvaṣṭṛ begot this whole world. Hotṛ, worship the maker of so much here. Anointed with ghee, may the horse himself go to the gods’ abode in due season. May the lord of trees, knowing the gods’ world, carry the offerings made savoury by Agni. Growing strong through Prajāpati’s austerity, you took up the sacrifice as soon as you were born, Agni. Go ahead with the oblation offered with the cry of svāhā. Let the Sādhya gods eat the offering.
 
 ### Explanation
 
@@ -731,17 +733,17 @@ Completes the *Āprī* hymn with the *Vanaspati* (sacrificial post) and *Svāhā
 
 ### Meaning
 
-(*viṣṇumukhā*, *annapate*, *yāvatī*, *vi vai*, *puruṣamātreṇa*, *agne tava śravaḥ*, *brahma jajñānam*, *svayamātṛṇṇām*, *eṣāṃ vai paśuḥ*, *gāyatrī*, *kas tvā*, twelve [anuvākas?] `|| 12 ||`; *viṣṇumukhā*, *apacitimān*, *vi vā etau*, *agne tava*, *svayamātṛṇṇā*, *viṣūcīnāni*, *gāyatrī*, sixty-four [`pañcikās`?] `|| 64 ||`; *viṣṇumukhāḥ ... tanuve bhuvat* `||`; Hariḥ Om; let this be an offering to Śrī Kṛṣṇa!)
+The index of twelve sections gives “led by Viṣṇu,” “lord of food,” “as extensive as,” “indeed apart,” “by the measure of a man,” “Agni, your fame,” “sacred power at birth,” “the naturally perforated brick,” “indeed the animal of these,” “Gāyatrī” and “who, you.” The markers for sixty-four groups are “led by Viṣṇu,” “honoured,” “these two apart,” “Agni, your,” “the naturally perforated brick,” “pointing apart” and “Gāyatrī.” The lesson runs from “led by Viṣṇu” to “may it be for the body.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
-Traditional *Prapāṭhaka*-level *koṣṭhaka* summary (placed here in the Wikisource edition at the boundary between *Prapāṭhakas* 1 and 2, indexing the twelve *anuvākas* of *Prapāṭhaka* 2 and their sixty-four *pañcikās* from *viṣṇumukhā* through *tanuve bhuvat*), followed by the scribal benediction.
+The index introduces the second lesson. It records twelve sections and sixty-four groups. The opening words and the markers for groups are separate lists. The final invocation dedicates the work to Śrī Kṛṣṇa.
 
 ## 5.73
 
 ### Meaning
 
-(*sṛṣṭaḥ*, *abhy etayā*, *bhavati*, *sadvatī*, *upatiṣṭhate*, and forty-two [extra words] `|| 1 ||`.)
+The index for section 1 gives “created,” “towards, with this one,” “he becomes,” “a verse containing ‘being’” and “he worships.” It counts forty-two additional words.
 
 ### Explanation
 
@@ -751,7 +753,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 1 (`5.74`–`5.80`)
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 1: Headed by Viṣṇu (*viṣṇumukhāḥ*), the gods by means of the meters conquered these worlds unconquerably (*anapajayyam*). When he strides the strides of Viṣṇu (*viṣṇukramān*), having become Viṣṇu himself, the sacrificer by means of the meters conquers these worlds unconquerably. "You are Viṣṇu's stride, slayer of rivals," he says: *Gāyatrī* is the earth, *Triṣṭubh* is the midspace, *Jagatī* is heaven, *Anuṣṭubh* is the quarters—verily by the meters he conquers these worlds in due order (*yathāpūrvam*). Prajāpati emitted Agni; he, emitted from him...
+With Viṣṇu at their head, the gods won these worlds by means of the metres and could never lose them again. When the sacrificer takes Viṣṇu’s strides he becomes Viṣṇu himself and wins these worlds for good by means of the metres. “You are Viṣṇu’s stride, slayer of foes,” he says. Earth is Gāyatrī, the middle air belongs to Triṣṭubh, heaven to Jagatī and the quarters to Anuṣṭubh. With the metres he wins these worlds in their proper order. Prajāpati created Agni. Once created, Agni
 
 ### Explanation
 
@@ -761,17 +763,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 1 (`5.74`–`5.80`)
 
 ### Meaning
 
-...went away facing away (*parāṅ*). Him he followed with this [verse], "He neighed (*akrandat*)"—by it indeed he secured Agni's dear abode (*dhāma*). In that he recites this after, verily by it he secures Agni's dear abode. Truly apt to be burned up facing away is he who strides the strides of Viṣṇu: with four [stanzas] he turns around—four are the meters; the meters indeed are Agni's dear body—toward his dear body...
+went away from him. Prajāpati followed him with the verse “He cried out.” With it he secured Agni’s dear abode. When he recites this verse he secures Agni’s dear abode. The man who takes Viṣṇu’s strides risks burning up as he faces away. He turns back with four verses. There are four metres. The metres are Agni’s dear body. Towards that dear body of his
 
 ### Explanation
 
-After striding northward/eastward as Viṣṇu, the sacrificer recites *akrandat* to capture Agni's presence and turns back with four metrical stanzas so the dangerous forward momentum of the strides does not consume him.
+The sacrificer follows the departing Agni with the verse beginning *akrandat*. He then turns back towards Agni’s body, identified with the four metres.
 
 ## 5.76
 
 ### Meaning
 
-...he turns around. To the right (*dakṣiṇā*) he turns around: he turns around following his own vigor, therefore the right side of the self is more vigorous; and also he turns around following the course (*āvṛt*) of the sun. Varuṇa seized Śunaḥśepa Ājīgarti; he beheld this *Vāruṇī* [stanza], and by it indeed he released himself from Varuṇa's noose. Varuṇa indeed seizes him who puts on the *ukhā*: "Loosen the highest noose, O Varuṇa, from us!" he says—verily by this [verse] himself...
+he turns. He turns to the right, following his own strength. That is why the right half of the body is stronger. In turning he also follows the course of the sun. Varuṇa seized Śunaḥśepa, son of Ajīgarta. Śunaḥśepa saw this verse to Varuṇa and with it freed himself from Varuṇa’s noose. Varuṇa seizes the man who puts on the fire pan. “Lift the highest noose from us, Varuṇa,” he says. With this verse he frees himself
 
 ### Explanation
 
@@ -781,7 +783,7 @@ Explains both turning clockwise (sunwise, strengthening the right side) and reci
 
 ### Meaning
 
-...he releases from Varuṇa's noose. "Hither I have brought you," he says, for he brings him hither. "Stand firm, unwavering!" he says, for firm standing. "Let all the clans (*viśaḥ*) desire you!" he says: verily he causes him to thrive with the people/clans. "In this one establish royal dominion (*rāṣṭram*)!" he says: verily he makes royal dominion steadfast in him. Whomever he desires, "May he become the royal dominion!"—on him let him meditate with his mind, and he becomes the royal dominion indeed.
+from Varuṇa’s noose. “I have brought you here,” he says, for he brings him here. “Stand firm and unwavering,” he says, for stability. “Let all the clans desire you,” he says. He endows him with a people. “Establish dominion in this man,” he says, making dominion secure in him. If he wishes of someone, “May he embody dominion,” he should picture him in his mind. That man comes to embody dominion.
 
 ### Explanation
 
@@ -791,7 +793,7 @@ Interprets the enthronement mantras spoken when placing the *ukhā* down, confer
 
 ### Meaning
 
-"Lofty in the forefront of the dawns he stood upright," he says: verily he makes him foremost among his equals (*samānānām*). "Having come out from darkness," he says: verily he smites darkness away from him. "With light he has come," he says: verily he places light in him. With four [stanzas] he sets [the *ukhā*] down: four are the meters—verily with the meters [he sets it down], with an *Aticchandas* ("hyper-meter") as the last: the pinnacle (*varṣma*) indeed of the meters is the *Aticchandas*—verily he makes him the pinnacle among his equals. Containing "being" (*sadvatī*)...
+“Tall at the forefront of the dawns he stood upright,” he says, making him foremost among his equals. “Having emerged from darkness,” he says, striking darkness away from him. “He has come with light,” he says, putting light in him. He sets him down with four verses. There are four metres, so he sets him down with the metres. The last verse is an Aticchandas. Aticchandas is the peak of the metres, so he sets him at the peak among his equals. The verse contains the word *sat*,
 
 ### Explanation
 
@@ -801,7 +803,7 @@ Setting the *ukhā* down on its seat concludes with an *Aticchandas* stanza (hav
 
 ### Meaning
 
-...it is: verily it brings him to reality (*sattvam*). With the *Vātsapra* [hymn] he worships [Agni]: by this indeed Vatsaprī Bhālandana secured Agni's dear abode—verily by this he secures Agni's dear abode. It consists of eleven [stanzas]: singly (*ekadhā*) he places vigor in the sacrificer. By the *stoma* indeed the gods thrived in this world, by the meters in yonder world: this indeed is the form of a *stoma*, as it were, namely the *Vātsapra*—in that he worships with the *Vātsapra*...
+“being.” He brings him to full being. He worships with the Vātsapra hymn. With this hymn Vatsaprī, son of Bhalandana, secured Agni’s dear abode. With it he too secures Agni’s dear abode. It has eleven verses. He puts strength into the sacrificer in a single act. The gods prospered in this world by means of the chant and in yonder world by means of the metres. The Vātsapra hymn has something of the form of a chant. When he worships with the Vātsapra hymn,
 
 ### Explanation
 
@@ -811,7 +813,7 @@ Introduces the *Vātsapra* adoration (eleven stanzas seen by the seer Vatsaprī 
 
 ### Meaning
 
-...by that he conquers this world; in that he strides the strides of Viṣṇu, by them he conquers yonder world. On the previous day he strides forward; on the next day he worships: therefore in active journeying (*yoga*) is the mind of some people, in settled peace (*kṣema*) that of others; therefore the wanderer (*yāyāvara*) rules over the settled one (*kṣemya*), and therefore the wanderer settles upon the settled one. He makes fists (*muṣṭī karoti*), he restrains speech, for the upholding (*dhṛti*) of the sacrifice.
+he wins this world by it. When he takes Viṣṇu’s strides, he wins yonder world by them. He strides forward on the first day and worships on the next. That is why some people set their minds on travelling and others on a settled life. That is why the wanderer rules over the settled man and why he takes up residence on the settled man’s land. He clenches his fists and restrains his speech to hold the sacrifice firm.
 
 ### Explanation
 
@@ -821,7 +823,7 @@ Alternating the *Viṣṇukrama* strides (dynamic expedition, *yoga*) and *Vāts
 
 ### Meaning
 
-(*vai*, *viśve devāḥ*, *jyotiṣmān*, *apacitatamau*, *trivṛd vā*, *ādityāḥ*, and forty-two [extra words] `|| 2 ||`.)
+The index for section 2 gives “indeed,” “all the gods,” “full of light,” “the two most honoured,” “indeed threefold” and “Ādityas.” It counts forty-two additional words.
 
 ### Explanation
 
@@ -831,7 +833,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 2 (`5.82`–`5.87`)
 
 ### Meaning
 
-"O lord of food, give us of food!" he says: Agni indeed is the lord of food—verily he gives him food. "Free from disease, invigorating," he says: "free from wasting sickness (*ayakṣma*)," that is what he says. "Further the giver; place vigor (*ūrja*) in our two-footed and four-footed!" he says: verily he invokes this blessing. "Upward [let] all the gods [lift] you," he says: all the gods (*viśve devāḥ*) indeed are the breaths...
+“Lord of food, give us a share of food,” he says. Agni is the lord of food. He gives him food. “Free from disease, full of vigour,” he says. He means “free from wasting sickness.” “Bring the giver safely across. Give nourishment to our two-footed and four-footed creatures,” he says, invoking this blessing. “May all the gods lift you up,” he says. All the gods are the breaths.
 
 ### Explanation
 
@@ -841,7 +843,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 2 (`5.82`–`5.87`)
 
 ### Meaning
 
-...with the breaths he lifts him up. "O Agni, let them bear [you] with thoughts," he says: for whichever thought he lifts him up, with that he causes him to thrive. With four [stanzas] he sets [it] down: four are the meters—verily with the meters [he sets it down], with an *Aticchandas* as the last: the pinnacle indeed of the meters is the *Aticchandas*—verily he makes him the pinnacle among his equals. Containing "being" (*sadvatī*) it is: verily it brings him to reality (*sattvam*). "Go forth, O Agni, possessed of light!"...
+He lifts him with the breaths. “Agni, may they carry you with their thoughts,” he says. He endows him with the very purpose for which he lifts him. He sets him down with four verses. There are four metres, so he sets him down with the metres. The last verse is an Aticchandas. Aticchandas is the peak of the metres, so he sets him at the peak among his equals. The verse contains the word *sat*, “being.” He brings him to full being. “Go forth, Agni, full of light,”
 
 ### Explanation
 
@@ -851,7 +853,7 @@ Repeats the four-verse seating structure (ending in *sadvatī Aticchandas*) befo
 
 ### Meaning
 
-...he says: verily he places light in him. With his body indeed he injures whomever he injures: "Do not injure creatures with your body!" he says—verily he appeases him for creatures. The *rakṣases* indeed follow this sacrifice when the cart (*anas*) moves out: "He neighed (*akrandat*)"—he recites after, for the smiting away of the *rakṣases*. They convey him on a cart: verily he places honor (*apaciti*) in him—therefore one who owns a cart (*anasvī*) and one who owns a chariot (*rathī*) are the most honored of guests...
+he says, putting light in him. Whoever he harms, he harms with his body. “Do not harm creatures with your body,” he says. He soothes him for the creatures’ sake. Demons follow the sacrifice when he sends the cart out. He recites “He cried out” to drive off the demons. They carry him in a cart. He confers honour on him. That is why a man with a cart and a man with a chariot are the two most honoured guests.
 
 ### Explanation
 
@@ -861,7 +863,7 @@ Protects the moving procession with the *akrandat* stanza and connects conveying
 
 ### Meaning
 
-...he becomes honored who knows thus. "Serve Agni with a kindling-stick!"—at the halting-place (*avasite*) he puts on a kindling-stick drenched in ghee: just as hospitality with melted butter is performed for a guest who has arrived, just like that is this. With a *Gāyatrī* for a *Brāhmaṇa*, for the *Brāhmaṇa* is of *Gāyatrī* nature; with a *Triṣṭubh* for a *Rājanya*, for the *Rājanya* is of *Triṣṭubh* nature. He causes the ashes (*bhasma*) to enter the waters: having its womb in the waters (*apsuyoni*) indeed is Agni—verily he makes him go to his own womb. With three [stanzas] he causes [them] to enter: threefold (*trivṛt*) indeed is...
+A man who knows this gains honour. “Serve Agni with a stick of fuel.” At the stopping place he adds a stick soaked in ghee, just as one offers hospitality with melted butter to a guest on his arrival. He uses a Gāyatrī verse for a Brahmin because the Brahmin belongs to Gāyatrī, and a Triṣṭubh for a Rājanya because the Rājanya belongs to Triṣṭubh. He puts the ashes into the waters. Agni has his womb in the waters, so he takes him to his own womb. He puts the ashes in with three verses. Agni is threefold.
 
 ### Explanation
 
@@ -871,7 +873,7 @@ At the end of the journey, Agni is welcomed like an honored guest with a ghee-so
 
 ### Meaning
 
-...Agni: so great as Agni is, him he brings to firm standing. Truly he casts Agni away who causes the ashes to enter the waters: with two [stanzas] containing "light" (*jyotiṣmatībhyām*) he deposits [or takes up a portion of ashes/embers]—verily he places light in him; with two, for firm standing. Truly he casts offspring and cattle away who causes the ashes to enter the waters: "Again with vigor, together with wealth,"—with this he comes back up; verily he places offspring and cattle in himself. "Again let the Ādityas,...
+He brings Agni in his full extent to a firm footing. Whoever puts the ashes into water casts Agni away. He sets them down with two verses mentioning light. He puts light into him and uses two verses for stability. Whoever puts the ashes into water casts away offspring and cattle. “Again with nourishment, together with wealth.” With these words he comes up again. He puts offspring and cattle into himself. “May the Ādityas,
 
 ### Explanation
 
@@ -881,7 +883,7 @@ Throwing the ashes into water risks extinguishing prosperity along with them; th
 
 ### Meaning
 
-...Rudras, and Vasus kindle you!" he says: these deities first kindled him—with them he kindles him. "Awake! Be aware (*bodhā sa bodhi*)!"—with this he worships [him]: verily he awakens him—therefore after sleeping, creatures awaken. According to each one's station (*yathāsthānam*) he worships: therefore according to each one's station, cattle come back and attend [the homestead].
+the Rudras and the Vasus kindle you again,” he says. These deities first kindled him, and with them he kindles him. With “Awake, be aware” he worships him. He wakes him up. That is why creatures wake after sleeping. He worships each in its own place. That is why cattle return each to its own place and stand there.
 
 ### Explanation
 
@@ -891,7 +893,7 @@ Closes *Anuvāka* 2 by rekindling the *Ukhya* fire in the *śālā* and explaini
 
 ### Meaning
 
-(*adhyavasāyayati*, *hy etat*, *viśvāmitrasya*, *ādadhata*, *dve*, *lokasya*, *lokeṣu*, and forty-seven [extra words] `|| 3 ||`.)
+The index for section 3 gives “he makes settle,” “for this,” “of Viśvāmitra,” “they laid down,” “two,” “of the world” and “in the worlds.” It counts forty-seven additional words.
 
 ### Explanation
 
@@ -901,7 +903,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 3 (`5.89`–`5.95`)
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 3: So great as the earth is, over it Yama attained overlordship; whoever piles the fire-altar without begging the place of divine sacrifice (*devayajana*) from Yama, piles it for Yama. "Go away (*apeta*)!"—with this he causes [the *asuras*/spirits] to depart and establishes [the sacrificer]: having begged the place of divine sacrifice from Yama, he piles Agni for himself. Seeking an uninjured spot (*anāmṛtam*) on this [earth] with an arrow-tip, the gods did not find it; they beheld this *yajus*, "Go away!"—in that he establishes [him] with it...
+Yama gained lordship over the whole extent of the earth. A man who builds the fire altar without asking Yama for a place on earth to sacrifice to the gods builds it for Yama. With “Go away” he has the sacrificer settle there. He asks Yama himself for sacrificial ground on earth and builds the altar for himself. The gods sought an untouched spot on earth even the size of an arrow point and could find none. They saw the formula “Go away.” When he has the sacrificer settle there with this formula,
 
 ### Explanation
 
@@ -911,7 +913,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 3 (`5.89`–`5.95`)
 
 ### Meaning
 
-...on an uninjured spot indeed he piles Agni. He digs up [the site]: whatever of it is impure, that he smites away. He sprinkles water, for appeasement (*śānti*). He pours down sand (*sikatā*): this indeed is the form of Agni Vaiśvānara—verily by form he secures Vaiśvānara. He pours down saline earth (*ūṣa*): nourishment indeed and procreation is this, namely saline earth—verily in nourishment and procreation he piles Agni; and also [for] concord (*saṃjñāna*), for concord indeed is this...
+he builds Agni’s altar on untouched ground. He digs it up, striking away whatever is unfit for sacrifice there. He sprinkles water for peace. He scatters sand. This is the form of Agni Vaiśvānara. Through his form he secures Vaiśvānara. He scatters saline earth. Saline earth is nourishment and procreation. He builds Agni’s altar in nourishment and procreation and also in a meeting place, for saline earth is a meeting place
 
 ### Explanation
 
@@ -921,17 +923,17 @@ Describes preparing the *Gārhapatya* foundation: hoeing away impurity, sprinkli
 
 ### Meaning
 
-...of cattle, namely saline earth. Heaven and earth were together; as they went apart, they said, "Let what is fit for sacrifice (*yajñiyam*) belong to us in common!" What was fit for sacrifice in yonder [heaven], that they placed in this [earth]—that became saline earth (*ūṣāḥ*); what was fit for sacrifice in this [earth], that they placed in yonder [sky]—that is that black [mark] on the moon. Pouring down saline earth, let him meditate on yonder [moon]: verily in the sacrificial essence of heaven and earth he piles Agni. "This is that Agni"—a hymn of Viśvāmitra...
+for cattle. Heaven and earth were once together. As they parted they said, “Let us share what is fit for sacrifice.” Heaven placed in earth what was fit for sacrifice in heaven. It became saline earth. Earth placed in heaven what was fit for sacrifice on earth. That is the dark mark on the moon. As he scatters saline earth he should think of that mark. He builds Agni’s altar in the sacrificial portion of heaven and earth. “This is that Agni” is Viśvāmitra’s
 
 ### Explanation
 
-Gives a striking myth for saline soil (*ūṣa*) and the dark spots on the moon: when heaven and earth separated, they exchanged their sacrificial essence, depositing celestial essence on earth as *ūṣa* and terrestrial essence in the moon.
+Heaven and earth exchange the portions of themselves fit for sacrifice. The result of the exchange can be seen both in saline soil and on the moon.
 
 ## 5.92
 
 ### Meaning
 
-...is used: by this indeed Viśvāmitra secured Agni's dear abode—verily by this he secures Agni's dear abode. By means of the meters the gods went to the heavenly world: he lays four [bricks] pointing eastward—four are the meters; verily by the meters the sacrificer goes to the heavenly world. Of them going to the heavenly world, the quarters collapsed together (*samavlīyanta*); they laid two in front facing together (*samīcī*), and two...
+hymn. With it Viśvāmitra secured Agni’s dear abode. With it he too secures Agni’s dear abode. The gods went to heaven by means of the metres. He lays down four bricks facing east. There are four metres, so the sacrificer goes to heaven by the metres. As the gods went to heaven the quarters collapsed together. They laid two bricks facing one another in front and two
 
 ### Explanation
 
@@ -941,7 +943,7 @@ Begins laying the twenty-one bricks of the *Gārhapatya* hearth: four eastern br
 
 ### Meaning
 
-...behind facing together: by them indeed they made the quarters firm. In that he lays two in front facing together and two behind facing together, [it is] for holding the quarters apart (*vidhṛti*); and also cattle are the meters—verily he places cattle united together for him. He lays eight: eight-syllabled is the *Gāyatrī*, and Agni is of *Gāyatrī* nature—so great as Agni is, him he piles. He lays eight: eight-syllabled is the *Gāyatrī*, and the *Gāyatrī* knows the heavenly world directly (*añjasā*)—for the recognition (*prajñāti*) of the heavenly world.
+facing one another behind. With these they made the quarters firm. He lays two facing one another in front and two facing one another behind to hold the quarters apart. The metres are also cattle. He brings the cattle together for him. He lays eight bricks. Gāyatrī has eight syllables to a line and Agni belongs to Gāyatrī. He builds Agni in his full extent. He lays eight bricks. Gāyatrī has eight syllables to a line and knows the direct way to heaven. This is to recognise the heavenly world.
 
 ### Explanation
 
@@ -951,7 +953,7 @@ Explains the eight central *Gārhapatya* bricks (4 eastern + 2 front-facing + 2 
 
 ### Meaning
 
-He lays thirteen *Lokampṛṇā* ("space-filling") bricks: they amount to twenty-one. Firm standing (*pratiṣṭhā*) indeed is twenty-one, firm standing is the *Gārhapatya*—verily along the firm standing of the twenty-onefold [stoma] he stands firm in the *Gārhapatya*; he stands firm having piled Agni who knows thus. One should pile a five-layered [altar] (*pañcacitīka*) when piling for the first time: fivefold (*pāṅkta*) is the sacrifice, fivefold are cattle—verily he secures the sacrifice and cattle. One should pile a three-layered [altar] when piling for the second time: three are these worlds—verily in these worlds...
+He lays thirteen space-filling bricks. They bring the total to twenty-one. The twenty-onefold chant is a foundation and the household fire is a foundation. With the household fire as his support he stands firm on the foundation of the twenty-onefold chant. A man who knows this stands firm once he has built Agni’s altar. The first time he builds it he should make five layers. The sacrifice is fivefold and so are cattle. He secures both sacrifice and cattle. The second time he should make three layers. There are three worlds. In these worlds
 
 ### Explanation
 
@@ -961,7 +963,7 @@ Eight main bricks plus thirteen *Lokampṛṇā* fillers complete the 21-brick *
 
 ### Meaning
 
-...he stands firm. One should pile a one-layered [altar] when piling for the third time: single (*ekadhā*) indeed is the heavenly world—by a single turn (*ekavṛtā*) he goes to the heavenly world. He covers [the bricks] with loose earth (*purīṣa*): therefore the bone covered with flesh does not become afflicted with bad skin (*duścarmā*) in him who knows thus. There are five layers, and with five [spreadings of] loose earth he covers them—they amount to ten: ten-syllabled is the *Virāj*, food is the *Virāj*—verily in the *Virāj*, in food-eating, he stands firm.
+he stands firm. The third time he should make one layer. Heaven is one. In one turn he reaches heaven. He covers the bricks with loose earth. That is why flesh covers bone. A man who knows this does not suffer from bad skin. There are five layers and he covers them with five layers of loose earth. They make ten. Virāj has ten syllables. Virāj is food. He stands firm in Virāj, in the enjoyment of food.
 
 ### Explanation
 
@@ -971,7 +973,7 @@ Concludes *Anuvāka* 3 by explaining the five *purīṣa* soil-fillings over the
 
 ### Meaning
 
-(*ṛtubhiḥ*, *eṣā*, *parācīḥ*, *upa*, and forty-eight [extra words] `|| 4 ||`.)
+The index for section 4 gives “with the seasons,” “this one,” “facing away” and “down.” It counts forty-eight additional words.
 
 ### Explanation
 
@@ -981,7 +983,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 4 (`5.97`–`5.100`
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 4: Truly these two are mutually hostile—the fire that was before [the *Gārhapatya*] and that which is in the *ukhā*. "Unite!"—with four [stanzas] he pours [the *Ukhya* fire] together [into the *Gārhapatya*]: four are the meters; the meters indeed are Agni's dear body—verily with his dear body he reconciles the two. "Unite!" he says: therefore *kṣatra* unites with *brahman*; in that having poured them together he carries [fire] out (*viharati*), therefore *kṣatra* separates from *brahman*. With the seasons...
+These two fires hate each other, the fire already there and the one in the pan. With four verses beginning “Come together” he pours the two together. There are four metres. The metres are Agni’s dear body. With his dear body he reconciles the two. “Come together,” he says. That is why royal power joins with sacred power. He separates the fires after pouring them together. That is why royal power parts from sacred power. With the seasons
 
 ### Explanation
 
@@ -991,7 +993,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 4 (`5.97`–`5.100`
 
 ### Meaning
 
-...indeed they consecrate him; having released him with the seasons—with "As a mother her son, earth of the clay"—having consecrated him with the seasons, he releases him with the seasons. With the *Vaiśvānarī* [stanza] he takes up the sling (*śikya*): verily he sweetens it. There are three black *Nairṛtī* [bricks] baked with husks (*tuṣapakvāḥ*): this indeed is Nirṛti's share, namely husks; Nirṛti's form is black—verily by form he buys off (*niravadayate*) Nirṛti. They go to this [southwestern] quarter: this...
+they consecrate him and with the seasons he must be released. “As a mother her son, earth, him of the loose soil,” he says. Having consecrated him with the seasons he releases him with the seasons. With a verse to Vaiśvānara he takes up the sling and makes it pleasing. The three bricks for Nirṛti are black and fired with husks. Husks are Nirṛti’s share and black is her colour. He buys off Nirṛti through her own form. They go in this direction. This
 
 ### Explanation
 
@@ -1001,17 +1003,17 @@ Releasing the *ukhā* sling with the seasonal earth-mother verse ends the *dīk�
 
 ### Meaning
 
-...indeed is Nirṛti's quarter—verily in her own quarter he buys off Nirṛti. In a natural cleft (*svakṛta iriṇa*) he lays them—or in a fissure (*pradara*): this indeed is Nirṛti's seat—verily in her own seat he buys off Nirṛti. He lays the sling [and net/straps] upon them: Nirṛti's indeed is the noose (*pāśa*)—visibly indeed he releases him from Nirṛti's noose. Three he lays: threefold (*tredhāvihita*) indeed is man—so great as man is, from him he sacrifices away Nirṛti. Facing away (*parācīḥ*)...
+is Nirṛti’s quarter. He buys off Nirṛti in her own quarter. He lays the bricks in a naturally barren patch or in a cleft. This is Nirṛti’s dwelling. He buys her off in her own dwelling. He lays the sling over the bricks. The noose belongs to Nirṛti. He frees him directly from Nirṛti’s noose. He lays three bricks. Man is divided into three parts. By sacrifice he removes Nirṛti from the whole man. He lays them facing away.
 
 ### Explanation
 
-Depositing the three black bricks and the *ukhā* sling into a natural ground fissure in the southwest places Nirṛti's share directly in her own barren abode, freeing the threefold human body (mind, speech, breath; or three *dhātus*) from her noose.
+A barren patch or a cleft in the ground is Nirṛti’s own dwelling. The three bricks correspond to the threefold human being. The passage does not name the three parts.
 
 ## 5.100
 
 ### Meaning
 
-...he lays them: facing away he thrusts Nirṛti from him. Without looking back (*apratīkṣam*) they return, for shutting out Nirṛti. Having cleansed themselves (*mārjayitvā*), they worship [the fire], for purity (*medhyatva*). They worship the *Gārhapatya*: having moved in Nirṛti's world, purified they return to the world of the gods. With one [stanza] they worship: singly (*ekadhā*) they place vigor in the sacrificer. "He who brings to rest, who gathers treasures," he says: treasure (*vasu*) indeed is offspring and cattle—verily he causes him to thrive with offspring and cattle.
+He drives Nirṛti away from him with her face turned away. They return without looking back to shut out Nirṛti. They purify themselves and worship to become fit for sacrifice. They worship the household fire. Having passed through Nirṛti’s world, they return purified to the world of the gods. They worship with a single verse and put strength into the sacrificer in a single act. “He who brings to rest and gathers treasures,” he says. Offspring and cattle are wealth. They endow him with offspring and cattle.
 
 ### Explanation
 
@@ -1021,7 +1023,7 @@ Closes *Anuvāka* 4: just as in funerary or apotropaic rites, the participants t
 
 ### Meaning
 
-(*ca*, *bhavati*, *etāvad vai*, *puruṣe vīryam*, *yat kṛṣṭam*, *ca*, *akṛṣṭaṃ ca*, *dik*, *sītā*, *agnicit*, *ava*, and twenty-five [extra words] `|| 5 ||`.)
+The index for section 5 gives “and,” “it is,” “indeed this much,” “strength in a man,” “what is ploughed and unploughed,” “direction,” “furrow,” “fire altar builder” and “down.” It counts twenty-five additional words.
 
 ### Explanation
 
@@ -1031,7 +1033,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 5 (`5.102`–`5.107
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 5: With the measure of a man (*puruṣamātreṇa*) he measures out [the fire-altar]: by the sacrifice indeed is man measured—verily with the joints/measure of the sacrifice (*yajñaparuṣā*) he measures it out. So tall as a man is with uplifted arms, so great [the *puruṣa* measure] is: so great indeed is the vigor in a man—verily with vigor he measures it out. It is winged (*pakṣī*): for one without wings cannot fly. By an ell (*aratni*) the two wings are longer: therefore birds (*vayāṃsi*) have power/reach in their wings (*pakṣapravayāṃsi*). A fathom (*vyāma*) wide are the two wings and the tail: so great indeed is the vigor in a man...
+He measures out the altar by the measure of a man. Man is measured by the sacrifice. He measures the altar with a joint of the sacrifice itself. The measure is the height of a man with arms raised. That is the extent of a man’s strength, so he measures it with strength. It has wings, for a wingless creature cannot fly. The wings are each a cubit longer. That is why birds have their reach in their wings. Each wing and the tail measure one span of the outstretched arms. That is the extent of a man’s strength.
 
 ### Explanation
 
@@ -1041,7 +1043,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 5 (`5.102`–`5.107
 
 ### Meaning
 
-...measured by vigor. With a bamboo (*veṇu*) he measures out: pertaining to Agni is the bamboo, so that it may share the same womb. With a *yajus* he yokes [the plow]; with a *yajus* he plows, for distinction (*vyāvṛtti*). With a six-ox team (*ṣaḍgava*) he plows: six indeed are the seasons—verily with the seasons he plows it; if with a twelve-ox team, with the year indeed. This [earth] feared excessive burning (*atidāha*) from Agni; she beheld this double [ground]—plowed and unplowed (*kṛṣṭaṃ cākṛṣṭaṃ ca*); therefore indeed he did not burn her excessively, in that there is plowed and unplowed [ground]...
+The altar is measured by strength. He measures it out with bamboo. Bamboo belongs to Agni. This gives them a common origin. He yokes with a sacrificial formula and ploughs with a sacrificial formula to distinguish the two acts. He ploughs with six oxen. There are six seasons, so he ploughs it with the seasons. If he uses twelve oxen he ploughs with the year. This earth feared that Agni would burn her through. She saw this twofold arrangement of ploughed and unploughed ground. Then he did not burn her through. Having both ploughed and unploughed ground
 
 ### Explanation
 
@@ -1051,17 +1053,17 @@ Plowing the altar's body (*ātman*) with a six- or twelve-ox plow leaves the win
 
 ### Meaning
 
-...for her non-excessive-burning. "Double indeed is he able to bear Agni," they say—in that there is plowed and unplowed [ground], for the bearing (*udyati*) of Agni. So many indeed are the animals, both two-footed and four-footed: if he were to release them [the oxen] toward the east, he would deliver them over to Rudra; if toward the south, he would shake them down to the *Pitṛs* (fathers); if toward the west, the *rakṣases* would slay them; he releases them toward the north—this indeed is the appeased (*śāntā*) quarter of gods and men...
+keeps her from burning through. “A double layer can support Agni,” they say. He leaves both ploughed and unploughed ground to support Agni. All animals fall into two kinds, two-footed and four-footed. If he released the oxen eastwards he would hand them over to Rudra. If southwards, he would shake them down to the Fathers. If westwards, demons would kill them. He releases them northwards. This is the peaceful quarter of gods and men.
 
 ### Explanation
 
-Prescribes releasing the plow-oxen toward the north (associated with peace and divine/human welfare) rather than east (Rudra), south (ancestors), or west (demons).
+The twofold support for Agni is understood here as the combination of ploughed and unploughed ground. The next instruction directs the plough team north, the peaceful quarter.
 
 ## 5.105
 
 ### Meaning
 
-...along that [quarter] he releases them; and also indeed he releases them along this [upward/solar] quarter: yonder sun (*āditya*) indeed is breath (*prāṇa*)—along breath he releases them. To the right (*dakṣiṇā*) they turn around: they turn around following their own vigor, therefore the right side of the self is more vigorous; and also they turn around following the course of the sun. Therefore cattle stand apart facing away and turn back facing toward [us]. Three by three furrows (*sītāḥ*)...
+He releases them in that direction. He also releases them in this direction. Yonder sun is breath. He releases them along the course of breath. They turn to the right, following their own strength. That is why the right half of the body is stronger. They also turn following the course of the sun. That is why cattle stand apart facing away and turn back towards us. Three furrows at a time
 
 ### Explanation
 
@@ -1071,7 +1073,7 @@ Turning the plow clockwise mirrors solar motion and the dominance of the right s
 
 ### Meaning
 
-...he plows: verily he arranges the threefold (*trivṛt*) [order] at the mouth of the sacrifice. He sows herbs/grains (*oṣadhīḥ*): by sacred formula (*brahman*) he secures food. In the *arka* [earth/chant], the *arka* (fire) is piled. With fourteen [types of grain/formulas] he sows: seven are the domestic plants, seven the wild—for securing both kinds. Of each kind of food he sows, for securing each kind of food. On plowed ground he sows, for on plowed ground plants stand firm. Along the furrows (*anusītam*) he sows, for procreation. In twelve furrows he sows: twelve months are the year—verily by the year he ripens food for him. If the fire-piler (*agnicit*)...
+he ploughs. He lays out the threefold pattern at the opening of the sacrifice. He sows plants, securing food by sacred speech. On the *arka* the sacred fire, itself *arka*, is built up. He sows fourteen kinds. Seven plants are cultivated and seven wild. He secures both kinds. He sows some of each food to secure every food. He sows on ploughed ground, for plants take root there. He sows along the furrow for procreation. He sows in twelve furrows. Twelve months make the year, so by the year he ripens food for him. If the builder of the fire altar
 
 ### Explanation
 
@@ -1081,7 +1083,7 @@ Explains sowing fourteen varieties of seed (seven cultivated crops and seven wil
 
 ### Meaning
 
-...were to eat of what has not been secured [by sowing], he would be deprived of what has been secured. Those [plants] of the trees that are fruit-grasping, those let him sprinkle even on the kindling-wood (*idhme*), for securing what has not been secured. From the [four] quarters he throws clods (*loṣṭān*) together: having secured the vigor of the quarters, in the vigor of the quarters he piles Agni. Whomever he hates, wherever that one may be, from that quarter let him take a clod—"Nourishment and vigor from here I take!"—verily he secures the nourishment and vigor of that quarter; hungry becomes he who is in that quarter. He heaps up the *Uttaravedi* (high altar): on the *Uttaravedi* indeed Agni is piled—and also cattle indeed are the *Uttaravedi*, verily he secures cattle; and also for the unbrokenness of the joints of the sacrifice.
+ate what he had not secured, he would lose what he had secured. Among trees he should include the fruit bearers when sprinkling the fuel to secure what remains unsecured. He casts together clods from the quarters. Having secured the strength of the quarters, he builds Agni’s altar in their strength. He should bring a clod from the quarter where the man he hates lives, saying, “From here I take food and nourishment.” He secures the food and nourishment of that quarter. The man in that quarter goes hungry. He heaps up the high altar, for Agni is built up on the high altar. The high altar is also cattle, so he secures cattle. This also keeps the joint of the sacrifice unbroken.
 
 ### Explanation
 
@@ -1091,7 +1093,7 @@ Closes *Anuvāka* 5: tree-fruits are consecrated via the kindling wood; clods fr
 
 ### Meaning
 
-(*indraḥ*, *paśukāmasya*, *bhavati*, *aviśat*, *sayoniḥ*, and twenty [extra words] `|| 6 ||`.)
+The index for section 6 gives “Indra,” “for one who desires cattle,” “it is,” “he entered” and “with its source.” It counts twenty additional words.
 
 ### Explanation
 
@@ -1101,7 +1103,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 6 (`5.109`–`5.113
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 6: "O Agni, your fame, your vigor"—with this he pours down sand (*sikatā*): this indeed is the hymn (*sūkta*) of Agni Vaiśvānara—verily by the hymn he secures Vaiśvānara. With six [stanzas] he pours: six are the seasons, the year; the year is Agni Vaiśvānara—visibly indeed he secures Vaiśvānara. *Samudra* ("Ocean") by name indeed is this meter: along the ocean creatures are born—in that with it he pours down sand, [it is] for the procreation of creatures. Indra...
+With “Agni, your fame, your vigour” he scatters sand. This is the hymn of Agni Vaiśvānara. With the hymn he secures Vaiśvānara. He scatters it with six verses. The six seasons make the year. The year is Agni Vaiśvānara, so he secures Vaiśvānara directly. The metre is called Samudra, “ocean.” Creatures are born along the ocean. He scatters sand with this metre so that creatures may reproduce. Indra
 
 ### Explanation
 
@@ -1111,17 +1113,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 6 (`5.109`–`5.113
 
 ### Meaning
 
-...hurled the *vajra* at Vṛtra; it became threefold: the wooden sword (*sphya*) was a third, the chariot (*ratha*) a third, the sacrificial post (*yūpa*) a third. The inner splinters (*antaḥśarāḥ*) that shattered off became pebbles (*śarkarāḥ*): that is the pebble-nature (*śarkaratva*) of pebbles. A *vajra* indeed are pebbles, and Agni is an animal (*paśu*): when he measures around Agni with pebbles, verily with the *vajra* he encompasses cattle for him—therefore cattle are encompassed by the *vajra*, and therefore the weaker does not steal from the stronger. With thrice seven (*trisaptābhiḥ*)...
+hurled his thunderbolt at Vṛtra. It split into three. The wooden sword was one third, the chariot another and the sacrificial post the third. The splinters that broke off inside became pebbles. That is how pebbles came to be pebbles. The pebbles are the thunderbolt and Agni is an animal. When he encloses Agni with pebbles he surrounds the cattle with the thunderbolt for him. Hence the thunderbolt protects cattle, and that is why a stronger man does not carry off a weaker man’s cattle. With three sevens of pebbles
 
 ### Explanation
 
-Traces pebbles (*śarkarā*) to splinters of Indra's *vajra* when it shattered against Vṛtra (just as *sphya*, *ratha*, and *yūpa* formed the three main parts). Fencing the altar with pebbles surrounds the cattle-Agni with a protective legal/cosmic barrier.
+The sword, chariot and post are the three main pieces of Indra’s thunderbolt. The smaller fragments become the pebbles set around the altar. The protection of cattle follows from the identification of Agni with an animal.
 
 ## 5.111
 
 ### Meaning
 
-...let him measure around for one desirous of cattle: seven indeed are the breaths in the head, and the breaths are cattle—verily with the breaths he secures cattle for him. With thrice nine (*triṇavābhiḥ*) for one having a rival: having gathered a threefold *vajra*, he hurls it at his rival, to lay him low. With unmeasured ones (*aparimitābhiḥ*) let him measure around, for securing the unmeasured. Whomever he may desire, "May he be without cattle!"—not having measured around (*aparimitya*), let him scatter his pebbles and sand apart (*vyūhet*): unencompassed, he pours away his seed in all directions—he becomes without cattle indeed.
+he should make the enclosure for a man who desires cattle. There are seven breaths in the head. The breaths are cattle. With the breaths he secures cattle for him. For a man with a rival he uses three nines. He gathers a threefold thunderbolt and hurls it at his rival to strike him down. He may enclose with uncounted pebbles to secure the immeasurable. If he wishes of someone, “May he have no cattle,” he should spread out his pebbles and sand without first making an enclosure. With nothing to contain it he spills the man’s seed in all directions. The man loses his cattle.
 
 ### Explanation
 
@@ -1131,27 +1133,27 @@ Gives exact counts of enclosing pebbles (*pariśrit*)—21 for cattle, 27 for de
 
 ### Meaning
 
-Whomever he may desire, "May he be rich in cattle!"—having measured around (*parimitya*), let him scatter his pebbles and sand apart: encompassed, he pours united seed for him—he becomes rich in cattle indeed. With a *Saumyā* [stanza] he scatters apart: Soma indeed is the placer of seed (*retodhāḥ*)—verily he places seed. With a *Gāyatrī* for a *Brāhmaṇa*, for the *Brāhmaṇa* is of *Gāyatrī* nature; with a *Triṣṭubh* for a *Rājanya*, for the *Rājanya* is of *Triṣṭubh* nature. For Śayu Bārhaspatya the sacrificial essence (*medha*) did not incline; it entered Agni...
+If he wishes of someone, “May he have cattle,” he should make the enclosure before spreading out his pebbles and sand. Within the enclosure he pours seed in one place for him. The man gains cattle. He spreads them with a verse to Soma. Soma deposits seed, so he deposits seed. He uses a Gāyatrī for a Brahmin because the Brahmin belongs to Gāyatrī, and a Triṣṭubh for a Rājanya because the Rājanya belongs to Triṣṭubh. The sacrificial essence would not come near Śaṃyu, son of Bṛhaspati. It entered Agni.
 
 ### Explanation
 
-Links the *Saumyā* sand-scattering verse to Soma's fertilizing role, differentiates meters by social order, and introduces the legend of Śayu Bārhaspatya explaining why the horse's hoof-print belongs to the altar.
+The verse to Soma links the spreading of the sand to the placing of seed. The story of Śaṃyu, son of Bṛhaspati, begins here and continues with the horse’s hoof in the next passage.
 
 ## 5.113
 
 ### Meaning
 
-...from Agni, having assumed a black form, it went up; it entered the horse; it became the inner hoof (*avāntaraśapha*) of the horse. When he causes the horse to step upon [the altar], whatever sacrificial essence entered the horse, that he secures. "With Prajāpati is Agni to be piled," they say: the horse pertains to Prajāpati (*prājāpatya*)—when he causes the horse to step upon [it], verily with Prajāpati he piles Agni. He lays the lotus leaf (*puṣkaraparṇa*): the womb of Agni indeed is the lotus leaf—verily he piles Agni together with his womb. "You are the back of the waters,"—with this he lays it: verily this is the back of the waters, namely the lotus leaf—by its very form he lays it.
+Taking a black form it rose out of Agni. It entered the horse and became the inner part of its hoof. When he makes the horse tread on the altar he secures the very sacrificial essence that entered the horse. “One must build Agni with Prajāpati,” they say. The horse belongs to Prajāpati. By making the horse tread on the altar he builds Agni with Prajāpati. He lays down a lotus leaf. The lotus leaf is Agni’s womb, so he builds Agni with his womb. With “You are the back of the waters” he lays it down. The lotus leaf is the back of the waters. He lays it down in its own true form.
 
 ### Explanation
 
-Closes *Anuvāka* 6: the horse's frog/inner hoof carries the black-formed sacrificial essence (*medha*) that once fled Śayu Bārhaspatya into fire, so leading the horse onto the altar site transfers that *medha* and Prajāpati's presence to the lotus leaf laid at the altar's center.
+The text places the sacrificial essence in the inner part of the horse’s hoof. The horse transfers that essence by stepping on the ground. The lotus leaf then supplies Agni’s womb.
 
 ## 5.114
 
 ### Meaning
 
-(*vanaspatayaḥ*, *dakṣiṇato dhatte*, *enam*, *tasmād akṣṇayā*, and five [extra words] `|| 7 ||`.)
+The index for section 7 gives “trees,” “he places to the south,” “him” and “therefore crosswise.” It counts five additional words.
 
 ### Explanation
 
@@ -1161,7 +1163,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 7 (`5.115`–`5.119
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 7: "Sacred knowledge (*brahma*) was born [first]"—with this he lays down the gold disc (*rukma*): having *brahman* at the front (*brahmamukhāḥ*) indeed Prajāpati emitted creatures—verily having *brahman* at the front the sacrificer emits creatures. "Sacred knowledge was born," he says: therefore the *Brāhmaṇa* is foremost (*mukhya*)—foremost becomes he who knows thus. The theological disputants (*brahmavādinaḥ*) say: "Not on earth, not in the midspace, not in heaven is Agni to be piled!" If he were to pile him on earth, he would afflict the earth with burning pain—neither herbs nor trees...
+With “Sacred power newly born” he lays down the gold disc. Prajāpati created beings with sacred power at their head. So the sacrificer brings forth offspring with sacred power at their head. “Sacred power newly born,” he says. That is why the Brahmin is foremost. A man who knows this becomes foremost. Those who debate sacred knowledge say, “Agni must be built neither on earth nor in the middle air nor in heaven.” If he built Agni on earth he would afflict earth with burning heat and neither herbs nor trees
 
 ### Explanation
 
@@ -1171,7 +1173,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 7 (`5.115`–`5.119
 
 ### Meaning
 
-...would sprout forth; if he were to pile him in the midspace, he would afflict the midspace with burning pain—no birds would be born; if he were to pile him in heaven, he would afflict heaven with burning pain—Parjanya would not rain. He lays down the gold disc: immortality (*amṛta*) indeed is gold—verily in immortality he piles Agni, for procreation. He lays down the golden man (*hiraṇmayaṃ puruṣam*), for the holding apart (*vidhṛti*) of the sacrificer's world. If he were to lay [the golden man] right along the hole of the [perforated] brick, he would shut off the breath of cattle and of the sacrificer; to the south...
+would grow. If he built him in the middle air he would afflict the middle air with burning heat and no birds would be born. If he built him in heaven he would afflict heaven with burning heat and Parjanya would send no rain. He lays down the gold disc. Gold is immortality. He builds Agni in immortality so that creatures may reproduce. He lays down a golden man to keep the sacrificer’s world secure. If he laid him over the hole in the brick he would block the breath of the cattle and the sacrificer. To the south,
 
 ### Explanation
 
@@ -1181,7 +1183,7 @@ Placing the *rukma* beneath the altar allows Agni to rest on "immortality" rathe
 
 ### Meaning
 
-...facing east he lays it: he upholds the sacrificer's world, and does not shut off the breath of cattle and of the sacrificer—or rather indeed he lays it right along the hole of the brick, for the release (*utsṛṣṭi*) of the breaths. "The drop has leaped (*drapsaś caskanda*),"—with this he touches [it]: verily he establishes it firmly in the *Hotrā* invocations. He lays down two offering-ladles (*srucau*): one full of ghee (*ājya*) made of *kārṣmarya* wood, and one full of curds (*dadhi*) made of *udumbara* wood. This [earth] is made of *kārṣmarya*, yonder [heaven] is made of *udumbara*—verily he lays these two [worlds] down.
+facing east, he lays him down. He supports the sacrificer’s world without blocking the breath of the cattle or the sacrificer. Or he lays him along the opening in the brick to let the breaths out. With “The drop has fallen” he touches him. He establishes him in the priestly invocations. He lays down two offering ladles, one of kārṣmarya wood full of ghee, one of udumbara wood full of curds. The kārṣmarya ladle is this earth and the udumbara ladle yonder heaven. He lays down these two worlds.
 
 ### Explanation
 
@@ -1191,7 +1193,7 @@ Records two opinions on positioning the golden man relative to the *Svayamātṛ
 
 ### Meaning
 
-Silently (*tūṣṇīm*) he lays them down, for one cannot attain these two [worlds] by a *yajus*. On the south the *kārṣmarya* one, on the north the *udumbara* one: therefore yonder [heaven] is higher/north (*uttarā*) than this [earth]. The one full of ghee is of *kārṣmarya* wood: a *vajra* indeed is ghee, a *vajra* is *kārṣmarya*—verily with the *vajra* he smites away the *rakṣases* from the south of the sacrifice. The one full of curds is of *udumbara* wood: cattle indeed are curds, vigor (*ūrj*) is *udumbara*—verily he places vigor in cattle. Full he lays them down: full indeed they...
+He lays them down in silence, for a sacrificial formula cannot reach these two worlds. He places the kārṣmarya ladle to the south and the udumbara ladle to the north. That is why yonder heaven is higher than this earth. The kārṣmarya ladle is full of ghee. Both ghee and kārṣmarya are the thunderbolt. With the thunderbolt he strikes the demons away from the southern side of the sacrifice. The udumbara ladle is full of curds. Curds are cattle and udumbara is nourishment. He puts nourishment into cattle. He lays both ladles down full. Still full, they
 
 ### Explanation
 
@@ -1201,7 +1203,7 @@ Explains why the two ladles are laid silently (heaven and earth transcend spoken
 
 ### Meaning
 
-...attend upon him in yonder world. "In the *Virāj* is Agni to be piled," they say: the ladle (*sruc*) indeed is *Virāj*—when he lays down the two ladles, verily in the *Virāj* he piles Agni. At every opening of the sacrifice being performed, the *rakṣases* seek to slay the sacrifice; the gold disc (*rukma*) is the opening of the sacrifice—when he pours an oblation (*vyāghārayati*) on the gold disc, verily from the opening of the sacrifice he smites away the *rakṣases*. With five [formulas] he pours: fivefold (*pāṅkta*) is the sacrifice—so great as the sacrifice is, from it he smites away the *rakṣases*. Crosswise (*akṣṇayā*) he pours: therefore cattle move their limbs crosswise (diagonally), for firm standing.
+attend him in the world beyond. “One must build Agni in Virāj,” they say. The offering ladle is Virāj. By laying down the two ladles he builds Agni in Virāj. Whenever a sacrifice begins the demons seek to destroy it. The gold disc is the mouth of the sacrifice. By pouring an offering over the disc he drives the demons away from the mouth of the sacrifice. He pours with five formulas. The sacrifice is fivefold, so he drives the demons away from the sacrifice in its full extent. He pours crosswise. That is why cattle move their limbs diagonally to keep their footing.
 
 ### Explanation
 
@@ -1211,7 +1213,7 @@ Closes *Anuvāka* 7: the ladles embody *Virāj*, and five crosswise ghee libatio
 
 ### Meaning
 
-(*eṣa vai paśuḥ*, *yam asarpat*, *eṣa yat*, *tasmāt*, *tasmāt*, and twenty-seven [extra words] `|| 8 ||`.)
+The index for section 8 gives “this one is an animal,” “whom he crept towards,” “this one, that,” “therefore” and “therefore.” It counts twenty-seven additional words.
 
 ### Explanation
 
@@ -1221,7 +1223,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 8 (`5.121`–`5.127
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 8: He lays down the naturally perforated stone (*svayamātṛṇṇā*): this [earth] indeed is the naturally perforated stone—verily he lays this [earth] down. He causes the horse to sniff it: verily he places breath (*prāṇa*) in it; and also the horse pertains to Prajāpati (*prājāpatya*)—verily with Prajāpati he piles Agni. The first brick being laid shuts off the breath of cattle and of the sacrificer: it is naturally perforated, for the release of the breaths, and also for looking out upon the heavenly world. "In Agni is Agni to be piled," they say: this indeed...
+He lays down the naturally perforated brick. This earth is the naturally perforated brick. He lays down the earth itself. He has the horse smell it and so puts breath into it. The horse also belongs to Prajāpati, so he builds Agni with Prajāpati. When the first brick is laid it shuts off the breath of the cattle and the sacrificer. It has a natural opening to let the breaths out and also to give a view of heaven. “One must build Agni in Agni,” they say. The Brahmin
 
 ### Explanation
 
@@ -1231,7 +1233,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 8 (`5.121`–`5.127
 
 ### Meaning
 
-...is Agni Vaiśvānara, namely a *Brāhmaṇa*; to him let him hand the first brick consecrated with a *yajus*, and let the *Brāhmaṇa* lay it down together [with him]—verily in Agni he piles Agni. Truly liable to come to ruin is he who lays down a brick without knowing: let him give three boons (*varān*)—three indeed are the breaths, for winning (*spṛti*) the breaths; only two are to be given—for two are the breaths [in-breath and out-breath]; only one is to be given—for one indeed is the breath. An animal (*paśu*)...
+is Agni Vaiśvānara. He should hand him the first brick consecrated with a sacrificial formula and the two should lay it together. Thus he builds Agni in Agni. A man who lays a brick without knowing this risks harm. He should give three boons to save the breaths, for there are three breaths. Or he should give only two, for there are two breaths. Or he should give only one, for there is one breath. Agni is an animal.
 
 ### Explanation
 
@@ -1241,7 +1243,7 @@ Recommends handing the first brick through a *Brāhmaṇa* (embodied Agni Vaiśv
 
 ### Meaning
 
-...indeed is this, namely Agni; truly cattle do not delight in a pasture without grass (*āyavase*): he lays down the *dūrvā*-grass brick (*dūrveṣṭakā*), for the holding (*dhṛti*) of cattle; two [formulas], for firm standing. "Sprouting from joint to joint," he says: for joint by joint it stands firm. "So stretch us forth, O *dūrvā*, with a thousand, with a hundred!" he says: thousandfold is Prajāpati—for obtaining Prajāpati. A mark of the gods (*devalakṣma*) indeed is the thrice-lined brick (*tryālikhitā*): that with its lines upward (*uttaralakṣmāṇam*) the gods laid down, that with its lines downward (*adharalakṣmāṇam*) the *asuras*. Whomever...
+Animals take no pleasure in a place without grass. He lays the dūrvā grass brick to keep the cattle there. He uses two verses for stability. “Sprouting from joint to joint,” he says, for the grass takes root at every joint. “Spread us out like that, dūrvā, by a thousand and by a hundred,” he says. Prajāpati is thousandfold. This is to attain Prajāpati. The brick scored with three lines bears the mark of the gods. The gods laid it with its marks facing up, the Asuras with its marks facing down. If he wishes of someone,
 
 ### Explanation
 
@@ -1251,7 +1253,7 @@ Next comes the *dūrvā* brick (a clod with rooted *dūrvā* grass) to give past
 
 ### Meaning
 
-...he may desire, "May he become better!"—for him let him lay it with the lines upward: he becomes better indeed. Whomever he may desire, "May he become worse!"—for him let him lay it with the lines downward: verily along the *asura*-womb he ruins him—he becomes worse. It is thrice-lined: these [three] worlds indeed are the thrice-lined—verily from these worlds he shuts out his rival. When the Aṅgirases were going to the heavenly world, the sacrificial cake (*puroḍāśa*), having become a tortoise (*kūrma*), crept after them...
+“May he be better off,” he should lay it for him with the marks facing up. He becomes better off. If he wishes of someone, “May he be worse off,” he should lay it for him with the marks facing down. He brings him to ruin along the path to the womb of the Asuras. He becomes worse off. The brick has three lines. These worlds are the brick with three lines. He shuts his rival out of these worlds. As the Aṅgirases went to heaven, the sacrificial cake turned into a tortoise and crept after them.
 
 ### Explanation
 
@@ -1261,7 +1263,7 @@ Orienting the three-lined brick upward ensures prosperity and exclusion of rival
 
 ### Meaning
 
-...When he lays down the tortoise, just as one who knows the country leads straight (*añjasā*), even so the tortoise leads him straight to the heavenly world. The sacrificial essence (*medha*) of cattle indeed is this, namely the tortoise: when he lays down the tortoise, seeing their own sacrificial essence, cattle attend [upon him]. Truly a burial mound (*śmaśāna*) is made when the heads of dead animals are laid down; in that he lays down a living tortoise, thereby he is not a piler of a burial mound (*aśmaśānacit*). A dweller (*vāstavya*) indeed is this, namely...
+When he lays down the tortoise, it leads him straight to heaven, just as a guide who knows the country leads the way directly. The tortoise is the sacrificial essence of cattle. When he lays down the tortoise, the cattle see their own sacrificial essence and gather round. Laying down the heads of dead animals makes a burial mound. By laying down a living tortoise he avoids becoming a builder of burial mounds. The tortoise is a resident of the site.
 
 ### Explanation
 
@@ -1271,7 +1273,7 @@ Why a living tortoise is walled into the first layer: it knows the path to heave
 
 ### Meaning
 
-...the tortoise. "Sweet the winds to the follower of *ṛta*,"—with this he anoints it with curds mixed with honey: verily he sweetens it. Domestic food indeed is this, namely curds; wild [food] is honey: when he anoints it with curds mixed with honey, [it is] for securing both. "Great Heaven and Earth for us," he says: verily by these two he encompasses it on both sides. Facing east he lays it, for the attainment of the heavenly world. In front [i.e., east of the center], facing west, he lays it: therefore...
+“Sweet are the winds for one who follows sacred order.” With these words he anoints the tortoise with curds mixed with honey. He makes it sweet. Curds are food of the village and honey food of the wild. He anoints it with curds mixed with honey to secure both kinds. “Great Heaven and Earth for us,” he says. He encloses it on both sides with these two. He lays it facing east to reach heaven. He lays it in front facing west. That is why
 
 ### Explanation
 
@@ -1281,7 +1283,7 @@ Anointing the tortoise with honey-curds unites wild and domestic foods, while pl
 
 ### Meaning
 
-...in front, facing west, cattle attend upon the sacrificial essence. Whoever piles Agni without a navel (*apanābhi*), [Agni] enters along the navel of the sacrificer and is apt to injure him: he lays down the mortar (*ulūkhala*)—this indeed is Agni's navel; he piles Agni with a navel (*sanābhi*), for non-injury (*ahiṃsā*). It is made of *udumbara* wood: *udumbara* indeed is vigor (*ūrj*)—verily he secures vigor. In the middle he lays it: in the middle he places vigor for him—therefore from the middle [i.e., the belly] people enjoy vigor. It is of such-and-such size, measured by Prajāpati, the mouth of the sacrifice. He pounds [grain in it]: verily he makes food. With a *Vaiṣṇavī* stanza he lays it down: Viṣṇu indeed is the sacrifice, and trees belong to Viṣṇu—verily in the sacrifice he establishes the sacrifice.
+cattle stand in front facing west towards the sacrificial essence. If someone builds Agni without a navel, Agni enters through the sacrificer’s navel and may harm him. He lays down a mortar. This is Agni’s navel. He builds Agni with his navel to prevent injury. The mortar is of udumbara wood. Udumbara is nourishment, so he secures nourishment. He places it in the middle, putting nourishment in the middle for him. That is why people enjoy nourishment from the middle of the body. The mortar is this large, measured by Prajāpati, the mouth of the sacrifice. He pounds and so makes food. He lays it down with a verse to Viṣṇu. Viṣṇu is the sacrifice and trees belong to Viṣṇu. He establishes the sacrifice in the sacrifice itself.
 
 ### Explanation
 
@@ -1291,7 +1293,7 @@ Closes *Anuvāka* 8 with the *udumbara* mortar (and pestle) placed as the altar'
 
 ### Meaning
 
-(*ūnām*, *tasya*, *upa*, *prāṇāḥ*, *syād iti*, *vai*, *paśavaḥ*, *rundhe*, and forty-four [extra words] `|| 9 ||`.)
+The index for section 9 gives “partly empty,” “for him,” “down,” “breaths,” “may he be,” “indeed,” “cattle” and “he secures.” It counts forty-four additional words.
 
 ### Explanation
 
@@ -1301,7 +1303,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 9 (`5.129`–`5.134
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 9: Truly the light (*jyotis*) of these worlds is gathered together, namely the *ukhā*: when he lays down the *ukhā*, verily from these worlds he secures light. In the middle he lays it: in the middle he places light for him—therefore in the middle [i.e., midday / the solar center] we wait upon light. He fills it with sand: this indeed is the form of Agni Vaiśvānara—verily by form he secures Vaiśvānara. Whomever he may desire, "May he be prone to hunger (*kṣodhuka*)!"—not full (*ūnām*) for him let him...
+The fire pan is the gathered light of these worlds. By laying down the pan he secures light from these worlds. He places it in the middle, putting light in the middle for him. That is why we worship light in the middle. He fills the pan with sand. This is the form of Agni Vaiśvānara. Through his form he secures Vaiśvānara. If he wishes of someone, “May he be prone to hunger,” he should lay the pan down for him partly empty.
 
 ### Explanation
 
@@ -1311,7 +1313,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 9 (`5.129`–`5.134
 
 ### Meaning
 
-...lay it down: he becomes prone to hunger indeed. Whomever he may desire, "May he eat food unfailingly!"—full for him let him lay it down: unfailingly indeed he eats food. A thousandfold indeed among cattle does man (*puruṣa*) yield, a thousand the other animals: in the middle he lays the human head (*puruṣaśīrṣa*), for possession of vigor; in the *ukhā* he places it—verily he brings it to firm standing. Truly destitute of breaths and impure is this, namely a human head: immortal indeed are the breaths,...
+He becomes prone to hunger. If he wishes of someone, “May he eat food that never runs out,” he should lay the pan down full for him. He eats food that never runs out. A man balances a thousand head of livestock, and the other animals a thousand. He lays the human head in the middle to give it strength. He puts it inside the fire pan, giving it a firm footing. A human head is deprived of breaths and unfit for sacrifice. The breaths are immortal,
 
 ### Explanation
 
@@ -1321,17 +1323,17 @@ Justifies placing the human head inside the *ukhā* at the center of the altar (
 
 ### Meaning
 
-...immortal is gold: into the breaths [i.e., the seven facial orifices] he inserts gold chips (*hiraṇyaśalkān*)—having brought it to firm standing, he endows it with breaths. He fills [the *ukhā*] with curds mixed with honey—"May I be honeyed (*madhavya*)!"—with boiled coagulant (*śṛtātaṅkyena*), for purity. Domestic food indeed is this, namely curds; wild [food] is honey: when he fills it with curds mixed with honey, [it is] for securing both. He lays down the animal heads (*paśuśīrṣāṇi*): cattle indeed are the animal heads—verily he secures cattle. Whomever he may desire, "May he be without cattle!"...
+and gold is immortal. He inserts flakes of gold into the openings of the breaths. Having given the head a firm footing, he endows it with breaths. He fills it with curds mixed with honey, thinking, “May I be rich in sweetness.” He uses curds set from boiled milk for sacrificial purity. Curds are food of the village and honey food of the wild. He fills it with curds mixed with honey to secure both kinds. He lays down the animal heads. The animal heads are livestock. He secures livestock. If he wishes of someone, “May he have no cattle,”
 
 ### Explanation
 
-Seven gold chips placed in the eyes, ears, nostrils, and mouth restore immortality to the human head, while honey-curds in the *ukhā* unite wild and tame nourishment before placing the heads of the horse, bull, ram, and he-goat.
+Gold and the breaths have immortality in common. The flakes of gold go into the openings through which the breaths of the head pass. The curds and honey join food from the village with food from the wild.
 
 ## 5.132
 
 ### Meaning
 
-...facing away from each other (*viṣūcīnāni*) for him let him lay them: he places cattle scattered apart for him—he becomes without cattle indeed. Whomever he may desire, "May he be rich in cattle!"—facing together (*samīcīnāni*) for him let him lay them: he places cattle united together for him—he becomes rich in cattle indeed. In front [east], facing west, he lays the horse's [head]; behind [west], facing east, the bull's [head]. Non-cattle indeed are the others [sheep and goats] compared to cattle and horses: verily he places cattle and horses united together for him. So many indeed are the animals,...
+he should lay the heads for him facing apart. He sets the cattle facing away from him and the man loses his cattle. If he wishes of someone, “May he have cattle,” he should lay the heads for him facing one another. He brings the cattle together for him and the man gains cattle. He lays the horse’s head in front facing west and the bull’s head behind facing east. Compared with cattle and horses the other animals hardly count as livestock. He brings cattle and horses together for him. Such is the number of the animals,
 
 ### Explanation
 
@@ -1341,7 +1343,7 @@ Orienting the animal heads toward each other (especially the horse in the east f
 
 ### Meaning
 
-...both two-footed and four-footed: them indeed he delivers over into Agni when he lays down the animal heads. "Yonder wild [beast] I assign after you!" he says: from domestic cattle indeed he transfers the burning pain (*śuc*) to wild animals—therefore, though animals reproduce equally, wild animals are fewer, for they are seized by burning pain. He lays down a serpent's head (*sarpaśīrṣa*): whatever brilliance (*tviṣi*) is in the serpent, that he secures.
+…both two-footed and four-footed. When he lays down the animals’ heads he delivers them to Agni. “I assign you that wild animal in its place,” he says. He diverts the burning pain from domestic animals to wild ones. That is why wild animals are fewer, though both kinds breed equally. The burning pain has struck them. He lays down a serpent’s head and so secures the brilliance of the serpent.
 
 ### Explanation
 
@@ -1351,7 +1353,7 @@ Reiterates the ritual redirection of fire's scorching heat from domestic livesto
 
 ### Meaning
 
-If he were to lay [the serpent's head] facing together with the animal heads, they would be prone to bite domestic cattle; if facing away, [they would bite] wild animals. Let him merely recite the *yajus*: he secures that brilliance which is in the serpent, and he injures neither domestic cattle nor wild animals. Or rather indeed it is to be laid down: in that he lays it down, thereby he secures that brilliance which is in the serpent; in that he recites the *yajus*, thereby it is appeased.
+If he laid it facing the same way as the other heads, snakes would be apt to bite domestic animals. If he turned it away, they would bite wild animals. He should simply say the sacrificial formula. He secures the serpent’s brilliance and harms neither domestic nor wild animals. Yet he should certainly lay it down. By laying it down he secures the serpent’s brilliance, and by uttering the formula he quiets it.
 
 ### Explanation
 
@@ -1361,7 +1363,7 @@ Closes *Anuvāka* 9 by noting a scholarly debate over the *sarpaśīrṣa*: reci
 
 ### Meaning
 
-(*paścāt*, *etāḥ*, *puraḥ*, *akṣṇayā*, *kalpate*, *asamyatam*, and thirty-five [extra words] `|| 10 ||`.)
+The index for section 10 gives “behind,” “these,” “in front,” “diagonally,” “falls into place” and “unrestrained.” It counts thirty-five more words.
 
 ### Explanation
 
@@ -1371,7 +1373,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 10 (`5.136`–`5.14
 
 ### Meaning
 
-*Prapāṭhaka* 2, *Anuvāka* 10: An animal indeed is this, namely Agni; a womb (*yoni*) indeed of the animal is fashioned beforehand—whatever brick-laying (*aiṣṭakāt*) *yajus* is performed earlier; seed (*retas*) are the *Apasyā* ("water-pertaining") bricks—he lays down the *Apasyās*: verily in the womb he places seed. Five he lays down: fivefold (*pāṅktāḥ*) are cattle—verily he generates cattle for him. Five on the south: a *vajra* indeed are the *Apasyās*—verily with the *vajra* he smites away the *rakṣases* from the south of the sacrifice. Five on the west...
+Agni is an animal. The formula performed before the laying of the bricks fashions a womb for this animal. The water bricks are seed. In laying them down he places seed in the womb. He lays down five. Livestock are fivefold, so he breeds livestock for the sacrificer. He lays five on the south. The water bricks are a thunderbolt. With this thunderbolt he strikes the demons away from the south side of the sacrifice. Five in the west…
 
 ### Explanation
 
@@ -1381,7 +1383,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 10 (`5.136`–`5.14
 
 ### Meaning
 
-...pointing east he lays: from behind indeed forward seed is placed—verily from behind he places forward seed for him. Five in front pointing west he lays, five behind pointing east: therefore forward seed is placed, and backward [i.e., facing forward/coming out] offspring are born. Five on the north are *Chandasyā* ("meter-pertaining") bricks: cattle indeed are the *Chandasyās*—verily he piles up generated cattle around their own seat. This [earth] feared excessive burning from Agni; she these...
+…he lays pointing east. Seed is deposited from behind in a forward direction. From behind he deposits seed forward for him. He lays five in front facing west and five behind facing east. Thus seed goes in one direction and the young are born facing the other. Five metre bricks lie to the north. The metre bricks are livestock. He gathers the newborn animals round their own home. This earth feared that Agni would scorch her. She…
 
 ### Explanation
 
@@ -1391,7 +1393,7 @@ Explains the inward-facing orientation of the eastern and western sets of *Apasy
 
 ### Meaning
 
-...*Apasyās* beheld; she laid them down, and therefore he did not burn her excessively—when he lays down the *Apasyās*, [it is] for her non-excessive-burning. They said, "Truly this one gave food by sacred formula (*brahman*) for whom these are laid down, and who knows them thus!" He lays down the *Prāṇabhṛt* ("breath-bearing") bricks: verily in the seed he places breaths—therefore speaking, breathing, seeing, hearing, an animal is born. "This one in front"...
+…saw these water bricks and laid them down. Then he no longer scorched her. He lays the water bricks to keep her from burning up. This earth said, “May the man for whom they are laid eat food through the sacred utterance, and so too the man who knows them thus.” He lays down the breath-bearing bricks. He puts the breaths into the seed. Thus an animal is born uttering sounds, breathing, seeing and hearing. “This one in front…
 
 ### Explanation
 
@@ -1401,7 +1403,7 @@ The watery *Apasyā* bricks also protect the earth from Agni's overheating. Next
 
 ### Meaning
 
-..."the Earth (*bhuvaḥ*),"—with this he lays [ten] in front: thereby he upheld breath (*prāṇa*). "This one on the south, Viśvakarman,"—with this on the south: thereby he upheld mind (*manas*). "This one on the west, All-encompassing (*viśvavyacāḥ*),"—with this on the west: thereby he upheld sight (*cakṣus*). "This one on the north, Heaven (*suvar*),"—with this on the north: thereby he upheld hearing (*śrotra*). "This one above, Thought (*mati*),"—with this above: thereby he upheld speech (*vāc*). Ten by ten he lays them, for possession of vigor; crosswise (*akṣṇayā*)...
+…is Bhuvaḥ.” With these words he lays them in front. With them he upheld breath. “This one in the south is Viśvakarman.” With these in the south he upheld mind. “This one in the west is all-encompassing.” With these in the west he upheld sight. “This in the north is heaven.” With these in the north he upheld hearing. “This one above is thought.” With these above he upheld speech. He lays them ten at a time for vigour. Diagonally…
 
 ### Explanation
 
@@ -1411,7 +1413,7 @@ Maps the five directional sets of *Prāṇabhṛt* bricks to the five sensory/vi
 
 ### Meaning
 
-...he lays them: therefore cattle move their limbs crosswise, for firm standing. With those in front Vasiṣṭha thrived; with those on the south Bharadvāja; with those on the west Viśvāmitra; with those on the north Jamadagni; with those above Viśvakarman. Whoever knows thus the thriving (*ṛddhi*) of these, thrives indeed; whoever knows thus their kinship (*bandhutā*), becomes rich in kin; whoever knows thus their arrangement (*kḷpti*), it arranges itself (*kalpate*)...
+…he lays them. That is why animals move their limbs diagonally to keep their footing. Vasiṣṭha prospered by the eastward bricks, Bharadvāja by the southern ones, Viśvāmitra by the western, Jamadagni by the northern and Viśvakarman by those above. Whoever knows how these bricks bring prosperity prospers. Whoever knows their kinship has kin of his own. Whoever knows how they are arranged finds that things fall into place…
 
 ### Explanation
 
@@ -1421,7 +1423,7 @@ Associates the five directional *Prāṇabhṛt* groups with the five great Vedi
 
 ### Meaning
 
-...for him; whoever knows thus their seat (*āyatana*), becomes possessed of a seat; whoever knows thus their firm standing (*pratiṣṭhā*), stands firm indeed. Having laid the *Prāṇabhṛt* bricks, he lays the *Saṃyat* ("restraining/uniting") bricks: having placed the breaths in him, he restrains them with the *Saṃyats*—that is the uniting nature of the *Saṃyats*; and also in *prāṇa* he places *apāna*—therefore *prāṇa* and *apāna* move together. Facing away from each other (*viṣūcīḥ*) he lays them: therefore *prāṇa* and *apāna* go in opposite directions. Whatever of Agni is unrestrained (*asaṃyatam*)...
+…for him. Whoever knows their abode gains an abode. Whoever knows their foundation stands firm. After laying the breath-bearing bricks he lays down the Saṃyats. Having put the breaths into him, he holds them together with these bricks. This is how the Saṃyats get their name. He also puts the outgoing breath into the incoming breath. Thus the two move together. He lays the bricks facing away from each other. Thus the two breaths move in opposite directions. Whatever in Agni is unrestrained…
 
 ### Explanation
 
@@ -1431,17 +1433,17 @@ After placing the *Prāṇabhṛts*, the priest lays the *Saṃyat* bricks (*Kā
 
 ### Meaning
 
-...that of him is unheavenly (*asuvargyam*); heavenly is Agni—when he lays the *Saṃyats*, he restrains him and makes him heavenly. "A three-year-old (*tryavi*) [calf] is vigor (*vayaḥ*), made of the *Ayas*," he says: by means of ages/vigors (*vayobhiḥ*) he secures the *Ayas* (vital currents/months), and by the *Ayas* the ages/vigors. On all sides they contain "wind" (*vāyumatīḥ*): therefore this [wind] purifies/blows from all sides.
+…is unfit for heaven. Agni belongs in heaven. In laying the Saṃyats he holds Agni together and makes him fit for heaven. “Among ages, a calf of eighteen months. Among dice throws, the winning throw,” he says. Through the ages he secures the throws, and through the throws the ages. The formulas name the wind on every side. Thus the wind blows from every side.
 
 ### Explanation
 
-Closes *Anuvāka* 10: the *Saṃyat* mantras link cattle growth stages (*tryavi*, *dityavāṭ*, etc.) to Vāyu and the directional winds, ensuring the altar is fit for heaven and explaining why wind blows from every quarter.
+The formula pairs *tryavi*, a calf of three half-years, with *kṛta*, the winning throw. Each series serves to secure the other.
 
 ## 5.143
 
 ### Meaning
 
-(*nārīḥ*, and thirty [extra words] `|| 11 ||`.)
+The index for section 11 gives “women” and counts thirty more words.
 
 ### Explanation
 
@@ -1451,17 +1453,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 11 (`5.144`–`5.14
 
 ### Meaning
 
-Let *Gāyatrī*, *Triṣṭubh*, *Jagatī*, *Anuṣṭubh* along with *Paṅkti*, *Bṛhatī*, *Uṣṇihā*, *Kakubh* dress/pierce you with needles! What is two-footed, what four-footed, what three-footed, and what six-footed, with meter and without meter—let them dress you with needles! The *Mahānāmnīs*, the rich ones (*revatayaḥ*), all the regions generating forth, the cloudy lightnings of speech—let them dress you with needles! The silver, golden, leaden [needles]—yoked, they are yoked to the rites; on the skin of the swift steed, let them dress you with needles! The women...
+May Gāyatrī, Triṣṭubh, Jagatī and Anuṣṭubh together with Paṅkti, Bṛhatī with Uṣṇih, and Kakubh mark you with needles. May the verses of two, four, three and six feet, those with metre and those without, mark you with needles. May the Mahānāmnī and Revatī chants, all the fruitful quarters, the flashes of lightning in the clouds and the voices mark you with needles. Silver, gold and lead needles are harnessed together for the work on the swift horse’s hide. May they mark you with needles. The women…
 
 ### Explanation
 
-*Anuvāka* 11 switches to the *Aśvamedha* (horse sacrifice) mantras (parallel to *Vājasaneyi Saṃhitā* 23.33–38): after the horse is suffocated, the royal wives trace the cutting lines on its hide with gold, silver, and copper/lead needles while invoking the Vedic meters and sacred chants to perform the ritual piercing.
+The horse sacrifice supplies the setting. The singers invoke metres, chants and the powers of the sky as they mark the hide with needles of three metals.
 
 ## 5.145
 
 ### Meaning
 
-...your wives—let them part the hair with wisdom! The wives of the gods, the quarters—let them dress you with needles! "Surely, O dear one (*kuvid aṅga*), as barley-reapers cut even barley in due order parting it apart, right here make their meals, who have not come to the worship-turning of the *barhis*!"
+…your wives, let them part your hair with care. May the quarters, the wives of the gods, mark you with needles. Just as men with barley reap it in order, separate the portions and make food here and here for those who have not come to the strewing of the grass in homage.
 
 ### Explanation
 
@@ -1471,7 +1473,7 @@ Completes the *Aśvamedha* needle-tracing formulas: the human queens are identif
 
 ### Meaning
 
-(*viliṣṭam*, and thirty [extra words] `|| 12 ||`.)
+The index for section 12 gives “what is out of joint” and counts thirty more words.
 
 ### Explanation
 
@@ -1481,7 +1483,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 2, *Anuvāka* 12 (`5.147`–`5.14
 
 ### Meaning
 
-Who cuts you up? Who dissects you? Who dresses your limbs? Who indeed is your wise slaughterer (*śamitā kaviḥ*)? Let the seasons, season by season, as slaughterers dissect your joint (*paruḥ*); with the support of the year, let them dress you with ritual labors! Let the divine *Adhvaryus* cut you up and dissect you! Joint by joint let them perform the ritual labors upon your limbs, dressing you! Let the half-months [cut] your joints, let the months cut, dressing you! Day and night, let the Maruts what is dislocated (*viliṣṭam*)...
+Who cuts you? Who carves you up? Who works on your limbs? Who is your skilled slaughterer? May the seasons, your slaughterers, carve each joint in its season. With the year to sustain them, may they work on you with skill. Let the divine Adhvaryus cut and carve you. As they work on your limbs let them do their skilled work joint by joint. Let the half-months and the months cut your joints with skill. Let the days and nights and the Maruts take what is out of joint…
 
 ### Explanation
 
@@ -1491,7 +1493,7 @@ Who cuts you up? Who dissects you? Who dresses your limbs? Who indeed is your wi
 
 ### Meaning
 
-...set right for you! Let Earth heal your wound/hole with the midspace and Vāyu! Let Heaven together with the *Nakṣatras* make your form aright! Weal to your upper limbs, weal be to your lower! Weal to your bones, to your marrows, and weal be to your body!
+…and set it right for you. Let earth, with the middle air and the wind, heal your wound. Let heaven with the stars restore your proper form. May your upper limbs be well, and your lower limbs. May your bones, your marrow and your body be well.
 
 ### Explanation
 
@@ -1501,7 +1503,7 @@ Concludes the *Aśvamedha* carving hymn and *Prapāṭhaka* 2 with healing bless
 
 ### Meaning
 
-(*utsannayajñaḥ*, *indrāgnī*, *devā vai*, *akṣaṇayāstomīyāḥ*, *agner bhāgo 'si*, *agne jātān*, *raśmir iti*, *nākasadbhiḥ*, *chandāṃsi*, *sarvābhyaḥ*, *vṛṣṭisanīḥ*, *devāsurāḥ*, *kanīyāṃsaḥ*, *prajāpater akṣi*, twelve [anuvākas] `|| 12 ||`; *utsannayajñaḥ*, *devā vai*, *yasya*, *mukhyavatīḥ*, *nākasadbhiḥ*, *evaitābhiḥ*, forty-eight [`pañcikās`] `|| 48 ||`; *utsannayajñaḥ ... sarvatvāya* `||`; Hariḥ Om; let this be an offering to Śrī Kṛṣṇa!)
+The index to the twelve sections gives “a rite fallen into disuse,” “Indra and Agni,” “the gods indeed,” “the chant bricks diagonally,” “you are Agni’s share,” “Agni, those born,” “a ray,” “with the heaven-seated bricks,” “metres,” “for all,” “rain-winning bricks,” “gods and Asuras,” “fewer” and “Prajāpati’s eye.” For the forty-eight groups the cues are “a rite fallen into disuse,” “the gods indeed,” “whose,” “having a head,” “with the heaven-seated bricks” and “with these very ones.” The lesson runs from “a rite fallen into disuse” to “for completeness.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -1511,7 +1513,7 @@ Traditional *Prapāṭhaka*-level *koṣṭhaka* summary indexing the twelve *an
 
 ### Meaning
 
-(*kḷptyai*, *upadhāya*, *prāṇabhṛtaḥ*, *samanasaḥ*, *kṛṣṇe*, *puruṣo vayaḥ iti*, and five [extra words] `|| 1 ||`.)
+The index for section 1 gives “for due order,” “having laid,” “breath-bearers,” “of one mind,” “black” and “man as a stage of life.” It counts five more words.
 
 ### Explanation
 
@@ -1521,7 +1523,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 1 (`5.151`–`5.155
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 1: An exhausted/interrupted sacrifice (*utsannayajña*) indeed is this, namely Agni: what indeed of it is performed, and what not! Whatever of a sacrifice being performed they omit (*antaryanti*), that of it putrefies (*pūyati*): he lays down the *Āśvinī* bricks—the Aśvins indeed are the physicians of the gods; verily by them he makes medicine (*bheṣaja*) for it. Five he lays down: fivefold (*pāṅkta*) is the sacrifice—so great as the sacrifice is, for it he makes medicine. He lays down the *Ṛtavyā* ("seasonal") bricks, for the ordering (*kḷpti*) of the seasons...
+Building the fire altar is a rite fallen into disuse. How much of it is performed and how much left undone? Whatever they omit in performing a sacrifice rots away. He lays down the bricks of the Aśvins. The Aśvins are the physicians of the gods. Through them he prepares a remedy for the sacrifice. He lays down five. The sacrifice is fivefold, so his remedy extends to the entire sacrifice. He lays down the seasonal bricks to put the seasons in order.
 
 ### Explanation
 
@@ -1531,7 +1533,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 1 (`5.151`–`5.155
 
 ### Meaning
 
-...Five he lays down: five indeed are the seasons—so many as the seasons are, them he orders. They have the same beginnings (*samānaprabhṛtayaḥ*) and the same endings (*samānodarkāḥ*): therefore the seasons are alike; they diverge by one word (*pada*): therefore the seasons diverge. He lays down the *Prāṇabhṛt* bricks: in the seasons indeed he places the breaths—therefore the seasons, though alike, do not wear out (*na jīryanti*), and moreover he generates them forward. This indeed is Vāyu, namely breath: in that having laid the *Ṛtavyās* he lays the *Prāṇabhṛts*...
+He lays down five. There are five seasons, so he puts them all in order. The formulas begin alike and end alike, so the seasons are alike. They differ in one word, so the seasons differ. He lays down the breath-bearing bricks and puts breath into the seasons. Thus the seasons, though alike, never grow old. He also brings them to birth. Breath is wind. Because he puts the breath-bearing bricks…
 
 ### Explanation
 
@@ -1541,7 +1543,7 @@ Explains why the *Ṛtavyā* mantras share identical opening and closing phrases
 
 ### Meaning
 
-...therefore Vāyu continually turns along all the seasons. He lays down the *Vṛṣṭisani* ("rain-winning") bricks: verily he secures rain. If he were to set them down in one place, it would rain in one season only; he sets them down going around in order (*anuparihāram*): therefore it rains in all seasons. In that having laid the *Prāṇabhṛts* he lays the *Vṛṣṭisanis*, therefore, stirred by Vāyu, rain rushes forth from the sky. Cattle indeed are the *Vayasyā* ("vigor/bird-age") bricks; truly of diverse minds (*nānāmanasaḥ*) are cattle, of diverse vows (*nānāvratāḥ*)—they are of one mind (*samanasaḥ*) toward the waters...
+…down after the seasonal ones, the wind turns through all the seasons. He lays down the rain-winning bricks to secure rain. If he placed them all together it would rain in only one season. He sets them down as he goes round in order. That is why it rains in every season. Because he lays the rain-winning bricks after the breath-bearing ones, rain driven by the wind pours from the sky. The age bricks are livestock. Animals have different minds and different habits. Only when they go to water are they of one mind.
 
 ### Explanation
 
@@ -1551,7 +1553,7 @@ Continuing Layer 2: *Vṛṣṭisani* bricks distributed around the altar bring 
 
 ### Meaning
 
-...Whomever he may desire, "May he be without cattle!"—for him having laid the *Vayasyās*, let him lay the *Apasyās*: verily he creates lack of concord (*asaṃjñāna*) with cattle for him—he becomes without cattle indeed. Whomever he may desire, "May he be rich in cattle!"—for him having laid the *Apasyās*, let him lay the *Vayasyās*: verily he creates concord (*saṃjñāna*) with cattle for him—he becomes rich in cattle indeed. Four he lays in front: therefore four are the forms of the eye—two white, two black...
+If he wishes a man to have no cattle, he should lay the age bricks for him and then the water bricks. He sets him at odds with the cattle and the man loses them. If he wishes a man to have plenty of cattle, he should lay the water bricks for him and then the age bricks. He brings him into accord with the cattle and the man gains them. He lays four in front. Thus the eye has four forms, two white and two black.
 
 ### Explanation
 
@@ -1561,7 +1563,7 @@ Reversing the sequence of *Vayasyā* (cattle) and *Apasyā* (water) bricks deter
 
 ### Meaning
 
-...they have "head" (*mūrdhanvatīḥ*): therefore in front is the head. Five on the southern hip he lays, five on the northern: therefore behind is taller, sloping down toward the front, is an animal. "Goat-vigor (*basto vayaḥ*),"—with this on the right/southern shoulder; "Ram-vigor (*vṛṣṇir vayaḥ*),"—with this on the northern: verily he restores the two shoulders. "Tiger-vigor (*vyāghro vayaḥ*),"—with this on the southern wing; "Lion-vigor (*siṃho vayaḥ*),"—with this on the northern: verily in the two wings he places vigor. "Man-vigor (*puruṣo vayaḥ*),"—with this in the middle: therefore man is the overlord of animals.
+The formulas mention the head. That is why the head is in front. He lays five on the southern hip and five on the northern. That is why an animal stands higher behind and slopes down in front. “The he-goat as a stage of life,” he says on the right shoulder, “the ram as a stage of life” on the left. He sets both shoulders in place. “The tiger as a stage of life,” he says on the right wing, “the lion as a stage of life” on the left. He puts strength into both wings. “Man as a stage of life,” he says in the middle. That is why man is lord of the animals.
 
 ### Explanation
 
@@ -1571,7 +1573,7 @@ Closes *Anuvāka* 1 by mapping the nineteen *Vayasyā* bricks onto the anatomy o
 
 ### Meaning
 
-(*aśvam*, *upa*, *purastād upa*, *bārhatāḥ*, *etāḥ*, and thirty-four [extra words] `|| 2 ||`.)
+The index for section 2 gives “the horse,” “near,” “down in front,” “of the Bṛhat chant” and “these.” It counts thirty-four more words.
 
 ### Explanation
 
@@ -1581,7 +1583,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 2 (`5.157`–`5.161
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 2: "O Indra and Agni, unshaking,"—with this he lays down the *Svayamātṛṇṇā* (naturally perforated stone): by Indra and Agni indeed these two worlds are held apart—for the holding apart (*vidhṛti*) of these two worlds. Unheld, as it were, is this, namely the middle layer (*madhyamā citir*), the midspace (*antarikṣam*), as it were, is this: "O Indra and Agni," he says—Indra and Agni indeed are the vigor-bearers of the gods—verily with vigor (*ojas*) he piles it in the midspace, for holding (*dhṛti*). He lays down the *Svayamātṛṇṇā*: the midspace indeed is the *Svayamātṛṇṇā*—verily he lays down the midspace. The horse...
+“Indra and Agni, unshaken…” With these words he lays down the naturally perforated stone. Indra and Agni hold these two worlds apart. He lays the stone to keep them apart. The middle layer seems to have no support. It is like the middle air. He says “Indra and Agni.” They bear the strength of the gods. With that strength he builds the layer in the middle air to keep it firm. He lays down the naturally perforated stone. The stone is the middle air, so he lays down the middle air itself. He brings the horse near…
 
 ### Explanation
 
@@ -1591,7 +1593,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 2 (`5.157`–`5.161
 
 ### Meaning
 
-...he causes to sniff it: verily he places breath (*prāṇa*) in it; and also the horse pertains to Prajāpati (*prājāpatya*)—verily with Prajāpati he piles Agni. It is naturally perforated, for the release of the breaths, and also for looking out upon the heavenly world. Of the gods going to the heavenly world, the quarters collapsed together; they beheld these *Diśyā* ("quarter-pertaining") bricks and laid them down—by them indeed they made the quarters firm: in that he lays down the *Diśyās*, [it is] for the holding apart of the quarters. Ten *Prāṇabhṛts* in front...
+…and has it sniff the stone. He puts breath into it. Moreover the horse belongs to Prajāpati, so it is through Prajāpati that he builds Agni. The natural opening lets the breaths pass through and gives a view of heaven. As the gods went to heaven the quarters collapsed together. They saw the directional bricks, laid them down and made the quarters firm with them. He lays the directional bricks to hold the quarters apart. Ten breath-bearing bricks in front…
 
 ### Explanation
 
@@ -1601,7 +1603,7 @@ After the horse breathes life into the third-layer *Svayamātṛṇṇā*, five 
 
 ### Meaning
 
-...he lays: nine indeed are the breaths in man, the navel is the tenth—verily he places the breaths in front, therefore in front are the breaths. A light-containing (*jyotiṣmatī*) [brick] he lays as the last: therefore among the breaths, speech is the last light (*jyotis*). Ten he lays: ten-syllabled is the *Virāj*, *Virāj* is the light of the meters—verily he places light in front, therefore in front we wait upon light. The meters ran a race (*ājim ayuḥ*) for cattle; them the *Bṛhatī* won out—therefore *Bārhatāḥ* ("pertaining to *Bṛhatī*")...
+…he lays down. A man has nine breaths and the navel is the tenth. He puts the breaths in front. Thus the breaths are in front. He lays the brick naming light last. Thus speech, the highest among the breaths, is light. He lays ten. Virāj has ten syllables. Virāj is the light of the metres. He puts light in front. That is why we worship the light before us. The metres ran a race for livestock. Bṛhatī won them. That is why the name “belonging to Bṛhatī”…
 
 ### Explanation
 
@@ -1611,7 +1613,7 @@ Ten bricks on the east correspond to the nine bodily apertures plus the navel (o
 
 ### Meaning
 
-...cattle are called. "Measure (*mā*) the meter,"—with this on the south he lays: therefore southward-turning are the months. "Earth (*pṛthivī*) the meter,"—with this on the west, for firm standing. "Agni the deity,"—with this on the north: Agni indeed is vigor (*ojas*)—verily he places vigor on the north, therefore one advancing from the north (*uttarato 'bhiprayāyī*) conquers. They amount to thirty-six: thirty-six-syllabled is the *Bṛhatī*, cattle pertain to *Bṛhatī* (*bārhatāḥ*)—verily with the *Bṛhatī* he secures cattle for him. The *Bṛhatī* attained sovereignty (*svārājya*) over the meters; for whomsoever these...
+…is given to livestock. “Measure is the metre,” he says as he lays them in the south. That is why the months turn to the right. “Earth is the metre,” he says in the west for stability. “Agni is the deity,” he says in the north. Agni is strength. He puts strength in the north. Thus one who advances from the north wins. The bricks total thirty-six. Bṛhatī has thirty-six syllables and livestock belong to Bṛhatī. Through Bṛhatī he secures livestock for him. Bṛhatī attained sovereignty among the metres. The man for whom these bricks…
 
 ### Explanation
 
@@ -1621,7 +1623,7 @@ Maps the remaining 26 *Bārhatī* bricks across the south (10 *mā chandaḥ* br
 
 ### Meaning
 
-...are laid down, he attains sovereignty (*svārājya*). Seven *Vālakhilyā* bricks he lays in front, seven behind: seven indeed are the breaths in the head, two downward—for the possession of vigor in the breaths. "You are the head (*mūrdhā*), ruling!"—with this in front he lays; "You are the restrainer (*yantrī*), ruling!"—with this behind: verily he places the breaths united together for him.
+…are laid attains sovereignty. He lays seven Vālakhilyā bricks in front and seven behind. Seven breaths are in the head and two go downwards. The bricks give strength to the breaths. “You are the head, the ruler,” he says when laying them in front. “The restrainer, the ruler,” he says behind. He places the breaths facing each other for him.
 
 ### Explanation
 
@@ -1631,7 +1633,7 @@ Closes *Anuvāka* 2 with the fourteen *Vālakhilyā* bricks (seven on the easter
 
 ### Meaning
 
-(*vai*, *trivṛd iti*, *purastāt*, *savyaḥ*, *trayoviṃśa iti*, *suvargo vai*, and five [extra words] `|| 3 ||`; *āśuḥ*, *vyoma*, *dharuṇaḥ*, *bhāntaḥ*, *pratūrtiḥ*, *abhivartaḥ*, *varcaḥ*, *tapaḥ*, *yoniḥ*, *garbhāḥ*, *ojaḥ*, *sambharaṇaḥ*, *kratuḥ*, *bradhnasya*, *pratiṣṭhā*, *nākaḥ*, sixteen `||`.)
+The index for section 3 gives “indeed,” “the Trivṛt,” “in front,” “left,” “twenty-threefold” and “heavenly indeed.” It counts five more words. The sixteen cues are “swift,” “expanse,” “support,” “shining,” “advance,” “turning towards,” “splendour,” “heat,” “womb,” “embryos,” “strength,” “gathering,” “resolve,” “of the ruddy one,” “foundation” and “vault of heaven.”
 
 ### Explanation
 
@@ -1641,17 +1643,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 3 (`5.163`–`5.167
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 3: Whatever the gods did at the sacrifice, that the *asuras* did. Those gods beheld these *Akṣṇayāstomīyā* ("crosswise-chanted") [bricks]: reciting in one order (*anyathānūcya*), they laid them down in another order (*anyathopādadhata*)—that the *asuras* could not follow after; thereupon the gods thrived, and the *asuras* were defeated. In that reciting in one order he lays down the *Akṣṇayāstomīyās* in another order, [it is] for the overpowering of rivals: he thrives himself, and his rival is defeated. "Swift (*āśu*), threefold (*trivṛt*),"—with this he lays in front: threefold indeed is the mouth of the sacrifice...
+Whatever the gods did at the sacrifice, the Asuras did too. The gods saw these diagonal chant bricks. They recited the formulas in one order and laid the bricks in another. The Asuras could not follow them. Then the gods prospered and the Asuras failed. He recites the formulas for the diagonal chant bricks in one order and lays them in another to overcome his rival. He himself prospers and his rival fails. “Swift, the Trivṛt,” he says in front. The Trivṛt opens the sacrifice.
 
 ### Explanation
 
-*Anuvāka* 3 begins Layer 4 (*Kāṇḍa* 4.3.7–9) with eighteen *Akṣṇayāstomīyā* bricks laid in a staggered spiral around the four quarters rather than in the linear numerical sequence of their *Kāṇḍa* 4 enumeration—a strategic "crosswise" ordering that baffled the *asuras*.
+The sixteen bricks named in the index are laid in four rounds. The distinction between the order of reciting and the order of laying the bricks accounts for the victory of the gods.
 
 ## 5.164
 
 ### Meaning
 
-...verily he arranges the mouth of the sacrifice in front. "Expansive (*vyoma*), seventeenfold (*saptadaśa*),"—with this on the south: food indeed is expansive, food is the seventeenfold—verily he places food on the south, therefore food is eaten with the right [hand]. "Upholder (*dharuṇa*), twenty-onefold (*ekaviṃśa*),"—with this on the west: firm standing indeed is twenty-one, for firm standing. "Shining (*bhānta*), fifteenfold (*pañcadaśa*),"—with this on the north: vigor (*ojas*) indeed is shining, vigor is the fifteenfold—verily he places vigor on the north, therefore one advancing from the north conquers. "Speeding forward (*pratūrti*), eighteenfold (*aṣṭādaśa*),"—with this in front...
+He sets the opening of the sacrifice in front. “Expanse, seventeenfold,” he says in the south. The expanse is food, and the seventeenfold chant is food. He puts food in the south. Thus one eats with the right hand. “Support, twenty-onefold,” he says in the west. The twenty-onefold chant is a foundation. He lays it for stability. “Shining, fifteenfold,” he says in the north. Shining is strength, and the fifteenfold chant is strength. He puts strength in the north. Thus one who advances from the north wins. “Advance, eighteenfold,” he says in front…
 
 ### Explanation
 
@@ -1661,7 +1663,7 @@ Establishes the four-directional symbolism used throughout the *Akṣṇayāstom
 
 ### Meaning
 
-...he lays: two threefolds (*trivṛtau*, 9 + 9 = 18) in succession he arranges at the mouth of the sacrifice. "Turning toward (*abhivarta*), twentyfold (*saviṃśa*),"—with this on the south: food indeed is turning-toward, food is the twentyfold—verily he places food on the south, therefore food is eaten with the right [hand]. "Splendor (*varcas*), twenty-twofold (*dvāviṃśa*),"—with this on the west: in that [there is] twenty, thereby two *Virājs* (10 + 10); in that [there is] two, firm standing—verily in due order he stands firm in the two *Virājs*, in food-eating. "Heat/austerity (*tapas*), nineteenfold (*navadaśa*),"—with this on the north: therefore the left...
+…as he lays the brick. He sets two Trivṛt chants in succession at the opening of the sacrifice. “Turning towards, twentyfold,” he says in the south. Turning towards is food and the twentyfold chant is food. He puts food in the south. Thus one eats with the right hand. “Splendour, twenty-twofold,” he says in the west. Twenty gives two Virājs and the remaining two give a foundation. Step by step he gains a firm footing in the two Virājs, in eating food. “Heat, nineteenfold,” he says in the north. That is why the left…
 
 ### Explanation
 
@@ -1671,7 +1673,7 @@ Continues the staggered spiral of *Akṣṇayāstomīyās* (numbers 18, 20, 22, 
 
 ### Meaning
 
-...of the two hands is more capable of austerity (*tapasvitara*). "Womb (*yoni*), twenty-fourfold (*caturviṃśa*),"—with this he lays in front: twenty-four-syllabled is the *Gāyatrī*, *Gāyatrī* is the mouth of the sacrifice—verily he arranges the mouth of the sacrifice in front. "Embryos (*garbhāḥ*), twenty-fivefold (*pañcaviṃśa*),"—with this on the south: food indeed is embryos, food is the twenty-fivefold—verily he places food on the south, therefore food is eaten with the right [hand]. "Vigor (*ojas*), twenty-sevenfold (*triṇava*),"—with this on the west: these [three] worlds indeed are the twenty-sevenfold—verily in these worlds he stands firm. "Gathering (*sambharaṇa*), twenty-threefold (*trayoviṃśa*),"—with this...
+…of the two hands bears more hardship. “Womb, twenty-fourfold,” he says in front. Gāyatrī has twenty-four syllables and opens the sacrifice. He sets the opening of the sacrifice in front. “Embryos, twenty-fivefold,” he says in the south. The embryos are food and the twenty-fivefold chant is food. He puts food in the south. Thus one eats with the right hand. “Strength, three times nine,” he says in the west. These worlds are three times nine. In these worlds he gains a firm footing. “Gathering, twenty-threefold,” he says…
 
 ### Explanation
 
@@ -1681,7 +1683,7 @@ Continues the spiral through 24 (*yoni* = *Gāyatrī*), 25 (*garbhāḥ*), 27 (*
 
 ### Meaning
 
-...on the north: therefore the left of the two hands is more suited for gathering/carrying (*sambhāryatara*). "Resolve/action (*kratu*), thirty-onefold (*ekatriṃśa*),"—with this he lays in front: speech indeed is *kratu*, the mouth of the sacrifice is speech—verily he arranges the mouth of the sacrifice in front. "Peak of the ruddy sun (*bradhnasya viṣṭapa*), thirty-fourfold (*catustriṃśa*),"—with this on the south: yonder sun indeed is the peak of the ruddy one—verily he places *brahma*-splendor on the south, therefore the right side is richer in *brahma*-splendor. "Firm standing (*pratiṣṭhā*), thirty-threefold (*trayastriṃśa*),"—with this on the west, for firm standing. "Vault of heaven (*nāka*), thirty-sixfold (*ṣaṭtriṃśa*),"—with this on the north: the heavenly world indeed is the vault (*nāka*)—for the attainment of the heavenly world.
+…in the north. Thus the left hand is better suited to carrying. “Resolve, thirty-onefold,” he says in front. Speech is resolve and speech opens the sacrifice. He sets the opening of the sacrifice in front. “The summit of the ruddy one, thirty-fourfold,” he says in the south. The sun up there is the summit of the ruddy one. He puts the lustre of sacred learning in the south. Thus the right side is richer in this lustre. “Foundation, thirty-threefold,” he says in the west for stability. “Vault of heaven, thirty-sixfold,” he says in the north. The vault is the heavenly world. He lays it to attain heaven.
 
 ### Explanation
 
@@ -1691,7 +1693,7 @@ Completes the *Akṣṇayāstomīyās* (numbers 23, 31, 34, 33, 36), explaining 
 
 ### Meaning
 
-(*vai*, *janitram*, *pañcadaśaḥ*, *adityai bhāgo vai*, *dhartraḥ*, *samāvadvīryau*, *vidhā*, *tato vā idam*, and fourteen [extra words] `|| 4 ||`; *agneḥ*, *nṛcakṣasām*, *janitram*, *mitrasya*, *indrasya*, *vasūnām*, *ādityānām*, *adityai*, *devasya savituḥ*, *sāvitravatī*, *dhartraḥ*, *yāvānām*, *ṛbhūṇām*, *vivartaḥ*, fourteen `||`.)
+The index for section 4 gives “indeed,” “birthplace,” “fifteenfold,” “for Aditi,” “share indeed,” “support,” “equal in strength,” “portion” and “from that indeed this.” It counts fourteen more words. The fourteen cues are “of Agni,” “of the watchers of men,” “birthplace,” “of Mitra,” “of Indra,” “of the Vasus,” “of the Ādityas,” “for Aditi,” “of the god Savitṛ,” “naming Savitṛ,” “support,” “of the travellers,” “of the Ṛbhus” and “turning.”
 
 ### Explanation
 
@@ -1701,7 +1703,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 4 (`5.169`–`5.175
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 4: "You are Agni's share,"—with this he lays in front: the mouth of the sacrifice indeed is Agni, the mouth of the sacrifice is consecration (*dīkṣā*), the mouth of the sacrifice is *brahman*, the mouth of the sacrifice is the threefold (*trivṛt*)—verily he arranges the mouth of the sacrifice in front. "You are the share of men-beholding [gods/fathers] (*nṛcakṣasām*),"—with this on the south: learned/receptive (*śuśruvāṃsaḥ*) indeed are the *nṛcakṣasaḥ*, food is Dhātṛ—verily for him when born he adds food, therefore one who is born eats food. "Birthplace (*janitram*) touched, the seventeenfold *stoma*," he says: food indeed is *janitram*...
+“You are Agni’s share,” he says as he lays the brick in front. Agni opens the sacrifice, as do consecration, the sacred utterance and the Trivṛt chant. He sets the opening of the sacrifice in front. “You are the share of the watchers of men,” he says in the south. The watchers of men are those who have heard the teaching. Dhātṛ is food. He gives the newborn food as well. Thus one eats food from birth. “The birthplace secured, the seventeenfold chant,” he says. The birthplace is food…
 
 ### Explanation
 
@@ -1711,7 +1713,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 4 (`5.169`–`5.175
 
 ### Meaning
 
-...food is the seventeenfold—verily he places food on the south, therefore food is eaten with the right [hand]. "You are Mitra's share,"—with this on the west: in-breath (*prāṇa*) indeed is Mitra, out-breath (*apāna*) is Varuṇa—verily he places *prāṇa* and *apāna* in him. "Rain of heaven, winds touched, the twenty-onefold *stoma*," he says: firm standing indeed is twenty-one, for firm standing. "You are Indra's share,"—with this on the north: vigor (*ojas*) indeed is Indra, vigor is Viṣṇu, vigor is *kṣatra*, vigor is the fifteenfold...
+…and the seventeenfold chant is food. He puts food in the south. Thus one eats with the right hand. “You are Mitra’s share,” he says in the west. Mitra is the incoming breath and Varuṇa the outgoing breath. He puts both breaths into him. “Rain from heaven and winds secured, the twenty-onefold chant,” he says. The twenty-onefold chant is a foundation. He lays it for stability. “You are Indra’s share,” he says in the north. Indra is might, Viṣṇu is might, royal power is might and the fifteenfold chant is might.
 
 ### Explanation
 
@@ -1721,7 +1723,7 @@ Continues the first round of *Sṛṣṭi* bricks through the western (Mitra-Var
 
 ### Meaning
 
-...verily he places vigor on the north, therefore one advancing from the north conquers. "You are the share of the Vasus,"—with this he lays in front: the mouth of the sacrifice indeed are the Vasus, the mouth of the sacrifice are the Rudras, the mouth of the sacrifice is the twenty-fourfold (*caturviṃśa*)—verily he arranges the mouth of the sacrifice in front. "You are the share of the Ādityas,"—with this on the south: food indeed are the Ādityas, food are the Maruts, food are the embryos, food is the twenty-fivefold—verily he places food on the south, therefore food is eaten with the right [hand]. "Aditi's share"...
+He puts might in the north. Thus one who advances from the north wins. “You are the share of the Vasus,” he says in front. The Vasus open the sacrifice, as do the Rudras and the twenty-fourfold chant. He sets the opening of the sacrifice in front. “You are the share of the Ādityas,” he says in the south. The Ādityas are food, the Maruts are food, the embryos are food and the twenty-fivefold chant is food. He puts food in the south. Thus one eats with the right hand. “Aditi’s share…
 
 ### Explanation
 
@@ -1731,7 +1733,7 @@ Carries the second round of *Sṛṣṭi* bricks around the east (Vasus/Rudras, 
 
 ### Meaning
 
-..."you are,"—with this on the west: firm standing indeed is Aditi, firm standing is Pūṣan, firm standing is the twenty-sevenfold (*triṇava*)—for firm standing. "You are the share of the god Savitṛ,"—with this on the north: *brahman* indeed is the god Savitṛ, *brahman* is Bṛhaspati, *brahman* is the fourfold (*catuṣṭoma*)—verily he places *brahma*-splendor on the north, therefore the northern side is richer in *brahma*-splendor; it contains Savitṛ (*sāvitravatī*), for impulsion—therefore of *Brāhmaṇas*, the northern gain (*udīcī saniḥ*) is impelled/prosperous. "Supporter (*dhartra*), the fourfold (*catuṣṭoma*),"—with this he lays in front: the mouth of the sacrifice indeed is *dhartra*...
+…you are,” he says in the west. Aditi is a foundation, as are Pūṣan and the chant of three nines. He lays it for stability. “You are the share of the god Savitṛ,” he says in the north. Savitṛ is sacred power, as are Bṛhaspati and the fourfold chant. He puts sacred lustre in the north. Thus the northern side has greater sacred lustre. The formula names Savitṛ to give impetus. Thus the gain of Brahmins is impelled northward. “Support, the fourfold chant,” he says in front. Support opens the sacrifice…
 
 ### Explanation
 
@@ -1741,17 +1743,17 @@ Places Aditi-Pūṣan (27-fold) on the west and Savitṛ-Bṛhaspati (4-fold/*ca
 
 ### Meaning
 
-...the mouth of the sacrifice is the fourfold—verily he arranges the mouth of the sacrifice in front. "You are the share of the *Yāvas*,"—with this on the south: the [bright] months/half-months (*māsāḥ*) indeed are *yāvas*, the dark half-months (*ardhamāsāḥ*) are *ayāvas*—therefore southward-turning are the months; food indeed are the *yāvas*, food is offspring—verily he places food on the south, therefore food is eaten with the right [hand]. "You are the share of the Ṛbhus,"—with this on the west, for firm standing. "Transformation (*vivarta*), the forty-eightfold (*aṣṭācatvāriṃśa*),"—with this on the north, for the equal possession of vigor of these two worlds: therefore these two worlds [heaven and earth] are equal in vigor (*samāvadvīryau*).
+…and so does the fourfold chant. He sets the opening of the sacrifice in front. “You are the travellers’ share,” he says in the south. The months are the travellers and the half-months the non-travellers. That is why the months turn to the right. The travellers are food and offspring are food. He puts food in the south. Thus one eats with the right hand. “You are the share of the Ṛbhus,” he says in the west for stability. “Turning, forty-eightfold,” he says in the north to give these two worlds strength. That is why these worlds are equal in strength.
 
 ### Explanation
 
-Completes the *Sṛṣṭi* sequence with the *Yāvas* (waxing lunar periods) on the south, the Ṛbhus on the west, and the 48-fold *Vivarta* on the north, balancing the power of heaven and earth.
+The passage calls the months *yāvas* and the half-months *ayāvas*. The translation takes these as contrasting names for those who travel and those who do not. The final brick gives heaven and earth equal strength.
 
 ## 5.174
 
 ### Meaning
 
-For whomsoever the ones with "head/foremost" (*mukhyavatīḥ*) are laid in front, he becomes foremost (*mukhya*) indeed, and a foremost one is born to him; for whomsoever the ones with "food" (*annavatīḥ*) are on the south, he eats food, and an eater of food is born to him; for whomsoever the ones with "firm standing" (*pratiṣṭhāvatīḥ*) are on the west, he stands firm indeed; for whomsoever the ones with "vigor" (*ojasvatīḥ*) are on the north, he becomes vigorous indeed, and a vigorous one is born to him. An *arka* indeed is this, namely Agni: this itself is its *stotra* (chant), this its *śastra* (recitation), when this arrangement (*vidhā*)...
+A man for whom the bricks naming the head are laid in front comes first and a leader is born to him. With the food bricks in the south he eats food and an eater of food is born to him. With the foundation bricks in the west he stands firm. With the bricks of strength in the north he grows strong and a strong child is born to him. Agni is a song of praise. This is his sung praise, this his recited praise, when this arrangement…
 
 ### Explanation
 
@@ -1761,7 +1763,7 @@ Summarizes the fourfold directional fruit of the *Sṛṣṭi* bricks and identi
 
 ### Meaning
 
-...is arranged: verily in the *arka* itself what pertains to the *arka* (*arkyām*) is arranged; he eats food, and an eater of food is born to him, for whom this arrangement is arranged and who knows it thus. He lays down the *Sṛṣṭi* bricks: verily just as created (*yathāsṛṣṭam*) he secures [the universe]. Truly this [universe] was neither day nor night, undistinguished (*avyāvṛttam*); those gods beheld these *Vyuṣṭi* ("dawn-breaking") [bricks] and laid them down—thence indeed this dawned forth (*vyaucchat*). For whomsoever these are laid down, it dawns forth for him, and also he smites away darkness.
+…is made. What belongs to the song is set in its proper order in the song itself. The man for whom this arrangement is made, and the man who knows it thus, eats food and an eater of food is born to him. He lays down the creation bricks and secures the world just as it was created. There was neither day nor night. All was undivided. The gods saw these dawn bricks and laid them down. Then dawn broke over this world. Dawn breaks for the man for whom they are laid. He also drives away darkness.
 
 ### Explanation
 
@@ -1771,7 +1773,7 @@ Closes *Anuvāka* 4 by summarizing the *Sṛṣṭi* bricks and adding the *Vyu�
 
 ### Meaning
 
-(*uttarataḥ*, *dhatte*, *tasmāt*, *upadhīyante*, *ṛṣayaḥ*, *asṛjata yat*, and forty-three [extra words] `|| 5 ||`.)
+The index for section 5 gives “in the north,” “he places,” “therefore,” “are laid down,” “seers” and “he created when.” It counts forty-three more words.
 
 ### Explanation
 
@@ -1781,7 +1783,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 5 (`5.177`–`5.181
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 5: "O Agni, thrust away our born rivals!"—with this he lays in front: verily he thrusts away born rivals (*bhrātṛvyān*). "With force, [those] born [later],"—with this on the west: verily he thrusts back those about to be born. "The forty-fourfold *stoma*,"—with this on the south: *brahma*-splendor indeed is the forty-fourfold—verily he places *brahma*-splendor on the south, therefore the right half is richer in *brahma*-splendor. "The sixteenfold *stoma*,"—with this on the north: vigor (*ojas*) indeed is the sixteenfold—verily he places vigor on the north, therefore...
+“Agni, drive away our rivals already born,” he says as he lays the brick in front. He drives away rivals already born. “By force, those born,” he says in the west. He repels those yet to be born. “The forty-fourfold chant,” he says in the south. This chant is the lustre of sacred learning. He puts that lustre in the south. Thus the right side has greater sacred lustre. “The sixteenfold chant,” he says in the north. It is might. He puts might in the north. Thus…
 
 ### Explanation
 
@@ -1791,7 +1793,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 5 (`5.177`–`5.181
 
 ### Meaning
 
-...one advancing from the north conquers. A *vajra* indeed is the forty-fourfold, a *vajra* is the sixteenfold: when he lays down these two bricks, having thrust away both born and about-to-be-born rivals, he hurls the *vajra* after them, to lay them low. One rich in loose earth (*purīṣavatī*) he lays in the middle: loose earth (*purīṣa*) indeed is the middle of the self—verily he piles Agni with a self (*sātmānam*), and with a self (*sātmā*) he comes to be in yonder world who knows thus. These indeed are the bricks named *Asapatnā* ("rival-free"): for whomsoever these are laid down...
+…one advancing from the north wins. Both the forty-fourfold and the sixteenfold chants are thunderbolts. In laying these two bricks he drives away rivals already born and those yet to be born, then hurls the thunderbolt after them to strike them down. He lays a brick rich in loose earth in the middle. Loose earth is the middle of the body. He builds Agni with his body intact. Whoever knows this has his body intact in the world beyond. These bricks are called “rival-free.” The man for whom they are laid…
 
 ### Explanation
 
@@ -1801,7 +1803,7 @@ The fifth *Asapatnā* brick (marked with *purīṣa*) goes in the middle as the 
 
 ### Meaning
 
-...for him there is no rival (*sapatna*). An animal (*paśu*) indeed is this, namely Agni: he lays the *Virāj* [bricks] in the top layer (*uttamāyāṃ cityām*)—verily he places *Virāj* highest among cattle, therefore a man rich in cattle speaks the highest speech (*uttamāṃ vācam*). Ten by ten he lays them, for possession of vigor; crosswise (*akṣṇayā*) he lays them, therefore cattle move their limbs crosswise, for firm standing. What meters indeed were heaven-conferring (*suvargyāni*), by them the gods went to the heavenly world; thereupon the seers...
+…has no rival. Agni is an animal. He lays the Virāj bricks in the top layer. He puts Virāj highest among animals. Thus a man rich in livestock utters the highest speech. He lays the bricks ten at a time for strength. He lays them diagonally. That is why animals move their limbs diagonally to keep their footing. By the metres that lead to heaven the gods went to the heavenly world. Then the seers…
 
 ### Explanation
 
@@ -1811,7 +1813,7 @@ Lays the forty *Virāj* bricks (four sets of ten arranged crosswise) on the top 
 
 ### Meaning
 
-...wearied themselves and practiced austerity (*tapas*); those [meters] by austerity they beheld; out of them they fashioned these bricks—"The *Eva* meter," "The *Varivas* meter": them they laid down, and by them indeed they went to the heavenly world. When he lays down these bricks, whatever meters are heaven-conferring, by them the sacrificer goes to the heavenly world. By the sacrifice indeed Prajāpati emitted creatures; them by the *Stomabhāga* ("chant-portion") [bricks] he emitted. When...
+…toiled and practised austerity. Through austerity they saw those metres. From them they fashioned these bricks, “Course is the metre,” “Room is the metre.” They laid them down and through them reached heaven. When he lays these bricks the sacrificer reaches heaven through the very metres that lead there. Prajāpati created creatures through the sacrifice. He created them through the portions of praise. When…
 
 ### Explanation
 
@@ -1821,7 +1823,7 @@ Accounts for the *Chandaścit* bricks (named after the *Eva*, *Varivas*, and oth
 
 ### Meaning
 
-...he lays down the *Stomabhāgas*, verily thereby the sacrificer emits creatures. Bṛhaspati indeed gathered together this brilliance (*tejas*) of the sacrifice, namely the *Stomabhāgas*: when he lays down the *Stomabhāgas*, verily he piles Agni possessed of brilliance (*satejasam*). Bṛhaspati indeed beheld this firm standing (*pratiṣṭhā*) of the sacrifice, namely the *Stomabhāgas*: when he lays down the *Stomabhāgas*, [it is] for the firm standing of the sacrifice. Seven by seven he lays them, for possession of vigor; three in the middle, for firm standing.
+…he lays down the bricks called portions of praise, the sacrificer creates offspring. Bṛhaspati gathered the brilliance of the sacrifice in these portions of praise. When he lays them down he builds Agni with his brilliance. Bṛhaspati saw the foundation of the sacrifice in these portions of praise. He lays them down to give the sacrifice a firm footing. He lays seven at a time for strength, three in the middle for stability.
 
 ### Explanation
 
@@ -1831,7 +1833,7 @@ Closes *Anuvāka* 5: the *Stomabhāga* bricks (often laid as 7 × 4 around the s
 
 ### Meaning
 
-(*yuktagrāvā*, *prajāḥ*, *mithunī*, *antarikṣam*, and twelve [extra words] `|| 6 ||`.)
+The index for section 6 gives “with pressing stone harnessed,” “creatures,” “paired” and “middle air.” It counts twelve more words.
 
 ### Explanation
 
@@ -1841,7 +1843,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 6 (`5.183`–`5.185
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 6: "Ray (*raśmi*),"—with this indeed he emitted the sun; "Going forth (*preti*),"—with this *dharma*; "Following (*anviti*),"—with this heaven; "Junction (*saṃdhi*),"—with this the midspace; "Support (*pratidhi*),"—with this the earth; "Prop (*viṣṭambha*),"—with this rain; "Advancing (*pravā*),"—with this day; "Following after (*anuvā*),"—with this night; "Eager (*uśik*),"—with this the Vasus; "Harbinger (*praketa*),"—with this the Rudras; "Fair-shining (*sudīti*),"—with this the Ādityas; "Vigor (*ojas*),"—with this the *Pitṛs*; "Thread (*tantu*),"—with this creatures; "Conqueror of armies (*pṛtanāṣāṭ*),"—with this cattle; "Wealthy (*revat*),"—with this plants; "You are the *Abhijit*, with yoked pressing-stones (*yuktagrāvā*),"—...
+With “Ray” he created the sun, with “Going forth” sacred order, with “Following” heaven, with “Junction” the middle air, with “Support” earth, with “Prop” rain, with “Advancing” day, with “Following after” night, with “Eager” the Vasus, with “Signal” the Rudras, with “Bright light” the Ādityas, with “Strength” the Fathers, with “Thread” creatures, with “Conqueror of armies” livestock and with “Wealthy” plants. “You are the conqueror with pressing stone harnessed…
 
 ### Explanation
 
@@ -1851,7 +1853,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 6 (`5.183`–`5.185
 
 ### Meaning
 
-..."for Indra you, quicken Indra!"—with this on the south he pushed around (*paryauhat*) the *vajra*, for conquest (*abhijiti*). Those creatures he emitted without breath (*apaprāṇāḥ*); in them by "You are the overlord (*adhipati*)" he placed in-breath (*prāṇa*); by "Restrainer (*yantā*)," out-breath (*apāna*); by "Gliding (*saṃsarpa*)," sight (*cakṣus*); by "Strength-bestower (*vayodhāḥ*)," hearing (*śrotra*). Those creatures, breathing in, breathing out, seeing, hearing, did not pair (*na mithunī abhavan*): in them by "You are the threefold (*trivṛt*)" he placed pairing (*mithuna*). Those creatures, pairing...
+…for Indra I take you. Quicken Indra.” With these words he brought the thunderbolt round on the south for victory. He had created those creatures without breath. With “You are the overlord” he put the incoming breath in them, with “Restrainer” the outgoing breath, with “Gliding” sight and with “Giver of vigour” hearing. Though these creatures breathed in and out, saw and heard, they did not pair. With “You are threefold” he put pairing into them. Those creatures, although they paired…
 
 ### Explanation
 
@@ -1861,7 +1863,7 @@ Continues the *Stomabhāga* cosmogony: after wielding the southern *vajra*, Praj
 
 ### Meaning
 
-...did not procreate (*na prājāyanta*): them by "You are *Saṃroha* (ascending), you are *Nīroha* (descending)" he caused to procreate. Those creatures, having been procreated, did not stand firm (*na pratyatiṣṭhan*): them by "You are *Vasuka*, you are *Veṣaśri*, you are *Vasyaṣṭi*" he established firmly in these worlds. When he says, "You are *Vasuka*, you are *Veṣaśri*, you are *Vasyaṣṭi*," verily he establishes procreated creatures firmly in these worlds. With a self (*sātmā*) he ascends the midspace; with breath (*saprāṇaḥ*) he stands firm in yonder world; unfailing in *prāṇa* and *apāna* becomes he who knows thus.
+…did not reproduce. With “You are ascent, you are descent” he made them reproduce. The newborn creatures had no firm footing. With “You are rich in goods, you are splendidly dressed, you seek wealth” he established them in these worlds. When he says “You are rich in goods, you are splendidly dressed, you seek wealth,” he establishes the newborn creatures in these worlds. Whoever knows this mounts the middle air with body intact, stands in the world beyond with breath intact and never loses either breath.
 
 ### Explanation
 
@@ -1871,7 +1873,7 @@ Completes the *Stomabhāga* commentary: the final bricks impart reproduction and
 
 ### Meaning
 
-(*sambhṛtam*, *yannākasadaḥ*, *yannākasadaḥ*, *tat*, *paśūnām*, *eṣā vai*, and twenty-two [extra words] `|| 7 ||`.)
+The index for section 7 gives “gathered,” “when the heaven-seated bricks” twice, “that,” “of animals” and “this indeed.” It counts twenty-two more words.
 
 ### Explanation
 
@@ -1881,7 +1883,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 7 (`5.187`–`5.190
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 7: By the *Nākasad* ("firmament-seated") [bricks] the gods went to the heavenly world: that is the *Nākasad*-nature of the *Nākasads*. When he lays down the *Nākasads*, verily by the *Nākasads* the sacrificer goes to the heavenly world. The heavenly world indeed is *nāka* (free from sorrow): for whomsoever these are laid down, to him there is no sorrow (*akam*). The seat of the sacrificer (*yajamānāyatana*) indeed are the *Nākasads*: when he lays down the *Nākasads*, verily the sacrificer makes a seat for himself. The gathered brilliance (*tejas*) of the *Pṛṣṭha* chants indeed are the *Nākasads*: when he lays down the *Nākasads*...
+The gods went to heaven by the heaven-seated bricks. That is how the bricks got their name. When he lays them the sacrificer goes to heaven by them. The heavenly world is *nāka*, the vault of heaven. The man for whom they are laid has no sorrow, *aka*. The heaven-seated bricks are the abode of the sacrificer. In laying them he makes himself an abode. These bricks are the collected brilliance of the Pṛṣṭha chants. When he…
 
 ### Explanation
 
@@ -1891,7 +1893,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 7 (`5.187`–`5.190
 
 ### Meaning
 
-...verily he secures the brilliance of the *Pṛṣṭha* chants. He lays down the *Pañcacūḍā* ("five-crested") [bricks]: having become *Apsarases*, these attend upon him in yonder world; and also these are body-protectors (*tanūpānīḥ*) of the sacrificer. Whomever he hates, on him let him meditate while laying [them] down: verily he delivers him over to these deities, and forthwith (*tājak*) he comes to ruin. Above the *Nākasads* he lays them: just as having brought a wife home one seats her in the house, just like that is this.
+…lays them he secures the brilliance of the Pṛṣṭha chants. He lays down the five-crested bricks. They become celestial women and lie beside him in the world beyond. They also guard the sacrificer’s body. As he lays them he should think of anyone he hates. He hands that man over to these very deities and the man meets with distress at once. He lays them above the heaven-seated bricks, just as a man brings home a wife and seats her in his house.
 
 ### Explanation
 
@@ -1901,7 +1903,7 @@ Describes the five *Pañcacūḍā* bricks placed just above the *Nākasads*: th
 
 ### Meaning
 
-From behind facing east (*paścāt prācīm*) he lays the last one: therefore from behind facing east the wife (*patnī*) sits after [her husband]. He lays down the *Svayamātṛṇṇā* and the *Vikarṇī* at the top (*uttame*): breath (*prāṇa*) indeed is the *Svayamātṛṇṇā*, lifespan (*āyus*) is the *Vikarṇī*—verily he places breath and lifespan highest among the breaths, therefore breath and lifespan are highest among the breaths. Let him not lay another brick above [them]: if he were to lay another brick above [them], of cattle...
+He lays the last one behind, facing east. Thus the wife sits behind her husband facing east. He lays the naturally perforated stone and the Vikarṇī brick at the top. The stone is breath, the Vikarṇī the span of life. He places breath and lifespan highest among the vital powers. Thus these two rank highest. He should lay no further brick above them. If he did, he would cut off the breath and lifespan of the livestock…
 
 ### Explanation
 
@@ -1911,7 +1913,7 @@ Comments on the orientation of the last *Pañcacūḍā* brick (accounting for t
 
 ### Meaning
 
-...and of the sacrificer he would shut off breath and lifespan; therefore no other brick is to be laid above [them]. He lays down the *Svayamātṛṇṇā*: yonder [sky] indeed is the *Svayamātṛṇṇā*—verily he lays down yonder [sky]. He causes the horse to sniff it: verily he places breath in it; and also the horse pertains to Prajāpati (*prājāpatya*)—verily with Prajāpati he piles Agni. It is naturally perforated, for the release of the breaths, and also for looking out upon the heavenly world. This indeed is the striding-forth (*vikrānti*) of the gods, namely the *Vikarṇī*: when he lays down the *Vikarṇī*, verily he strides forth after the striding-forth of the gods. On the north he lays it: therefore an altar/fire has its service from the north (*uttarataupacāraḥ*). It contains "wind" (*vāyumatī*), for kindling.
+…and the sacrificer. That is why no further brick should be laid above them. He lays down the naturally perforated stone. It is the sky up there, so he lays down the sky itself. He has a horse sniff it and puts breath into it. The horse belongs to Prajāpati, so he builds Agni through Prajāpati. The opening lets the breaths pass and gives a view of heaven. The Vikarṇī is the stride of the gods. As he lays it he follows their stride. He lays it in the north. Thus one approaches Agni from the north. The formula names the wind to kindle the fire.
 
 ### Explanation
 
@@ -1921,7 +1923,7 @@ Closes *Anuvāka* 7: the top *Svayamātṛṇṇā* represents heaven itself, an
 
 ### Meaning
 
-(*teja eva*, *paśavaḥ*, *paśavo yajamānaḥ*, and one [extra word] `|| 8 ||`.)
+The index for section 8 gives “brilliance itself,” “livestock” and “livestock, the sacrificer.” It counts one more word.
 
 ### Explanation
 
@@ -1931,7 +1933,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 8 (`5.192`–`5.194
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 8: He lays down the *Chandasyā* ("meter") bricks: cattle indeed are the meters—verily he secures cattle. The meters indeed are the wealth (*vāmam*) of the gods, cattle are wealth—verily he secures cattle. Yajñasena Caitriyāyaṇa indeed knew this layer (*citim*), and by it indeed he secured cattle: when he lays down this [set], verily he secures cattle. The *Gāyatrīs* he lays in front: *Gāyatrī* indeed is brilliance (*tejas*)—verily brilliance...
+He lays down the metres. The metres are livestock, so he secures livestock. The metres are the wealth of the gods. Livestock are wealth. He secures wealth in the form of livestock. Yajñasena Caitriyāyaṇa knew this layer and secured livestock by it. In laying this layer he secures livestock. He lays the Gāyatrī verses in front. Gāyatrī is brilliance. It is brilliance…
 
 ### Explanation
 
@@ -1941,7 +1943,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 8 (`5.192`–`5.194
 
 ### Meaning
 
-...he places at the mouth/head. They have "head" (*mūrdhanvatīḥ*): verily he makes him the head among his equals. He lays the *Triṣṭubhs*: *Triṣṭubh* indeed is Indra-power (*indriya*)—verily he places Indra-power in the middle. He lays the *Jagatīs*: cattle pertain to *Jagatī* (*jāgatāḥ*)—verily he secures cattle. He lays the *Anuṣṭubhs*: breaths indeed are *Anuṣṭubh*—for the release of the breaths. *Bṛhatīs*, *Uṣṇihās*, *Paṅktis*, *Akṣarapaṅktis*—diverse-formed (*viṣurūpāni*) meters he lays down: diverse-formed indeed are cattle, and cattle are the meters—verily diverse-formed...
+…he puts at the mouth. The formulas name the head. He makes the man head among his peers. He lays the Triṣṭubh verses. Triṣṭubh is power. He puts power in the middle. He lays the Jagatī verses. Livestock belong to Jagatī, so he secures livestock. He lays the Anuṣṭubh verses. Anuṣṭubh is the breaths. He lays them to let the breaths pass. He lays metres of many forms, Bṛhatī, Uṣṇih, Paṅkti and Akṣarapaṅkti. Animals have many forms and animals…
 
 ### Explanation
 
@@ -1951,7 +1953,7 @@ Maps the major meters (*Gāyatrī* at the head, *Triṣṭubh* in the torso, *Ja
 
 ### Meaning
 
-...cattle he secures; diverse-formed [wealth/cattle] is seen in his house for whomsoever these are laid down and who knows them thus. He lays the *Aticchandas* ("hyper-meter"): *Aticchandas* indeed is all the meters—verily with all the meters he piles him. The pinnacle (*varṣma*) indeed of the meters is the *Aticchandas*: when he lays the *Aticchandas*, verily he makes him the pinnacle among his equals. He lays the *Dvipadās* (two-footed verses): two-footed is the sacrificer, for firm standing.
+…are the metres. He secures livestock of many forms. Such variety is seen in the house of the man for whom these bricks are laid and of the man who knows them thus. He lays the extended metre, Aticchandas. This comprises all the metres. With all the metres he builds Agni. Aticchandas is the summit of the metres. In laying it he raises the man to the summit among his peers. He lays verses of two feet. The sacrificer stands on two feet. He lays them for stability.
 
 ### Explanation
 
@@ -1961,7 +1963,7 @@ Closes *Anuvāka* 8: the *Aticchandas* encapsulates every meter to crown the sac
 
 ### Meaning
 
-(*suvargam eva*, *tā eva*, and four [extra words] `|| 9 ||`.)
+The index for section 9 gives “heavenly indeed” and “those very ones.” It counts four more words.
 
 ### Explanation
 
@@ -1971,7 +1973,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 9 (`5.196`–`5.197
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 9: For all the deities indeed Agni is piled; if he were not to lay the *Sayuj* ("conjoined") bricks, the deities would sever (*vṛñjīran*) Agni from him. When he lays the *Sayuj* bricks, verily he piles him conjoined (*sayujam*) with himself—he is not severed from Agni; and also just as a man is bound together with sinews (*snāvabhiḥ*), even so by these Agni is bound together. With Agni indeed the gods went to the heavenly world; they became yonder *Kṛttikās* (Pleiades): for whomsoever these are laid down, to the heavenly...
+Agni is built for all the gods. If he omitted the conjoining bricks, the gods would cut him off from Agni. When he lays them he builds Agni joined to himself and stays united with him. Just as sinews hold a man together, these bricks hold Agni together. With Agni the gods went to heaven and became those stars, the Kṛttikās. The man for whom these bricks are laid goes to the heavenly…
 
 ### Explanation
 
@@ -1981,7 +1983,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 9 (`5.196`–`5.197
 
 ### Meaning
 
-...world he goes; he attains brightness (*prakāśa*), and becomes wondrous (*citra*) indeed. He lays the *Maṇḍaleṣṭakās* ("disk/world bricks"): these [three] worlds indeed are the *Maṇḍaleṣṭakās*; these worlds indeed are the citadels of the gods (*devapurāḥ*)—verily he enters the citadels of the gods, and having piled Agni he does not come to ruin. He lays the *Viśvajyotis* ("all-light") bricks: verily by these he makes these worlds full of light; and also these uphold the breaths of the sacrificer. These indeed are the heaven-conferring deities—grasping hold of them indeed he goes to the heavenly world.
+…world. He comes into the light and becomes a wonder. He lays the circular bricks. These bricks are the worlds. The worlds are the citadels of the gods. He enters those citadels and after building Agni comes to no harm. He lays the all-light bricks. With them he makes these worlds full of light. They also sustain the sacrificer’s breaths. These deities lead to heaven. Holding fast to them he reaches the heavenly world.
 
 ### Explanation
 
@@ -1991,7 +1993,7 @@ Closes *Anuvāka* 9: the *Maṇḍaleṣṭakās* serve as divine fortresses (*d
 
 ### Meaning
 
-(*evaṃ prāpnoti*, *ādityāḥ*, *ardhayati*, and forty-nine [extra words] `|| 10 ||`.)
+The index for section 10 gives “thus he attains,” “the Ādityas” and “he enriches.” It counts forty-nine more words.
 
 ### Explanation
 
@@ -2001,7 +2003,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 10 (`5.199`–`5.20
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 10: He lays the *Vṛṣṭisani* ("rain-winning") bricks: verily he secures rain. If he were to set them down in one place, it would rain in one season only; he sets them down going around in order: therefore it rains in all seasons. "You are winning the east-wind (*purovātasani*)," he says: this indeed is the form of rain—verily by form he secures rain. By the *Saṃyānī* ("voyaging-together") [bricks] the gods voyaged together across these worlds: that is the *Saṃyānī*-nature of the *Saṃyānīs*. When he lays the *Saṃyānīs*, just as one voyages across waters in a boat, even so...
+He lays the rain-winning bricks and secures rain. If he laid them all together it would rain in only one season. He sets them down in order as he goes round, so it rains in every season. “You win the east wind,” he says. This is the form of rain. Through its form he secures rain. With the voyaging bricks the gods travelled together through these worlds. That is how the bricks got their name. When he lays them, just as one crosses water in a boat…
 
 ### Explanation
 
@@ -2011,7 +2013,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 10 (`5.199`–`5.20
 
 ### Meaning
 
-...by these the sacrificer voyages together across these worlds. A boat (*plava*) indeed of Agni are these, namely the *Saṃyānīs*: when he lays the *Saṃyānīs*, verily he lays a boat for Agni—even for him in whose [altar], when these have been laid, waters carry away Agni, uncarried-away indeed is his Agni. He lays the *Ādityeṣṭakās* ("Āditya bricks"): the Ādityas indeed repel from prosperity (*bhūti*) him who, though fit for prosperity, does not attain prosperity—the Ādityas...
+…so by these bricks the sacrificer traverses these worlds. The voyaging bricks are Agni’s boat. In laying them he provides Agni with a boat. Even if the waters carry off the fire after he has laid these bricks, his Agni remains with him. He lays the Āditya bricks. The Ādityas keep a man from prosperity when he deserves it yet fails to attain it. Those same Ādityas…
 
 ### Explanation
 
@@ -2021,7 +2023,7 @@ Adds a practical ritual safeguard: if floodwaters wash over a fire-altar equippe
 
 ### Meaning
 
-...make him attain prosperity. Yonder sun indeed takes away the radiance (*ruc*) of him who, having piled Agni, does not shine: when he lays the *Ādityeṣṭakās*, yonder sun places radiance in him—just as yonder [sun] shines among the gods, even so does this one shine among men. He lays the *Ghṛteṣṭakās* ("ghee bricks"): this indeed is Agni's dear abode, namely ghee—verily with his dear abode he causes him to thrive...
+…bring him to prosperity. When a man builds Agni yet fails to shine, the sun up there has taken his radiance. When he lays the Āditya bricks that very sun puts radiance into him. As the sun shines among gods, so he shines among men. He lays the ghee bricks. Ghee is Agni’s beloved abode. He endows him with his beloved abode…
 
 ### Explanation
 
@@ -2031,7 +2033,7 @@ The *Ādityeṣṭakās* restore solar radiance (*ruc*) to the sacrificer, and t
 
 ### Meaning
 
-...and also with brilliance (*tejas*). He sets them down going around in order (*anuparihāram*): verily without omission (*aparivargam*) he places brilliance in him. Prajāpati piled Agni; he became deprived of fame (*yaśasā vyārdhyata*); he beheld these *Yaśodā* ("fame-giving") [bricks] and laid them down—by them indeed he placed fame in himself. When he lays down the *Yaśodās*, verily by them the sacrificer places fame in himself. Five he lays down: fivefold (*pāṅkta*) is man—so great as man is, in him he places fame.
+…and with brilliance too. He sets them down in order as he goes round, putting brilliance into him without leaving any part out. Prajāpati built Agni and lost his fame. He saw these fame-giving bricks and laid them down. With them he put fame into himself. When he lays them the sacrificer puts fame into himself. He lays down five. Man is fivefold. He puts fame into the whole man.
 
 ### Explanation
 
@@ -2041,7 +2043,7 @@ Closes *Anuvāka* 10 with the five *Yaśodā* bricks, matching the fivefold huma
 
 ### Meaning
 
-(*abhavan*, *āyur eva*, *ṛtavyā upa*, and twenty-six [extra words] `|| 11 ||`.)
+The index for section 11 gives “they prospered,” “lifespan itself” and “down with the seasonal bricks.” It counts twenty-six more words.
 
 ### Explanation
 
@@ -2051,7 +2053,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 11 (`5.204`–`5.20
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 11: The gods and the *asuras* were arrayed in battle; fewer were the gods, more were the *asuras*. Those gods beheld these [*Bhūyaskṛt*] bricks and laid them down: by "You are increasing (*bhūyaskṛt*)" indeed they became more; by "with trees, with plants, you are room-making (*varivaskṛt*)" they conquered this [earth]; by "You are eastern (*prācy asi*)" they conquered the eastern quarter; by "You are upper (*ūrdhvāsi*)" they conquered yonder [heaven]; by "Sitting in the midspace, sit in the midspace!" they conquered the midspace—thereupon the gods thrived...
+The gods and the Asuras stood ready for battle. The gods were fewer and the Asuras more numerous. The gods saw these bricks and laid them down. With “You bring increase” they grew in number. With “You make room with trees and herbs” they won this earth. With “You face east” they won the eastern quarter. With “You rise upright” they won the sky. With “You sit in the middle air, sit in the middle air” they won the middle air. Then the gods prospered…
 
 ### Explanation
 
@@ -2061,7 +2063,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 11 (`5.204`–`5.20
 
 ### Meaning
 
-...and the *asuras* were defeated. For whomsoever these are laid down, he becomes more (*bhūyān*) indeed, he conquers these worlds, he thrives himself, and his rival is defeated. "Sitting in the waters, sitting as a falcon," he says: this indeed is Agni's form—verily by form he secures Agni. "In the wealth of the earth I seat you," he says: verily by these he makes these worlds rich in wealth. He lays the *Āyuṣyā* ("life-giving") [bricks]: verily lifespan (*āyus*)...
+…and the Asuras fell. The man for whom these bricks are laid grows greater and conquers these worlds. He himself prospers and his rival falls. “You sit in the waters, you sit with the falcon,” he says. This is Agni’s form. Through his form he secures Agni. “I seat you in the wealth of earth,” he says. With these bricks he enriches these worlds. He lays the life-giving bricks. He puts life…
 
 ### Explanation
 
@@ -2071,7 +2073,7 @@ Continues through the *Apsuṣad/Śyenasad* and *Draviṇa* formulas and introdu
 
 ### Meaning
 
-...he places in him. "O Agni, what is your highest heart-name (*hṛnnāma*)," he says: this indeed is Agni's dear abode—his dear abode he attains. "Come, let us two embrace!" he says: verily he encompasses him. "Share in the five peoples (*pāñcajanyeṣu*), O Agni!" he says: this indeed is Agni of the five peoples, namely the five-layered one (*pañcacitīka*)—therefore he speaks thus. He lays the *Ṛtavyā* bricks: this indeed is the dear abode of the seasons, namely the *Ṛtavyās*—verily he secures the dear abode of the seasons. "Fair-fixed (*sumeka*)," he says: the year indeed is *sumeka*—verily he attains the dear abode of the year.
+…into him. “Agni, that highest name of your heart,” he says. This is Agni’s beloved abode. He reaches that abode. “Come, let us embrace,” he says, wrapping himself in Agni. “Be among the five peoples, Agni,” he says. Agni of the five layers is Agni of the five peoples. That is why he says this. He lays the seasonal bricks. They are the beloved abode of the seasons. He secures their beloved abode. “Well settled,” he says. The year is the well-settled one. He reaches the beloved abode of the year.
 
 ### Explanation
 
@@ -2081,7 +2083,7 @@ Closes *Anuvāka* 11 (and the main five-layer brick-laying *Brāhmaṇa*): the f
 
 ### Meaning
 
-(*sarvaṃ pāpmānam*, *avṛhat*, and twelve [extra words] `|| 12 ||`.)
+The index for section 12 gives “all evil” and “tore out.” It counts twelve more words.
 
 ### Explanation
 
@@ -2091,7 +2093,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 12 (`5.208`–`5.20
 
 ### Meaning
 
-*Prapāṭhaka* 3, *Anuvāka* 12: Prajāpati's eye swelled (*aśvayat*); that fell away; that became the horse (*aśva*): in that it swelled (*aśvayat*), that is the horse-ness (*aśvatva*) of the horse. That the gods restored by means of the *Aśvamedha* (horse sacrifice) itself. This one indeed makes Prajāpati whole (*sarvam*) who sacrifices with the *Aśvamedha*—he becomes whole indeed. Verily this is the expiation (*prāyaścitti*) for everything, the medicine (*bheṣaja*) for everything: all evil indeed did the gods cross beyond by this—even *brahman*-slaying (*brahmahatyā*) did they cross beyond by this. All evil...
+Prajāpati’s eye swelled, fell out and became a horse. Because it swelled, *aśvayat*, the horse is called *aśva*. The gods put the eye back by means of the horse sacrifice. Whoever performs the horse sacrifice makes Prajāpati whole and becomes whole himself. It is an expiation for everything, a remedy for everything. By it the gods passed beyond all evil. By it they passed beyond even the killing of a Brahmin. All evil…
 
 ### Explanation
 
@@ -2101,17 +2103,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 3, *Anuvāka* 12 (`5.208`–`5.20
 
 ### Meaning
 
-...he crosses beyond, he crosses beyond *brahman*-slaying, who sacrifices with the *Aśvamedha* and who knows it thus. The upper/left (*uttaram*) eye of Prajāpati indeed swelled: therefore from the left/north side of the horse they cut off [portions], from the right/south side of other animals. There is a mat (*kaṭa*) of reed (*vetasa*): having its womb in the waters (*apsuyoni*) indeed is the horse, and born in the waters is the reed—verily he establishes him firmly in his own womb. The *stoma* is the fourfold (*catuṣṭoma*): the horse's thigh tore out (*avṛhat*) with a wrench (*saraṭ*)—that the gods restored by the fourfold *stoma* itself; in that the *stoma* is the fourfold, [it is] for the wholeness (*sarvatva*) of the horse.
+…he passes beyond, even the killing of a Brahmin, who performs the horse sacrifice or knows it thus. The eye of Prajāpati that swelled was his left. Thus they cut portions from the horse on the north side and from other animals on the south. The mat is made of cane. The horse has its womb in water and cane grows in water. He sets the horse in its own womb. The chant is fourfold. A bee tore out the horse’s thigh and the gods restored it with the fourfold chant. The chant is fourfold to make the horse whole.
 
 ### Explanation
 
-Closes *Anuvāka* 12 and *Prapāṭhaka* 3 with three *Aśvamedha* ritual details: why portions are carved from the horse's left side (Prajāpati's left eye), why it is slain on a water-born *vetasa*-reed mat, and why the *catuṣṭoma* chant heals the mythological dislocation of the horse's thigh.
+The word *uttara* links the left eye and the north side, the left of someone facing east. The reading “bee” takes *saraṭ* as the creature that tears out the thigh.
 
 ## 5.210
 
 ### Meaning
 
-(*devāsurāḥ*, *tenartavyāḥ*, *rudro 'śman*, *nṛṣade vaṭ*, *ud enam*, *prācīm iti*, *vasordhārām*, *agnir devebhyaḥ*, *suvargāya*, *yatrākūtāya*, *chandaścitam*, *pavasva*, twelve [anuvākas] `|| 12 ||`; *devāsurāḥ*, *ajāyāṃ vai*, *grumuṣṭiḥ*, *prathamo devayatām*, *etad vai chandasām*, *ṛdhnoti*, fifty-eight [`pañcikās`?] `|| 58 ||`; *devāsurāḥ ... sarvaṃ jayati* `||`; Hariḥ Om; let this be an offering to Śrī Kṛṣṇa!)
+The twelve sections begin “gods and Asuras,” “by that the seasonal bricks,” “Rudra in stone,” “to him seated among men, Vaṭ,” “raise him,” “pointing east,” “the stream of wealth,” “Agni from the gods,” “for heaven,” “where, for the intention,” “built with metres” and “flow clear.” The cues for the fifty-eight groups are “gods and Asuras,” “in the she-goat indeed,” “the grumuṣṭi plant,” “first among worshippers,” “this indeed of metres” and “he prospers.” The lesson runs from “gods and Asuras” to “he wins all.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -2121,7 +2123,7 @@ Traditional *Prapāṭhaka*-level *koṣṭhaka* summary indexing the twelve *an
 
 ### Meaning
 
-(*bhrātṛvyaḥ*, *loka eva*, *etāni*, and forty-one [extra words] `|| 1 ||`.)
+The index for section 1 gives “rival,” “the world itself” and “these.” It counts forty-one more words.
 
 ### Explanation
 
@@ -2131,7 +2133,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 1 (`5.212`–`5.215
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 1: The gods and the *asuras* were arrayed in battle; they did not conquer each other. Indra beheld these *Indratanū* ("Indra's bodies") [bricks] and laid them down—by them indeed he placed body, Indra-power, and vigor in himself; thereupon the gods thrived and the *asuras* were defeated. When he lays down the *Indratanūs*, verily by them the sacrificer places body, Indra-power, and vigor in himself, and also he piles Agni together with Indra (*sendram*), with a body (*satanum*): he thrives himself, and his rival...
+The gods and the Asuras stood ready for battle. Neither side prevailed. Indra saw these bodies and laid them down. With them he gave himself body, power and strength. Then the gods prospered and the Asuras fell. In laying the bricks called Indra’s bodies the sacrificer gives himself body, power and strength. He also builds Agni together with Indra, complete with a body. He himself prospers and his rival…
 
 ### Explanation
 
@@ -2141,7 +2143,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 1 (`5.212`–`5.215
 
 ### Meaning
 
-...is defeated. The sacrifice departed from the gods; they could not secure it; they beheld these *Yajñatanū* ("sacrifice's bodies") [bricks] and laid them down—by them indeed they secured the sacrifice. When he lays down the *Yajñatanūs*, verily by them the sacrificer secures the sacrifice. Thirty-three he lays down: thirty-three indeed are the deities—verily he secures the deities, and also he piles Agni with a self (*sātmānam*) and with a body (*satanum*); with a self he comes to be in yonder world...
+…falls. The sacrifice left the gods. They could not secure it. They saw the bricks called the bodies of the sacrifice and laid them down. With them they secured the sacrifice. In laying these bricks the sacrificer secures the sacrifice. He lays thirty-three. The deities number thirty-three, so he secures the deities. Moreover he builds Agni complete with self and body. With self intact he dwells in the world beyond…
 
 ### Explanation
 
@@ -2151,7 +2153,7 @@ Explains the thirty-three *Yajñatanū* bricks, corresponding to the thirty-thre
 
 ### Meaning
 
-...who knows thus. He lays the *Jyotiṣmatī* ("light-containing") [bricks]: verily he places light in him; by these indeed Agni, when piled, blazes—with these he kindles him; there is light for him in both worlds. He lays the *Nakṣatreṣṭakās* ("lunar-mansion bricks"): these indeed are the lights of heaven—verily he secures them; these indeed are the lights of those who have done well (*sukṛtām*), namely the *nakṣatras*—them he attains, and also he makes these...
+…whoever knows this. He lays down the light-bearing bricks and puts light into him. Through these Agni blazes when built. With them he kindles him. The sacrificer has light in both worlds. He lays the constellation bricks. These are the lights of heaven. He secures them. The constellations are the lights of those who have done good. He reaches them. Moreover he makes these…
 
 ### Explanation
 
@@ -2161,7 +2163,7 @@ The *Jyotiṣmatī* bricks ignite the altar's brilliance across this world and t
 
 ### Meaning
 
-...to be lights shining down (*anūkāśam*), for looking out upon the heavenly world. If he were to lay them touching one another (*saṃspṛṣṭāḥ*), he would shut off the place (*lokam*) for rain—Parjanya would not rain; he lays them not touching one another (*asaṃspṛṣṭāḥ*): verily he makes a place for rain, and Parjanya becomes prone to rain. Some in front pointing west he lays, others behind pointing east: therefore eastern and western *nakṣatras* revolve.
+…lights a window through which to see heaven. If he laid the bricks touching each other he would close the space for rain and Parjanya would withhold rain. He lays them with gaps between them. He makes room for rain and Parjanya gives rain. He lays some in front facing west and others behind facing east. Thus the constellations turn eastward and westward.
 
 ### Explanation
 
@@ -2171,7 +2173,7 @@ Closes *Anuvāka* 1: leaving gaps between the *Nakṣatra* bricks leaves room fo
 
 ### Meaning
 
-(*sayonim*, *etā vai*, *karoti*, and thirty-nine [extra words] `|| 2 ||`.)
+The index for section 2 gives “with a womb,” “these indeed” and “he makes.” It counts thirty-nine more words.
 
 ### Explanation
 
@@ -2181,7 +2183,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 2 (`5.217`–`5.220
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 2: He lays down the *Ṛtavyā* ("seasonal") bricks, for the ordering (*kḷpti*) of the seasons; in pairs (*dvaṃdvam*) he lays them: therefore the seasons are in pairs. Unheld, as it were, is this, namely the middle layer, the midspace, as it were, is this: in pairs in the other layers he lays them, four in the middle [layer], for holding. The inner binding (*antaḥśleṣaṇam*) indeed of the layers are these, namely the *Ṛtavyās*: when he lays the *Ṛtavyās*, [it is] for the holding apart (*vidhṛti*) of the layers. Along with [them] he lays *avakā* (marsh-moss): this indeed is Agni's womb—with a womb...
+He lays the seasonal bricks to put the seasons in order. He lays them in pairs. Thus the seasons come in pairs. The middle layer seems to have no support. It is like the middle air. In the other layers he lays the bricks in pairs, but in the middle he lays four for support. The seasonal bricks bind the layers together within. He lays them to hold the layers apart. He lays water moss alongside them. This is Agni’s womb. With a womb…
 
 ### Explanation
 
@@ -2191,7 +2193,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 2 (`5.217`–`5.220
 
 ### Meaning
 
-...indeed he piles Agni. Viśvāmitra indeed said: "Truly he gave food by sacred formula for whom these are laid down, and who knows them thus!" The year indeed thrusts him from firm standing who, having piled Agni, does not stand firm: five earlier layers there are, and then he piles a sixth layer—six indeed are the seasons, the year; verily in the seasons, in the year, he stands firm. These indeed...
+…he builds Agni. Viśvāmitra said, “May the man for whom they are laid eat food through the sacred utterance, and so too the man who knows them thus.” The year pushes away from stability the man who builds Agni yet gains no firm footing. First there are five layers. Then he builds a sixth. Six seasons make the year. In the seasons, in the year he gains a firm footing. These…
 
 ### Explanation
 
@@ -2201,7 +2203,7 @@ Explains an optional sixth layer (*ṣaṣṭhī citi*) of bricks laid so that t
 
 ### Meaning
 
-...are the bricks named *Adhipatnī* ("overlord-mistress"): for whomsoever these are laid down, he becomes overlord (*adhipati*) among his equals. Whomever he hates, on him let him meditate while laying [them] down: verily he delivers him over to these deities, and forthwith (*tājak*) he comes to ruin. When the Aṅgirases were going to the heavenly world, whatever was the redemption (*niṣkṛti*) of the sacrifice, that they pushed back (*pratyauhan*) to the seers: that became gold (*hiraṇya*). In that he sprinkles with gold chips (*hiraṇyaśalkaiḥ*), [it is] for the redemption of the sacrifice, and also he makes medicine for it...
+…bricks are called mistresses. The man for whom they are laid becomes lord among his peers. As he lays them he should think of anyone he hates. He hands that man over to these deities and the man meets with distress at once. When the Aṅgirases went to heaven they sent back to the seers what redeemed the sacrifice. It became gold. He sprinkles with flakes of gold to redeem the sacrifice and also to make a remedy for it.
 
 ### Explanation
 
@@ -2211,7 +2213,7 @@ Describes the *Adhipatnī* bricks (conferring sovereignty and striking down riva
 
 ### Meaning
 
-...and also he causes him to thrive with form (*rūpeṇa*), and also by gold-light indeed he goes to the heavenly world. With a thousand-containing [formula] (*sāhasravatā*) he sprinkles: thousandfold is Prajāpati—for obtaining Prajāpati. "Let these bricks of mine, O Agni, be milch-cows (*dhenavaḥ*)!" he says: verily he makes them milch-cows; they attend upon him in yonder world yielding all desires (*kāmadughāḥ*).
+He also endows it with form, and by the light of gold he reaches heaven. He sprinkles with a formula naming a thousand. Prajāpati is thousandfold. He does this to reach Prajāpati. “Agni, may these bricks of mine be milch cows,” he says. He makes them milch cows for himself. In the world beyond they stand by him, yielding all he desires.
 
 ### Explanation
 
@@ -2221,7 +2223,7 @@ Closes *Anuvāka* 2 with the *Dhenu* prayer transforming every brick of the fini
 
 ### Meaning
 
-(*paśūnām*, *yataḥ*, *agre juhoti*, *aparivargam*, *evainaṃ śamayati*, and thirty [extra words] `|| 3 ||`.)
+The index for section 3 gives “of animals,” “going,” “he offers first,” “without omission” and “he calms him.” It counts thirty more words.
 
 ### Explanation
 
@@ -2231,7 +2233,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 3 (`5.222`–`5.226
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 3: Rudra indeed is this, namely Agni; he is now born, when he is completely piled. Just as a calf when born longs for the teat, even so he now longs for his allotted share (*bhāgadheya*). If he were not to offer an oblation to him, he would eye/burn up the *Adhvaryu* and the sacrificer: he offers the *Śatarudrīya* ("hundred-Rudra" litany)—verily by his allotted share he appeases him; neither the *Adhvaryu* nor the sacrificer comes to ruin. If of domestic animals...
+Agni is Rudra. He is born when the altar is fully built. As a newborn calf longs for the teat, so he now longs for his share. If the priest made him no offering, he would set his sights on the Adhvaryu and the sacrificer. He makes the offering to the hundred Rudras. With Rudra’s own share he calms him. Neither the Adhvaryu nor the sacrificer comes to harm. If with the milk of domestic animals…
 
 ### Explanation
 
@@ -2241,17 +2243,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 3 (`5.222`–`5.226
 
 ### Meaning
 
-...he were to offer with the milk, he would afflict domestic animals with burning pain; if of wild [animals], wild [animals]. He might offer with wild-sesame gruel (*jartilayavāgvā*) or with *gavīdhuka* (wild grain) gruel—he injures neither domestic animals nor wild [animals]; yet they say, "Truly not an oblation (*anāhuti*) are wild sesame and *gavīdhuka*!" He offers with goat's milk (*ajakṣīra*): pertaining to Agni indeed is the goat—he offers with an actual oblation (*āhutyā*), and he injures neither domestic animals nor wild [animals]. When the Aṅgirases were going to the heavenly world...
+…he were to offer, he would afflict domestic animals with burning pain. With the milk of wild ones he would afflict wild animals. He could offer gruel of wild sesame or gavīdhuka grain. He harms neither domestic nor wild animals. Yet they say, “Wild sesame and gavīdhuka are no offering.” He offers goat’s milk. The she-goat belongs to Agni. He makes a true offering and harms neither domestic nor wild animals. When the Aṅgirases were going to heaven…
 
 ### Explanation
 
-Debates the proper substance for the *Śatarudrīya* offering: cow's milk harms tame cattle, wild milk harms wild beasts, and wild-grain gruels (*jartila* / *gavīdhuka*) seem too lowly—so goat's milk (associated with Agni himself) is preferred as a true *āhuti*.
+The speaker considers two kinds of milk and two kinds of wild grain before choosing goat’s milk. The link between the she-goat and Agni makes this an acceptable offering.
 
 ## 5.224
 
 ### Meaning
 
-...they poured the hot *gharma* (milk-oblation) onto a she-goat; she, burning with pain, shed a leaf (*parṇam parājihīta*)—that became the *arka* (*Calotropis gigantea*) plant: that is the *arka*-ness of the *arka*. With an *arka* leaf he offers, so that it may share the same womb. Standing facing north (*udaṅ tiṣṭhan*) he offers: this indeed is Rudra's quarter—verily in his own quarter he buys off Rudra. On the last/outermost brick (*caramāyām iṣṭakāyām*) he offers: verily from the very end he buys off Rudra. Divided threefold (*tredhāvibhaktam*) he offers: three are these worlds—verily he makes these worlds equal in vigor. So much at first he offers...
+…they poured the hot milk on a she-goat. Burning, she shed a leaf. It became the arka plant. That is how the arka came to be. He offers with an arka leaf so the two may share one origin. He offers standing facing north. This is Rudra’s quarter. He pays Rudra off in his own quarter. He offers on the outermost brick, paying Rudra off at the very edge. He divides the offering in three. There are three worlds. He makes them equal in strength. He offers first at this height…
 
 ### Explanation
 
@@ -2261,7 +2263,7 @@ Explains the *arka* leaf used as the offering spoon (originating from a blistere
 
 ### Meaning
 
-...then so much, then so much: three are these worlds—verily he appeases him from these worlds. Three further oblations he offers: they amount to six—six indeed are the seasons; verily with the seasons he appeases him. If he were to offer walking around in order (*anuparikrāmam*), he would make Rudra walk about inside [the altar]; yet they say, "In which quarter indeed is Rudra, and in which [is he not]?" Walking around in order indeed is it to be offered: verily without omission (*aparivargam*) he appeases him.
+…then at this height and then at this height. There are three worlds. He calms Rudra in relation to these worlds. He makes three further offerings. That makes six. There are six seasons. Through the seasons he calms him. If he offered walking round, he would make Rudra move about inside. Yet they say, “In which quarter is Rudra, and in which is he absent?” He should offer as he walks round. Thus he calms him without leaving any place out.
 
 ### Explanation
 
@@ -2271,7 +2273,7 @@ The three ascending levels plus three descending offerings total six (the six se
 
 ### Meaning
 
-These indeed are the heaven-conferring deities, namely the last ones (*yā uttamāḥ*): those he causes the sacrificer to recite—by them he makes him go to the heavenly world. Whomever he hates, on the track (*saṃcare*) of his cattle let him cast down [the *arka* leaf]: whichever animal first steps upon it, that comes to ruin.
+The deities named last lead to heaven. He has the sacrificer recite their names and through them brings him to heaven. If he hates someone he should throw the leaf down on the path of that man’s cattle. The first animal to step on it comes to harm.
 
 ### Explanation
 
@@ -2281,7 +2283,7 @@ Closes *Anuvāka* 3: the final auspicious verses of *Kāṇḍa* 4.5.10–11 car
 
 ### Meaning
 
-(*śuk*, *vetasaḥ*, *apām*, *aṣṭābhir vi karṣati*, *nāntaḥ*, and forty-nine [extra words] `|| 4 ||`.)
+The index for section 4 gives “burning pain,” “cane,” “of the waters,” “he draws across with eight” and “no barrier.” It counts forty-nine more words.
 
 ### Explanation
 
@@ -2291,7 +2293,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 4 (`5.228`–`5.232
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 4: "On the stone your vigor (*aśmann ūrjam*),"—with this he sprinkles [the altar] around: verily he cleanses (*mārjayati*) it, and also refreshes (*tarpayati*) it; that [altar], refreshed, without hungering, without burning with grief, attends upon him in yonder world; he is refreshed with offspring and cattle who knows thus. "That nourishment and vigor bestow upon us, O Maruts, generous givers," he says: vigor indeed is food, food are the Maruts—verily he secures food. "May your hunger reach the stone, your burning pain yonder one...
+“Nourishment on the stone,” he says as he sprinkles all round. He cleanses and satisfies Agni. Satisfied, free from hunger and burning pain, Agni stands by him in the world beyond. Whoever knows this is satisfied with children and cattle. “Maruts, give us that food and nourishment in your generosity,” he says. Nourishment is food. The Maruts are food. He secures food. “May your hunger reach the stone and your burning pain that man…
 
 ### Explanation
 
@@ -2301,7 +2303,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 4 (`5.228`–`5.232
 
 ### Meaning
 
-...whom we hate!" he says: whomever he hates, him he afflicts with its hunger and burning pain. Thrice sprinkling around, he goes around: threefold (*trivṛt*) indeed is Agni—so great as Agni is, his burning pain he appeases. Thrice again he goes around: they amount to six—six indeed are the seasons; verily with the seasons he appeases its burning pain. The blossom (*puṣpa*) of the waters indeed is this, namely the *vetasa* reed; of the waters...
+…whom we hate,” he says. He afflicts the man he hates with Agni’s hunger and burning pain. He circles the altar three times, sprinkling as he goes. Agni is threefold. He calms the whole of Agni’s burning heat. He goes round three more times. That makes six. There are six seasons. Through the seasons he calms Agni’s heat. The cane is the flower of the waters. On the waters…
 
 ### Explanation
 
@@ -2311,7 +2313,7 @@ Three forward circuits plus three reverse circuits total six (matching the six s
 
 ### Meaning
 
-...the sediment/moss (*śara*) is *avakā*: with a *vetasa* branch and *avakā* plants he draws [the water] across (*vi karṣati*)—waters indeed are appeased; verily with the appeased ones he appeases its burning pain. Whichever animal first steps across the piled fire-altar, it is apt to burn him with heat (*śuc*): he draws across with a frog (*maṇḍūka*)—this indeed among animals is unfit for livelihood (*anupajīvanīya*), for it is neither among domestic animals nor among wild [game] animals; him alone he afflicts with burning pain. With eight [stanzas] he draws across...
+…the surface film is water moss. He draws a cane branch and water moss across the altar. The waters are at peace. With them he calms Agni’s heat. Agni is liable to scorch the first animal that steps across the completed altar. He draws a frog across. Among animals the frog is one that people do not live on. It belongs neither to domestic nor to wild animals. He inflicts the heat on it alone. He draws across with eight verses.
 
 ### Explanation
 
@@ -2321,7 +2323,7 @@ Explains dragging a live frog attached to a *vetasa* branch and *avakā* moss ac
 
 ### Meaning
 
-...eight-syllabled is the *Gāyatrī*, and Agni is of *Gāyatrī* nature—so great as Agni is, his burning pain he appeases. With [stanzas] containing "purifying" (*pāvakavatībhiḥ*): food indeed is the purifying (*pāvaka*)—verily with food he appeases its burning pain. Death indeed is this, namely Agni; the form of *brahman* is the black antelope skin: he puts on sandals of black antelope skin (*kārṣṇī upānahau*)—verily with *brahman* he places a barrier between himself and death. "He places a barrier against death, [and thereby] against food-eating!" they say: he puts on one and not the other—a barrier...
+Gāyatrī has eight syllables. Agni belongs to Gāyatrī. He calms the whole of Agni’s heat. The verses name the purifier. Food is the purifier. With food he calms Agni’s heat. Agni is death. The black antelope skin is the form of sacred power. He puts on sandals of black antelope skin. Through sacred power he puts a barrier between himself and death. “He shuts out death, but he shuts out the enjoyment of food too,” they say. He puts on one sandal and leaves the other off. He puts a barrier…
 
 ### Explanation
 
@@ -2331,7 +2333,7 @@ Eight *pāvakavatī* stanzas finish cooling the altar; then, because the consecr
 
 ### Meaning
 
-...against death indeed he places, and he secures food-eating. "Homage to your flame, to your glow!" he says: having paid homage indeed one waits upon a superior (*vasīyāṃsam*). "Let your missiles burn another than us!" he says: whomever he hates, him he afflicts with its burning pain. "Purifying, be auspicious to us!" he says: food indeed is the purifying—verily he secures food. With two [stanzas] he steps across, for firm standing; containing "water" (*apasyavatībhyām*), for appeasement.
+…between himself and death and secures the enjoyment of food. “Homage to your consuming power, to your flame,” he says. People bow before approaching a superior. “May your missiles burn someone other than us,” he says. He afflicts the man he hates with Agni’s heat. “Purifier, be kind to us,” he says. The purifier is food. He secures food. He steps over with two verses for a firm footing. Both name water to bring peace.
 
 ### Explanation
 
@@ -2341,7 +2343,7 @@ Closes *Anuvāka* 4 as the priest steps onto the cooled altar reciting the prote
 
 ### Meaning
 
-(*devāḥ*, *prājāpatyaḥ*, *vṛtraḥ*, *ciram*, *pāpmanaḥ*, and forty [extra words] `|| 5 ||`.)
+The index for section 5 gives “gods,” “belonging to Prajāpati,” “Vṛtra,” “for a long time” and “from evil.” It counts forty more words.
 
 ### Explanation
 
@@ -2351,7 +2353,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 5 (`5.234`–`5.238
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 5: "To the man-sitter, *vaṭ*!"—with this he pours an oblation (*vyāghārayati*): with a fivefold oblation (*pāṅktyāhutyā*) he takes hold of the mouth of the sacrifice. Crosswise (*akṣṇayā*) he pours: therefore cattle move their limbs crosswise, for firm standing. If he were to utter *vaṣaṭ*, his *vaṣaṭkāra* would become stale; if he were not to utter *vaṣaṭ*, the *rakṣases* would slay the sacrifice: "*vaṭ*," he says—cryptically he utters *vaṣaṭ*; his *vaṣaṭkāra* does not become stale, nor do the *rakṣases* slay the sacrifice. Oblation-eaters (*hutādaḥ*) indeed are some gods,...
+“To him seated among men, Vaṭ!” With this he pours the offering. With a fivefold offering he takes hold of the opening of the sacrifice. He pours diagonally. That is why animals move their limbs diagonally to keep their footing. If he cried “Vaṣaṭ,” his cry would lose its force. If he omitted the cry, demons would destroy the sacrifice. He says “Vaṭ,” uttering “Vaṣaṭ” indirectly. His cry keeps its force and demons do not destroy the sacrifice. Some gods eat offerings…
 
 ### Explanation
 
@@ -2361,7 +2363,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 5 (`5.234`–`5.238
 
 ### Meaning
 
-...non-oblation-eaters (*ahutādaḥ*) are others: them both the fire-piler (*agnicit*) gratifies. "Which gods among gods,"—with this he sprinkles with curds mixed with honey: both oblation-eating gods and non-oblation-eating [gods] the sacrificer gratifies, and they gratify the sacrificer; with curds indeed he gratifies the oblation-eaters, with honey the non-oblation-eaters. Domestic food indeed is this, namely curds; wild [food] is honey: when he sprinkles with curds mixed with honey, [it is] for securing both. With a *grumuṣṭi* (wild reed/branch) he sprinkles: pertaining to Prajāpati...
+…and others do not. The builder of the fire altar satisfies both groups. “Those gods among the gods,” he says, sprinkling with curds mixed with honey. The sacrificer satisfies both the gods who eat offerings and those who do not. They in turn satisfy him. With curds he satisfies the eaters of offerings and with honey the others. Curds are domestic food and honey is wild food. He sprinkles with curds mixed with honey to secure both. He sprinkles with the grumuṣṭi plant. It belongs to Prajāpati…
 
 ### Explanation
 
@@ -2371,7 +2373,7 @@ Distinguishes deities who consume burnt offerings (*hutādaḥ*, gratified by cu
 
 ### Meaning
 
-...indeed is *grumuṣṭi*, so that it may share the same womb. With two [stanzas], for firm standing. Going around in order without leaving any out (*anuparicāram*) he sprinkles: verily without omission he gratifies them. Truly he is deprived of breaths, of offspring, and of cattle who steps across while piling Agni: "Giver of in-breath, giver of out-breath," he says—verily he places the breaths in himself; "Giver of splendor (*varcas*), giver of room/wealth (*varivas*)," he says—offspring indeed is splendor, cattle are wealth; verily he places offspring and cattle in himself. Indra slew Vṛtra; him Vṛtra,...
+…so it shares the same origin. He uses two verses for a firm footing. He sprinkles as he goes round in order and satisfies them all without omission. A man who steps over Agni while building the altar loses his breaths, offspring and livestock. “Giver of incoming breath, giver of outgoing breath,” he says. He puts the breaths into himself. “Giver of splendour, giver of room,” he says. Offspring are splendour and livestock are room. He puts offspring and livestock into himself. Indra killed Vṛtra. Vṛtra…
 
 ### Explanation
 
@@ -2381,7 +2383,7 @@ Repairs any depletion suffered during the altar construction via *prāṇadā ap
 
 ### Meaning
 
-...when slain, bound with sixteen coils (*ṣoḍaśabhir bhogaiḥ*). He beheld this oblation to Agni Anīkavat and offered it; pleased by his own allotted share, Agni Anīkavat burned away Vṛtra's coils sixteenfold, and by the *Vaiśvakarmaṇa* [oblation] he was released from evil (*pāpmanaḥ*). When he offers the oblation to Agni Anīkavat, Agni Anīkavat, pleased by his own allotted share, burns away his evil, and by the *Vaiśvakarmaṇa* [oblation] he is released from evil. Whomever he may desire, "Slowly from evil...
+…though slain, bound him in sixteen coils. Indra saw this offering to Agni Anīkavat, lord of the host, and offered it. Pleased with his own allotted share, Agni Anīkavat burned away Vṛtra’s coils in sixteen parts. With the offering to Viśvakarman Indra was freed from evil. When he offers to Agni Anīkavat, Agni Anīkavat, pleased with his share, burns away the man’s evil. With the offering to Viśvakarman he is freed from evil. If he wishes someone to be freed from evil only after a long time…
 
 ### Explanation
 
@@ -2391,7 +2393,7 @@ Just as Agni Anīkavat burned through Vṛtra's sixteen constricting coils to fr
 
 ### Meaning
 
-...may he be released!"—for him let him offer each [formula] separately: slowly indeed he is released from evil. Whomever he may desire, "Immediately (*tājak*) may he be released from evil!"—for him let him offer all running straight through: immediately indeed he is released from evil. Or rather indeed separately (*nānā*) with the two hymns he offers: separately in the two hymns he places vigor, and also for firm standing.
+…he should offer for him one formula at a time. The man is freed from evil only after a long time. If he wishes someone to be freed from evil at once, he should run through all the formulas for him and then offer. The man is freed at once. Yet he offers separately with each of the two hymns. He puts strength into each hymn separately and gains a firm footing.
 
 ### Explanation
 
@@ -2401,7 +2403,7 @@ Closes *Anuvāka* 5 with the ritual speed-modulation (separate vs. continuous of
 
 ### Meaning
 
-(*prāṇaiḥ*, *poṣe*, *aprati*, *āgnīdhre*, *patim*, *eṣaḥ*, and ten [extra words] `|| 6 ||`.)
+The index for section 6 gives “with the breaths,” “increase,” “unopposed,” “in the fire tender’s hut,” “lord” and “this one.” It counts ten more words.
 
 ### Explanation
 
@@ -2411,7 +2413,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 6 (`5.240`–`5.245
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 6: "Carry him upward (*ud enam uttarāṃ naya*),"—with this he puts on kindling-sticks: just as one provides lodging (*avasam*) for a person going [on a journey], just like that is this. Three he puts on: threefold (*trivṛt*) indeed is Agni—so great as Agni is, for him he makes an allotted share. They are of *udumbara* wood: *udumbara* indeed is vigor (*ūrj*)—verily he adds vigor to him. "Upward [let] all the gods [lift] you," he says: all the gods indeed are the breaths—with the breaths...
+“Lead him up higher,” he says as he lays on kindling. It is like providing supplies for someone going to another people. He lays on three sticks. Agni is threefold. He provides the whole of Agni with his allotted share. The sticks are from the udumbara tree. Udumbara is nourishment. He gives him nourishment too. “All the gods lift you up,” he says. All the gods are the breaths. With the breaths…
 
 ### Explanation
 
@@ -2421,7 +2423,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 6 (`5.240`–`5.245
 
 ### Meaning
 
-...he lifts him up. "O Agni, let them bear [you] with thoughts," he says: for whichever thought he lifts him up, with that he causes him to thrive. "Let the five divine quarters aid the sacrifice," he says: for along the quarters he sets forth. "Driving away distress and ill-will," he says, for the smiting away of the *rakṣases*. "Sharing the lord of the sacrifice in increase of wealth (*rāyaspoṣe*)," he says: cattle indeed are increase of wealth...
+…he lifts him up. “Agni, let them carry you with their thoughts,” he says. He endows him with the very purpose for which he raises him. “May the five divine quarters, the goddesses, protect the sacrifice,” he says, for Agni sets out along the quarters. “Driving away distress and ill will,” he says to ward off demons. “Giving the lord of the sacrifice a share in growing wealth,” he says. Livestock are growing wealth.
 
 ### Explanation
 
@@ -2431,7 +2433,7 @@ Comments on the directional escort mantras (*pañca diśo daivīḥ*) spoken as 
 
 ### Meaning
 
-...verily he secures cattle. With six [stanzas] he carries him: six indeed are the seasons—verily with the seasons he carries him. Two contain "encompassing" (*parigṛhyavatī*), for the smiting away of the *rakṣases*. "Sun-rayed, tawny-haired in front," he says, for impulsion. "From there purifying blessings let them enjoy," he says: food indeed is the purifying (*pāvaka*)—verily he secures food. The gods and the *asuras* were arrayed in battle; the gods beheld this *Apratiratha* ("irresistible-chariot") [hymn], and by it indeed without opposition (*aprati*)...
+He secures livestock. He carries Agni with six verses. There are six seasons, so he carries him with the seasons. Two verses speak of enclosing him to ward off demons. “With the sun’s rays, golden-haired in front,” he says to set him in motion. “From there may they welcome our purifying blessings,” he says. The purifier is food, so he secures food. The gods and Asuras stood ready for battle. The gods saw the hymn of the unopposed chariot. Through it, unopposed…
 
 ### Explanation
 
@@ -2441,7 +2443,7 @@ Notes the six marching verses and introduces the *Apratiratha* battle-hymn (*Kā
 
 ### Meaning
 
-...they conquered the *asuras*: that is the *Apratiratha*-ness of the *Apratiratha*. The *Apratiratha* the second *Hotṛ* recites after: without opposition indeed thereby the sacrificer conquers his rivals, and also he conquers the unconquered. It consists of ten stanzas (*daśarcam*): ten-syllabled is the *Virāj*; by the *Virāj* these two worlds are held apart—for the holding apart of these two worlds; and also ten-syllabled is the *Virāj*, food is the *Virāj*—verily in the *Virāj*, in food-eating, he stands firm. Unreal (*asad*), as it were, is the midspace; like the midspace, as it were, is the *Āgnīdhra* shed: in the *Āgnīdhra*...
+…they defeated the Asuras. That is how the hymn got its name. When the second Hotṛ recites it, the sacrificer conquers his rivals unopposed. He also conquers what was unconquered. It has ten verses. Virāj has ten syllables and holds these two worlds apart. The hymn keeps them apart. Again, Virāj has ten syllables and Virāj is food. He gains a firm footing in Virāj, in the enjoyment of food. The middle air seems to lack substance. The fire tender’s hut resembles the middle air. In that hut…
 
 ### Explanation
 
@@ -2451,7 +2453,7 @@ A ten-stanza *Apratiratha* recited by the *Brāhmaṇācchaṃsin* (or second *H
 
 ### Meaning
 
-...he sets down a stone, for reality (*sattvāya*); with two [stanzas], for firm standing. "This measurer stands in the middle of heaven," he says: verily by this he measures it out. "Set in the middle of heaven, the speckled (*pṛśni*) stone," he says: food indeed is speckled (*pṛśni*)—verily he secures food. With four [stanzas] he goes up to the tail: four are the meters—verily with the meters [he goes]. "All [songs] have magnified Indra," he says: verily he turns unto increase (*vṛddhi*). "Lord of the good, lord of *vājas*,"...
+…he sets down a stone to give it substance. He uses two verses for stability. “This measurer sits in the midst of heaven,” he says. With this verse he measures it out. “The speckled stone set in the midst of heaven,” he says. Food is speckled. He secures food. With four verses he goes as far as the tail. There are four metres, so he goes with the metres. “All have magnified Indra,” he says, turning towards increase. “True lord, master of prizes,”…
 
 ### Explanation
 
@@ -2461,7 +2463,7 @@ Places the speckled stone in the *Āgnīdhra* with two verses and continues with
 
 ### Meaning
 
-...he says: *vāja* indeed is food—verily he secures food. "The well-invoking sacrifice, let it bring the gods hither!" he says: well-invoking (*sumna*) indeed is offspring and cattle—verily he places offspring and cattle in himself. "Let the god Agni sacrifice and bring the gods hither!" he says, for auspicious accomplishment (*svagākṛti*). "With the impulse of *vāja*, with lifting-up he lifted me up," he says: yonder sun rising is the lifter-up (*udgrābha*), this one setting is the presser-down (*nigrābha*)—verily by sacred formula (*brahman*) he lifts himself up, by sacred formula he presses his rival down.
+…he says. The prize is food. He secures food. “Let the sacrifice that calls for favour bring the gods here,” he says. Favour is offspring and livestock. He puts offspring and livestock into himself. “May the god Agni worship the gods and bring them here,” he says to bid them welcome. “With the impulse of the prize, with the upward lift he raised me,” he says. The rising sun lifts up and the setting sun presses down. By the sacred utterance he raises himself and presses his rival down.
 
 ### Explanation
 
@@ -2471,7 +2473,7 @@ Closes *Anuvāka* 6 as the procession reaches the altar, invoking the rising and
 
 ### Meaning
 
-(*agne prehi*, *avas*, *mā*, *duhe*, *tām*, *prajāpateḥ*, *sākṣāt*, *manuṣyaviśam*, and twenty-one [extra words] `|| 7 ||`.)
+The index for section 7 gives “Agni, go forth,” “down,” “indeed,” “he milks,” “her,” “of Prajāpati,” “directly” and “the human community.” It counts twenty-one more words.
 
 ### Explanation
 
@@ -2481,7 +2483,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 7 (`5.247`–`5.253
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 7: "Along the eastern region go forward, knowing!" he says: verily by this he turns unto the world of the gods. "Stride with Agni to the vault of heaven!" he says: verily by this he strides across these worlds. "From the earth I have ascended the midspace!" he says: verily by this he ascends together these worlds. "Going to heaven, they do not look back," he says: verily by this he goes to the heavenly world. "O Agni, go forward"...
+“Go forth with knowledge along the eastern quarter,” he says. With this verse he turns to the world of the gods. “Stride with Agni to the vault of heaven,” he says. With this verse he strides through these worlds. “From earth I have climbed to the middle air,” he says. With this verse he ascends these worlds. “Those going to heaven do not look back,” he says. With this verse he reaches heaven. “Agni, go forth…
 
 ### Explanation
 
@@ -2491,7 +2493,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 7 (`5.247`–`5.253
 
 ### Meaning
 
-..."first of those who serve the gods!" he says: verily by this he places eyesight in both gods and men. With five [stanzas] he steps across: fivefold (*pāṅkta*) is the sacrifice—together with so great as the sacrifice is, he goes to the heavenly world. "Night and Dawn,"—he recites the *puronuvākyā*, for recognition (*pratti*?). "O Agni of a thousand eyes," he says: thousandfold is Prajāpati—for obtaining Prajāpati. "To that you let us serve for *vāja*, *svāhā*!" he says: *vāja* indeed is food—verily food...
+…first among those who worship the gods,” he says. With this verse he gives sight to gods and men alike. With five verses he steps across. The sacrifice is fivefold. With the whole sacrifice he reaches heaven. He recites “Night and Dawn” as the inviting verse for the gift. “Thousand-eyed Agni,” he says. Prajāpati is thousandfold. He says this to reach Prajāpati. “May we serve you for the prize. Svāhā!” he says. The prize is food. It is food…
 
 ### Explanation
 
@@ -2501,7 +2503,7 @@ Five stepping stanzas bring the sacrificer onto the altar, followed by the *puro
 
 ### Meaning
 
-...he secures. He offers an *udumbara* [ladle] full of curds onto the *Svayamātṛṇṇā*: vigor (*ūrj*) indeed is curds, vigor is *udumbara*, yonder [heaven] is the *Svayamātṛṇṇā*—in yonder [heaven] he places vigor; therefore from yonder [heaven] downward-coming vigor we subsist upon. With three [stanzas] he seats [Agni]: threefold (*trivṛt*) indeed is Agni—so great as Agni is, him he brings to firm standing. "Kindled, O Agni, shine before us!"—with this he puts on an *udumbara* stick: this indeed is the fiery pillar with ears (*sūrmī karṇakāvatī*); by this indeed...
+…he secures. He offers an udumbara ladle full of curds on the naturally perforated stone. Curds are nourishment and udumbara is nourishment. The stone is the sky up there. He puts nourishment in the sky itself. Thus we live on nourishment coming down from there. He seats Agni with three verses. Agni is threefold. He sets the whole of Agni firmly in place. “Blazing Agni, shine before us,” he says as he lays on an udumbara stick. This is the heated spike with ears. With this…
 
 ### Explanation
 
@@ -2511,27 +2513,27 @@ Pours the *udumbara* ladle of curds onto the sky-stone (*Svayamātṛṇṇā*) 
 
 ### Meaning
 
-...the gods used to crush the hundredfold-crushing (*śatatarhān*) [citadels] of the *asuras*: when with this he puts on a kindling-stick, verily thereby the sacrificer hurls a hundred-slaying (*śataghnī*) *vajra* at his rival, to lay him low. "Without miscarrying (*achambaṭkāram*), let us worship you in your highest birth, O Agni!"—with this [he puts on] a *vikaṅkata* stick: verily he secures splendor (*bhā*). "That of Savitṛ, the adorable, bright [splendor],"—a *śamī* stick, for appeasement. Truly either Agni milks the fire-piler (*agnicit*), or the fire-piler milks Agni: "That"...
+…the gods used to crush the hundredfold destroyers of the Asuras. When he lays on the stick with this verse the sacrificer hurls a thunderbolt that kills a hundred at his rival to strike him down. “Without faltering may we serve you at your highest birth, Agni,” he says as he lays on a vikaṅkata stick. He secures radiance. “That bright radiance of Savitṛ, worthy of choice,” he says with a śamī stick to bring peace. Either Agni milks the builder of the fire altar or the builder milks Agni. “That…
 
 ### Explanation
 
-The *vikaṅkata* stick confers splendor, and the *śamī* stick (*Sāvitrī* verse) pacifies the fire; then introduces Kaṇva Śrāyasa's secret of "milking" Agni rather than being drained by him.
+The udumbara stick is identified with a weapon. The meaning of *śatatarhān*, here taken as “hundredfold destroyers,” is uncertain. The vikaṅkata stick brings radiance and the śamī stick brings peace.
 
 ## 5.251
 
 ### Meaning
 
-..."of Savitṛ, the adorable, bright [splendor]," he says: this indeed is the milking (*doha*) of Agni; that of him Kaṇva Śrāyasa alone knew, and by it indeed he used to milk him—when with this he puts on a kindling-stick, the fire-piler indeed thereby milks Agni. "Seven are your kindling-sticks, O Agni, seven tongues," he says: verily he gratifies his seven sevens (*sāptāni*). With a full [stanza] he offers: full, as it were, is Prajāpati—for Prajāpati's...
+…bright radiance of Savitṛ, worthy of choice,” he says. This is how Agni is milked. Kaṇva Śrāyasa alone knew the way and used to milk him by it. When he lays on the stick with this verse the builder of the fire altar milks Agni. “Seven are your kindling sticks, Agni, seven your tongues,” he says. He satisfies Agni’s seven sets of seven. He offers with a full measure, for Prajāpati is full. To reach Prajāpati…
 
 ### Explanation
 
-Reciting *sapta te agne samidhaḥ* gratifies Agni's sevenfold sets (seven tongues, seers, abodes, priests, etc.) in the *Āghāra* oblation; full and deficient verses balance stability and creation.
+Seven sets of seven are satisfied by the verse addressed to Agni. The contrast between a full and a reduced measure carries across the break into the next passage. The Sanskrit leaves the object measured unstated.
 
 ## 5.252
 
 ### Meaning
 
-...attainment. With a deficient [stanza] he offers: from the deficient indeed Prajāpati emitted creatures—for the emission of creatures. Agni hid away from the gods; he entered the quarters: while offering, let him meditate with his mind on the quarters—verily from the quarters he secures him. With curds in front [first] he offers, with ghee above [after]: verily he places brilliance (*tejas*) and Indra-power (*indriya*) united together in him. There is a twelve-potsherd [cake] for Vaiśvānara: twelve months are the year, the year is Agni Vaiśvānara—visibly...
+…he does this. He offers with a reduced measure for the creation of offspring, for Prajāpati created creatures from a deficiency. Agni hid from the gods and entered the quarters. As he offers he should think of the quarters. From them he secures Agni. He offers curds first and ghee afterwards, putting brilliance and power together in him. The cake for Vaiśvānara is baked on twelve potsherds. Twelve months make the year and the year is Agni Vaiśvānara. Directly…
 
 ### Explanation
 
@@ -2541,27 +2543,27 @@ Combines curds and ghee in the *Āghāra* oblations and introduces the *Vaiśvā
 
 ### Meaning
 
-...indeed he secures Vaiśvānara. If he were to perform the fore-offerings (*prayājān*) and after-offerings (*anūyājān*), that would be a splitting apart (*vikasti*) of the sacrifice: he performs a ladle-oblation (*darvihoma*), for the firm standing of the sacrifice. Royal power (*rāṣṭra*) indeed is Vaiśvānara, the clan/people (*viś*) are the Maruts: having offered to Vaiśvānara, he offers the *Māruta* [oblations]—verily to royal power he binds the people. Loudly (*uccaiḥ*) for Vaiśvānara he causes the *Hotṛ* to recite (*ā śrāvayati*), silently (*upāṃśu*) he offers the *Māruta* ones: therefore royal power out-speaks (*ati vadati*) the people. There are *Māruta* [oblations]: the Maruts indeed are the people of the gods—verily by the divine people he secures the human people for him. There are seven: seven troops (*saptagaṇāḥ*) indeed are the Maruts—troop by troop he secures the people; having run through troop by troop he offers: verily he makes the people compliant (*anuvartmānam*) to him.
+…he secures Vaiśvānara. Preliminary and concluding offerings would split the sacrifice apart. He makes a ladle offering to give it a firm footing. Vaiśvānara is royal power and the Maruts are the people. After offering to Vaiśvānara he offers to the Maruts. He binds the people to royal power. He calls out loudly for Vaiśvānara and offers to the Maruts in a whisper. Thus royal power speaks above the people. He offers to the Maruts. They are the common folk among the gods. Through the divine community he secures the human community for him. There are seven offerings. The Maruts form seven bands. He secures the people band by band. He runs through each band in turn and offers. He makes the people follow in the man’s footsteps.
 
 ### Explanation
 
-Closes *Anuvāka* 7 with a vivid political-ritual homology: Vaiśvānara represents *rāṣṭra* (sovereign power, invoked aloud) and the seven troops of Maruts represent the *viś* (common citizenry, invoked quietly), binding the subjects in obedience to the ruler without splitting the *Agni*-rite via regular *prayāja*/*anūyāja* sequences.
+Vaiśvānara represents the power of the ruler and the seven bands of Maruts represent his people. The loud call and the whispered offerings express the relative power of their voices.
 
 ## 5.254
 
 ### Meaning
 
-(*vi vai*, *yajñaḥ*, *sāma ca me ity āha ca*, *tisraḥ ca*, and forty-nine [extra words] `|| 8 ||`.)
+The index for section 8 gives “apart indeed,” “sacrifice,” “he says ‘and a chant for me’,” “and” and “and three.” It counts forty-nine more words.
 
 ### Explanation
 
-Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 8 (`5.255`–`5.260`), listing four *pañcikā* catchwords and forty-nine extra words.
+The index draws its cues from the discussion of the stream of wealth and the rising series of numbers.
 
 ## 5.255
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 8: He offers the *Vasordhārā* ("stream of wealth/goodness"): "Be my stream of wealth!"—verily thus is this offered; as a stream of ghee indeed this attends upon him in yonder world, swelling up. With ghee (*ājya*) he offers: brilliance (*tejas*) indeed is ghee, brilliance is the *Vasordhārā*—verily with brilliance he secures brilliance for him; and also desires (*kāmāḥ*) indeed are the *Vasordhārā*—verily he secures desires. Whomever he may desire, "His breaths and food-eating may I...
+He offers the stream of wealth with the wish, “May I have a stream of wealth.” In the world beyond it stands beside him as a swelling stream of ghee. He offers with ghee. Ghee is brilliance and the stream of wealth is brilliance. By brilliance he secures brilliance for him. The stream of wealth also embodies desires. He secures his desires. If he thinks of someone, “May I cut off his breaths and his enjoyment of food,”…
 
 ### Explanation
 
@@ -2571,7 +2573,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 8 (`5.255`–`5.260
 
 ### Meaning
 
-...sever!"—in pauses (*vigrāham*) for him let him offer: verily he severs his breaths and food-eating. Whomever he may desire, "His breaths and food-eating may I stretch continuously!"—in an unbroken stream (*saṃtatām*) for him let him offer: verily he stretches continuously his breaths and food-eating. Twelve by twelve he offers: twelve months are the year—verily by the year he secures food for him. "Food and hungerlessness (*akṣut*) for me!" he says: this indeed...
+…he should offer for him with breaks in the stream. He cuts off his breaths and his enjoyment of food. If he thinks, “May I prolong his breaths and his enjoyment of food,” he should offer for him in an unbroken stream. Thus he keeps his breaths and his enjoyment of food continuous. He offers twelve sets of twelve. Twelve months make the year. Through the year he secures food for him. “Food for me and freedom from hunger for me,” he says. This…
 
 ### Explanation
 
@@ -2581,17 +2583,17 @@ Pausing the pour severs an enemy's vitality, whereas an unbroken pour sustains t
 
 ### Meaning
 
-...is the form of food—verily by form he secures food. "Agni and waters for me!" he says: this indeed is the womb of food—verily with its womb he secures food. He offers the half-Indra [clauses] (*ardhendrāṇi*): verily he secures the deities; in that Indra matches half of all [the clauses], therefore Indra is the largest sharer among the deities. He names Indra second (*uttaram*): verily he places Indra-power (*indriya*) above him. He offers the sacrificial implements (*yajñāyudhāni*): the sacrifice...
+…is the form of food. Through its form he secures food. “Agni for me and waters for me,” he says. This is the source of food. He secures food with its source. He offers with formulas giving Indra half. He secures the deities. Since Indra accounts for half of all the pairs, he has the greatest share among the gods. He names Indra second, placing power above in the man. He offers with the names of the sacrificial implements. The sacrifice…
 
 ### Explanation
 
-Explains the *ardhendra* section (*Kāṇḍa* 4.7.5, where Indra is paired second after each deity like *agniś ca ma indraś ca me*), accounting for Indra's supremacy among the gods, and transitions to the list of ritual utensils (*Kāṇḍa* 4.7.6).
+Each successive god is paired with Indra, whose name always comes second. The text links that position with the placing of power above. See the pairs in 4.331–332.
 
 ## 5.258
 
 ### Meaning
 
-...indeed are the sacrificial implements—verily he secures the sacrifice; and also this indeed is the form of the sacrifice—verily by form he secures the sacrifice. "Final bath (*avabhṛtha*) and auspicious completion (*svagākāra*) for me!" he says, for auspicious completion. "Agni and the heated *gharma* for me!" he says: this indeed is the form of *brahma*-splendor—verily by form he secures *brahma*-splendor. "*Ṛc* and *Sāman* for me!" he says:...
+…is the implements, so he secures the sacrifice. These are also the form of the sacrifice. Through its form he secures it. “The final bath for me and the cry of ‘Go well’ for me,” he says for a safe conclusion. “Agni for me and the hot drink for me,” he says. This is the form of the lustre of sacred learning. Through its form he secures that lustre. “A verse for me and a chant for me,” he says.
 
 ### Explanation
 
@@ -2601,27 +2603,27 @@ Comments on the sacrificial implements, the *avabhṛtha*/*svagākāra* rites (*
 
 ### Meaning
 
-...this indeed is the form of the meters—verily by form he secures the meters. "Embryos and calves for me!" he says: this indeed is the form of cattle—verily by form he secures cattle. He offers the *Kalpas* ("due orderings," *Kāṇḍa* 4.7.9): for the ordering of the unordered. He offers even and odd [numbers] (*yugmadayuje*), for pairing (*mithunatva*); they have the subsequent (*uttarāvatī*), for forward-striding (*abhikrānti*). "One and three for me!" he says: divine meters (*devachandasa*) indeed are one and three,...
+This is the form of the metres. Through their form he secures the metres. “Unborn young for me and calves for me,” he says. This is the form of livestock. Through their form he secures livestock. He offers with the formulas of ordering to order what is still unordered. He offers with even and odd numbers to form a pair. Both series rise to higher numbers to carry him forward. “One for me and three for me,” he says. One and three are the measure of the gods…
 
 ### Explanation
 
-Interprets the livestock-fertility wishes (*garbhāś ca me vatsāś ca me*, *Kāṇḍa* 4.7.10), the *Kalpa* clauses, and the ascending odd-and-even number series (*Kāṇḍa* 4.7.11: 1, 3, 5 ... 33 and 4, 8, 12 ... 48).
+The prayers for livestock and the formulas asking that each power be made fit occur at 4.341–342. The two series of numbers follow at 4.344–345.
 
 ## 5.260
 
 ### Meaning
 
-...human meters (*manuṣyachandasa*) are four and eight: both divine meters and human meters he secures. Up to thirty-three he offers: thirty-three indeed are the deities—verily he secures the deities. Up to forty-eight he offers: forty-eight-syllabled is the *Jagatī*, cattle pertain to *Jagatī* (*jāgatāḥ*)—verily by the *Jagatī* he secures cattle for him. "Vigor and impulse (*vājaś ca prasavaś ca*),"—this twelfth [section] he offers: twelve months are the year—verily in the year he stands firm.
+…and four and eight the measure of men. He secures both measures. He offers up to thirty-three. The deities number thirty-three, so he secures the deities. He offers up to forty-eight. Jagatī has forty-eight syllables and livestock belong to Jagatī. Through Jagatī he secures livestock for him. With “Nourishment and impulse” he offers the twelfth set. Twelve months make the year. In the year he gains a firm footing.
 
 ### Explanation
 
-Closes *Anuvāka* 8: the odd progression ending at 33 secures the 33 gods, the even progression ending at 48 secures the 48-syllable *Jagatī* and livestock, and the twelfth *Anuvāka* of the *Camaka* (*vājaś ca prasavaś ca*) anchors the patron in the twelve-month year.
+The odd numbers end at thirty-three, the number of gods. The multiples of four end at forty-eight, the syllable count of Jagatī. The twelve names at the end of 4.345 correspond here to the months of the year.
 
 ## 5.261
 
 ### Meaning
 
-(*oṣadhayaḥ*, *sapta*, *abhi*, *diśaḥ*, *anyathā*, and two [extra words] `|| 9 ||`.)
+The index for section 9 gives “plants,” “seven,” “towards,” “quarters” and “otherwise.” It counts two more words.
 
 ### Explanation
 
@@ -2631,7 +2633,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 9 (`5.262`–`5.265
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 9: Agni departed from the gods, desiring an allotted share (*bhāgadheya*). To him the gods said, "Return unto us; carry our oblation!" He said, "Let me choose a boon: to me indeed let them offer the *Vājaprasavīya* ('vigor-impelling') [oblations]!" Therefore to Agni they offer the *Vājaprasavīya*. When he offers the *Vājaprasavīya*, verily he causes Agni to thrive with his allotted share; and also this is his consecration (*abhiṣeka*). With fourteen [stanzas] he offers: seven are the domestic plants, seven...
+Agni left the gods, desiring his allotted share. The gods said to him, “Come back to us and carry our offering.” He said, “Let me choose a boon. Let them make the offering that impels nourishment to me alone.” Thus they make that offering to Agni. When he makes it he endows Agni with his share. It also serves as his anointing. He offers with fourteen verses. Seven plants are cultivated and seven…
 
 ### Explanation
 
@@ -2641,7 +2643,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 9 (`5.262`–`5.265
 
 ### Meaning
 
-...the wild—for securing both; of each kind of food he offers, for securing each kind of food. With an *udumbara* spoon (*sruva*) he offers: *udumbara* indeed is vigor (*ūrj*), vigor is food—verily with vigor he secures vigor and food for him. Agni indeed is the consecrated one (*abhiṣikta*) of the gods, the fire-piler (*agnicit*) of men: therefore the fire-piler should not run when it rains—his food has indeed been secured; like food indeed is rain—if he were to run, he would run away from food-eating; let him turn toward it (*upāvarteta*)—verily toward food-eating...
+…wild. He secures both kinds. He offers some of every kind of food to secure each kind. He offers with a small ladle of udumbara wood. Udumbara is nourishment and food is nourishment. By nourishment he secures nourishment and food for him. Agni is the anointed one among the gods, the builder of the fire altar among men. Thus the builder should never run when it rains. His food is already secured. Rain is like food. If he ran, he would run away from the enjoyment of food. Let him turn towards the rain. Towards the enjoyment of food…
 
 ### Explanation
 
@@ -2651,7 +2653,7 @@ Uses the *udumbara* spoon with fourteen grain/food-offerings; because the consec
 
 ### Meaning
 
-...he turns toward. "Night and Dawn,"—with the milk of a black [cow] with a white calf he offers: verily by day he causes night to be given to him, by night day—day and night indeed, thus given, yield food-eating to his desire. He offers the *Rāṣṭrabhṛts* ("kingdom-sustaining"): verily he secures royal dominion (*rāṣṭra*); with six [pairs] he offers: six indeed are the seasons—verily in the seasons he stands firm. "O Lord of being (*bhuvanasya pate*),"—at the chariot-front (*rathamukhe*) he offers five oblations: a *vajra* indeed is the chariot—verily with the *vajra* the quarters...
+…he turns. With “Night and Dawn” he offers the milk of a black cow with a white calf. Through day he makes night yield to the sacrificer, through night the day. Day and night together yield him as much food as he desires. He makes the offerings that uphold the realm and secures royal power. He offers with six. There are six seasons, so he gains a firm footing in the seasons. With “Lord of the world” he makes five offerings at the front of the chariot. The chariot is a thunderbolt. With the thunderbolt the quarters…
 
 ### Explanation
 
@@ -2661,7 +2663,7 @@ Describes offering milk from a black cow with a white calf (symbolizing night nu
 
 ### Meaning
 
-...he conquers. Toward the fire-piler indeed in yonder world the wind blows (*abhi pavate*): he offers the *Vātanāma* ("wind-name") oblations—verily toward him in yonder world the wind blows. Three he offers: three are these worlds—verily from these worlds he secures the wind. "You are the ocean, misty (*nabhasvān*)," he says: this indeed is the form of the wind—verily by form he secures the wind. With hollowed hands (*añjalinā*) he offers, for in no other way is an oblation of these possible.
+…he conquers. In the world beyond the wind blows towards the builder of the fire altar. He offers with the names of the wind, so the wind blows towards him in that world. He makes three offerings. There are three worlds. From these worlds he secures the wind. “You are the ocean, cloud-laden,” he says. This is the form of the wind. Through its form he secures the wind. He offers with cupped hands, for no other form of offering is possible for these.
 
 ### Explanation
 
@@ -2671,7 +2673,7 @@ Closes *Anuvāka* 9 with the three *Vātanāma* oblations (*Kāṇḍa* 4.7.13):
 
 ### Meaning
 
-(*trivṛt*, *atha tiṣṭhanti*, *agnyādheyena*, *nācinuta*, and seventeen [extra words] `|| 10 ||`.)
+The index for section 10 gives “threefold,” “then,” “they stand,” “by establishing the fires” and “he did not build.” It counts seventeen more words.
 
 ### Explanation
 
@@ -2681,7 +2683,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 10 (`5.267`–`5.27
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 10: For the heavenly world indeed the chariot of the gods (*devaratha*) is yoked; where [his] intention is, [for that] the human chariot. This indeed is the chariot of the gods, namely Agni. "I yoke Agni with might, with ghee," he says: verily he yokes him; he, yoked, carries him to the heavenly world. If he were to yoke with all five [stanzas], his yoked Agni would be displaced (*pracyutaḥ*)—unfounded would the oblations be, unfounded the *stomas*, unfounded the *ukthas*. With three [stanzas] at the morning pressing (*prātaḥsavane*) he touches [the altar]: threefold (*trivṛt*)...
+The gods’ chariot is yoked for the heavenly world, a human chariot for whatever destination its rider has in mind. Agni is the gods’ chariot. When he says, “I yoke Agni with might and ghee,” he yokes him. Once yoked, Agni carries him towards the heavenly world. If he yoked him with all five verses, his Agni would be yoked and on the move. The offerings, the sequences of praise and the recitations would all have lost their footing. He touches the altar with three verses at the morning pressing. Threefold…
 
 ### Explanation
 
@@ -2691,7 +2693,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 10 (`5.267`–`5.27
 
 ### Meaning
 
-...indeed is Agni: so great as Agni is, him he yokes; just as [a load] is placed upon a yoked cart, even so is that—firm stand the oblations, firm the *stomas*, firm the *ukthas*. At the *Yajñāyajñīya* *stotra* (the closing *Agniṣṭoma* chant) he touches with two [stanzas]: so great indeed is the sacrifice as the *Agniṣṭoma*, and what is performed after this is abundance (*bhūmā*)—so great as the sacrifice is, upon it at the end he mounts after (*anvārohati*); with two, for firm standing. With one [verse] when it is not yet begun (*aprastutam*), then...
+…is Agni. Thus he yokes the whole of Agni. Just as a load is put on a cart already yoked, so the offerings stand firm, the sequences of praise stand firm and the recitations stand firm. At the Yajñāyajñīya chant he touches the altar with two verses. The Agniṣṭoma is the full measure of the sacrifice. Whatever is performed beyond this adds to its abundance. At its close he mounts the sacrifice in its entirety. He uses two verses for a firm footing. With a single verse, while the chant has yet to begin, then…
 
 ### Explanation
 
@@ -2701,7 +2703,7 @@ The remaining two yoking verses are used during the evening *Yajñāyajñīya* c
 
 ### Meaning
 
-...he touches: the subsequent sacrifice inclines toward him, and also for continuity (*saṃtatyai*). Truly he falls away from this world who piles Agni; for him an oblation without bricks (*aniṣṭakā āhutiḥ*) is not suitable. Whatever oblation without bricks he offers, that flows away; following it flowing away, the sacrifice is defeated, and following the sacrifice, the sacrificer. When he piles a re-piling (*punaściti*), [it is] for the firm standing of the oblations: firm stand the oblations...
+…he touches it. The next sacrifice inclines towards him. This also maintains continuity. Whoever piles up Agni sets out from this world. For such a man an offering on a hearth without bricks finds no resting place. Any offering he makes there runs away. The sacrifice follows it to ruin and the sacrificer follows the sacrifice. He builds the altar anew to give the offerings a firm footing. The offerings stand firm…
 
 ### Explanation
 
@@ -2711,7 +2713,7 @@ Explains the *Punaściti* (a supplementary mini-layer of bricks laid when perfor
 
 ### Meaning
 
-...neither the sacrifice is defeated nor the sacrificer. Eight [bricks] he lays down: eight-syllabled is the *Gāyatrī*—verily with the *Gāyatrī* meter he piles him; if eleven, with *Triṣṭubh*; if twelve, with *Jagatī*—verily with the meters he piles him. *Napātka* ("descendant/fire-child") by name indeed is this Agni, namely the *Punaściti*: knowing thus, whoever piles the *Punaściti* eats food down to the third generation (*ā tṛtīyāt puruṣāt*). Just as the *Punarādheya* (re-establishment of the fires) is, even so is the *Punaściti*: whoever by establishing the fires (*agnyādheyena*) does not...
+…and neither sacrifice nor sacrificer comes to ruin. He lays eight bricks. The Gāyatrī has eight syllables, so he builds Agni with the Gāyatrī metre. With eleven he builds with the Triṣṭubh, with twelve with the Jagatī. Thus he builds him with the metres. This Agni of the renewed piling is called Napātka. Whoever builds the altar anew knowing this eats food down to the third generation. Renewing the piling is like renewing the establishment of the fires. A man who fails to…
 
 ### Explanation
 
@@ -2721,7 +2723,7 @@ Sets the brick count for the *Punaściti* at 8, 11, or 12 (matching the three ma
 
 ### Meaning
 
-...thrive, he establishes the *Punarādheya*; whoever having piled Agni does not thrive, he piles the *Punaściti*: when he piles the *Punaściti*, [it is] for thriving. Yet some say, "It is not to be piled: Rudra indeed is this, namely Agni—just as one awakens a sleeping tiger, just like that is that!" Yet others say, "It is to be piled: just as one awakens a superior (*vasīyāṃsam*) with his allotted share, just like that is that!" Manu piled Agni; with it he did not thrive; he beheld this *Punaściti* and piled it—by it indeed he thrived: when he piles the *Punaściti*, [it is] for thriving.
+…prosper after establishing the fires establishes them again. One who has built Agni without prospering builds him anew. He renews the piling for prosperity. Some say, “One should not build it again. Agni is Rudra. It would be just like waking a sleeping tiger.” Others say, “One should build it again. It is just like waking a superior with the share that is his due.” Manu built Agni and did not prosper. He saw this way of building him anew and did so. By it he prospered. The renewed piling is for prosperity.
 
 ### Explanation
 
@@ -2731,7 +2733,7 @@ Closes *Anuvāka* 10 by weighing a theological objection (re-piling risks waking
 
 ### Meaning
 
-(*pra bhavati*, *yajamānāyatanam*, *vai*, and forty-eight [extra words] `|| 11 ||`.)
+The index for section 11 gives “forth,” “he becomes,” “seat of the sacrificer” and “indeed.” It counts forty-eight more words.
 
 ### Explanation
 
@@ -2741,7 +2743,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 11 (`5.273`–`5.27
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 11: One desirous of cattle should pile the meter-piled [altar] (*chandaścitam*, made of mantras/meters instead of clay bricks): cattle indeed are the meters—he becomes rich in cattle indeed. One desirous of heaven should pile the falcon-piled [altar] (*śyenacitam*): the falcon indeed among birds is the swiftest flier—having become a falcon indeed, he flies to the heavenly world. One should pile the heron-piled [altar] (*kaṅkacitam*) who may desire, "May I be possessed of a head (*śīrṣaṇvān*) in yonder world!"—possessed of a head indeed he comes to be in yonder world. One should pile the sea-bird (*alajacitam*) with four furrows (*catuḥsītam*), who desires firm standing: four are the quarters—verily in the quarters he stands firm. One desirous of conquering a rival should pile the fore-pole/triangle-piled [altar] (*praugacitam*): forth...
+A man who wants cattle should build the altar of metres. The metres are cattle, so he becomes rich in cattle. One who wants heaven should build the falcon altar. The falcon is the best flier among birds. Becoming a falcon, he flies to the heavenly world. One who wishes, “May I have a head in the world beyond,” should build the heron altar. He will have a head there. One who wants a firm footing should build the altar shaped like the alaja bird with four furrows. There are four quarters, and he stands firm in them. A man with rivals should build the altar shaped like the front of a cart. Away…
 
 ### Explanation
 
@@ -2751,7 +2753,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 11 (`5.273`–`5.27
 
 ### Meaning
 
-...indeed he thrusts his rivals. One should pile the double-triangle (*ubhayataḥpraugam*) who may desire, "May I thrust forth born rivals and [thrust back] those about to be born!"—forth indeed he thrusts born rivals and back those about to be born. One having a rival should pile the chariot-wheel-piled [altar] (*rathacakracitam*): a *vajra* indeed is the chariot—verily he hurls the *vajra* at his rivals. One desirous of food should pile the trough-piled [altar] (*droṇacitam*): in a trough (*droṇa*) indeed food is borne—verily he secures food together with its womb. One desirous of cattle should pile the heaped-earth (*samūhyam*) [altar]: he becomes rich in cattle indeed.
+…he drives his rivals. One who wishes, “May I drive away the rivals already born and repel those yet to be born,” should build the altar pointed at both ends. He drives away those already born and holds back those yet to be born. A man with rivals should build the chariot wheel altar. The chariot is a thunderbolt. He hurls the thunderbolt at his rivals. One who wants food should build the trough altar. Food is carried in a trough, so he secures food together with its source. One who wants cattle should build the heaped altar. He becomes rich in cattle.
 
 ### Explanation
 
@@ -2761,7 +2763,7 @@ Continues the optional *citi* catalog: *ubhayataḥprauga* (rhomboid/double-tria
 
 ### Meaning
 
-One desirous of a village/settlement (*grāmakāma*) should pile the circular-piled (*paricāyyam*) [altar]: he becomes possessed of a village (*grāmī*) indeed. One should pile the burial-mound-piled (*śmaśānacitam*) who may desire, "May I thrive in the world of the Fathers (*pitṛloke*)!"—in the world of the Fathers indeed he thrives. Viśvāmitra and Jamadagni contended with Vasiṣṭha; that Jamadagni beheld these *Vihavya* ("invoked-against") [bricks] and laid them down—by them indeed he severed Vasiṣṭha's Indra-power and vigor. When he lays down the *Vihavyās*, verily by them the sacrificer severs the Indra-power and vigor of his rival. On the *Hotṛ*'s hearth (*dhiṣṇiya*) he lays them: the seat of the sacrificer (*yajamānāyatana*) indeed...
+One who wants a village should build the circular altar. He gains a village. One who wishes, “May I prosper in the world of the Fathers,” should build the burial mound altar. He prospers in the world of the Fathers. Viśvāmitra and Jamadagni competed with Vasiṣṭha. Jamadagni saw these Vihavyā bricks of rival invocations and laid them down. With them he stripped Vasiṣṭha of power and vigour. When the priest lays the Vihavyās, the sacrificer strips his rival of power and vigour by their means. He lays them on the Hotṛ’s hearth. The seat of the sacrificer…
 
 ### Explanation
 
@@ -2771,7 +2773,7 @@ Completes the altar shapes with *paricāyya* (circular) and *śmaśānacit* (tra
 
 ### Meaning
 
-...is the *Hotṛ*—verily in his own seat he secures Indra-power and vigor for him. Twelve he lays down: twelve-syllabled is the *Jagatī*, cattle pertain to *Jagatī* (*jāgatāḥ*)—verily by the *Jagatī* he secures cattle for him. Eight by eight he lays on the other *dhiṣṇiya* hearths: eight-hoofed [i.e., cloven-hoofed, eight half-hooves] are cattle—verily he secures cattle. Six on the *Mārjālīya* hearth: six indeed are the seasons, and the seasons indeed are the gods and the Fathers—verily he gratifies the seasons, the gods, and the Fathers.
+…is the Hotṛ. In the sacrificer’s own seat he secures power and vigour for him. He lays twelve bricks. The Jagatī has twelve syllables and cattle belong to the Jagatī, so by the Jagatī he secures cattle for him. He lays eight bricks on each of the other hearths. Cattle have eight hoof halves, so he secures cattle. He lays six on the Mārjālīya hearth. There are six seasons. The seasons are the gods and the Fathers, so he gratifies the seasons, the gods and the Fathers.
 
 ### Explanation
 
@@ -2781,7 +2783,7 @@ Closes *Anuvāka* 11 by detailing the brick counts on the priest hearths (*dhi�
 
 ### Meaning
 
-(*ahar bhavati*, *vā aśvaḥ*, *ahar bhavati*, and ten [extra words] `|| 12 ||`.)
+The index for section 12 gives “the day is,” “or the horse” and “the day is.” It counts ten more words.
 
 ### Explanation
 
@@ -2791,7 +2793,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 12 (`5.278`–`5.28
 
 ### Meaning
 
-*Prapāṭhaka* 4, *Anuvāka* 12: "Purify yourself for the winning of *vāja*,"—an *Anuṣṭubh* becomes the opening stanza (*pratipad*): three *Anuṣṭubhs* and four *Gāyatrīs*. In that there are three *Anuṣṭubhs*, therefore the horse stands standing on three [legs]; in that there are four *Gāyatrīs*, therefore planting all four feet he flees/gallops. Highest (*paramā*) indeed among meters is this, namely the *Anuṣṭubh*; highest is the *Catuṣṭoma* among *stomas*; highest is the three-day rite (*trirātra*) among sacrifices; highest is the horse among animals—verily by the highest he brings him to supremacy (*paramatām*). The twenty-onefold day (*ekaviṃśam ahar*) takes place...
+“Flow clear to win the prize.” The opening stanza is in Anuṣṭubh. There are three Anuṣṭubhs and four Gāyatrīs. Because there are three Anuṣṭubhs a horse at rest stands on three legs. Because there are four Gāyatrīs it gallops by setting all four feet down in turn. Anuṣṭubh ranks highest among metres, the Catuṣṭoma among sequences of praise, the three-night rite among sacrifices and the horse among animals. By what is highest he brings the horse to supremacy. The day is twenty-onefold…
 
 ### Explanation
 
@@ -2801,7 +2803,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 4, *Anuvāka* 12 (`5.278`–`5.28
 
 ### Meaning
 
-...on which the horse is offered: twelve months, five seasons, these three worlds, yonder sun is the twenty-first—this is Prajāpati, pertaining to Prajāpati is the horse; him indeed visibly he causes to thrive. The *Śakvarīs* become the *Pṛṣṭha* [chant]: various indeed are the meters, and various are these animals that are offered—both domestic, as it were, and wild, as it were; in that the *Śakvarīs* become the *Pṛṣṭha*, [it is] for the wholeness (*sarvatva*) of the horse. The *Pārthuraśma* becomes the *Brahman*'s *Sāman*: by a rein (*raśmi*) indeed the horse...
+…on which the horse is taken for sacrifice. Twelve months, five seasons, these three worlds and yonder sun as the twenty-first make up Prajāpati. The horse belongs to Prajāpati, and with him the sacrificer succeeds directly. The Śakvarī verses serve as the Pṛṣṭha chant. Their metres differ, just as the animals taken for sacrifice differ, some domestic and others wild. The Śakvarīs serve as the Pṛṣṭha to make the horse complete. The Pārthuraśma is the Brahman’s chant. With a rein a horse…
 
 ### Explanation
 
@@ -2811,7 +2813,7 @@ Maps the 21-fold day onto the cosmic year-Prajāpati, explains why the varied *�
 
 ### Meaning
 
-...is restrained (*yataḥ*); truly apt is the horse, unrestrained and unestablished, to go to the farthest distance—the *Pārthuraśma* becomes the *Brahman*'s *Sāman*, for the restraint (*yati*) and holding (*dhṛti*) of the horse. The *Saṃkṛti* becomes the *Acchāvāka*'s *Sāman*: an exhausted/ungraspable sacrifice (*utsannayajña*) indeed is this, namely the *Aśvamedha*—"Who knows this," they say, "whether the whole of it is performed or not the whole?" In that the *Saṃkṛti* becomes the *Acchāvāka*'s *Sāman*, [it is] for the wholeness (*sarvatva*), complete attainment (*paryāpti*), and uninterruptedness of the horse. An *Atirātra* with all *stomas* (*sarvastoma*) becomes the final day, for the attainment of everything, for the conquest of everything—everything indeed thereby he attains, everything he conquers.
+…is held in check. Without restraint or a firm footing the horse might go to the farthest distance. The Pārthuraśma is the Brahman’s chant to restrain and hold the horse. The Saṃkṛti is the Acchāvāka’s chant. The horse sacrifice is a rite that has fallen into disuse. “Who knows,” they say, “whether it is performed in full or only in part?” The Saṃkṛti serves as the Acchāvāka’s chant to ensure that the rite of the horse is whole, complete and uninterrupted. The final day is an overnight rite with all the sequences of praise, to gain everything and conquer everything. Through it he gains and conquers all.
 
 ### Explanation
 
@@ -2821,7 +2823,7 @@ Closes *Anuvāka* 12 and *Prapāṭhaka* 4: the *Pārthuraśma Sāman* reins in 
 
 ### Meaning
 
-(*yad ekena*, *prajāpatiḥ*, *preṇānu*, *yajuṣā*, *āpaḥ*, *viśvakarmā*, *agna ā yāhi*, *suvargāya*, *vajraḥ*, *gāyatreṇa*, *agna udadhe*, *samīcī*, *indrāya*, *mayuḥ*, *apām*, *balāya*, *puruṣamṛgaḥ*, *saurī*, *pṛṣataḥ*, *śakā*, *ruruḥ*, *alajaḥ*, *suparṇaḥ*, *āgneyaḥ*, *aśvaḥ*, *agnaye 'nīkavate*, twenty-four [anuvākas] `|| 24 ||`; *yad ekena*, *sa pāpīyān*, *etad vā agner dhanuḥ*, *tad devāḥ*, *tvendrajyeṣṭhāḥ*, *apāṃ naptre*, *aśvas tūparaḥ*, sixty-two [`pañcikās`] `|| 62 ||`; *yad ekena ... ekaśitipāt petvaḥ* `||`; Hariḥ Om; let this be an offering to Śrī Kṛṣṇa!)
+The twenty-four sections begin with “when with one,” “Prajāpati,” “with affection, after,” “with a formula,” “waters,” “Viśvakarman,” “Agni, come,” “for heaven,” “thunderbolt,” “with Gāyatrī,” “Agni, O ocean,” “converging,” “for Indra,” “the mayu,” “of waters,” “for strength,” “the man-like animal,” “for the Sun,” “spotted deer,” “the śakā,” “ruru deer,” “alaja bird,” “eagle” and “the horse for Agni, for Agni of the front rank.” The markers for sixty-two groups are “when with one,” “he is worse,” “this indeed,” “Agni’s bow,” “then the gods with Indra foremost,” “for the offspring of the waters” and “the horse, the hornless one.” The lesson runs from “when with one” to “the ram with one white foot.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -2831,7 +2833,7 @@ Traditional *Prapāṭhaka*-level *koṣṭhaka* summary indexing the twenty-fou
 
 ### Meaning
 
-(*yadriyaṅ vāyuḥ*, *yac chmaśruṇaḥ*, *tad vāyoḥ*, *nirvapati*, *devatāḥ*, *tasmād āptvā*, and thirty-eight [extra words] `|| 1 ||`.)
+The index for section 1 gives “in which direction the wind,” “in that it is bearded,” “of Vāyu,” “he prepares,” “deities,” “therefore” and “having reached.” It counts thirty-eight more words.
 
 ### Explanation
 
@@ -2841,7 +2843,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 1 (`5.283`–`5.289
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 1: In that he brings [the animal rite] to completion (*saṃsthāpayati*) with one [victim], [it is] for the continuity and uninterruptedness of the sacrifice. Pertaining to Indra (*aindrāḥ*) indeed are animals that have testicles (*muṣkarāḥ*): in that, belonging to Indra, they are offered to the Fires, he creates strife (*samada*) among the deities. Let him make the *yājyā* and *anuvākyā* stanzas *Āgneyī* (addressed to Agni) in *Triṣṭubh* meter: in that they are *Āgneyī*, thereby they belong to Agni; in that they are *Triṣṭubh*, thereby they belong to Indra—for prosperity, and he does not create strife among the deities. He offers a hornless [he-goat] (*tūpara*) to Vāyu Niyutvat: the brilliance (*tejas*) of Agni is Vāyu—for brilliance this is offered; therefore in whichever direction Vāyu...
+He completes the rite with one victim so that the sacrifice continues without a break. Animals with testicles belong to Indra. If they belong to Indra and are taken for the fires, he sets the gods at odds. He should use verses addressed to Agni in the Triṣṭubh metre for the invitation and the offering. Addressed to Agni, they belong to Agni. In Triṣṭubh, they belong to Indra. This ensures success and avoids a quarrel among the gods. He takes a hornless goat for Vāyu with his teams. Vāyu is Agni’s brilliance, and this victim is taken for brilliance. That is why in whatever direction the wind…
 
 ### Explanation
 
@@ -2851,7 +2853,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 1 (`5.283`–`5.289
 
 ### Meaning
 
-...blows, in that direction Agni burns—verily he follows his own brilliance. If it were not to Niyutvat, the sacrificer would go mad (*unmādyet*): it is to Niyutvat, for the non-madness of the sacrificer. The *yājyā* and *anuvākyā* contain "wind" (*vāyumatīḥ*) and "white" (*śvetavatīḥ*), for possession of brilliance. "Hiraṇyagarbha arose in the beginning,"—with this he pours the *āghāra* (ghee-libation): Prajāpati indeed is Hiraṇyagarbha—for conformity (*anurūpatva*) to Prajāpati. All forms indeed of animals are represented in this [hornless goat]: in that it is bearded, that...
+…blows, fire burns in that direction, following its own brilliance. If the offering were not to Vāyu with his teams, the sacrificer would go mad. It is made to Vāyu with his teams to prevent that madness. The verses for offering and invitation mention wind and the colour white so that he may possess brilliance. “The Golden Embryo arose in the beginning.” With these words he pours the stream of ghee. Prajāpati is the Golden Embryo, so the offering accords with Prajāpati. This victim is taken to represent all the forms of animals. Its beard is the feature…
 
 ### Explanation
 
@@ -2861,7 +2863,7 @@ Using the qualifier *Niyutvat* steadies the patron's mind against madness; the *
 
 ### Meaning
 
-...is the form of men; in that it is hornless, that of horses; in that it has teeth on one jaw only, that of cattle; in that its hooves are like a sheep's, that of sheep; in that it is a goat, that of goats. Vāyu indeed is the dear abode (*dhāma*) of animals: when it belongs to Vāyu, recognizing this very one, cattle attend upon him. "Should it be offered to Vāyu or to Prajāpati?" they say: if he were to make it pertain to Vāyu, he would depart from Prajāpati; if he were to make it pertain to Prajāpati, from Vāyu...
+…of men, its lack of horns that of horses, its teeth in only one jaw that of cattle, its sheep-like hooves that of sheep, and its being a goat that of goats. Vāyu is the dear abode of animals. When the victim is for Vāyu the animals recognize him and approach him. “Should the victim be for Vāyu or for Prajāpati?” they ask. If he made it for Vāyu, he would depart from Prajāpati. If he made it for Prajāpati, from Vāyu…
 
 ### Explanation
 
@@ -2871,7 +2873,7 @@ Completes the fivefold animal typology of the *tūpara* goat and poses a liturgi
 
 ### Meaning
 
-...he would depart. In that the animal belongs to Vāyu, thereby he does not depart from Vāyu; in that the sacrificial cake (*puroḍāśa*) belongs to Prajāpati, thereby he does not depart from Prajāpati; in that it is on twelve potsherds, thereby he does not depart from Vaiśvānara. Being about to be consecrated (*dīkṣiṣyamāṇaḥ*), he offers an eleven-potsherd [cake] to Agni and Viṣṇu: Agni is all the deities, Viṣṇu is the sacrifice—verily he takes hold of both the deities and the sacrifice. Agni is the lowest (*avamo*) of the deities, Viṣṇu the highest (*paramo*): when he offers an eleven-potsherd [cake] to Agni and Viṣṇu, the deities...
+…he would depart. The animal is for Vāyu, so he stays with Vāyu. The cake is for Prajāpati, so he stays with Prajāpati. It is baked on twelve potsherds, so he stays with Vaiśvānara. A man about to undergo consecration prepares a cake on eleven potsherds for Agni and Viṣṇu. Agni is all the gods and Viṣṇu is the sacrifice. Thus he takes hold of both the gods and the sacrifice. Agni is the lowest of the gods and Viṣṇu the highest. When he prepares a cake on eleven potsherds for Agni and Viṣṇu, the gods…
 
 ### Explanation
 
@@ -2881,7 +2883,7 @@ Solves the Vāyu–Prajāpati dilemma by pairing the *Vāyavya* animal with a tw
 
 ### Meaning
 
-...verily having encompassed from both sides, the sacrificer secures [them]. By the sacrificial cake (*puroḍāśena*) indeed the gods thrived in yonder world, by the *caru* (boiled-rice oblation) in this world: whoever may desire, "May I thrive in yonder world!" let him make a sacrificial cake—in yonder world indeed he thrives; in that it is on eight potsherds, thereby it belongs to Agni; in that on three potsherds, thereby to Viṣṇu—for prosperity. Whoever may desire, "May I thrive in this world!" let him make a *caru*: the ghee belongs to Agni, the rice-grains to Viṣṇu—therefore...
+…are secured by the sacrificer, who has enclosed them from both ends. The gods prospered in the world beyond through the cake and in this world through porridge. A man who wishes, “May I prosper in the world beyond,” should make a cake. He prospers there. Eight of the potsherds make it Agni’s and three make it Viṣṇu’s. This brings success. A man who wishes, “May I prosper in this world,” should make porridge. The ghee belongs to Agni and the rice grains to Viṣṇu. Therefore…
 
 ### Explanation
 
@@ -2891,7 +2893,7 @@ Distinguishes the baked *puroḍāśa* cake (which wins heaven, combining Agni's
 
 ### Meaning
 
-...a *caru* is to be made—in this world indeed he thrives. There is an *Āditya* [oblation]: this [earth] indeed is Aditi—verily in this [earth] he stands firm, and also right upon this [earth] he stretches the sacrifice. Whoever piles Agni without having borne the *Ukhya* [fire] for a year, just as an embryo falls prematurely (*sāmi*), just like that is that—he would come to ruin. Let him offer first a twelve-potsherd [cake] to Vaiśvānara: the year indeed is Agni Vaiśvānara—just as having reached a year...
+…he should make porridge. He prospers in this world. There is an offering for Aditi. This earth is Aditi, so he gains a footing here and spreads out the sacrifice upon this earth. Building Agni without having carried the fire in the pan for a year is like losing an embryo halfway through pregnancy. He would meet with distress. First he should prepare a cake on twelve potsherds for Vaiśvānara. Agni Vaiśvānara is the year. Just as, when the year is complete…
 
 ### Explanation
 
@@ -2901,7 +2903,7 @@ Explains the *Āditya* *caru* (anchoring the rite on Earth-Aditi) and warns agai
 
 ### Meaning
 
-...when the due time has arrived one gives birth, even so having reached the year, when the due time has arrived, he piles Agni and does not come to ruin. This indeed is Agni's dear body, namely Vaiśvānara—verily he secures his dear body. There are three of these oblations (*havīṃṣi*): three are these worlds—for ascending these worlds.
+…a woman gives birth at the appointed time, so when the year is complete he builds Agni at the appointed time and escapes distress. Vaiśvānara is Agni’s beloved body. He secures that beloved body of his. These offerings are three in number, as are these worlds. They serve to ascend these worlds.
 
 ### Explanation
 
@@ -2911,7 +2913,7 @@ Closes *Anuvāka* 1: the three preliminary *iṣṭis* (*Āgnāvaiṣṇava*, *�
 
 ### Meaning
 
-(*agnivān*, *paśumān asānīti*, *vā agniḥ*, *haviṣye mṛśet*, *prajāpatis tvā sādayatu tayā devatayāṅgirasvad dhruvā sīda tena*, *tān ādityā abruvan pra yūyam ajaniḍhvaṃ vayam*, and forty [extra words] `|| 2 ||`.)
+The index for section 2 gives “may I possess fire and cattle,” “indeed Agni,” “fit for offering,” “he should touch,” “may Prajāpati seat you,” “with that deity sit firm like Aṅgiras,” “by that,” “the Ādityas said to them,” “you were born” and “we.” It counts forty more words.
 
 ### Explanation
 
@@ -2921,7 +2923,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 2 (`5.291`–`5.297
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 2: Prajāpati, having emitted creatures, entered [them] with love (*preṇā*); he could not reassemble himself from them. He said, "He shall thrive (*ṛdhnavat*) who shall pile me back together from here!" Him the gods piled together (*samacinvata*); thereupon indeed they thrived: in that they piled [him] together (*samacinvata*), that is the piled-ness (*cityatva*) of the piled [altar]. Knowing thus, whoever piles Agni thrives indeed. "For what purpose is Agni piled?" they say: "Possessed of Agni (*agnivān*)..."
+Prajāpati created living creatures and entered them out of affection. He could not gather himself together again from them. He said, “Surely the one who builds me up again from here will prosper.” The gods built him up again and then prospered. It is because they built him up that the altar bears the name “that which is to be built.” Whoever builds Agni knowing this prospers. “To what end is Agni built?” they ask. “May I possess fire…”
 
 ### Explanation
 
@@ -2931,7 +2933,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 2 (`5.291`–`5.297
 
 ### Meaning
 
-..."may I be!"—for that indeed Agni is piled, and possessed of Agni he becomes. "For what purpose is Agni piled?" they say: "May the gods know me!"—for that indeed Agni is piled, and the gods know him. "For what purpose is Agni piled?" they say: "Possessed of a household (*gṛhī*) may I be!"—for that indeed Agni is piled, and possessed of a household he becomes. "For what purpose is Agni piled?" they say: "Rich in cattle (*paśumān*) may I be!"—for that indeed Agni...
+…is the wish for which Agni is built, and the man comes to possess fire. “To what end is Agni built?” they ask. “May the gods know me.” For that Agni is built, and the gods know him. “To what end is Agni built?” they ask. “May I be a householder.” For that Agni is built, and he becomes a householder. “To what end is Agni built?” they ask. “May I be rich in cattle.” For that Agni…
 
 ### Explanation
 
@@ -2941,7 +2943,7 @@ Lists the successive rewards of building the fire-altar: possession of sacred fi
 
 ### Meaning
 
-...is piled, and rich in cattle he becomes. "For what purpose is Agni piled?" they say: "May seven generations (*sapta puruṣāḥ*) subsist upon me!"—for that indeed Agni is piled: three before [ancestors], three after [descendants], and the self as the seventh—so many indeed subsist upon him in yonder world. Prajāpati desired to pile Agni; him the Earth addressed: "You shall not pile Agni upon me! He will burn me excessively; I, being excessively burned, shall shake you off (*vi dhaviṣye*),..."
+…is built, and the man becomes rich in cattle. “To what end is Agni built?” they ask. “May seven generations live on what I provide.” For that Agni is built. Three generations before him, three after him and he himself as the seventh, that many live on him in the world beyond. Prajāpati wanted to build Agni. Earth said to him, “You shall not build Agni on me. He will burn me. Scorched, I shall shake you off…
 
 ### Explanation
 
@@ -2951,7 +2953,7 @@ Promises sustenance for seven generations (three forebears, three descendants, a
 
 ### Meaning
 
-..."and you will become worse!" He said, "Verily thus will I do so that he shall not burn you excessively!" He touched this [earth] saying, "Let Prajāpati seat you; with that deity, like the Aṅgirases, sit steadfast!"—having made this very [earth] into a brick (*iṣṭakām*), he laid it down, for non-excessive-burning. When he piles Agni for each [layer/occasion], let him touch [the earth] saying, "Let Prajāpati seat you; with that deity, like the Aṅgirases, sit steadfast!"—...
+…and you will be worse off.” He said, “I will see to it that he does not scorch you.” He touched this earth. “May Prajāpati seat you. With that deity sit firm like Aṅgiras.” He made this earth itself into a brick and laid it down to prevent scorching. Each time he builds Agni he should touch the ground and say, “May Prajāpati seat you. With that deity sit firm like Aṅgiras.”
 
 ### Explanation
 
@@ -2961,7 +2963,7 @@ Prajāpati pacifies the Earth by touching her with the *Sādana* mantra, turning
 
 ### Meaning
 
-...having made this very [earth] into a brick, he lays it down, for non-excessive-burning. Prajāpati desired, "May I procreate!" He beheld this *ukhā*-fire (*ukhyam*); he bore it for a year (*saṃvatsaram*); thereupon indeed he procreated: therefore it is to be borne for a year—he procreates indeed. To him the Vasus said, "You have been born; may we also procreate!" He gave it to the Vasus; they bore it for three days (*trīṇi ahāni*); thereby...
+With these words he makes this earth itself a brick and lays it down to prevent scorching. Prajāpati wished, “May I multiply.” He saw the fire in the pan and carried it for a year. Then he multiplied. That is why the fire should be carried for a year. The bearer multiplies. The Vasus said to him, “You have multiplied. May we multiply too.” He gave the fire to the Vasus. They carried it for three days and by it…
 
 ### Explanation
 
@@ -2971,7 +2973,7 @@ Explains shorter valid durations for carrying the *ukhya* fire-pan before altar-
 
 ### Meaning
 
-...they emitted three hundred and thirty-three [creatures]: therefore it is to be borne for three days (*tryaham*)—he procreates indeed. To them the Rudras said, "You have been born; may we also procreate!" They gave it to the Rudras; they bore it for six days (*ṣaḍahāni*); thereby they emitted three hundred and thirty-three: therefore it is to be borne for six days (*ṣaḍaham*)—he procreates indeed. To them the Ādityas said, "You have been born; may we..."
+…they created three hundred and thirty-three. That is why the fire should be carried for three days. The bearer multiplies. The Rudras said to them, “You have multiplied. May we multiply too.” They gave the fire to the Rudras, who carried it for six days and by it created three hundred and thirty-three. That is why the fire should be carried for six days. The bearer multiplies. The Ādityas said to them, “You have multiplied. May we…
 
 ### Explanation
 
@@ -2981,7 +2983,7 @@ The Vasus generated 333 beings in three days, and the Rudras generated 333 more 
 
 ### Meaning
 
-..."also procreate!" They gave it to the Ādityas; they bore it for twelve days (*dvādaśāhāni*); thereby they emitted three hundred and thirty-three: therefore it is to be borne for twelve days (*dvādaśāham*)—he procreates indeed. Thereby indeed they emitted a thousand—the *ukhā* as the thousandth! Knowing thus the *ukhya* fire as thousandfold (*sāhasra*), he attains a thousand cattle.
+…multiply too.” They gave the fire to the Ādityas, who carried it for twelve days and by it created three hundred and thirty-three. That is why the fire should be carried for twelve days. The bearer multiplies. By that fire they created a thousand, with the fire pan itself as the thousandth. Whoever knows the fire in the pan as thousandfold gains a thousand cattle.
 
 ### Explanation
 
@@ -2991,7 +2993,7 @@ Closes *Anuvāka* 2: the Ādityas bore the pan for twelve days to emit the final
 
 ### Meaning
 
-(*yuñjāneṣu*, *agneḥ*, *prācīnam*, *uttānam*, *vāmabhṛtam*, and twenty-four [extra words] `|| 3 ||`.)
+The index for section 3 gives “among those yoking,” “of Agni,” “facing east,” “face up” and “the wealth-bearing brick.” It counts twenty-four more words.
 
 ### Explanation
 
@@ -3001,7 +3003,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 3 (`5.299`–`5.301
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 3: By a *yajus* indeed this is made, by a *yajus* cooked, by a *yajus* untied, namely the *ukhā*; that very [pan] is now stale (*yātayāmnī*)—"It is not to be employed again," they say. "Yoke, O Agni, those which are yours; yoke the best callers of the gods!"—with this he offers in the *ukhā*: thereby indeed he employs it again, and thereby it is not stale (*ayātayāmnī*). Whoever yokes Agni when the yoking-time (*yoga*) has come, yokes indeed; among those who yoke Agni...
+The fire pan is made with a formula, fired with a formula and released with a formula. By now its power is spent. “It should not be used again,” they say. “Agni, yoke those that are yours. Yoke the best summoner of the gods.” With these words he offers into the pan. Thus he puts it to use again and renews its power. Whoever yokes Agni when the time for yoking comes takes his place among those who yoke. “Agni…
 
 ### Explanation
 
@@ -3011,7 +3013,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 3 (`5.299`–`5.301
 
 ### Meaning
 
-..."Yoke those which are yours; yoke the best callers of the gods!" he says: this indeed is Agni's yoking—thereby he yokes him, and he yokes among those who yoke. The theological disputants (*brahmavādinaḥ*) say: "Is Agni to be piled face-down (*nyaṅ*) or face-up (*uttāna*)?" After the likeness of birds indeed this is piled, namely Agni: if he were to pile him face-down, the oblations would strike him from the back (*pṛṣṭitaḥ*); if face-up, he would not be able to fly—it would be unheavenly (*asuvargya*) for him. Facing east, face-up (*prācīnam uttānam*)...
+…yoke those that are yours. Yoke the best summoner of the gods.” So he says. This is Agni’s yoking. With it he yokes him and takes his place among those who yoke. Those who discuss sacred knowledge ask, “Should Agni be built face down or face up?” Agni is built in the likeness of birds. If he built him face down the offerings would strike his back. If face up, he could not fly and would not lead the sacrificer to heaven. Facing east and face up…
 
 ### Explanation
 
@@ -3021,7 +3023,7 @@ Resolves the *brahmavādin* debate over the bird-altar's posture: the altar as a
 
 ### Meaning
 
-...he lays down the human head (*puruṣaśīrṣam*): from the mouth (*mukhataḥ*) indeed the oblations reach him; he does not pile [the altar] face-up, and it becomes heavenly for him. With *Saurya* [stanzas] he offers: verily he restores eyesight (*cakṣus*) in him; twice he offers, for two are the eyes; with the same [stanza] he offers, for the same indeed is sight, for prosperity. The gods and the *asuras* were arrayed in battle; they deposited together their desirable wealth (*vāmaṃ vasu*); that the gods severed by means of the *Vāmabhṛt* ("wealth-bearing" brick)—that is the *Vāmabhṛt*-ness of the *Vāmabhṛt*. When he lays down the *Vāmabhṛt*, verily by it the sacrificer severs the desirable wealth of his rival. It is gold-headed (*hiraṇyamūrdhnī*): light indeed is gold, light is desirable—verily with light he severs his light and desirable [wealth]. It has two *yajus* formulas, for firm standing.
+…he lays down the human head. The offerings reach Agni at the mouth, yet he does not build the altar face up. It leads him to heaven. He offers with a verse to the Sun to restore sight to Agni. He offers twice because there are two eyes. He offers with the same verse because both share one sight. This brings success. The gods and Asuras stood arrayed for battle. They deposited their treasures together. The gods took them away with the Vāmabhṛt brick. That is how it came to be called the bearer of treasure. When he lays the Vāmabhṛt the sacrificer takes away his rival’s treasures with it. Its head is gold. Gold is light, and light is treasure. With light he takes away his rival’s treasured light. The brick has two formulas for a firm footing.
 
 ### Explanation
 
@@ -3031,7 +3033,7 @@ Closes *Anuvāka* 3: two identical *Sūrya* verses restore both eyes to the *pur
 
 ### Meaning
 
-(*oṣadhayaḥ*, *kam*, *juhoti*, *svapatyāya*, and eighteen [extra words] `|| 4 ||`.)
+The index for section 4 gives “plants,” “what,” “he offers” and “for good offspring.” It counts eighteen more words.
 
 ### Explanation
 
@@ -3041,17 +3043,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 4 (`5.303`–`5.306
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 4: The Waters were Varuṇa's wives; them Agni longed after and united with; his seed fell away—that became this [earth]; what fell away a second time, that became yonder [sky]. This [earth] indeed is *Virāj*, yonder [sky] is *Svarāj*: when he lays down the two *Virāj* [bricks], verily he lays down these two [worlds]. What seed yonder [sky] pours [as rain], that stands firm in this [earth] and procreates—those plants...
+The waters were Varuṇa’s wives. Agni desired them and united with them. His seed fell away and became this earth. What fell away a second time became yonder sky. Earth is Virāj and the sky Svarāj. When he lays the two Virāj bricks he lays down these two worlds. The seed that the sky pours down takes root in this earth and sprouts. Those plants…
 
 ### Explanation
 
-*Anuvāka* 4 explains the two cosmic *Virāj* bricks (earth and sky, born from Agni's seed with Varuṇa's watery wives), their placement rules for fertile vs. infertile patrons, and the oblation upon the *Svayamātṛṇṇā*.
+Two bricks represent earth and sky. The next passage distinguishes a man full of seed from a man who has shed his seed and assigns different positions to the two bricks in each case.
 
 ## 5.304
 
 ### Meaning
 
-...and herbs come into being; them Agni eats: whoever knows thus procreates indeed and becomes an eater of food. Whomever is endowed with seed (*retasvī*), in the first layer for him let him lay both [bricks]: these two, united together, pour seed for him. Whomever has spent/spilled seed (*siktaretāḥ*), in the first layer for him let him lay one, in the top layer the other: his spilled seed he encompasses from both sides by these two. For a year not anyone...
+…and herbs grow, and Agni eats them. One who knows this multiplies and becomes an eater of food. For a man full of seed he should lay both bricks in the first layer. These two worlds, facing one another, pour out seed for him. For a man who has shed his seed he should lay one brick in the first layer and the other in the last. With these two he encloses the seed shed by that man on both sides. For a year…
 
 ### Explanation
 
@@ -3061,7 +3063,7 @@ Places both *Virāj* bricks in Layer 1 for a virile patron, or separates them in
 
 ### Meaning
 
-...should he step down before, for these two [heaven and earth] do not step down before anyone—that is the vow (*vrata*) of these two. Truly he who piles Agni without a head (*apaśīrṣāṇam*) becomes headless in yonder world; he who piles him with a head (*saśīrṣāṇam*) becomes possessed of a head in yonder world. "Thought I offer with mind and ghee, that the gods may come hither, delighting in oblations, increasing *ṛta*; in the flight of the ocean of knowledge I offer to Viśvakarman an immortal oblation always!"—having laid down the *Svayamātṛṇṇā* he offers...
+…he should step down before no one. These two worlds step down before no one. That is their vow. Whoever builds a headless Agni will be headless in the world beyond. Whoever builds him with a head will have a head there. “With mind and ghee I offer thought. May the gods come here, delighting in offerings and fostering truth. On the course of the ocean of knowledge I offer an immortal gift to Viśvakarman every day.” With this he offers after laying the naturally pierced brick.
 
 ### Explanation
 
@@ -3071,7 +3073,7 @@ Completes the *vrata* of *Virāj*/*Svarāj*, then gives the *Cittiṃ juhomi* ve
 
 ### Meaning
 
-...This indeed is Agni's head: he piles Agni with a head, and possessed of a head he comes to be in yonder world who knows thus. For the heavenly world indeed this is piled, namely Agni: whatever of it is performed out of due order (*ayathāpūrvam*), that of him is unheavenly; heavenly is Agni. Having laid down a layer, let him touch it saying, "Knowing, may he discern insight and lack of insight, [straight] like backs, and crookednesses of mortals; and for wealth, for fair offspring, O god, grant us *diti* (bound wealth) and preserve *aditi* (freedom/abundance)!"—verily in due order he lays it down; eastward he piles it, and it becomes heavenly for him.
+This is Agni’s head. He builds Agni with a head. One who knows this will have a head in the world beyond. Agni is built for the heavenly world. Whatever is done out of sequence fails to lead there, while Agni leads to heaven. Having laid a layer he should touch it. “May the wise one distinguish insight from ignorance, sorting mortals like backs, straight and crooked. For wealth and fine offspring, O god, grant us our share and keep our freedom safe.” Thus he lays it in due order. He builds Agni facing east and Agni leads him to heaven.
 
 ### Explanation
 
@@ -3081,7 +3083,7 @@ Closes *Anuvāka* 4 with the *Cittim acittim* corrective mantra (*Ṛgveda* 4.2.
 
 ### Meaning
 
-(*brahmavādinaḥ*, *vyanyāt*, *eṣu*, *yajamānaḥ*, and three [extra words] `|| 5 ||`.)
+The index for section 5 gives “those who discuss sacred knowledge,” “he should breathe across,” “in these” and “the sacrificer.” It counts three more words.
 
 ### Explanation
 
@@ -3091,7 +3093,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 5 (`5.308`–`5.311
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 5: "Viśvakarman, lord of the quarters—may he protect our cattle, may he protect us; homage to him! Prajāpati, Rudra, Varuṇa, Agni, lord of the quarters—may he protect our cattle, may he protect us; homage to him!" These deities indeed are the overlords of these animals: against them indeed he offends (*ā vṛścyate*) who lays down the animal heads (*paśuśīrṣāṇi*). He lays down gold bricks (*hiraṇyeṣṭakāḥ*): verily to these deities he pays homage. The theological disputants (*brahmavādinaḥ*)...
+“Viśvakarman is lord of the quarters. May he protect our animals, may he protect us. Homage to him. Prajāpati, Rudra, Varuṇa, Agni is lord of the quarters. May he protect our animals, may he protect us. Homage to him.” These gods rule over the animals. Whoever lays down animal heads offends them. He lays down golden bricks to pay homage to these very gods. Those who discuss sacred knowledge…
 
 ### Explanation
 
@@ -3101,7 +3103,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 5 (`5.308`–`5.311
 
 ### Meaning
 
-...say: "Into the fire he delivers domestic animals, with burning pain he afflicts wild ones—what then does he leave remaining?" When he lays down gold bricks, immortality (*amṛtam*) indeed is gold—verily with immortality he makes medicine for domestic animals, and does not injure them. In-breath (*prāṇa*) indeed is the first *Svayamātṛṇṇā*, diffused breath (*vyāna*) the second, out-breath (*apāna*) the third: having breathed in (*anuprāṇya*) after laying the first *Svayamātṛṇṇā*, verily with *prāṇa* he causes *prāṇa* to thrive; having breathed across (*vyanyāt*)...
+…ask, “He puts the domestic animals in the fire and afflicts the wild ones with scorching heat. What does he leave over?” He lays down golden bricks. Gold is immortality, and with immortality he makes a remedy for the domestic animals. He does them no harm. The first naturally pierced brick is the inward breath, the second the circulating breath and the third the outward breath. After laying the first he should breathe in. With the inward breath he strengthens that breath. He should breathe across…
 
 ### Explanation
 
@@ -3111,7 +3113,7 @@ Golden bricks supply immortal healing so neither domestic nor wild fauna are wip
 
 ### Meaning
 
-...after laying the second, verily with *vyāna* he causes *vyāna* to thrive; having breathed out (*apānyāt*) after laying the third, verily with *apāna* he causes *apāna* to thrive—and also with the breaths he kindles him. "Earth, Midspace, Heaven (*bhūr bhuvaḥ suvar*),"—with these he lays down the *Svayamātṛṇṇās*: these [three] worlds indeed are the *Svayamātṛṇṇās*; by these *vyāhṛtis* (sacred utterances) indeed Prajāpati procreated—when with these *vyāhṛtis* he lays down the *Svayamātṛṇṇās*, having laid down these worlds, in these...
+…after laying the second. With the circulating breath he strengthens that breath. After laying the third he should breathe out. With the outgoing breath he strengthens that breath. He also kindles Agni with the vital breaths. “Earth, middle air, heaven.” With these words he lays the naturally pierced bricks. These worlds are the naturally pierced bricks. By these sacred utterances Prajāpati multiplied. When he lays the naturally pierced bricks with these utterances he lays down these very worlds, and in these…
 
 ### Explanation
 
@@ -3121,7 +3123,7 @@ Reciting *bhūr bhuvaḥ suvar* over the three *Svayamātṛṇṇās* repeats P
 
 ### Meaning
 
-...worlds he procreates forward. "For *prāṇa*, for *vyāna*, for *apāna*, for speech you, for sight you; with that deity, like the Aṅgirases, sit steadfast!" By Agni indeed the gods wished to go to the heavenly world; with him they could not fly; they beheld these four *Svayamātṛṇṇās* and laid them down in the quarters—by that [Agni] having eyes on every side (*sarvataścakṣuṣā*) they went to the heavenly world: when he lays down four *Svayamātṛṇṇās* in the quarters, verily by Agni having eyes on every side the sacrificer goes to the heavenly world.
+…worlds he multiplies. “For the inward, circulating and outward breaths, for speech I lay you, for sight I lay you. With that deity sit firm like Aṅgiras.” The gods wanted to reach heaven with Agni but could not fly with him. They saw these four naturally pierced bricks and laid them in the quarters. With Agni seeing on every side they reached heaven. When he lays four naturally pierced bricks in the quarters the sacrificer reaches heaven with Agni seeing on every side.
 
 ### Explanation
 
@@ -3131,7 +3133,7 @@ Closes *Anuvāka* 5 with an optional arrangement of four directional *Svayamāt�
 
 ### Meaning
 
-(*rūpāṇi*, *sūdadohasaḥ*, *tayā*, and sixteen [extra words] `|| 6 ||`.)
+The index for section 6 gives “forms,” “yielding abundantly” and “with that.” It counts sixteen more words.
 
 ### Explanation
 
@@ -3141,7 +3143,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 6 (`5.313`–`5.315
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 6: "O Agni, come for enjoyment!" he says—verily he calls him; "Agni as messenger we choose," he says—having called him, he chooses him; "By Agni, Agni is kindled," he says—verily he kindles him; "Let Agni slay the *Vṛtras*!" he says—kindled indeed, he places Indra-power in him; "Agni's *stoma* we celebrate," he says—verily he celebrates him. These indeed are the forms of the days (*ahnāṃ rūpāṇi*)...
+“Agni, come to enjoy the offering.” With these words he calls him. “We choose Agni as messenger.” Having called him he chooses him. “By Agni is Agni kindled.” Thus he kindles him. “Let Agni strike down the obstacles.” He puts power into Agni once kindled. “We ponder the song in praise of Agni.” Thus he thinks of him. These are the forms of the days.
 
 ### Explanation
 
@@ -3151,7 +3153,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 6 (`5.313`–`5.315
 
 ### Meaning
 
-...day by day indeed he piles him, and he secures the forms of the days. The theological disputants (*brahmavādinaḥ*) say: "For what reason are the other bricks stale (*yātayāmnīḥ*), while the *Lokampṛṇā* is unstale (*ayātayāmnī*)?" "Because it belongs to Indra-Agni and Bṛhaspati," one should answer—for Indra-Agni and Bṛhaspati among the gods are unstale. It has a following-verse (*anucaravatī*), for non-monotony (*ajāmitvāya*); with an *Anuṣṭubh* it follows after: the self (*ātmā*) indeed is the *Lokampṛṇā*, breath (*prāṇa*) is the *Anuṣṭubh*—therefore breath follows after all the limbs. "Those his *sūdadohasaḥ* (well-milking) [bricks],"...
+He builds Agni day by day and secures the forms of the days. Those who discuss sacred knowledge ask, “Why is the power of the other bricks spent while the space-filling brick retains its power?” He should say, “Because it belongs to Indra, Agni and Bṛhaspati.” Among the gods these three retain their power. There is a following verse to avoid repetition. He follows with an Anuṣṭubh. The space-filling brick is the self and Anuṣṭubh is breath. That is why breath courses through all the limbs. “Those of his that yield abundantly…”
 
 ### Explanation
 
@@ -3161,7 +3163,7 @@ Resolves why the simple *Lokampṛṇā* filler bricks never lose potency (*ayā
 
 ### Meaning
 
-...he says: therefore in every joint (*paruṣi-paruṣi*) there is sap/moisture (*rasaḥ*). "Soma they mix, the dappled ones (*pṛśnayaḥ*)," he says: food indeed is dappled (*pṛśni*)—verily he secures food. An *arka* (food/chant) indeed is Agni, *arka* is food—verily he secures food. "In the birth of the gods, the clans, in the three luminous realms of heaven," he says: verily he makes these worlds full of light for him. Whoever knows the firm standing (*pratiṣṭhā*) of the bricks stands firm indeed: "With that deity, like the Aṅgirases, sit steadfast!" he says—this indeed is the firm standing of the bricks; whoever knows thus stands firm indeed.
+So he says. That is why there is fluid in every joint. “The dappled ones mix Soma,” he says. Food is dappled, so he secures food. Agni is the chant called arka and arka is food, so he secures food. “At the birth of the gods, the clans in the three bright realms of heaven.” Thus he fills these worlds with light for him. One who knows the foundation of the bricks stands firm. “With that deity sit firm like Aṅgiras.” This is the foundation of the bricks. One who knows this stands firm.
 
 ### Explanation
 
@@ -3171,7 +3173,7 @@ Closes *Anuvāka* 6 by accounting for synovial fluid/sap in bodily joints from t
 
 ### Meaning
 
-(*aindriyā*, *puraḥ*, *uttarāt*, *dhanuḥ*, *tad agnaya āha*, and eight [extra words] `|| 7 ||`.)
+The index for section 7 gives “with a verse to Indra,” “in front,” “from the north,” “bow,” “that,” “fires” and “he says.” It counts eight more words.
 
 ### Explanation
 
@@ -3181,7 +3183,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 7 (`5.317`–`5.321
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 7: For the heavenly world indeed this is piled, namely Agni; a *vajra* is the eleven-post stake (*ekādaśinī*): if at the Agni[-rite] he were to set up an eleven-post stake, with the *vajra* he would shut him out from the heavenly world; if he were not to set up [any], with the sacrificial chips (*svarubhiḥ*) he would deprive him of cattle. He sets up a single post (*ekayūpam*): he neither shuts him out from the heavenly world with the *vajra*, nor deprives him of cattle with the chips. Truly he is deprived of Indra-power and vigor who steps across while piling Agni: with an *Aindrī*...
+Agni is built for the heavenly world. The set of eleven posts is a thunderbolt. If he erected the eleven at Agni’s altar, he would bar the sacrificer from heaven with the thunderbolt. If he erected none, he would deprive him of cattle through the chips from the posts. He erects a single post. Thus he neither bars him from heaven with the thunderbolt nor deprives him of cattle through the chips. A man who steps across while building Agni loses power and vigour. With a verse to Indra…
 
 ### Explanation
 
@@ -3191,7 +3193,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 7 (`5.317`–`5.321
 
 ### Meaning
 
-...*ṛc* stanza let him lay down a counter-brick (*pratīṣṭakām*) [at the crossing-place]—he is not deprived of Indra-power and vigor. Rudra indeed is this, namely Agni; of him there are three missiles (*śaravyāḥ*): the western (*pratīcī*), the crosswise (*tiraścī*), and the upward/following (*anūcī*)—against them indeed he offends who piles Agni. Having piled Agni, let him give a bow with three arrows (*tisṛdhanvam*) unasked to a *Brāhmaṇa*: verily to them he pays homage, and also from them he ransoms himself. "What, O Rudra, is your eastern (*puraḥ*)...
+…he should lay a brick where he steps. He keeps his power and vigour. Agni is Rudra, who has three arrows, one facing a man, one crossing him and one following him. Whoever builds Agni incurs their displeasure. After building Agni he should give a Brahmin a bow with three arrows without being asked. Thus he pays homage to the arrows and buys himself free of them. “Rudra, your eastern…
 
 ### Explanation
 
@@ -3201,7 +3203,7 @@ To appease the three-arrowed Rudra embedded in the altar, the patron presents an
 
 ### Meaning
 
-...bow, may the wind blow along that for you! To that you, O Rudra, with the *Saṃvatsara* year I pay homage! What, O Rudra, is your southern (*dakṣiṇā*) bow, may the wind blow along that for you! To that you, O Rudra, with the *Parivatsara* year I pay homage! What, O Rudra, is your western (*paścāt*) bow, may the wind blow along that for you! To that you, O Rudra, with the *Idāvatsara* year I pay homage! What, O Rudra, is your northern (*uttarāt*) bow, that...
+…bow, may the wind blow along it for you. Rudra, I pay you homage with the year Saṃvatsara. Rudra, may the wind blow along your southern bow for you. Rudra, I pay you homage with the year Parivatsara. Rudra, may the wind blow along your western bow for you. Rudra, I pay you homage with the year Idāvatsara. Rudra, your northern bow…
 
 ### Explanation
 
@@ -3211,7 +3213,7 @@ Recites the east, south, west, and north homages to Rudra's bows using the first
 
 ### Meaning
 
-...may the wind blow along for you! To that you, O Rudra, with the *Iduvatsara* year I pay homage! What, O Rudra, is your upper (*upari*) bow, may the wind blow along that for you! To that you, O Rudra, with the *Vatsara* year I pay homage!" Rudra indeed is this, namely Agni; just as an angry tiger stands, even so stands he now completely piled: with these he worships him—verily with homages he appeases him. "Which Fires...
+…may the wind blow along it for you. Rudra, I pay you homage with the year Iduvatsara. Rudra, may the wind blow along your bow above for you. Rudra, I pay you homage with the year Vatsara.” Agni is Rudra. He now stands like an angry tiger. Once the piling is complete the priest worships him with these words. By these acts of homage he calms him. “Of the fires…
 
 ### Explanation
 
@@ -3221,7 +3223,7 @@ Completes the five directional homages with the zenith (*Vatsara*), soothing the
 
 ### Meaning
 
-...of the clay have entered along the earth, of them you are the highest—impel us unto living! I have attained you, O Agni, by mind; I have attained you, O Agni, by austerity (*tapas*); I have attained you, O Agni, by consecration (*dīkṣā*); I have attained you, O Agni, by the *Upasad* rites; I have attained you, O Agni, by the *Soma*-pressing (*sutyā*); I have attained you, O Agni, by the sacrificial fees (*dakṣiṇābhiḥ*); I have attained you, O Agni, by the final bath (*avabhṛtha*); I have attained you, O Agni, by the barren cow (*vaśā*); I have attained you, O Agni, by the *svagākāra*!" he says: this indeed is the attainment (*āpti*) of Agni—verily by it he attains him.
+…of the soil that have entered the length of the earth you are the highest. Urge us on to life. I have reached you, Agni, by thought. I have reached you, Agni, by austerity. I have reached you, Agni, by consecration. I have reached you, Agni, by the Upasad rites. I have reached you, Agni, by pressing Soma. I have reached you, Agni, by the priestly fees. I have reached you, Agni, by the final bath. I have reached you, Agni, by the barren cow. I have reached you, Agni, by the cry of ‘Go well!’” So he says. This is the way to reach Agni and by it he reaches him.
 
 ### Explanation
 
@@ -3231,7 +3233,7 @@ Closes *Anuvāka* 7 with the prayer to the earthen fires (*ye 'gnayaḥ purīṣ
 
 ### Meaning
 
-(*śyaitatvam*, *pratīcyāḥ*, *tvā diśā sādayāmi*, *yaḥ sātmānaṃ cinute*, and twenty-two [extra words] `|| 8 ||`.)
+The index for section 8 gives “the name Śyaita,” “I seat you with the western quarter” and “who builds him with a self.” It counts twenty-two more words.
 
 ### Explanation
 
@@ -3241,17 +3243,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 8 (`5.323`–`5.325
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 8: With the *Gāyatra* [*Sāman*] he worships [the altar] in front: verily he places breath (*prāṇa*) in him; with the *Bṛhat* and *Rathantara* [he worships] the two wings: verily he places vigor (*ojas*) in him; with the *Ṛtusthā-Yajñāyajñīya* [he worships] the tail: verily in the seasons he stands firm. With the *Pṛṣṭha* [*Sāmans*] he worships: brilliance (*tejas*) indeed are the *Pṛṣṭhas*—verily he places brilliance in him. Prajāpati emitted Agni; he, emitted from him, went away facing away; him he restrained (*avārayata*) by the *Vāravantīya* [*Sāman*]—that is the *Vāravantīya*-ness of the *Vāravantīya*; by the *Śyaita* [*Sāman*] he made [him] white/cool (*śyetī*)—that is the *Śyaita*-ness of the *Śyaita*.
+He worships in front with the Gāyatra chant, putting breath into Agni. With the Bṛhat and Rathantara he worships the wings, putting vigour into him. With the seasonal Yajñāyajñīya he worships the tail and stands firm in the seasons. He worships with the Pṛṣṭha chants. They are brilliance, so he puts brilliance into him. Prajāpati created Agni. Once created, Agni turned and went away from him. He held him back with the Vāravantīya, which is how that chant got its name. With the Śyaita he made him white, which is how the Śyaita got its name.
 
 ### Explanation
 
-*Anuvāka* 8 explains the *Agni-sāman* chants sung over the completed bird-altar (*Gāyatra* at head, *Bṛhat*/*Rathantara* on wings, *Yajñāyajñīya* on tail, *Pṛṣṭhas* on body, plus *Vāravantīya* and *Śyaita* etymologies) and the *Ātmeṣṭakā* ("self-bricks").
+The chants follow the bird-shaped altar from head to wings and tail. The text links the name Vāravantīya with *avārayata*, “he held back,” and Śyaita with *śyetī*, “white.”
 
 ## 5.324
 
 ### Meaning
 
-When he worships with the *Vāravantīya*, verily he restrains him; with the *Śyaita* he makes [him] cool/white. With *Prajāpater Hṛdaya* ("Prajāpati's Heart") he worships toward the inner wing (*apipakṣam*): verily he goes to his affection (*premāṇam*). "From the eastern quarter I seat you with the *Gāyatrī* meter, with Agni as deity; with Agni's head I lay down Agni's head! From the southern quarter I seat you with the *Triṣṭubh* meter, with Indra as deity; with Agni's wing I lay down Agni's wing! From the western quarter I seat you"...
+When he worships with the Vāravantīya he holds Agni back. With the Śyaita he makes him white. He worships facing the inner wing with the chant called Prajāpati’s Heart. He wins his affection. “I seat you with the eastern quarter, the Gāyatrī metre and Agni as deity. With Agni’s head I lay down Agni’s head. I seat you with the southern quarter, the Triṣṭubh metre and Indra as deity. With Agni’s wing I lay down Agni’s wing. I seat you with the western quarter…
 
 ### Explanation
 
@@ -3261,7 +3263,7 @@ Includes the *Prajāpater Hṛdaya* chant for winning Agni's love and begins the
 
 ### Meaning
 
-..."with the *Jagatī* meter, with Savitṛ as deity; with Agni's tail I lay down Agni's tail! From the northern quarter I seat you with the *Anuṣṭubh* meter, with Mitra and Varuṇa as deities; with Agni's wing I lay down Agni's wing! From the upward quarter I seat you with the *Paṅkti* meter, with Bṛhaspati as deity; with Agni's back I lay down Agni's back!" Whoever piles Agni without a self (*apātmānam*) becomes without a self in yonder world; whoever piles him with a self (*sātmānam*) becomes possessed of a self in yonder world. He lays down the *Ātmeṣṭakās* ("self-bricks"): this indeed is Agni's self—verily he piles Agni with a self, and possessed of a self he comes to be in yonder world who knows thus.
+…the Jagatī metre and Savitṛ as deity. With Agni’s tail I lay down Agni’s tail. I seat you with the northern quarter, the Anuṣṭubh metre and Mitra and Varuṇa as deities. With Agni’s wing I lay down Agni’s wing. I seat you with the upper quarter, the Paṅkti metre and Bṛhaspati as deity. With Agni’s back I lay down Agni’s back.” Whoever builds Agni without a self will lack a self in the world beyond. Whoever builds him with a self will have a self there. He lays the bricks of the self. This is Agni’s self. He builds Agni with a self, and one who knows this has a self in the world beyond.
 
 ### Explanation
 
@@ -3271,7 +3273,7 @@ Closes *Anuvāka* 8 by completing the directional *Ātmeṣṭakās* (west = *Ja
 
 ### Meaning
 
-(*dudhraḥ*, *tanūḥ*, *havirbhāgāḥ*, *pātu*, and thirty-two [extra words] `|| 9 ||`.)
+The index for section 9 gives “Dudhra,” “body,” “having offerings as their share” and “may he protect.” It counts thirty-two more words.
 
 ### Explanation
 
@@ -3281,7 +3283,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 9 (`5.327`–`5.331
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 9: "O Agni *Udadhi* ('water-holder'), what arrow of yours is named *Yuvā* ('youthful/joining'), with that be gracious to us; to that of yours be homage; of that of yours may we be subsisting! O Agni *Dudhra* ('unrestrained'), *Gahya* ('hidden/deep'), *Kiṃśila* ('stony'), *Vanya* ('forest-born'), what arrow of yours is named *Yuvā*, with that be gracious to us; to that of yours be homage; of that of yours may we be subsisting!" Five indeed are these Fires, namely the layers (*citayaḥ*): *Udadhi* by name is the first, *Dudhra*...
+“Agni Udadhi, holder of water, be gracious to us with that arrow of yours named Youth. Homage to that arrow of yours. May we live by it. Agni Dudhra, irresistible one, Gahya, hidden one, Kiṃśila, stony one, Vanya, forest one, be gracious to us with that arrow of yours named Youth. Homage to that arrow of yours. May we live by it.” These layers are five fires. The first is called Udadhi, Dudhra…
 
 ### Explanation
 
@@ -3291,17 +3293,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 9 (`5.327`–`5.331
 
 ### Meaning
 
-...the second, *Gahya* the third, *Kiṃśila* the fourth, *Vanya* the fifth. If he were not to offer oblations to them, they would burn up the *Adhvaryu* and the sacrificer; when he offers these oblations, verily by their allotted share he appeases them—neither the *Adhvaryu* nor the sacrificer comes to ruin. "Speech in my mouth, in-breath in my nostrils, sight in my eyes, hearing in my ears, strength in my arms, vigor in my thighs; uninjured be all my limbs, my body..."
+…is the second, Gahya the third, Kiṃśila the fourth and Vanya the fifth. If he made no offerings to them they would burn up both the Adhvaryu and the sacrificer. By making these offerings he appeases them with their due share. Neither the Adhvaryu nor the sacrificer comes to grief. “Speech in my mouth, breath in my nostrils, sight in my eyes, hearing in my ears, strength in my arms and vigour in my thighs. May all my limbs be unharmed and my self…
 
 ### Explanation
 
-Appeasing the five layer-fires protects priest and patron, then leads into the *vāṅ ma āsan* self-blessing protecting every bodily faculty.
+The prayer asks that each faculty remain in its proper place. At the passage break *tanūḥ* and *tanuvā* repeat the same word in two forms, rendered here as “self” and “body.”
 
 ## 5.329
 
 ### Meaning
 
-..."with my body! Homage be to you; do not injure me!" Away indeed from him the breaths depart who steps across while piling Agni: "Speech in my mouth, in-breath in my nostrils," he says—verily he places the breaths in himself. "That Rudra who is in Agni, who is in the waters, who is in the plants—that Rudra who has entered all beings, to that Rudra be homage!" Some Rudras have burnt oblations as their share (*āhutibhāgāḥ*), other *havirbhāgāḥ* (cooked-offering shares)...
+…together with my body. Homage to you. Do me no injury.” The breaths leave a man who steps across while building Agni. “Speech in my mouth, breath in my nostrils.” So saying, he restores the breaths to himself. “The Rudra who is in the fire, in the waters and in the plants, the Rudra who has entered all beings, homage to that Rudra.” Some Rudras have libations as their share and others…
 
 ### Explanation
 
@@ -3311,7 +3313,7 @@ Restores the breaths lost while stepping over bricks, then distinguishes Rudras 
 
 ### Meaning
 
-...having offered the *Śatarudrīya*, let him set down a *gāvīdhuka* (wild-grain) *caru* with this *yajus* on the outermost brick: verily by his allotted share he appeases him. "Truly for him is the *Śatarudrīya* offered," they say, "for whom this is performed at the fire-altar!" "May the Vasus with the Rudras protect you from the east; may the Fathers with Yama as king, with the Fathers, protect you from the south; may the Ādityas with the All-Gods protect you from the west; may the shining Marut-leader (*Dyutāna Māruta*) with the Maruts protect you from the north;..."
+…have other offerings. After making the Śatarudrīya offering he should set down a porridge of wild grain on the outermost brick with this formula. With his allotted share he appeases him. “The Śatarudrīya has truly been offered for the man for whom this is done at the fire altar,” they say. “May the Vasus with the Rudras protect you from the east. May the Fathers whose king is Yama, together with the Fathers, protect you from the south. May the Ādityas with all the gods protect you from the west. May Dyutāna of the Maruts with the Maruts protect you from the north.”
 
 ### Explanation
 
@@ -3321,7 +3323,7 @@ Offering a *gāvīdhuka* porridge on the corner brick completes the *Śatarudrī
 
 ### Meaning
 
-"...may the gods headed by Indra with Varuṇa as king protect you from below and from above!" Truly he is neither purified, nor fit for sacrifice (*medhya*), nor sprinkled, whom he sprinkles before this; when he sprinkles [the altar] completely piled with ghee (*ājyena*), thereby it is purified, thereby fit for sacrifice, thereby sprinkled.
+“May the gods with Indra foremost and Varuṇa as king protect you from below and above.” An earlier sprinkling leaves him unpurified, unfit for sacrifice and unsprinkled. When the priest sprinkles the completed altar with ghee, Agni is purified, made fit for sacrifice and duly sprinkled.
 
 ### Explanation
 
@@ -3331,7 +3333,7 @@ Closes *Anuvāka* 9: only after the altar is fully piled and sprinkled with clar
 
 ### Meaning
 
-(*pratīcī dik*, *tasyās te*, *dviṣmo yaś ca*, *nilimpā nāma*, *iha gṛhā iti*, *lūkṣaḥ*, *vasīyān bhavati* `|| 10 ||`.)
+The index for section 10 gives “the western quarter,” “of that quarter of yours,” “we hate and whoever,” “called Anointers,” “homes here,” “emaciated” and “he becomes better off.”
 
 ### Explanation
 
@@ -3341,7 +3343,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 10 (`5.333`–`5.33
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 10: "'Drawing-together (*Samīcī*)' by name are you, the eastern quarter; of that [quarter] of yours, Agni is overlord (*adhipati*), the black [snake] (*asita*) is guardian (*rakṣitā*). Whoever is overlord and whoever is protector, to those two be homage; may those two be gracious to us! Whomever we hate and whoever hates us, him we place in the jaws of you two! 'Vigorous (*Ojasvinī*)' by name are you, the southern quarter; of that [quarter] of yours, Indra is overlord, the adder (*pṛdāku*) [is guardian]... 'Forward-facing (*Prācī*)' by name are you, the western quarter; of that [quarter] of yours..."
+Your name is Samīcī, Drawing Together, eastern quarter. Your lord is Agni and your guardian the black snake. Homage to both lord and guardian. May they be gracious to us. I place in your jaws the man we hate and the man who hates us. Your name is Ojasvinī, Vigorous One, southern quarter. Your lord is Indra and your guardian the viper. Your name is Prācī, Forward Facing, western quarter. Your…
 
 ### Explanation
 
@@ -3351,7 +3353,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 10 (`5.333`–`5.33
 
 ### Meaning
 
-"...Soma is overlord, the constrictor (*svaja*) [is guardian]... 'Staying-down (*Avasthāvā*)' by name are you, the northern quarter; of that [quarter] of yours, Varuṇa is overlord, the cross-lined [snake] (*tiraścarāji*) [is guardian]... 'Overlord-mistress (*Adhipatnī*)' by name are you, the lofty [upper] quarter; of that [quarter] of yours, Bṛhaspati is overlord, the white [snake] (*śvitra*) [is guardian]... 'Ruling (*Vaśinī*)' by name are you, this [earth/nadir] quarter; of that [quarter] of yours, Yama is overlord, the spotted-necked [snake] (*kalmāṣagrīva*) is guardian. Whoever is overlord and whoever is protector, to those two be homage; may those two be gracious to us! Whomever we hate and whoever..."
+…lord is Soma and your guardian the constrictor. Your name is Avasthāvā, Steadfast One, northern quarter. Your lord is Varuṇa and your guardian the cross-striped snake. Your name is Adhipatnī, Mistress, lofty quarter. Your lord is Bṛhaspati and your guardian the white snake. Your name is Vaśinī, Ruler, quarter here below. Your lord is Yama and your guardian the snake with the mottled neck. Homage to both lord and guardian. May they be gracious to us. The man we hate and the man who…
 
 ### Explanation
 
@@ -3361,7 +3363,7 @@ Completes the six directional pairs (East: Agni/Asita; South: Indra/Pṛdāku; W
 
 ### Meaning
 
-"...hates us, him we place in the jaws of you two!" These deities indeed guard the piled Agni: if he were not to offer oblations to them, they would eye/burn up the *Adhvaryu* and the sacrificer; when he offers these oblations, verily by their allotted share he appeases them—neither the *Adhvaryu* nor the sacrificer comes to ruin. "'Missiles (*hetayaḥ*)' by name are you; of you as such, in front [east] are the houses, Agni are your arrows! 'Dripping (*nilimpāḥ*)' by name..."
+…hates us I place in your jaws. These gods guard Agni once he is built. If the priest made no offerings to them they would turn their thoughts against the Adhvaryu and the sacrificer. With these offerings he appeases them by giving them their share. Neither the Adhvaryu nor the sacrificer comes to grief. “You are called Missiles. Your homes are in the east and your arrows are fire. Flood. Anointers…
 
 ### Explanation
 
@@ -3371,17 +3373,17 @@ Explains that offering to the six guardian pairs protects priest and patron from
 
 ### Meaning
 
-"...are you; of you as such, on the south are the houses, the Fathers (*pitaraḥ*) are your arrows! 'Oceanic (*sagaro vajriṇaḥ*)' by name are you; of you as such, on the west are the houses, sleep (*svapna*) is your arrows! 'Deep/abiding (*gahvaro 'vasthāvānaḥ*)' by name are you; of you as such, on the north are the houses, the waters are your arrows! 'Overlords (*samudro 'dhipatayaḥ*)' by name are you; of you as such, above are the houses, rain (*varṣam*) is your arrows! 'Down-rushing flesh-eaters (*avasvān kravyāḥ*)' by name are you, earthly; of you as such, here are the houses..."
+…is your name. Your homes are in the south and the Fathers are your arrows. Sea. You are called Thunderbolt Bearers. Your homes are in the west and your arrows are sleep. Deep One. You are called Steadfast Ones. Your homes are in the north and the waters are your arrows. Ocean. You are called Overlords. Your homes are above and your arrows are rain. Downward Roar. You are called Flesh Eaters of the earth. Your homes are here…
 
 ### Explanation
 
-Continues the *Hetayaḥ* litany through South (Fathers as arrows), West (sleep), North (waters), Zenith (rain), and Earth/Nadir.
+Between the groups addressed in the plural stand isolated singular names. Their relation to the neighbouring phrases is uncertain. Each group has a dwelling place and a particular power that serves as its arrows.
 
 ## 5.337
 
 ### Meaning
 
-"...food (*annam*) is your arrows! 'Winking/wind-named (*nimiṣo vātanāman*)' [are you]! To you as such be homage; be gracious to us! Whomever we hate and whoever hates us, him I place in your jaws!" Oblation-eaters indeed are some gods, non-oblation-eaters are others: them both the fire-piler (*agnicit*) gratifies. With curds mixed with honey he offers these oblations: verily by their allotted share he gratifies them; yet they say, "The bricks indeed are the non-oblation-eating gods!"
+…and your arrows are food. Blinking one, whose name is Wind. Homage to you all. Be gracious to us. I put in your jaws the man we hate and the man who hates us.” Some gods eat what is offered in the fire, others what is not. The altar builder gratifies both. He makes these offerings with curds mixed with honey. Thus he gratifies them with their due share. They also say, “The bricks are the gods who eat what is not offered in the fire.”
 
 ### Explanation
 
@@ -3391,7 +3393,7 @@ Concludes the *Hetayaḥ* litany with food-arrows on earth and wind-blinking gua
 
 ### Meaning
 
-Walking around in order (*anuparikrāmam*) he offers: verily without omission he gratifies them. "Suck this vigorous breast of the waters, swelling, O Agni, in the midst of the flood (*sarirasya*)! Enjoy the honeyed spring, O *Ūrva*; enter the oceanic dwelling!" Whoever, having yoked Agni, does not unyoke (*na vimuñcati*) him—just as a horse yoked and not unyoked perishes hungering, even so his Agni is defeated, and following him defeated, the sacrificer is defeated; having piled Agni, he becomes dry/wretched (*lūkṣaḥ*)...
+He offers as he goes round in order, pleasing them all without omission. “Agni, suck this nourishing breast of the waters, swollen in the midst of the flood. Enjoy the honeyed spring, Ūrva. Enter your dwelling in the ocean.” If a man yokes Agni and fails to unyoke him, his Agni perishes just as a horse left in harness perishes from hunger. The sacrificer follows him to ruin. After building Agni he grows…
 
 ### Explanation
 
@@ -3401,7 +3403,7 @@ Introduces the *Agnivimoka* (unyoking of the fire-altar after its work is done):
 
 ### Meaning
 
-...becomes. "Suck this vigorous breast of the waters,"—with this he offers a ladle full of ghee (*ājyasya*): this indeed is Agni's unyoking (*vimoka*); having unyoked him, he adds food to him. Therefore they say—both he who knows thus and he who does not—"*Sudhāyam ha vai vājī suhito dadhāti* ('Well-satisfied, the steed places [his master] in well-being')": Agni indeed is the steed—him alone thereby he gratifies; he, gratified, gratifies him, and he becomes better (*vasīyān*).
+…emaciated. “Suck this nourishing breast of the waters.” With these words he offers a ladle full of ghee. This unyokes Agni. Having unyoked him he also gives him food. Hence those who know this and those who do not say, “A well-fed steed brings well-being.” Agni is the steed. The sacrificer gratifies him, and Agni in turn gratifies the sacrificer, who becomes better off.
 
 ### Explanation
 
@@ -3411,7 +3413,7 @@ Closes *Anuvāka* 10 (and the supplementary *Agnicayana Brāhmaṇa* block of *P
 
 ### Meaning
 
-(*indrāya*, and twenty-eight [extra words] `|| 11 ||`.)
+The index for section 11 gives “for Indra” and counts twenty-eight more words.
 
 ### Explanation
 
@@ -3421,17 +3423,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 11 (`5.341`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 11: To Indra the king, a wild boar (*sūkara*); to Varuṇa the king, a black [antelope/buck] (*kṛṣṇa*); to Yama the king, a white-footed antelope (*ṛśya*); to Ṛṣabha ("Bull") the king, a gayal (*gavaya*); to Śārdūla ("Tiger") the king, a wild ox (*gaura*); to Puruṣarāja ("Man-king" / *Kubera*?), a monkey (*markaṭa*); of the swift falcon (*kṣipraśyena*), a quail (*vartikā*); of the blue-worm/lizard (*nīlaṅgu*), a worm (*krimi*); of Soma the king, a gazelle (*kuluṅga*); of the River (*sindhu*), a river-dolphin (*śiṃśumāra*); of Himavat (the Himalayas), an elephant (*hastī*).
+A boar for King Indra, a black animal for King Varuṇa, an antelope for King Yama, a gayal for the bull king and a gaur for the tiger king. A monkey for the king of men. The quail belongs to the swift hawk, the worm to the nīlaṅgu, the kuluṅga antelope to King Soma, the river dolphin to the river and the elephant to the snowy mountain.
 
 ### Explanation
 
-*Anuvāka* 11 begins the great *Aśvamedha* animal catalog (`5.340`–`5.367`, parallel to *Vājasaneyi Saṃhitā* 24.1–40), listing the wild animals (*āraṇya paśavaḥ*) tethered in the spaces between the twenty-one sacrificial posts (*paryāṅgya* / *yūpāntarāla*, later released after *paryagnikaraṇa*).
+This section opens the list of wild animals in the horse sacrifice. Many of the names that follow cannot be securely matched to modern species. In these cases the Sanskrit names are retained.
 
 ## 5.342
 
 ### Meaning
 
-(*mayuḥ*, and twenty-three [extra words] `|| 12 ||`.)
+The index for section 12 gives “the mayu” and counts twenty-three more words.
 
 ### Explanation
 
@@ -3441,7 +3443,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 12 (`5.343`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 12: A *mayu* (wild horse/kimpuruṣa-ape) pertains to Prajāpati; an owl (*ūla*), a *halīkṣṇa* (lion/wildcat), and a cat (*vṛṣadaṃśa*) belong to Dhātṛ; to Sarasvatī, a white mynah/starling (*śāriḥ śyetā*) with human speech (*puruṣavāk*); to Sarasvat, a white parrot (*śukaḥ śyetaḥ*) with human speech; a wild goat (*āraṇyo 'jaḥ*), a mongoose (*nakula*), and a *śakā* (bird/fly) pertain to Pūṣan; to Speech (*Vāc*), a curlew/heron (*krauñca*).
+The mayu belongs to Prajāpati. The ūla, possibly an owl, the halīkṣṇa and the cat belong to Dhātṛ. A white myna that speaks like a person for Sarasvatī and a white parrot that speaks like a person for Sarasvat. The wild goat, the mongoose and the śakā belong to Pūṣan. A crane for Speech.
 
 ### Explanation
 
@@ -3451,7 +3453,7 @@ Continues the *Aśvamedha* wild-creature catalog, notably pairing the talking *�
 
 ### Meaning
 
-(*apām*, and nineteen [extra words] `|| 13 ||`.)
+The index for section 13 gives “of the waters” and counts nineteen more words.
 
 ### Explanation
 
@@ -3461,7 +3463,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 13 (`5.345`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 13: To Apāṃ Napāt ("Child of the Waters"), a large fish (*jaṣa*); an alligator/crocodile (*nākra*), a sea-monster/shark (*makara*), and a crab/water-creature (*kulīkaya*) belong to the ocean (*akūpāra*); to Speech (*Vāc*), a *paiṅgarāja* (yellow-crested bird); to Bhaga, a *kuṣītaka* (sea-crow/bird); a water-bird (*ātī*), a python (*vāhasa*), and a woodpecker (*darvidā*) pertain to Vāyu; to the Quarters, a ruddy goose (*cakravāka*).
+A large fish for the Child of the Waters. The crocodile, the makara and the kulīkaya belong to the ocean. A paiṅgarāja bird for Speech and a kuṣītaka for Bhaga. The ātī waterbird, the vāhasa and the darvidā belong to Vāyu. A ruddy goose for the quarters.
 
 ### Explanation
 
@@ -3471,17 +3473,17 @@ Lists aquatic and avian victims assigned to water deities, Vāyu, Bhaga, Speech,
 
 ### Meaning
 
-[Corrupted editorial/transcription note in the Sanskrit Wikisource edition indicating an omitted *koṣṭhaka* line for *Anuvāka* 14.]
+The index for section 14 gives “for Strength” and counts eighteen words.
 
 ### Explanation
 
-In the Sanskrit Wikisource source text, the *koṣṭhaka* header lines for *Anuvākas* 14–17 and 20 were replaced by the garbled ASCII/Devanagari string `"Wrt म्sःrpton ॑out ॒nuv॒k॒"` (`Wrt msḥrpton out nuvk`), noting that the mnemonic catchword line was missing or omitted from the transcription.
+The transcription has a damaged heading here. The bracketed words and count are supplied from the combined index at 5.354. The section begins at 5.347.
 
 ## 5.347
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 14: To Strength (*Bala*), a python/boa (*ajagara*); a rat/mole (*ākhu*), a *sṛjayā* (bird/insect), and a *śayaṇḍaka* (chameleon/lizard) belong to Mitra; to Death (*Mṛtyu*), a black snake (*asita*); to Wrath (*Manyu*), a constrictor (*svaja*); a viper (*kumbhīnasa*), a lotus-dwelling snake (*puṣkarasāda*), and a red snake (*lohitāhi*) belong to Tvaṣṭṛ; to Echo (*Pratiśrutkā*), a python/boa (*vāhasa*).
+A python for Strength. A rat, a sṛjayā and a śayaṇḍaka for Mitra. A black snake for Death and a constrictor for Wrath. A viper, a lotus-dwelling snake and a red snake for Tvaṣṭṛ. A vāhasa for Echo.
 
 ### Explanation
 
@@ -3491,17 +3493,17 @@ Assigns serpents, rodents, and reptiles to Mitra, Death, Wrath, Tvaṣṭṛ, an
 
 ### Meaning
 
-[Corrupted editorial/transcription note in the Sanskrit Wikisource edition indicating an omitted *koṣṭhaka* line for *Anuvāka* 15.]
+The index for section 15 gives “the man-like animal” and counts eighteen words.
 
 ### Explanation
 
-Garbled Wikisource placeholder (`Wrt msḥrpton out nuvk`) marking the omitted *koṣṭhaka* catchword line ahead of *Anuvāka* 15.
+The transcription has a damaged heading here. The bracketed words and count are supplied from the combined index at 5.354. The section begins at 5.349.
 
 ## 5.349
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 15: A wild-man/ape (*puruṣamṛga*) to the Moon (*Candramas*); an iguana (*godhā*), a *kālakā* (bird), and a woodpecker (*dārvāghāṭa*) belong to the Trees (*Vanaspati*); a dappled [deer/antelope] (*eṇī*) to Day, a black [antelope] (*kṛṣṇa*) to Night; a cuckoo (*pika*), a *kṣviṅkā* (falcon/vulture), and a blue-headed bird (*nīlaśīrṣṇī*) to Aryaman; to Dhātṛ, a *katkaṭa* (cricket/heron).
+A man-like animal for the Moon. The monitor lizard, the kālakā and the woodpecker belong to the trees. A doe for Day and a black animal for Night. The cuckoo, the kṣviṅkā and the blue-headed bird for Aryaman. The katkaṭa belongs to Dhātṛ.
 
 ### Explanation
 
@@ -3511,17 +3513,17 @@ Assigns forest and diurnal/nocturnal creatures (including the spotted *eṇī* f
 
 ### Meaning
 
-[Corrupted editorial/transcription note in the Sanskrit Wikisource edition indicating an omitted *koṣṭhaka* line for *Anuvāka* 16.]
+The index for section 16 gives “for the Sun” and counts eighteen words.
 
 ### Explanation
 
-Garbled Wikisource placeholder (`Wrt msḥrpton out nuvk`) marking the omitted *koṣṭhaka* catchword line ahead of *Anuvāka* 16.
+The transcription has a damaged heading here. The bracketed words and count are supplied from the combined index at 5.354. The section begins at 5.351.
 
 ## 5.351
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 16: A crane (*balākā*) pertaining to Sūrya (*saurī*); a white-footed antelope (*ṛśya*), a peacock (*mayūra*), and a falcon (*śyena*) belong to the Gandharvas; to the Vasus, a francolin/partridge (*kapiñjala*); to the Rudras, a partridge (*tittirī*); a *rohit* (red doe/fish), a *kuṇḍṛṇācī* (lizard/bird), and a *golattikā* (bird) belong to the Apsarases; to the Forest (*Araṇya*), a *sṛmara* (wild boar/deer).
+A crane for the Sun. An antelope, a peacock and a falcon for the Gandharvas. A francolin for the Vasus and a partridge for the Rudras. The red animal, the kuṇḍṛṇācī and the golattikā belong to the Apsarases. A swift wild animal called sṛmara for the forest.
 
 ### Explanation
 
@@ -3531,27 +3533,27 @@ Assigns birds and forest creatures to the Sun, Gandharvas, Vasus, Rudras, Apsara
 
 ### Meaning
 
-[Corrupted editorial/transcription note in the Sanskrit Wikisource edition indicating an omitted *koṣṭhaka* line for *Anuvāka* 17.]
+The index for section 17 gives “the spotted deer” and counts eighteen words.
 
 ### Explanation
 
-Garbled Wikisource placeholder (`Wrt msḥrpton out nuvk`) marking the omitted *koṣṭhaka* catchword line ahead of *Anuvāka* 17.
+The transcription has a damaged heading here. The bracketed words and count are supplied from the combined index at 5.354. The section begins at 5.353.
 
 ## 5.353
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 17: A spotted deer (*pṛṣata*) pertains to the All-Gods (*Vaiśvadeva*); to Nourishment (*Pitu*), a *nyaṅku* (gazelle); a *kaśa* (mouse/bird) to Anumati; a cuckoo (*anyavāpa*, "sowing in others' [nests]") to the Half-months; to the Months, a tortoise (*kaśyapa*); a *kvayi* (bird), a *kuṭaru* (cock), and a gallinule (*dātyauha*) belong to Sinīvālī; to Bṛhaspati, a *śitpuṭa* (bird).
+A spotted deer for all the gods. The pitva, the nyaṅku deer and the kaśa belong to Anumati. A cuckoo for the half-months and a tortoise for the months. A kvayi, a kuṭaru and a dātyauha for Sinīvālī. A śitpuṭa for Bṛhaspati.
 
 ### Explanation
 
-Continues the *Aśvamedha* catalog for the All-Gods, lunar phases (Anumati, Sinīvālī), Half-months, Months, and Bṛhaspati.
+The plural *te*, “these,” suggests that the three preceding animals form a single group for Anumati. The identification of the first, *pitva*, is uncertain.
 
 ## 5.354
 
 ### Meaning
 
-(*balāya*, *puruṣamṛgaḥ*, *saurī*, *pṛṣataḥ*, *śakā*, and eighteen each [`18`, `18`] `|| 14-18 ||`.)
+The index for sections 14 through 18 gives “for Strength,” “the man-like animal,” “for the Sun,” “the spotted deer” and “the śakā.” It counts eighteen words in each.
 
 ### Explanation
 
@@ -3561,7 +3563,7 @@ Combined *koṣṭhaka* summary for *Anuvākas* 14–18 (`5.347`–`5.355`), rec
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 18: A *śakā* (owl/fly/bird) pertaining to Earth (*bhaumī*); a *pāntra* (bird), a *kaśa* (mouse/weasel), and a *mānthīlava* (bat/insect) belong to the Fathers (*Pitṛs*); to the Seasons, a hedgehog (*jahakā*); to the Year, a jackal/fox (*lopā*); a pigeon (*kapota*), an owl (*ulūka*), and a hare (*śaśa*) pertain to Nirṛti (*nairṛtāḥ*); a cock (*kṛkavāku*) pertains to Savitṛ (*sāvitraḥ*).
+A śakā for Earth. The pāntra, the kaśa and the mānthīlava belong to the Fathers. The jahakā belongs to the seasons and the fox to the year. A pigeon, an owl and a hare for Nirṛti. A cock for Savitṛ.
 
 ### Explanation
 
@@ -3571,7 +3573,7 @@ Assigns nocturnal and subterranean creatures (pigeon, owl, hare) to Nirṛti, th
 
 ### Meaning
 
-(*ruruḥ*, and twenty [extra words] `|| 19 ||`.)
+The index for section 19 gives “the ruru deer” and counts twenty more words.
 
 ### Explanation
 
@@ -3581,27 +3583,27 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 19 (`5.357`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 19: A *ruru* deer pertains to Rudra (*raudraḥ*); a chameleon (*kṛkalāsa*), an omen-bird (*śakuni*), and a *pippakā* (bird) belong to the Arrow-shot/Missiles (*Śaravyā*); a fallow deer (*hariṇa*) pertains to the Maruts; to *Brahman*, a *śārga* (antelope/bird); a hyena (*tarakṣu*), a black dog (*kṛṣṇaḥ śvā*), a four-eyed dog (*caturakṣaḥ*, having two spots above the eyes), and a wild ass (*gardabha*) belong to the Other Folk (*Itarajanāḥ*, spirits/demons); to Agni, crows (*dhūṅkṣṇāḥ*).
+A ruru deer for Rudra. A chameleon, a bird and a pippakā for the arrow. A deer for the Maruts and a śārga for Brahman. The hyena, the black four-eyed dog and the ass belong to the Other Folk. Crows for Agni.
 
 ### Explanation
 
-Assigns scavengers and eerie beasts (hyena, four-eyed dog, wild ass) to the *Itarajanāḥ* (uncanny spirits), deer to Rudra and the Maruts, and crows to Agni.
+The black dog is described as four-eyed. The hyena, dog and ass form one group assigned to the Other Folk.
 
 ## 5.358
 
 ### Meaning
 
-[Corrupted editorial/transcription note in the Sanskrit Wikisource edition indicating an omitted *koṣṭhaka* line for *Anuvāka* 20.]
+The index for section 20 gives “the alaja bird” and counts eighteen words.
 
 ### Explanation
 
-Garbled Wikisource placeholder (`Wrt msḥrpton out nuvk`) marking the omitted *koṣṭhaka* catchword line ahead of *Anuvāka* 20.
+The transcription has a damaged heading here. The bracketed words and count are supplied from the combined index at 5.360. The section begins at 5.359.
 
 ## 5.359
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 20: A sea-bird (*alaja*) pertains to the Midspace (*āntarikṣa*); an otter (*udra*), a cormorant (*madgu*), and a diver-duck (*plava*) belong to the Waters; to Aditi, a goose-companion/flamingo (*haṃsasāci*); to Indrāṇī, a *kīrśā* (small bird); a vulture (*gṛdhra*), a white-flanked kite (*śitikakṣī*), and a *vārdhrāṇasa* (hornbill/stork) pertain to Heaven (*divyāḥ*); to Heaven and Earth, a porcupine (*śvāvit*).
+An alaja bird for the middle air. The otter, the diving bird and the swimming bird belong to the waters. The companion of geese for Aditi and a kīrśā for Indrāṇī. The vulture, the white-flanked bird and the vārdhrāṇasa belong to heaven. A porcupine for Heaven and Earth.
 
 ### Explanation
 
@@ -3611,7 +3613,7 @@ Assigns waterfowl, high-flying raptors, and the porcupine to Midspace, Waters, A
 
 ### Meaning
 
-(*alajaḥ*, *suparṇaḥ*, and eighteen each [`18`, `18`] `|| 21 ||`.)
+The index for sections 20 and 21 gives “the alaja bird” and “the eagle.” It counts eighteen words in each.
 
 ### Explanation
 
@@ -3621,7 +3623,7 @@ Combined *koṣṭhaka* for *Anuvākas* 20–21 (`5.359`–`5.361`), listing the
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 21: An eagle (*suparṇa*) pertains to Parjanya (*pārjanyaḥ*); a goose/swan (*haṃsa*), a wolf (*vṛka*), and a wildcat (*vṛṣadaṃśa*) pertain to Indra (*aindrāḥ*); of the Waters, an otter (*udra*); to Aryaman, a jackal (*lopāśa*); a lion (*siṃha*), a mongoose (*nakula*), and a tiger (*vyāghra*) belong to Mahendra; to Desire (*Kāma*), a rhinoceros (*parasvān*).
+An eagle for Parjanya. A swan, a wolf and a cat for Indra. An otter for the waters and a fox for Aryaman. A lion, a mongoose and a tiger for Great Indra. A rhinoceros for Desire.
 
 ### Explanation
 
@@ -3631,7 +3633,7 @@ Concludes the wild-animal (*āraṇya*) catalog of the *Aśvamedha* with apex pr
 
 ### Meaning
 
-(*āgneyaḥ*, and twenty-two [extra words] `|| 22 ||`.)
+The index for section 22 gives “for Agni” and counts twenty-two more words.
 
 ### Explanation
 
@@ -3641,7 +3643,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 22 (`5.363`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 22: A black-necked [he-goat] (*kṛṣṇagrīva*) pertaining to Agni; a ewe (*meṣī*) pertaining to Sarasvatī; a brown [goat] (*babhru*) pertaining to Soma; a dark [goat] (*śyāma*) pertaining to Pūṣan; a white-backed [goat] (*śitipṛṣṭha*) pertaining to Bṛhaspati; a dappled [goat] (*śilpa*) pertaining to the All-Gods; a ruddy [goat] (*aruṇa*) pertaining to Indra; a spotted [goat] (*kalmāṣa*) pertaining to the Maruts; a united/spotted [goat] (*saṃhita*) pertaining to Indra-Agni; a black-belly (*adhorāma*) pertaining to Savitṛ; a ram (*petva*) pertaining to Varuṇa.
+A black-necked animal for Agni and a ewe for Sarasvatī. A brown animal for Soma, a dark one for Pūṣan, a white-backed one for Bṛhaspati, a variegated one for all the gods, a ruddy one for Indra and a speckled one for the Maruts. One with joined markings for Indra and Agni, one dark underneath for Savitṛ and a ram for Varuṇa.
 
 ### Explanation
 
@@ -3651,7 +3653,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 22 (`5.363`), listi
 
 ### Meaning
 
-(*aśvaḥ*, and sixteen [extra words] `|| 23 ||`.)
+The index for section 23 gives “the horse” and counts sixteen more words.
 
 ### Explanation
 
@@ -3661,17 +3663,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 23 (`5.365`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 23: The horse (*aśva*), a hornless [he-goat] (*tūpara*), and a wild ox/bos gaurus (*gomṛga*)—these pertain to Prajāpati (*prājāpatyāḥ*); two black-necked [goats] (*kṛṣṇagrīvau*) pertaining to Agni; two shaggy-thighed [goats] (*lomaśasakthau*) pertaining to Tvaṣṭṛ; two white-backed [goats] (*śitipṛṣṭhau*) pertaining to Bṛhaspati; a speckled-belly [goat] (*pṛṣodara*) to Dhātṛ; a white ram (*balakṣaḥ petvaḥ*) pertaining to Sūrya.
+The horse, the hornless animal and the wild ox belong to Prajāpati. Two black-necked animals for Agni, two with shaggy thighs for Tvaṣṭṛ and two with white backs for Bṛhaspati. One with a speckled belly for Dhātṛ and a white ram for the Sun.
 
 ### Explanation
 
-Lists the core group tethered to the central post (*Agniṣṭha*): the sacrificial horse itself alongside the hornless goat and *gomṛga* for Prajāpati, flanked by paired goats for Agni, Tvaṣṭṛ, Bṛhaspati, Dhātṛ, and Sūrya.
+The list moves from three animals for Prajāpati to three pairs and ends with two individual offerings.
 
 ## 5.366
 
 ### Meaning
 
-(*agnaye 'nīkavate*, and twenty-two [extra words] `|| 24 ||`.)
+The index for section 24 gives “for Agni who leads the host” and counts twenty-two more words.
 
 ### Explanation
 
@@ -3681,7 +3683,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 5, *Anuvāka* 24 (`5.367`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 5, *Anuvāka* 24: To Agni Anīkavat, a red-marked ox (*rohitāñjir anaḍvān*); two black-bellied [goats] (*adhorāmau*) pertaining to Savitṛ; two silver-naveled [goats] (*rajatanābhī*) pertaining to Pūṣan; two tawny hornless [goats] (*piśaṅgau tūparau*) pertaining to the All-Gods; a spotted [goat] (*kalmāṣa*) pertaining to the Maruts; a black goat (*kṛṣṇo 'jaḥ*) pertaining to Agni; a ewe (*meṣī*) pertaining to Sarasvatī; a black ram with one white foot (*kṛṣṇa ekaśitipāt petvaḥ*) pertaining to Varuṇa.
+A red-marked ox for Agni who leads the host. Two animals dark underneath for Savitṛ, two with silver navels for Pūṣan and two tawny hornless ones for all the gods. A speckled animal for the Maruts, a black goat for Agni, a ewe for Sarasvatī and a black ram with one white foot for Varuṇa.
 
 ### Explanation
 
@@ -3691,17 +3693,17 @@ Closes *Anuvāka* 24 and *Prapāṭhaka* 5 with the final domestic victim set he
 
 ### Meaning
 
-(*hiraṇyavarṇāḥ*, *apāṃ grahān*, *bhūteṣṭakāḥ*, *sajūḥ saṃvatsaram*, *prajāpatiḥ sa kṣurapaviḥ*, *agner vai dīkṣayā*, *suvargāya taṃ yan na*, *sūyate*, *prajāpatir ṛtubhiḥ*, *rohitaḥ*, *pṛśniḥ*, *śitibāhuḥ*, *unnataḥ*, *karṇāḥ*, *śuṇṭhāḥ*, *indrāya*, *adityai*, *saumyāḥ*, *vāruṇāḥ*, *somāya*, *ekādaśa*, *piśaṅgāḥ*, twenty-three [anuvākas] `|| 23 ||`; *hiraṇyavarṇāḥ*, *bhūteṣṭakāḥ*, *chando yat kanīyāṃsam*, *trivṛd dhy agniḥ*, *vāruṇāḥ*, fifty-four [`pañcikās`] `|| 54 ||`; *hiraṇyavarṇāḥ ... nivakṣasaḥ* `||`; Hariḥ Om; let this be an offering to Śrī Kṛṣṇa!)
+The twenty-three sections begin with “golden,” “cups of water,” “bricks of beings,” “in accord,” “for a year,” “Prajāpati, he of the razor edge,” “by Agni’s consecration,” “for heaven, if he does not,” “is consecrated,” “Prajāpati with the seasons,” “red,” “dappled,” “white forelegged,” “high-backed,” “with prominent ears,” “with cropped ears,” “for Indra,” “for Aditi,” “for Soma,” “for Varuṇa,” “to Soma,” “eleven” and “tawny.” The markers for fifty-four groups are “golden,” “bricks of beings,” “metre,” “when a smaller one,” “for Agni is threefold” and “for Varuṇa.” The lesson runs from “golden” to “low-chested animals.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
-Traditional *Prapāṭhaka*-level *koṣṭhaka* summary indexing the twenty-three *anuvākas* of *Prapāṭhaka* 6 (`5.369`–`5.445`) and their fifty-four *pañcikās*, followed by the scribal benediction.
+The index covers the twenty-three sections and fifty-four recitation groups that follow. The descriptions of ears and chest in the list of animals are tentative.
 
 ## 5.369
 
 ### Meaning
 
-(*undanti*, *samavalgata*, *madhupṛcām*, *mātaraḥ*, and twenty-two [extra words] `|| 1 ||`.)
+The index for section 1 gives “they moisten,” “you leapt together,” “of those mixing sweetness” and “mothers.” It counts twenty-two more words.
 
 ### Explanation
 
@@ -3711,7 +3713,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 1 (`5.370`–`5.373
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 1: Golden-hued, pure, purifying, in whom Kaśyapa was born, in whom Indra, who conceived Agni as embryo—multiform—may those Waters be weal and gentle (*śaṃ syonā*) to us! In whose midst King Varuṇa moves, looking down upon the truth and falsehood of peoples—dripping honey, pure, purifying—may those Waters be weal and gentle to us! Of whom the gods in heaven make their food, who in the midspace come into being in many forms, who moisten (*undanti*) the earth with milk/fluid—...
+Golden, pure, purifying waters, in whom Kaśyapa was born and Indra too, waters of many forms who bore Agni in the womb, may those waters bring us good and be gentle to us. Through their midst King Varuṇa moves, looking down on truth and falsehood among men. Dripping sweetness, pure and purifying, may those waters bring us good and be gentle to us. The gods in heaven make a drink of them. They take many forms in the middle air and moisten the earth with milk…
 
 ### Explanation
 
@@ -3721,7 +3723,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 1 (`5.370`–`5.373
 
 ### Meaning
 
-...bright (*śukrāḥ*)—may those Waters be weal and gentle to us! With auspicious eye look upon me, O Waters; with auspicious body touch my skin! All Agnis seated in the waters I invoke—O you, place in me splendor (*varcas*), strength (*bala*), and vigor (*ojas*)! In that yonder, flowing together, you roared aloud when [Vṛtra] was slain, therefore by name you are Rivers (*nadyaḥ*)—those are your names, O Streams (*sindhavaḥ*)! When impelled by Varuṇa you surged swiftly together,...
+…bright waters, may they bring us good and be gentle to us. Waters, look on me with a kindly eye. With a kindly body touch my skin. I call on all the fires dwelling in the waters. Put radiance, strength and vigour into me. As you flowed together you roared when the serpent was slain. That is why you are called rivers. These are your names, O streams. When Varuṇa sent you forth and you leapt swiftly together…
 
 ### Explanation
 
@@ -3731,7 +3733,7 @@ Continues the water hymn, blessing the worshiper's body with divine splendor and
 
 ### Meaning
 
-...then Indra overtook (*āpnot*) you as you went—therefore by name you are *Āpaḥ* ("Waters")! Flowing against [his] wish, you indeed hindered (*avīvarata*) him—Indra by his powers, O goddesses—therefore *Vār* ("Water") is the name given to you! One god stood above you flowing at will: "Up (*ud*) breathed the great ones!"—therefore *Udaka* ("Water") is it called. Auspicious are the Waters, ghee indeed were the Waters; Agni and Soma those Waters bear! The sharp sap of the honey-mingling ones (*madhupṛcām*)...
+…Indra overtook you in your course. Hence you are called Āpas, waters. As you flowed against his will, Indra held you back with his powers, goddesses. Hence the name Vār, water, was given you. One god stood over you as you flowed at will. “The great ones breathed upwards.” Hence the name Udaka, water. The waters are gracious. The waters were ghee. Those waters bear Agni and Soma. The strong sap of those who mingle sweetness…
 
 ### Explanation
 
@@ -3741,7 +3743,7 @@ Completes the four classic Vedic etymologies of water (*nadyaḥ*, *āpaḥ* fro
 
 ### Meaning
 
-...swift-going, has come to me together with breath and splendor! Then indeed I see and also I hear; to me comes their sound, our speech! I deem I have partaken of immortality (*amṛta*) then, O golden-hued ones, when I was refreshed by you! You Waters are sources of bliss (*mayobhuvaḥ*); so set us unto vigor (*ūrje*), unto great delight, unto sight! What is your most auspicious sap, of that make us sharers here, like eager mothers! Unto that may we go swiftly for you, unto whose dwelling you quicken us—and generate us, O Waters! Lean upon heaven, strive in the midspace, unite with earth; *brahma*-splendor you are—for *brahma*-splendor [I take] you!
+…came swiftly to me with breath and radiance. Now I see and hear. Their sound reaches me like speech. When I drank my fill of you, golden ones, I thought I had a share of immortality. Waters, you bring joy. Give us nourishment, great delight and sight. Like loving mothers give us a share here in the most beneficial of your juices. Let us go swiftly to the dwelling you urge us towards. Waters, bring us to birth. Rest in heaven, strive in the middle air and unite with earth. You are sacred radiance. For sacred radiance I take you.
 
 ### Explanation
 
@@ -3751,7 +3753,7 @@ Closes *Anuvāka* 1 with the classic *Āpo hi ṣṭhā* triad (*Ṛgveda* 10.9.
 
 ### Meaning
 
-(*amṛtam*, *asmai jāyate*, *yasyaitāḥ*, *upadhīyante*, *ya u*, *parjanyaḥ*, *upadadhāti*, *sākṣāt*, and forty-seven [extra words] `|| 2 ||`.)
+The index for section 2 gives “immortality,” “for him it is born,” “for whom these are laid down,” “who also,” “Parjanya,” “he lays down” and “directly.” It counts forty-seven more words.
 
 ### Explanation
 
@@ -3761,7 +3763,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 2 (`5.375`–`5.380
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 2: He draws the water-offerings (*apāṃ grahān*): this indeed is the *Rājasūya* (royal consecration), namely these offerings; a consecration (*sava*) is Agni—Varuṇa's consecration is the *Rājasūya*, Agni's consecration is the piled altar (*citya*); by both indeed he is consecrated (*sūyate*), and also he conquers both worlds—both that of one who has sacrificed with the *Rājasūya* and that of the fire-piler (*agnicit*). There are waters: waters indeed are Agni's rivals; when he sets waters beneath Agni, [it is] for the overpowering of rivals—he thrives himself, and his rival is defeated. Immortality (*amṛtam*)...
+He draws cups of water. These cups are the royal consecration. Agni too is a consecration. The Rājasūya is Varuṇa’s consecration and the built altar is Agni’s. By both he is consecrated. He wins both worlds, that of the man who has performed the Rājasūya and that of the altar builder. The cups contain water. The waters are Agni’s rivals. He lays them beneath Agni to overcome rivals. He prospers and his rival comes to ruin. Immortality…
 
 ### Explanation
 
@@ -3771,7 +3773,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 2 (`5.375`–`5.380
 
 ### Meaning
 
-...indeed are the waters: therefore they sprinkle one who is sinking/fainting (*avatāntam*) with waters; he does not come to ruin and lives out his full lifespan for whomsoever these are laid down and who knows them thus. Food indeed are the waters, cattle are the waters: food, cattle, an eater of food, and rich in cattle becomes he for whomsoever these are laid down and who knows them thus. There are twelve: twelve months are the year—verily by the year for him...
+…is what the waters are. That is why they sprinkle water on someone who has fainted. A man for whom these are laid down, and one who knows them thus, escapes distress and lives out his full span. The waters are food and the waters are cattle. The man for whom these are laid down, and one who knows them thus, becomes an eater of food and rich in cattle. There are twelve cups. Twelve months make a year. By the year…
 
 ### Explanation
 
@@ -3781,7 +3783,7 @@ Cites the custom of reviving a fainting person with water as proof that water is
 
 ### Meaning
 
-...he secures food. They are vessels (*pātrāṇi*): in a vessel indeed food is eaten—verily he secures food together with its womb; down to the twelfth generation (*ā dvādaśāt puruṣāt*) he eats food, and also he is not cut off from a vessel for whomsoever these are laid down and who knows them thus. Male jars (*kumbhāḥ*) and female jars (*kumbhyaḥ*) are pairs (*mithunāni*), for the procreation of a pair: he procreates forward with offspring, cattle, and pairs for whomsoever these...
+…he secures food for him. They are vessels. Food is eaten from a vessel, so he secures food together with its source. He eats food down to the twelfth generation and is never deprived of a vessel, the man for whom these are laid down and one who knows them thus. Male and female jars form pairs so that the pair may reproduce. He multiplies in offspring, cattle and pairs, the man for whom these are laid down and one who…
 
 ### Explanation
 
@@ -3791,7 +3793,7 @@ Pairing male (*kumbha*) and female (*kumbhī*) water-jars ensures abundance of f
 
 ### Meaning
 
-...are laid down and who knows them thus. Burning pain (*śuc*) indeed is Agni; he afflicts the *Adhvaryu*, the sacrificer, and creatures with burning pain: when he lays down the waters, verily he appeases his burning pain—neither the *Adhvaryu* nor the sacrificer comes to ruin, and creatures are appeased where these are laid down. The hearts (*hṛdayāni*) of the waters indeed are these, namely these waters: when he lays down these waters, verily with the heavenly [waters] he unites them—Parjanya becomes prone to rain (*varṣukaḥ*)...
+…knows them thus. Agni is burning pain. He afflicts the Adhvaryu, the sacrificer and living creatures with burning pain. By laying down the waters the priest allays Agni’s burning. Neither the Adhvaryu nor the sacrificer comes to grief. Creatures find peace wherever these are laid down. These waters are the hearts of the waters. When he lays them down he joins them to the waters of heaven. Parjanya becomes…
 
 ### Explanation
 
@@ -3801,7 +3803,7 @@ The underground jars soothe Agni's scorching heat and attract celestial rain thr
 
 ### Meaning
 
-...becomes. Whoever knows the seat (*āyatana*) and arrangement (*kḷpti*) of these, becomes possessed of a seat, and it arranges itself for him. Along the furrows (*anusītam*) he lays them: this indeed is their seat, this their arrangement—whoever knows thus becomes possessed of a seat, and it arranges itself for him. In pairs (*dvaṃdvam*) he lays the others, four in the middle, for holding (*dhṛtyai*). Food indeed is a brick; this truly indeed is visible food (*sākṣād annam*), namely this *caru* (rice-pap): when he lays down this *caru*, visibly...
+…ready to rain. Whoever knows the place and arrangement of these waters gains a place and things fall into order for him. He lays them along the furrow. This is their place and their arrangement. Whoever knows this gains a place and things fall into order for him. He lays the others in pairs and four in the middle for support. The bricks are food, but this porridge is food in its very substance. When he lays the porridge down, he directly…
 
 ### Explanation
 
@@ -3811,7 +3813,7 @@ Specifies arranging the twelve jars along the plowed furrows (pairs on the sides
 
 ### Meaning
 
-...indeed he secures food for him. In the middle he lays it: in the middle he places food for him—therefore from the middle [i.e., the belly] food is eaten. It belongs to Bṛhaspati (*bārhaspatya*): *brahman* indeed of the gods is Bṛhaspati—verily by *brahman* he secures food for him. "*Brahma*-splendor you are; for *brahma*-splendor [I take] you!" he says: brilliant and rich in *brahma*-splendor becomes he for whom this is laid down and who knows it thus.
+…secures food for him. He lays it in the middle and thus puts food in his middle. That is why food is eaten from the middle. The porridge belongs to Bṛhaspati. Bṛhaspati is the sacred power of the gods, so by sacred power he secures food for him. “You are sacred radiance. For sacred radiance I take you.” The man for whom this is laid down, and one who knows it thus, becomes radiant and rich in sacred knowledge.
 
 ### Explanation
 
@@ -3821,7 +3823,7 @@ Closes *Anuvāka* 2 by placing Bṛhaspati's *caru* at the center of the water-j
 
 ### Meaning
 
-(*ta eva*, *anvavasrāvayati*, *etat*, and forty-eight [extra words] `|| 3 ||`.)
+The index for section 3 gives “those very ones,” “he lets trickle down” and “this.” It counts forty-eight more words.
 
 ### Explanation
 
@@ -3831,7 +3833,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 3 (`5.382`–`5.385
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 3: He lays down the *Bhūteṣṭakā* ("being/element bricks"): here and there (*atrātra*) indeed death is born—wherever death is born, from there he sacrifices him away; therefore the fire-piler (*agnicit*) lives out his full lifespan, for all his deaths are sacrificed away (*aveṣṭāḥ*). Therefore the fire-piler is not to be bewitched (*nābhicaritavai*): backward upon him [the sorcerer] sorcery (*abhicāraḥ*) recoils! Truly he is consecrated (*sūyate*) who piles Agni: these are the oblations of the divine consecrators (*devasuvām havīṃṣi*)—so many indeed are the consecrations of the gods; those very ones...
+He lays down the bricks of beings. Death springs up here and there. Wherever death springs up, he drives it away from there by sacrifice. The altar builder lives out his full lifespan because he has averted all his deaths by sacrifice. That is why no one should cast a spell on an altar builder. The spell turns back and strikes down the one who cast it. Whoever builds Agni is consecrated. These offerings belong to the gods who confer consecration. As many as are the consecrations of the gods, those very ones…
 
 ### Explanation
 
@@ -3841,7 +3843,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 3 (`5.382`–`5.385
 
 ### Meaning
 
-...grant consecrations to him, and they consecrate him. A consecration (*sava*) is Agni—Varuṇa's consecration is the *Rājasūya*, *brahman*'s consecration is the piled altar (*citya*). "At the impulse of the god Savitṛ," he says: impelled by Savitṛ, he sprinkles him with *brahman* and the deities. With each kind of food he sprinkles, for securing each kind of food. From in front facing west he sprinkles, for from in front westward food is eaten; from the head he sprinkles, for from the head food is eaten; down to the mouth he causes [the liquid] to flow (*anvavasrāvayati*)...
+…they grant him, and they consecrate him. Agni is a consecration. The Rājasūya is Varuṇa’s consecration and the built altar is the consecration of sacred power. “At the prompting of the god Savitṛ I sprinkle you.” Prompted by Savitṛ he sprinkles him with sacred power and with the deities. He sprinkles him with each kind of food to secure each kind of food. From the front he sprinkles him facing west, for food is eaten from the front inwards. He sprinkles from the head, for food is eaten from the head. He lets it trickle down to the mouth…
 
 ### Explanation
 
@@ -3851,7 +3853,7 @@ Details the *abhiṣeka* sprinkling of the fire-piler from the front down over h
 
 ### Meaning
 
-...at the mouth indeed he places food-eating for him. "With Agni's universal sovereignty (*sāmrājyena*) I sprinkle you!" he says: this indeed is Agni's consecration—thereby he sprinkles him. "With Bṛhaspati's universal sovereignty I sprinkle you!" he says: *brahman* indeed of the gods is Bṛhaspati—verily with *brahman* he sprinkles him. "With Indra's universal sovereignty I sprinkle you!" he says: verily he places Indra-power (*indriya*) above him. This...
+…and thus puts the capacity to eat food in his mouth. “With Agni’s universal rule I sprinkle you.” This is Agni’s consecration, and with it he sprinkles him. “With Bṛhaspati’s universal rule I sprinkle you.” Bṛhaspati is the sacred power of the gods. With sacred power he sprinkles him. “With Indra’s universal rule I sprinkle you.” Thus he puts power into him from above. This…
 
 ### Explanation
 
@@ -3861,17 +3863,17 @@ Invokes the universal sovereignty (*sāmrājya*) of Agni, Bṛhaspati (*brahman*
 
 ### Meaning
 
-...indeed is the form of the *Rājasūya*: knowing thus, whoever piles Agni conquers both worlds—both that of one who has sacrificed with the *Rājasūya* and that of the fire-piler. Of Indra, having pressed [Soma], the Indra-power and vigor fell away tenfold; that the gods gathered together by means of the *Sautrāmaṇī*. Truly he is consecrated who piles Agni: having piled Agni, let him sacrifice with the *Sautrāmaṇī*—having gathered Indra-power and vigor, he places it in himself.
+…is the form of the Rājasūya. Whoever knows this and builds Agni wins both worlds, that of one who has performed the Rājasūya and that of the altar builder. When Indra had been consecrated, his power and vigour fell away in ten parts. The gods gathered them together with the Sautrāmaṇī rite. The man who builds Agni is consecrated. After building Agni he should perform the Sautrāmaṇī. He gathers power and vigour and puts them into himself.
 
 ### Explanation
 
-Closes *Anuvāka* 3 by prescribing a concluding *Sautrāmaṇī* sacrifice (the classic rite restoring Indra's tenfold vitality after excess Soma) for the *agnicit*.
+The same verb of consecration frames Indra’s loss and the instruction to the altar builder. The Sautrāmaṇī gathers the scattered power back into the person.
 
 ## 5.386
 
 ### Meaning
 
-(*yad alelāyat*, *sa uttarataḥ*, *upādadhād eva*, and thirty-two [extra words] `|| 4 ||`.)
+The index for section 4 gives “when he swayed,” “he,” “to the north” and “he laid down.” It counts thirty-two more words.
 
 ### Explanation
 
@@ -3881,7 +3883,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 4 (`5.387`–`5.391
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 4: "In concord is the year (*abda*) with the *Ayāvas*; in concord is Dawn with the ruddy [cows]; in concord is Sūrya with Etaśa; of like mind are the Aśvins with mighty deeds; in concord is Agni Vaiśvānara with Iḍās and ghee—*svāhā*!" The year indeed is *abda*, the months are *ayāvāḥ*, Dawn is ruddy, Sūrya is Etaśa, these [two] are the Aśvins, the year is Agni Vaiśvānara, cattle are Iḍā, cattle are ghee: following the year cattle procreate—verily by the year he generates cattle for him. On a clump of *darbha* grass (*darbhastambe*) he offers: what...
+“The year in accord with the Ayāvas, Dawn in accord with the ruddy ones, the Sun in accord with Etaśa, the Aśvins in accord with mighty deeds and Agni Vaiśvānara in accord with the portions of food and ghee. Svāhā!” Abda is the year, the Ayāvas are the months, Dawn is the ruddy one, the Sun is Etaśa, these two worlds are the Aśvins and the year is Agni Vaiśvānara. Cattle are Iḍā and cattle are ghee. Cattle reproduce in the course of the year. Through the year he breeds cattle for the sacrificer. He offers on a tuft of darbha grass. What…
 
 ### Explanation
 
@@ -3891,7 +3893,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 4 (`5.387`–`5.391
 
 ### Meaning
 
-...indeed is this [earth]'s immortality and vigor, that is *darbha* grass—in it he offers; he procreates indeed and becomes an eater of food for whom thus they offer. These deities indeed have their share in front of Agni—them he gratifies; and also he restores sight (*cakṣus*) in front of Agni—he does not become blind who knows thus. Waters indeed was this [universe] in the beginning, a flood (*salilam*); that Prajāpati, having become wind, swayed to and fro (*alelāyat*) on a lotus leaf; he...
+…is immortal in this earth, what gives it strength, is darbha grass. On that he offers. The man for whom they offer in this way multiplies and becomes an eater of food. These gods have their share in front of Agni. He gratifies them and restores sight to the front of Agni. One who knows this does not go blind. In the beginning all this was water, a flood. Prajāpati became wind and swayed on a lotus leaf. He…
 
 ### Explanation
 
@@ -3901,7 +3903,7 @@ Offering on the immortal *darbha* clump restores vision to the altar's eastern f
 
 ### Meaning
 
-...found no firm standing (*pratiṣṭhām*). He beheld this nest of the waters (*apāṃ kulāyam*); in it he piled Agni—that became this [earth]; therefrom indeed he stood firm. What [brick] he laid in front, that became the head—that is the eastern quarter; what he laid on the south, that became the right wing—that is the southern quarter; what he laid behind, that became the tail—that is the western quarter; what he laid on the north...
+…found no footing. He saw this nest of the waters and built Agni in it. That became this earth. Then he found firm ground. The brick he laid in front became the head, the eastern quarter. The one he laid to the south became the right wing, the southern quarter. The one he laid behind became the tail, the western quarter. The one he laid to the north…
 
 ### Explanation
 
@@ -3911,7 +3913,7 @@ Unable to stand on the fluid deep, Prajāpati discovered the submerged "nest of 
 
 ### Meaning
 
-...that became the left wing—that is the northern quarter; what he laid above, that became the back—that is the upward quarter. This [earth] indeed is Agni of five bricks (*pañceṣṭaka*): therefore whatever they dig in this [earth], they pierce right upon a brick, right upon a pebble (*śarkarām*). All this [earth] indeed shines by night for birds to see: therefore birds do not roost on this [ground] by night. Knowing thus, whoever piles Agni stands firm indeed...
+…became the left wing, the northern quarter. The one he laid above became the back, the upper quarter. This earth is Agni built of five bricks. That is why people digging in it strike a brick or a pebble. To the eyes of birds the whole earth shines at night. That is why birds do not roost on the ground at night. Whoever knows this and builds Agni stands…
 
 ### Explanation
 
@@ -3921,7 +3923,7 @@ Identifies the earth itself as the five-bricked Agni (explaining why digging any
 
 ### Meaning
 
-...and conquers the quarters. Pertaining to Agni (*āgneya*) indeed is the *Brāhmaṇa*: therefore for a *Brāhmaṇa* there is thriving in all quarters—verily his own quarter he follows after. The nest of the waters indeed is Agni: therefore waters are wont to carry away [or run toward, *hārukāḥ*] Agni—verily their own womb they enter.
+…firm and conquers the quarters. A Brahmin belongs to Agni. That is why a Brahmin prospers in every quarter. He follows his own quarter. Agni is the nest of the waters. That is why waters tend to carry Agni away. They enter their own womb.
 
 ### Explanation
 
@@ -3931,7 +3933,7 @@ Closes *Anuvāka* 4 by connecting the *Brāhmaṇa*'s ubiquity to Agni's mastery
 
 ### Meaning
 
-(*dādhāra*, *triṣṭubham*, *imam eva*, *evam*, and four [extra words] `|| 5 ||`.)
+The index for section 5 gives “he upheld,” “Triṣṭubh,” “this very one” and “thus.” It counts four more words.
 
 ### Explanation
 
@@ -3941,7 +3943,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 5 (`5.393`–`5.395
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 5: Having borne the *ukhya* [fire] for a year, in the second year let him offer an eight-potsherd [cake] to Agni, an eleven-potsherd to Indra, a twelve-potsherd to the All-Gods, a *caru* to Bṛhaspati, and a three-potsherd to Viṣṇu; in the third year let him sacrifice with the *Abhijit* [*Soma* rite]. In that it is on eight potsherds—eight-syllabled is the *Gāyatrī*, pertaining to Agni and *Gāyatrī* is the morning pressing—verily thereby he upheld the morning pressing and the *Gāyatrī* meter. In that it is on eleven potsherds—eleven-syllabled is the *Triṣṭubh*, pertaining to Indra and *Triṣṭubh* is the midday pressing—verily thereby he upheld the midday pressing and the *Triṣṭubh*...
+After carrying the fire in the pan for a year, in the second year he should prepare a cake on eight potsherds for Agni, one on eleven for Indra, one on twelve for all the gods, porridge for Bṛhaspati and a cake on three potsherds for Viṣṇu. In the third year he should perform the Abhijit sacrifice. The first cake has eight potsherds. The Gāyatrī has eight syllables and the morning pressing belongs to Agni and the Gāyatrī. Thus he upheld the morning pressing and the Gāyatrī metre. The next cake has eleven potsherds. The Triṣṭubh has eleven syllables and the midday pressing belongs to Indra and the Triṣṭubh. Thus he upheld the midday pressing and the Triṣṭubh…
 
 ### Explanation
 
@@ -3951,7 +3953,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 5 (`5.393`–`5.395
 
 ### Meaning
 
-...meter. In that it is on twelve potsherds—twelve-syllabled is the *Jagatī*, pertaining to the All-Gods and *Jagatī* is the third pressing—verily thereby he upheld the third pressing and the *Jagatī* meter. In that there is a *caru* to Bṛhaspati—*brahman* indeed of the gods is Bṛhaspati—verily thereby he upheld *brahman*. In that there is a three-potsherd [cake] to Viṣṇu—the sacrifice indeed is Viṣṇu—verily thereby he upheld the sacrifice. In that in the third year he sacrifices with the *Abhijit*, [it is] for conquest (*abhijityai*). In that he bears the *ukhya* [fire] for a year, this...
+…metre. The next cake has twelve potsherds. The Jagatī has twelve syllables and the third pressing belongs to all the gods and the Jagatī. Thus he upheld the third pressing and the Jagatī metre. The porridge is for Bṛhaspati, the sacred power of the gods. With it he upheld sacred power. The cake on three potsherds is for Viṣṇu. Viṣṇu is the sacrifice. With it he upheld the sacrifice. In the third year he performs the Abhijit for victory. By carrying the fire in the pan for a year he wins this…
 
 ### Explanation
 
@@ -3961,7 +3963,7 @@ Completes the correlation of the five Year-2 offerings (third pressing = *Jagat�
 
 ### Meaning
 
-...world indeed thereby he wins (*spṛṇoti*); in that in the second year he piles Agni, the midspace indeed thereby he wins; in that in the third year he sacrifices, yonder world indeed thereby he wins. This [altar] indeed Para Āṭṇāra, Kakṣīvant Auśija, Vītahavya Śrāyasa, and Trasadasyu Paurukutsya, desirous of offspring, piled; thereupon indeed they obtained a thousand sons each! He spreads out with offspring and cattle and attains that measure to which they went, who knowing thus piles this Agni.
+…world. By building Agni in the second year he wins the middle air. By sacrificing in the third year he wins the world beyond. Para Āṭṇāra, Kakṣīvant Auśija, Vītahavya Śrāyasa and Trasadasyu Paurukutsya built this Agni because they wanted children. Each then obtained a thousand sons. One who knows this and builds this Agni increases in children and cattle and reaches the measure they reached.
 
 ### Explanation
 
@@ -3971,7 +3973,7 @@ Closes *Anuvāka* 5 by citing four legendary kings and seers (Para Āṭṇāra,
 
 ### Meaning
 
-(*agniḥ*, *tat*, *saṃskṛtya*, *agneḥ*, and ten [extra words] `|| 6 ||`.)
+The index for section 6 gives “Agni,” “that,” “having prepared” and “of Agni.” It counts ten more words.
 
 ### Explanation
 
@@ -3981,7 +3983,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 6 (`5.397`–`5.400
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 6: Prajāpati piled Agni; he stood having become razor-edged (*kṣurapaviḥ*). Him the gods, fearing, did not approach; having covered themselves with the meters, they approached—that is the meter-ness (*chandastva*, from *chad*, "to cover") of the meters! *Brahman* indeed are the meters, and this is the form of *brahman*, namely the black antelope skin: he puts on sandals of black antelope skin (*kārṣṇī upānahau*)—verily having covered himself with the meters he waits upon Agni, for non-injury to himself. A divine treasure (*devanidhi*) indeed is this deposited, namely Agni...
+Prajāpati built Agni. Agni stood there with an edge like a razor. The gods were afraid and did not approach him. They covered themselves with the metres and approached. This covering is how the metres got their name. The metres are sacred power, and black antelope hide is the form of sacred power. He puts on sandals of black antelope hide. Thus covered by the metres he attends Agni without coming to harm. Agni is a divine treasure laid in safekeeping.
 
 ### Explanation
 
@@ -3991,7 +3993,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 6 (`5.397`–`5.400
 
 ### Meaning
 
-...verily others find an unguarded treasure, or he does not recognize it back again: he steps upon the *ukhā*—verily he makes himself its guardian (*adhipām*), for protection. Yet some say, "It is not to be stepped upon: belonging to Nirṛti is the *ukhā*; if he were to step upon it, he would deliver himself over to Nirṛti—therefore it is not to be stepped upon." He lays down the human head (*puruṣaśīrṣam*), for protection—and also just as one might say, "Guard this for me!" just like that is that...
+…either others find the unguarded treasure or he fails to recognise it again. He steps on the fire pan. For its protection he makes himself its guardian. Some, however, say, “One must never step on it. The pan belongs to Nirṛti. If he stepped on it, he would hand himself over to Nirṛti. That is why one must never step on it.” He lays down the human head for protection. It is just as if he said, “Guard this for me.”
 
 ### Explanation
 
@@ -4001,7 +4003,7 @@ Records opposing views on stepping on the *ukhā* (claiming ownership vs. riskin
 
 ### Meaning
 
-...Prajāpati indeed is Atharvan, Agni is Dadhyañc Ātharvaṇa, and his bricks are the bones: this very thing indeed the seer sang after, "Indra with the bones of Dadhīca [slew ninety-nine Vṛtras]" (*Ṛgveda* 1.84.13). When he piles Agni with bricks, verily he piles Agni with a self (*sātmānam*), and with a self (*sātmā*) he comes to be in yonder world who knows thus. The body (*śarīra*) indeed of Agni is this, namely the piled altar (*citya*); the self (*ātmā*) is Vaiśvānara: when on the piled [altar] he offers to Vaiśvānara, having consecrated/fashioned the body...
+Prajāpati is Atharvan. Agni himself is Dadhyañc, son of Atharvan, and the bricks are his bones. It was of him that the seer sang, “Indra, with the bones of Dadhīc…” When he builds Agni with bricks, he builds Agni complete with a self. Whoever knows this will have a self in the other world. The built altar is Agni’s body, and Vaiśvānara is his self. When he offers to Vaiśvānara on the finished altar, having fashioned the body…
 
 ### Explanation
 
@@ -4011,17 +4013,17 @@ Identifies the altar bricks with the thunderbolt-bones of the seer Dadhyañc (*�
 
 ### Meaning
 
-...he mounts upon it. The body indeed of himself this sacrificer fashions when he piles Agni; when on the piled [altar] he offers to Vaiśvānara, having fashioned the body, with his self (*ātmanā*) he mounts upon it—therefore of him they do not cut off portions [in cremation/sacrifice?], and right while living (*jīvan eva*) he goes unto the gods. With a *Vaiśvānarī* stanza he lays down loose earth (*purīṣam*): this [earth] indeed is Agni Vaiśvānara, and this is her layer, namely loose earth—verily he piles Agni Vaiśvānara; this indeed is Agni's dear body, namely Vaiśvānara—verily he secures his dear body.
+…he mounts it. When the sacrificer builds Agni, he fashions a body. When he offers to Vaiśvānara on the finished altar, he has fashioned a body and mounts it with his own self. That is why they cut no portion from him. He joins the gods while still alive. With a verse addressed to Vaiśvānara he lays down loose earth. This earth is Agni Vaiśvānara, and the loose earth is his layer. He builds Agni Vaiśvānara himself. Vaiśvānara is the form dear to Agni. He secures that very form.
 
 ### Explanation
 
-Closes *Anuvāka* 6: by constructing an immortal ritual body and ascending it via Vaiśvānara, the *agnicit* transcends ordinary bodily division and joins the gods even in life, while covering the bricks with *purīṣa* builds Earth-Vaiśvānara's body.
+The passage distinguishes the altar built as a body from the self that ascends it. It does not specify the occasion on which a portion would be cut off.
 
 ## 5.401
 
 ### Meaning
 
-(*syāt trayodaśa*, *triṃśatam*, *rātrīr dīkṣitaḥ syād vai te*, and twenty-eight [extra words] `|| 7 ||`.)
+The index for section 7 gives “he should be, thirteen,” “thirty,” “nights he should remain consecrated,” “indeed” and “they.” It counts twenty-eight more words.
 
 ### Explanation
 
@@ -4031,7 +4033,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 7 (`5.402`–`5.404
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 7: By the consecration (*dīkṣayā*) of Agni indeed the gods attained the *Virāj*. Let him be consecrated for three nights: three-footed is the *Virāj*—he attains the *Virāj*. Let him be consecrated for six nights: six indeed are the seasons, the year; the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for ten nights: ten-syllabled is the *Virāj*—he attains the *Virāj*. Let him be consecrated for twelve nights: twelve months are the year; the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for thirteen nights: thirteen...
+Through consecration for Agni the gods attained Virāj. Let him remain consecrated for three nights. Virāj has three feet. He attains Virāj. For six nights, since the six seasons make a year and the year is Virāj. He attains Virāj. For ten nights, since Virāj has ten syllables. He attains Virāj. For twelve nights, since twelve months make a year and the year is Virāj. He attains Virāj. Let him remain consecrated for thirteen nights. Thirteen…
 
 ### Explanation
 
@@ -4041,7 +4043,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 7 (`5.402`–`5.404
 
 ### Meaning
 
-...months are the [intercalary] year, the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for fifteen nights: fifteen indeed are the nights of a half-month; half-month by half-month the year is obtained; the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for seventeen nights: twelve months and five seasons—that is the year; the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for twenty-four nights: twenty-four are the half-months, the year; the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for thirty nights...
+…months make a year, and the year is Virāj. He attains Virāj. Let him remain consecrated for fifteen nights. A half-month has fifteen nights. Half-month by half-month the year is attained, and the year is Virāj. He attains Virāj. For seventeen nights, since twelve months and five seasons make the year and the year is Virāj. He attains Virāj. For twenty-four nights, since twenty-four half-months make a year and the year is Virāj. He attains Virāj. Let him remain consecrated for thirty nights.
 
 ### Explanation
 
@@ -4051,17 +4053,17 @@ Continues the *dīkṣā* durations (13-month leap year, 15-night fortnight, 17-
 
 ### Meaning
 
-...thirty-syllabled is the *Virāj*—he attains the *Virāj*. Let him be consecrated for a month: what a month is, that is the year; the year is the *Virāj*—he attains the *Virāj*. Let him be consecrated for four months: for four months indeed the Vasus bore this [Agni]—they conquered the earth, the *Gāyatrī* meter; eight [months] the Rudras—they conquered the midspace, the *Triṣṭubh* meter; twelve [months] the Ādityas—they conquered heaven, the *Jagatī* meter; thereupon indeed they attained distinction (*vyāvṛtam*), supremacy (*śraiṣṭhyam*) among the gods. Therefore having borne [him] for twelve months let him pile Agni: twelve months are the year, the year is the piled Agni; his days and nights are the bricks—with obtained bricks (*āpteṣṭakam*) he piles him, and also he attains distinction, supremacy among his equals.
+Virāj has thirty syllables. He attains Virāj. Let him remain consecrated for a month. The month stands for the year, and the year is Virāj. He attains Virāj. Let him remain consecrated for four months. The Vasus carried Agni for four months and won the earth and the Gāyatrī metre. The Rudras carried him for eight and won the middle air and the Triṣṭubh metre. The Ādityas carried him for twelve and won heaven and the Jagatī metre. They then gained distinction and supremacy among the gods. So let him build Agni after carrying him for twelve months. Twelve months make a year. The year is Agni built up, its days and nights his bricks. He builds him with all his bricks secured and gains distinction and supremacy among his peers.
 
 ### Explanation
 
-Closes *Anuvāka* 7 by contrasting the 4-month (Vasus/Earth) and 8-month (Rudras/Midspace) stages with the supreme 12-month (Ādityas/Heaven) *dīkṣā*, where days and nights serve as the altar's 360+ bricks.
+The three groups of gods carry Agni for successively longer periods. The last period supplies the model for a full year of consecration, each day and night counting as a brick.
 
 ## 5.405
 
 ### Meaning
 
-(*minuyāt*, *tṛtīyaṃ cinvānaḥ*, *striyam*, *pautraś ca vai*, and seventeen [extra words] `|| 8 ||`.)
+The index for section 8 gives “he should measure out,” “building for the third time,” “a woman” and “and the grandson indeed.” It counts seventeen more words.
 
 ### Explanation
 
@@ -4071,7 +4073,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 8 (`5.406`–`5.411
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 8: For the heavenly world indeed this is piled, namely Agni: if he were not to mount after (*nānvārohet*) it, the sacrificer would fall short of the heavenly world. "The earth I have stepped upon—may breath not forsake me! The midspace I have stepped upon—may offspring not forsake me! Heaven I have stepped upon—to light/heaven I have come!" he says: this indeed is the mounting-after (*anvāroha*) of Agni—verily thereby he mounts after him, for the attainment of the heavenly world. If he were to measure out [the altar] equal to the wings (*pakṣasammitām*, i.e. the *vedi* shrunk to the bird's size)...
+Agni is built up for the heavenly world. If the sacrificer failed to ascend after him, he would fall short of that world. He says, “I have stepped onto the earth. May my breath never leave me. I have stepped into the middle air. May my offspring never leave me. I have stepped into heaven. We have reached the light.” This is the ascent after Agni. By it he ascends after him to attain the heavenly world. If he measured it out to the span of the wings…
 
 ### Explanation
 
@@ -4081,7 +4083,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 8 (`5.406`–`5.411
 
 ### Meaning
 
-...he would enter upon a smaller sacrificial form (*yajñakratum*), and his own offspring would become worse; he measures out [the altar] equal to the *vedi* (*vedisammitām*): he enters upon a greater sacrificial form, and his own offspring does not become worse. A thousandfold [one-thousand-brick/measure] (*sāhasram*) should he pile when piling for the first time: thousand-measured is this world—verily he conquers this world. A two-thousandfold (*dviṣāhasram*) should he pile when piling for the second time: two-thousandfold is the midspace—verily he conquers the midspace. A three-thousandfold (*triṣāhasram*) should he pile when piling for the third time...
+…he would undertake a lesser rite, and his offspring would be inferior to him. He measures it out to match the altar ground. He undertakes a greater rite, and his offspring are no worse than he is. The first time he builds, let him build a thousandfold altar. This world measures a thousand. He wins this world. The second time let him build a two-thousandfold altar. The middle air measures two thousand. He wins the middle air. The third time let him build a three-thousandfold altar.
 
 ### Explanation
 
@@ -4091,17 +4093,17 @@ Prescribes building the altar proportionate to the full *mahāvedi* and increasi
 
 ### Meaning
 
-...three-thousandfold is yonder world—verily he conquers yonder world. Knee-deep (*jānudaghnam*) should he pile when piling for the first time: by the *Gāyatrī* indeed he mounts upon this world. Navel-deep (*nābhidaghnam*) should he pile when piling for the second time: by the *Triṣṭubh* indeed he mounts upon the midspace. Neck-deep (*grīvadaghnam*) should he pile when piling for the third time: by the *Jagatī* indeed he mounts upon yonder world. Having piled Agni, let him not approach a dark/other woman (*rāmām*), saying, "I shall place seed in a non-womb!" Having piled for the second time, let him not approach another's wife...
+Yonder world measures three thousand. He wins that world. The first time let him build to knee height. By Gāyatrī he ascends to this world. The second time let him build to the navel. By Triṣṭubh he ascends to the middle air. The third time let him build to the neck. By Jagatī he ascends to yonder world. After building Agni he should refrain from intercourse with a dark woman, thinking, “I would place my seed in an unsuitable womb.” After building a second time, he should refrain from intercourse with another man’s wife.
 
 ### Explanation
 
-Matches altar height (knee, navel, neck) to the three worlds and introduces progressive sexual restrictions after one, two, or three *Agnicayanas*.
+The heights correspond to three metres and three worlds. The text then prescribes sexual restrictions. The description *rāmā* is taken here in the sense “dark woman.” The following passage reports a different view on abstinence.
 
 ## 5.409
 
 ### Meaning
 
-...having piled for the third time, let him not approach any woman at all. Seed (*retas*) indeed he deposits here when he piles Agni; if he were to approach [a woman], he would be deprived of seed. Yet they say, "That indeed leads to childlessness (*aprajasyam*), that he should not approach!" In that he lays down the two *Retaḥsic* ("seed-pouring") bricks, those two bear the sacrificer's seed—therefore let him approach, for non-spilling of seed. Three indeed are the seeds: father, son, grandson...
+After building a third time he should refrain from intercourse with any woman at all. When he builds Agni, he deposits seed. If he had intercourse he would lose his seed. But some say, “Abstinence would leave him childless.” The two seed-pouring bricks he lays down themselves carry the sacrificer’s seed. So let him have intercourse, his seed kept from spilling. There are in fact three seeds, father, son and grandson.
 
 ### Explanation
 
@@ -4111,7 +4113,7 @@ Resolves the celibacy tension: the *Retaḥsic* bricks preserve the patron's gen
 
 ### Meaning
 
-...If he were to lay two *Retaḥsic* bricks, he would sever his seed; three he lays down, for the continuity (*saṃtatyai*) of seed. This [earth] indeed is the first *Retaḥsic*—speech indeed is this [earth], therefore they see this [earth], they see speech being spoken; the midspace is the second—breath indeed is the midspace, therefore they see neither the midspace nor breath; yonder [sky] is the third—sight indeed is yonder [sky], therefore they see yonder [sky], they see sight. With a *yajus* this [earth] and...
+If he laid down two seed-pouring bricks he would break the line of his seed. He lays down three to keep it unbroken. This earth is the first seed-pouring brick. This earth is speech. That is why people see the earth and see speech as it speaks. The middle air is the second. The middle air is breath. That is why they see neither the middle air nor breath. Yonder sky is the third. That sky is the eye. That is why they see yonder sky and see the eye. With a sacrificial formula he lays down this earth and…
 
 ### Explanation
 
@@ -4121,7 +4123,7 @@ Maps the three *Retaḥsic* bricks to earth/speech, midspace/breath, and heaven/
 
 ### Meaning
 
-...yonder [sky] he lays down, with mind (*manasā*, silently) the middle one, for the ordering of these worlds, and also of the breaths. "Offered is the sacrifice with the Bhṛgus, blessing-giving with the Vasus; of that you, offered and enjoyed, may I partake in wealth here!" he says: the *stuta* and *śastra* (chanted and recited praises) indeed thereby he milks. "Father Mātariśvan, make unpierced footprints! Unpierced, the eager ones carved out the footprints; may Soma all-knowing, leader, lead; may Bṛhaspati recite the *ukthas* and *madas*!" he says: this indeed is Agni's *uktha*—verily thereby he recites after him.
+…yonder sky. He lays down the middle one in thought, to set these worlds in order and the breaths as well. He says, “The sacrifice has been offered with the Bhṛgus. With the Vasus it gives blessings. May I share here in the wealth of you who have been offered and enjoyed.” In this way he milks both chant and recitation. He says, “Father Mātariśvan, set down unbroken tracks. The eager ones traced the tracks without a break. May all-knowing Soma, our guide, lead us. May Bṛhaspati recite the hymns of rejoicing.” This is Agni’s hymn of praise. With it he recites praise of Agni.
 
 ### Explanation
 
@@ -4131,7 +4133,7 @@ Closes *Anuvāka* 8: the silent middle *Retaḥsic* matches invisible midspace/b
 
 ### Meaning
 
-(*ṣoḍhāvihitaḥ*, *vai*, *vaiṣṇavīḥ*, *anyaḥ*, and twenty [extra words] `|| 9 ||`.)
+The index for section 9 gives “divided into six,” “indeed,” “those of Viṣṇu” and “another.” It counts twenty more words.
 
 ### Explanation
 
@@ -4141,7 +4143,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 9 (`5.413`–`5.415
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 9: Consecrated/born (*sūyate*) indeed is this among fires, which is borne in the *ukhā*: if he were to set it down on the ground (*adhaḥ*), embryos would be liable to miscarriage (*prapādukāḥ*), and also just as one steps down from a consecration (*savāt*), just like that is that—he sets it down on a throne-seat (*āsandī*), for the holding of embryos, for non-miscarriage, and also he makes it a consecration (*sava*). An embryo indeed is this, namely the *ukhya* [fire]; the womb (*yoni*) is the sling (*śikya*): if he were to push the *ukhā* out of the sling, he would strike an embryo out of the womb. The sling has six cords (*ṣaḍudyāmam*): sixfold (*ṣoḍhāvihitaḥ*) indeed...
+Among fires, the one carried in the pan receives consecration. If he set it down on the ground, pregnancies would be liable to end in miscarriage. It would also be like stepping down from consecration. He sets it on a high seat to keep the embryos in place and prevent them from falling out. In this way too he confers consecration on it. The fire in the pan is an embryo and the sling is the womb. If he pushed the pan out of the sling, he would strike an embryo out of the womb. The sling has six cords. A human being has six parts…
 
 ### Explanation
 
@@ -4151,7 +4153,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 9 (`5.413`–`5.415
 
 ### Meaning
 
-...is man—the trunk (*ātmā*), the head, and the four limbs: verily with his own self he bears it. Prajāpati indeed is this, namely Agni; of him the *ukhā* and the mortar (*ulūkhala*) are the two breasts—upon them his creatures subsist; when he lays down the *ukhā* and the mortar, by those two indeed the sacrificer in yonder world milks Agni. The year indeed is this, namely Agni; of him threefold-arranged are the bricks: pertaining to Prajāpati (*prājāpatyāḥ*), pertaining to Viṣṇu (*vaiṣṇavīḥ*),...
+…the trunk, the head and four limbs. He carries the fire on his own body. Agni is Prajāpati. The fire pan and mortar are his two breasts, on which his creatures live. When he lays down the pan and mortar, the sacrificer uses those two to milk Agni in the other world. Agni is the year. His bricks fall into three groups, those of Prajāpati, those of Viṣṇu…
 
 ### Explanation
 
@@ -4161,7 +4163,7 @@ Interprets the six sling-cords as the six anatomical divisions of the human body
 
 ### Meaning
 
-...and pertaining to Viśvakarman (*vaiśvakarmaṇīḥ*). His days and nights indeed pertain to Prajāpati—when he bears the *ukhya* [fire], those pertaining to Prajāpati indeed he lays down; when he puts on kindling-sticks—pertaining to Viṣṇu indeed are trees—those pertaining to Viṣṇu indeed he lays down; when he piles Agni with bricks—this [earth] indeed is Viśvakarman—those pertaining to Viśvakarman indeed he lays down: therefore they say, "Threefold (*trivṛt*) is Agni!" That very [Agni] let the sacrificer himself pile: if another should pile [it] for him, if he should not gratify him with sacrificial fees (*dakṣiṇābhiḥ*), he would sever Agni from him; whoever piles Agni for him, him let him gratify with sacrificial fees—verily he wins (*spṛṇoti*) Agni himself.
+…and those of Viśvakarman. His days and nights belong to Prajāpati. When he carries the fire in the pan he lays down the bricks of Prajāpati. When he puts on kindling he lays down the bricks of Viṣṇu, for the trees belong to Viṣṇu. When he builds Agni with bricks he lays down those of Viśvakarman, for this earth is Viśvakarman. That is why they say, “Agni is threefold.” Let the sacrificer himself build Agni. If someone else built him and the sacrificer failed to satisfy that man with fees, he would cut Agni off from himself. Let him satisfy whoever builds Agni for him with sacrificial fees. In doing so he wins Agni himself.
 
 ### Explanation
 
@@ -4171,7 +4173,7 @@ Closes *Anuvāka* 9: days/nights (*ukhyabharaṇa*), fuel-sticks (trees/Viṣṇ
 
 ### Meaning
 
-(*ava*, *citayaḥ*, *purīṣam*, and fifteen [extra words] `|| 10 ||`.)
+The index for section 10 gives “down,” “layers” and “loose earth.” It counts fifteen more words.
 
 ### Explanation
 
@@ -4181,7 +4183,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 10 (`5.417`–`5.41
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 10: Prajāpati piled Agni with the seasons, the year: with spring he piled his forepart (head), with summer his right wing, with the rains his tail, with autumn his left wing, with winter his middle (trunk). With *brahman* indeed he thus piled his forepart, with *kṣatra* his right wing, with cattle his tail, with the clans/people (*viśā*) his left wing, with hope (*āśayā*) his middle. Whoever knowing thus piles Agni, verily with the seasons he piles him, and also all this indeed he secures...
+Prajāpati built Agni, the year, with the seasons. With spring he built his forepart, with summer his right wing, with the rains his tail, with autumn his left wing and with winter his middle. In doing so he built his forepart with sacred power, his right wing with royal power, his tail with livestock, his left wing with the people and his middle with hope. Whoever knows this and builds Agni builds him with the seasons and secures all this…
 
 ### Explanation
 
@@ -4191,7 +4193,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 10 (`5.417`–`5.41
 
 ### Meaning
 
-...they hear of him having piled Agni, he eats food, and he shines. This [earth] indeed is the first layer, plants and trees the loose earth (*purīṣam*); the midspace the second, birds the loose earth; yonder [heaven] the third, *nakṣatras* the loose earth; the sacrifice the fourth, sacrificial fees (*dakṣiṇā*) the loose earth; the sacrificer the fifth, offspring the loose earth. If he were to pile a three-layered [altar], he would shut out the sacrifice, the sacrificial fee, himself, and offspring: therefore a five-layered [altar] is to be piled—all this indeed he wins (*spṛṇoti*). In that there are three layers,...
+…for himself. People hear that he has built Agni. He eats food and shines. This earth is the first layer, with herbs and trees for loose earth. The middle air is the second, with birds for loose earth. Yonder sky is the third, with stars for loose earth. The sacrifice is the fourth, with the priestly fee for loose earth. The sacrificer is the fifth, with offspring for loose earth. If he built only three layers he would exclude the sacrifice, the fee, himself and his offspring. So the altar must have five layers. He wins all these. Three of the layers…
 
 ### Explanation
 
@@ -4201,7 +4203,7 @@ Maps the five brick layers and their five earth-coverings (*purīṣa*) onto ear
 
 ### Meaning
 
-...threefold indeed is Agni; in that two, two-footed is the sacrificer, for firm standing. There are five layers: fivefold (*pāṅkta*) is man—verily he wins himself. There are five layers, and with five [spreadings of] loose earth he covers them—they amount to ten: ten-syllabled is man (*puruṣa*), so great as man is, him he wins; and also ten-syllabled is the *Virāj*, food is the *Virāj*—verily in the *Virāj*, in food-eating, he stands firm. The year indeed is the sixth layer, the seasons the loose earth: there are six layers and six [spreadings of] loose earth—they amount to twelve: twelve months are the year—verily in the year he stands firm.
+…answer to Agni, for Agni is threefold. Two answer to the sacrificer, who stands on two feet, so that he may stand firm. There are five layers. A person is fivefold. He wins his own self. There are five layers and he covers them with five fillings of loose earth. They come to ten. A person has ten syllables. He wins the whole person. Virāj too has ten syllables, and Virāj is food. He gains a firm footing in Virāj, in the enjoyment of food. The year is the sixth layer and the seasons its loose earth. Six layers and six fillings come to twelve. Twelve months make the year. He stands firm in the year.
 
 ### Explanation
 
@@ -4211,7 +4213,7 @@ Closes *Anuvāka* 10 (and the *Agnicayana Brāhmaṇas* of *Prapāṭhaka* 6) by
 
 ### Meaning
 
-(`|| 11 ||`.)
+Section 11.
 
 ### Explanation
 
@@ -4221,7 +4223,7 @@ Standalone *anuvāka* header/marker (`11`) in the Wikisource edition preceding t
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 11: A red [ox/goat], a smoky-red, and a jujube-red—these pertain to Prajāpati (*prājāpatyāḥ*); a brown (*babhru*), a ruddy-brown (*aruṇababhru*), and a parrot-brown (*śukababhru*)—these pertain to Rudra (*raudrāḥ*); a white (*śyeta*), a white-eyed (*śyetākṣa*), and a white-necked (*śyetagrīva*)—these have the Fathers as deities (*pitṛdevatyāḥ*); three black barren cows (*kṛṣṇā vaśāḥ*) pertaining to Varuṇa; three white barren cows pertaining to Sūrya; smoky-browed (*dhūmralalāmāḥ*) hornless ones pertaining to Mitra-Bṛhaspati.
+A red animal, a smoky red one and one red as a jujube go to Prajāpati. A brown one, a reddish brown one and a parrot-brown one go to Rudra. A pale one, one with pale eyes and one with a pale neck go to the Fathers. Three black barren cows go to Varuṇa, three white barren cows to the sun, and hornless animals with smoky marks on their foreheads to Mitra and Bṛhaspati.
 
 ### Explanation
 
@@ -4231,7 +4233,7 @@ Standalone *anuvāka* header/marker (`11`) in the Wikisource edition preceding t
 
 ### Meaning
 
-(*rohitaḥ*, *pṛśniḥ*, and twenty-six each [`26`, `26`] `|| 12 ||`.)
+The indexes for sections 11 and 12 give “red” and “dappled,” with twenty-six words each.
 
 ### Explanation
 
@@ -4241,7 +4243,7 @@ Combined *koṣṭhaka* for *Anuvākas* 11–12 (`5.421`–`5.423`), listing *ro
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 12: A dappled (*pṛśni*), a cross-dappled (*tiraścīnapṛśni*), and an upward-dappled (*ūrdhvapṛśni*)—these pertain to the Maruts; a reddish (*phalgu*), a red-wooled (*lohitorṇī*), and a white (*balakṣī*)—these pertain to Sarasvatī; a spotted (*pṛṣatī*), a large-spotted (*sthūlapṛṣatī*), and a small-spotted (*kṣudrapṛṣatī*)—these pertain to the All-Gods; three dark barren cows (*śyāmā vaśāḥ*) pertaining to Pūṣan; three red barren cows pertaining to Mitra; ruddy-browed (*aruṇalalāmāḥ*) hornless ones pertaining to Indra-Bṛhaspati.
+One dappled animal, one dappled crosswise and one dappled lengthwise go to the Maruts. A reddish female, one with red fleece and a white one go to Sarasvatī. A spotted female, one with large spots and one with small spots go to all the gods. Three dark barren cows go to Pūṣan, three red barren cows to Mitra, and hornless animals with ruddy marks on their foreheads to Indra and Bṛhaspati.
 
 ### Explanation
 
@@ -4251,7 +4253,7 @@ Assigns dappled, speckled, reddish, and dark/red cow triads to the Maruts, Saras
 
 ### Meaning
 
-(`|| 13 ||`.)
+Section 13.
 
 ### Explanation
 
@@ -4261,7 +4263,7 @@ Standalone *anuvāka* header/marker (`13`) in the Wikisource edition preceding `
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 13: White-forelegged (*śitibāhu*), white-forelegged on one side (*anyataḥśitibāhu*), and white-forelegged all around (*samantaśitibāhu*)—these pertain to Indra-Vāyu; white-flanked (*śitirandhra*), white-flanked on one side, and white-flanked all around—these pertain to Mitra-Varuṇa; pure-tailed (*śuddhavāla*), all-pure-tailed (*sarvaśuddhavāla*), and jewel-tailed (*maṇivāla*)—these pertain to the Aśvins; three dappled barren cows (*śilpā vaśāḥ*) pertaining to the All-Gods; three white/hawk-hued (*śyenīḥ*) to Parameṣṭhin; dark-browed (*śyāmalalāmāḥ*) hornless ones pertaining to Soma-Pūṣan.
+One animal white on the forelegs, one white on a single foreleg and one white all around the forelegs go to Indra and Vāyu. One white on the flanks, one white on a single flank and one white all around the flanks go to Mitra and Varuṇa. One with a white tail, one with a tail white throughout and one with a jewel-like tail go to the Aśvins. Three patterned barren cows go to all the gods, three hawk-coloured ones to Parameṣṭhin and hornless animals with dark forehead marks to Soma and Pūṣan.
 
 ### Explanation
 
@@ -4271,7 +4273,7 @@ Assigns white-limbed, white-flanked, and white-tailed triads (plus dappled and p
 
 ### Meaning
 
-(*śitibāhuḥ*, *unnataḥ*, and twenty-five each [`25`, `25`] `|| 14 ||`.)
+The indexes for sections 13 and 14 give “white on the forelegs” and “high-built,” with twenty-five words each.
 
 ### Explanation
 
@@ -4281,7 +4283,7 @@ Combined *koṣṭhaka* for *Anuvākas* 13–14 (`5.425`–`5.427`), listing *ś
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 14: Tall-humped (*unnata*), bull (*ṛṣabha*), and dwarf (*vāmana*)—these pertain to Indra-Varuṇa; white-humped (*śitikakut*), white-backed (*śitipṛṣṭha*), and white-rumped (*śitibhasad*)—these pertain to Indra-Bṛhaspati; white-footed (*śitipāt*), white-lipped (*śityoṣṭha*), and white-browed (*śitibhru*)—these pertain to Indra-Viṣṇu; three leprous/white-blotched barren cows (*sidhmā vaśāḥ*) pertaining to Viśvakarman; three speckled-bellied (*pṛṣodarāḥ*) to Dhātṛ; white-browed (*śyetalalāmāḥ*) hornless ones pertaining to Indra-Pūṣan.
+A high-built animal, a bull and a dwarf go to Indra and Varuṇa. One with a white hump, one with a white back and one with a white rump go to Indra and Bṛhaspati. One with white feet, one with white lips and one with white brows go to Indra and Viṣṇu. Three barren cows with pale patches go to Viśvakarman, three with speckled bellies to Dhātṛ, and hornless animals with pale forehead marks to Indra and Pūṣan.
 
 ### Explanation
 
@@ -4291,7 +4293,7 @@ Assigns stature and white-marked bovine/caprine triads to Indra-Varuṇa, Indra-
 
 ### Meaning
 
-(*karṇāḥ*, and twenty-three [extra words] `|| 15 ||`.)
+The index for section 15 gives “long-eared animals” and counts twenty-three words.
 
 ### Explanation
 
@@ -4301,7 +4303,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 15 (`5.429`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 15: Three long-eared (*karṇāḥ*) pertaining to Yama (*yāmāḥ*); three white-spotted (*śvitiṅgāḥ*) pertaining to Soma; three mongoose-hued (*nakulāḥ*) to Agni Yaviṣṭha; three red eighteen-month heifers (*rohiṇīs tryavyaḥ*) of the Vasus; three ruddy two-year heifers (*aruṇā dityauhyaḥ*) of the Rudras; brown-browed (*babhrulalāmāḥ*) hornless ones pertaining to Soma-Indra.
+Three long-eared animals go to Yama, three with white spots to Soma and three the colour of a mongoose to Agni the youngest. Three red heifers of eighteen months belong to the Vasus, three ruddy heifers of two years to the Rudras, and hornless animals with brown forehead marks to Soma and Indra.
 
 ### Explanation
 
@@ -4311,7 +4313,7 @@ Assigns age-graded heifers (*tryavi*, *dityauhī*) and ear/coat-marked triads to
 
 ### Meaning
 
-(*śuṇṭhāḥ*, and twenty [extra words] `|| 16 ||`.)
+The index for section 16 gives “stunted animals” and counts twenty words.
 
 ### Explanation
 
@@ -4321,7 +4323,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 16 (`5.431`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 16: Three small/stunted (*śuṇṭhāḥ*) pertaining to Viṣṇu; three hanging-eared (*adhīlodhakarṇāḥ*) to Viṣṇu Urukrama; three bearded (*lapsudinaḥ*) to Viṣṇu Urugāya; three two-and-a-half-year heifers (*pañcāvīḥ*) of the Ādityas; three three-year heifers (*trivatsāḥ*) of the Aṅgirases; pale-browed (*gauralalāmāḥ*) hornless ones pertaining to Indra-Viṣṇu.
+Three stunted animals go to Viṣṇu, three with drooping ears to Viṣṇu of the wide strides and three bearded ones to Viṣṇu who ranges far. Three heifers of two and a half years belong to the Ādityas, three of three years to the Aṅgirases, and hornless animals with light forehead marks to Indra and Viṣṇu.
 
 ### Explanation
 
@@ -4331,7 +4333,7 @@ Assigns distinct victim triads to three epithets of Viṣṇu (Viṣṇu, Urukra
 
 ### Meaning
 
-(*indrāya rājñe*, and twenty-two [extra words] `|| 17 ||`.)
+The index for section 17 gives “for Indra the king” and counts twenty-two words.
 
 ### Explanation
 
@@ -4341,7 +4343,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 17 (`5.433`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 17: To Indra the king, three white-backed (*śitipṛṣṭhāḥ*); to Indra the supreme king (*adhirāja*), three white-humped (*śitikakudaḥ*); to Indra the self-ruling (*svarāja*), three white-rumped (*śitibhasadaḥ*); three three-and-a-half-year heifers (*turyauhyaḥ*) of the Sādhyas; three four-year heifers (*paṣṭhauhyaḥ*) of the All-Gods; black-browed (*kṛṣṇalalāmāḥ*) hornless ones pertaining to Agni-Indra.
+Three white-backed animals go to Indra the king, three white-humped ones to Indra the overlord and three white-rumped ones to Indra who rules in his own right. Three heifers of three and a half years belong to the Sādhyas, three fully grown heifers to all the gods, and hornless animals with black forehead marks to Agni and Indra.
 
 ### Explanation
 
@@ -4351,7 +4353,7 @@ Assigns white-marked triads to three royal titles of Indra (*rājan*, *adhirāja
 
 ### Meaning
 
-(*adityai*, and eighteen [extra words] `|| 18 ||`.)
+The index for section 18 gives “of Aditi” and counts eighteen words.
 
 ### Explanation
 
@@ -4361,7 +4363,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 18 (`5.435`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 18: To Aditi, three red-streaked (*rohitaitāḥ*); to Indrāṇī, three black-streaked (*kṛṣṇaitāḥ*); to Kuhū, three ruddy-streaked (*aruṇaitāḥ*); three milch-cows (*dhenavaḥ*) to Rākā; three draft-oxen (*anaḍvāhaḥ*) to Sinīvālī; red-browed (*rohitalalāmāḥ*) hornless ones pertaining to Agni-Viṣṇu.
+Three red and white animals go to Aditi, three black and white to Indrāṇī and three ruddy and white to Kuhū. Three milch cows go to Rākā, three draught oxen to Sinīvālī, and hornless animals with red forehead marks to Agni and Viṣṇu.
 
 ### Explanation
 
@@ -4371,7 +4373,7 @@ Assigns streaked victims, milch-cows, and draft-oxen to goddesses (Aditi, Indrā
 
 ### Meaning
 
-(*saumyāḥ*, and nineteen [extra words] `|| 19 ||`.)
+The index for section 19 gives “for Soma” and counts nineteen words.
 
 ### Explanation
 
@@ -4381,7 +4383,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 19 (`5.437`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 19: Three tawny (*piśaṅgāḥ*) pertaining to Soma; to Soma the king, three spotted (*sāraṅgāḥ*); cloud-colored (*nabhorūpāḥ*) pertaining to Parjanya; three goats with wattles (*ajā malhāḥ*) to Indrāṇī; three ewes (*meṣyaḥ*) pertaining to Aditi; spotted (*mālaṅgāḥ*) hornless ones to Heaven and Earth.
+Three tawny animals go to Soma, three spotted ones to Soma the king and cloud-coloured ones to Parjanya. Three she-goats with wattles go to Indrāṇī, three ewes to Aditi and mottled hornless animals to Heaven and Earth.
 
 ### Explanation
 
@@ -4391,7 +4393,7 @@ Assigns tawny and dappled victims to Soma, cloud-hued animals to the rain-god Pa
 
 ### Meaning
 
-(*vāruṇāḥ*, and twenty [extra words] `|| 20 ||`.)
+The index for section 20 gives “for Varuṇa” and counts twenty words.
 
 ### Explanation
 
@@ -4401,7 +4403,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 20 (`5.439`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 20: Three black-browed (*kṛṣṇalalāmāḥ*) pertaining to Varuṇa; to Varuṇa the king, three red-browed (*rohitalalāmāḥ*); to Varuṇa destroyer of foes (*riśādas*), three ruddy-browed (*aruṇalalāmāḥ*); three multicolored (*śilpāḥ*) pertaining to the All-Gods; three dappled (*pṛśnayaḥ*) pertaining to all the deities; white-browed (*śyetalalāmāḥ*) hornless ones pertaining to Indra-Sūrya (*aindrāsūrāḥ*).
+Three animals with black forehead marks go to Varuṇa, three with red forehead marks to Varuṇa the king and three with ruddy forehead marks to Varuṇa the destroyer of foes. Three patterned animals go to all the gods, three dappled ones have every god as their deity, and hornless animals with pale forehead marks go to Indra and Sūrya.
 
 ### Explanation
 
@@ -4411,7 +4413,7 @@ Assigns brow-marked triads to three aspects of Varuṇa, multicolored/dappled tr
 
 ### Meaning
 
-(*somāya svarājñe*, and thirty-four [extra words] `|| 21 ||`.)
+The index for section 21 gives “for Soma who rules in his own right” and counts thirty-four words.
 
 ### Explanation
 
@@ -4421,17 +4423,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 21 (`5.441`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 21: To Soma the self-ruling (*svarājan*), two cart-drawing oxen (*anovāhāv anaḍvāhau*); to Indra-Agni, strength-givers (*ojodābhyām*), two plow-oxen (*uṣṭārau*); to Indra-Agni, vigor-givers (*baladābhyām*), two plow-pulling [oxen] (*sīravāhau*); two ewes (*avī*), two earthly cows (*dhenū bhaumī*) to the Quarters; two mares (*vaḍabe*), two earthly cows; two *Vairāja* [or *Vairājī*?] human/man-like cows (*puruṣī*), two earthly cows; to Vāyu, two mounting/riding-carrying oxen (*ārohaṇavāhāv anaḍvāhau*); two black barren cows (*kṛṣṇe vaśe*) pertaining to Varuṇa; two *arāḍyau* (hornless/non-fertile?) heavenly bulls, *parimarau* ("dying-around/attending") [belonging to the sacrificial enclosure].
+Two cart oxen go to Soma who rules in his own right. Two draught animals go to Indra and Agni as givers of vigour, and two that draw the plough to Indra and Agni as givers of strength. Two ewes, two milch cows for the earth. Two mares for the directions, two milch cows for the earth. A woman for Virāj, two milch cows for the earth. Two oxen that carry riders go to Vāyu. Two black barren cows belong to Varuṇa. Then come the two called arāḍī and the two heavenly bulls called parimara.
 
 ### Explanation
 
-Lists paired draft-oxen, plow-oxen, mares, earthly cows, and heavenly bulls assigned to Soma Svarājan, Indra-Agni, the Quarters, Vāyu, and Varuṇa.
+The repeated *dve dhenū bhaumī* is taken here as a pair of milch cows for the earth. The exact sense of the paired designations *arāḍyau* and *parimarau* is uncertain.
 
 ## 5.442
 
 ### Meaning
 
-(*ekādaśa*, and twenty-five [extra words] `|| 22 ||`.)
+The index for section 22 gives “eleven” and counts twenty-five words.
 
 ### Explanation
 
@@ -4441,17 +4443,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 22 (`5.443`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 22: Eleven morning-milk/cow-pertaining (*prātargavyāḥ*) animals are offered: a spotted goat (*chagalaḥ kalmāṣaḥ*), a blue-jay (*kikidīvi*), and a *vidīgaya* (bird/waterfowl)—these pertain to Tvaṣṭṛ; nine white barren cows pertaining to Sūrya are the after-binding (*anūbandhyāḥ*) victims; one pertaining to Agni, one to Indra-Agni, one to the Aśvins—these are offered at the branched/wide-forked post (*viśālayūpa*).
+Eleven animals are taken as victims for the morning cattle offering. The mottled he-goat, the kikidīvi and the vidīgaya belong to Tvaṣṭṛ. Nine white barren cows for the sun are tied up at the close. One animal for Agni, one for Indra and Agni together and one for the Aśvins are taken as victims at the forked post.
 
 ### Explanation
 
-Specifies the eleven *prātargavya* morning animals, the three *Tvāṣṭra* victims (goat and birds), the nine white *Saurī* *anūbandhyā* cows offered at the close of the *Aśvamedha*, and the triad at the forked *viśālayūpa*.
+The passage distinguishes the morning victims from those tied up at the end. The identification of *kikidīvi* and *vidīgaya* is uncertain.
 
 ## 5.444
 
 ### Meaning
 
-(*piśaṅgāḥ*, and twenty [extra words] `|| 23 ||`.)
+The index for section 23 gives “tawny” and counts twenty words.
 
 ### Explanation
 
@@ -4461,17 +4463,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 6, *Anuvāka* 23 (`5.445`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 6, *Anuvāka* 23: Three tawny (*piśaṅgāḥ*) belonging to spring (*vāsantāḥ*); three spotted (*sāraṅgāḥ*) belonging to summer (*graiṣmāḥ*); three speckled (*pṛṣantaḥ*) belonging to the rains (*vārṣikāḥ*); three dappled (*pṛśnayaḥ*) belonging to autumn (*śāradāḥ*); three dappled-thighed (*pṛśnisakthāḥ*) belonging to winter (*haimantikāḥ*); three smeared/unblemished (*avaliptāḥ*) belonging to the cool season (*śaiśirāḥ*); to the Year (*Saṃvatsara*), the *nivakṣasaḥ* (those with white/marked chests).
+Three tawny animals go to spring, three spotted ones to summer, three speckled ones to the rains, three dappled ones to autumn, three with dappled thighs to winter and three that look as if smeared to the cold season. Those with marked chests go to the year.
 
 ### Explanation
 
-Closes *Anuvāka* 23 and *Prapāṭhaka* 6 by assigning six color-coded victim triads to the six Vedic seasons and white-chested victims to the Year as a whole.
+Six groups of three correspond to the six seasons. The last group belongs to the year as a whole. The precise markings described by *avalipta* and *nivakṣas* are uncertain.
 
 ## 5.446
 
 ### Meaning
 
-(*yo vā ayathādevatam*, *tvām agne*, *indrasya*, *cittim*, *yathā vai*, *vayo vai*, *yad ākūtāt*, *yās te agne*, *mayi gṛhṇāmi*, *prajāpatiḥ so 'smāt*, *stegān*, *vājam*, *kūrmān*, *yoktram*, *mitrāvaruṇau*, *indrasya*, *pūṣṇaḥ*, *ojaḥ*, *ānandam*, *ahaḥ*, *agneḥ*, *vāyoḥ*, *panthām*, *kramaiḥ*, *dyaus te*, *agniḥ paśur āsīt*, twenty-six [anuvākas] `|| 26 ||`; *yo vā*, *evāhutim*, *abhavan*, *pathibhir avarudhya*, *ānandam*, fifty-eight [`pañcikās`] `|| 58 ||`; *yo vā ayathādevatam ... yady avajighrasi* `||`; Hariḥ Om; let this be an offering to Śrī Kṛṣṇa!)
+The twenty-six sections begin “Whoever disregards the proper deity,” “You, Agni,” “Indra’s,” “thought,” “just as,” “a bird indeed,” “what from intention,” “those of yours, Agni,” “I take into myself,” “Prajāpati, he from him,” “the stegas,” “strength,” “tortoises,” “the harness,” “Mitra and Varuṇa,” “Indra’s,” “Pūṣan’s,” “might,” “joy,” “day,” “Agni’s,” “Vāyu’s,” “the path,” “with strides,” “heaven is your” and “Agni was the victim.” The markers for the fifty-eight groups are “whoever,” “the very oblation,” “they became,” “by the paths,” “having secured” and “joy.” The lesson runs from “whoever disregards the proper deity” to “what you sniff.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -4481,7 +4483,7 @@ Traditional *Prapāṭhaka*-level *koṣṭhaka* summary indexing the twenty-six
 
 ### Meaning
 
-(*enam*, *etad ahnaḥ*, and forty-eight [extra words] `|| 1 ||`.)
+The index for section 1 gives “him” and “this, of day.” It counts forty-eight more words.
 
 ### Explanation
 
@@ -4491,7 +4493,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 1 (`5.448`–`5.450
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 1: Whoever piles Agni contrary to the proper deity (*ayathādevatam*) offends against the deities and becomes worse; whoever [piles] according to the proper deity (*yathādevatam*) does not offend against the deities and becomes better. With a *Gāyatrī* addressed to Agni (*āgneyyā*) let him touch the first layer, with a *Triṣṭubh* the second, with a *Jagatī* the third, with an *Anuṣṭubh* the fourth, with a *Paṅkti* the fifth: verily according to the proper deity he piles Agni, does not offend against the deities, and becomes better. This indeed is the distribution (*vibhakti*) of Iḍā; cattle are Iḍā—verily with cattle him...
+Whoever builds Agni without regard for the proper deity offends the gods and fares worse. Whoever observes the proper deity gives no offence to the gods and fares better. Let him touch the first layer with a Gāyatrī addressed to Agni, the second with a Triṣṭubh, the third with a Jagatī, the fourth with an Anuṣṭubh and the fifth with a Paṅkti. He builds Agni in accord with each deity, gives no offence to the gods and fares better. This is the division of Iḍā. Iḍā is livestock. With livestock he builds…
 
 ### Explanation
 
@@ -4501,7 +4503,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 1 (`5.448`–`5.450
 
 ### Meaning
 
-...he piles. Whoever piles Agni having first announced to Prajāpati (*prajāpataye pratiprocya*) does not come to ruin. Let two horses stand on either side—a black one on the north, a white one on the south; having touched them, let him lay down the bricks: this indeed is Prajāpati's form, the horse pertains to Prajāpati—visibly indeed having announced to Prajāpati he piles Agni and does not come to ruin. This indeed is the form of day, namely the white horse; of night, the black; this of day...
+…Agni. Whoever first announces his intention to Prajāpati and then builds Agni meets no misfortune. Let two horses stand on either side, a black one to the north and a white one to the south. After touching them let him lay the bricks. The horse is Prajāpati’s form and belongs to him. He has announced his intention to Prajāpati in person before building Agni and meets no misfortune. The white horse is the form of day, the black that of night. The form of day…
 
 ### Explanation
 
@@ -4511,7 +4513,7 @@ Placing a white horse on the south (day) and a black horse on the north (night) 
 
 ### Meaning
 
-...is the form, namely the bricks; of night, the loose earth (*purīṣam*): when about to lay bricks, let him touch the white horse; when about to lay loose earth, the black—verily with days and nights he piles him. He gives a gold vessel (*hiraṇyapātram*) full of honey, thinking, "May I be honeyed (*madhavya*)!" With a *Sauryā* stanza containing "wondrous" (*citravatyā*) he gazes upon it: wondrous (*citram*) indeed it becomes. At midday he causes the horse to sniff [the altar]: yonder sun indeed is Indra, this [earth/horse] is Prajāpati, pertaining to Prajāpati is the horse—him indeed visibly he causes to thrive.
+…is the bricks, that of night the loose earth. When about to lay the bricks let him touch the white horse, when about to spread the loose earth the black one. He builds Agni with day and night. He gives a gold vessel full of honey, thinking, “May I be sweet as honey.” He looks down at it with a verse to the sun containing the word “wondrous.” It becomes a wonder. At midday he makes the horse sniff. Yonder sun is Indra. This one is Prajāpati. The horse belongs to Prajāpati. Through him he prospers directly.
 
 ### Explanation
 
@@ -4521,7 +4523,7 @@ Closes *Anuvāka* 1 by pairing bricks with the white horse (day) and loose earth
 
 ### Meaning
 
-(*prājāpatyām*, *lokāya*, *devāḥ*, *pito*, *dadhyāt*, *āgrayaṇam*, and twenty-five [extra words] `|| 2 ||`.)
+The index for section 2 gives “belonging to Prajāpati,” “for the world,” “gods,” “O Food,” “he would cause” and “the first-fruits offering.” It counts twenty-five more words.
 
 ### Explanation
 
@@ -4531,7 +4533,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 2 (`5.452`–`5.456
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 2: "To you, O Agni, the observant bull (*vṛṣabham*), ever-young, generating, I have come! Unbroken (*asthūri*) be our household hearths; sharpen us with sharp *brahman*!" Cattle indeed are these, namely the bricks: in each layer he lays a bull (*ṛṣabha*) [brick]—verily he creates a pairing (*mithuna*) for him in the sacrifice, for procreation; therefore in every herd there is a bull. "An image of the year, whom, O Night, they wait upon—having made offspring rich in heroes, may one enjoy a full lifespan!" Pertaining to Prajāpati (*prājāpatyām*)...
+“Agni, discerning bull, I have come to you, bringing you to birth young again. May our household fires remain unbroken. Sharpen us with keen sacred speech.” The bricks are cattle. In each layer he lays a bull. He makes a pair for the sacrificer in the sacrifice so that they may breed. That is why every herd has a bull. “Night, whom they honour as the image of the year, may he raise offspring rich in valiant sons and enjoy a full span of life.” The brick belonging to Prajāpati…
 
 ### Explanation
 
@@ -4541,7 +4543,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 2 (`5.452`–`5.456
 
 ### Meaning
 
-...this [brick] he lays down: this indeed is the *Ekāṣṭakā*; whatever food is made on the *Ekāṣṭakā*, that by this he secures—this indeed is Prajāpati's wish-yielding cow (*kāmadughā*), by which indeed the sacrificer in yonder world milks Agni. "By which light the gods went upward on high, by which the Ādityas, Vasus, by which the Rudras, by which the Aṅgirases attained greatness—by that let the sacrificer go in well-being!" For the heavenly world indeed...
+…is the one he lays down. It is the night of Ekāṣṭakā. Through it he secures the very food prepared on that night. This is Prajāpati’s cow that yields whatever one desires. With her the sacrificer milks Agni in the other world. “By the light that led the gods upward, the Ādityas, the Vasus and the Rudras, by which the Aṅgirases attained greatness, may the sacrificer travel safely.” For the heavenly world…
 
 ### Explanation
 
@@ -4551,7 +4553,7 @@ Identifies the *Ekāṣṭakā* brick (New Year's Eve/eighth lunar night, revere
 
 ### Meaning
 
-...is piled, namely Agni: with "By which light the gods went upward on high," he kindles the *ukhya* [fire], and these bricks of forest wood (*vānaspatyāḥ*) he lays down, for the attainment of the heavenly world. "To him of a hundred weapons, a hundred vigors, a hundred aids, conqueror of rivals—to Indra, who for a hundred autumns shall lead us unconquered across all hardships! What four god-traveling paths go apart between heaven and earth, whichever of them shall bring unfailingness and unconqueredness, to that [path] all you gods...
+…Agni is built. With “By the light that led the gods upward” he kindles the fire in the pan. The pieces of wood he lays down are bricks for attaining the heavenly world. “To the wielder of a hundred weapons, of a hundred powers, giver of a hundred aids, conqueror of foes. May Indra lead us unconquered past every danger for a hundred autumns. Four paths of the gods diverge between heaven and earth. Whichever of them will bring us freedom from loss and defeat, to that path, gods…
 
 ### Explanation
 
@@ -4561,7 +4563,7 @@ Wooden bricks (*vānaspatyā iṣṭakāḥ*) accompany the ascent prayer, follo
 
 ### Meaning
 
-...deliver us over here! Summer, winter, and for us spring, autumn, rains—let it be well-being for us! Of those seasons of a hundred autumns, in the windless shelter (*nivāte*), in the fearlessness of these may we be! To *Iduvatsara*, to *Parivatsara*, to *Saṃvatsara* make lofty homage! In the goodwill of those fit for sacrifice, long unconquered, unslain may we be! Auspicious, better things you have brought together, O gods; with your aid may we attain you! Such, O bliss-giving nourishment (*pito*),...
+…all of you here entrust us. May summer, winter, spring, autumn and the rains bring us good fortune. May we live sheltered from the wind and free from fear through those seasons of a hundred autumns. Pay great homage to Iduvatsara, Parivatsara and Saṃvatsara. May we long remain unconquered and unharmed in the favour of those worthy of sacrifice. Gods, you have led us from good to better. With your help may we partake of you. O Food, giver of joy…
 
 ### Explanation
 
@@ -4571,7 +4573,7 @@ Invokes all five seasons and the three year-cycles (*Iduvatsara*, *Parivatsara*,
 
 ### Meaning
 
-...enter [into us], weal to offspring and body, gentle!" These *Ajyānī* ("unfailing") [bricks] he lays down: these indeed are the unconquered deities—into them indeed he enters, and is never worsted (*naiva jīyate*). The theological disputants (*brahmavādinaḥ*) say: "Since the half-months, months, seasons, and the year ripen the crops, why then is the *Āgrayaṇa* (first-fruits offering) offered to other deities [Indra-Agni, All-Gods, Heaven-Earth, Soma]?" Because these deities conquered it then; if he were to offer to the seasons, he would create strife among the deities—having offered the *Āgrayaṇa*, he offers these oblations: verily he gratifies the half-months, months, seasons, and year, and does not create strife among the deities. "Auspicious, better things you have brought together, O gods," he says, for food-eating and for the non-defeat of the sacrificer.
+…enter us, bringing welfare to our children and comfort to our bodies.” He lays down these bricks that guard against loss. They are the unconquered deities. He enters into them and suffers no defeat. Those who discuss sacred knowledge ask, “If the half-months, months, seasons and year ripen the crops, why is the first-fruits offering apportioned to other deities?” Those deities won it. If he assigned it to the seasons, he would set the gods at odds. After apportioning the first fruits he offers these oblations. He satisfies the half-months, months, seasons and year without stirring up strife among the gods. “Gods, you have led us from good to better,” he says, so that the sacrificer may eat what has been offered and suffer no defeat.
 
 ### Explanation
 
@@ -4581,7 +4583,7 @@ Closes *Anuvāka* 2 by reconciling why the *Āgrayaṇa* harvest offering goes t
 
 ### Meaning
 
-(*upa*, *etān*, *dhārāyai*, and forty-six [extra words] `|| 3 ||`.)
+The index for section 3 gives “near,” “these” and “for the stream.” It counts forty-six more words.
 
 ### Explanation
 
@@ -4591,7 +4593,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 3 (`5.458`–`5.461
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 3: "You are Indra's *vajra*, Vṛtra-slaying, body-protector, our counter-watcher: whoever from the east, south, west, or north, evil-minded, assails us—let him strike against this stone!" The gods and the *asuras* were arrayed in battle; the *asuras* pressed from the quarters; them the gods repelled with arrow and with *vajra*. When he lays down the *Vajriṇī* ("thunderbolt-bearing") [bricks], verily with arrow and with *vajra* the sacrificer repels his rivals; in the quarters...
+“You are Indra’s thunderbolt, slayer of Vṛtra. You guard our bodies and keep watch for us. Whoever means us harm and attacks from east, south, west or north, may he strike this stone.” The gods and Asuras faced one another in battle. The Asuras pressed in from every quarter. The gods drove them off with an arrow and a thunderbolt. When he lays down the thunderbolt bricks the sacrificer drives off his rivals with an arrow and a thunderbolt. In the four quarters…
 
 ### Explanation
 
@@ -4601,7 +4603,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 3 (`5.458`–`5.461
 
 ### Meaning
 
-...he lays them: these divine citadels (*devapurāḥ*), body-protectors, he piles around [the altar]. "O Agni and Viṣṇu, of like mind, let these songs magnify you; with splendors and *vājas* come hither!" The theological disputants (*brahmavādinaḥ*) say: "Since they do not offer [the *Vasordhārā*] to a single named deity, what deity then does the *Vasordhārā* belong to?" Agni is *Vasu*—of him this is the stream; Viṣṇu is *Vasu*—of him this is the stream. With a stanza to Agni-Viṣṇu he offers the *Vasordhārā*: verily by their allotted share he causes those two to thrive, and also this very...
+…he lays them down. He surrounds himself with these divine forts to protect his body. “Agni and Viṣṇu, in accord, may these songs strengthen you both. Come with splendour and nourishment.” Those who discuss sacred knowledge ask, “Since they offer to no deity by name, whose is the stream of wealth?” Agni is wealth and this stream is his. Viṣṇu is wealth and this stream is his. He offers the stream of wealth with a verse addressed to Agni and Viṣṇu. He gives both their due share. He also gives this…
 
 ### Explanation
 
@@ -4611,7 +4613,7 @@ Answers a *brahmavādin* riddle about the *Vasordhārā* ("stream of Vasu"): by 
 
 ### Meaning
 
-...oblation he makes possessed of a seat (*āyatanavatīm*): with whatever desire he offers it, that indeed he secures. Rudra indeed is this, namely Agni; of him there are these two bodies—one terrible (*ghorā*), the other auspicious (*śivā*): when he offers the *Śatarudrīya*, whatever is his terrible body, that thereby he appeases; when he offers the *Vasordhārā*, whatever is his auspicious body, that thereby he gratifies. Whoever knows the *Vasordhārā*'s...
+…very oblation a resting place. He secures whatever he wishes for when he offers it. Agni is Rudra. He has two forms, one terrible, the other benign. With the offering to the hundred Rudras he calms the terrible form. With the stream of wealth he pleases the benign form. Whoever knows the foundation of the stream of wealth…
 
 ### Explanation
 
@@ -4621,7 +4623,7 @@ States one of the central theological insights of the *Yajurveda*: Agni-Rudra po
 
 ### Meaning
 
-...firm standing (*pratiṣṭhā*) stands firm indeed: whatever ghee (*ājya*) is left over, in that let him cook a *brahmaudana* (priests' rice-mess), and let four *Brāhmaṇas* eat it. This indeed is Agni Vaiśvānara, namely the *Brāhmaṇa*; this truly is Agni's dear body, namely Vaiśvānara—verily in his dear body he establishes it firmly. Let him give four milch-cows: by them indeed the sacrificer in yonder world milks Agni.
+…stands firm. Let him cook rice for Brahmins in whatever ghee remains. Let four Brahmins eat it. A Brahmin is Agni Vaiśvānara. Vaiśvānara is the form dear to Agni. He establishes the stream in that very form. Let him give four milch cows. With them the sacrificer milks Agni in the other world.
 
 ### Explanation
 
@@ -4631,7 +4633,7 @@ Closes *Anuvāka* 3: cooking a *brahmaudana* in the remnant *Vasordhārā* ghee 
 
 ### Meaning
 
-(*bhāgadheyam*, *juhvati*, *paramā*, *rāṣṭram*, *dadhāti*, and seven [extra words] `|| 4 ||`.)
+The index for section 4 gives “allotted share,” “they offer,” “highest” and “he places dominion.” It counts seven more words.
 
 ### Explanation
 
@@ -4641,7 +4643,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 4 (`5.463`–`5.466
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 4: "Thought I offer with mind and ghee," he says: undeceivable (*adābhyā*) by name indeed is this oblation, pertaining to Viśvakarman—no rival deceives him who has piled Agni, and also he secures the deities. "O Agni, that today,"—with a *Paṅkti* he offers: with a fivefold oblation he takes hold of the mouth of the sacrifice. "Seven are your kindling-sticks, O Agni, seven tongues," he says: verily he secures the *Hotrā* invocations. Agni departed from the gods, desiring an allotted share...
+He says, “I offer thought with mind and ghee.” This oblation to Viśvakarman is called “the one that cannot be deceived.” No rival deceives the man who has built Agni. He also secures the gods. With “Agni, that one today…” he offers in the Paṅkti metre. With a fivefold oblation he takes hold of the mouth of the sacrifice. “Seven are your fuel sticks, Agni, seven your tongues,” he says. He secures the priestly invocations. Agni withdrew from the gods, wanting his share.
 
 ### Explanation
 
@@ -4651,7 +4653,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 4 (`5.463`–`5.466
 
 ### Meaning
 
-...to him they gave this allotted share: this indeed is Agni's *Agnihotra*; now indeed is he born, when completely piled—for him when born he adds food; he, gratified, gratifies him, and he becomes better. The theological disputants (*brahmavādinaḥ*) say: "Since this *Gārhapatya* is piled, where then is its *Āhavanīya*?" "Yonder sun!" one should answer, for into it indeed they offer to all the deities...
+They gave him this share. This is Agni’s own Agnihotra. He is born when the building is complete. The sacrificer sets food before him as soon as he is born. Agni, now pleased, pleases the sacrificer, who fares better. Those who discuss sacred knowledge ask, “If this is the household fire being built, where is his offering fire?” He should answer, “Yonder sun, for in it they make offerings to all the gods.”
 
 ### Explanation
 
@@ -4661,7 +4663,7 @@ Treats the *Sapta te agne* offering as Agni's own *Agnihotra*, and resolves a *b
 
 ### Meaning
 
-...knowing thus, whoever piles Agni visibly causes the deities to thrive. "O Agni, glorious, endow this one with glory! Bring hither honor attended by Indra! Let this one be head, supreme lord (*parameṣṭhī*), fair-splendored, of highest renown among his equals! Beholding auspicious things, the seers sat down in the beginning, heaven-knowing, unto austerity and consecration; from that was born royal power (*kṣatra*), strength, and vigor—to that for this one let the gods bow down together! Dhātṛ, Vidhātṛ, the highest...
+Whoever knows this and builds Agni prospers through the gods in person. “Glorious Agni, endow this man with glory. Bring him honour accompanied by Indra. May he be the head, standing highest, shining brightly, the most renowned among his peers. Seeing good ahead, the seers who knew heaven first sat down to practise austerity and undergo consecration. From this came royal power, strength and vigour. May the gods together bend these to his service. Dhātṛ, Vidhātṛ, the highest…
 
 ### Explanation
 
@@ -4671,7 +4673,7 @@ Gives the royal *Rāṣṭrabhṛt* mantras prayed over the *Rāṣṭrabhṛt* 
 
 ### Meaning
 
-...and all-seeing (*saṃdṛk*), Prajāpati, Parameṣṭhin, *Virāj*—the *Stomas*, the meters, the *Nivids* have brought to me: unto this one let us bow down royal dominion (*rāṣṭram*)! Turn hither toward [him], come together unto [him]; let this one be your ruler and overlord! Along his discernment grasp hold together; live after this one, all of you!" These *Rāṣṭrabhṛt* ("dominion-bearing") bricks he lays down: this indeed is Agni's dominion-bearing layer—thereby he places royal dominion in him; he becomes the royal dominion itself, and royal dominion does not fall away from him.
+…vision too, Prajāpati, Parameṣṭhin, the Virāj metres, chants of praise, metres and invocations tell me, ‘Let us bend the realm to this man.’ Turn towards him. Come to me together. Let this man be your ruler and overlord. Take hold together in accordance with his judgment. May all of you live following his lead.” He lays down these bricks that sustain dominion. This layer of Agni sustains dominion. Through it he invests the sacrificer with dominion. He becomes dominion itself, and it never slips from him.
 
 ### Explanation
 
@@ -4681,7 +4683,7 @@ Closes *Anuvāka* 4 (note that in the Taittirīya numbering *Anuvāka* 5 is merg
 
 ### Meaning
 
-(*tamasā*, *ādityaḥ*, *astīti*, *diśaḥ*, *ādityaḥ*, *prajāpatim abravīt*, *upa tvā*, *asau*, and forty-five [extra words] `|| 6 ||`.)
+The index for section 5 gives “with darkness,” “sun,” “there is,” “directions,” “sun,” “he said to Prajāpati,” “to you” and “yonder.” It counts forty-five more words.
 
 ### Explanation
 
@@ -4691,7 +4693,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 6 (`5.468`–`5.474
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 6: Just as a son when born dies, even so dies he whose *ukhya* fire goes out (*udvāyati*). If he were to make a churned fire (*nirmanthya*), he would sever [continuity] and generate a rival for him: that very same [fire] is to be kindled around again (*punar parīdhyaḥ*)—from its own womb he generates it, and does not generate a rival for him. Darkness (*tamas*) indeed seizes him whose *ukhya* fire goes out; death is darkness: a black garment and a black milch-cow are the sacrificial fee (*dakṣiṇā*)—by darkness...
+Just as a son dies after birth, so does the man whose fire goes out in the pan. If he made a new fire by friction, he would break the continuity and raise a rival against himself. The very same fire must be rekindled. He brings it to birth from its own womb and raises no rival against himself. Darkness seizes the man whose fire goes out in the pan. Darkness is death. A black garment and a black milch cow are the fee. With darkness…
 
 ### Explanation
 
@@ -4701,7 +4703,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 6 (`5.468`–`5.474
 
 ### Meaning
 
-...indeed he smites away darkness and death. He gives gold: light indeed is gold—verily by light he smites away darkness; and also brilliance (*tejas*) indeed is gold—verily he places brilliance in himself. "Light like the *gharma*, *svāhā*! Light like the *arka*, *svāhā*! Light like the bright [sun], *svāhā*! Light like brightness, *svāhā*! Light like Sūrya, *svāhā*!" The *arka* indeed is this, namely Agni; yonder sun is...
+…itself he drives away darkness, death. He gives gold. Gold is light. With light he drives away darkness. Gold is also brilliance. He puts brilliance into himself. “Heat like the light of heaven, svāhā! Radiance like the light of heaven, svāhā! Brightness like the light of heaven, svāhā! Light like the light of heaven, svāhā! The sun like the light of heaven, svāhā!” Agni is the Arka, the radiant fire. Yonder sun is…
 
 ### Explanation
 
@@ -4711,7 +4713,7 @@ Gives gold to dispel darkness and recites the five *Suvar na* oblations linking 
 
 ### Meaning
 
-...the *Aśvamedha*: when he offers these oblations, verily he unites the lights of the *Arka* (fire-altar) and the *Aśvamedha*—he indeed is an *Arkāśvamedhin* for whom this is performed at the fire-altar. Waters indeed was this [universe] in the beginning, a flood; that Prajāpati beheld this first layer and laid it down—that became this [earth]. To him Viśvakarman said, "Let me come unto you!" "There is no room/world (*lokaḥ*) here!"...
+…the horse sacrifice. When he makes these offerings he brings together the lights of the Arka and the horse sacrifice. The man for whom this is done at the fire has performed both rites. In the beginning all this was water, one flood. Prajāpati saw the first layer and laid it down. It became this earth. Viśvakarman said to him, “Let me join you.” “There is no room here,”
 
 ### Explanation
 
@@ -4721,7 +4723,7 @@ Unites the *Agnicayana* and *Aśvamedha* under the title *Arkāśvamedhin*, then
 
 ### Meaning
 
-...he said. He beheld this second layer and laid it down—that became the midspace (*antarikṣam*). That Sacrifice (*Yajña*) said to Prajāpati, "Let me come unto you!" "There is no room here!" he said. He [Sacrifice] said to Viśvakarman, "Let me come unto you!" "With what will you come unto me?" "With the *Diśyā* (quarter-bricks)!" he said; he came unto him with the *Diśyās*; those he laid down—those became the quarters...
+he replied. Viśvakarman saw the second layer and laid it down. It became the middle air. Sacrifice said to Prajāpati, “Let me join you.” “There is no room here,” he replied. Sacrifice said to Viśvakarman, “Let me join you.” “What will you bring when you join me?” “The bricks of the quarters,” he said. With those bricks he joined him. He laid them down and they became the quarters.
 
 ### Explanation
 
@@ -4731,7 +4733,7 @@ Prajāpati lays Layer 2 (Midspace), and Sacrifice joins Viśvakarman via the *Di
 
 ### Meaning
 
-...That Parameṣṭhin said to Prajāpati, "Let me come unto you!" "There is no room here!" he said; he said to Viśvakarman and Sacrifice, "Let me come unto you two!" "There is no room here!" the two said. He beheld this third layer and laid it down—that became yonder [heaven]. That Aditya (Sun) said to Prajāpati, "Let me come...
+Parameṣṭhin said to Prajāpati, “Let me join you.” “There is no room here,” he replied. He asked Viśvakarman and Sacrifice, “Let me join you both.” “There is no room here,” they replied. He saw the third layer and laid it down. It became yonder sky. The sun said to Prajāpati, “Let me join you.”
 
 ### Explanation
 
@@ -4741,7 +4743,7 @@ Parameṣṭhin, refused by the earlier deities, creates Layer 3 (Heaven); then 
 
 ### Meaning
 
-...unto you!" "There is no room here!" he said; he said to Viśvakarman and Sacrifice, "Let me come unto you two!" "There is no room here!" the two said. He said to Parameṣṭhin, "Let me come unto you!" "With what will you come unto me?" "With the *Lokampṛṇā* ('space-filling' brick)!" he said; he came unto him with the *Lokampṛṇā*—therefore the *Lokampṛṇā* is unstale (*ayātayāmnī*), for unstale is yonder...
+“There is no room here,” he replied. The sun said to Viśvakarman and Sacrifice, “Let me join you both.” “There is no room here,” they replied. He said to Parameṣṭhin, “Let me join you.” “What will you bring when you join me?” “The space-filling brick,” he said. With that brick he joined him. That is why the space-filling brick never loses its power, for neither does yonder…
 
 ### Explanation
 
@@ -4751,7 +4753,7 @@ The Sun joins Parameṣṭhin via the *Lokampṛṇā* brick, accounting for why
 
 ### Meaning
 
-...sun. To them the Seers (*Ṛṣayaḥ*) said, "Let us come unto you!" "With what will you come unto us?" "With abundance (*bhūmnā*)!" they said; unto them they came with two layers—thus he became five-layered (*pañcacitīkaḥ*). Whoever knowing thus piles Agni becomes more (*bhūyān*) indeed, conquers these worlds, the gods know him, and also he attains union (*sāyujya*) with these very deities.
+…sun. The seers said to them, “Let us join you.” “What will you bring when you join us?” “Abundance,” they replied. With two layers they joined them. Thus Agni came to have five layers. Whoever knows this and builds Agni grows greater and wins these worlds. The gods know him and he comes to share the company of these very gods.
 
 ### Explanation
 
@@ -4761,7 +4763,7 @@ Closes *Anuvāka* 6: the *Ṛṣis* add Layers 4 and 5 ("abundance"), completing
 
 ### Meaning
 
-(*pṛthivīm*, *yaccha*, *yat svayamātṛṇṇā upadhāya*, *dhehi*, *ṛcā*, *agniś cinute*, and three [extra words] `|| 7 ||`.)
+The first index marked 7 gives “support the earth,” “when the naturally perforated bricks,” “having laid down,” “place,” “with a verse,” “Agni” and “he builds.” It counts three more words.
 
 ### Explanation
 
@@ -4771,17 +4773,17 @@ Traditional *koṣṭhaka* for the first part of *Prapāṭhaka* 7, *Anuvāka* 7
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 7 (part 1): A bird (*vayas*) indeed is Agni: if the fire-piler (*agnicit*) were to eat of birds, he would eat Agni himself and come to ruin. For a year let him observe the vow (*vratam*), for a vow does not exceed a year. An animal (*paśu*) indeed is this, namely Agni: truly that animal injures him who waits upon it from the front facing west; therefore it is to be waited upon from behind facing east, for non-injury to oneself. "Brilliance (*tejas*) you are, grant me brilliance! Support the earth,...
+Agni is a bird. If the man who built the fire altar ate birds, he would eat Agni himself and meet with misfortune. Let him observe the vow for a year, for the vow extends no further. Agni is an animal. An animal injures anyone who tends it from the front facing west. So one should tend it from behind facing east to avoid injury. “You are brilliance. Give me brilliance. Support the earth…
 
 ### Explanation
 
-Forbids the *agnicit* from eating fowl during the one-year *vrata* (since the altar is a bird), prescribes approaching the altar from the west facing east (behind the "animal"), and introduces three *Hiraṇyeṣṭakā* ("gold-brick") mantras after the *Svayamātṛṇṇās*.
+The source marks both this group of instructions and the next group of verses as section 7. The first treats the fire altar successively as a bird, an animal and the year.
 
 ## 5.477
 
 ### Meaning
 
-...from the earth protect me! Light (*jyotis*) you are, grant me light! Support the midspace, from the midspace protect me! Heaven (*suvar*) you are, grant me heaven! Support heaven, from heaven protect me!" he says: by these indeed these worlds are held apart—when he lays these down, [it is] for the holding apart of these worlds. Having laid the *Svayamātṛṇṇās*, he lays down the gold bricks (*hiraṇyeṣṭakāḥ*): these [three] worlds indeed are the *Svayamātṛṇṇās*, light is gold—when having laid the *Svayamātṛṇṇās*...
+…protect me from the earth. You are light. Give me light. Support the middle air. Protect me from the middle air. You are heavenly light. Give me heavenly light. Support heaven. Protect me from heaven,” he says. These bricks hold the worlds apart. He lays them down to keep the worlds apart. After laying down the naturally perforated bricks he lays down gold bricks. The naturally perforated bricks are these worlds. Gold is light. When he lays down the naturally perforated bricks…
 
 ### Explanation
 
@@ -4791,7 +4793,7 @@ Correlates the three *tejas*/*jyotis*/*suvar* gold bricks with the three *Svayam
 
 ### Meaning
 
-...he lays down the gold bricks, verily by these he makes these worlds full of light, and also by these these worlds shine forth for him. "What radiances (*rucaḥ*) of yours, O Agni, in the sun, rising, stretch over heaven with rays—with all those make us [ready] for radiance (*ruce*), for birth (*janāya*)! What radiances of yours, O gods, are in the sun, what radiances in cattle and horses—O Indra and Agni, with all those place radiance in us, O Bṛhaspati! Place radiance...
+…and follows them with gold bricks, he fills these worlds with light. Through them these worlds shine for him. “Agni, the beams of yours in the rising sun stretch across heaven with their rays. With all of them make us radiant before the people. Gods, your lights in the sun, your lights among cattle and horses, with all of these, Indra and Agni, fill us with radiance. Bṛhaspati, give us radiance…
 
 ### Explanation
 
@@ -4801,7 +4803,7 @@ Opens the famous *Ruc* ("radiance/splendor") prayer (`5.478`–`5.479`) requesti
 
 ### Meaning
 
-...among *Brāhmaṇas*, make radiance for us among kings (*rājasu*)! Radiance among *Vaiśyas* (*viśyeṣu*) and *Śūdras*, in me place radiance by radiance!" Twofold indeed go the fame (*yaśas*) and Indra-power (*indriya*) of one who has piled Agni: either to the piled Agni or to him who has sacrificed. When he offers these oblations, verily in himself he places fame and Indra-power. Truly liable to come to ruin is he who steps across while piling Agni: "That I beg of you, praising with *brahman* (*tat tvā yāmi brahmaṇā vandamānaḥ*),"—with this *Vāruṇī* stanza...
+…among Brahmins. Make us radiant among kings. Give us radiance among Vaiśyas and Śūdras. Fill me with radiance through radiance.” The fame and power of one who builds Agni can go two ways, either to Agni built up or to the man who sacrificed. When he makes these offerings he puts fame and power into himself. A man who steps on Agni while building him risks misfortune. With the verse to Varuṇa beginning “This I ask of you, paying homage with a prayer”…
 
 ### Explanation
 
@@ -4811,7 +4813,7 @@ After praying for *ruc* across *Brāhmaṇas*, kings, *Vaiśyas*, and *Śūdras*
 
 ### Meaning
 
-...let him offer: this indeed is Agni's appeasement and protection of oneself. A maker of oblations (*haviṣkṛtaḥ*) indeed is this who piles Agni: just as an oblation spills, even so he spills who, having piled Agni, approaches a woman—let him sacrifice with curds-and-whey (*āmikṣā*) to Mitra-Varuṇa: verily he attains the state of Mitra-Varuṇa, for the non-spilling of himself. Whoever knows Agni as abiding in the seasons (*ṛtusthām*), season by season comes arranging itself (*kalpamānaḥ*) for him, and he stands firm indeed. The year indeed is Agni...
+…let him make an offering. This appeases Agni and safeguards the man himself. Whoever builds Agni prepares offerings. Just as an offering spills, so does a man who has intercourse with a woman after building Agni. Let him sacrifice to Mitra and Varuṇa with curdled milk. He comes to share the nature of Mitra and Varuṇa to prevent himself from spilling. For one who knows Agni as abiding in the seasons, season after season falls into place. He stands firm. The year is Agni…
 
 ### Explanation
 
@@ -4821,7 +4823,7 @@ Offers a *Maitrāvaruṇī āmikṣā* atonement if the *agnicit* breaks contine
 
 ### Meaning
 
-...abiding in the seasons: of him spring is the head, summer the right wing, the rains the tail, autumn the left wing, winter the middle; the bright half-months (*pūrvapakṣāḥ*) are the layers (*citayaḥ*), the dark half-months (*aparapakṣāḥ*) the loose earth (*purīṣam*), the days and nights the bricks. This indeed is Agni abiding in the seasons: whoever knows thus, season by season comes arranging itself for him, and he stands firm indeed. Prajāpati indeed, desirous of supremacy (*jyaiṣṭhyakāmaḥ*), deposited this [knowledge]; thereupon indeed he attained supremacy: whoever knowing thus piles Agni attains supremacy indeed.
+…abiding in the seasons. Spring is his head, summer his right wing, the rains his tail, autumn his left wing and winter his middle. The waxing fortnights are his layers, the waning fortnights his loose earth, the days and nights his bricks. This is Agni abiding in the seasons. For one who knows this, season after season falls into place. He stands firm. Prajāpati laid Agni down desiring precedence. He gained precedence. Whoever knows this and builds Agni gains precedence.
 
 ### Explanation
 
@@ -4831,7 +4833,7 @@ Closes the first half of *Anuvāka* 7 by mapping the waxing lunar fortnights to 
 
 ### Meaning
 
-(*āgacchāt*, *tad vyānaśuḥ*, *tenemaṃ yajñaṃ no vaha suvar deveṣu gantave*, and fourteen [extra words] `|| 7 ||`.)
+The second index marked 7 gives “he shall come,” “they reached that” and “by that carry this sacrifice of ours to reach heaven among the gods.” It counts fourteen more words.
 
 ### Explanation
 
@@ -4841,7 +4843,7 @@ Traditional *koṣṭhaka* for the second section marked `|| 7 ||` (`5.483`–`5
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 7 (part 2): What has flowed together from intention (*ākūtāt*), from the heart, or from the mind, or gathered from the eye—along that go forth to the world of those who have done well (*sukṛtasya lokam*), where the ancient firstborn seers are! This, O gathering-place (*sadhastha*), I commit unto you—which treasure *Jātavedas* shall carry hither! Following after will come the lord of the sacrifice (*yajñapati*) to you there; him recognize in the highest heaven! Recognize him in the highest heaven, O gods who share the gathering-place; know his form! When he shall come...
+What flowed together from intention, from heart or mind, or was gathered from the eye, follow it to the world of good deeds, where the ancient seers, the firstborn, dwell. O gathering place, I entrust this treasure to you, the treasure Jātavedas will bring. The lord of the sacrifice will follow you here. Recognise him in the highest heaven. Recognise him in the highest heaven, gods who share that seat. Know his form. When he comes…
 
 ### Explanation
 
@@ -4851,7 +4853,7 @@ Presents the *Yad ākūtāt* *saṃcitimantra* verses (*Atharvaveda* 6.123 / *Ta
 
 ### Meaning
 
-...along the god-traveling paths, make manifest for him his sacrificed and bestowed merits (*iṣṭāpūrte*)! Stir forth together, go forward together; O Agni, make the paths god-traveling! Upon this higher gathering-place sit down, all you gods and the sacrificer! With the *prastara* grass-bunch, enclosing-stick (*paridhi*), ladle (*sruc*), altar (*vedi*), and *barhis* grass—with the *ṛc* carry this our sacrifice, to go to heaven among the gods! Whatever was sacrificed, given away, donated, and whatever sacrificial fee (*dakṣiṇā*)—that...
+…by the paths of the gods, show him his sacrifices and his works of giving. Set out together and go forward together. Agni, open the paths of the gods. Here in this higher gathering place take your seats, all you gods and the sacrificer. With the bundle of grass, the enclosing stick, the ladle, the altar, the strewn grass and the verse, carry this sacrifice of ours to reach heaven among the gods. Whatever was offered, whatever was handed over, whatever was given and whatever fee was paid…
 
 ### Explanation
 
@@ -4861,7 +4863,7 @@ Summons the gods and patron to the heavenly seat and invokes every sacrificial i
 
 ### Meaning
 
-...may Agni Vaiśvakarmaṇa place for us in heaven among the gods! By which [path] you carry a thousand, by which, O Agni, one's entire property (*sarvavedasam*)—by that carry this our sacrifice, to go to heaven among the gods! By which, O Agni, the priests (*ṛtvijaḥ*) yoked with sacrificial fees (*dakṣiṇā*) carry the sacrifice—by that carry this our sacrifice, to go to heaven among the gods! By which, O Agni, the well-doers (*sukṛtaḥ*) along the path have attained streams of honey—by that carry this our sacrifice, to go to heaven among the gods! Where streams unceasing of honey and of ghee are—there may Agni Vaiśvakarmaṇa place us in heaven among the gods!
+…may Agni of Viśvakarman place it for us in heaven among the gods. On the path by which you carry a thousand, Agni, by which you carry all a man owns, carry this sacrifice of ours to reach heaven among the gods. On the path by which the priests, yoked to the fee, carry the sacrifice, Agni, carry this sacrifice of ours to reach heaven among the gods. On the path by which those who did good reached streams of honey, Agni, carry this sacrifice of ours to reach heaven among the gods. Where the streams of honey and ghee never fail, may Agni of Viśvakarman give us our place in heaven among the gods.
 
 ### Explanation
 
@@ -4871,7 +4873,7 @@ Concludes the *Yad ākūtāt* litany with the refrain praying that Agni Vaiśvak
 
 ### Meaning
 
-(*yāni*, *agnaya ity āha*, *iṣṭakānām*, and sixteen [extra words] `|| 8 ||`.)
+The index for section 8 gives “which,” “fires,” “he says” and “of the bricks.” It counts sixteen more words.
 
 ### Explanation
 
@@ -4881,17 +4883,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 8 (`5.487`–`5.489
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 8: "What kindling-sticks are yours, O Agni, what abodes, what tongue, O *Jātavedas*, what flame; what drops (*meḍayaḥ*) are yours, O Agni, what sparks (*indavaḥ*)—with those pile yourself, knowing!" An exhausted/interrupted sacrifice (*utsannayajña*) indeed is this, namely Agni: what indeed of it is performed, and what not! Whatever the *Adhvaryu* omits while piling Agni, of his own self (*ātmanaḥ*) indeed he omits that. "What kindling-sticks are yours, O Agni, what"...
+“Your kindling sticks, Agni, your abodes, your tongue, Jātavedas, your flame, your drops of fat, Agni, and your drops of juice, with these build yourself up in full knowledge.” This building of Agni is a sacrifice that has fallen out of practice. What part of it is performed and what part left undone? Whatever the Adhvaryu leaves out of Agni as he builds, he leaves out of himself. “Your kindling sticks, Agni, your…”
 
 ### Explanation
 
-*Anuvāka* 8 introduces Agni's "self-piling" (*svayaṃciti*) mantra (*yās te agne samidhaḥ*) compensating for any priestly omissions, the directional *catasra āśāḥ* prayer at the tortoise/altar, and multicolored bricks.
+The Adhvaryu asks Agni to supply what he may have omitted. The sense of *meḍayaḥ* is uncertain. “Drops of fat” takes it as a counterpart to the liquid drops named next.
 
 ## 5.488
 
 ### Meaning
 
-..."abodes," he says: this indeed is Agni's self-piling (*svayaṃcitiḥ*)—Agni himself thereby piles Agni, and the *Adhvaryu* does not omit from his own self. "Let the four quarters (*catasra āśāḥ*) move forward; let the fires [move]; let this one, knowing, lead our sacrifice—swelling ghee, unaging, rich in heroes; *brahman* becomes the kindling-stick of the oblations!" For the heavenly world indeed this is laid down, namely the tortoise (*kūrma*): "Let the four quarters move forward; let the fires [move]," he says...
+“…abodes,” he says. In this way Agni builds himself. Agni himself builds Agni and the Adhvaryu leaves nothing out of himself. “Let the fires advance to the four quarters. Let him knowingly lead our sacrifice, swelling the ghee, ageless and rich in heroes. Sacred speech becomes the fuel for the offerings.” He lays down the tortoise to gain the heavenly world. “Let the fires advance to the four quarters,” he says.
 
 ### Explanation
 
@@ -4901,7 +4903,7 @@ Invoking Agni's *svayaṃciti* shields the priest from personal harm, while the 
 
 ### Meaning
 
-...verily thereby he recognizes the quarters; "let this one, knowing, lead our sacrifice," he says, for leading to the heavenly world; "*brahman* becomes the kindling-stick of the oblations," he says—by *brahman* indeed the gods went to the heavenly world: when he lays down [a brick] with a stanza containing "*brahman*" (*brahmaṇvatyā*), verily by *brahman* the sacrificer goes to the heavenly world. Prajāpati indeed is this, namely Agni; his form are creatures, cattle, and the meters: let him make all colors (*sarvān varṇān*) of the bricks—verily by form he secures creatures, cattle, and the meters, and also having secured him from creatures, cattle, and the meters, he piles [him].
+By this he knows the directions. “Let him knowingly lead our sacrifice,” he says, to guide it to the heavenly world. “Sacred speech becomes the fuel for the offerings,” he says. Through sacred speech the gods went to the heavenly world. When he lays it down with a verse that names sacred speech, the sacrificer goes to the heavenly world through sacred speech. Agni is Prajāpati. His forms are offspring, livestock and metres. Let him make the bricks in every colour. Through form he secures offspring, livestock and metres. He also secures Agni for offspring, livestock and metres and builds him up.
 
 ### Explanation
 
@@ -4911,7 +4913,7 @@ Closes *Anuvāka* 8: *brahmaṇvatī* bricks elevate the patron via *brahman*, a
 
 ### Meaning
 
-(*api*, *saṃyauti*, *vaiśvānaraḥ*, *yad eṣa vai*, and twenty-five [extra words] `|| 9 ||`.)
+The index for section 9 gives “also,” “he mixes,” “Vaiśvānara” and “since this one indeed.” It counts twenty-five more words.
 
 ### Explanation
 
@@ -4921,7 +4923,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 9 (`5.491`–`5.494
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 9: "In myself I seize first Agni, for increase of wealth, for good offspring, for good heroes! In myself offspring, in myself splendor I place; uninjured may we be in body, with good heroes! What Agni, O Fathers, within our hearts, immortal, has entered mortals—him in ourselves we grasp completely; may he not, abandoning us, go afar!" If the *Adhvaryu*, without having seized Agni in himself, were to pile Agni, what is his own Agni, that also...
+“First I take Agni into myself for wealth to grow, for good offspring and great valour. I place offspring in myself, radiance in myself. May we be sound in body and have valiant sons. Fathers, the immortal Agni who entered us mortals deep in our hearts, we hold him fast within ourselves. May he never abandon us and go away.” If the Adhvaryu built Agni without first taking Agni into himself, even the fire that belongs to him…
 
 ### Explanation
 
@@ -4931,7 +4933,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 9 (`5.491`–`5.494
 
 ### Meaning
 
-...he would pile for the sacrificer; truly cattle attend upon Agni—cattle would be apt to depart from him. "In myself I seize first Agni," he says: verily in himself he upholds his own Agni, and cattle do not depart from him. The theological disputants (*brahmavādinaḥ*) say: "Since earth and water are non-food (*anādyam*) for Agni, why then is Agni piled with earth and with water?" In that he mingles [the clay] with waters...
+…he would build for the sacrificer. Livestock stay close to Agni. His livestock would be liable to leave him. “First I take Agni into myself,” he says. He has kept his own fire within himself. His livestock stay with him. Those who discuss sacred knowledge ask, “If Agni cannot eat clay and water, why build him with clay and water?” When he mixes with water…
 
 ### Explanation
 
@@ -4941,7 +4943,7 @@ Poses the paradox that fire normally neither eats mud nor thrives in water, yet 
 
 ### Meaning
 
-...the waters indeed are all the deities—verily with the deities he mingles him; in that he piles with earth, this [earth] indeed is Agni Vaiśvānara—verily with Agni he piles Agni. The theological disputants say: "Since Agni is piled with earth and with waters, why then is he called 'Agni'?" In that he piles with the meters—Agni indeed are the meters—therefore he is called 'Agni'; and also this [earth] indeed is Agni Vaiśvānara—in that...
+…the waters are all the gods, so he joins Agni with the gods. When he builds with clay, this earth is Agni Vaiśvānara, so he builds Agni with Agni. Those who discuss sacred knowledge ask, “Since he is built of clay and water, why call him Agni?” He builds with metres, and the metres are fires. That is why he is called Agni. Moreover this earth is Agni Vaiśvānara. When…
 
 ### Explanation
 
@@ -4951,7 +4953,7 @@ Resolves both *brahmavādin* paradoxes: water brings all the gods into the clay,
 
 ### Meaning
 
-...he piles with earth, therefore he is called 'Agni.' He lays down gold bricks (*hiraṇyeṣṭakāḥ*): light indeed is gold—verily he places light in him; and also brilliance (*tejas*) indeed is gold—verily he places brilliance in himself. Whoever piles Agni facing all sides (*sarvatomukham*) eats food among all creatures and conquers all quarters: he lays the *Gāyatrī* in front, the *Triṣṭubh* on the south, the *Jagatī* on the west, the *Anuṣṭubh* on the north, and the *Paṅkti* in the middle—this indeed is Agni facing all sides; whoever knowing thus piles him eats food among all creatures and conquers all quarters, and also in quarter indeed he weaves quarter (*diśi diśaṃ pra vayati*), therefore quarter is woven in quarter.
+…he builds with clay, this too is why he is called Agni. He lays down gold bricks. Gold is light. He puts light into Agni. Gold is also brilliance. He puts brilliance into himself. Whoever builds Agni facing every direction eats food among all peoples and wins every quarter. He lays Gāyatrī in the east, Triṣṭubh in the south, Jagatī in the west, Anuṣṭubh in the north and Paṅkti in the middle. This is Agni facing every direction. Whoever knows this and builds him eats food among all peoples and wins every quarter. He also weaves one direction into another. That is why each direction is woven into another.
 
 ### Explanation
 
@@ -4961,7 +4963,7 @@ Closes *Anuvāka* 9 with the *Sarvatomukha* ("facing every direction") arrangeme
 
 ### Meaning
 
-(*enam*, *asya*, *annam*, *bhūyaḥ*, *asya annam bhavati* `|| 10 ||`.)
+The index for section 10 gives “him,” “his food,” “more” and “his food increases.”
 
 ### Explanation
 
@@ -4971,7 +4973,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 10 (`5.496`–`5.49
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 10: Prajāpati emitted Agni; he, emitted from him, ran forward toward the east—against him he cast the horse; he turned toward the south—against him he cast the ram (*vṛṣṇi*); he turned toward the west—against him he cast the bull (*ṛṣabha*); he turned toward the north—against him he cast the he-goat (*basta*); he ran upward—against him he cast the man (*puruṣa*). When he lays down the animal heads (*paśuśīrṣāṇi*), from every side indeed him...
+Prajāpati created Agni. As soon as he came forth from him, Agni ran east. Prajāpati threw a horse in his way. Agni turned south. He threw a ram in his way. Agni turned west. He threw a bull in his way. Agni turned north. He threw a he-goat in his way. Agni ran upward. He threw a man in his way. When the builder lays down the heads of the victims, he encloses Agni on every side…
 
 ### Explanation
 
@@ -4981,7 +4983,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 10 (`5.496`–`5.49
 
 ### Meaning
 
-...having encompassed (*avarudhya*), he piles him. These indeed are the breath-bearing, eye-possessing bricks, namely the animal heads: when he lays down the animal heads, by them indeed the sacrificer breathes in yonder world, and also by them these worlds shine forth for him. Having smeared [them] with clay (*mṛdābhilipya*) he lays them down, for purity (*medhyatvāya*). An animal indeed is this, namely Agni; food are animals; this truly is Agni, namely the animal heads. Whomever he may desire, "Less may his food...
+…and builds him up. The heads of the victims are bricks endowed with breath and sight. When he lays them down, the sacrificer breathes through them in the other world. Through them these worlds also shine for him. He coats them with clay before laying them down to make them fit for sacrifice. Agni is an animal. Animals are food. The heads of the victims are Agni. If he wishes of someone, “May his food be less,”
 
 ### Explanation
 
@@ -4991,7 +4993,7 @@ Smearing the five heads with clay purifies them, endows them with breath and sig
 
 ### Meaning
 
-...be!"—closer together (*saṃtarām*) for him let him lay the animal heads: less indeed his food becomes. Whomever he may desire, "Equal may his food be!"—in the middle [spacing] for him let him lay them: equal indeed his food becomes. Whomever he may desire, "More may his food be!"—at the ends having pushed them wide apart (*vyudūhya*) for him let him lay them: from the very ends he secures food for him, and more his food becomes.
+let him lay the heads closer together for that man. His food diminishes. If he wishes, “May his food stay the same,” let him lay them in the middle. His food stays the same. If he wishes, “May his food increase,” let him spread them apart and lay them at the edges. He secures food for him from the very edges and his food increases.
 
 ### Explanation
 
@@ -5001,7 +5003,7 @@ Closes *Anuvāka* 10: clustering the heads tightly shrinks food, medium spacing 
 
 ### Meaning
 
-(*stegān*, and twenty-two [extra words] `|| 11 ||`.)
+The index for section 11 gives “the stegas” and counts twenty-two words.
 
 ### Explanation
 
@@ -5011,17 +5013,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 11 (`5.500`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 11: [We gratify/assign] the *stegas* (plowshares/borers) with the fangs/tusks (*daṃṣṭrābhyām*), frogs (*maṇḍūkān*) with the back-teeth/molars (*jambhyebhyaḥ*), food (*ādakām*) with the chewing (*khādena*), vigor (*ūrjam*) with the saliva/juice (*saṃsūdena*), the wilderness (*araṇyam*) with the molar-jaw (*jāmbīlena*), clay (*mṛdam*) with the gums/sockets (*barsvebhiḥ*), pebbles (*śarkarāḥ*) with the teeth (*śarkarābhiḥ* / gravel?), *avakā* moss with *avakā*-like [bits], gravel with the palate/protrusion (*utsādena*), the tongue (*jihvām*) with the neigh/cry (*avakrandena*), the palate (*tālum*) [with...], Sarasvatī with the tip of the tongue (*jihvāgreṇa*).
+The stegas with the two fangs, frogs with the molars, food with chewing, nourishment with the moisture of the mouth, the wilderness with the jaw, clay with the gums, waterweed with the little stones, gravel with the water plants, the tongue with the raised part, the palate with the cry, Sarasvatī with the tip of the tongue.
 
 ### Explanation
 
-*Anuvāka* 11 opens the grand *Aśvamedha* anatomical homologization (*Aśvāṅga-devatā* list, `5.499`–`5.524`, parallel to *Vājasaneyi Saṃhitā* 25.1–9): spoken while pouring libations or touching parts of the sacrificial horse, it identifies every organ, bone, tissue, and fluid of the steed—here starting with its mouth, teeth, gums, and tongue—with cosmic elements, waters, plants, and deities.
+The next sections pair parts of the sacrificial horse with creatures, deities and features of the world. The verb is left unstated. The identity of the *stegas* and the exact parts denoted by several terms for the mouth are uncertain. The two phrases about waterweed and gravel reverse the pairing.
 
 ## 5.501
 
 ### Meaning
 
-(*vājam*, and twenty-five [extra words] `|| 12 ||`.)
+The index for section 12 gives “strength” and counts twenty-five words.
 
 ### Explanation
 
@@ -5031,17 +5033,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 12 (`5.502`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 12: *Vāja* (strength/food) with the two jaws (*hanūbhyām*), the Waters with the mouth (*āsyena*), the Ādityas with the beard/whiskers (*śmaśrubhiḥ*), the *upayāma* scoop with the lower lip, *sat* (being) with the upper lip, the midspace-openness (*antareṇa anūkāśam*) with the light (*prakāśena*), the outer sky (*bāhya*) with the nostril-cavity/passage (*nirbādhena*?), Sūrya and Agni with the two eyes, the two lightnings with the pupils (*kanānakābhyām*), the thunderbolt (*aśanim*) with the brain (*mastiṣkeṇa*), strength (*balam*) with the marrow (*majjabhiḥ*).
+Strength with the jaws, the waters with the mouth, the Ādityas with the whiskers, the support with the lower lip, being with the upper lip, inner space with the inner part, outer space with the opening, thunder with pressure, Sun and Agni with the eyes, two flashes of lightning with the pupils, the thunderbolt with the brain, strength with the marrow.
 
 ### Explanation
 
-Assigns the horse's jaws, lips, whiskers, eyes, pupils, brain, and marrow to *Vāja*, Waters, Ādityas, Sūrya-Agni, lightning, thunderbolt, and strength.
+The eyes, pupils and brain are paired in turn with the two gods, lightning and the thunderbolt. The expressions for inner and outer space and the word *nirbādha*, rendered “pressure,” are difficult to identify with particular parts of the head.
 
 ## 5.503
 
 ### Meaning
 
-(*kūrmān*, and twenty-three [extra words] `|| 13 ||`.)
+The index for section 13 gives “tortoises” and counts twenty-three words.
 
 ### Explanation
 
@@ -5051,17 +5053,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 13 (`5.504`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 13: Tortoises (*kūrmān*) with the hooves (*śaphaiḥ*) [and pasterns (*acchalābhiḥ*)], partridges (*kapiñjalān*) with the fetlocks (*kuṣṭhikābhiḥ*—plus *sāma*?), swiftness (*javam*) with the shanks (*jaṅghābhiḥ*), health (*agadam*) with the knees (*jānubhyām*), vigor (*vīryam*) with the knee-hollows (*kuhābhyām*), fear (*bhayam*) with the trembling joints (*pracālābhyām*), hidden recesses (*guhā*) with the armpits (*upapakṣābhyām*), the Aśvins with the shoulders (*aṃsābhyām*), Aditi with the head (*śīrṣṇā*), Nirṛti with the bald/front head (*nirjālmakena śīrṣṇā*).
+Tortoises with the hooves, partridges with the pasterns, the Sāman chant with the fetlocks, speed with the shanks, health with the knees, vigour with the two hollows, fear with the two moving joints, hidden places with the armpits, the Aśvins with the shoulders, Aditi with the head and Nirṛti with the head stripped bare.
 
 ### Explanation
 
-Maps the horse's legs, hooves, knees, armpits, shoulders, and skull onto tortoises, birds, speed, health, the Aśvins, Aditi, and Nirṛti.
+The list moves from the hooves to the head. The positions of the pasterns, fetlocks and paired hollows in this sequence guide the translation of the less familiar terms for parts of the legs.
 
 ## 5.505
 
 ### Meaning
 
-(*yoktram*, and twenty-one [extra words] `|| 14 ||`.)
+The index for section 14 gives “the yoke strap” and counts twenty-one words.
 
 ### Explanation
 
@@ -5071,17 +5073,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 14 (`5.506`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 14: The yoke-thong (*yoktram*) with the throat-tendons (*gṛdhrābhiḥ*), the yoke (*yugam*) with the curved neck (*ānatena*), thought (*cittam*) with the nape-tendons (*manyābhiḥ*), loud cries (*saṃkrośān*) with the breaths (*prāṇaiḥ*), brightness (*prakāśena*) the skin (*tvacam*), darkness/far-sight (*parākāśena*) the inner [hide] (*antarām*), gnats/flies (*maśakān*) with the hairs (*keśaiḥ*), Indra with the fair-working shoulder/withers (*svapasā vahena*), Bṛhaspati with the bird-perch/saddle-seat (*śakunisādena*), the chariot (*ratham*) with the neck-nape (*uṣṇihābhiḥ*).
+The yoke strap with the throat tendons, the yoke with the bend of the neck, thought with the neck muscles, cries with the breaths, skin with the exposed part, inner skin with the hidden part, gnats with the hairs, Indra with the well-shaped part that bears the load, Bṛhaspati with the place where a bird perches and the chariot with the tendons at the nape.
 
 ### Explanation
 
-Homologizes the horse's neck, tendons, skin, mane/hair, withers, and back with chariot gear, thought, insects, Indra, and Bṛhaspati.
+The strap and yoke are paired with the neck that carries them. The two terms for the surfaces of the skin, *prakāśa* and *parākāśa*, are taken here as contrasting the exposed and concealed parts.
 
 ## 5.507
 
 ### Meaning
 
-(`|| 15 ||`.)
+Section 15.
 
 ### Explanation
 
@@ -5091,17 +5093,17 @@ Standalone *anuvāka* header/marker (`15`) in the Wikisource edition preceding `
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 15: Mitra and Varuṇa with the two hips (*śroṇībhyām*), Indra and Agni with the two loin-tufts (*śikhaṇḍābhyām*), Indra and Bṛhaspati with the two thighs (*ūrubhyām*), Indra and Viṣṇu with the two knees/shins (*aṣṭhīvadbhyām*), Savitṛ with the tail (*pucchena*), the Gandharvas with the penis (*śepena*), the Apsarases with the testicles (*muṣkābhyām*), Pavamāna (the purifying wind) with the anus (*pāyunā*), the strainer (*pavitram*) with the urine-passages (*potrābhyām*), advancing (*ākramaṇam*) with the hocks (*sthūrābhyām*), retreating (*pratikramaṇam*) with the pastern-hollows (*kuṣṭhābhyām*).
+Mitra and Varuṇa with the hips, Indra and Agni with the two tufts, Indra and Bṛhaspati with the thighs, Indra and Viṣṇu with the knees, Savitṛ with the tail, the Gandharvas with the penis, the Apsarases with the testicles, the purifier with the anus, the strainer with the two filtering parts, stepping forward with the hocks and stepping back with the hollows of the pasterns.
 
 ### Explanation
 
-Assigns the horse's hindquarters, thighs, tail, generative and excretory organs, and hind leg joints to dual deities (Mitra-Varuṇa, Indra-Agni, Indra-Bṛhaspati, Indra-Viṣṇu), Savitṛ, Gandharvas, Apsarases, and Pavamāna.
+The paired gods are assigned to paired parts of the horse. The translation retains the link between purification and straining. The precise anatomy meant by *potrābhyām* is uncertain.
 
 ## 5.509
 
 ### Meaning
 
-(*mitrāvaruṇau*, *indrasya*, and twenty-two each [`22`, `22`] `|| 16 ||`.)
+The indexes for sections 15 and 16 give “Mitra and Varuṇa” and “Indra’s,” with twenty-two words each.
 
 ### Explanation
 
@@ -5111,17 +5113,17 @@ Combined *koṣṭhaka* for *Anuvākas* 15–16 (`5.508`–`5.510`), listing *mi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 16: Indra's is the chest (*kroḍaḥ*), Aditi's the flank (*pājasyam*), of the Quarters the collar-bones (*jatravaḥ*), thunderclouds (*jīmūtān*) with the heart-lumps (*hṛdayaupaśābhyām*), the midspace with the pericardium (*puritatā*), the sky (*nabhaḥ*) with the belly-fat (*udaryeṇa*), Indrāṇī with the spleen (*plīhnā*), anthills (*valmīkān*) with the lungs (*klomnā*), mountains (*girīn*) with the kidneys/viscera (*plāśibhiḥ*), the ocean (*samudram*) with the belly (*udareṇa*), Vaiśvānara with the ash/feces (*bhasmanā*).
+The chest belongs to Indra, the flank to Aditi and the collarbones to the quarters. Rain clouds with the two appendages of the heart, the middle air with the membrane around the heart, the sky with the belly tissue, Indrāṇī with the spleen, anthills with the lung, mountains with the internal lobes, the ocean with the belly and Vaiśvānara with ash.
 
 ### Explanation
 
-Maps the horse's thoracic and abdominal organs (chest, flanks, heart, pericardium, spleen, lungs, viscera, stomach) onto Indra, Aditi, the Quarters, clouds, sky, Indrāṇī, anthills, mountains, ocean, and Vaiśvānara.
+The first three assignments name the owners of the parts. The list then returns to pairs joined by “with.” The identification of the internal parts, particularly *kloman* and *plāśi*, is tentative.
 
 ## 5.511
 
 ### Meaning
 
-(*pūṣṇaḥ*, and twenty-four [extra words] `|| 17 ||`.)
+The index for section 17 gives “Pūṣan’s” and counts twenty-four words.
 
 ### Explanation
 
@@ -5131,7 +5133,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 17 (`5.512`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 17: Pūṣan's is the rectum (*vaniṣṭhuḥ*), the blind serpent's (*andhāheḥ*) the large intestine (*sthūragudā*), serpents (*sarpān*) with the entrails (*gudābhiḥ*), the Seasons with the ribs (*pṛṣṭībhiḥ*), Heaven (*divam*) with the back (*pṛṣṭhena*); of the Vasus the first backbone-joint (*kīkasā*), of the Rudras the second, of the Ādityas the third, of the Aṅgirases the fourth, of the Sādhyas the fifth, of the All-Gods the sixth.
+The rectum belongs to Pūṣan and the large intestine to the blind snake. Serpents with the intestines, the seasons with the ribs and heaven with the back. The first vertebra belongs to the Vasus, the second to the Rudras, the third to the Ādityas, the fourth to the Aṅgirases, the fifth to the Sādhyas and the sixth to all the gods.
 
 ### Explanation
 
@@ -5141,7 +5143,7 @@ Assigns the digestive tract to Pūṣan and serpents, the ribs and spine to the 
 
 ### Meaning
 
-(*ojaḥ*, and twenty [extra words] `|| 18 ||`.)
+The index for section 18 gives “might” and counts twenty words.
 
 ### Explanation
 
@@ -5151,7 +5153,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 18 (`5.514`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 18: Vigor (*ojaḥ*) with the neck-bones (*grīvābhiḥ*), Nirṛti with the bones (*asthabhiḥ*), Indra with the fair-working shoulder (*svapasā vahena*); Rudra's is the movable shoulder-joint (*vicalaḥ skandhaḥ*), Day and Night's the second, the Half-months' the third, the Months' the fourth, the Seasons' the fifth, the Year's the sixth.
+Might with the neck bones, Nirṛti with the bones and Indra with the well-shaped part that bears the load. The movable shoulder joint belongs to Rudra, the second to day and night, the third to the half-months, the fourth to the months, the fifth to the seasons and the sixth to the year.
 
 ### Explanation
 
@@ -5161,7 +5163,7 @@ Continues the vertebral/shoulder series, linking the neck-bones to *ojas*, bones
 
 ### Meaning
 
-(*ānandam*, and sixteen [extra words] `|| 19 ||`.)
+The index for section 19 gives “joy” and counts sixteen words.
 
 ### Explanation
 
@@ -5171,17 +5173,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 19 (`5.516`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 19: Joy (*ānandam*) with the joy-organ/penis (*nandathunā*), desire (*kāmam*) with the wish-parts/hips (*pratyāsābhyām*), fear (*bhayam*) with the cold/thigh-muscles (*śitīmabhyām*), command (*praśiṣam*) with the fore-legs (*praśāsābhyām*), Sun and Moon with the two kidneys (*vṛkyābhyām*), Śyāma and Śabala (Yama's two hounds) with the two kidneys/loin-muscles (*matasnābhyām*), dawn-break (*vyuṣṭim*) with form (*rūpeṇa*), sunset (*nimruktim*) with formlessness (*arūpeṇa*).
+Joy with the organ of delight, desire with the hips, fear with the thigh muscles, command with the forelegs, sun and moon with the kidneys, Śyāma and Śabala with the loin muscles, daybreak with visible form and sunset with the loss of form.
 
 ### Explanation
 
-Pairs internal organs and emotions—kidneys with Sun and Moon, loin-muscles with Yama's two dogs Śyāma and Śabala, and beauty/formlessness with dawn and dusk.
+The sun and moon and the two dogs Śyāma and Śabala are paired with parts of the body. The terms rendered “hips,” “thigh muscles” and “forelegs” are uncertain. The last pair describes how shapes emerge at dawn and disappear at sunset.
 
 ## 5.517
 
 ### Meaning
 
-(*ahaḥ*, and twenty-eight [extra words] `|| 20 ||`.)
+The index for section 20 gives “day” and counts twenty-eight words.
 
 ### Explanation
 
@@ -5191,7 +5193,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 20 (`5.518`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 20: Day (*ahaḥ*) with the flesh (*māṃsena*), Night (*rātrim*) with the fat (*pīvasā*), Waters with the broth (*yūṣeṇa*), ghee with the juice/gravy (*rasena*), ice/frost (*śyām*) with the marrow-fat (*vasayā*), hail (*hrādunim*) with the eye-rheum (*dūṣīkābhiḥ*), frost-drops (*pṛṣvān*) with tears (*aśrubhiḥ*), Heaven (*divam*) with form (*rūpeṇa*), *Nakṣatras* with reflection (*pratirūpeṇa*), Earth (*pṛthivīm*) with the hide (*carmaṇā*), outer skin (*chavīm*) with outer skin (*chavyā*). To the brought-near (*upākṛtāya*) *svāhā*, to the seized (*ālabdhāya*) *svāhā*, to the offered (*hutāya*) *svāhā*!
+Day with the flesh, night with fat, the waters with broth, ghee with gravy, frost with the fatty tissue, hail with the discharge from the eyes, droplets with tears, heaven with form, the stars with its reflection, earth with the hide and the outer skin with the outer skin. To the victim brought near, svāhā! To the victim seized, svāhā! To the victim offered, svāhā!
 
 ### Explanation
 
@@ -5201,7 +5203,7 @@ Maps flesh, fat, broth, tears, and hide onto day, night, waters, hail, stars, an
 
 ### Meaning
 
-(*agneḥ*, and twenty-nine [extra words] `|| 21 ||`.)
+The index for section 21 gives “Agni’s” and counts twenty-nine words.
 
 ### Explanation
 
@@ -5211,7 +5213,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 21 (`5.520`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 21: Agni's is the first rib (*pakṣatiḥ*), Sarasvatī's the lower-rib (*nipakṣatiḥ*), Soma's the third, the Waters' the fourth, the Plants' the fifth, the Year's the sixth, the Maruts' the seventh, Bṛhaspati's the eighth, Mitra's the ninth, Varuṇa's the tenth, Indra's the eleventh, the All-Gods' the twelfth; Heaven and Earth's are the flanks (*pārśve*), Yama's the flank-bottom/shoulder-blade (*pāṭūraḥ*).
+The first rib belongs to Agni, the next to Sarasvatī, the third to Soma, the fourth to the waters, the fifth to the plants, the sixth to the year, the seventh to the Maruts, the eighth to Bṛhaspati, the ninth to Mitra, the tenth to Varuṇa, the eleventh to Indra and the twelfth to all the gods. The flank belongs to Heaven and Earth and the part below the ribs to Yama.
 
 ### Explanation
 
@@ -5221,7 +5223,7 @@ Assigns the twelve ribs on one side of the horse sequentially to twelve deities 
 
 ### Meaning
 
-(*vāyoḥ*, and twenty-eight [extra words] `|| 22 ||`.)
+The index for section 22 gives “Vāyu’s” and counts twenty-eight words.
 
 ### Explanation
 
@@ -5231,17 +5233,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 22 (`5.522`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 22: Vāyu's is the first rib (*pakṣatiḥ*), Sarasvat's the lower-rib (*nipakṣatiḥ*), the Moon's the third, the *Nakṣatras*' the fourth, Savitṛ's the fifth, Rudra's the sixth, the Serpents' the seventh, Aryaman's the eighth, Tvaṣṭṛ's the ninth, Dhātṛ's the tenth, Indrāṇī's the eleventh, Aditi's the twelfth; Heaven and Earth's are the flanks (*pārśve*), Yamī's the flank-bottom (*pāṭūraḥ*).
+The first rib belongs to Vāyu, the next to Sarasvant, the third to the moon, the fourth to the constellations, the fifth to Savitṛ, the sixth to Rudra, the seventh to the serpents, the eighth to Aryaman, the ninth to Tvaṣṭṛ, the tenth to Dhātṛ, the eleventh to Indrāṇī and the twelfth to Aditi. The flank belongs to Heaven and Earth and the part below the ribs to Yamī.
 
 ### Explanation
 
-Assigns the twelve ribs on the opposite side of the horse to a complementary twelvefold series (Vāyu through Aditi), ending with Yamī balancing Yama on the other side.
+Each of the two lists assigns twelve ribs. Both give the flank to Heaven and Earth. They differ in the last assignment, Yama in the first and Yamī in the second. The location of the *pāṭūra* below the ribs is tentative.
 
 ## 5.523
 
 ### Meaning
 
-(*panthām*, and twenty-two [extra words] `|| 23 ||`.)
+The index for section 23 gives “the path” and counts twenty-two words.
 
 ### Explanation
 
@@ -5251,17 +5253,17 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 23 (`5.524`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 23: The path (*panthām*) with the two backbone-sinews (*anūvṛgbhyām*), continuity (*saṃtatim*) with the two neck-tendons (*snāvanyābhyām*), parrots (*śukān*) with the bile (*pittena*), jaundice (*harimāṇam*) with the liver (*yaknā*), *halīkṣṇa*-worms/lions with the foul wind (*pāpavātena*), grubs (*kūśmān*) with the dung (*śakabhiḥ*), worms (*śavartān*) with the undigested stomach-contents (*ūvadhyena*), dogs (*śunaḥ*) with the cutting-up (*viśasanena*), serpents with the smell of blood (*lohitagandhena*), birds with the smell of cooked meat (*pakvagandhena*), ants (*pipīlikāḥ*) with the leftover scraps (*praśādena*).
+The path with the two spinal tendons, continuity with the two sinews, parrots with bile, jaundice with the liver, the halīkṣṇas with foul wind, grubs with dung, worms with undigested matter, dogs with the cutting up, snakes with the smell of blood, birds with the smell of cooked meat and ants with the scraps.
 
 ### Explanation
 
-Completes the *Aśvāṅga-devatā* list by assigning the horse's sinews, bile, liver, dung, stomach contents, and the very scents of raw blood, roast meat, and scraps to birds, scavengers, dogs, snakes, and ants.
+The last pairings concern the creatures drawn to the sacrifice by smells and scraps. The identity of the *halīkṣṇas* is uncertain. The names *kūśma* and *śavarta* are taken here as kinds of grubs and worms.
 
 ## 5.525
 
 ### Meaning
 
-(*kramaiḥ*, and eighteen [extra words] `|| 24 ||`.)
+The index for section 24 gives “with strides” and counts eighteen words.
 
 ### Explanation
 
@@ -5271,7 +5273,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 24 (`5.526`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 24: With strides the steed has stridden across, in concord with all the gods fit for sacrifice! As such, lead us to the world of good action (*sukṛtasya lokam*); of you as such may we rejoice in *svadhā* (own-power/nourishment)!
+With his strides the steed has crossed over in accord with all the gods worthy of sacrifice. Lead us to the world of good deeds. May we rejoice in your own power.
 
 ### Explanation
 
@@ -5281,7 +5283,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 24 (`5.526`), listi
 
 ### Meaning
 
-(*dyauḥ*, and twenty-five [extra words] `|| 25 ||`.)
+The index for section 25 gives “heaven” and counts twenty-five words.
 
 ### Explanation
 
@@ -5291,7 +5293,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 25 (`5.528`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 25: Heaven is your back, earth your gathering-place, midspace your self (*ātmā*), the ocean your womb (*yoniḥ*); the sun is your eye, the wind your breath (*prāṇaḥ*), the moon your ear (*śrotram*); the months and half-months are your joints (*parvāṇi*), the seasons your limbs (*aṅgāni*), the year your greatness (*mahimā*)!
+Heaven is your back, earth your gathering place, the middle air your self and the ocean your womb. The sun is your eye, the wind your breath and the moon your ear. The months and half-months are your joints, the seasons your limbs and the year your greatness.
 
 ### Explanation
 
@@ -5301,7 +5303,7 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 25 (`5.528`), listi
 
 ### Meaning
 
-(*yasmin*, and eight [extra words] `|| 26 ||`.)
+The index for section 26 gives “in which” and counts eight more words.
 
 ### Explanation
 
@@ -5311,11 +5313,11 @@ Traditional *koṣṭhaka* for *Prapāṭhaka* 7, *Anuvāka* 26 (`5.530`), listi
 
 ### Meaning
 
-*Prapāṭhaka* 7, *Anuvāka* 26: Agni was the animal (*paśuḥ*); with him they sacrificed—he conquered this world in which Agni is: that is your world, that you shall conquer; now sniff (*ava jighra*)! Vāyu was the animal; with him they sacrificed—he conquered this world in which Vāyu is: that is your world—therefore I shall shut you out [or keep you away], if you do not sniff! Āditya (the Sun) was the animal; with him they sacrificed—he conquered this world in which Āditya is: that is your world, that you shall conquer, if you sniff!
+Agni was the victim. With him they sacrificed. He won this world in which Agni dwells. That is your world. You will win it. Now sniff. Vāyu was the victim. With him they sacrificed. He won this world in which Vāyu dwells. That is your world. I shall shut you out of it if you do not sniff. The sun was the victim. With him they sacrificed. He won this world in which the sun dwells. That is your world. You will win it if you sniff.
 
 ### Explanation
 
-Closes *Anuvāka* 26 and *Kāṇḍa* 5 with the threefold *avajighra* ("sniffing") formula spoken over the *Aśvamedha* sacrificial animal (or *aśva*/*puroḍāśa*): Agni, Vāyu, and Āditya once served as primordial victims to win earth, midspace, and heaven, and the horse's sniffing of the oblation seals the sacrificer's conquest of all three worlds.
+The speaker addresses the sacrificial animal three times. After the first promise comes a command to sniff. The second address threatens exclusion from Vāyu’s world. The third makes winning the sun’s world depend on sniffing.
 
 ## Sources
 

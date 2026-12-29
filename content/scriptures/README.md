@@ -76,6 +76,8 @@ Routes and progress records use a continuous chapter number. Keep these identifi
 
 To extend an approved excerpt, copy it to `content/drafts/articles/` with the same filename and use `draftThroughVerse` in that copy. The normal reader keeps the approved excerpt while English dev mode shows the longer draft. Localized releases must match the approved source range.
 
+The complete Adi Parva (1.1.1–1.260.21) contains 11,076 original English readings, explanations and passage-specific word glosses. The translation keeps the twelve-month term in 1.232–234, the wedding before the public departure in 1.242–243, and the different accounts of Arjuna’s intentions at 1.244.10 and 1.244.16. The duration of the Khandava fire is fifteen days at 1.254.46 and twenty-one at 1.260.15. The notes identify the break in Agni’s reply at 1.258.21 and tentative readings in the damaged last two chapters.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

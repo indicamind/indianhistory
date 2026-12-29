@@ -44,6 +44,8 @@ The [Taittirīya Saṃhitā](taittiriya-samhita.json) includes mnemonic indexes 
 
 [Book 2](../articles/taittiriya-samhita-chapter-02.md) has 19,532 individual meanings for 11,304 written forms in all 466 entries. Read 2.372–373 together for the dispute between Speech and Mind. In 2.405, *agatam* means that the cooked offering has yet to reach the gods. The notes at 2.60 and 2.150 discuss the animal called *vaḍaba* and the cloth given as a fee.
 
+[Book 3](../articles/taittiriya-samhita-chapter-03.md) has 11,110 individual meanings for 7,309 written forms in all 266 entries. The warning about the household spans 3.102–103. The note on 3.103 explains the uncertain wording. In 3.233, the middle prayer pairs *varcas* (splendour) with *vacasvī* (eloquent).
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

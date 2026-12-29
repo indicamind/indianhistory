@@ -44,7 +44,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
 - [x] Complete the [Ādi Parva](/scriptures/mahabharata/1?lang=en) in English with individual word meanings, 1.1.1–1.260.21. Its 11,076 passages end with [Agni’s farewell to Krishna and Arjuna](/scriptures/mahabharata/260?lang=en).
-- [ ] **Resume at 2.1.1.** Chapter 261 contains 31 passages. Check the description of Nārada and his learning in 1.228.13–19 and 1.228.29–31, the division across 1.229.21–22, the sounds at 1.229.32 and the readings in 1.230.3 and 1.230.19. See the wording of the gift list at 1.226.24, the villages at 1.227.22, the fortifications at 1.227.63–64, the terraces at 1.227.76 and the form Keśa at 1.227.90. Check the transpositions at 1.220.20 and 1.222.5, the broken forms at 1.221.5 and 1.221.10, the stray mark at 1.223.14 and the readings in Vidura’s speech at 1.225.21 and 1.225.25. See the notes on the spies at 1.217.1, the fighting at 1.218.14, 1.218.18 and 1.218.45–49, the pledge at 1.218.63 and the genealogy at 1.219.25. See the broken commands and short fragments in 1.214.24–27 and 1.214.32–33 and the change from singular to plural in 1.215.2–4. See the damaged epithet at 1.211.15 and the readings at 1.212.9, 1.212.17, 1.212.19 and 1.212.22–25. Check the damaged command at 1.200.60, Yudhiṣṭhira’s reappearance at 1.205.37, the fragment at 1.208.7 and the materials named at 1.208.28. See the damaged ending of the Sun’s offer at 1.189.27, the list of peoples at 1.191.38–40, the whip at 1.192.17, the change to a plural subject at 1.197.16 and the unexpected negative at 1.198.17. Compare the accounts of the arrival at 1.178.24–30 and the times of night at 1.186.3 and 1.186.8. See the notes on 1.178.28, 1.181.56, 1.182.22, 1.186.55 and the implied negative at 1.187.10. Preserve the differing accounts of the length of the stay and the change of town name from Ekacakrā to Vetrakīya in chapter 177. See the conjecture of Karṇa for *varṇasya* at 1.169.20 and the notes at 1.167.15, 1.168.44, 1.172.22, 1.176.7 and 1.177.80. Preserve the different accounts of the Niṣāda woman at 1.154.10, 1.160.9 and 1.162.9. Compare the timing of the fire at 1.162.68 with the earlier escape narrative. Compare the repeated appeal at 1.152.33 and 1.154.40 and check the irregular readings in Drupada’s sacrifice in chapter 149. Preserve the contrast between Droṇa’s refusal and his address to Ekalavya at 1.142.41–42. Check the weapon display at 1.145.20 and the cattle count at 1.146.40. See the notes on the chronology in chapter 134 and the differing accounts of the cremation and the attacks on Bhīma. Check the counts in chapters 124 and 126 and possible divisions between names and epithets in chapter 131. The last line of 1.111.9 repeats Ambā’s appeal at 1.110.11. Check the gaps at 1.84.22 and 1.110.8 and the different family relationships at 1.88.2 and 1.88.18 against a second Sanskrit witness. The notes at 1.98.67–68 and 1.101.40 also flag gaps or differences in the genealogies. Check the obscure lines about Māṇḍavya at 1.117.7, the conflicting accounts of Dhṛtarāṣṭra’s kingship at 1.118.21 and 1.118.30, the names in 1.119.23–24 and Pāṇḍu’s parentage at 1.122.43.
+- [x] Continue the Mahābhārata through [Sabhā Parva 28](/scriptures/mahabharata/288?lang=en), 2.28.29, in English with individual word meanings.
+- [ ] **Resume at 2.29.1.** Chapter 289 contains 80 passages.
 - [ ] Continue the original English translation through parvas 2–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
@@ -52,7 +53,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
 | 1. Ādi | 260 | — | 1.1.1–1.260.21 |
-| 2. Sabhā | 103 | — | Pending |
+| 2. Sabhā | 103 | — | 2.1.1–2.28.29 |
 | 3. Āraṇyaka | 315 | — | Pending |
 | 4. Virāṭa | 78 | — | Pending |
 | 5. Udyoga | 196 | — | Pending |
@@ -69,6 +70,35 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 16. Mausala | 9 | — | Pending |
 | 17. Mahāprasthānika | 3 | — | Pending |
 | 18. Svargārohaṇa | 6 | — | Pending |
+
+<details>
+<summary>Ādi Parva readings to check against a second Sanskrit witness</summary>
+
+- Check the gaps at 1.84.22 and 1.110.8 and the different family relationships at 1.88.2 and 1.88.18 against a second Sanskrit witness.
+- The notes at 1.98.67–68 and 1.101.40 also flag gaps or differences in the genealogies.
+- The last line of 1.111.9 repeats Ambā’s appeal at 1.110.11.
+- Check the obscure lines about Māṇḍavya at 1.117.7, the conflicting accounts of Dhṛtarāṣṭra’s kingship at 1.118.21 and 1.118.30, the names in 1.119.23–24 and Pāṇḍu’s parentage at 1.122.43.
+- Check the counts in chapters 124 and 126 and possible divisions between names and epithets in chapter 131.
+- See the notes on the chronology in chapter 134 and the differing accounts of the cremation and the attacks on Bhīma.
+- Preserve the contrast between Droṇa’s refusal and his address to Ekalavya at 1.142.41–42.
+- Check the weapon display at 1.145.20 and the cattle count at 1.146.40.
+- Compare the repeated appeal at 1.152.33 and 1.154.40 and check the irregular readings in Drupada’s sacrifice in chapter 149.
+- Preserve the different accounts of the Niṣāda woman at 1.154.10, 1.160.9 and 1.162.9.
+- Compare the timing of the fire at 1.162.68 with the earlier escape narrative.
+- See the conjecture of Karṇa for *varṇasya* at 1.169.20 and the notes at 1.167.15, 1.168.44, 1.172.22, 1.176.7 and 1.177.80.
+- Preserve the differing accounts of the length of the stay and the change of town name from Ekacakrā to Vetrakīya in chapter 177.
+- Compare the accounts of the arrival at 1.178.24–30 and the times of night at 1.186.3 and 1.186.8.
+- See the notes on 1.178.28, 1.181.56, 1.182.22, 1.186.55 and the implied negative at 1.187.10.
+- See the damaged ending of the Sun’s offer at 1.189.27, the list of peoples at 1.191.38–40, the whip at 1.192.17, the change to a plural subject at 1.197.16 and the unexpected negative at 1.198.17.
+- Check the damaged command at 1.200.60, Yudhiṣṭhira’s reappearance at 1.205.37, the fragment at 1.208.7 and the materials named at 1.208.28.
+- See the damaged epithet at 1.211.15 and the readings at 1.212.9, 1.212.17, 1.212.19 and 1.212.22–25.
+- See the broken commands and short fragments in 1.214.24–27 and 1.214.32–33 and the change from singular to plural in 1.215.2–4.
+- See the notes on the spies at 1.217.1, the fighting at 1.218.14, 1.218.18 and 1.218.45–49, the pledge at 1.218.63 and the genealogy at 1.219.25.
+- Check the transpositions at 1.220.20 and 1.222.5, the broken forms at 1.221.5 and 1.221.10, the stray mark at 1.223.14 and the readings in Vidura’s speech at 1.225.21 and 1.225.25.
+- See the wording of the gift list at 1.226.24, the villages at 1.227.22, the fortifications at 1.227.63–64, the terraces at 1.227.76 and the form Keśa at 1.227.90.
+- Check the description of Nārada and his learning in 1.228.13–19 and 1.228.29–31, the division across 1.229.21–22, the sounds at 1.229.32 and the readings in 1.230.3 and 1.230.19.
+
+</details>
 
 ## English translations in the four Vedas
 

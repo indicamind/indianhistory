@@ -5,6 +5,7 @@
 
 # Compiled output (dist is committed for deployment)
 /tmp
+/.codex-tmp/
 /out-tsc
 /bazel-out
 

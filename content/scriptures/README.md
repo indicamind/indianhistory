@@ -46,6 +46,8 @@ The [Taittirīya Saṃhitā](taittiriya-samhita.json) includes mnemonic indexes 
 
 [Book 3](../articles/taittiriya-samhita-chapter-03.md) has 11,110 individual meanings for 7,309 written forms in all 266 entries. The warning about the household spans 3.102–103. The note on 3.103 explains the uncertain wording. In 3.233, the middle prayer pairs *varcas* (splendour) with *vacasvī* (eloquent).
 
+[Book 4](../articles/taittiriya-samhita-chapter-04.md) has 14,823 individual meanings for 10,601 written forms in all 368 entries. The notes at 4.111 and 4.151 explain the uncertainty about the wild animal called *mayu* and the description of Dawn as *navagat*. At 4.278 the recitation count is forty and the section number is four.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

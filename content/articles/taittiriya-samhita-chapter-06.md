@@ -18,7 +18,7 @@ The numbered entries follow the Sanskrit edition, including its lists of cue wor
 
 ### Meaning
 
-“The eastward ridgepole,” “as many,” “verse and chant,” “Speech indeed from the gods,” “the gods indeed the sacrificial ground,” “and Kadrū,” “that gold,” “six steps,” “teachers of sacred knowledge, to be sorted out,” “if by a fraction, from you,” “the purchased Soma belongs to Varuṇa.” Eleven. “The eastward ridgepole,” “he says svāhā,” “those within,” “for the reeds,” “this one,” “with heat and,” “when she is taken by the ear,” “from the hair,” “of Varuṇa.” Seventy-six. From “the eastward ridgepole” to “he tends.” Hari Om. May this be an offering to Sri Krishna.
+The eleven sections begin “the eastward ridgepole,” “as many,” “verse and chant,” “Speech indeed from the gods,” “the gods indeed, the sacrificial ground,” “and Kadrū,” “that gold,” “six steps,” “those who discuss sacred knowledge, to be sorted out,” “if by a fraction, from you” and “the purchased Soma belongs to Varuṇa.” The markers for the seventy-six groups are “the eastward ridgepole,” “he says svāhā,” “those within,” “reeds,” “for this one,” “together with heat and,” “when she is taken by the ear,” “on the hairy side” and “of Varuṇa.” The lesson runs from “the eastward ridgepole” to “he tends.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -28,7 +28,7 @@ The opening register lists eleven sections, gives cues for seventy-six recitatio
 
 ### Meaning
 
-“He makes openings,” “they put in,” “he bathes at a ford,” “the beating,” “of men,” “that indeed,” “he anoints,” “for friendship,” “with five,” “without omission,” and forty-eight.
+The first section’s index gives “he makes openings,” “they put in,” “he bathes at a ford,” “the beaten edge,” “of men,” “that indeed,” “he anoints,” “for friendship,” “with five” and “without omission.” It counts forty-eight additional words.
 
 ### Explanation
 
@@ -38,7 +38,7 @@ These are the reciter’s cues and concluding count for the first section.
 
 ### Meaning
 
-He makes the roof ridge run east. Gods and men divided the directions among themselves. The gods took the east, the Fathers the south, men the west and the Rudras the north. By making the ridge run east the sacrificer turns towards the world of the gods. He screens it round, for the gods’ world is hidden from the human world. “One ought hardly to part with this world,” they say. “Who knows whether there is anything in that other world or not?” He makes openings in the several directions.
+He sets the ridgepole running east. Gods and men divided the directions. The gods took the east, the Fathers the south, men the west and the Rudras the north. By setting the ridgepole eastward the sacrificer turns towards the world of the gods. He screens it on all sides, for the world of the gods is hidden from the world of men. “One ought hardly to take leave of this world,” they say. “For who knows whether there is anything in the other world or not?” He makes openings in each direction…
 
 ### Explanation
 
@@ -48,7 +48,7 @@ The enclosure turns the sacrificer towards the gods while the openings maintain 
 
 ### Meaning
 
-This is to win both worlds. He shaves his head and beard and cuts his nails. Hair and beard are dead, impure skin. He casts off the dead, impure skin and, fit for sacrifice, approaches the sacred rite. As the Angirases went to heaven they lodged consecration and ascetic heat in the waters. He bathes in water and secures consecration and heat directly. He bathes at a ford, for there they lodged those two. He bathes at a ford.
+…to win both worlds. He shaves his head and beard and trims his nails. The hair on the head and face is dead, impure skin. He casts off the dead, impure skin and approaches the sacrifice fit to take part. On their way to heaven the Aṅgirases deposited consecration and ascetic heat in the waters. He bathes in water and secures consecration and heat in person. He bathes at a ford, for that is where they deposited them. He bathes at a ford…
 
 ### Explanation
 
@@ -58,7 +58,7 @@ The repeated mention of the ford introduces a second reason for choosing that pl
 
 ### Meaning
 
-He himself becomes a ford for his peers. He drinks water and becomes pure within. The priest consecrates him with a garment. Linen belongs to Soma by divine affiliation, and the man being consecrated approaches Soma as his god. He says, “You are Soma’s body. Guard my body.” He approaches his own deity and asks this blessing. The place where the tufts are laid belongs to Agni, the opening for air to Vāyu, the tuck to the Fathers and the beaten edge to the plants.
+…and himself becomes a ford for his peers. He drinks water and becomes pure within. The priest consecrates him with a garment. Soma is the deity of linen. The man undergoing consecration approaches Soma as his deity. “You are Soma’s body. Protect my body,” he says. He approaches his own deity and asks for this blessing. The place for the tufts belongs to Agni, the air opening to Vāyu, the tuck to the Fathers and the beaten edge to the plants.
 
 ### Explanation
 
@@ -68,7 +68,7 @@ A ford affords others a way across. The text next assigns parts of the woven clo
 
 ### Meaning
 
-The lengthwise threads belong to the Ādityas, the crosswise threads to the All-gods and the openings to the stars. The garment thus belongs to all the gods. In consecrating him with it the priest consecrates him with all the gods. Man’s life breath lies outside him, for food is his breath. He eats and is consecrated with his breath in him. He eats his fill and approaches the rite with his full measure of breath. Clarified butter belongs to the gods, whey to the Fathers and cooked food to men. Now this indeed …
+The warp belongs to the Ādityas, the weft to all the gods and the openings to the stars. Thus the garment belongs to all the gods. By consecrating him with it the priest consecrates him with all the gods. A man’s breath lies outside him. Food is his breath. He eats and is consecrated with his breath intact. He eats his fill and approaches the sacrifice with the full measure of his breath. Ghee belongs to the gods, whey to the Fathers and cooked food to men. But…
 
 ### Explanation
 
@@ -78,7 +78,7 @@ The threads and spaces complete the account of the garment. Eating brings the li
 
 ### Meaning
 
-… fresh butter belongs to all the gods. By anointing himself with it he pleases all the gods. The consecrated man has left this world and has yet to reach the gods’ world. Fresh butter too is as if midway between. Therefore he anoints himself with fresh butter, following the lie of the hair, with a sacrificial formula, to mark the distinction. Indra slew Vṛtra. His pupil flew off and became eye salve. By applying it the sacrificer takes away his rival’s sight. He anoints the right eye first.
+…fresh butter belongs to all the gods. By anointing himself with it he pleases them all. The consecrated man has left this world and has yet to reach the world of the gods. Fresh butter too is midway between, as it were. So he anoints himself with fresh butter, following the lie of the hair, with a sacrificial formula to distinguish him. Indra killed Vṛtra. Vṛtra’s pupil flew off and became eye salve. By applying it the sacrificer takes away his rival’s sight. He anoints his right eye first.
 
 ### Explanation
 
@@ -88,7 +88,7 @@ Fresh butter in its intermediate state matches the initiate’s position between
 
 ### Meaning
 
-For ordinary men anoint the left first. He does not draw the salve down, as men commonly do. He anoints five times. The Paṅkti has five syllables and the sacrifice is fivefold. He thus secures the sacrifice. He uses a measured amount, for men use an unmeasured amount. He uses a stick with a tuft, for men use one without a tuft. This distinguishes him. Were he to use a bare stick it would be like a thunderbolt. He uses one with a tuft for friendship.
+Ordinary people anoint the left eye first. He avoids drawing the salve down as people generally do. He anoints five times. Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. He uses a measured amount, for people use it without measure. He uses a tufted stick, for people use a bare one. This sets him apart. A bare stick would be like a thunderbolt. He uses a tufted one to make it friendly.
 
 ### Explanation
 
@@ -98,7 +98,7 @@ The soft tip removes the threatening resemblance to a weapon. Each departure fro
 
 ### Meaning
 
-Indra slew Vṛtra and Vṛtra died upon the waters. What was pure, fit for sacrifice and joined with the gods went up out of the waters and became darbha grasses. When the priest purifies him with bunches of darbha he purifies him with those very waters that are pure, fit for sacrifice and joined with the gods. With two he purifies him by day and night. With three he purifies him by these three worlds. With five …
+Indra killed Vṛtra, who died upon the waters. Whatever in those waters was pure, fit for sacrifice and joined with the gods rose out of them and became blades of darbha grass. By purifying him with bunches of darbha the priest purifies him with the very waters that are pure, fit for sacrifice and joined with the gods. He purifies him with two bunches, with day and night. He purifies him with three, for there are three worlds. He purifies him with these very worlds. With five…
 
 ### Explanation
 
@@ -108,7 +108,7 @@ The grass carries the sacred part of the waters away from the dead Vṛtra and i
 
 ### Meaning
 
-… he purifies him. The Paṅkti has five syllables and the sacrifice is fivefold. He purifies him for the sacrifice. With six he purifies him by the six seasons, with seven by the seven metres. He purifies him with nine, for a man has nine vital breaths. He purifies him with his breaths intact. He purifies him with twenty-one. Ten are the fingers of his hands, ten the toes of his feet and the self is the twenty-first. The entire man, without leaving anything out …
+…he purifies him. Paṅkti has five syllables and the sacrifice is fivefold. He purifies him for the sacrifice. He purifies him with six, with the six seasons, and with seven, with the seven metres. He purifies him with nine. A man has nine vital breaths. He purifies him with his breaths intact. He purifies him with twenty-one. The fingers of the hands are ten, the toes of the feet ten and the self is the twenty-first. The whole man, leaving nothing out…
 
 ### Explanation
 
@@ -118,7 +118,7 @@ Each number names a complete set of powers. Twenty-one takes in the extremities 
 
 ### Meaning
 
-… he purifies. “May the lord of thought purify you,” he says. Mind is the lord of thought. He purifies him by mind. “May the lord of speech purify you,” he says. He purifies him by speech. “May the god Savitṛ purify you,” he says. Impelled by Savitṛ, he purifies him. “Lord of the purifying strainer, may I accomplish that for which I purify myself with that strainer of yours,” he says. This is the blessing he asks.
+…he purifies. “May the lord of thought purify you,” he says. The mind is the lord of thought. He purifies him with the mind. “May the lord of speech purify you,” he says. He purifies him with speech. “May the god Savitṛ purify you,” he says. At Savitṛ’s prompting he purifies him. “Lord of the strainer, may I accomplish the purpose for which I purify myself with that strainer of yours,” he says. He asks for this very blessing.
 
 ### Explanation
 
@@ -128,7 +128,7 @@ The final prayer turns from the means of purification to the purpose the initiat
 
 ### Meaning
 
-“To Agni,” “those,” “may he prosper,” “with a verse,” “friendship,” “by that,” “he offers,” and fifteen.
+The index for section 2 gives “to Agni,” “those,” “may he strengthen,” “with a verse,” “friendship,” “by that” and “he offers.” It counts fifteen more words.
 
 ### Explanation
 
@@ -138,7 +138,7 @@ These are the recitation cues and final count for the second section.
 
 ### Meaning
 
-Of the gods, only those who purified themselves for the sacrifice prospered. Whoever knows this and purifies himself for the sacrifice prospers. After purifying him outside, the priest leads him in. He purifies him in the world of men and leads him pure into the world of the gods. “With a single offering he remains unconsecrated,” they say. He offers four with the dipping spoon to secure consecration and a fifth with the offering ladle. The Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. “To intent, to the impulse to begin, to Agni …”
+Only those gods who purified themselves for the sacrifice prospered. Whoever knows this and purifies himself for the sacrifice prospers. The priest purifies him outside and takes him inside. He purifies him in the human world and leads him purified into the world of the gods. “A single offering leaves him unconsecrated,” they say. He makes four offerings with the dipping spoon to secure consecration and a fifth with the ladle. Paṅkti has five syllables. The sacrifice is fivefold. He secures the sacrifice. “To intention, to the impulse to begin, to Agni…
 
 ### Explanation
 
@@ -148,7 +148,7 @@ The fifth libation completes the set. The formulas that follow trace how a man s
 
 ### Meaning
 
-“… svāhā,” he says. For by intent a man sets the sacrifice in motion, thinking, “Let me sacrifice.” “To understanding, to mind, to Agni, svāhā,” he says. By understanding and mind a man approaches the sacrifice. “To Sarasvatī, to Pūṣan, to Agni, svāhā,” he says. Sarasvatī is speech and Pūṣan the earth. By speech and earth he sets the sacrifice in motion. “Divine waters, mighty and bringing welfare to all,” he says. Those that fall as rain …
+…svāhā,” he says. Intention sets a man to work on the sacrifice as he thinks, “May I sacrifice.” “To intelligence, to mind, to Agni, svāhā,” he says. Through intelligence and mind a man approaches sacrifice. “To Sarasvatī, to Pūṣan, to Agni, svāhā,” he says. Sarasvatī is speech and Pūṣan is earth. With speech and earth he sets the sacrifice in motion. “Divine waters, mighty, bringing welfare to all,” he says. Those that fall as rain…
 
 ### Explanation
 
@@ -158,7 +158,7 @@ The divine names give the sacrificer the words to speak and ground on which to p
 
 ### Meaning
 
-… are the divine waters, mighty and bringing welfare to all. Were he to omit this formula the heavenly waters would come to this world unappeased. He says, “Divine waters, mighty and bringing welfare to all.” He calms them for this world. Hence they come to this world appeased. He says, “Heaven and earth,” for the sacrifice rests in heaven and earth. He says, “The wide midspace,” for the sacrifice is in the midspace. “May Bṛhaspati prosper us through the offering …”
+…are the divine waters, mighty and bringing welfare to all. If he omitted this formula the heavenly waters would reach this world unappeased. He says, “Divine waters, mighty, bringing welfare to all.” He calms them for this world. That is why they come here calm. He says, “Heaven and earth,” for the sacrifice rests on heaven and earth. He says, “The wide middle air,” for the sacrifice is in the middle air. “May Bṛhaspati strengthen us with the offering,”
 
 ### Explanation
 
@@ -168,7 +168,7 @@ The prayer calms the rain before invoking the three regions in which the sacrifi
 
 ### Meaning
 
-… he says. Bṛhaspati is the sacred power of the gods. By that power he secures the sacrifice for him. Were he to say “may he ordain,” he would strike against a stump in the sacrifice. He says “may he prosper” and avoids the stump. Prajāpati created the sacrifice. Once created, it went away from him. The sacrificial formula slipped away and so did the chant. The verse lifted it up. Because the verse lifted it up, the lifting oblation has its name. With a verse …
+he says. Bṛhaspati is the sacred power of the gods. Through sacred power he secures the sacrifice for the man. If he said, “May you ordain,” he would strike a stump in the sacrifice. He says, “May he strengthen,” and goes round the stump. Prajāpati created the sacrifice. Once created, it went away from him. The sacrificial formula slipped away, and so did the chant. The verse lifted it up. The lifting offering takes its name from the verse lifting it up. With a verse…
 
 ### Explanation
 
@@ -178,7 +178,7 @@ The text connects the word *audgrahaṇa*, the lifting oblation, with the rescue
 
 ### Meaning
 
-… he offers to raise up the sacrifice. “Among the metres the Anuṣṭubh raised it,” they say. Therefore he offers with an Anuṣṭubh to raise up the sacrifice. “Twelve calf tethers raised it,” they say. Hence those who know the calf tethers consecrate with twelve. This verse is an Anuṣṭubh and the Anuṣṭubh is speech. By consecrating him with this verse he consecrates him with speech in its entirety. He says, “All, of the divine guide.” By this it belongs to Savitṛ. “Let the mortal choose friendship …”
+…he makes the offering to raise the sacrifice. “Of the metres it was Anuṣṭubh that lifted it up,” they say. So he offers with an Anuṣṭubh to raise the sacrifice. “Twelve calf tethers lifted it up,” they say. So those who know the calf tethers consecrate with twelve. This verse is an Anuṣṭubh and Anuṣṭubh is speech. In consecrating him with this verse he consecrates him with the whole of speech. “All, of the divine guide,” he says. This makes it Savitṛ’s. “Let a mortal choose friendship,”
 
 ### Explanation
 
@@ -188,17 +188,17 @@ The text quotes successive parts of the consecrating verse to identify the power
 
 ### Meaning
 
-… he says. By this it belongs to the Fathers. “All seek wealth in you,” he says. By this it belongs to the All-gods. “Let him choose the splendour of thriving,” he says. By this it belongs to Pūṣan. Thus the verse belongs to all the gods. Consecrating him with it, he consecrates him with all the gods. The first quarter has seven syllables and three have eight each. Three join a group of eight, and four join a group of eight. Insofar as it has eight syllables, it is …
+he says. This makes it the Fathers’ verse. “All… you are the storehouse of wealth,” he says. This makes it a verse of all the gods. “Let him choose splendour for thriving,” he says. This makes it Pūṣan’s. This verse belongs to every deity. In consecrating him with it he consecrates him with all the gods. The first quarter has seven syllables and the other three have eight each. Three syllables join a group of eight and four join a group of eight. With eight syllables it is…
 
 ### Explanation
 
-The seven syllables are apparently divided into three and four. Added to groups of eight, they yield the eleven and twelve named next.
+The reading of *iṣudhy asi* as “you are the storehouse” is uncertain. The text appears to divide the seven syllables into three and four. Added to groups of eight, they yield the eleven and twelve named next.
 
 ## 6.19
 
 ### Meaning
 
-… Gāyatrī. Insofar as it has eleven syllables it is Triṣṭubh, and insofar as it has twelve it is Jagatī. This verse is all the metres. By consecrating him with it he consecrates him with all the metres. The first quarter has seven syllables. Shakvari has seven feet and Shakvari is livestock. He secures livestock. The first quarter falls short by one syllable. Hence men live on what remains unattained of speech. He offers with a full verse, for Prajāpati is full, to attain Prajāpati. He offers with a deficient verse, for from a deficiency Prajāpati created creatures, to bring forth offspring.
+…Gāyatrī. With eleven it is Triṣṭubh and with twelve Jagatī. This verse is all the metres. In consecrating him with this verse he consecrates him with all the metres. The first quarter has seven syllables. Śakvarī has seven feet. Śakvarī is livestock. He secures livestock. The first quarter falls short by one syllable. That is why people live on what speech leaves unfulfilled. He offers with a full verse to attain Prajāpati, for Prajāpati is full, as it were. He offers with a deficient verse to bring forth creatures, for out of a deficiency Prajāpati created creatures.
 
 ### Explanation
 
@@ -208,7 +208,7 @@ The single short quarter gives the verse both completeness and the lack from whi
 
 ### Meaning
 
-“He secures,” “this one,” “therefore made of reeds,” “the post,” “the third,” “for pairing,” “birth,” “with the hand,” and forty-eight.
+The index for section 3 gives “he secures,” “this one,” “therefore made of reeds,” “the post a third,” “to form a pair,” “birth” and “with the hand.” It counts forty-eight more words.
 
 ### Explanation
 
@@ -218,7 +218,7 @@ These are the recitation cues and final count for the third section.
 
 ### Meaning
 
-Verse and Chant refused to serve the gods in sacrifice. Taking the form of a black antelope, they withdrew and stood apart. The gods thought, “Whoever these two turn to will possess all this.” They invited them. The two deposited their greatness in day and night and turned towards the gods. The white on the black antelope skin is the colour of Verse and the black that of Chant. “You two are the patterns of Verse and Chant,” he says. He secures Verse and Chant. This …
+Verse and Chant refused to serve the gods in sacrifice. Taking the form of a black antelope, they withdrew and stood apart. The gods thought, “Whoever these two turn to will become all this.” They invited them. The two laid their greatness in day and night and turned to the gods. The white of the black antelope hide is the colour of Verse and the black that of Chant. “You two are the patterns of Verse and Chant,” he says. He secures Verse and Chant. This…
 
 ### Explanation
 
@@ -228,7 +228,7 @@ The two colours of a single hide bring together the recited verse and its sung c
 
 ### Meaning
 
-… white on the black antelope skin is the colour of day and the black that of night. He secures what the two deposited there. He consecrates him with a black antelope skin. The skin is a form of sacred knowledge. By sacred knowledge he consecrates him. “O god, of him who is learning this prayer,” he says. This accords with the formula itself. The consecrated man is an embryo and his garment the membrane about it. He wraps himself up. Hence …
+…white on the black antelope hide is the colour of day, the black that of night. He secures what those two deposited there. He consecrates him with a black antelope hide. The hide is the form of sacred power. With sacred power he consecrates him. “This thought of the learner, O god,” he says. The sense is just as the formula gives it. The consecrated man is an embryo. The garment is the membrane around him. He covers himself. That is why…
 
 ### Explanation
 
@@ -238,7 +238,7 @@ The hide embodies day and night as well as sacred learning. The wrapping begins 
 
 ### Meaning
 
-… young are born wrapped in their membranes. He should not uncover himself before the purchase of Soma. If he uncovered himself before Soma was bought, the embryos of creatures would be liable to miscarry. Once Soma is bought he uncovers himself. Then he is born. It is also like uncovering oneself before a superior. As the Angirases went to heaven they divided up nourishment. What remained became reeds. Reeds are nourishment. Since the girdle is made of reeds …
+…embryos come to birth covered. He must keep himself covered until Soma is bought. If he uncovered himself before the purchase of Soma, creatures would be liable to miscarry. When Soma has been bought, he uncovers himself. Then he is born. It is also like uncovering oneself before a superior. On their way to heaven the Aṅgirases divided nourishment. What remained became reeds. Reeds are nourishment. When the reed…
 
 ### Explanation
 
@@ -248,7 +248,7 @@ The purchase fixes the moment of birth. The myth of the Angirases explains what 
 
 ### Meaning
 
-… he secures nourishment. He girds him about the middle and puts nourishment in his middle. Hence men enjoy nourishment in the middle of the body. Above the navel a man is pure, below it impure. Girding him in the middle separates what is pure in him from what is impure. Indra hurled his thunderbolt at Vṛtra. It broke into three. One third became the wooden sword, one third the chariot and one third the sacrificial post.
+…girdle is put on, he secures nourishment. He binds it around the waist. He puts nourishment in the man’s middle. That is why people enjoy nourishment through the middle of the body. Above the navel a man is fit for sacrifice and below it unfit. By binding him at the waist he separates what is fit from what is unfit. Indra hurled his thunderbolt at Vṛtra. It split in three. One third became the wooden sword, one third the chariot and one third the sacrificial post.
 
 ### Explanation
 
@@ -258,7 +258,7 @@ The girdle divides the body at the navel. The account of the thunderbolt gives t
 
 ### Meaning
 
-The shafts inside that splintered became reeds. That is how reeds, *śara*, got their name. Reeds are the thunderbolt, and hunger is a man’s enemy. With the reed girdle he strikes hunger, his enemy, straight out of his middle with the thunderbolt. It is threefold. Breath is threefold. He puts threefold breath in the sacrificer’s middle. It is broad to distinguish it from ropes. He consecrates the sacrificer with a girdle and his wife with a binding cord so that they form a pair.
+The shafts that splintered inside became reeds. This is how reeds came to be called *śara*. Reeds are the thunderbolt. Hunger is a man’s enemy. With a reed girdle he strikes his enemy hunger straight out of his middle with the thunderbolt. The girdle is threefold. Breath is threefold. He sets threefold breath in the sacrificer’s middle. The girdle is broad to distinguish it from ropes. He consecrates the sacrificer with the girdle and his wife with a binding cord to make a pair.
 
 ### Explanation
 
@@ -268,7 +268,7 @@ The wordplay links the reeds with the splintering of the weapon. The paired bind
 
 ### Meaning
 
-Sacrifice desired the sacrificial fee and coupled with her. Indra noticed and thought, “Whoever is born of this union will possess all this.” He entered her and Indra himself was born of her. He thought, “Whoever is born of her after me will possess all this.” He felt for her womb and cut it out. She became a cow barren after calving. This is the origin of the cow barren after calving.
+Sacrifice desired the sacrificial fee and coupled with her. Indra saw it and thought, “Whoever is born of this union will become all this.” He entered her and Indra himself was born of her. He thought, “Whoever is born of her after me will become all this.” He felt for her womb and cut it out. She became a cow barren after calving. That is how the cow barren after calving came into being.
 
 ### Explanation
 
@@ -278,7 +278,7 @@ Indra first ensures his own birth and then prevents the birth of a successor who
 
 ### Meaning
 
-He wound it around his hand and placed it among the wild beasts. It became the horn of the black antelope. “You are Indra’s womb. Do me no harm,” he says as he hands over the horn. He gives Sacrifice, the fee and Indra their common womb, so they may share one origin. “You for ploughing, for good crops,” he says. Hence plants ripen even without tillage. “You for plants rich in fruit,” he says. Hence plants bear fruit. If with his hand …
+He wound the womb round his hand and placed it among the wild beasts. It became the horn of the black antelope. “You are Indra’s womb. Do me no harm.” With these words he hands over the black antelope horn. He gives Sacrifice, the fee and Indra a common womb so they may share one origin. “You for tillage, for good crops,” he says. That is why plants ripen even without tillage. “You for plants rich in fruit,” he says. That is why plants bear fruit. If he scratched himself with his hand…
 
 ### Explanation
 
@@ -288,7 +288,7 @@ The horn retains the generative power of the removed womb. Its use extends to th
 
 ### Meaning
 
-… he scratched himself, his offspring would be liable to suffer from scabies. If he smiled, they would be liable to go naked. He scratches himself with the black antelope horn and covers his mouth when he smiles, to protect his offspring. He must not unfasten the horn before the fees are led away. If he did, the womb of his offspring would be liable to fall away. Once the fees are led away he throws the horn into the pit. The pit is the womb of the sacrifice and the horn is a womb. He puts womb in womb to give the sacrifice its own womb.
+…his offspring would be prone to scabies. If he smiled, they would be liable to go naked. To protect his offspring he scratches himself with the black antelope horn and covers his mouth when he smiles. He must keep the horn fastened until the fees are led away. If he untied the horn before then, the womb of his offspring would be liable to fall away. Once the fees are led away he throws the horn into the excavated pit. The pit is the womb of the sacrifice. The black antelope horn is a womb. He puts womb in womb so that the sacrifice shares that origin.
 
 ### Explanation
 
@@ -298,7 +298,7 @@ The horn stays with the initiate until the fee cattle depart. The excavated pit 
 
 ### Meaning
 
-“They enjoy,” “this,” “he would sever,” “he secures,” “Agni,” “he says,” “god,” “so much,” “from the gods,” “away,” and thirty-three.
+The index for section 4 gives “they enjoy,” “this one,” “he would cut,” “he secures,” “Agni,” “he says,” “god,” “this much,” “for the gods” and “here.” It counts thirty-three more words.
 
 ### Explanation
 
@@ -308,7 +308,7 @@ These are the recitation cues and concluding count for the fourth section.
 
 ### Meaning
 
-Speech departed from the gods, refusing to serve in sacrifice. She entered the trees. Hers is the voice that speaks in the wood of the drum, the flute and the lute. When the priest hands over the initiate’s staff he secures Speech. It is of udumbara wood. The udumbara is nourishment. He secures nourishment. The staff reaches to the mouth. He puts nourishment in his mouth. Hence men take nourishment through the mouth.
+Speech withdrew from the gods, refusing to serve in sacrifice. She entered the trees. Hers is the voice that speaks in the wood of the drum, the pipe and the lute. By handing over the staff of the consecrated man the priest secures Speech. The staff is of udumbara wood. The udumbara tree is nourishment. He secures nourishment. The staff reaches to the mouth. He puts nourishment at the man’s mouth. That is why people take nourishment through the mouth.
 
 ### Explanation
 
@@ -318,7 +318,7 @@ The sound of wooden instruments reveals where Speech went. The staff brings her 
 
 ### Meaning
 
-Once Soma is bought he gives the staff to the Maitravaruna priest, for the Maitravaruna first distributes speech among the officiants and they establish it in the sacrificer. He says, “Svāhā, the sacrifice with mind,” for by mind a man approaches sacrifice. “Svāhā to heaven and earth,” for the sacrifice rests in heaven and earth. “Svāhā from the wide midspace,” for the sacrifice is in the midspace. “Svāhā, I take hold of the sacrifice from the wind,” he says. This very one …
+Once Soma is bought he gives the staff to the Maitrāvaruṇa. The Maitrāvaruṇa first apportions speech to the priests, who establish it in the sacrificer. “Svāhā, the sacrifice with mind,” he says, for by mind a man approaches the sacrifice. “Svāhā to heaven and earth,” he says, for the sacrifice rests on heaven and earth. “Svāhā from the wide middle air,” he says, for the sacrifice is in the middle air. “Svāhā, I take hold of the sacrifice from the wind,” he says. This very one…
 
 ### Explanation
 
@@ -328,7 +328,7 @@ The staff passes to the priest who directs the others’ speech. The formulas tr
 
 ### Meaning
 
-… who blows is the sacrifice. He takes direct hold of it. He clenches his fists and restrains his speech to hold the sacrifice fast. “This Brahmin has been consecrated,” the priest says three times in a low voice, announcing him to the gods. Three times aloud he announces him to both gods and men. The initiate must not release his speech before the stars appear. If he released it before the stars appeared he would break the sacrifice off.
+…who blows is the sacrifice. He grasps it in person. He closes his hands into fists and restrains speech to hold the sacrifice fast. “This Brahmin has been consecrated,” the priest says three times in a low voice. He announces him to the gods. Three times aloud he announces him to both gods and men. The initiate must keep silence until the stars appear. If he spoke before the stars appeared he would break off the sacrifice.
 
 ### Explanation
 
@@ -338,7 +338,7 @@ The officiant announces the initiation while the initiate himself keeps silent u
 
 ### Meaning
 
-When the stars have risen he releases his speech with “Prepare the food of the vow.” The consecrated man’s vow is the sacrifice. He directs his first speech to the sacrifice. If he speaks prematurely he should recite a verse to Viṣṇu. Viṣṇu is the sacrifice. By the sacrifice he joins the sacrifice together again. “We ponder the divine thought,” he says, making the sacrifice gentle. “May she be easy for us to cross at our command,” he says. He secures the dawning of day.
+Once the stars rise he breaks silence with the words “Prepare the food of the vow.” The sacrifice is the vow of the consecrated man. He directs his speech to the sacrifice itself. If he breaks silence too early, let him recite a verse to Viṣṇu. Viṣṇu is the sacrifice. Through the sacrifice he restores the continuity of the sacrifice. “We ponder the divine thought,” he says, making the sacrifice gentle. “May she be easy for us to cross at our command,” he says. He secures the dawn.
 
 ### Explanation
 
@@ -348,7 +348,7 @@ A verse to Viṣṇu repairs a break in silence. The request for an easy crossin
 
 ### Meaning
 
-Teachers of sacred knowledge ask, “Should an offering be made at the consecrated man’s house or should it not?” The consecrated man is the oblation. If one offered, one would cut off and offer a portion of the sacrificer. If one did not offer, a joint of the sacrifice would be missed. He says, “The gods born of mind, yoked by mind.” The vital breaths are those gods. He offers indirectly in them. Thus it is as if offered and as if unoffered. Demons seek to kill the sleeping initiate. Agni …
+Those who discuss sacred knowledge ask, “Should one offer at the house of a consecrated man or refrain from offering?” The consecrated man is the oblation. To make an offering would be to cut off and offer a portion of the sacrificer. To omit it would be to miss a joint of the sacrifice. “The gods born of mind, yoked by mind,” he says. The vital breaths are the gods born of mind, yoked by mind. He offers indirectly in them. Thus the offering is neither quite made nor quite omitted. Demons seek to kill the consecrated man as he sleeps. Agni…
 
 ### Explanation
 
@@ -358,7 +358,7 @@ The indirect offering preserves continuity without taking a portion of the man n
 
 ### Meaning
 
-… is indeed the slayer of demons. “Agni, keep good watch. May we take our pleasure,” he says. Setting Agni over him as guardian he sleeps, to drive away demons. A consecrated man who sleeps seems to act against his vow. “Agni, you are the guardian of vows,” he says. Agni is lord of the gods’ vows. He makes him take hold of his vow again. “A god among mortals,” he says. For a god …
+…is the slayer of demons. “Agni, keep good watch. May we rejoice,” he says. He appoints Agni as guardian and goes to sleep with the demons warded off. In sleeping, a consecrated man seems to act against his vow. “Agni, you are the guardian of vows,” he says. Agni is lord of the gods’ vows. He makes the man take hold of his vow again. “A god among mortals,” he says, for a god…
 
 ### Explanation
 
@@ -368,7 +368,7 @@ Agni guards the sleeper against attack and restores his hold on the vow.
 
 ### Meaning
 
-… he is, though among mortals. “You are to be praised at sacrifices,” he says, for him they praise at sacrifices. When a consecrated man has slept, vigour and the gods depart from him. “All the gods have turned back towards me,” he says, reuniting him with vigour and the gods. If he did not speak the following formula he would have only as many cattle as he had in view when consecrated. “Grant so much …”
+…he is, though among mortals. “You are worthy of praise at sacrifices,” he says, for they praise Agni at sacrifices. Vigour and the gods leave a consecrated man who has slept. “All the gods have turned back to me,” he says, bringing him together with vigour and the gods. If he omitted this formula, he would have only as many cattle as he had in view when he underwent consecration. “Grant this much…
 
 ### Explanation
 
@@ -378,7 +378,7 @@ The waking formula recovers lost vigour. The following prayer seeks cattle beyon
 
 ### Meaning
 
-“… Soma, bring still more,” he says. He secures cattle beyond measure. “You are lovely. Be mine to enjoy,” he says. He receives them according to their deities. “You for Vāyu, you for Varuṇa.” If he did not assign them in this way he would conduct the fees to the wrong gods and be cut off from the gods. By assigning them in this way he conducts the fees to the proper gods and from the gods he is not …
+…Soma, and bring still more,” he says. He secures livestock beyond measure. “You are lovely. Be mine to enjoy,” he says. He accepts the fee animals according to their deities. “You for Vāyu, you for Varuṇa.” If he failed to assign them in this way, he would send the fees to the wrong gods and give offence to the deities. By assigning them in this way he sends the fees to their proper gods and gives the deities…
 
 ### Explanation
 
@@ -388,7 +388,7 @@ Each animal given as a fee is directed to its own deity.
 
 ### Meaning
 
-… cut off. “Divine waters, Child of the Waters,” he says. In effect he says, “May I never tread upon what in you is pure, fit for sacrifice and joined with the gods.” “May I follow the unbroken thread of the earth,” he says. He makes himself a bridge and crosses over.
+…no offence. “Divine waters, Child of the Waters,” he says. What he is saying is “May I never tread on that part of you which is pure, fit for sacrifice and joined with the gods.” “May I follow the unbroken thread of the earth,” he says. He makes a bridge and crosses over.
 
 ### Explanation
 
@@ -398,7 +398,7 @@ The thread of land gives the initiate a way across the water that leaves its sac
 
 ### Meaning
 
-“For recognition,” “he sees,” “with after-offerings,” “the sacrificer,” “after,” “invitation verses,” “those,” and eight.
+The index for section 5 gives “for recognition,” “he sees,” “with after-offerings,” “the sacrificer,” “after,” “invitation verses” and “those.” It counts eight more words.
 
 ### Explanation
 
@@ -408,7 +408,7 @@ These are the recitation cues and final count for the fifth section.
 
 ### Meaning
 
-The gods settled on the sacrificial ground and could not distinguish the directions. They ran to one another, saying, “Through you let us find our bearings, through you.” They agreed on Aditi. “Through you let us find our bearings.” She said, “Let me choose a boon. Let your sacrifices begin with me and end with me.” Therefore the opening offering of sacrifices is to Aditi and the closing offering is to Aditi. He sacrifices to five deities. There are five directions. This is to distinguish the directions.
+When the gods settled on the sacrificial ground they could not tell the directions apart. They ran to one another, saying, “Through you let us find our bearings, through you.” They agreed on Aditi. “Through you let us find our bearings.” She replied, “Let me choose a boon. May your sacrifices begin with me and end with me.” That is why both the opening and the closing offerings of sacrifices belong to Aditi. He sacrifices to five deities. There are five directions. This enables him to tell the directions apart.
 
 ### Explanation
 
@@ -418,7 +418,7 @@ Aditi’s boon establishes matching offerings at either end of the sacrificial s
 
 ### Meaning
 
-Moreover the Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. They sacrificed to Pathya Svasti and by her recognized the east, by Agni the south, by Soma the west, by Savitṛ the north and by Aditi the upward direction. He sacrifices to Pathya Svasti and by her recognizes the east. Having sacrificed to Pathya Svasti he sacrifices to Agni and Soma. Agni and Soma are the two eyes of the sacrifice. By them he looks about him.
+Paṅkti also has five syllables and the sacrifice is fivefold. He secures the sacrifice. They sacrificed to Pathyā Svasti and by her recognised the east, by Agni the south, by Soma the west, by Savitṛ the north and by Aditi the upward direction. He sacrifices to Pathyā Svasti and by her recognises the east. Having sacrificed to Pathyā Svasti he sacrifices to Agni and Soma. Agni and Soma are the two eyes of the sacrifice. Through them he looks about him.
 
 ### Explanation
 
@@ -428,7 +428,7 @@ The fifth direction is overhead. After orienting himself eastwards the sacrifice
 
 ### Meaning
 
-After Agni and Soma he sacrifices to Savitṛ. Impelled by Savitṛ he looks about him. After Savitṛ he sacrifices to Aditi. Aditi is this earth. Taking his stand on her he looks about him. After Aditi he recites a verse to the Maruts. The Maruts are the common people of the gods. When the divine people are set in order the human people follow. He recites a verse to the Maruts to set the people in order. Teachers of sacred knowledge say, “The opening rite should have fore-offerings and no after-offerings, the closing rite after-offerings …”
+Having sacrificed to Agni and Soma he sacrifices to Savitṛ. Impelled by Savitṛ he looks about him. Having sacrificed to Savitṛ he sacrifices to Aditi. Aditi is this earth. He takes his stand on her and looks about him. Having sacrificed to Aditi he recites a verse to the Maruts. The Maruts are the common people of the gods. When the divine people are set in order, the human people follow their example. He recites a verse to the Maruts to set the people in order. Those who discuss sacred knowledge say, “The opening rite should have fore-offerings without after-offerings, the closing rite after-offerings…
 
 ### Explanation
 
@@ -438,7 +438,7 @@ The verse to the Maruts extends the ordering of space to society. A disputed rul
 
 ### Meaning
 
-“… and no fore-offerings. The fore-offerings are these here, the after-offerings those there. In this lies the continuity of the sacrifice.” One must not do it that way. The fore-offerings are oneself and the after-offerings one’s offspring. To skip the fore-offerings would be to skip oneself and to skip the after-offerings would be to skip one’s offspring. Wherever a part of the extended sacrifice is left undone the sacrifice comes to ruin at that point. After the ruined sacrifice the sacrificer too …
+…without fore-offerings. The fore-offerings are these here, the after-offerings those there. That gives the sacrifice continuity.” One must not do it that way. The fore-offerings are the self, the after-offerings one’s offspring. If he omitted the fore-offerings he would leave himself out. If he omitted the after-offerings he would leave out his offspring. Wherever something is left undone in the unfolding sacrifice, that is where the sacrifice comes to ruin. The sacrificer follows the ruined sacrifice…
 
 ### Explanation
 
@@ -448,7 +448,7 @@ The proposed division between the two rites would leave each one dangerously inc
 
 ### Meaning
 
-… comes to ruin. Both opening and closing rites must have both fore-offerings and after-offerings. He leaves out neither himself nor his offspring. Neither sacrifice nor sacrificer comes to ruin. He portions out the closing offering upon the residue of the opening offering. There lies the continuity of the sacrifice. If he used the offering verses of the opening rite as offering verses of the closing rite he would ascend away to the other world and be liable to die early. He makes the invitation verses of the opening rite the offering verses of the closing rite. He stands firm in this world.
+…to ruin. Both the opening and closing rites must have fore-offerings and after-offerings. He leaves out neither himself nor his offspring. Both sacrifice and sacrificer escape ruin. He prepares the closing offering on the residue of the opening one. This gives the sacrifice continuity. If he used the offering verses of the opening rite as offering verses of the closing rite he would ascend to the other world and be liable to die early. He takes the invitation verses of the opening rite as the offering verses of the closing rite. He stands firm in this world.
 
 ### Explanation
 
@@ -458,7 +458,7 @@ The residue connects the rites. Changing the function of the verses keeps the sa
 
 ### Meaning
 
-“Redeem yourself,” “and with the fees,” “they say,” “they think,” “from the Gandharvas,” “in great numbers,” “with a tawny-eyed one,” and ten.
+The index for section 6 gives “redeem yourself,” “and with the fees,” “they say,” “they think,” “from the Gandharvas,” “in great numbers” and “with a tawny-eyed cow.” It counts ten more words.
 
 ### Explanation
 
@@ -468,7 +468,7 @@ These are the recitation cues and final count for the sixth section.
 
 ### Meaning
 
-Kadrū and Suparni competed over their own forms and Kadrū defeated Suparni. She said, “Soma is in the third heaven from here. Bring him and buy yourself back with him.” This earth is Kadrū, the sky above is Suparni and the metres are Suparni’s children. She said, “It is for such a purpose that parents rear sons. ‘Soma is in the third heaven from here. Bring him and buy yourself back with him’ …”
+Kadrū and Suparṇī competed over their respective forms. Kadrū defeated Suparṇī and told her, “Soma is in the third heaven from here. Fetch him and buy yourself back with him.” Kadrū is this earth, Suparṇī that sky. The metres are Suparṇī’s sons. She said, “This is what parents rear sons for. ‘Soma is in the third heaven from here. Fetch him and buy yourself back with him,’…
 
 ### Explanation
 
@@ -478,7 +478,7 @@ The wager makes the retrieval of Soma a task for the metres on behalf of their m
 
 ### Meaning
 
-“… is what Kadrū told me.” Jagatī flew up, then having fourteen syllables. She came back without reaching him and lost two syllables. She returned with livestock and consecration. Hence Jagatī of all the metres brings the most cattle. Hence consecration comes readily to a man rich in cattle. Triṣṭubh flew up, then having thirteen syllables. She came back without reaching him and lost two syllables. She returned with the sacrificial fees …
+…Kadrū told me.” Jagatī flew up, then fourteen syllables long. She turned back without reaching him and lost two syllables. She returned with livestock and consecration. Thus of all the metres Jagatī brings the most livestock. Thus consecration comes readily to a man rich in livestock. Triṣṭubh flew up, then thirteen syllables long. She turned back without reaching him and lost two syllables. She returned with sacrificial fees…
 
 ### Explanation
 
@@ -488,7 +488,7 @@ The failed flights account for Jagatī’s twelve syllables and Triṣṭubh’s
 
 ### Meaning
 
-… and ascetic heat. Hence the fees are led forward at the midday pressing, the place of Triṣṭubh. “This indeed is austerity, when a man gives what is his own,” they say. Gāyatrī flew up, then having four syllables, with a she-goat for light. The she-goat secured Soma for her. This is how the she-goat came to be called *ajā*. Gāyatrī brought back Soma and four syllables and came to have eight syllables. Teachers of sacred knowledge ask …
+…and austerity. That is why they lead the fees forward at the midday pressing, the place of Triṣṭubh. “This is austerity indeed, when a man gives away what is his own,” they say. Gāyatrī flew up, then four syllables long, with a she-goat for her light. The she-goat secured him for her. This is how the she-goat got her name *ajā*. Gāyatrī brought back Soma and four syllables, becoming eight syllables long. Those who discuss sacred knowledge ask…
 
 ### Explanation
 
@@ -498,7 +498,7 @@ The youngest metre retrieves Soma and gains the four syllables the other two had
 
 ### Meaning
 
-“How did Gāyatrī, though the youngest of the metres, come to the head of the sacrifice?” Because she brought back Soma she came to the head of the sacrifice. Hence she is the most radiant. With her feet she grasped two pressings and with her mouth one. She sucked what she grasped in her mouth. Hence two pressings, the morning and the midday, have bright juice. Hence at the third pressing they press the spent stalks, for they think of it as already sucked dry.
+…“How did Gāyatrī, the youngest of the metres, come to head the sacrifice?” It was because she brought back Soma that she came to head the sacrifice. That is why she shines brightest. With her two feet she grasped two pressings, with her mouth one. She sucked the one she held in her mouth. Hence two pressings, morning and midday, yield bright juice. At the third pressing they press the spent stalks, for they think of it as already sucked dry.
 
 ### Explanation
 
@@ -508,7 +508,7 @@ The bird’s feet and beak explain why the first two pressings yield richer juic
 
 ### Meaning
 
-He pours in the admixture to give it bright juice and also to replenish it. As Soma was being brought down, the Gandharva Vishvavasu stole him. He spent three nights in captivity. Hence the purchased Soma stays three nights. The gods said, “The Gandharvas desire women. Let us buy him back with a woman.” Making Speech into a female one year old they bought him back with her. Taking the form of a red doe she drew away from the Gandharvas …
+He pours in the admixture to give it bright juice and to replenish it. As they were bringing Soma down, the Gandharva Viśvāvasu stole him. He spent three nights stolen away. Hence the purchased Soma stays three nights. The gods said, “The Gandharvas desire women. Let us buy him back with a woman.” They turned Speech into a female one year old and bought him back with her. She assumed the form of a red doe and withdrew from the Gandharvas…
 
 ### Explanation
 
@@ -518,7 +518,7 @@ The theft accounts for the three-night wait. Speech becomes the price paid for S
 
 ### Meaning
 
-… and stood apart. This was the origin of the red doe. The gods said, “She has left you and does not turn to us. Let us both call her.” The Gandharvas recited sacred utterances and the gods sang. She turned towards the gods as they sang. Hence women desire a man who sings. Women desire the man who knows this. Moreover, if one who knows this is among the suitors’ party, it is to them that they give the bride, even when there are many …
+…and stood apart. This was the origin of the red doe. The gods said, “She has left you and does not turn to us. Let us each call her.” The Gandharvas recited sacred utterances. The gods sang. She turned to the gods as they sang. Hence women desire a man who sings. Women desire the man who knows this. Moreover, if a man who knows this is among the marriage envoys, it is to his party that they give the bride, even when there are many…
 
 ### Explanation
 
@@ -528,7 +528,7 @@ The competition for Speech supplies a precedent for attracting a woman through s
 
 ### Meaning
 
-… suitors. He buys Soma with a yearling heifer. He buys him with Speech entire. Hence humans speak at one year old. He buys with one free of malformed horns, ear defects, blindness in one eye, lameness or a missing hoof division. He buys him with a whole animal. With a white one the sacrificer would suffer a skin disease. A black one would be a funeral cow and the sacrificer liable to die young. A two-coloured one would serve to slay a foe. Either he would overpower another or another would overpower him. He buys with a ruddy, tawny-eyed heifer. This is Soma’s form. He buys him with his own deity.
+…suitors. He buys Soma with a yearling heifer. He buys him with Speech in her entirety. Hence humans speak at one year old. He buys him with a heifer free of defects of horn or ear, blindness in one eye, lameness or a missing hoof division. He buys him with a whole animal. If he bought him with a white one the sacrificer would have diseased skin. A black one would be a funeral cow and the sacrificer would be liable to die early. A two-coloured one would be a slayer of foes. Either he would overcome another or another would overcome him. He buys with a ruddy, tawny-eyed heifer. This is Soma’s form. He buys him with his own deity.
 
 ### Explanation
 
@@ -538,7 +538,7 @@ The heifer’s age, bodily completeness and colouring determine her fitness to s
 
 ### Meaning
 
-“With his body,” “to Viṣṇu, he says,” “he mounts,” “he ponders,” “that by speech,” “the sacrificer would be,” “he makes,” “fierce,” “he knows.”
+The index for section 7 gives “with a body,” “to Viṣṇu, he says,” “he mounts,” “he ponders,” “that with speech,” “the sacrificer would be,” “he makes,” “fierce” and “he knows.”
 
 ### Explanation
 
@@ -548,7 +548,7 @@ The seventh section’s register gives its recitation cues without an additional
 
 ### Meaning
 
-That became gold. Hence men wash gold out of water. Teachers of sacred knowledge ask, “How are creatures begotten by something boneless and born with bones?” Because he places gold in clarified butter and offers, creatures are begotten by something boneless and born with bones. Clarified butter is Agni’s favourite abode. Gold is brilliance. “Bright one, this is your body, this your splendour,” he says, endowing him with brilliance and a body …
+That became gold. That is why men wash gold out of water. Those who discuss sacred knowledge ask, “How is it that creatures begotten from something boneless are born with bones?” Because he puts gold in ghee and offers it, creatures begotten from something boneless are born with bones. Ghee is Agni’s favourite abode. Gold is brilliance. “Bright one, this is your body, this your splendour,” he says. He endows him with brilliance and a body…
 
 ### Explanation
 
@@ -558,7 +558,7 @@ The solid gold within liquid butter supplies the model for the formation of bone
 
 ### Meaning
 
-… and also putting him together. If he put the gold in loose, the embryos of creatures would be liable to miscarry. He puts it in tied to hold the embryos fast. He ties it so that it can be pulled free, for creatures to give birth. The cow for buying Soma is Speech. “You are swift,” he says, for what a man speeds towards in mind he utters in speech. “Held by mind,” he says, for mind holds speech. “Welcome to Viṣṇu,” he says.
+…and also puts him together. If he put in the gold untied, creatures would be liable to miscarry. He puts it in tied to hold the embryos fast. He ties it so it can be pulled free, for creatures to give birth. The cow used to buy Soma is Speech. “You are speed,” he says, for what a man speeds towards in his mind he expresses in speech. “Held by the mind,” he says, for the mind holds speech. “Welcome to Viṣṇu,” he says.
 
 ### Explanation
 
@@ -568,7 +568,7 @@ The tie must both hold and permit release. The formulas then address the cow as 
 
 ### Meaning
 
-Viṣṇu is the sacrifice. He makes her welcome to the sacrifice. “At the prompting of you whose impulse is true,” he says, securing speech impelled by Savitṛ. At every stage of the performance demons seek to kill the sacrifice. The path of Agni and the Sun is untouched by demons. “I have mounted the eye of the Sun, the pupil of Agni’s eye,” he says. He mounts that very path untouched by demons.
+Viṣṇu is the sacrifice. He makes her welcome to the sacrifice. “At the prompting of you whose impulse is true,” he says. He secures speech impelled by Savitṛ. At each stage of the rite demons seek to kill the sacrifice. The path of Agni and the Sun is untouched by demons. “I have mounted the eye of the Sun, the pupil of Agni’s eye,” he says. He mounts that very path untouched by demons.
 
 ### Explanation
 
@@ -578,7 +578,7 @@ Sun and fire provide safe passage for the rite through its successive stages.
 
 ### Meaning
 
-The cow for buying Soma is Speech. “You are awareness, you are mind,” he says. Thus he instructs her. Hence creatures are born instructed. “You are awareness,” he says, for what a man perceives in mind he utters in speech. “You are mind,” he says, for what a man arrives at in mind he does. “You are insight,” he says, for what a man ponders in mind, in speech …
+The cow used to buy Soma is Speech. “You are awareness, you are mind,” he says. By this he instructs her. Thus creatures are born instructed. “You are awareness,” he says, for what a man perceives in his mind he expresses in speech. “You are mind,” he says, for what a man arrives at in his mind he does. “You are insight,” he says, for what a man ponders in his mind…
 
 ### Explanation
 
@@ -588,7 +588,7 @@ The cow is addressed by names for the mental faculties that precede speaking and
 
 ### Meaning
 
-… he utters. “You are the sacrificial fee,” he says, for she is the fee. “You are fit for sacrifice,” he says, making her fit for sacrifice. “You are of royal rank,” he says, for she is of royal rank. “You are Aditi, with a head at either end,” he says because the opening and closing offerings of sacrifices both belong to Aditi. If the cow were loose she would be uncontrolled. If tied by the foot she would be a funeral cow and the sacrificer would be liable to die young.
+…he expresses in speech. “You are the sacrificial fee,” he says, for she is the fee. “You are fit for sacrifice,” he says, making her fit for sacrifice. “You are of royal rank,” he says, for she is of royal rank. “You are Aditi, with a head at either end,” he says, because the opening and closing offerings of sacrifices both belong to Aditi. Untied, she would be unrestrained. Tied by the foot, she would be a funeral cow and the sacrificer would be liable to die early.
 
 ### Explanation
 
@@ -598,7 +598,7 @@ The two heads of Aditi represent the two ends of the rite. The manner of control
 
 ### Meaning
 
-If seized by the ear she would be fit for slaying a foe. Either he would overpower another or another would overpower him. “May Mitra bind you by the foot,” he says. Mitra is the kindly one among the gods. Through him he binds her by the foot. “May Pūṣan guard the way,” he says. Pūṣan is this earth. He makes the earth her guardian for a successful journey. “For Indra as overseer,” he says. He makes Indra her overseer.
+Seized by the ear she would be a slayer of foes. Either he would overcome another or another would overcome him. “May Mitra bind you by the foot,” he says. Mitra is the kindly one among the gods. Through him he binds her by the foot. “May Pūṣan guard you on the way,” he says. Pūṣan is this earth. He has made this earth her guardian to bring her safely to her goal. “For Indra as overseer,” he says. He makes Indra her overseer.
 
 ### Explanation
 
@@ -608,7 +608,7 @@ A spoken request to kindly Mitra controls the animal without the ominous physica
 
 ### Meaning
 
-“May your mother consent, may your father consent,” he says. With consent he buys Soma with her. “Goddess, go towards the god,” he says, for she is a goddess and Soma a god. “Soma for Indra,” he says, for Soma is brought for Indra. If he did not say the following formula the purchase cow would go straight away. “May Rudra turn you back,” he says. Rudra is fierce …
+“May your mother consent, may your father consent,” he says. He buys Soma with her, given by consent. “Goddess, go to the god,” he says, for she is a goddess and Soma a god. “Soma for Indra,” he says, for they bring Soma for Indra. If he left out this formula the cow used to buy Soma would go straight away. “May Rudra turn you back,” he says. Rudra is the fierce one…
 
 ### Explanation
 
@@ -618,7 +618,7 @@ The request to the cow’s parents precedes her departure. Rudra is invoked to t
 
 ### Meaning
 
-… among the gods. He sets Rudra ahead of her to turn her back. To name Rudra is itself a somewhat fierce act. “By Mitra’s path,” he says, to bring peace. A man who trades with the Soma cow parts with speech in exchange. “Come safely back, friend of Soma, with wealth,” he says. Having traded away speech, he puts speech back in himself. The speech of one who knows this does not fail him.
+…among the gods. He sets Rudra ahead of her to turn her back. To name Rudra is itself a somewhat fierce act. “By Mitra’s path,” he says, to bring peace. Whoever trades with the cow used to buy Soma gives speech in exchange. “Come safely back, friend of Soma, bringing wealth,” he says. Having traded away speech he places speech in himself again. Speech never fails the man who knows this.
 
 ### Explanation
 
@@ -628,7 +628,7 @@ Mitra tempers Rudra’s fierceness. Calling the cow back restores the speech use
 
 ### Meaning
 
-“Greatness,” “svāhā,” “to drive away,” “the Adhvaryu,” “is established,” and twenty-four.
+The index for section 8 gives “greatness,” “svāhā,” “to drive away,” “the Adhvaryu” and “is established.” It counts twenty-four more words.
 
 ### Explanation
 
@@ -638,7 +638,7 @@ These are the recitation cues and final count for the eighth section.
 
 ### Meaning
 
-He follows her for six steps. Speech does not go beyond the six-day period even in the year-long course. He secures the full extent of speech. At the seventh footprint he offers. Shakvari has seven feet and Shakvari is livestock. He secures livestock. There are seven domestic animals, seven wild animals and seven metres. This is to secure both kinds. “You are a Vasu, you are a Rudra,” he says. Her form and her greatness …
+He follows her for six steps. Even in the year-long course speech does not extend beyond the six-day period. He secures the full extent of speech. He offers in her seventh footprint. The Śakvarī metre has seven feet. Śakvarī is livestock. He secures livestock. There are seven domestic animals, seven wild animals and seven metres. This secures both kinds of animals. “You are a female Vasu, you are a female Rudra,” he says. Her form and greatness…
 
 ### Explanation
 
@@ -648,7 +648,7 @@ The cow’s first six steps measure a cycle of recitation. Her seventh brings to
 
 ### Meaning
 
-… he declares. “May Bṛhaspati delight in you in kindness,” he says. Bṛhaspati is the sacred power of the gods. By sacred power he secures livestock for him. “May Rudra with the Vasus take notice,” he says, to bring her back. “On the head of the earth, on the sacrificial ground, I sprinkle you,” he says, for the sacrificial ground is the head of the earth. “In Iḍā’s footprint,” he says, for the footprint of the Soma cow is Iḍā’s footprint. “Rich in clarified butter, svāhā …”
+…he declares by this. “May Bṛhaspati delight in you in his kindness,” he says. Bṛhaspati is the sacred power of the gods. By sacred power he secures livestock for him. “May Rudra with the Vasus take notice,” he says, to bring her back. “On the head of the earth, on the sacrificial ground, I sprinkle you,” he says, for the sacrificial ground is the head of the earth. “In Iḍā’s footprint,” he says, for the footprint of the cow used to buy Soma is Iḍā’s footprint. “In the footprint rich in ghee, svāhā,”…
 
 ### Explanation
 
@@ -658,7 +658,7 @@ The place where the cow stepped is identified with the footprint of Iḍā, the 
 
 ### Meaning
 
-… he says because clarified butter was squeezed out of her footprint. If the Adhvaryu offered where there was no fire he would go blind and demons would kill the sacrifice. He puts down gold and offers. Thus he offers where fire is present. The Adhvaryu does not go blind and demons do not kill the sacrifice. At every stage of the performance demons seek to kill the sacrifice. “The demon is circumscribed, the hostile powers are circumscribed,” he says, to drive away demons.
+…he says, because ghee was pressed out of her footprint. If the Adhvaryu offered an oblation where there was no fire he would go blind and demons would kill the sacrifice. He lays down gold and offers. Thus he offers where fire is present. The Adhvaryu does not go blind and demons do not kill the sacrifice. At each stage of the rite demons seek to kill the sacrifice. “A line encloses the demon, a line encloses the hostile powers,” he says, to drive away demons.
 
 ### Explanation
 
@@ -668,7 +668,7 @@ Gold supplies the presence of fire in the footprint. Drawing a boundary checks t
 
 ### Meaning
 
-“Here I cut the necks of the demons, of him who hates us and of him whom we hate,” he says. There are just two men, the one he hates and the one who hates him. He cuts both their necks without interruption. The Soma cow’s footprint is livestock. He gathers up as much as lies loose and secures livestock. “Wealth for us,” he says as he gathers it. The Adhvaryu thus does not exclude himself …
+“Here I cut the necks of the demon, of him who hates us and of him whom we hate,” he says. There are just two men, the one he hates and the one who hates him. He cuts both their necks without a break. The footprint of the cow used to buy Soma is livestock. He gathers up as much earth as lies loose and secures livestock. “Wealth for us,” he says as he gathers it. Thus the Adhvaryu does not exclude himself…
 
 ### Explanation
 
@@ -678,17 +678,17 @@ The loose earth from the hoofprint is treated as the herd itself. The plural “
 
 ### Meaning
 
-… from the livestock. “Wealth in you,” he says as he hands it to the sacrificer, placing wealth in him. “Wealth for you both,” he says for the wife. The wife is half of oneself. It is like depositing wealth at home. “May I serve you accompanied by Tvaṣṭṛ,” he says. Tvaṣṭṛ shapes the forms of mating animals. He gives form to the livestock. The Gārhapatya fire is laid for this world and the Āhavanīya for the other. If he scattered the earth at the Gārhapatya he would have cattle in this world, if at the Āhavanīya, in the other. He scatters it at both and makes him rich in cattle in both worlds.
+…from the livestock. “Wealth in you,” he says as he hands it to the sacrificer. He places wealth in the sacrificer. “Wealth for you both,” he says for the wife. The wife is half of oneself. This is like depositing wealth at home. “May I serve you, accompanied by Tvaṣṭṛ,” he says. Tvaṣṭṛ gives form to animals in pairs. He gives form to the livestock. They lay the Gārhapatya fire for this world and the Āhavanīya for the other. If he scattered the earth at the Gārhapatya he would have livestock in this world, if at the Āhavanīya, in the other. He scatters it at both and makes him rich in livestock in both worlds.
 
 ### Explanation
 
-The distribution extends from the sacrificer and his wife to both worlds represented by their fires.
+The sense of *tote* in the third formula is uncertain. “For you both” takes the wife and sacrificer together, as the following words do.
 
 ## 6.68
 
 ### Meaning
 
-“The other,” “he would have livestock,” “he goes,” “by cart,” “releasing,” “silently,” “of all the gods indeed,” and thirty-three.
+The index for section 9 gives “the other,” “he would have livestock,” “he goes,” “by cart,” “releasing,” “silently” and “belonging to all the gods indeed.” It counts thirty-three more words.
 
 ### Explanation
 
@@ -698,7 +698,7 @@ These are the recitation cues and final count for the ninth section.
 
 ### Meaning
 
-Teachers of sacred knowledge ask, “Should Soma be picked over or not?” Soma is king of plants. Anything that has fallen into him he has swallowed. To pick it out would be like wrenching swallowed food from his mouth. To leave it would be like letting something lodged in the eye move about. The Adhvaryu would go hungry and the sacrificer would go hungry. He should simply say, “Soma seller, clean the Soma.” Whether the one thing …
+Those who discuss sacred knowledge ask, “Should Soma be picked over or not?” Soma is king of plants. Whatever has fallen into him he has swallowed. Picking it out would be like wrenching swallowed food out of his mouth. Leaving it would be like letting something lodged in the eye move about. The Adhvaryu would go hungry and the sacrificer would go hungry. He should simply say, “Soma seller, clean the Soma.” Whether the one…
 
 ### Explanation
 
@@ -708,7 +708,7 @@ The dilemma concerns foreign matter among the stalks. The instruction places res
 
 ### Meaning
 
-… or the other, he visits both consequences on the Soma seller. Hence the Soma seller goes hungry. Aruna Aupaveshi used to say, “I secure the third pressing at the very purchase of Soma.” He measures it on an animal hide. He secures livestock, for livestock is the third pressing. For one of whom he wishes, “May he be without cattle,” he should measure on the hairless side. The bare side is unfavourable to cattle. He becomes cattleless. For one of whom he wishes, “May he have cattle” …
+…or the other, he brings both consequences upon the Soma seller. Hence the Soma seller goes hungry. Aruṇa Aupaveśi used to say, “I secure the third pressing at the very purchase of Soma.” He measures Soma on an animal hide. He secures livestock, for livestock is the third pressing. If he wishes a man to have no livestock he should measure for him on the hairless side. The bare side is unfavourable to livestock. The man comes to have no livestock. If he wishes a man to be rich in livestock…
 
 ### Explanation
 
@@ -718,7 +718,7 @@ The orientation of the hide lets the priest work either for or against the owner
 
 ### Meaning
 
-… he should measure on the hairy side. This is the visible form of animals. By their form he secures livestock for him and he has livestock. He buys Soma at the water’s edge. He buys him full of juice. “You are of my household,” he says, making him his own. “Bright is your cup,” he says, for bright is his cup. He goes to meet him by cart. He goes to meet his greatness. By cart …
+…he should measure for him on the hairy side. This is the visible form of animals. By their form he secures livestock for the man, who becomes rich in livestock. He buys Soma at the water’s edge. He buys him full of juice. “You are of my household,” he says, making him one of his own. “Bright is your cup,” he says, for bright is his cup. He goes by cart to meet him. He goes to meet his greatness. By cart…
 
 ### Explanation
 
@@ -728,7 +728,7 @@ Hair stands for living animals and nearby water for juice. The welcome makes Som
 
 ### Meaning
 
-… he goes to meet him. Hence on level ground the means of livelihood are carried by cart. Where they carry Soma on the head, as in the hills, the means of livelihood are carried on the head. He measures with “Towards that god Savitṛ,” a verse in an extended metre. The extended metre is all the metres. He measures him with all the metres. The extended metre is the summit of the metres. Measuring him with it, he makes him foremost among his peers. Releasing one finger at a time …
+…he goes to meet him. Hence on level ground people carry their means of livelihood by cart. Where they carry Soma on the head, in the hills, they carry their means of livelihood on the head. He measures with “Towards that god Savitṛ,” a verse in an extended metre. The extended metre is all the metres. He measures Soma with all the metres. The extended metre is the summit of the metres. Measuring with a verse in that metre he makes him foremost among his peers. Releasing one finger at a time…
 
 ### Explanation
 
@@ -738,7 +738,7 @@ The terrain explains the mode of transport. The long verse gives the one measure
 
 ### Meaning
 
-… he measures. Each time he measures him with a finger whose strength is unspent. Hence the fingers have different strengths. He holds the thumb against each of them. Hence it equals the other fingers in strength and moves with them all. If he measured with all together, fingers would be born fused. He measures releasing one at a time. Hence they are born separate. Five times he measures with a formula. The Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. Five times silently …
+…he measures, each time measuring him with a finger whose strength is still unspent. Hence the fingers differ in strength. He holds the thumb against each of them. Hence it matches the other fingers in strength and moves with them all. If he measured with all together, fingers would be joined at birth. He measures releasing one at a time. Hence they are separate at birth. Five times he measures with a formula. Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. Five times he measures silently…
 
 ### Explanation
 
@@ -748,7 +748,7 @@ The movement of thumb and fingers accounts for their independence and their capa
 
 ### Meaning
 
-… making ten. The Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat. By measuring with a formula he secures what has come to be, by measuring silently what is yet to come. If there were only as much Soma as he measures it would belong to the sacrificer alone, with none for those seated in the hall. “You for the people,” he says as he sweeps more together. He gives the seated company a share. He binds him in a cloth. Belonging to all the gods indeed …
+…making ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat. Measuring with a formula he secures what has come to be, measuring silently what is yet to come. If there were only as much Soma as he measures, it would belong to the sacrificer alone, with none for those seated in the hall. “You for the people,” he says as he sweeps more together. He gives those in the hall a share. He ties him up in a cloth. To all the gods…
 
 ### Explanation
 
@@ -758,7 +758,7 @@ The extra Soma gives the assembly a portion beyond the ten measures taken for th
 
 ### Meaning
 
-… is the cloth. With all the gods he brings Soma to fullness. Soma is livestock. “You for the life breath,” he says as he ties him up, putting the life breath in livestock. “You for the circulating breath,” he says as he loosens the tie, putting the circulating breath in livestock. Hence the vital breaths do not desert a sleeper.
+…belongs the cloth. With all the gods he brings Soma to fullness. Soma is livestock. “You for the life breath,” he says as he ties him up, placing the life breath in livestock. “You for the circulating breath,” he says as he loosens the tie, placing the circulating breath in livestock. Hence the vital breaths do not desert a sleeper.
 
 ### Explanation
 
@@ -768,7 +768,7 @@ Tightening and easing the cloth provide for the different movements of breath.
 
 ### Meaning
 
-“Full of brightness,” “he secures, thus,” “with which gold,” “Svana,” and forty-four.
+The index for section 10 gives “with brightness,” “he secures, thus,” “with which gold” and “Svāna.” It counts forty-four more words.
 
 ### Explanation
 
@@ -778,7 +778,7 @@ These are the recitation cues and final count for the tenth section.
 
 ### Meaning
 
-If he bargained, “Let me buy from you for a sixteenth, for a hoof’s share,” he would make Soma worth less than a cow, the sacrificer worth less than a cow and the Adhvaryu worth less than a cow. Yet he would not diminish the cow’s greatness. He should simply say, “Let me buy from you for a cow.” He makes Soma, the sacrificer and the Adhvaryu each worth a cow and does not diminish the cow’s greatness. He buys with a she-goat, buying him with ascetic heat. He buys with gold, buying him with brightness …
+If he bargained, “Let me buy from you for a sixteenth, for a hoof’s share,” he would make Soma worth less than a cow, the sacrificer worth less than a cow and the Adhvaryu worth less than a cow. Yet he would not diminish the cow’s greatness. He should simply say, “Let me buy from you for a cow.” He makes Soma, the sacrificer and the Adhvaryu each worth a cow and does not diminish the cow’s greatness. He buys with a she-goat, buying him with austerity. He buys with gold. With brightness…
 
 ### Explanation
 
@@ -788,7 +788,7 @@ Naming the full cow in the bargain preserves the standing of Soma and the two me
 
 ### Meaning
 
-… he buys him. With a milk cow he buys him with the milk admixture. With a bull he buys him with Indra. He buys with a draught ox. The ox is a bearer. With a bearer he buys the bearer of the sacrifice. He buys with a male and female to secure a pair. He buys with a garment. A garment belongs to all the gods. He buys him for all the gods. They make ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat.
+…he buys him. He buys with a milk cow, buying him with the milk admixture. He buys with a bull, buying him with Indra. He buys with a draught ox. A draught ox is a bearer. With a bearer he buys the bearer of the sacrifice. He buys with a male and female to secure a pair. He buys with a garment. A garment belongs to all the gods. He buys him for all the gods. They make ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat.
 
 ### Explanation
 
@@ -798,7 +798,7 @@ Each item of payment brings a corresponding power to Soma. The total gives the m
 
 ### Meaning
 
-“You are the body of austerity, the colour of Prajāpati,” he says. The Adhvaryu thus makes his peace with the animals to avoid being cut off himself. Whoever knows this attains prosperity and gains livestock. “I buy your brightness with brightness,” he says. This accords with the formula itself. The gods took back by force the gold with which they had bought Soma, saying, “Who would trade away brilliance?” The gold with which …
+“You are the body of austerity, the colour of Prajāpati,” he says. Thus the Adhvaryu appeases the animals to avoid being cut off himself. Whoever knows this attains prosperity and gains livestock. “I buy your brightness with brightness,” he says. This accords with the formula itself. The gods took back by force the gold with which they bought Soma, saying, “Who would trade away brilliance?” The gold with which…
 
 ### Explanation
 
@@ -808,7 +808,7 @@ The gold represents the buyer’s own brilliance. The gods’ action establishes
 
 ### Meaning
 
-… he buys Soma he should take back by force. He puts brilliance in himself. “Light in us, darkness in the Soma seller,” he says, putting light in the sacrificer and afflicting the seller with darkness. If he struck without first tying a knot, snakes would bite that year. “Here I tie up the necks of the biting snakes,” he says. Snakes do not bite that year. He strikes the Soma seller with darkness. “Svana …”
+…he buys Soma he should take back by force. He puts brilliance in himself. “Light in us, darkness in the Soma seller,” he says, putting light in the sacrificer and afflicting the seller with darkness. If he struck without first tying a knot, snakes would bite that year. “Here I tie up the necks of the biting snakes,” he says. Snakes do not bite that year. He strikes the Soma seller with darkness. “Svāna…
 
 ### Explanation
 
@@ -818,17 +818,17 @@ Tying the knot is directed against biting snakes. The blow against the seller tr
 
 ### Meaning
 
-“… Bhraja,” he says. These guarded Soma in the other world. From them Soma was brought. If he did not assign the purchase payments to them, his Soma would be unbought and they would not guard his Soma in the other world. When he assigns the payments to them his Soma is bought and they guard his Soma in the other world.
+…Bhrāja,” he says. These guarded Soma in the other world. From them they brought Soma. If he failed to assign them the payments for Soma, his Soma would be unbought and they would not guard his Soma in the other world. When he assigns them the payments his Soma is bought and they guard his Soma in the other world.
 
 ### Explanation
 
-Svana and Bhraja open the invocation of the former guardians. Assigning them the price validates the purchase.
+Svāna and Bhrāja open the invocation of Soma’s former guardians. Assigning them the price validates the purchase.
 
 ## 6.82
 
 ### Meaning
 
-“Taking hold, up,” “with all indeed,” “the sun,” “of beings indeed,” “he goes,” “when they say,” and twenty-seven.
+The index for section 11 gives “taking hold, up,” “with all indeed,” “the sun,” “of beings, for,” “he goes” and “when they say.” It counts twenty-seven more words.
 
 ### Explanation
 
@@ -838,7 +838,7 @@ These are the recitation cues and concluding count for the eleventh section.
 
 ### Meaning
 
-Soma once bought and bound up belongs to Varuṇa. “Come to us as Mitra, maker of good friends,” he says, to bring peace. “Enter Indra’s right thigh,” he says. The gods set the Soma they bought on Indra’s right thigh. The man sacrificing is now Indra. That is why he says this. “Up with life, with a good span of life,” he says. Taking hold of the deities he rises …
+Once bought and bound up, Soma belongs to Varuṇa. “Come to us as Mitra, maker of good friends,” he says, to bring peace. “Enter Indra’s right thigh,” he says. The gods set the Soma they bought on Indra’s right thigh. The man sacrificing is now Indra. That is why he says this. “Up with life, with a good span of life,” he says. Taking hold of the deities he rises…
 
 ### Explanation
 
@@ -848,7 +848,7 @@ The purchaser takes Indra’s seat in the original transaction. Calling on Mitra
 
 ### Meaning
 
-… to his feet. “Travel through the wide midspace,” he says, for at this time the midspace is Soma’s deity. “You are Aditi’s seat. Sit on Aditi’s seat,” he says. This accords with the formula itself. He deprives Soma of something when he makes him belong to Mitra though he belongs to Varuṇa. He sets him down with a verse to Varuṇa, restoring him to fullness with his own deity. He wraps him round with a cloth. A cloth belongs to all the gods. With all …
+…to his feet. “Travel through the wide midspace,” he says, for at this point the midspace is Soma’s deity. “You are Aditi’s seat. Sit on Aditi’s seat,” he says. This accords with the formula itself. When he makes Soma belong to Mitra though he belongs to Varuṇa he deprives him of something. He sets him down with a verse to Varuṇa, restoring him to fullness with his own deity. He wraps him in a cloth. A cloth belongs to all the gods. With all…
 
 ### Explanation
 
@@ -858,7 +858,7 @@ The verse to Varuṇa restores the original divine association after the appeal 
 
 ### Meaning
 
-… the gods he brings him to fullness, also driving away demons. “Among the trees he stretched out the midspace,” he says, for among the trees he stretched out the midspace. “Strength in steeds,” he says, for strength is in steeds. “Milk in cows that must not be killed,” he says, for milk is in those cows. “Resolve in hearts,” he says, for resolve is in hearts. “Varuṇa set fire among the peoples,” he says, for Varuṇa set fire among the peoples. “In heaven the sun …”
+…the gods he brings him to fullness, also driving away demons. “Among the trees he stretched out the midspace,” he says, for among the trees he stretched out the midspace. “Strength in steeds,” he says, for strength is in steeds. “Milk in cows that must not be killed,” he says, for milk is in those cows. “Resolve in hearts,” he says, for resolve is in hearts. “Varuṇa set fire among the peoples,” he says, for Varuṇa set fire among the peoples. “In heaven the sun,”…
 
 ### Explanation
 
@@ -868,7 +868,7 @@ The verse follows Varuṇa’s ordering of the world from the trees to human set
 
 ### Meaning
 
-… he says, for in heaven he set the sun. “Soma on the rock,” he says. The rocks are the pressing stones. The man who sacrifices places Soma on them. That is why he says this. With “Up that knower of births,” a verse to the Sun, he fastens the black antelope skin over it to drive away demons. “Go, you two oxen who bear the yoke,” he says. This accords with the formula. “Move forth, lord of being,” he says, for of beings …
+…he says, for in heaven he set the sun. “Soma on the rock,” he says. The rocks are the pressing stones. The man who sacrifices places Soma on them. That is why he says this. With “Up that knower of births,” a verse to the Sun, he fastens the black antelope skin over it to drive away demons. “Go, you two oxen who bear the yoke,” he says. This accords with the formula itself. “Move forth, lord of being,” he says, for of beings…
 
 ### Explanation
 
@@ -878,7 +878,7 @@ The rock of the verse becomes the pressing stone. The Sun’s verse protects Som
 
 ### Meaning
 
-… he is lord. “Towards all the dwelling places,” he says, for towards all the dwelling places he sets out. “May no waylayer find you,” he says because the Gandharva Vishvavasu once stole Soma as he was being brought down. He says it to prevent theft. “You are the sacrificer’s way to welfare,” he says. Here the sacrificer takes hold of the sacrifice to keep it unbroken. It is Varuṇa who advances towards the sacrificer when …
+…he is lord. “Towards all the dwelling places,” he says, for towards all the dwelling places he sets out. “May no waylayer find you,” he says because the Gandharva Viśvāvasu once stole Soma as they were bringing him down. He says it to prevent theft. “You are the sacrificer’s way to welfare,” he says. Here the sacrificer takes hold of the sacrifice to keep it unbroken. It is Varuṇa who advances towards the sacrificer when…
 
 ### Explanation
 
@@ -888,7 +888,7 @@ The procession recalls the first theft of Soma and renews the sacrificer’s con
 
 ### Meaning
 
-… Soma has been bought and bound. “Homage to the eye of Mitra and Varuṇa,” he says, to bring peace. They bring Soma and he meets him with Agni. As the two meet they converge on the sacrificer. From the outset the initiate goes about having taken himself as the sacrificial victim. The animal he takes for Agni and Soma is his own ransom. Hence one should not eat of it, for it is like a man’s ransom. Others say, “With Agni and Soma Indra slew Vṛtra.” The animal he takes for Agni and Soma serves him for slaying Vṛtra. On that account one should eat of it. He tends Soma with a verse to Varuṇa. He tends him with his own deity.
+…Soma has been bought and bound up. “Homage to the eye of Mitra and Varuṇa,” he says, to bring peace. They bring Soma and he meets him with Agni. As the two meet they converge on the sacrificer. From the outset the consecrated man goes about having taken himself as the sacrificial victim. The animal he takes for Agni and Soma is his own ransom. Hence one should not eat of it, for it is like a man’s ransom. Others say, “With Agni and Soma Indra slew Vṛtra.” The animal he takes for Agni and Soma serves him for slaying Vṛtra. On that account one should eat of it. He tends Soma with a verse to Varuṇa. He tends him with his own deity.
 
 ### Explanation
 
@@ -898,7 +898,7 @@ The text gives opposing judgments on eating the victim, depending on whether it 
 
 ### Meaning
 
-“If both,” “gods and Asuras, mutually,” “of them,” “heaven,” “when indeed unable,” “with the offering in front,” “to them,” “that upper altar,” “bound,” “of the god, the spade,” “the head indeed.” Eleven. “If both,” “he says,” “of the gods,” “the sacrifice from the gods,” “not for the chariot,” “for the sacrificer,” “from beyond,” “hither.” Fifty-nine. From “if both” to “he milks her indeed.” Hari Om. May this be an offering to Sri Krishna.
+The eleven section openings include “if both,” “gods and Asuras, mutually,” “of them,” “heaven,” “when indeed unable,” “with the offering in front,” “to them,” “that upper altar,” “bound,” “of the god, the spade” and “the head indeed.” The cues are “if both,” “he says,” “of the gods,” “the sacrifice from the gods,” “not for the chariot,” “for the sacrificer” and “from beyond, hither.” Fifty-nine units, from “if both” to “he milks her indeed.” Hari Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -908,7 +908,7 @@ The register gives eleven section openings, cues for fifty-nine recitation units
 
 ### Meaning
 
-“Of the wife herself,” “for Jagatī,” “here,” “threefold indeed,” “the enclosing sticks,” “they say,” and forty-one.
+The index for section 1 gives “of the wife herself,” “for Jagatī,” “here,” “threefold indeed,” “the enclosing sticks” and “they say.” It counts forty-one more words.
 
 ### Explanation
 
@@ -918,7 +918,7 @@ These are the recitation cues and final count for the first section of the new l
 
 ### Meaning
 
-If he took the guest offering after unyoking both oxen he would break the continuity of the sacrifice. If he took it with both still yoked it would be like welcoming someone who had not arrived. One ox is unyoked and the other still yoked when he takes the guest offering, to keep the sacrifice continuous. The wife takes hold from behind, for the wife controls the household stores. With her consent he portions out the offering. Whatever part of the sacrifice the wife performs makes a pair. This is also the wife’s own …
+If he took the guest offering after unyoking both oxen he would interrupt the sacrifice. If he took it with both still yoked it would be like welcoming someone who had not arrived. One ox is unyoked and the other still yoked when he takes the guest offering to keep the sacrifice continuous. The wife takes hold from behind, for the wife controls the household stores. He portions out the offering with her consent. Whatever part of the sacrifice the wife performs makes a pair. This is also the wife’s own…
 
 ### Explanation
 
@@ -928,7 +928,7 @@ One animal still draws the cart while the other marks arrival. The wife authoriz
 
 ### Meaning
 
-… hold on the sacrifice to keep it unbroken. However many attendants a king brings, hospitality is extended to all of them. The metres are King Soma’s attendants. “You are the hospitality of Agni, you for Viṣṇu,” he says. By this he welcomes Gāyatrī. “You are the hospitality of Soma, you for Viṣṇu,” he says. By this he welcomes Triṣṭubh. “You are the hospitality of the guest, you for Viṣṇu,” he says. For Jagatī …
+…hold on the sacrifice to keep it unbroken. However many attendants a king brings, all receive hospitality. The metres are King Soma’s attendants. “You are the hospitality of Agni, you for Viṣṇu,” he says. By this he welcomes Gāyatrī. “You are the hospitality of Soma, you for Viṣṇu,” he says. By this he welcomes Triṣṭubh. “You are the hospitality of the guest, you for Viṣṇu,” he says. For Jagatī…
 
 ### Explanation
 
@@ -938,7 +938,7 @@ Soma arrives as a king. Each accompanying metre receives its own welcome.
 
 ### Meaning
 
-… he provides hospitality by this. “You for Agni who gives increase of wealth, you for Viṣṇu,” he says. By this he welcomes Anuṣṭubh. “You for the falcon who brought Soma, you for Viṣṇu,” he says. By this he welcomes Gāyatrī. He takes five portions. Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. Teachers of sacred knowledge ask, “Why is hospitality provided for Gāyatrī at both ends?” Because she once brought Soma …
+…he provides hospitality by this. “You for Agni who gives increase of wealth, you for Viṣṇu,” he says. By this he welcomes Anuṣṭubh. “You for the falcon who brought Soma, you for Viṣṇu,” he says. By this he welcomes Gāyatrī. He takes five portions. Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. Those who discuss sacred knowledge ask, “Why is hospitality provided for Gāyatrī at both ends?” Because she once brought Soma…
 
 ### Explanation
 
@@ -948,7 +948,7 @@ Gāyatrī receives both the first portion as Agni’s metre and the fifth as the
 
 ### Meaning
 
-… down, hospitality is provided for Gāyatrī at both ends, first and last. The guest offering is the head of the sacrifice. The cake is on nine potsherds. Hence the head is joined together in nine ways. The cake is on nine potsherds. These form three sets of three, matching the threefold chant arrangement. The threefold chant is brilliance. He puts brilliance in the head of the sacrifice. The cake is on nine potsherds. These form three sets of three matching the threefold breath. Threefold indeed …
+…down, hospitality is provided for Gāyatrī at both ends, first and last. The guest offering is the head of the sacrifice. The cake is on nine potsherds. Hence the head is stitched together in nine ways. The cake is on nine potsherds. These form three sets of three, matching the threefold chant arrangement. The threefold chant is brilliance. He puts brilliance in the head of the sacrifice. The cake is on nine potsherds. These form three sets of three matching the threefold breath. Threefold indeed…
 
 ### Explanation
 
@@ -958,7 +958,7 @@ The nine potsherds give the head of the sacrifice both the power of the chant an
 
 ### Meaning
 
-… is breath. He places the threefold breath in due order in the head of the sacrifice. The horsehair grasses are Prajāpati’s eyelashes and the crosspiece is of sugarcane. With a bundle of horsehair grass and a sugarcane crosspiece he puts Prajāpati’s eye together. The Asuras used to snatch up and eat the offerings the gods made. The gods saw the kārṣmarya tree. “It is suitable for work. Let us work with it.” They made enclosing sticks of kārṣmarya …
+…is breath. He places the threefold breath in due order in the head of the sacrifice. The horsehair grasses are Prajāpati’s eyelashes and the crosspiece is of sugarcane. With a bundle of horsehair grass and a sugarcane crosspiece he puts Prajāpati’s eye together. The Asuras used to snatch away and eat the offerings the gods made. The gods saw the kārṣmarya tree. “It is fit for work. Let us work with it.” They made enclosing sticks of kārṣmarya wood…
 
 ### Explanation
 
@@ -968,7 +968,7 @@ The bundle and crosspiece provide the parts of the eye. The enclosing sticks ans
 
 ### Meaning
 
-… and with them drove off the demons. The sticks are of kārṣmarya to drive off demons. He makes them touch to leave demons no passage. He places none in front, for the rising sun drives the demons off in front. He sets two fuel sticks upright, driving the demons off above. One he sets with a formula and the other silently to make a pair. He sets two. The sacrificer is two-footed. This gives him a footing. Teachers of sacred knowledge ask …
+…and with them drove off the demons. They use kārṣmarya wood for the enclosing sticks to drive off demons. He makes the sticks touch to leave demons no passage. He places none in front, for the rising sun drives off the demons in front. He sets two fuel sticks upright, driving off the demons above. He sets one with a formula and the other silently to make a pair. He sets two. The sacrificer is two-footed. This gives him a footing. Those who discuss sacred knowledge ask…
 
 ### Explanation
 
@@ -978,7 +978,7 @@ The enclosure is guarded on the open eastern side by sunrise and overhead by upr
 
 ### Meaning
 
-“These two are Agni and Soma. How is hospitality provided for Soma and none for Agni?” By kindling fire through friction and casting it into the fire he provides hospitality for Agni. Moreover they say, “Agni is all the gods.” By churning fire after the oblation has been set down he brings all the gods to birth for the oblation ready before them.
+…“These two are Agni and Soma. How is hospitality provided for Soma and none for Agni?” By kindling fire through friction and casting it into the fire he provides hospitality for Agni. Moreover they say, “Agni is all the gods.” By churning fire after setting down the oblation he brings all the gods to birth for the oblation ready before them.
 
 ### Explanation
 
@@ -988,7 +988,7 @@ The new fire both welcomes Agni and brings the gods to the waiting food.
 
 ### Meaning
 
-“Who indeed,” “strength,” “he says,” “when,” “may I partake, thus,” “your, Agni,” and eleven.
+The index for section 2 gives “who indeed,” “might,” “he says,” “when,” “may I partake, thus” and “your, O Agni.” It counts eleven more words.
 
 ### Explanation
 
@@ -998,7 +998,7 @@ These are the recitation cues and concluding count for the second section.
 
 ### Meaning
 
-The gods and Asuras were at war. The gods disliked one another. Refusing to acknowledge one another’s seniority, they broke into five groups, Agni with the Vasus, Soma with the Rudras, Indra with the Maruts, Varuṇa with the Ādityas and Bṛhaspati with the All-gods. They thought, “We are yielding to our enemies the Asuras because we dislike one another. Let us cut off and pool portions of these bodies so dear to us. Let him be severed from them who …”
+The gods and Asuras were at war. The gods disliked one another. Refusing to acknowledge one another’s seniority, they split into five groups, Agni with the Vasus, Soma with the Rudras, Indra with the Maruts, Varuṇa with the Ādityas and Bṛhaspati with the All-gods. They thought, “We are yielding to our enemies the Asuras because we dislike one another. Let us cut off and pool portions of these bodies so dear to us. Let him be severed from them who…
 
 ### Explanation
 
@@ -1008,7 +1008,7 @@ The five factions seek to bind one another by staking portions of their own pers
 
 ### Meaning
 
-“… first betrays another among us.” Hence the first to betray his fellows in the Tanunaptra covenant meets with distress. He cuts off and pools portions for the covenant to overcome his rival. He himself prospers and his rival comes to ruin. He cuts five portions, for they united in five groups. Also Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. “I take you for the lord of approach,” he says. The life breath indeed …
+…first betrays another among us.” Hence the first to betray his fellows in the Tānūnaptra pact meets with distress. He cuts off and pools portions for the pact to overcome his rival. He himself prospers and his rival comes to ruin. He cuts five portions, for the five groups pooled their portions. Also Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. “I take you for the lord of approach,” he says. The life breath…
 
 ### Explanation
 
@@ -1018,7 +1018,7 @@ The five portions recall the groups that swore the pact. The first formula begin
 
 ### Meaning
 
-… is the lord of approach. He gratifies the life breath. “For the lord who moves about,” he says. Mind is that lord. He gratifies mind. “For Tanunaptr,” he says, for they pooled those bodies. “For the powerful,” he says, for they pooled them for power. “For the strongest in might,” he says, for they pooled the strongest part of themselves. “You are unassailed, unassailable,” he says, for this is unassailed and unassailable. “The strength of the gods …”
+…is the lord of approach. He gratifies the life breath. “For the lord who moves about,” he says. Mind is that lord. He gratifies mind. “For Tanūnaptṛ,” he says, for they pooled those bodies. “For the mighty one,” he says, for they pooled them for power. “For the strongest in might,” he says, for they pooled the strongest part of themselves. “You are unassailed, unassailable,” he says, for this is unassailed and unassailable. “The might of the gods…”
 
 ### Explanation
 
@@ -1028,7 +1028,7 @@ The names in the pledge recall the strength each god surrendered to the common f
 
 ### Meaning
 
-… he says, for this is the strength of the gods. “Guard against accusation, beyond accusation,” he says, for it guards against accusation and is beyond accusation. “May the lord of consecration approve my consecration,” he says. This accords with the formula. The gods made clarified butter into a thunderbolt and struck Soma. When they perform the covenant rite they come quite close to him with it. “Stalk by stalk, divine Soma, may you swell,” he says. Whatever …
+…he says, for this is the strength of the gods. “Guard against accusation, yourself beyond reproach,” he says, for this protects against accusation and is itself beyond reproach. “May the lord of consecration approve my consecration,” he says, following the formula exactly. The gods made ghee into a thunderbolt and struck Soma. When they perform the covenant rite they bring it quite close to him. “Divine Soma, may each stalk of yours swell,” he says. Whatever…
 
 ### Explanation
 
@@ -1038,7 +1038,7 @@ Butter once used as a weapon now comes near Soma again. The prayer calls for his
 
 ### Meaning
 
-… of him dries away or dwindles, with this he makes it swell again. “May Indra swell for you. Swell for Indra,” he says, making both Indra and Soma swell. “Make your friends swell with gain and understanding,” he says. His friends are the officiants and he makes them flourish. “Divine Soma, may I safely reach your pressing day …”
+…of him dries out or dwindles he makes swell again by this means. “May Indra swell for you. Swell for Indra,” he says, making both Indra and Soma swell. “Make your friends grow in wealth and understanding,” he says. The officiating priests are his friends. He makes them flourish. “Divine Soma, may I reach your pressing day in safety,”
 
 ### Explanation
 
@@ -1048,7 +1048,7 @@ The increase sought for the stalks is extended to Indra and to all who officiate
 
 ### Meaning
 
-… he says. This is the blessing he asks. Those who make Soma swell move away from this world, for the swollen Soma has the midspace for his deity. “For the seeking of riches, for the sending forth of good fortune,” he says. Having bowed to heaven and earth they stand firm in this world. The gods and Asuras were at war. In fear the gods entered Agni. Hence they say, “Agni is all the gods.” They …
+he says. This is the blessing he seeks. Those who make Soma swell move away from this world, for Soma once swollen has the middle air for his deity. “To seek riches, to advance good fortune,” he says. By bowing to Heaven and Earth they gain a firm footing in this world. The gods and Asuras faced each other in battle. The gods took fright and entered Agni. That is why they say, “Agni is all the gods.” They…
 
 ### Explanation
 
@@ -1058,7 +1058,7 @@ Bowing to heaven and earth restores a footing here after the rite has drawn the 
 
 ### Meaning
 
-… made Agni their shield and overcame the Asuras. One who undertakes the intermediate consecration enters Agni, as it were, to overcome his rival. He prospers himself and his rival comes to ruin. By consecration he protects himself, by the intermediate consecration his offspring. He tightens his girdle, for offspring are closer within than oneself. He takes his vow food hot and cleanses himself with hot waters, for cold blows fire out. This is to kindle it. “Agni, that body of yours belonging to Rudra,” he says. With its own deity he subjects it to the vow, to give them a common origin and bring peace.
+…made Agni their shield and overcame the Asuras. Whoever undertakes the intermediate consecration enters Agni, as it were, to overcome his rival. He prospers and his rival goes to ruin. The consecration protects him, the intermediate consecration his offspring. He tightens his girdle, for his offspring lie deeper within him than his own self. He takes the food of his vow hot and washes with hot water to kindle the fire, for cold puts fire out. “Agni, that form of yours belonging to Rudra,” he says. With its own deity he brings it under the vow, to give them a common origin and bring peace.
 
 ### Explanation
 
@@ -1068,7 +1068,7 @@ The tighter girdle protects what is within. The heat of food and water sustains 
 
 ### Meaning
 
-“Will shoot, thus,” “he should offer,” “evening and morning Upasads,” “twenty-four together,” “four first,” and sixteen.
+The index for section 3 gives “will shoot,” “he should offer,” “evening and morning Upasads,” “twenty-four together” and “four first.” It counts sixteen more words.
 
 ### Explanation
 
@@ -1078,7 +1078,7 @@ These are the recitation cues and concluding count for the third section.
 
 ### Meaning
 
-Those Asuras had three forts. The lowest was iron, the next silver and the next gold. The gods could not conquer them. They sought to conquer them by siege, the Upasad. Hence both the man who knows this and the man who does not say, “By siege they conquer a great fort.” They fitted together an arrow with Agni as its face, Soma as its barb and Viṣṇu as its shaft. They said, “Who will shoot it?”
+The Asuras had three forts. The lowest was iron, the next silver and the last gold. The gods could not capture them. They tried to take them by siege, the Upasad. That is why both those who know this and those who do not say, “A great fort falls to a siege.” They made an arrow with Agni for its point, Soma for its barb and Viṣṇu for its shaft. They asked, “Who will shoot this arrow?”
 
 ### Explanation
 
@@ -1088,7 +1088,7 @@ The name of the repeated Upasad service also describes the investment of a forti
 
 ### Meaning
 
-“Rudra,” they said. “Rudra is fierce. Let him shoot.” He said, “Let me choose a boon. Let me alone be overlord of animals.” Hence Rudra is overlord of animals. Rudra loosed the arrow. Breaking through the three forts, he drove the Asuras out of these worlds. The Upasads are performed to drive away rivals. He should offer no other oblation before it. Were he to offer another oblation first …
+“Rudra,” they said. “Rudra is fierce. Let him shoot.” He said, “I choose a boon. Let me alone be lord of the animals.” That is why Rudra is lord of the animals. Rudra let the arrow fly. He pierced the three forts and drove the Asuras out of these worlds. The Upasads are performed to drive away rivals. Let him offer no other oblation first. If he offered another first…
 
 ### Explanation
 
@@ -1098,7 +1098,7 @@ Command over animals is Rudra’s price for firing the arrow through the three f
 
 ### Meaning
 
-… he would give it a different head. He pours the preliminary stream with the dipping spoon to mark out the sacrifice. Stepping across away from himself, he offers. The sacrificer drives his rivals away out of these worlds. Stepping back across, he offers the Upasad. Having expelled his rivals from these worlds and conquered them, he climbs into their realm. By their morning Upasads the gods drove the Asuras out of day and by their evening ones out of night. When evening and morning Upasads …
+…he would give the sacrifice a different head. He pours a preliminary stream of ghee with the dipping spoon to mark out the sacrifice. He steps across facing away and makes an offering. The sacrificer drives his rivals out of these worlds. He steps back across and offers the Upasad. Having driven his rivals out of these worlds and conquered them, he ascends to their realm. The gods drove the Asuras out of the day with the morning Upasads and out of the night with the evening ones. When the evening and morning Upasads…
 
 ### Explanation
 
@@ -1108,7 +1108,7 @@ The two movements first expel the rival and then occupy his place. The same patt
 
 ### Meaning
 
-… are performed, the sacrificer drives rivals out of both day and night. He should make the morning offering verses the evening invitation verses to keep their power fresh. He undertakes three Upasad days. These worlds are three. He gratifies these worlds. They make six services. The seasons are six. He gratifies the seasons. At a Soma rite lasting several days he undertakes twelve Upasad days. Twelve months make a year. He gratifies the year. They make twenty-four …
+…are performed the sacrificer drives his rivals out of both day and night. Let him use the morning offering verses as the evening invitation verses to keep their power fresh. He observes three days of Upasads. The worlds are three. He gratifies these worlds. The services come to six. The seasons are six. He gratifies the seasons. At a Soma rite lasting several days he observes twelve days of Upasads. Twelve months make a year. He gratifies the year. The services come to twenty-four…
 
 ### Explanation
 
@@ -1118,7 +1118,7 @@ Morning and evening services double the number of days. Each total corresponds t
 
 ### Meaning
 
-… services. There are twenty-four half-months. He gratifies the half-months. One who desires, “May I prosper in this world,” should undertake the intermediate consecration shaped like an awl’s point. One first, then two, then three, then four. This is the awl-point consecration. He prospers in this world. One who desires, “May I prosper in the other world,” should undertake the intermediate consecration wider at the farther end. Four first, then three, then two, then one. This is the consecration wider at the farther end. He prospers in the other world.
+…in all. There are twenty-four half-months. He gratifies the half-months. Whoever wishes, “May I prosper in this world,” should undertake the intermediate consecration shaped like an awl’s point. One first, then two, then three, then four. This is the awl-point consecration. He prospers in this world. Whoever wishes, “May I prosper in the other world,” should undertake the intermediate consecration wider at the far end. Four first, then three, then two, then one. This is the consecration wider at the far end. He prospers in the other world.
 
 ### Explanation
 
@@ -1128,7 +1128,7 @@ The numbers refer to the cow’s teats supplying the vowed milk ration, as expla
 
 ### Meaning
 
-“He secures,” “stealer of treasures,” “being an altar,” “of the Asuras,” “being an altar,” “they become,” and twenty-five.
+The index for section 4 gives “he secures,” “stealer of riches,” “being an altar,” “of the Asuras,” “being an altar” and “they become.” It counts twenty-five more words.
 
 ### Explanation
 
@@ -1138,7 +1138,7 @@ These are the recitation cues and final count for the fourth section.
 
 ### Meaning
 
-Those undertaking the Upasads go to heaven. One among them who has another portion ladled out falls behind. “You did not ladle it out,” as though it had been well ladled out. One who wearily falls behind others travelling on their own business may even have to lodge with a stranger. Therefore once he has ladled out a portion he should not ladle out another. He should ladle out curds. This is the form of cattle. By their form he secures cattle.
+Those who undertake the Upasads travel to the heavenly world. Whoever among them has a further helping ladled out for himself falls behind. “You did not ladle it out,” he says, though it seems to have been well ladled out. A tired man who falls behind others travelling on their own business may even have to stay with a stranger. So once he has ladled out a portion he should take no more. He should ladle out curds. This is the form of cattle. Through their form he secures cattle.
 
 ### Explanation
 
@@ -1148,7 +1148,7 @@ The wording of the brief exchange over ladling is uncertain. The traveller who f
 
 ### Meaning
 
-Sacrifice hid from the gods. Taking Viṣṇu’s form he entered the earth. Joining hands, the gods searched for him. Indra stepped right over him. He said, “Who is this who stepped right over me?” “I am the one who strikes in a difficult place. Who are you?” “I am the one who brings things out of a difficult place.” He said, “You called yourself a striker in a difficult place. This boar, the thief of treasures …”
+Sacrifice hid from the gods. He took the form of Viṣṇu and entered the earth. The gods joined hands and searched for him. Indra stepped right over him. “Who stepped right over me?” he asked. “I am the one who strikes in a difficult place. Who are you?” “I am the one who brings things out of a difficult place.” He said, “You claimed you could strike in a difficult place. This boar, the stealer of riches…
 
 ### Explanation
 
@@ -1158,7 +1158,7 @@ Indra and the hidden Sacrifice declare complementary powers. Each will call on t
 
 ### Meaning
 
-“… keeps the Asuras’ wealth, the treasure to be found, beyond seven mountains. Kill him if you are one who strikes in a difficult place.” Indra pulled up a bunch of darbha grass, pierced seven mountains and killed him. He said, “You called yourself one who brings things out of a difficult place. Bring him out.” Sacrifice himself brought the sacrifice to the gods. That they found the Asuras’ wealth to be found is one reason the altar is called *vedi*. To the Asuras …
+…guards the Asuras’ wealth beyond seven mountains, a treasure to be found. Kill him if you can strike in a difficult place.” Indra pulled up a tuft of darbha grass, pierced the seven mountains and killed the boar. “You claimed you could bring things out of a difficult place,” he said. “Bring him out.” Sacrifice himself brought the sacrifice to the gods. They found the Asuras’ treasure. That is one reason the altar is called *vedi*. To the Asuras…
 
 ### Explanation
 
@@ -1168,7 +1168,7 @@ The first derivation of *vedi* links the altar with the finding of the hidden tr
 
 ### Meaning
 
-… this earth once belonged. The gods had as much as a man sitting down can see. The gods said, “Let us too have a share in her.” “How much shall we give you?” “Give us as much as this she-wolf can go around three times.” Indra took the form of a she-wolf and went round the whole earth three times. Thus they gained this earth. Because they gained her, the altar has its name *vedi*.
+…this earth once belonged. The gods had only as much as a seated man can see. The gods said, “Let us too have a share of her.” “How much shall we give you?” “Give us as much as this she-wolf can circle three times.” Indra took the form of a she-wolf and circled the whole earth three times. In this way they gained the earth. It is because they gained her that the altar is called *vedi*.
 
 ### Explanation
 
@@ -1178,7 +1178,7 @@ The second derivation takes the entire earth gained by Indra as the original alt
 
 ### Meaning
 
-This whole earth is the altar. Thinking, “I can manage this much,” men measure off a part and sacrifice. It is thirty steps across at the back, thirty-six eastwards and twenty-four across in front. These make groups of ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat. He digs up the ground, removing what is impure in it. He digs it up. Hence plants perish. He spreads the altar grass. Hence plants spring up again. Above the grass he spreads an upper layer. The grass is the people and the upper grass the sacrificer. He sets the sacrificer above the man who does not sacrifice. Hence the sacrificer is superior to the nonsacrificer.
+The whole earth is the altar. Thinking “I can manage this much,” people measure off a portion and sacrifice. The altar measures thirty steps across at the back, thirty-six eastwards and twenty-four across at the front. These make groups of ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat. He digs up the ground, removing whatever in it is unfit for sacrifice. He digs it up. That is why plants die. He spreads altar grass. That is why plants grow back. Over the grass he spreads an upper layer of grass. The grass is the people and the upper layer the sacrificer. He sets the sacrificer above the man who does not sacrifice. That is why the sacrificer ranks higher than the man who does not sacrifice.
 
 ### Explanation
 
@@ -1188,7 +1188,7 @@ The dimensions total ninety steps. The two layers of grass express a ranking amo
 
 ### Meaning
 
-“This indeed,” “fierce as it were,” “with one ration,” “by himself,” “of the sacrificer,” and thirteen.
+The index for section 5 gives “this indeed,” “somewhat fierce,” “with one ration,” “by himself” and “of the sacrificer.” It counts thirteen more words.
 
 ### Explanation
 
@@ -1198,7 +1198,7 @@ These are the recitation cues and final count for the fifth section.
 
 ### Meaning
 
-When a man takes up a load beyond his strength he is torn apart. If a one-day sacrifice had twelve Upasad days and a longer one three, the sacrifice would go against the grain. Three Upasad days for the one-day rite and twelve for the longer give the sacrifice strength and go with the grain. One teat belongs to the calf, for it has a share. Then he takes as his vowed ration the milk of one teat, then two, then three, then four. This indeed …
+A man tears himself apart when he takes up a load beyond his strength. Twelve Upasad days for a one-day rite and three for a longer one would go against the grain of the sacrifice. Three for the one-day rite and twelve for the longer one give the sacrifice strength and follow its grain. One teat belongs to the calf, for it has a share. Then he takes as his vowed ration the milk of one teat, then two, then three, then four. This…
 
 ### Explanation
 
@@ -1208,7 +1208,7 @@ The burden should suit the rite. The teat count measures the milk allowed during
 
 ### Meaning
 
-… is the vow called Razor-edged. With it he drives away rivals already born and holds back those yet to be born. From less he advances to more. He takes as his vowed ration first the milk of four teats, then three, then two, then one. This is the vow called Well-hipped, full of austerity and leading to heaven. He also multiplies in children and livestock. The royal man’s vow food is barley gruel. Barley gruel is rather harsh and rather fierce …
+…is the vow called Razor-edged. With it he drives away rivals already born and holds back those yet to be born. He also advances from less to more. He takes as his vowed ration the milk of four teats first, then three, then two, then one. This is the vow called Well-hipped, a discipline of austerity leading to heaven. He multiplies in offspring and livestock. A man of royal rank takes barley gruel for his vow. Barley gruel is somewhat harsh and somewhat fierce…
 
 ### Explanation
 
@@ -1218,7 +1218,7 @@ The two sequences reverse one another. The first is directed against rivals and 
 
 ### Meaning
 
-… is the royal man. It has the form of the thunderbolt, for success. The Vaishya’s food is curds made with hot milk, the form of a cooked offering, for increase. The Brahmin’s is milk. The Brahmin is brilliance and milk is brilliance. By brilliance he puts brilliance, milk, in himself. Embryos also grow by milk. The consecrated man is like an embryo. When milk is his vow food he makes himself grow. Manu had three rations, the Asuras two and the gods one …
+…is the man of royal rank. It has the form of the thunderbolt, to ensure success. A Vaiśya takes curds, the form of a cooked offering, for increase. A Brahmin takes milk. The Brahmin is brilliance and milk is brilliance. By brilliance he puts brilliance, milk, into himself. Embryos also grow on milk. A consecrated man is like an embryo. With milk as the food of his vow, he makes himself grow. Manu had three rations, the Asuras two and…
 
 ### Explanation
 
@@ -1228,7 +1228,7 @@ The prescribed foods distinguish three social ranks. Milk also nourishes the ini
 
 ### Meaning
 
-… ration. Morning, noon and evening were Manu’s rule, the pattern of the cooked sacrifice, for increase. Morning and evening were the Asuras’ rule, lacking a middle, the form of hunger. Hence they perished. Midday and midnight were the gods’ times. Hence they prospered and went to heaven. When he takes his vowed food at midday and midnight, since men enjoy food in the middle of the body, he places nourishment in his middle to overcome his rival. He himself prospers …
+…the gods one. Morning, midday and evening were Manu’s rule, the pattern of the cooked sacrifice, for increase. Morning and evening were the Asuras’ rule. Lacking a middle, it was the form of hunger. So they perished. Midday and midnight were the gods’ times. So they prospered and went to heaven. When he takes the food of his vow at midday and midnight, he puts nourishment in the middle of his body, where people enjoy food. He does so to overcome his rival. He prospers himself…
 
 ### Explanation
 
@@ -1238,7 +1238,7 @@ The two midpoints of day and night correspond to the middle of the body. The pas
 
 ### Meaning
 
-… and his rival perishes. The initiate is an embryo and the initiate’s shelter a womb. If he stayed away from the shelter it would be like an embryo falling from the womb. He must not stay away, for his own protection. Agni is a tiger guarding the household. If the initiate went away, Agni might rise up after him and kill him. He must not stay away, for his own safety. He sleeps on the south side. This is the sacrificer’s place. He sleeps in his own place. He sleeps facing Agni. He sleeps facing the deities and the sacrifice.
+…and his rival perishes. The consecrated man is an embryo and his hut a womb. If he went away from the hut it would be just like an embryo falling from the womb. For his own protection he must stay there. Agni is a tiger guarding the household. If the consecrated man went away, Agni might rise up after him and kill him. For his own safety he must stay there. He sleeps on the south side, the sacrificer’s place. He sleeps in his own place. He sleeps facing Agni, facing the gods and the sacrifice.
 
 ### Explanation
 
@@ -1248,7 +1248,7 @@ The shelter keeps the embryo within its womb. The household guardian threatens t
 
 ### Meaning
 
-“For travelling,” “and the offering shed,” “livestock,” “with evil,” and eighteen.
+The index for section 6 gives “to pass,” “and the offering shed,” “livestock” and “by evil.” It counts eighteen more words.
 
 ### Explanation
 
@@ -1258,7 +1258,7 @@ These are the recitation cues and final count for the sixth section.
 
 ### Meaning
 
-For a man of whom he wishes, “May another sacrifice come readily to him and may he win heaven,” he should officiate on ground with the offering in front. This is ground where the Hotṛ reciting the morning litany has a clear view of fire, water and the sun. Another sacrifice comes readily to him and he wins heaven. For a man with a rival he should officiate on ground that reaches a boundary. He should make it touch a path or a pit so closely that there is no room for a cart to go by …
+For a man of whom he wishes, “May another sacrifice come to him and may he win heaven,” he should officiate on sacrificial ground with the offering in front. On such ground the Hotṛ reciting the morning litany has a clear view of the fire, the waters and the sun. Another sacrifice comes to him and he wins heaven. For a man with a rival he should officiate on ground that reaches its limit. Let him take it right up to a path or pit, leaving no room for a cart to pass…
 
 ### Explanation
 
@@ -1268,7 +1268,7 @@ The first site offers an open view. At the second the edge of the ground must re
 
 ### Meaning
 
-… or for a chariot. This is ground that reaches its limit. He reaches his rival and his rival does not reach him. For one desiring cattle he should officiate on ground with one rise. From ground with one rise the Angirases created cattle. The rise should lie between the assembly hall and the offering shed. This is ground with one rise and he gains cattle. For one desiring heaven he should officiate on ground with three rises. From such ground the Angirases went to heaven. Between the Āhavanīya fire and the offering shed …
+…or for a chariot. This is ground that reaches its limit. He reaches his rival and his rival cannot reach him. For one who wants cattle he should officiate on ground with a single rise. From such ground the Aṅgirases created cattle. The rise should lie between the assembly hall and the offering shed. This is ground with one rise and he gains cattle. For one who desires heaven he should officiate on ground with three rises. From such ground the Aṅgirases went to heaven. Between the offering fire and the offering shed…
 
 ### Explanation
 
@@ -1278,7 +1278,7 @@ The single rise recalls the creation of livestock. Three rises mark the course t
 
 ### Meaning
 
-… there should be a rise, another between the offering shed and the assembly hall and another between the assembly hall and the Gārhapatya fire. This is ground with three rises. He goes to heaven. For one desiring a firm footing he should officiate on stable ground. Ground level on every side is stable. He stands firmly. For one desiring livestock he should officiate where plants of different kinds grow interwoven. This is the form of livestock. By their form he secures livestock for him …
+…there should be a rise, another between the offering shed and the assembly hall and another between the assembly hall and the household fire. This is ground with three rises. He goes to heaven. For one who wants a firm footing he should officiate on stable ground, ground level on all sides. He stands firm. For one who wants livestock he should officiate where different kinds of plants grow interwoven. This is the form of livestock. Through their form he secures livestock for him…
 
 ### Explanation
 
@@ -1288,7 +1288,7 @@ The relative positions of the fires and buildings determine where the rises must
 
 ### Meaning
 
-… and he has livestock. For one of whom he wishes, “May I make Nirriti seize his sacrifice,” he should officiate on ground seized by Nirriti, a bare patch amid otherwise similar land. He makes Nirriti seize his sacrifice. For a man desiring distinction whose fitness to share a vessel or a bed is questioned, he should officiate on ground sloping apart, eastwards from the Āhavanīya and westwards from the Gārhapatya. This is ground sloping apart. He parts from evil and his rival. No one questions him over vessel or bed. For one desiring prosperity he should officiate on ground needing work. Man too must be fashioned. He prospers.
+…and the man gains livestock. For a man of whom he wishes, “May I cause Nirṛti to seize his sacrifice,” he should officiate on ground seized by Nirṛti, a bare patch amid otherwise uniform land. He causes Nirṛti to seize the sacrifice. For a man seeking distinction whose fitness to share a vessel or a bed is questioned, he should officiate on ground sloping in opposite directions, east from the offering fire and west from the household fire. This is ground that slopes apart. He parts from evil and his rival. No one questions his fitness to share a vessel or a bed. For one seeking prosperity he should officiate on ground that needs work. A man too must be fashioned. He prospers.
 
 ### Explanation
 
@@ -1298,7 +1298,7 @@ A barren patch brings the power of destruction. Slopes running in opposite direc
 
 ### Meaning
 
-“He measures,” “by name,” “firm,” “away,” “with grief,” and three.
+The index for section 7 gives “he measures,” “by name,” “firm,” “away” and “with grief.” It counts three more words.
 
 ### Explanation
 
@@ -1308,7 +1308,7 @@ These are the recitation cues and concluding count for the seventh section.
 
 ### Meaning
 
-The upper altar assumed the form of a lioness and withdrew to stand between the two sides. The gods thought, “Whichever side she turns to will possess all this.” They invited her. She said, “Let me choose a boon. Through me you shall attain all your wishes, but let the oblation reach me before Agni.” Hence they pour the offering over the upper altar before Agni, for that is the boon she chose. He measures her out with the yoke pin.
+The upper altar took the form of a lioness and withdrew to stand between the two sides. The gods thought, “Whichever side she joins will have all this.” They invited her. She said, “Let me choose a boon. Through me you shall attain all your wishes, but let the oblation reach me before Agni.” That is why they pour the offering over the upper altar before Agni. It was the boon she chose. He measures her with a yoke pin.
 
 ### Explanation
 
@@ -1318,7 +1318,7 @@ The altar’s decision between gods and Asuras earns her the first share of the 
 
 ### Meaning
 
-That is her measure. Also, with what is yoked he secures what is yoked. “You are my way to finding,” he says, for once found she helped them. “You are my way for the afflicted,” he says, for she helped them in affliction. “Help me in need,” he says, for she helped them in need. “Help me in distress,” he says, for she helped them in distress. “May Agni named Nabhas know you …”
+That is her measure. With what belongs to the yoke he also secures what is yoked. “You are my way to finding,” he says, for once found she helped them. “You are my way for the afflicted,” he says, for she helped them in affliction. “Help me in need,” he says, for she helped them in need. “Help me in distress,” he says, for she helped them in distress. “May Agni named Nabhas know you…
 
 ### Explanation
 
@@ -1328,7 +1328,7 @@ The paired names *Vittāyanī* and *Tiktāyanī* are difficult. The text explain
 
 ### Meaning
 
-“… O Agni Angiras.” With this he carries earth three times. He secures the fires in these worlds. He carries a fourth time in silence, securing what is unexpressed. “You are a lioness, you are a queen,” he says, for she took the form of a lioness and withdrew to stand between the two sides. “Spread wide. May the lord of the sacrifice spread wide through you,” he says. He makes the sacrificer spread through offspring and livestock. “Firm …”
+…Agni Aṅgiras.” With this he carries earth three times. He secures the fires in these worlds. He carries a fourth load in silence and secures what remains unspoken. “You are a lioness, you are a queen,” he says, for she took the form of a lioness and withdrew to stand between the two sides. “Spread wide. Through you may the lord of the sacrifice spread wide,” he says. He makes the sacrificer spread through offspring and cattle. “Firm…
 
 ### Explanation
 
@@ -1338,7 +1338,7 @@ Three loads provide for the known fires. The silent fourth extends the rite beyo
 
 ### Meaning
 
-“… are you,” he says as he tamps it down for stability. “Be clean for the gods, be adorned for the gods,” he says as he brushes and scatters the earth for purification. “May Indraghosha with the Vasus guard you in front,” he says. He sprinkles her from the directions. “If the upper altar has turned to the gods, let us fight it out here,” said the Asuras. Raising the thunderbolt they advanced upon the gods. Indraghosha with the Vasus drove them off in front …
+…are you,” he says, tamping the earth down to make it steady. “Cleanse yourself for the gods. Adorn yourself for the gods.” He sprinkles and scatters the earth to purify it. “May Indraghoṣa with the Vasus guard you in front,” he says. He sprinkles her from the quarters. “If the upper altar has gone over to the gods, let us fight it out here,” said the Asuras. They raised the thunderbolt and advanced on the gods. Indraghoṣa with the Vasus drove them back in front…
 
 ### Explanation
 
@@ -1348,7 +1348,7 @@ Sprinkling the altar recalls the divine defenders who repelled an attack on it.
 
 ### Meaning
 
-… Manojavas with the Fathers on the south, Prachetas with the Rudras behind and Vishvakarman with the Ādityas on the north. Sprinkling the upper altar thus, the sacrificer drives his rivals out of the directions. Indra gave the Yatis to the wolves. They ate them south of the upper altar. He should pour whatever sprinkling water remains south of the upper altar. With it he calms the cruelty committed there. He should think of anyone he hates. He afflicts that man with grief.
+…Manojavas with the Fathers on the south, Pracetas with the Rudras behind and Viśvakarman with the Ādityas on the north. By sprinkling the upper altar in this way the sacrificer drives his rivals from the quarters. Indra handed the Yatis over to wolves. They ate them south of the upper altar. Let him pour out the remaining sprinkling water south of the upper altar. With it he quiets the violence done there. Let him think of the man he hates. He afflicts that man with grief.
 
 ### Explanation
 
@@ -1358,7 +1358,7 @@ The last water goes to the place where the wolves devoured the Yatis. The text a
 
 ### Meaning
 
-“Having found,” “for the godly man,” “of these,” “they said,” “which,” and forty-four.
+The index for section 8 gives “having found,” “for one devoted to the gods,” “of these,” “they said” and “which.” It counts forty-four more words.
 
 ### Explanation
 
@@ -1428,7 +1428,7 @@ Two accounts identify the same sticks with Agni’s own bones and with his dead 
 
 ### Meaning
 
-“The wife,” “they would kill,” “or of earth,” “joined together,” “of Viṣṇu,” and twenty-six.
+The index for section 9 gives “the wife,” “they would kill,” “or of earth,” “stitched together” and “of Viṣṇu.” It counts twenty-six more words.
 
 ### Explanation
 
@@ -1478,7 +1478,7 @@ The third panel restores a lost cart. The final direction links a tight knot wit
 
 ### Meaning
 
-“To drive away,” “hence,” “belonging to the Fathers,” “by him indeed,” “with nine roof panels,” “hence the hall,” and fifteen.
+The index for section 10 gives “to drive away,” “hence,” “belonging to the Fathers,” “by him indeed,” “with nine roof panels” and “hence the hall.” It counts fifteen more words.
 
 ### Explanation
 
@@ -1488,7 +1488,7 @@ These are the recitation cues and final count for the tenth section.
 
 ### Meaning
 
-“At the prompting of the god Savitṛ,” he says as he takes the spade, to receive the impulse. “With the arms of the Aśvins,” he says, for the Aśvins were the Adhvaryus of the gods. “With the hands of Pūṣan,” he says, for control. The spade is like a thunderbolt. “You are a spade, you are a woman,” he says, to bring peace. At every stage of the work demons seek to kill the sacrifice. “The demon is circumscribed, the hostile powers are circumscribed,” he says, to drive away demons.
+“You, at the prompting of the god Savitṛ,” he says as he takes the spade, to receive the impulse. “With the arms of the Aśvins,” he says, for the Aśvins were the Adhvaryus of the gods. “With the hands of Pūṣan,” he says, for control. The spade is like a thunderbolt. “You are a spade, you are a woman,” he says, to bring peace. At every stage of the work demons seek to kill the sacrifice. “The demon is circumscribed, the hostile powers are circumscribed,” he says, to drive away demons.
 
 ### Explanation
 
@@ -1558,7 +1558,7 @@ The overlapping roof gives the sacrificer precedence. The precise construction m
 
 ### Meaning
 
-“I cast out,” “he pours down water with barley,” “the offering shed itself,” and twenty-three.
+The index for section 11 gives “I cast out,” “he pours down water with barley” and “the offering shed itself.” It counts twenty-three more words.
 
 ### Explanation
 
@@ -1608,7 +1608,7 @@ The same equipment forms first a body that eats and then a cow that yields Soma.
 
 ### Meaning
 
-“From the pit,” “for heaven,” “when the departure offerings,” “with a verse to Viṣṇu,” “of earth,” “the Sadhyas,” “you for food, thus,” “with fire, fire round,” “of the victim,” “having seized the victim,” “with fat, the two ladles.” Eleven. “From the pit,” “he approaches the gods,” “he releases,” “for what is cast in,” “fire round,” “having seized the victim,” “four-footed.” Sixty-two. From “from the pit” to “he puts in the animals.” Hari Om. May this be an offering to Sri Krishna.
+The index for the eleven sections gives “from the pit,” “for heaven,” “when the departure offerings,” “with a verse to Viṣṇu,” “for earth,” “the Sādhyas,” “you for food,” “with fire,” “fire around,” “of the victim,” “having seized the victim,” “with fat” and “the two ladles.” For sixty-two recitation units the cues are “from the pit,” “he approaches the gods,” “he releases,” “for what is carried forward,” “fire around,” “having seized the victim” and “four-footed.” The lesson runs from “from the pit” to “he puts among the animals.” Hari Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -1618,7 +1618,7 @@ The register lists eleven sections and cues for sixty-two recitation units, foll
 
 ### Meaning
 
-“When sung,” “he finds,” “for,” “they are conceived,” “facing back,” “to the Udgātṛ,” “are heaped up,” and fourteen.
+The index for section 1 gives “when sung,” “he finds,” “for,” “they are conceived,” “facing west,” “to the Udgātṛ” and “are heaped up.” It counts fourteen more words.
 
 ### Explanation
 
@@ -1658,7 +1658,7 @@ Only four of the guardians gain a share in Soma. Their proximity determines wher
 
 ### Meaning
 
-… these were deprived of a drink of Soma. With the oblations the gods offered eastwards they drove off the Asuras in front. With those they offered westwards they drove off the Asuras behind. Other oblations are offered eastwards. Seated facing west he pours across the hearths. The sacrificer drives rivals away behind and in front. Hence offspring are conceived facing away and are born facing back …
+… these were deprived of a drink of Soma. With the oblations the gods offered eastwards they drove off the Asuras in front. With those they offered westwards they drove off the Asuras behind. Other oblations are offered eastwards. Seated facing west he pours across the hearths. The sacrificer drives rivals away behind and in front. Hence offspring are conceived facing away and, facing back …
 
 ### Explanation
 
@@ -1668,7 +1668,7 @@ The opposed directions of offering defend both sides and supply a pattern for co
 
 ### Meaning
 
-… towards us. These hearths are the vital breaths. If the Adhvaryu crept westwards past them he would drag the breaths together and be liable to die young. The Hotṛ is the navel of the sacrifice. Above the navel is the upward breath, below it the downward breath. If the Adhvaryu crept westwards past the Hotṛ he would put the upward breath in the downward and be liable to die young. The Adhvaryu must not sing along. Speech is his power. If he sang along, to the Udgātṛ …
+… they are born. These hearths are the vital breaths. If the Adhvaryu crept westwards past them he would drag the breaths together and be liable to die young. The Hotṛ is the navel of the sacrifice. Above the navel is the upward breath, below it the downward breath. If the Adhvaryu crept westwards past the Hotṛ he would put the upward breath in the downward and be liable to die young. The Adhvaryu must not sing along. Speech is his power. If he sang along, to the Udgātṛ …
 
 ### Explanation
 
@@ -1688,7 +1688,7 @@ The detour preserves the arrangement of the breaths while allowing the priest to
 
 ### Meaning
 
-“Then,” “they take,” “with his own,” “being,” “for the cry of svadhā,” “he finds.”
+The index for section 2 gives “then,” “they take,” “with his own,” “being,” “the cry of svadhā,” “for” and “he finds.”
 
 ### Explanation
 
@@ -1758,7 +1758,7 @@ The initiate reclaims his person from Agni. The stones that will strip Soma of j
 
 ### Meaning
 
-“I choose,” “with brilliance,” “clear of the axle,” “many-branched,” “he should cut,” “this indeed is the sacrifice,” “another sacrifice comes to him,” “to attain,” and nineteen.
+The index for section 3 gives “I choose,” “with brilliance,” “clear of the axle,” “many-branched,” “he should cut,” “this indeed is the sacrifice,” “another sacrifice comes to him” and “to attain.” It counts nineteen more words.
 
 ### Explanation
 
@@ -1778,7 +1778,7 @@ The words of selection describe the tree’s actual position among the others in
 
 ### Meaning
 
-“… as belonging to Viṣṇu for the worship of the gods,” he says, for he chooses it for worship. “May the god Savitṛ anoint you with sweetness,” he says, anointing it with brilliance. “Plant, protect it. Axe, do it no harm,” he says. The axe is the thunderbolt. This is to bring peace. The tree fears the axe and its brilliance flies away with the first chip. He should bring back the first chip that flies off. He brings the tree back with its brilliance …
+“… as belonging to Viṣṇu for the worship of the gods,” he says, for he chooses it for worship. “May the god Savitṛ anoint you with sweetness,” he says, anointing it with brilliance. “Plant, protect it. Axe, do it no harm,” he says. The axe is the thunderbolt. This is to bring peace. The tree fears the axe and its brilliance flies away with the first chip. He should bring back the first chip that flies off. With its brilliance …
 
 ### Explanation
 
@@ -1788,7 +1788,7 @@ Saving the first chip preserves what the tree loses at the first blow.
 
 ### Meaning
 
-… intact. These worlds fear the post as it falls forward. “Do not scratch heaven with your tip, do not harm midspace with your middle,” he says, calming it towards these worlds. “Lord of the wood, grow a hundred shoots,” he says as he offers on the stump. Hence more stems rise from the cut stumps of trees. “May we grow a thousand shoots,” he says. This is the blessing he asks. Clear of the axle …
+… he brings the tree back. These worlds fear the post as it falls forward. “Do not scratch heaven with your tip, do not harm midspace with your middle,” he says, calming it towards these worlds. “Lord of the wood, grow a hundred shoots,” he says as he offers on the stump. Hence more stems rise from the cut stumps of trees. “May we grow a thousand shoots,” he says. This is the blessing he asks. Clear of the axle …
 
 ### Explanation
 
@@ -1828,7 +1828,7 @@ The length may vary with the desired result. The eight edges keep the post in th
 
 ### Meaning
 
-“He puts,” “he fits with a verse,” “may I endow, thus,” “with nourishment him,” “of all,” “being a post,” “this is the surplus,” and forty-two.
+The index for section 4 gives “he puts,” “in response with a verse,” “may I endow,” “with nourishment him,” “of all,” “being a post” and “this is the surplus.” It counts forty-two more words.
 
 ### Explanation
 
@@ -1878,7 +1878,7 @@ Even a sideways displacement of the edge can be used to harm the sacrificer.
 
 ### Meaning
 
-… he should align the edge facing the fire with the Āhavanīya. He endows him with brilliance, the gods and vigour. “You who win sacred power and royal power,” he says. This accords with the formula. He winds the rope around it. The rope is nourishment and the post matches the sacrificer. He endows the sacrificer with nourishment. He winds it at navel height, putting nourishment in him at navel height. Hence men enjoy nourishment at navel height. For one of whom he wishes, “May I deprive him of nourishment …”
+… he should align the edge facing the fire with the Āhavanīya. He endows him with brilliance, the gods and vigour. “You who win sacred power and royal power,” he says. This accords with the formula. He winds the rope around it. The rope is nourishment and the post matches the sacrificer. He endows the sacrificer with nourishment. He winds it at navel height, putting nourishment in him at navel height. Hence men enjoy nourishment at navel height. If he wishes to deprive a man of nourishment …
 
 ### Explanation
 
@@ -1888,7 +1888,7 @@ The rope marks the navel of the body represented by the sacrificial post.
 
 ### Meaning
 
-… he should slide it either up or down. He deprives him of nourishment. If he desires, “May the rain god send rain,” he should draw it down. He brings the rain down. If he desires, “May he send no rain,” he should draw it up. He holds the rain up. The buried part belongs to the Fathers, the part above the ground up to the rope to men, the rope to the plants, the part above the rope to the All-gods …
+… he should slide the rope either up or down. He deprives him of nourishment. If he desires, “May the rain god send rain,” he should draw it down. He brings the rain down. If he desires, “May he send no rain,” he should draw it up. He holds the rain up. The buried part belongs to the Fathers, the part above it up to the rope to men, the rope to the plants and the part above the rope to the All-gods …
 
 ### Explanation
 
@@ -1898,11 +1898,11 @@ Moving the rope governs rain by imitating its fall or its restraint. The fixed r
 
 ### Meaning
 
-… as far as the top piece. The top piece belongs to Indra and the projecting part to the Sadhyas. Thus the post belongs to all the gods. By setting up the post he pleases all the gods. By sacrifice the gods went to heaven. They thought, “Men will follow us.” They blocked the way with the post and went to heaven. The seers traced their way by that very post. That is how the post, *yūpa*, got its name.
+… as far as the top piece. The top piece belongs to Indra and the projecting part to the Sādhyas. Thus the post belongs to all the gods. By setting up the post he pleases all the gods. By sacrifice the gods went to heaven. They thought, “Men will follow us.” They obscured the way with the post and went to heaven. The seers traced their way by that very post. That is how the post, yūpa, got its name.
 
 ### Explanation
 
-The wordplay connects *yūpa* with the act of blocking the path. The obstruction also shows the seers where to go.
+The account links the name *yūpa* to *yopayitvā*, “having obscured.” The post the gods used to hide their path also revealed it to the seers.
 
 ## 6.190
 
@@ -1928,7 +1928,7 @@ The grass bundle and the sliver take the place of the larger implements in the f
 
 ### Meaning
 
-“The sacrificer,” “he says,” “two males,” “recite for the newborn,” “also,” and eighteen.
+The index for section 5 gives “the sacrificer,” “he says,” “two virile ones,” “recite for the newborn” and “also.” It counts eighteen more words.
 
 ### Explanation
 
@@ -1938,7 +1938,7 @@ These are the recitation cues and closing count for the fifth section.
 
 ### Meaning
 
-The Sadhya gods were in this world. Nothing else so much as blinked. They seized Agni himself as a sacrificial victim for Agni, for they found nothing else to seize. From that these creatures were born. He kindles fire by friction and casts it into the fire so that creatures may reproduce. Agni is Rudra and the sacrificer is the animal. If he kindled fire after seizing the animal, to Rudra he would deliver the sacrificer …
+The Sādhya gods were in this world. Nothing else so much as blinked. They seized Agni himself as a sacrificial victim for Agni, for they found nothing else to seize. From that these creatures were born. He kindles fire by friction and casts it into the fire so that creatures may reproduce. Agni is Rudra and the sacrificer is the animal. If he kindled fire after seizing the animal, he would hand the sacrificer …
 
 ### Explanation
 
@@ -1948,7 +1948,7 @@ The first fire offered to fire produced living creatures. Identifying fire with 
 
 ### Meaning
 
-… and he would be liable to die young. Others say, “Agni is all the gods and the animal is the oblation.” By kindling fire after seizing the animal he brings all the gods to birth for the offering already present. He should kindle it just after bringing the animal near. Then it is as if seized and as if unseized. “You are Agni’s birthplace,” he says, for this is Agni’s birthplace. “You are two virile ones,” he says, for two virile ones …
+… over to Rudra, and the sacrificer would be liable to die young. Others say, “Agni is all the gods and the animal is the oblation.” By kindling fire after seizing the animal he brings all the gods to birth for the offering already present. He should kindle it just after bringing the animal near. Then it is as if neither seized nor unseized. “You are Agni’s birthplace,” he says, for this is Agni’s birthplace. “You are two virile ones,” he says, for two virile ones …
 
 ### Explanation
 
@@ -1978,7 +1978,7 @@ The priest reconciles the two fires and feeds the new flame as one feeds a newbo
 
 ### Meaning
 
-“The riches, thus,” “at the prompting, thus,” “to the waters,” “within him indeed,” and ten.
+The index for section 6 gives “the riches,” “at the prompting,” “to the waters” and “within him indeed.” It counts ten more words.
 
 ### Explanation
 
@@ -1998,7 +1998,7 @@ The grass brings the animals into the rite. The formula describes the animals an
 
 ### Meaning
 
-… he says. Bṛhaspati is the sacred power of the gods. By sacred power he secures livestock for him. “May your offerings be savoury,” he says, making them savoury. “Divine Tvaṣṭṛ, delight in the wealth,” he says. Tvaṣṭṛ makes the forms of mating animals. He gives the animals form. “Wealthy ones, take your ease,” he says. The wealthy ones are livestock. He makes the livestock stay content with him. “At the prompting of the god Savitṛ …”
+… he says. Bṛhaspati is the sacred power of the gods. By sacred power he secures livestock for him. “May your offerings be savoury,” he says, making them savoury. “Divine Tvaṣṭṛ, delight in the wealth,” he says. Tvaṣṭṛ makes the forms of mating animals. He gives the animals form. “Wealthy ones, take your ease,” he says. The wealthy ones are livestock. He makes the livestock stay content with him. “You, at the prompting of the god Savitṛ …”
 
 ### Explanation
 
@@ -2028,7 +2028,7 @@ Water reaches the animal from above, within and below, returning it to one of th
 
 ### Meaning
 
-“The stream,” “they come to,” “twelve,” “in the body itself,” “of the sacrifice,” “pure indeed,” “now indeed,” and eighteen.
+The index for section 7 gives “the stream of offering,” “they come to,” “twelve,” “in the body itself,” “of the sacrifice,” “pure indeed” and “now indeed.” It counts eighteen more words.
 
 ### Explanation
 
@@ -2038,7 +2038,7 @@ These are the recitation cues and final count for the seventh section.
 
 ### Meaning
 
-With Agni as Hotṛ the gods overcame the Asuras. “Recite for Agni as he is kindled,” he says, to overcome rivals. He recites seventeen kindling verses. Seventeen is Prajāpati, to attain Prajāpati. He recites seventeen. Twelve months and five seasons make the year. Creatures reproduce following the year. This is for creatures to reproduce. After reciting the kindling verses the gods could not see the sacrifice. Then Prajāpati silently poured the opening stream …
+With Agni as Hotṛ the gods overcame the Asuras. “Recite for Agni as he is kindled,” he says, to overcome his rival. He recites seventeen kindling verses to attain Prajāpati, who is seventeenfold. He recites seventeen. Twelve months and five seasons make a year. Creatures beget their young in step with the year. This is for their increase. After reciting the kindling verses the gods could see no sign of the sacrifice. Prajāpati silently poured out the opening stream…
 
 ### Explanation
 
@@ -2048,7 +2048,7 @@ The text counts five seasons here. Together with twelve months they give the sev
 
 ### Meaning
 
-… of butter. Then the gods saw the sacrifice. He pours the stream silently to bring the sacrifice into view. The sacrifice was among the Asuras. The gods took it from them by a silent offering. By pouring the stream silently he takes his rival’s sacrifice from him. He wipes the enclosing sticks and purifies them. He wipes each three times, for the sacrifice turns three times, also to drive away demons. They make twelve. Twelve …
+…of ghee. Then the gods saw the sacrifice. He pours the stream in silence to bring the sacrifice into view. The sacrifice was among the Asuras. The gods took it from them by a silent offering. When he pours the stream in silence he takes his rival’s sacrifice away from him. He wipes the enclosing sticks clean and so purifies them. He wipes each three times because the sacrifice goes in three rounds, and also to drive away the demons. The count comes to twelve. Twelve…
 
 ### Explanation
 
@@ -2058,7 +2058,7 @@ The same silent act reveals the sacrifice and takes it from the rival. The repea
 
 ### Meaning
 
-… months make the year. He gratifies the year and also lays the year beneath him to attain heaven completely. The opening stream is the head of the sacrifice and Agni is all the gods. When he pours the stream the sacrificer secures all the gods from the head of the sacrifice. The opening stream is the head of the sacrifice and the animal its body. Having poured the stream he anoints the animal. On the body of the sacrifice …
+…months make the year. He satisfies the year and lays the year beneath the sacrificer so that he may attain the heavenly world. The opening stream is the head of the sacrifice. Agni is all the gods. When he pours that stream the sacrificer secures all the gods from the very head of the sacrifice. The opening stream is its head and the animal its body. Having poured the stream, he anoints the animal. On the body of the sacrifice…
 
 ### Explanation
 
@@ -2068,17 +2068,17 @@ The opening stream stands for the head that must be attached to the animal’s b
 
 ### Meaning
 
-… he sets the head. “May your breath unite with Vāyu,” he says. Vāyu is the deity of breath. He offers its breath in Vāyu. “Your limbs with those worthy of sacrifice, the lord of the sacrifice with his blessing,” he says. He brings the lord of the sacrifice to his blessing. Vishvarupa son of Tvaṣṭṛ vomited on the animal from above. Hence they cut no offering portions from the upper side of the animal. By anointing the animal above he makes it pure …
+…he sets the head. “May your breath join Vāyu,” he says. Vāyu presides over breath. He offers the animal’s breath in Vāyu himself. “May your limbs join those worthy of worship, and the lord of the sacrifice his blessing,” he says. He brings the lord of the sacrifice to his blessing. Viśvarūpa, son of Tvaṣṭṛ, vomited on the animal from above. That is why they cut no portions from its upper side. By anointing it on top he makes it fit…
 
 ### Explanation
 
-The story of Vishvarupa explains both the avoidance of the upper surface when cutting portions and its anointing.
+Viśvarūpa’s act explains both the avoidance of the upper side when cutting portions and the need to anoint it.
 
 ## 6.207
 
 ### Meaning
 
-… for sacrifice. He chooses officiants and thereby chooses the metres. He chooses seven. There are seven domestic animals, seven wild animals and seven metres, to secure both kinds. He makes eleven fore-offerings. An animal has ten vital breaths and its body is the eleventh. He offers in advance the whole animal. One encloses the omentum. The self encloses itself. The knife is the thunderbolt, the chip of the post is the thunderbolt and the gods made clarified butter into a thunderbolt and struck Soma. “Anointed with clarified butter, you two protect the animal,” he says. Bringing it under control with the thunderbolt he takes it.
+…for sacrifice. By choosing the officiants he chooses the metres. He chooses seven. There are seven domestic animals, seven wild animals and seven metres. He secures both kinds of animal. He makes eleven preliminary offerings. The animal has ten vital breaths and its body is the eleventh. He offers the whole animal in advance. One lies around the omentum. The self lies around itself. The knife is a thunderbolt and the chip from the post is a thunderbolt. The gods made ghee into a thunderbolt and struck Soma. “Anointed with ghee, both of you protect the animal,” he says. He subdues it with the thunderbolt and takes it.
 
 ### Explanation
 
@@ -2088,7 +2088,7 @@ The eleven offerings account for the life and body of the victim. The last appea
 
 ### Meaning
 
-“For the world,” “is led,” “when the grass,” “rays,” and thirty-seven.
+The index for section 8 gives “for the world,” “is led,” “when the grass” and “rays.” It counts thirty-seven more words.
 
 ### Explanation
 
@@ -2098,7 +2098,7 @@ These are the recitation cues and final count for the eighth section.
 
 ### Meaning
 
-He carries fire around the animal. He makes it wholly offered, so that nothing is lost, for what spills from what has already been offered is not lost. Three times he carries fire round, for the sacrifice turns three times, also to drive away demons. Teachers of sacred knowledge ask, “Should one take hold of the animal from behind or not?” The animal is being led to death. If he took hold of it the sacrificer would be liable to die young. Yet they say, “To heaven indeed is led this …”
+He carries fire round the animal to offer it whole and prevent loss. Whatever spills from an offering already made is not lost. He carries fire round it three times because the sacrifice goes in three rounds, and also to drive away demons. Those who discuss sacred knowledge ask, “Should he take hold of the animal from behind or leave it alone?” The animal is being led to death. If he took hold of it, the sacrificer might die before his time. Others say, “It is to the heavenly world that they lead this…
 
 ### Explanation
 
@@ -2108,7 +2108,7 @@ The whole victim passes within the circle of fire. Touching it could attach the 
 
 ### Meaning
 
-“… animal.” If he did not take hold, the sacrificer would be left behind on the way to heaven. He takes hold through the two spits for roasting the omentum. Thus it is as if held and as if unheld. “Hotṛ, give the order for the offerings to the gods,” he says, for work is done when directed. “Wealthy ones, enter the lord of the sacrifice as dear to him,” he says. This accords with the formula. He goes ahead with fire to drive away demons. “Guard against contact with the earth,” he says as he puts grass …
+…animal.” If he let it go, the sacrificer would fall short of heaven. He takes hold of it by means of the two spits for roasting the omentum. He neither quite holds it nor quite lets it go. “Hotṛ, give the order for the offerings to the gods,” he says, for work is done at a command. “Wealthy ones, enter the lord of the sacrifice as his dear ones,” he says. The words mean just what the formula says. He goes ahead with fire to drive away demons. With “Guard against contact with the earth,” he casts the sacred grass…
 
 ### Explanation
 
@@ -2118,7 +2118,7 @@ The two spits let the sacrificer follow the animal towards heaven without taking
 
 ### Meaning
 
-… underneath, to prevent loss, for what spills on the grass is not lost. He also seats the animal upon the grass. The Adhvaryu turns away from the animal as it is being killed. He makes his peace with the animals to avoid being cut off himself. One who knows this attains prosperity and gains livestock. The wife, whose place is behind, is led eastwards. “Homage to you, outstretched one,” he says. The rays of the sun …
+…underneath to prevent loss. Whatever spills on the grass is not lost. He also gives the animal a seat on the grass. The Adhvaryu turns away from the animal as it is being killed. He disclaims responsibility before the animals to avoid being cut off himself. Whoever knows this reaches prosperity and gains livestock. The wife, whose place is behind, is led forward to the east. “Homage to you, outstretched one,” he says. The rays of the sun…
 
 ### Explanation
 
@@ -2128,7 +2128,7 @@ The priest turns his back at the killing. The wife now moves forward from her st
 
 ### Meaning
 
-… are the outstretched ones. He pays homage to them. “Go forward without an adversary,” he says. The adversary is a rival. This is to drive away his rival. “Along the stream of clarified butter, with offspring, with increase of wealth,” he says. This is the blessing he asks. “Divine waters, lovers of purity,” he says. This accords with the formula.
+…are outstretched. He pays homage to them. “Go forward without an opponent,” he says. His rival is the opponent. He drives his rival away. “Along the channel of ghee, together with offspring and with growing wealth,” he says. He asks for that very blessing. “Divine waters, bringers of purity,” he says. The words mean just what the formula says.
 
 ### Explanation
 
@@ -2138,7 +2138,7 @@ The wife’s path is associated with sunlight, abundant butter and the growth of
 
 ### Meaning
 
-“And the knife indeed,” “unbroken,” “with the oblation,” “give the order, he says,” and forty-six.
+The index for section 9 gives “and the knife,” “unbroken” and “you go with an offering.” It counts forty-six more words.
 
 ### Explanation
 
@@ -2148,7 +2148,7 @@ These are the recitation cues and closing count for the ninth section.
 
 ### Meaning
 
-Pain overtakes the vital breaths of the animal that has been seized. “May your speech fill out again. May your breath fill out again,” he says, easing the pain of its vital breaths. From the breaths the pain enters the earth. “Peace to the two days,” he says as he pours water down. Through day and night he eases the earth’s pain. “Plant, protect it. Knife, do it no harm,” he says. The knife is the thunderbolt …
+Burning pain reaches the vital breaths of the animal taken for sacrifice. “May your speech swell, may your breath swell,” he says. He soothes the burning pain in its breaths. From the breaths the pain passes into the earth. He pours the water down with “Peace to the two days.” Through day and night he soothes the burning pain of the earth. “Plant, protect him. Knife, do him no harm,” he says. The knife is a thunderbolt.
 
 ### Explanation
 
@@ -2158,7 +2158,7 @@ The prayer follows the animal’s suffering from its vital powers into the groun
 
 ### Meaning
 
-… and this is to bring peace. He makes the cut from the side, for men ordinarily cut down the middle. He cuts crosswise, for men ordinarily cut lengthwise. This is to mark the distinction. “You are the demons’ share,” he says as he smears the thicker end of the grass and casts it away. With blood he pays the demons their portion. “Here I lead the demon to the lowest darkness, him who hates us and him whom we hate,” he says. There are just two men, the one he …
+His words are for its appeasement. He cuts in at the side, for men cut in at the middle. He cuts across, for men cut lengthwise. This marks the distinction. With “You are the demons’ share,” he smears the grass at the thick end and throws it away. With the blood he pays the demons their due. “Here I lead the demon into the lowest darkness, both the man who hates us and the man we hate,” he says. There are two men, the one whom he…
 
 ### Explanation
 
@@ -2168,7 +2168,7 @@ The manner of cutting distinguishes the sacrificial operation. The blood on the 
 
 ### Meaning
 
-… hates and the one who hates him. He leads both to the lowest darkness. “You for nourishment,” he says as he tears out the omentum, for the man sacrificing is like one who seeks. If he pierced it Rudra would be liable to kill his cattle. If he did not pierce it, it would be unsecured. He pierces it with one spit and leaves it unpierced by the other to hold it firm. “With clarified butter cover heaven and earth,” he says, anointing heaven and earth with sap. “Unbroken …”
+…hates and the one who hates him. He leads both into the lowest darkness. With “You for nourishment,” he pulls out the omentum, for whoever sacrifices has a desire. If he pierced it, Rudra might kill his cattle. If he left it unpierced, it would hang loose. He pierces it with one spit and leaves it unpierced with the other so that it will hold. “Heaven and Earth, wrap yourselves in ghee,” he says. He anoints Heaven and Earth with the sap. “Unbroken…
 
 ### Explanation
 
@@ -2178,7 +2178,7 @@ One spit fixes the fatty membrane in place and the other supports it without mak
 
 ### Meaning
 
-“… in wealth, rich in good sons,” he says. This accords with the formula. Tearing out the omentum is a somewhat cruel act. “Travel through the wide midspace,” he says, to bring peace. One who takes hold of an animal being led to death slips away from this world. He takes hold of the two roasting spits again and stands firm in this world. He goes in front with fire to drive away demons. He also follows the deities with the oblation …
+…in wealth, rich in heroes,” he says. The words mean just what the formula says. He does something cruel when he pulls out the omentum. “Go through the wide middle air,” he says, to bring peace. A man who takes hold of an animal being led to death slips away from this world. He takes hold of the two roasting spits again and so stands firm in this world. He goes ahead with fire to drive away demons. With the offering he also…
 
 ### Explanation
 
@@ -2188,7 +2188,7 @@ Taking hold of the spits a second time restores the sacrificer’s footing among
 
 ### Meaning
 
-… in hand. He should not carry it past the last ember. If he carried it past the last ember he would slight the deities. “Vāyu, partake of the drops,” he says. Hence the drops fall separately. The omentum is the best of animals and the altar grass the best of plants. He brings the best together with the best. He also establishes animals on plants. “Give the order for the offerings with svāhā,” he says …
+…follows the gods. He should not carry it past the last ember. If he did, he would slight the gods. “Vāyu, partake of the drops,” he says. That is why the drops fall separately. The omentum is the foremost part of the animals, the sacred grass the foremost of the plants. He joins the foremost of each and establishes the animals on the plants. “Give the order for the cries of svāhā,” he says.
 
 ### Explanation
 
@@ -2198,7 +2198,7 @@ The dripping fat gives Vāyu a share. Laying the omentum on grass recalls the de
 
 ### Meaning
 
-… to complete the sacrifice. The speckled mixture of curds and butter is the two breaths of animals, in and out. The omentum is the body. Having poured butter on the speckled mixture he pours it on the omentum. He places the two breaths in the body of the animals. “Svāhā, go you two to Urdhvanabhas of the Maruts,” he says. Urdhvanabhas of the Maruts used to cast the two roasting spits into the fire for the gods. By him he casts them in. He casts them pointing apart. Hence the two breaths go in opposite directions.
+He does so to complete the sacrifice. The mixture of ghee and curds is the incoming and outgoing breath of the animals. The omentum is the body. Having poured ghee on the mixture, he pours it on the omentum. He puts both breaths into the very body of the animals. “Svāhā! Go, both of you, to Ūrdhvanabhas of the Maruts,” he says. Ūrdhvanabhas of the Maruts used to cast the two roasting spits into the fire for the gods. Through him he casts them in. He throws them pointing apart. That is why the two breaths travel in opposite directions.
 
 ### Explanation
 
@@ -2208,7 +2208,7 @@ The two spits reproduce the opposed movements of breathing as they are committed
 
 ### Meaning
 
-“These two of the animals,” “fit for the same sacrifice indeed,” “of that,” “he cuts from the last, thus,” and forty-five.
+The index for section 10 gives “these two of the animals,” “with its sacrificial essence,” “from it” and “he cuts from the end.” It counts forty-five more words.
 
 ### Explanation
 
@@ -2218,7 +2218,7 @@ These are the recitation cues and final count for the tenth section.
 
 ### Meaning
 
-After taking the animal he portions out the cake. He takes the animal with its sacrificial essence intact. After offering the omentum he offers the cake. The cake is nourishment. He places nourishment in the middle of animals. He also closes the gap in the animal. Touching the speckled butter he asks three times, “Is the oblation cooked, slaughterer?” For the gods hold to a truth affirmed three times. He who calls the uncooked cooked incurs guilt. The two breaths of animals, in and out …
+After taking the animal he portions out a cake. He thus takes the animal with its sacrificial essence. After offering the omentum he offers the cake. The cake is nourishment. He puts nourishment in the middle of the animals and also closes the opening in the animal. Taking some of the ghee mixed with curds, he asks three times, “Slaughterer, is the offering cooked?” The gods hold to a truth affirmed three times. The man who calls an uncooked offering cooked incurs guilt. The incoming and outgoing breath of the animals…
 
 ### Explanation
 
@@ -2228,7 +2228,7 @@ The cake fills what the removal of the omentum left open. Three questions put th
 
 ### Meaning
 
-… are the speckled butter. When the animal is seized its self gathers in the heart. When he pours the speckled butter over the heart he places the two breaths in the very self of the animals. By an animal the gods went to heaven. They thought, “Men will follow us.” They cut off its head and let the sacrificial essence flow away. It became the praksha tree. This is how praksha got its name. When a plaksha branch serves as the upper layer of grass, it is from an animal with its sacrificial essence …
+…are the ghee mixed with curds. The self of the animal taken for sacrifice gathers in the heart. When he pours the mixture over the heart, he puts both breaths in the very self of the animals. With an animal the gods reached the heavenly world. They thought, “Men will follow us.” They cut off its head and let its sacrificial essence flow away. It became the prakṣa tree. That is how the prakṣa got its name. When a plakṣa branch forms the upper layer of sacred grass, it is from an animal with its sacrificial essence intact…
 
 ### Explanation
 
@@ -2238,7 +2238,7 @@ The name *prakṣa* echoes the flowing away of the essence. A branch of the tree
 
 ### Meaning
 
-… intact that he cuts the portions. Demons follow the animal as it is carried. He carries it between the post and the Āhavanīya fire to drive off demons. The mind of the seized animal departs. “Recite to Manota as the oblation is cut up,” he says. He secures its mind. He cuts eleven portions. An animal has ten vital breaths and the self is the eleventh. From the whole animal he cuts …
+…that he cuts the portions. Demons follow the animal as it is carried away. He carries it between the post and the offering fire to drive them off. The mind leaves the animal taken for sacrifice. “Recite the Manotā as the offering is cut up,” he says. He secures its mind. He cuts eleven portions. The animal has ten vital breaths and the self is the eleventh. From the whole animal he cuts…
 
 ### Explanation
 
@@ -2248,7 +2248,7 @@ The name Manota recalls the mind that has departed. Eleven portions account for 
 
 ### Meaning
 
-… the portions. He cuts first from the heart, then from the tongue, then from the breast. What one arrives at in the heart one speaks with the tongue. What one speaks with the tongue one utters from the chest. This is the proper order of the animal. Having cut these in this way he may cut the rest as he likes. His portions have been cut in due order. He cuts from the middle of the rectum, for breath is in the middle. He cuts from the end …
+…the portions. He cuts first from the heart, then from the tongue, then from the breast. What one grasps with the heart one speaks with the tongue. What one speaks with the tongue one utters from the chest. That is the order of the animal’s parts. Once he has made these cuts he can cut the rest as he pleases. The portions of his animal have been cut in due order. He cuts from the middle of the rectum, for breath is in the middle. He cuts from the end…
 
 ### Explanation
 
@@ -2258,7 +2258,7 @@ The opening cuts follow the progress of an utterance from thought through tongue
 
 ### Meaning
 
-… for the breath is at the end. Whether one or the other, either avoids repetition. A Brahmin is born owing three debts, to the seers through studentship, to the gods through sacrifice and to the Fathers through offspring. Free from debt is he who has a son, sacrifices and has lived as a student. He discharges the debt through the portions cut off. Hence the portions are called *avadāna*. The gods and Asuras were at war. The gods said to Agni, “With you as our champion let us overcome the Asuras.”
+…for breath is at the end. Whether he takes one or the other, either avoids repetition. A Brahmin is born burdened with three debts. He owes studentship to the seers, sacrifice to the gods and offspring to the Fathers. He who has a son, performs sacrifice and has lived as a student is free of debt. He pays it off through the portions he cuts off. That is how the portions get the name avadāna. The gods and Asuras faced one another in battle. The gods said to Agni, “With you as our champion let us overcome the Asuras.”
 
 ### Explanation
 
@@ -2268,7 +2268,7 @@ The text links the name of a portion cut off with the act of paying off a debt.
 
 ### Meaning
 
-He said, “Let me choose a boon. Let me take a choice share from the animal.” He took the foreleg from the front part, the rectum from the middle and the hip from the hind part. Then the gods prospered and the Asuras perished. He cuts a combined portion from three limbs to overcome his rival. He himself prospers and his rival perishes. He cuts diagonally. Hence animals move their limbs diagonally to keep their footing.
+He said, “Let me choose a boon. Let me take a choice share from the animal.” He took this share, the foreleg from the front, the rectum from the middle and the hip from the hindquarters. Then the gods prospered and the Asuras came to ruin. He cuts a combined portion from three limbs to overcome his rival. He himself prospers and his rival comes to ruin. He cuts diagonally. That is why animals move their limbs diagonally to keep their footing.
 
 ### Explanation
 
@@ -2278,7 +2278,7 @@ Agni’s share includes all three regions of the body. The diagonal cuts follow 
 
 ### Meaning
 
-“They kill,” “going,” “indeed,” “four times he calls,” “clarified butter,” “when with speckled butter,” and six.
+The index for section 11 gives “they kill,” “going,” “indeed,” “four times he calls,” “ghee” and “when with ghee mixed with curds.” It counts six more words.
 
 ### Explanation
 
@@ -2288,7 +2288,7 @@ These are the recitation cues and final count for the eleventh section.
 
 ### Meaning
 
-He covers both ladles with fat. Fat is the form of animals. He puts form in animals. He dips it in broth before covering them. Broth is the sap of animals. He puts sap in animals. He stirs the fat offering with a rib. The rib is the middle of an animal and melted fat its sap. By stirring the fat offering with a rib he puts sap in the middle of animals. They kill …
+He covers both ladles with fat. Fat gives animals their form. He puts form into the animals. He dips the fat in broth before covering the ladles. Broth is the sap of animals. He puts sap into the animals. He stirs the offering of melted fat with a rib. The rib is in the middle of the animal and melted fat is its sap. By stirring the offering of melted fat with a rib he puts sap in the middle of the animals. They kill…
 
 ### Explanation
 
@@ -2298,7 +2298,7 @@ Fat gives the body its form and broth its fluid essence. The rib locates that es
 
 ### Meaning
 
-… the animal when they “quiet” it. Indra is the deity of the incoming breath and Indra of the outgoing breath. “May the breath of Indra settle in every limb,” he says. He puts both breaths in animals. “Divine Tvaṣṭṛ, may what is abundant for you come together,” he says, for Tvaṣṭṛ is the deity of animals. “Though of different forms, when you come to bear the same mark,” he says, for though of different forms they now bear the same mark. “As you go to the gods …”
+…the animal when they “quiet” it. The incoming breath belongs to Indra and so does the outgoing breath. “May Indra’s breath settle in every limb,” he says. He puts both breaths into the animals. “Divine Tvaṣṭṛ, may your abundance come together in full,” he says, for Tvaṣṭṛ presides over animals. “When you of different forms come to bear the same mark,” he says, for though their forms differ they now bear the same mark. “As you go among the gods…
 
 ### Explanation
 
@@ -2308,7 +2308,7 @@ The passage explicitly equates ritual quieting with killing. The formulas call b
 
 ### Meaning
 
-“… for aid, may your friends, your mother and your fathers rejoice after you,” he says. With the consent of mother and father he sends the animal to heaven. He offers the melted fat at the half-verse. That sky is one half-verse and this earth the other. He anoints both with sap. He offers to the directions, anointing the directions with sap. He also secures nourishment and sap from the directions. The speckled butter is the two breaths of animals. The lord of the wood indeed …
+…for aid, may your friends, your mother and your fathers rejoice after you,” he says. With the consent of mother and father he sends the animal to heaven. He offers the melted fat at the half-verse. Yonder sky is one half-verse and this earth the other. He anoints both with sap. He offers to the quarters and anoints the quarters with sap. He also secures nourishment and sap from the quarters. Ghee mixed with curds is the incoming and outgoing breath of animals. The lord of the wood…
 
 ### Explanation
 
@@ -2318,7 +2318,7 @@ The two halves of the verse stand for sky and earth. The fat reaches both and th
 
 ### Meaning
 
-… is the deity of animals. He touches the speckled butter and says, “Recite for the lord of the wood. Give the order for the lord of the wood.” He puts the two breaths in animals. He cuts a joint portion from each different part. Hence animals have different forms. He pours broth over it. Broth is the sap of animals. He puts sap in animals. He calls Iḍā to him. Iḍā is livestock. He calls livestock to him. Four times he calls her …
+…presides over the animals. Taking some of the mixture, he says, “Recite for the lord of the wood. Give the order for the lord of the wood.” He puts both breaths into the animals. He cuts the combined portion from one part after another. That is why animals differ in form. He pours broth over it. Broth is the sap of animals. He puts sap into the animals. He calls Iḍā to him. Iḍā is livestock. He calls livestock to him. He calls four times…
 
 ### Explanation
 
@@ -2328,7 +2328,7 @@ The joint portion draws on several parts. Inviting Iḍā also calls the herd to
 
 ### Meaning
 
-… for animals are four-footed. For a man of whom he wishes, “May he be without livestock,” he should set aside a portion without fat. Fat is the form of animals. Through their form he excludes him from livestock and the man has none. For a man of whom he wishes, “May he have livestock,” he should set aside a fatty portion. Fat is the form of animals. Through their form he secures livestock for him and he has livestock. Prajāpati created the sacrifice. He created clarified butter …
+…for livestock have four feet. If he wishes of a man, “May he have no livestock,” let him set aside a portion without fat for him. Fat gives animals their form. Through their form he excludes him from livestock and the man has none. If he wishes, “May he have livestock,” let him set aside a fatty portion for him. Fat gives animals their form. Through their form he secures livestock for him and the man has livestock. Prajāpati created the sacrifice. He created ghee…
 
 ### Explanation
 
@@ -2338,7 +2338,7 @@ The priest can withhold or confer the form of animals by his choice of a lean or
 
 ### Meaning
 
-… first, the animal in the middle and the speckled butter last. Hence the fore-offerings are made with clarified butter, the middle with the animal and the after-offerings with speckled butter. Hence the latter is somewhat mixed, for it was created last. He makes eleven after-offerings. An animal has ten vital breaths and the self is the eleventh. He makes after-offerings for the whole animal. They kill the animal when they “quiet” it. The speckled butter is the two breaths of animals. By making the after-offerings with speckled butter he puts the two breaths in animals.
+…first, the animal in the middle and ghee mixed with curds last. Hence they make the preliminary offerings with ghee, the middle offerings with the animal and the after-offerings with the mixture. It is mixed because it was created last. He makes eleven after-offerings. The animal has ten vital breaths and the self is the eleventh. He offers the whole animal in the after-offerings. They kill the animal when they “quiet” it. Ghee mixed with curds is the incoming and outgoing breath of animals. When he makes the after-offerings with this mixture he puts both breaths into the animals.
 
 ### Explanation
 
@@ -2348,7 +2348,7 @@ The sequence reproduces Prajāpati’s creation. The last eleven offerings resto
 
 ### Meaning
 
-“By sacrifice, those by the subsidiary offerings,” “the gods indeed the sacrifice at the Agnidhra,” “teachers of sacred knowledge, he indeed,” “of the god, the stone,” “breath, beginning with the silent cup,” “the gods indeed in the silent cup,” “speech indeed,” “Mitra,” “of the sacrifice,” “Bṛhaspati,” “the gods indeed, beginning with the Agrayana cups.” Eleven. “By sacrifice,” “in the world,” “may he have livestock,” “pressing,” “midday,” “speech indeed,” “not empty,” “that,” “offspring towards.” Fifty-one. From “by sacrifice” to “the cow turns back towards him.” Hari Om. May this be an offering to Sri Krishna.
+The eleven sections open with the cues “by sacrifice, those with subsidiary offerings,” “the gods, the sacrifice in the fire tender’s hut,” “those who discuss sacred knowledge, he indeed,” “of the god, the pressing stone,” “breath, with the silent cup first,” “the gods in the silent cup,” “speech,” “Mitra,” “of the sacrifice,” “Bṛhaspati” and “the gods, with the Āgrayaṇa cup first.” The markers for fifty-one groups are “by sacrifice,” “in the world,” “may he have livestock,” “pressing,” “midday,” “speech,” “not empty,” “that,” “offspring” and “towards.” The lesson runs from “by sacrifice” to “the cow turns back towards him.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -2358,7 +2358,7 @@ The register announces eleven sections and fifty-one recitation units. The last 
 
 ### Meaning
 
-“Seed,” “go to Mitra and Varuṇa, svāhā,” “cloud,” “the heart spit,” and thirty-two.
+The index for section 1 gives “seed,” “go to Mitra and Varuṇa, svāhā,” “cloud” and “the spit for the heart.” It counts thirty-two more words.
 
 ### Explanation
 
@@ -2368,7 +2368,7 @@ These are the recitation cues and final count for the first section of this less
 
 ### Meaning
 
-By sacrifice Prajāpati created creatures. It was through the subsidiary offerings that he created them. When he makes these offerings the sacrificer creates offspring. He cuts from the hind part, for offspring are born from the hind part. He cuts from the thicker end, for offspring are born from the thicker end. He cuts without breaking through, to keep the vital breaths distinct. He does not turn it round. If he did, his offspring would be liable to suffer from an obstruction of the bowels. “Go to the ocean, svāhā,” he says. Seed …
+Prajāpati created creatures through sacrifice. He created them through the subsidiary offerings. When the sacrificer makes those offerings he creates offspring. He cuts from the hind part, for offspring are born from the hind part. He cuts from the thick end, for offspring are born from the thick end. He cuts without splitting it to keep the vital breaths intact. He does not turn it round. If he turned it round, his offspring might suffer an obstruction of the bowels. “Go to the sea, svāhā,” he says. Seed…
 
 ### Explanation
 
@@ -2378,7 +2378,7 @@ The way the intestinal portion is cut and held is connected with generation and 
 
 ### Meaning
 
-… he deposits by this. “Go to the midspace, svāhā,” he says. Through midspace he brings forth offspring for him, for creatures are born in accord with midspace. “Go to the god Savitṛ, svāhā,” he says. Impelled by Savitṛ he brings forth offspring for him. “Go to day and night, svāhā,” he says. Through day and night he brings forth offspring for him, for creatures are born in accord with day and night. “Go to Mitra and Varuṇa, svāhā …”
+…is what he deposits by this. “Go to the middle air, svāhā,” he says. Through the middle air he brings the sacrificer offspring, for creatures are born in accord with the middle air. “Go to the god Savitṛ, svāhā,” he says. Impelled by Savitṛ he brings him offspring. “Go to day and night, svāhā,” he says. Through day and night he brings him offspring, for creatures are born in the course of day and night. “Go to Mitra and Varuṇa, svāhā,”
 
 ### Explanation
 
@@ -2388,7 +2388,7 @@ The formulas successively provide room, divine impulse and the alternation of ti
 
 ### Meaning
 
-… he says. He puts the two breaths in creatures once born. “Go to Soma, svāhā,” he says, for Soma is the deity of creatures. “Go to the sacrifice, svāhā,” he says, making creatures fit for sacrifice. “Go to the metres, svāhā,” he says. The metres are livestock. He secures livestock. “Go to heaven and earth, svāhā,” he says. He encloses the newborn creatures on both sides with heaven and earth. “To the cloud …”
+he says. He puts both breaths into the newborn creatures. “Go to Soma, svāhā,” he says, for Soma presides over creatures. “Go to the sacrifice, svāhā,” he says. He makes the creatures fit for sacrifice. “Go to the metres, svāhā,” he says. The metres are livestock. He secures livestock. “Go to Heaven and Earth, svāhā,” he says. He encloses the newborn creatures on both sides with Heaven and Earth. “Go to the cloud…
 
 ### Explanation
 
@@ -2398,7 +2398,7 @@ Once creatures are born, the offerings provide breath, a place in sacrifice and 
 
 ### Meaning
 
-“… of heaven go, svāhā,” he says. He draws rain down for the newborn creatures. “Go to Agni Vaiśvānara, svāhā,” he says. He settles the newborn creatures on this earth. He who cuts from the rectum cuts from the vital breaths. “Set my mind in my heart,” he says. He calls the breaths back each to its place. Pain reaches the heart of the animal taken for sacrifice. It gathers upon the heart spit …
+…of heaven, svāhā,” he says. He brings down rain for the newborn creatures. “Go to Agni Vaiśvānara, svāhā,” he says. He gives the newborn creatures a firm footing on this earth. Whoever cuts a portion from the rectum cuts into the vital breaths. “Set my mind in my heart,” he says. He calls each breath back to its place. Burning pain reaches the heart of the animal taken for sacrifice. That pain gathers on the spit…
 
 ### Explanation
 
@@ -2408,7 +2408,7 @@ Rain and a place on earth complete the provisions for life. The pain of the kill
 
 ### Meaning
 
-… on which the heart was cooked. If he laid the heart spit away on earth he would afflict earth with pain. If he laid it in water he would afflict the waters with pain. He lays it at the meeting of dry and wet to bring peace to both. He should think of anyone he hates. He afflicts that man with pain.
+…for the heart. If he disposed of the spit on the ground, he would afflict the earth with pain. If he put it into water, he would afflict the waters with pain. He lays it where dry land meets water to bring peace to both. Let him think of anyone he hates. He inflicts the pain on that man.
 
 ### Explanation
 
@@ -2418,7 +2418,7 @@ The boundary spares both land and water. The text then directs the pain towards 
 
 ### Meaning
 
-“He would be,” “Indra,” “he should draw,” “may he be,” “in that other,” “is done,” and twenty-six.
+The index for section 2 gives “he would be,” “Indra,” “he should draw,” “may he be,” “in the other” and “is done.” It counts twenty-six more words.
 
 ### Explanation
 
@@ -2428,7 +2428,7 @@ These are the recitation cues and closing count for the second section.
 
 ### Meaning
 
-The gods divided the sacrifice at the Agnidhra. Of what was left over they said, “Let this stay the night with us.” That is how the Vasativari waters got their name. In the morning they could not agree about it. They put it into the waters and these became the Vasativari waters. He draws the Vasativari waters. These waters are the sacrifice. He spends the night having taken hold of the sacrifice and secured it. If the sun set on him before they were drawn, his sacrifice would be unbegun …
+The gods divided the sacrifice in the fire tender’s hut. Of what remained they said, “Let this stay the night with us.” That is how the Vasatīvarī waters got their name. In the morning they could not agree about it. They put it into the waters, which became the Vasatīvarī waters. He draws those waters. The Vasatīvarī waters are the sacrifice. He takes hold of the sacrifice and spends the night with it secured. If the sun set before he had drawn the waters, he would have left his sacrifice unbegun…
 
 ### Explanation
 
@@ -2438,7 +2438,7 @@ The name of the waters is traced to the gods’ decision to leave a portion of t
 
 ### Meaning
 
-… and he would break the sacrifice off. He should draw them by a light or after putting gold in them. He thus draws from waters possessing brightness. Or he should draw from the jars of a Brahmin who has often sacrificed, for he has drawn Vasativari waters before. He draws these waters. The Vasativari waters are livestock. He spends the night having taken hold of livestock and secured it. If he stood facing downstream to draw them, his livestock would be liable to stray. He draws facing upstream, checking the livestock as he takes it for him. Indra …
+…and broken it off. Let him draw the waters by the light of a flame or put gold in them before drawing them. He thus draws waters that possess brightness. Or let him draw from the jars of a Brahmin who has sacrificed often, for he has already drawn the Vasatīvarī waters. He draws the Vasatīvarī waters. They are livestock. He takes hold of the livestock and spends the night with them secured. If he stood facing downstream when drawing water, his livestock might stray. He stands facing upstream, holding the livestock back as he takes them for the sacrificer. Indra…
 
 ### Explanation
 
@@ -2448,7 +2448,7 @@ Light or gold supplies brightness after sunset. Facing the current keeps the her
 
 ### Meaning
 
-… slew Vṛtra and Vṛtra died upon the waters. What in them was pure, fit for sacrifice and joined with the gods escaped and became the running waters. He draws from running water. He draws from those very waters that are pure, fit for sacrifice and joined with the gods. He should not pass by the nearest running waters. To pass them by would be to slight the sacrifice. He should not draw from standing waters. Varuṇa has seized the standing waters. If he drew from them …
+…slew Vṛtra, who died upon the waters. Whatever in them was pure, fit for sacrifice and attended by the gods escaped and became the flowing waters. He draws from flowing waters. He draws from those very waters that are pure, fit for sacrifice and attended by the gods. He should never pass by the nearest flowing waters. If he did, he would slight the sacrifice. He should never draw from standing waters. Varuṇa has seized the standing waters. If he drew from them…
 
 ### Explanation
 
@@ -2458,7 +2458,7 @@ The flowing portion escaped the pollution of Vṛtra’s death. Stagnant water r
 
 ### Meaning
 
-… he would have Varuṇa seize his sacrifice. When it is day, night enters the waters. Hence the waters look copper-coloured by day. When it is night, day enters the waters. Hence the waters look bright at night. He draws at the meeting of shade and sunlight, drawing for him the colour of both day and night. “These waters bear an oblation,” he says, drawing from waters made ready as an offering. “May the bearer of an oblation be …”
+…he would have Varuṇa seize his sacrifice. When day comes, night enters the waters. That is why the waters look copper-coloured by day. When night falls, day enters the waters. That is why the waters look bright at night. He draws where shade and sunlight meet. He draws the colour of both day and night for the sacrificer. “These waters bear an offering,” he says, drawing from waters prepared as an offering. “May the bearer of an offering be…
 
 ### Explanation
 
@@ -2468,7 +2468,7 @@ The line between light and shade gives the water the colours of both halves of t
 
 ### Meaning
 
-“… the Sun,” he says, drawing from waters possessing brightness. He draws with an Anuṣṭubh. Anuṣṭubh is speech. With speech in its entirety he draws them. He draws with a four-footed verse and sets them down three times. These make seven. Shakvari has seven feet and Shakvari is livestock. He secures livestock. The Gārhapatya fire is laid for this world and the Āhavanīya for the other. If he set them by the Gārhapatya he would have livestock in this world, if by the Āhavanīya, in the other …
+…the sun,” he says, drawing from waters that possess brightness. He draws with an Anuṣṭubh. Anuṣṭubh is speech. He draws the waters with all of speech. He draws with a verse of four feet and sets the waters down three times. These make seven. Śakvarī has seven feet. Śakvarī is livestock. He secures livestock. The household fire is established for this world and the offering fire for the other. If he set the waters beside the household fire, the sacrificer would have livestock in this world. If beside the offering fire, in the other…
 
 ### Explanation
 
@@ -2478,7 +2478,7 @@ Four verse quarters and three settings down give the seven associated with lives
 
 ### Meaning
 
-… world he would have livestock. He sets them by both and makes him rich in livestock in both worlds. He carries them round on every side to drive away demons. “You are the share of Indra and Agni,” he says. This accords with the formula. He lodges them overnight at the Agnidhra. The Agnidhra is the unconquered part of the sacrifice. He lodges them in that unconquered part. Wherever work stops in the extended sacrifice demons enter through the gap. By drawing from running waters he leaves a part of the sacrifice at work while he sleeps, keeping demons out, for these waters never rest. They remain there until the third pressing to keep the sacrifice continuous.
+…world he would have livestock. He sets them beside both fires and gives him livestock in both worlds. He carries them all the way round to drive away demons. “You are the allotted shares of Indra and Agni,” he says. The words mean just what the formula says. He leaves the waters overnight in the fire tender’s hut. That hut is the unconquered part of the sacrifice. He leaves them in that very place. Wherever work on the sacrifice stops, demons find a way in. When he draws from flowing waters, part of the sacrifice continues as he sleeps and keeps the demons out, for these waters never rest. They remain there until the third pressing to keep the sacrifice unbroken.
 
 ### Explanation
 
@@ -2488,7 +2488,7 @@ Water drawn from a stream carries its ceaseless activity into the interval when 
 
 ### Meaning
 
-“Of speech,” “the call,” “he draws from those sprinkled with butter,” “also,” and twenty-five.
+The index for section 3 gives “of speech,” “the call,” “he draws from those sprinkled with ghee” and “also.” It counts twenty-five more words.
 
 ### Explanation
 
@@ -2498,7 +2498,7 @@ These are the recitation cues and final count for the third section.
 
 ### Meaning
 
-Teachers of sacred knowledge say, “He would truly be an Adhvaryu who, in bringing Soma near, brought him near for all the deities.” “You for the heart,” he says. By this he acts for men. “You for mind,” he says. By this he acts for the Fathers. “You for heaven, you for the sun,” he says. By this he acts for the gods. So many are the deities. For all of them he brings Soma near. Before speech …
+Those who discuss sacred knowledge say, “A true Adhvaryu would bring Soma near for all the deities when he brings him near.” He says, “You for the heart,” and acts for men. He says, “You for the mind,” and acts for the Fathers. He says, “You for heaven, you for the sun,” and acts for the gods. These are all the deities. He brings Soma near for them all. Before speech…
 
 ### Explanation
 
@@ -2508,7 +2508,7 @@ Heart, mind and the lights above assign Soma to the living, the ancestors and th
 
 ### Meaning
 
-… begins to sound he starts the morning litany. He secures the full extent of speech. He addresses the waters first. Waters are the sacrifice. He directs his first speech to the sacrifice. He recites all the metres. The metres are livestock. He secures livestock. He should conclude with Gāyatrī for one desiring brilliance, Triṣṭubh for vigour, Jagatī for livestock, Anuṣṭubh for stability, Paṅkti for sacrifice and Virāj for food. “May Agni hear with the kindling stick the call …”
+…begins to sound, he starts the morning litany. He secures speech in its entirety. He addresses the waters first. The waters are the sacrifice. He lets speech go forth towards the sacrifice itself. He recites all the metres. The metres are livestock. He secures livestock. Let him conclude with Gāyatrī for one who desires brilliance, Triṣṭubh for vigour, Jagatī for livestock, Anuṣṭubh for a firm footing, Paṅkti for sacrifice and Virāj for food. “May Agni hear with the kindling stick the call…
 
 ### Explanation
 
@@ -2518,7 +2518,7 @@ The morning litany begins before other voices sound. The final metre depends on 
 
 ### Meaning
 
-“… of mine,” he says. Impelled by Savitṛ, having notified the gods, he goes to the waters. “Hotṛ, send for the waters,” he says, for work is done when directed. “Adhvaryu of the Maitravaruna’s cup, come running,” he says. Mitra and Varuṇa lead the waters. With them he goes to meet the waters. “Divine waters, Child of the Waters,” he says. He buys them with an oblation before drawing them. He also draws from waters prepared as an offering and sprinkled with clarified butter.
+…of mine,” he says. Impelled by Savitṛ, he announces his intention to the gods and goes to the waters. “Hotṛ, send for the waters,” he says, for work is done at a command. “Adhvaryu of the Maitrāvaruṇa’s cup, come running,” he says. Mitra and Varuṇa guide the waters. With them he goes to meet the waters. “Divine waters, Child of the Waters,” he says. He buys the waters with an offering before drawing them. He also draws from waters made ready for an offering and sprinkled with ghee.
 
 ### Explanation
 
@@ -2528,7 +2528,7 @@ The order brings in the cup attendant associated with the twin gods who guide th
 
 ### Meaning
 
-“You are the one who draws away,” he says, washing away their dirt. “I draw you up so that the ocean may not diminish,” he says. Hence waters are consumed in food and drink yet never run out. The pit is the womb of the sacrifice and the Vasativari waters are the sacrifice. He brings the Hotṛ’s cup and the Maitravaruna’s cup into contact and pours out the Vasativari waters separately, giving the sacrifice a common womb and bringing the waters to birth from their own womb. “Adhvaryu, have you obtained the waters?” he asks. In effect he says, “These have bowed to us. Look at these too.” At an Agniṣṭoma he offers, at an Ukthya he wipes on the enclosing stick, at an Atirātra he enters speaking a formula, to distinguish the forms of sacrifice.
+“You are the one who draws away,” he says, washing away their impurity. “I draw you up so that the sea may never diminish,” he says. That is why the waters, though eaten and drunk, never run out. The pit is the womb of the sacrifice. The Vasatīvarī waters are the sacrifice. He brings the cups of the Hotṛ and the Maitrāvaruṇa into contact and pours the Vasatīvarī waters out separately. So the sacrifice shares one womb, and he brings the waters to birth from their own womb. “Adhvaryu, have you obtained the waters?” he asks. In effect he says, “These too have bowed. Look at these as well.” At an Agniṣṭoma he offers, at an Ukthya he wipes on the enclosing stick, and at an Atirātra he enters reciting a formula. This distinguishes the forms of sacrifice.
 
 ### Explanation
 
@@ -2538,7 +2538,7 @@ The reply about the waters bowing is difficult. The final three actions identify
 
 ### Meaning
 
-“With a formula he measures,” “him,” “wakeful, thus,” and forty-four.
+The index for section 4 gives “he measures with a formula,” “him” and “ever awake.” It counts forty-four more words.
 
 ### Explanation
 
@@ -2548,7 +2548,7 @@ These are the recitation cues and closing count for the fourth section.
 
 ### Meaning
 
-“At the prompting of the god Savitṛ,” he says as he takes the pressing stone, to receive the impulse. “With the arms of the Aśvins,” he says, for the Aśvins were the Adhvaryus of the gods. “With the hands of Pūṣan,” he says, for control. Soma is livestock and the stone for the silent pressing is the circulating breath. Measuring Soma against this stone he puts the circulating breath in livestock. “You for Indra, you for Indra,” he says as he measures, for Soma is brought for Indra. Five times he measures with a formula.
+“At the prompting of the god Savitṛ, you…” he says as he takes up the pressing stone, to receive that impulse. “With the arms of the Aśvins,” he says, for the two Aśvins served as the gods’ Adhvaryus. “With the hands of Pūṣan,” he says, for control. Soma is livestock. The stone of the silent pressing is the breath that circulates. By measuring Soma against that stone he puts the circulating breath into the animals. He measures with “You for Indra, you for Indra,” for they bring Soma for Indra. Five times he measures with a formula.
 
 ### Explanation
 
@@ -2558,7 +2558,7 @@ The small stone for the Upamshu or silent pressing gives the animals the breath 
 
 ### Meaning
 
-Paṅkti has five syllables and the sacrifice is fivefold. He secures the sacrifice. Five times he measures silently. That makes ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat. “You are vigorous, overcoming Vṛtra,” he says. This is the waters’ drink of Soma. One who knows this comes to no harm in water. “That light of yours, Soma, in heaven,” he says. From these …
+Paṅkti has five syllables and the sacrifice has five parts. He secures the sacrifice. Five times he measures in silence. Together these make ten. Virāj has ten syllables and Virāj is food. Through Virāj he secures food to eat. He says, “You are swift, overcoming Vṛtra.” This is the waters’ drink of Soma. Whoever knows this comes to no harm in the waters. He says, “That light of yours in heaven, Soma.” From these…
 
 ### Explanation
 
@@ -2568,7 +2568,7 @@ The five spoken and five silent measures provide both sacrifice and food. The wa
 
 ### Meaning
 
-… worlds he gathers Soma together. King Soma desired the directions and entered into the directions one by one. “Eastwards, westwards, northwards, downwards,” he says. He gathers him from the directions and also secures the directions for him. “Mother, sound out,” he says. Women desire the man who knows this. “That inviolable, wakeful name of yours, Soma …”
+…worlds he gathers Soma. King Soma longed for the directions and entered them in turn. “Eastward, westward, northward, downward,” he says. He gathers Soma from the directions and also secures the directions for the sacrificer. “Mother, sound out,” he says. Women desire the man who knows this. “That inviolable, ever wakeful name of yours, Soma…”
 
 ### Explanation
 
@@ -2578,7 +2578,7 @@ The words call back Soma after his dispersal. The last direction can also be und
 
 ### Meaning
 
-… he says. This is Soma’s own drink of Soma. One who knows this comes to no harm from Soma. They kill Soma when they press him. He takes some stalks aside and saves him. The stalks are the vital breaths and Soma is livestock. He lets the stalks in again, putting the vital breaths back in livestock. He lets them in two at a time. Hence the vital breaths come in pairs.
+…he says. This is Soma’s own drink of Soma. Whoever knows this comes to no harm from Soma. When they press Soma they kill him. He sets some stalks aside and so saves him. The stalks are the vital breaths and Soma is livestock. He releases the stalks back into the Soma and so restores the vital breaths to the animals. He lets them in two at a time. That is why the vital breaths come in pairs.
 
 ### Explanation
 
@@ -2588,7 +2588,7 @@ Keeping some stalks out of the pressing preserves life to be returned after the 
 
 ### Meaning
 
-“Midday,” “eight at a time,” “this,” “mind,” “you,” “the rain god,” “of that one,” “man,” and two.
+The index for section 5 gives “midday,” “eight at a time,” “this one,” “mind,” “you,” “the rain god,” “of that man” and “man.” It counts two more words.
 
 ### Explanation
 
@@ -2598,17 +2598,17 @@ These are the recitation cues and closing count for the fifth section.
 
 ### Meaning
 
-The silent cup is the life breath. When they draw the cups beginning with the silent one they follow the life breath. Aruna Aupaveshi used to say, “I complete the sacrifice at the morning pressing itself. From then on I proceed with it complete.” First he presses eight times. Gāyatrī has eight syllables and the morning pressing belongs to Gāyatrī. By this he attains the morning pressing. The second time he presses eleven times. Triṣṭubh has eleven syllables and the midday …
+The silent cup is the life breath. When they draw the cups beginning with the silent cup they follow the life breath. Aruṇa Aupaveśi used to say, “I complete the sacrifice at the morning pressing itself. From then on I proceed with the sacrifice already complete.” First he presses eight times. Gāyatrī has eight syllables and the morning pressing belongs to Gāyatrī. By this he attains the morning pressing. Next he presses eleven times. Triṣṭubh has eleven syllables and the midday…
 
 ### Explanation
 
-Aruna’s method anticipates the whole day by using the successive metres’ syllable counts in the morning.
+Aruṇa uses the syllable counts of the three metres in succession to encompass all three pressings in the morning.
 
 ## 6.260
 
 ### Meaning
 
-… pressing belongs to Triṣṭubh. By this he attains the midday pressing. The third time he presses twelve times. Jagatī has twelve syllables and the third pressing belongs to Jagatī. By this he attains the third pressing. This is the completion of the sacrifice he spoke of, to prevent loss, for what spills from a completed sacrifice is not lost. Others say, “Gāyatrī alone at the morning pressing. There is no going beyond her.” A rival cannot outtalk one who knows this. Hence eight at a time …
+…pressing belongs to Triṣṭubh. By this he attains the midday pressing. The third time he presses twelve times. Jagatī has twelve syllables and the third pressing belongs to Jagatī. By this he attains the third pressing. This is the very completion of the sacrifice he spoke of, to prevent loss, for whatever spills from a completed sacrifice is accounted unspilled. Others say, “Gāyatrī alone at the morning pressing. Speech goes no further.” A rival cannot outtalk the man who knows this. So eight times at each turn…
 
 ### Explanation
 
@@ -2618,7 +2618,7 @@ The alternative keeps the morning entirely within Gāyatrī’s eight syllables 
 
 ### Meaning
 
-… he should press. Teachers of sacred knowledge ask, “The other cups are drawn with a strainer. What is the strainer of the silent cup?” He should answer, “Speech is its strainer.” “Flow pure for the lord of speech, mighty one,” he says. By speech he purifies him. “With the two stalks of the bull,” he says, for these are two stalks of the bull, Soma. “Purified by the hand,” he says, for with his hand he purifies him. “As a god you are the strainer of the gods,” he says, for this god …
+…he should press. Those who discuss sacred knowledge ask, “The other cups are drawn with strainers. What serves as a strainer for the silent cup?” He should say, “Speech is its strainer.” “Flow clear for the lord of speech, mighty one,” he says. With speech he purifies Soma. “With the two stalks of the bull,” he says, for the two stalks of Soma are the bull’s two stalks. “Purified by the hand,” he says, for he purifies him with his hand. “You are a god, the strainer of the gods,” he says, for this one, himself a god…
 
 ### Explanation
 
@@ -2628,7 +2628,7 @@ Speech performs the work of a strainer for the silent cup. The hand and the two 
 
 ### Meaning
 
-… is himself the strainer of the gods. “You for those whose share you are,” he says, for he draws him for those whose share he is. “You are made one’s own,” he says. He has made the life breath his own. “Make our foods sweet,” he says. He makes all this savoury for him. “You for all the powers of sense, heavenly and earthly,” he says. He puts the vital breaths in both gods and men. “May mind reach you …”
+…is the strainer of the gods. “You for those whose share you are,” he says, for he draws Soma for those whose share he is. “You are made one’s own,” he says. He has made the life breath his own. “Make our foods sweet,” he says. He makes all this savoury for him. “You for all the powers of sense, heavenly and earthly,” he says. He puts the vital breaths into gods and men alike. “May mind reach you…”
 
 ### Explanation
 
@@ -2638,7 +2638,7 @@ The silent cup stands for life breath. Its benefits pass to the senses of divine
 
 ### Meaning
 
-… he says. He reaches mind. “Travel through the wide midspace,” he says, for midspace is the deity of breath. “Svāhā, you for the Sun, O self-existent ones,” he says. The vital breaths are the self-existent gods. In them he offers indirectly. “You for the gods who drink the rays,” he says. The rays of the sun are the gods who drink the rays. This is their share. By it he pleases them. If he desires, “May the rain god …”
+…he says. He reaches mind itself. “Travel through the wide midspace,” he says, for midspace is the deity of breath. “Svāhā, you for the sun, O self-existent ones,” he says. The vital breaths are the self-existent gods. He offers to them indirectly. “You for the gods who drink the rays,” he says. The rays of the sun are the gods who drink the rays. That is their allotted share. By it he pleases them. If he wishes, “May Parjanya give rain…”
 
 ### Explanation
 
@@ -2648,7 +2648,7 @@ The formula offers indirectly to the breaths and assigns a share to the solar ra
 
 ### Meaning
 
-“… give rain,” he should wipe with his hand turned downwards. He draws rain down. If he desires, “May he give no rain,” he should wipe with his palm upwards. He holds the rain up. If he practises hostile magic he should say, “Kill that man. Then I shall offer you.” Eager to obtain the oblation, the god kills him. If the man is far away he should stand until he is out of breath. He follows the man’s breath and strikes it. If he practises hostile magic, “Of that man …”
+…he should wipe with his hand turned downwards. He draws the rain down. If he wishes, “May he give no rain,” he should wipe with his hand turned upwards. He holds the rain up. If he practises hostile magic he should say, “Kill that man. Then I shall offer you.” Eager for the oblation, the god kills the man. If the man is far away the priest should stand until he is out of breath. He follows the man’s breath and strikes it. If he practises hostile magic, “In that man’s…
 
 ### Explanation
 
@@ -2658,7 +2658,7 @@ The direction of the hand is linked to rainfall. The hostile rite then turns the
 
 ### Meaning
 
-“… in the breath I set you,” he should say as he sets it down. Breath does not sit still. He brings the man’s breath to a stop. He purifies Soma with six stalks. There are six seasons. He purifies him by the seasons. Three times he purifies him. These worlds are three. By these worlds he purifies him. Teachers of sacred knowledge ask, “Why do three kinds of animals take things with the hand?” Because he takes the silent cup in his hand three times, three kinds take things with the hand, man, elephant and monkey.
+…breath I set you,” he should say as he sets the cup down. Breath does not sit still. He brings the man’s breath to a stop. He purifies Soma with six stalks. The seasons are six. He purifies him with the seasons. Three times he purifies him. These worlds are three. With these worlds he purifies him. Those who discuss sacred knowledge ask, “Why do three kinds of animals take things with the hand?” Because he takes the silent cup in his hand three times, three kinds of animals take things with the hand, the man, the elephant and the monkey.
 
 ### Explanation
 
@@ -2668,7 +2668,7 @@ The text counts the elephant’s trunk as a grasping hand alongside the hands of
 
 ### Meaning
 
-“They,” “both groups,” “is drawn,” and forty-four.
+The index for section 6 gives “they,” “both groups” and “is drawn.” It counts forty-four more words.
 
 ### Explanation
 
@@ -2678,7 +2678,7 @@ These are the recitation cues and final count for the sixth section.
 
 ### Meaning
 
-Whatever the gods did in sacrifice the Asuras did too. The gods saw that the sacrifice could be completed in the silent cup. They completed it in the silent cup. The Asuras raised the thunderbolt and advanced on the gods. In fear the gods ran to Indra. Indra put a barrier between them with the Antaryama cup. That is how Antaryama got its name. When the Antaryama cup is drawn, the sacrificer puts a barrier between himself and his rivals. “Between you …”
+Whatever the gods did at the sacrifice the Asuras did too. The gods saw that they could complete the sacrifice in the silent cup. They completed it in the silent cup. The Asuras raised the thunderbolt and advanced on the gods. Frightened, the gods ran to Indra. Indra shielded them with the Antaryāma cup. That is how Antaryāma got its name. When the Antaryāma cup is drawn, the sacrificer puts a barrier between himself and his rivals. “Between you…”
 
 ### Explanation
 
@@ -2688,7 +2688,7 @@ The name of the second cup recalls the barrier Indra placed between the two side
 
 ### Meaning
 
-“… I put heaven and earth, between you the wide midspace,” he says. With these worlds the sacrificer puts a barrier between himself and his rivals. The gods thought, “Indra has become all that we are.” They said, “Bountiful one, give us a share.” He said, “In accord with the gods below and above.” Both the gods above and those below …
+…I place heaven and earth, between you the wide midspace,” he says. With these worlds the sacrificer shields himself from his rivals. The gods thought, “Indra has become all that we are.” They said, “Bountiful one, give us a share.” He said, “In accord with the gods below and above.” To both groups, the gods above and the gods below…
 
 ### Explanation
 
@@ -2698,7 +2698,7 @@ The worlds serve as the barrier. The gods then ask to share the power concentrat
 
 ### Meaning
 
-… he gave a share. “In accord with the gods below and above,” he says. He gives a share to both those above and those below. “Bountiful one, rejoice in the Antaryama,” he says. He does not exclude the sacrificer from the sacrifice. “You are taken with a support,” he says, to hold the downward breath firm. If both cups were drawn without a strainer, the downward breath would collide with the upward breath and he would be liable to die young. The Antaryama is drawn with a strainer …
+…he gave a share. “In accord with the gods below and above,” he says, giving a share to both the gods above and those below. “Bountiful one, rejoice in the Antaryāma cup,” he says. He does not exclude the sacrificer from the sacrifice. “You are taken with a support,” he says, to hold the downward breath firm. If both cups were drawn without strainers, the downward breath would run into the upward breath and the sacrificer would be liable to die young. They draw the Antaryāma cup with a strainer…
 
 ### Explanation
 
@@ -2708,7 +2708,7 @@ The strainer distinguishes the second cup from the first and keeps the two movem
 
 ### Meaning
 
-… to keep the breaths separate. The Upamshu and Antaryama cups are the upward and downward breaths. The stone for the silent pressing is the circulating breath. For a man of whom he wishes, “May he die young,” he should set the two down without contact. By the circulating breath he cuts apart the man’s upward and downward breaths. He dies at once. For a man of whom he wishes, “May he live his whole span,” he should set the two down in contact. By the circulating breath he joins his upward and downward breaths. He lives his whole span.
+…to keep the two breaths apart. The Upāmśu and Antaryāma cups are the upward and downward breaths. The stone of the silent pressing is the circulating breath. If he wishes of a man, “May he die young,” he should set the two cups down out of contact. With the circulating breath he severs the man’s upward and downward breaths from one another. The man dies at once. If he wishes of a man, “May he live out his full span,” he should set the two down in contact. With the circulating breath he joins the man’s upward and downward breaths. He lives out his full span.
 
 ### Explanation
 
@@ -2718,7 +2718,7 @@ The relation of the two cups to the pressing stone can be used either to break o
 
 ### Meaning
 
-“Make savoury,” “the Soma portions,” “together,” and twenty-eight.
+The index for section 7 gives “make savoury,” “Soma draughts” and “together.” It counts twenty-eight more words.
 
 ### Explanation
 
@@ -2728,7 +2728,7 @@ These are the recitation cues and closing count for the seventh section.
 
 ### Meaning
 
-The cup for Indra and Vāyu is speech. When they draw the cups beginning with the one for Indra and Vāyu they follow speech. The gods said to Vāyu, “Let us kill King Soma.” He said, “Let me choose a boon. Let your cups be drawn beginning with mine.” Hence they draw the cup for Indra and Vāyu first. They killed Soma and he putrefied. The gods dared not go near him. They said to Vāyu, “Make him savoury for us …”
+The cup for Indra and Vāyu is speech. When they draw the cups beginning with the cup for Indra and Vāyu, they follow speech. The gods said to Vāyu, “Let us kill King Soma.” He said, “Let me choose a boon. Let your cups be drawn beginning with mine.” That is why they draw the cup for Indra and Vāyu first. They killed Soma and he began to rot. The gods dared not approach him. They said to Vāyu, “Make him savoury for us…”
 
 ### Explanation
 
@@ -2738,7 +2738,7 @@ Vāyu gains first place among the cups before the killing. The condition of the 
 
 ### Meaning
 
-… they said. He replied, “Let me choose a boon. Let your vessels be called mine by divine affiliation.” Hence though belonging to various deities they are called Vāyu’s vessels. Vāyu himself made Soma savoury for them. Hence they hang out what putrefies in a draught, for wind purifies it and makes it savoury. They could find no way to divide Soma into portions. Aditi said, “Let me choose a boon. Then with my help divide him. Let your portions of Soma …”
+…they said. He replied, “Let me choose a boon. Let your vessels be called vessels whose deity I am.” That is why they call them Vāyu’s vessels even though they belong to various gods. Vāyu himself made Soma savoury for them. That is why they hang out anything that rots where the wind blows, for the wind purifies it and gives it savour. They could find no way of dividing Soma into portions. Aditi said, “Let me choose a boon. Then divide him with my help. Let your draughts of Soma…
 
 ### Explanation
 
@@ -2748,7 +2748,7 @@ The wind that clears decay explains the common name of the vessels. Aditi offers
 
 ### Meaning
 
-“… belong to me when set down.” “You are taken with a support,” he says. By this they belong to Aditi. Wooden vessels spring from her womb and earthen ones are directly of her substance. That is why he says this. Speech once went forth undivided. The gods said to Indra, “Divide this speech for us.” He said, “Let me choose a boon. Let this cup be drawn for Vāyu and me together.” Hence the cup is drawn jointly for Indra and Vāyu. Indra stepped into the middle of speech and divided it. Hence this speech is uttered in distinct parts. Hence they draw once in the middle for Indra and twice for Vāyu, for Vāyu chose two boons.
+…have me as their deity when set down.” “You are taken with a support,” he says. By this they have Aditi as their deity. The wooden vessels are born of her womb and the earthen ones come directly from her. That is why he says this. Speech once spoke as she went forth undivided. The gods said to Indra, “Divide this speech for us.” He said, “Let me choose a boon. Let this cup be drawn for me and Vāyu together.” Hence they draw the cup for Indra and Vāyu jointly. Indra stepped into the midst of speech and divided her. That is why we utter speech in distinct parts. That is why they draw once in the middle for Indra and twice for Vāyu, for Vāyu chose two boons.
 
 ### Explanation
 
@@ -2758,7 +2758,7 @@ Earth supplies the substance of the vessels. Indra’s place between Vāyu’s t
 
 ### Meaning
 
-“This one,” “and the cup for Indra and Vāyu,” and twenty-two.
+The index for section 8 gives “this one” and “and the cup for Indra and Vāyu.” It counts twenty-two more words.
 
 ### Explanation
 
@@ -2768,7 +2768,7 @@ These are the recitation cues and final count for the eighth section.
 
 ### Meaning
 
-The gods said to Mitra, “Let us kill King Soma.” He said, “I will not. I am the friend of all.” They said to him, “Let us kill him all the same.” He said, “Let me choose a boon. Let them mix my Soma with milk alone.” Hence they mix the cup for Mitra and Varuṇa with milk. The animals departed from him, saying, “Though a friend, he has done a cruel thing.” Something cruel indeed …
+The gods said to Mitra, “Let us kill King Soma.” He said, “I will not. I am the friend of all.” They said to him, “Let us kill him all the same.” He said, “Let me choose a boon. Let them mix my Soma with milk alone.” That is why they mix the cup for Mitra and Varuṇa with milk. The animals left him, saying, “You are a friend, yet you have done a cruel thing.” It is indeed something like a cruel deed…
 
 ### Explanation
 
@@ -2778,7 +2778,7 @@ Mitra’s name means friend. His agreement to the killing costs him the trust of
 
 ### Meaning
 
-… is done by one who sacrifices with Soma. The animals depart from him. By mixing the cup for Mitra and Varuṇa with milk he reunites Mitra with livestock and the sacrificer with livestock. Mitra knew beforehand, “The animals will leave me when I have done this cruel thing.” That is why he chose this boon. The gods said to Varuṇa, “With you taking a share let us kill King Soma.” He said, “Let me choose a boon. For me and …”
+…that a man does when he sacrifices with Soma. The animals leave him. By mixing the cup for Mitra and Varuṇa with milk he reunites Mitra with livestock and the sacrificer with livestock. Mitra knew beforehand, “The animals will leave me when I have done this cruel thing.” That is why he chose as he did. The gods said to Varuṇa, “With you taking a share, let us kill King Soma.” He said, “Let me choose a boon. For me and…
 
 ### Explanation
 
@@ -2788,7 +2788,7 @@ Milk restores the animals whose departure Mitra had foreseen. Varuṇa too asks 
 
 ### Meaning
 
-“… for Mitra together let this cup be drawn.” Hence the cup for Mitra and Varuṇa is drawn jointly. Hence they kill a king with a king as accomplice, a Vaishya with a Vaishya and a Shudra with a Shudra. There was then neither day nor night. This world was undivided. The gods said to Mitra and Varuṇa, “Make it dawn for us.” They said, “Let us choose a boon. Let just one cup be drawn before ours.” Hence the cup for Indra and Vāyu is drawn before that for Mitra and Varuṇa, for the Upamshu and Antaryama are the two breaths. Mitra created day and Varuṇa night. Then dawn broke. The cup for Mitra and Varuṇa is drawn to bring dawn.
+…for Mitra together let this cup be drawn.” Hence they draw the cup for Mitra and Varuṇa jointly. That is why they kill a king with another king taking part, a Vaiśya with a Vaiśya and a Śūdra with a Śūdra. This world knew neither day nor night. It lay undivided. The gods said to Mitra and Varuṇa, “Make dawn break for us.” They said, “Let us choose a boon. Let just one cup be drawn before ours.” Hence they draw the cup for Indra and Vāyu before the cup for Mitra and Varuṇa, for the Upāmśu and Antaryāma cups are the two breaths. Mitra created day and Varuṇa night. Then dawn broke over this world. They draw the cup for Mitra and Varuṇa to bring the dawn.
 
 ### Explanation
 
@@ -2798,7 +2798,7 @@ The text draws a rule about accomplices of the same rank from Varuṇa’s part 
 
 ### Meaning
 
-“Moving among men,” “a water vessel,” “he should call,” “for paired deities,” and forty-six.
+The index for section 9 gives “the two who move among men,” “a water vessel,” “he should summon” and “for pairs of deities.” It counts forty-six more words.
 
 ### Explanation
 
@@ -2808,7 +2808,7 @@ These are the recitation cues and final count for the ninth section.
 
 ### Meaning
 
-The head of the sacrifice was cut off. The gods said to the Aśvins, “You two are physicians. Put this head of the sacrifice back on.” They said, “Let us choose a boon. Let a cup be drawn here for us too.” The gods drew this cup for the Aśvins. Then the two put the head of the sacrifice back on. The Aśvins’ cup is drawn to restore the sacrifice. The gods said of them, “These two are impure, moving among men …”
+The head of the sacrifice was cut off. The gods said to the Aśvins, “You two are physicians. Put this head of the sacrifice back in place.” The two said, “Let us choose a boon. Let a cup be drawn here for us too.” The gods drew this cup for the Aśvins. Then the two restored the head of the sacrifice. They draw the Aśvins’ cup to make the sacrifice whole again. The gods said of them, “These two are impure. They move among men…
 
 ### Explanation
 
@@ -2818,7 +2818,7 @@ Their skill as physicians earns the Aśvins a cup but also occasions an objectio
 
 ### Meaning
 
-“… as physicians.” Hence a Brahmin should not practise medicine, for a physician is impure and unfit for sacrifice. They purified the two with the Bahishpavamana chant before drawing the Aśvins’ cup for them. Hence their cup is drawn after the Bahishpavamana has been sung. Hence one who knows this should attend the Bahishpavamana. The chant is a purifier. He purifies himself. They distributed the healing power of the two in three parts, one third in fire, one third in water and one third in a Brahmin. Hence a vessel of water …
+…as physicians.” That is why a Brahmin should not practise medicine, for a physician is impure and unfit for sacrifice. After purifying the two with the Bahiṣpavamāna chant, the gods drew the Aśvins’ cup for them. That is why they draw the cup after singing the Bahiṣpavamāna. That is why one who knows this should attend the Bahiṣpavamāna. The chant is a purifier. He purifies himself. The gods divided the pair’s healing power in three, placing a third in fire, a third in water and a third in a Brahmin. So a vessel of water…
 
 ### Explanation
 
@@ -2828,7 +2828,7 @@ The passage states a ritual exclusion of physicians even as it assigns part of t
 
 ### Meaning
 
-… should be set close by and a Brahmin seated to the south when one practises medicine. He works with the whole power of healing. What he does succeeds. Teachers of sacred knowledge ask, “Why are the cups for pairs of gods drawn in one vessel and offered in two?” They are drawn in one vessel. Hence breath is one within. They are offered in two vessels. Hence the vital openings are paired outside. The cups for pairs of gods are the vital breaths and Iḍā is livestock. If he called Iḍā before the cups for the paired gods …
+…he should set nearby and seat a Brahmin to the south when he practises medicine. By this he brings the full power of healing to bear. His work succeeds. Those who discuss sacred knowledge ask, “Why do they draw the cups for pairs of gods in a single vessel each and offer them in two?” Because they draw each in one vessel, breath is one within. They offer each in two vessels. That is why the outlets for breath come in pairs outside. The cups for pairs of gods are the vital breaths and Iḍā is livestock. If he were to summon Iḍā before the cups for pairs of gods…
 
 ### Explanation
 
@@ -2838,7 +2838,7 @@ The text moves from three repositories of healing power to the way one internal 
 
 ### Meaning
 
-… he would block the breaths with livestock and be liable to die young. He calls Iḍā after drinking from the cups for paired gods. Putting the vital breaths in himself he then calls livestock. The cup for Indra and Vāyu is speech, that for Mitra and Varuṇa sight and the Aśvins’ cup hearing. He drinks the first from the front. Hence one speaks forwards. He drinks that for Mitra and Varuṇa from the front. Hence one sees forwards. He drinks the Aśvins’ cup passing it round on every side. Hence one hears on every side. The cups for paired gods are the vital breaths …
+…he would obstruct the vital breaths with livestock and be liable to die young. He summons Iḍā after drinking from the cups for pairs of gods. Having placed the vital breaths in himself, he summons the animals. The cup for Indra and Vāyu is speech, the cup for Mitra and Varuṇa sight and the Aśvins’ cup hearing. He drinks from the cup for Indra and Vāyu from the front. Hence a man speaks to the front. He drinks from the cup for Mitra and Varuṇa from the front. Hence a man sees in front of him with his eye. He takes the Aśvins’ cup round on all sides. Hence a man hears with his ear from every direction. The cups for pairs of gods are the vital breaths.
 
 ### Explanation
 
@@ -2848,7 +2848,7 @@ The direction in which each cup is taken corresponds to the reach of speech, sig
 
 ### Meaning
 
-… and he sets the vessels down with something left in them. Hence the vital passages are not empty within. Wherever work stops in the extended sacrifice demons enter through the gap. When he sets the vessels down with something left in them, a part of the sacrifice remains at work as it rests, keeping demons out. He sets them in the northern wheel track of the southern offering cart. He places speech in speech. They remain there until the third pressing to keep the sacrifice continuous.
+He sets the vessels down with something left in them. That is why the passages for breath are not empty within. Wherever work ceases in the course of the sacrifice, demons enter the sacrifice through that opening. When he sets the vessels down with something left in them, that part of the sacrifice lies there still in progress, keeping demons out. He sets them in the northern wheel track of the southern offering cart. He places speech in speech itself. They lie there until the third pressing to keep the sacrifice continuous.
 
 ### Explanation
 
@@ -2858,7 +2858,7 @@ Leaving a residue in the cups maintains the life of the rite across the interval
 
 ### Meaning
 
-“By himself,” “away,” “out,” “forth,” “with bright flame,” “of barley,” and thirty-seven.
+The index for section 10 gives “in his own person,” “away,” “out,” “forth,” “with bright flame” and “of barley.” It counts thirty-seven more words.
 
 ### Explanation
 
@@ -2868,7 +2868,7 @@ These are the recitation cues and concluding count for the tenth section.
 
 ### Meaning
 
-Bṛhaspati was the gods’ household priest, Shanda and Amarka the Asuras’. Both gods and Asuras had the power of sacred utterance. Neither could overcome the other. The gods approached Shanda and Amarka. The two said, “Let us choose a boon. Let two cups be drawn for us here too.” For them they drew these two, Shukra and Manthin. Then the gods prospered and the Asuras fell. When these cups are drawn for one who knows this, he himself prospers and
+Bṛhaspati was the gods’ household priest, Śaṇḍa and Amarka the Asuras’ priests. The gods had the power of sacred utterance and so did the Asuras. Neither side could overcome the other. The gods invited Śaṇḍa and Amarka. The two said, “Let us choose a boon. Let two cups be drawn here for us too.” They drew these two cups for them, Śukra and Manthin. Then the gods prospered and the Asuras fell. When they draw Śukra and Manthin for one who knows this, he himself prospers and…
 
 ### Explanation
 
@@ -2878,7 +2878,7 @@ The gods gain the allegiance of the two priests by offering them shares of Soma.
 
 ### Meaning
 
-his rival falls. The gods thrust the pair aside and offered to Indra, their own self. “Shanda and Amarka have been thrust aside together with that man,” he should say, naming whoever he hates. With the very man he hates he thrusts them both aside. With “He is the first, Samkriti, Vishvakarman,” they offered both cups to Indra, their own self. For Indra went about roaring in these forms. That sun is Shukra, the moon Manthin. Covering the cups, the two priests go out
+…his rival falls. The gods thrust the pair aside and offered to Indra, their own self. “Śaṇḍa and Amarka have been thrust aside together with that man,” he should say, naming the man he hates. He thrusts the pair aside along with the very man he hates. With “He is the first, Saṃkṛti, Viśvakarman,” they offered both cups to Indra, their own self, for Indra went about roaring in these forms. That sun is Śukra and the moon is Manthin. Covering the cups, the two priests step out…
 
 ### Explanation
 
@@ -2888,7 +2888,7 @@ The formula lets the sacrificer include a named enemy in the priests’ expulsio
 
 ### Meaning
 
-eastward. Hence people do not see the two going east. Turning west they offer. Hence people see the two going west. Shukra and Manthin are the eyes of the sacrifice, the high altar its nose. They go round on either side and offer. Hence the eyes are on either side of the nose and held apart by it. They go all the way round to ward off demons. With the offerings the gods made eastward they drove
+…eastwards. That is why people do not see the two going east. They turn west and offer. That is why people see the two going west. Śukra and Manthin are the eyes of the sacrifice and the high altar is its nose. They go round on either side and offer. That is why the eyes lie on either side of the nose and the nose holds them apart. The two go all the way round to ward off demons. With the offerings they made eastwards, the gods drove the Asuras in the east…
 
 ### Explanation
 
@@ -2898,7 +2898,7 @@ The two paths around the raised altar trace the positions of the eyes.
 
 ### Meaning
 
-away the Asuras to the east. With those made westward they thrust away the Asuras to the west. The other offerings go eastward, Shukra and Manthin westward. The sacrificer drives rivals away both behind and before. Hence offspring are conceived facing away and born facing back. After Shukra and Manthin offspring are born, both eaters and those eaten. “Go round, Shukra, with Shukra’s flame, begetting offspring rich in heroes.
+…away. With their westward offerings they drove away the Asuras in the west. They offer the other oblations eastwards and Śukra and Manthin westwards. The sacrificer drives his rivals away both behind and before him. That is why offspring are conceived facing away and born facing back. Following Śukra and Manthin, offspring are born both as eaters and as those to be eaten. “Go round, Śukra, with Śukra’s flame, begetting offspring rich in heroes.
 
 ### Explanation
 
@@ -2908,7 +2908,7 @@ The opposed movements of the offerings explain both directions of birth and the 
 
 ### Meaning
 
-Go round, Manthin, with Manthin’s flame, begetting prolific offspring,” he says. Those rich in heroes are the eaters, the prolific those eaten. The offspring of one who knows this are born eaters and escape being eaten. Prajāpati’s eye swelled and fell out. It entered the vikankata tree. Finding no delight there, it entered barley. In barley it found delight. That is how barley
+Go round, Manthin, with Manthin’s flame, begetting prolific offspring,” he says. Those rich in heroes are the eaters and the prolific are those to be eaten. The offspring of a man who knows this are born to eat and escape being eaten. Prajāpati’s eye swelled and fell out. It entered the vikaṅkata tree. There it found no delight. It entered barley and found delight in barley. That is how barley…
 
 ### Explanation
 
@@ -2918,7 +2918,7 @@ The myth follows the lost eye through the two materials used for the Manthin cup
 
 ### Meaning
 
-came to be called *yava*. The Manthin vessel is of vikankata wood and he mixes in roasted barley meal. Thus he puts Prajāpati’s eye together again. Those who discuss sacred lore ask, “Why does the Manthin vessel never reach the hall?” He should answer, “Because it is a vessel of affliction.” If it reached the hall the Adhvaryu would go blind and suffer injury. Hence it never reaches it.
+…came to be called yava. The Manthin vessel is made of vikaṅkata wood and he mixes in roasted barley meal. In this way he puts Prajāpati’s eye together again. Those who discuss sacred knowledge ask, “Why does the Manthin vessel never reach the assembly hall?” He should reply, “Because it is a vessel of affliction.” If it reached the hall the Adhvaryu would go blind and suffer injury. That is why it never reaches the hall.
 
 ### Explanation
 
@@ -2928,7 +2928,7 @@ The vessel retains the danger of the eye’s injury even after the two materials
 
 ### Meaning
 
-“He says,” “the name Agrayana,” “Prajāpati himself,” “thus,” and twenty.
+The index for section 11 gives “he says,” “the name Āgrayaṇa,” “Prajāpati himself” and “thus.” It counts twenty more words.
 
 ### Explanation
 
@@ -2938,7 +2938,7 @@ The counting note gives the cues for section eleven.
 
 ### Meaning
 
-Whatever the gods did at the sacrifice the Asuras did too. The gods saw a series of cups with Agrayana first and drew them. Then they took the lead. One who knows this and has the cups drawn with Agrayana first takes the lead among his equals. For a man with a rival he should draw it with a verse containing a word for breaking. Breaking his rival’s power he takes the lead among his equals. “You eleven gods who are in heaven,” he says.
+Whatever the gods did at the sacrifice the Asuras did too. The gods saw the cups with Āgrayaṇa first and drew them. Then they took the lead. When they draw the cups with Āgrayaṇa first for one who knows this, he takes the lead among his equals. For a man with a rival he should draw it with a verse containing a word for breaking. Having broken his rival’s power he takes the lead among his equals. “You eleven gods who are in heaven,” he says.
 
 ### Explanation
 
@@ -2948,7 +2948,7 @@ The arrangement of the cups gives the sacrificer precedence among his peers.
 
 ### Meaning
 
-That is the full number of the deities. He draws it for them all. “This is your seat. For all the gods I take you,” he says, for all the gods are its deities. Speech withdrew from the gods, unwilling to stand for the sacrifice. When Speech withdrew the gods drew the cups in silence. Speech thought, “They are leaving me out.” She came back to meet the Agrayana. Hence the name Agrayana.
+That is the full number of the deities. He draws the cup for them all. “This is your seat. You for all the gods,” he says, for all the gods are its deities. Speech withdrew from the gods, unwilling to stay for the sacrifice. When Speech had gone, the gods drew the cups in silence. Speech thought, “They are leaving me out.” She came back to meet the Āgrayaṇa cup. That is how Āgrayaṇa got its name.
 
 ### Explanation
 
@@ -2958,7 +2958,7 @@ Speech returns when the gods show that they can draw the earlier cups in silence
 
 ### Meaning
 
-Hence speech is released at the Agrayana. Drawing the earlier cups silently is like a hunter letting fly when he thinks, “My quarry is this close. At this distance I shall not miss.” Just so the Adhvaryu draws the Agrayana, takes hold of the sacrifice and releases speech. Three times he sounds *him*. Thus he chooses the chanting priests. The Agrayana is Prajāpati. When he draws it and sounds *him*, it is Prajāpati himself
+That is why speech is released at the Āgrayaṇa cup. Drawing the earlier cups in silence is like a hunter letting fly as he thinks, “My quarry is this close. At this distance I shall not miss.” Just so the Adhvaryu draws the Āgrayaṇa cup, takes hold of the sacrifice and releases speech. Three times he sounds hiṃ. In this way he chooses the chanting priests. The Āgrayaṇa cup is Prajāpati. When he draws the cup and sounds hiṃ, it is Prajāpati himself…
 
 ### Explanation
 
@@ -2968,7 +2968,7 @@ The comparison with a hunter, whose precise quarry is unclear, concerns the mome
 
 ### Meaning
 
-sniffing his offspring. Hence a cow sniffs her newborn calf. The Agrayana is the self of the sacrifice. He draws more into it at each pressing, extending the sacrifice in its own self. He pours from above, depositing seed. He catches it below, bringing forth offspring. Those who discuss sacred lore ask, “How does Gāyatrī, smallest of the metres, carry all the pressings?” The Agrayana is Gāyatrī’s calf. Turning back to it each time, she carries all the pressings. Hence a cow turns back to the calf taken away from her.
+…who sniffs his offspring. That is why a cow sniffs her newborn calf. The Āgrayaṇa cup is the self of the sacrifice. At each pressing he draws more into it and so extends the sacrifice in its own self. He pours from above and thus deposits seed. He catches it below and thus brings forth offspring. Those who discuss sacred knowledge ask, “How can Gāyatrī, the smallest of the metres, carry all the pressings?” The Āgrayaṇa cup is Gāyatrī’s calf. Turning back to it each time, she carries all the pressings. That is why a cow turns back to the calf taken away from her.
 
 ### Explanation
 
@@ -2978,7 +2978,7 @@ The recurring cup draws the metre back to each pressing as a calf draws its moth
 
 ### Meaning
 
-“Indra against Vṛtra,” “life indeed,” “by sacrifice,” “for heaven,” “Indra with the Maruts,” “Aditi,” “with the Antaryama vessel,” “breath,” “with the Upamshu vessel,” “Indra slew Vṛtra,” “his,” “the cups indeed,” “forward,” “others.” Eleven. “Indra against Vṛtra,” “again,” “in season,” “he says,” “a pair,” “cattle,” “Neshtar, the wife,” “of Upamshu and Antaryama.” Forty-two. “Indra against Vṛtra,” “the fivefold character.” Hari Om. May this be an offering to Shri Krishna.
+“Indra against Vṛtra,” “life indeed,” “by sacrifice,” “for heaven,” “Indra with the Maruts,” “Aditi,” “with the Antaryāma vessel,” “breath,” “with the Upāmśu vessel,” “Indra slew Vṛtra,” “his,” “the cups indeed,” “forth,” “others.” Eleven. “Indra against Vṛtra,” “again,” “in season,” “he says,” “a pair,” “livestock,” “O Neṣṭṛ, the wife,” “of Upāmśu and Antaryāma.” Forty-two. From “Indra against Vṛtra” to “the fivefold character.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -2988,7 +2988,7 @@ The closing register records eleven sections and forty-two counting units, then 
 
 ### Meaning
 
-“Thus,” “the very power,” “again and again,” “he should pour,” and thirty-three.
+The index for section 1 gives “thus,” “the very power,” “again and again” and “he should pour.” It counts thirty-three more words.
 
 ### Explanation
 
@@ -2998,7 +2998,7 @@ The first counting note of the new division anticipates the repeated drawing of 
 
 ### Meaning
 
-Indra raised his thunderbolt against Vṛtra. Vṛtra feared the raised thunderbolt and said, “Do not strike me. I have strength here within me. I shall give it to you.” He handed him the Ukthya. A second time Indra raised the bolt against him. He said, “Do not strike me. I have strength here within me. I shall give it to you.”
+Indra raised his thunderbolt against Vṛtra. Frightened by the raised thunderbolt, Vṛtra said, “Do not strike me. I have this strength within me. I shall give it to you.” He handed Indra the Ukthya cup. A second time Indra raised the bolt against him. Vṛtra said, “Do not strike me. I have this strength within me. I shall give it to you.”
 
 ### Explanation
 
@@ -3008,7 +3008,7 @@ Vṛtra offers up his strength in the form of a particular Soma portion.
 
 ### Meaning
 
-Again he handed him the Ukthya. A third time Indra raised the bolt against him. Viṣṇu stood by Indra, saying, “Strike!” Vṛtra said, “Do not strike me. I have strength here within me. I shall give it to you.” Again he handed him the Ukthya. Indra killed him when he was stripped of his magic, for the sacrifice had been his magic. When the Ukthya is drawn, the very power
+He handed Indra the Ukthya cup again. A third time Indra raised the bolt against him. Viṣṇu stood by Indra and said, “Kill him!” Vṛtra said, “Do not strike me. I have this strength within me. I shall give it to you.” Again he handed him the Ukthya cup. Once Vṛtra had lost his magic, Indra killed him, for the sacrifice had been his magic. When they draw the Ukthya cup, the very power…
 
 ### Explanation
 
@@ -3018,7 +3018,7 @@ The third surrender leaves Vṛtra defenceless and accounts for Viṣṇu’s sh
 
 ### Meaning
 
-and strength of his rival the sacrificer takes for himself. “For Indra, possessor of the Bṛhat and of vigour, I take you,” he says, for Vṛtra gave it to Indra. “For him I take you, for Viṣṇu I take you,” he says. Because Viṣṇu stood by saying “Strike!” he gives Viṣṇu a share. He draws off three portions, for three times Vṛtra gave it to Indra. “This is your seat. You are an offering renewed,” he says, for again and again
+…and strength of his rival the sacrificer takes for himself. “You for Indra, who possesses the Bṛhat and vigour,” he says, for Vṛtra gave the cup to Indra. “You for him, you for Viṣṇu,” he says. Because Viṣṇu stood by Indra and said, “Kill him!” he gives Viṣṇu a share. Three times he draws off a portion, for three times Vṛtra gave the cup to Indra. “This is your seat. You are an offering once again,” he says, for again and again…
 
 ### Explanation
 
@@ -3028,7 +3028,7 @@ Each withdrawal from the cup corresponds to one of the three surrenders.
 
 ### Meaning
 
-he draws from it. The Ukthya is the eye of the sacrifice. Hence the Soma portions follow the offered Ukthya. Hence the body follows the eye, many follow one who goes ahead, one man is chief among many and one man finds many wives. If the Adhvaryu desires, “May I endow myself with the glory of sacrifice,” he should pour it down standing between the offering fire and the cart shed.
+…he draws from it. The Ukthya cup is the eye of the sacrifice. Hence the Soma draughts follow the offering of the Ukthya. That is why the body follows the eye, many follow one who goes ahead, one man stands foremost among many and one man finds many wives. If the Adhvaryu wishes, “May I endow myself with the glory of sacrifice,” he should pour it down standing between the offering fire and the cart shed.
 
 ### Explanation
 
@@ -3038,7 +3038,7 @@ The passage extends the image of the guiding eye to leadership and marriage.
 
 ### Meaning
 
-He endows himself with the glory of sacrifice. If he desires, “May I endow the sacrificer with the glory of sacrifice,” he should pour it down standing between the hall and the cart shed. He endows the sacrificer with that glory. If he desires, “May I endow those seated in the hall with the glory of sacrifice,” he should pour it down touching the hall. He endows those seated there with that glory.
+He endows himself with the glory of sacrifice. If he wishes, “May I endow the sacrificer with the glory of sacrifice,” he should pour it down standing between the hall and the cart shed. He endows the sacrificer with that glory. If he wishes, “May I endow the people in the hall with the glory of sacrifice,” he should pour it down touching the hall. He endows the people in the hall with that glory.
 
 ### Explanation
 
@@ -3048,7 +3048,7 @@ Where the priest stands determines who receives the distinction conferred by the
 
 ### Meaning
 
-“Dhruva,” “for that very reason,” “of the sacrifice,” and thirty-nine.
+The index for section 2 gives “the fixed cup,” “for that very reason” and “of the sacrifice.” It counts thirty-nine more words.
 
 ### Explanation
 
@@ -3068,7 +3068,7 @@ The name Vaiśvānara frames the sequence of cups as the vital currents span the
 
 ### Meaning
 
-the downward breath balances the other breaths. The other cups are set on a strewn place, Dhruva on an unstrewn place. Hence some creatures stand firm by bone, others by flesh. The Asuras sought to overturn the earth from the north. The gods held them fast with Dhruva. Hence Dhruva’s name, “the fixed one.” Dhruva is set down to the north for firmness. Dhruva is the life of the sacrifice and the Hotar its body. Pouring Dhruva into the Hotar’s beaker, he places in the very body of the sacrifice
+…the downward breath balances all the other breaths. The other cups are set down on a strewn surface, the Dhruva cup on a bare one. That is why some creatures stand firm by bone and others by flesh. The Asuras wanted to overturn the earth from the north. The gods held them fast with the Dhruva. That is how the Dhruva came to be “the fixed one.” They set it down to the north for firmness. The Dhruva is the life of the sacrifice and the Hotṛ its body. When he pours the Dhruva into the Hotṛ’s beaker, he places in the very body of the sacrifice…
 
 ### Explanation
 
@@ -3088,7 +3088,7 @@ The deciding consideration is the deity of the verse being recited.
 
 ### Meaning
 
-“Who,” “they live,” “twice,” “they would be,” and thirty-four.
+The index for section 3 gives “who,” “they live,” “twice” and “they would be.” It counts thirty-four more words.
 
 ### Explanation
 
@@ -3128,7 +3128,7 @@ The twelve calls form the bridge, while the two priests must keep their paths di
 
 ### Meaning
 
-The Adhvaryu enters by the usual way on the south, the Pratiprasthatar by the usual way on the north. Hence the sun goes six months by the south and six by the north. “Taken with a support are you. You are Samsarpa. I take you for Amhaspatya,” he says. They say there is a thirteenth month. It is this very month he gratifies.
+The Adhvaryu enters by the usual path on the south, the Pratiprasthātṛ by the usual path on the north. That is why the sun travels six months by the south and six by the north. “You are taken with a support. You are Saṃsarpa. I take you for Aṃhaspatya,” he says. They say there is a thirteenth month. He gratifies that very month.
 
 ### Explanation
 
@@ -3138,7 +3138,7 @@ The final formula allows for an extra month beyond the two half-years.
 
 ### Meaning
 
-“Hence that sun,” and thirty.
+The index for section 4 gives “hence that sun” and counts thirty more words.
 
 ### Explanation
 
@@ -3148,7 +3148,7 @@ The fourth count cues the passage on the rising sun.
 
 ### Meaning
 
-The seasonal cups are drawn for the heavenly world. Indra and Agni are light. Drawing their cup with the seasonal vessel, he sets light above for him to see the heavenly world. Indra and Agni bear the gods’ might. When their cup is drawn he secures might. He draws the cup for all the gods with the Shukra vessel. Creatures belong to all the gods and that sun is Shukra. Because he draws the cup for all the gods with the Shukra vessel, that sun
+The seasonal cups are drawn for the heavenly world. Indra and Agni are light. When he draws their cup with the seasonal vessel, he sets light above for the sacrificer to see the heavenly world. Indra and Agni bear the gods’ might. When their cup is drawn he secures might. He draws the cup for all the gods with the Śukra vessel. All creatures belong to the gods together, and yonder sun is Śukra, the bright one. Because he draws the cup for all the gods with the Śukra vessel, yonder sun…
 
 ### Explanation
 
@@ -3158,7 +3158,7 @@ The seasonal vessel provides light for the journey to heaven and Shukra represen
 
 ### Meaning
 
-rises facing all creatures. Hence everyone thinks, “It has risen facing me.” He draws the cup for all the gods with the Shukra vessel. Creatures belong to all the gods and Shukra is brilliance. Drawing the cup for all the gods with the Shukra vessel, he puts brilliance into creatures.
+rises facing every creature. That is why each thinks, “It rose facing me.” He draws the cup for all the gods with the Śukra vessel. Creatures belong to all the gods, and Śukra is brilliance. By drawing the cup for all the gods with the Śukra vessel he puts brilliance into living creatures.
 
 ### Explanation
 
@@ -3168,7 +3168,7 @@ The one sun appears to rise directly before each observer.
 
 ### Meaning
 
-“With the first,” “he drew,” “among the deities,” and twenty-eight.
+The index for section 5 gives “with the first,” “he drew” and “among the deities.” It counts twenty-eight more words.
 
 ### Explanation
 
@@ -3178,7 +3178,7 @@ The fifth counting note gives cues for Indra’s victory.
 
 ### Meaning
 
-Indra in concert with the Maruts slew Vṛtra at the midday pressing. The cups for Indra with the Maruts drawn at midday are drawn for the sacrificer to slay Vṛtra. When Indra had slain Vṛtra the seasons fell into confusion. He drew these cups with the seasonal vessel and then distinguished the seasons. They are drawn with that vessel to distinguish the seasons. These cups are a thunderbolt the sacrificer hurls at his rival. With the first he raises
+In concert with the Maruts, Indra slew Vṛtra at the midday pressing. The cups for Indra with the Maruts are drawn at midday so that the sacrificer may slay Vṛtra. After Indra slew Vṛtra the seasons fell into confusion. He drew these cups with the seasonal vessel and then could distinguish the seasons. They are drawn with that vessel to distinguish the seasons. These cups are a thunderbolt the sacrificer hurls at his rival. With the first he raises…
 
 ### Explanation
 
@@ -3198,7 +3198,7 @@ The three cups first form a weapon and then serve to ransom its wielder.
 
 ### Meaning
 
-With the first he redeemed his outgoing breath, with the second his incoming breath, with the third himself. These cups are drawn to ransom the sacrificer. He redeems his outgoing breath with the first, his incoming breath with the second, himself with the third. Indra slew Vṛtra. The gods said, “Great indeed has he become who slew Vṛtra.” Hence his name Mahendra, Great Indra. Having slain Vṛtra he took the Mahendra portion as his special share above the other gods. When it is drawn the sacrificer takes this special share above other people. He draws it with the Shukra vessel. The sacrificer is the deity of the Mahendra cup and Shukra is brilliance. Drawing it with that vessel, he puts brilliance into the sacrificer.
+With the first he redeemed his outgoing breath, with the second his incoming breath, with the third himself. The cups for Indra with the Maruts are drawn to ransom the sacrificer. With the first he redeems his outgoing breath, with the second his incoming breath, with the third himself. Indra slew Vṛtra. The gods said to him, “Great indeed has he become who slew Vṛtra.” That is how Indra became Mahendra, Great Indra. Having slain Vṛtra, he took the cup for Great Indra as his special share above the other gods. When it is drawn, the sacrificer takes that special share above other people. He draws it with the Śukra vessel. The sacrificer is the deity of the cup for Great Indra, and Śukra is brilliance. By drawing that cup with the Śukra vessel he puts brilliance into the sacrificer.
 
 ### Explanation
 
@@ -3208,7 +3208,7 @@ Indra’s title after his victory gives the cup its name and the sacrificer a pr
 
 ### Meaning
 
-“Indeed,” “from the sacrifice,” “afterbirth,” “that very thing,” “he screens,” “no,” and twenty-seven.
+The index for section 6 gives “indeed,” “from the sacrifice,” “afterbirth,” “that very thing,” “he screens it” and “no.” It counts twenty-seven more words.
 
 ### Explanation
 
@@ -3218,7 +3218,7 @@ The sixth count anticipates the birth of the Ādityas and the screening of their
 
 ### Meaning
 
-Desiring sons, Aditi cooked a sacred rice dish for the Sadhya gods. They gave her the remainder. She ate it, conceived and bore four Ādityas. She cooked a second time and thought, “These sons were born to me from the remainder. If I eat first, still better ones will be born to me.” She ate first and conceived. A malformed egg was born to her. For the Ādityas themselves
+Desiring sons, Aditi cooked a sacred rice dish for the Sādhya gods. They gave her what remained. She ate it, conceived and bore four Ādityas. She cooked a second time and thought, “These sons were born to me from the remainder. If I eat first, I shall have even better sons.” She ate first and conceived. A malformed egg was born to her. For the Ādityas themselves…
 
 ### Explanation
 
@@ -3228,7 +3228,7 @@ Aditi changes the order of eating in the hope of bearing greater sons.
 
 ### Meaning
 
-she cooked a third time, thinking, “May this labour bring me enjoyment.” They said, “Let us choose a boon. Whoever is born of this shall be one of us. Whoever prospers among his offspring shall be for our enjoyment.” Then Vivasvan the Āditya was born. Humans are his offspring. Of them he alone prospers who sacrifices. He becomes a source of enjoyment for the gods. The gods left out of the sacrifice
+…she cooked a third time, thinking, “May this labour bring me enjoyment.” They said, “Let us choose a boon. Whoever is born of this shall be one of us. Whoever prospers among his offspring shall be for our enjoyment.” Then Vivasvat the Āditya was born. Human beings are his offspring. Among them the one who sacrifices alone prospers. He becomes a source of enjoyment for the gods. The gods excluded from the sacrifice…
 
 ### Explanation
 
@@ -3258,7 +3258,7 @@ The screen acts both as a cattle enclosure and as protection against Rudra.
 
 ### Meaning
 
-The Upamshu pressing stone is Vivasvan the Āditya. He lies beside this Soma draught until the third pressing. “Vivasvan, Āditya, this is your draught of Soma,” he says, giving him his full draught. For one desiring rain he should mix it with “With the rain of heaven I mix you.” He secures rain. If it spills at once Parjanya will bring rain, if after a long time he will withhold it. He does not set it down, for offspring are born from what has not settled. He makes no second *vashat* call, for that would loose Rudra upon the offspring. After offering he should not look back at it. If he did, his sight would be liable to fail. Hence he must not look back.
+The pressing stone for the Upāṃśu cup is Vivasvat the Āditya. He lies beside this Soma draught until the third pressing. “Vivasvat, Āditya, this is your draught of Soma,” he says, giving him his share in the drinking of Soma. For one who wants rain he should mix it with the words “With the rain of heaven I mix you.” He secures rain. If it spills at once, Parjanya will bring rain. If it takes a long time, he will withhold it. He does not set the cup down, for offspring are born from what has not settled. He makes no second vaṣaṭ call, for that would loose Rudra upon the offspring. After offering he should not look back at it. If he did, his sight might fail. That is why he must not look back.
 
 ### Explanation
 
@@ -3268,7 +3268,7 @@ The timing of a spill serves as a rain omen, and the last precautions protect of
 
 ### Meaning
 
-“All,” “forth,” “for the fathers,” “by this very means,” “he makes,” and nineteen.
+The index for section 7 gives “all,” “forth,” “for the fathers,” “by this very means” and “he makes.” It counts nineteen more words.
 
 ### Explanation
 
@@ -3278,7 +3278,7 @@ The seventh count marks the next sequence of cups.
 
 ### Meaning
 
-With the Antaryama vessel he draws Savitri’s cup from the Agrayana. The Agrayana is Prajāpati, so this serves the birth of offspring. He does not set it down, for offspring are born from what has not settled. He makes no second *vashat* call, for that would loose Rudra upon the offspring. Among the gods Savitri belongs to Gāyatrī. The Agrayana is drawn in Gāyatrī’s place. Drawing Savitri’s cup from the Agrayana with the Antaryama vessel, he draws it from its own womb. All
+With the Antaryāma vessel he draws Savitṛ’s cup from the Āgrayaṇa. The Āgrayaṇa is Prajāpati, so he does this for the birth of offspring. He does not set it down, for offspring are born from what has not settled. He makes no second vaṣaṭ call, for that would loose Rudra upon the offspring. Among the gods Savitṛ belongs to Gāyatrī. The Āgrayaṇa is drawn in Gāyatrī’s place. When he draws Savitṛ’s cup from the Āgrayaṇa with the Antaryāma vessel, he draws it from its own womb. All…
 
 ### Explanation
 
@@ -3288,7 +3288,7 @@ Savitri and the source of his cup share a connection with the Gāyatrī metre.
 
 ### Meaning
 
-the gods could not raise the third pressing. They brought Savitri, who had a share in the morning pressing, round to the third. Then they raised it. Savitri’s cup is drawn at the third pressing to raise it. With Savitri’s vessel he draws the cup for all the gods from the jar. Creatures belong to all the gods and so does the jar. Savitri rules over impulses to action. Drawing this cup from the jar with Savitri’s vessel, impelled by Savitri he brings forth
+…the gods together could not raise the third pressing. They brought Savitṛ, who had a share in the morning pressing, round to the third. Then they raised it. Savitṛ’s cup is drawn at the third pressing to raise it. With Savitṛ’s vessel he draws the cup for all the gods from the jar. Creatures belong to all the gods and so does the jar. Savitṛ rules over impulses to action. When he draws the cup for all the gods from the jar with Savitṛ’s vessel, Savitṛ impels him to bring forth…
 
 ### Explanation
 
@@ -3308,7 +3308,7 @@ Each part of the formula assigns a share to one of three groups.
 
 ### Meaning
 
-“The wives,” “heaven,” “more submissively,” “possessed of power,” “thus,” “also,” “sit,” “a pair,” and eight.
+The index for section 8 gives “the wives,” “heaven,” “more submissively,” “possessed of power,” “thus,” “also,” “sit” and “a pair.” It counts eight more words.
 
 ### Explanation
 
@@ -3318,7 +3318,7 @@ The eighth note cues the offering associated with the wives.
 
 ### Meaning
 
-The Upamshu is breath. Since the first and last cups are drawn with the Upamshu vessel, they set out following breath and rise following breath. The Agrayana is Prajāpati, the Upamshu breath. Wives bring forth offspring. Drawing the Patnivata from the Agrayana with the Upamshu vessel serves the birth of offspring. Hence creatures are born following breath. The gods wished their wives to go from here, from this very place, to the heavenly
+The Upāṃśu is breath. The first and last cups are drawn with the Upāṃśu vessel. They set out following breath and rise following breath. The Āgrayaṇa is Prajāpati, the Upāṃśu breath. Wives bear offspring. When he draws the Pātnīvata cup from the Āgrayaṇa with the Upāṃśu vessel, he does so for the birth of offspring. That is why creatures are born following breath. The gods wanted to send their wives from here, from this very place, to the heavenly…
 
 ### Explanation
 
@@ -3328,7 +3328,7 @@ The source, vessel and name of the cup bring together Prajāpati, breath and wiv
 
 ### Meaning
 
-world. They could not find the heavenly world. They saw this Patnivata cup and drew it. Then they found the heavenly world. The Patnivata is drawn to find heaven. Soma would not stand still to be drawn for women. They made ghee into a thunderbolt and struck him. They drew him when he had lost his power. Hence women are powerless, have no share in inheritance and even when addressing a wicked man
+…world. They could not find the heavenly world. They saw this Pātnīvata cup and drew it. Then they found the heavenly world. The Pātnīvata is drawn to find heaven. Soma would not stand still to be drawn for women. They made ghee into a thunderbolt and struck him. They drew him when he had lost his power. That is why women are powerless, have no share in inheritance and speak…
 
 ### Explanation
 
@@ -3338,7 +3338,7 @@ The text derives its claims about women’s status and inheritance from the forc
 
 ### Meaning
 
-speak submissively. When he mixes the Patnivata with ghee, he brings it under control with the thunderbolt and draws it. “Taken with a support are you,” he says. This earth is the support. Hence creatures are born upon her. “Of you pressed by Bṛhaspati,” he says. Bṛhaspati is the sacred utterance of the gods. By sacred utterance he begets offspring for him. “O drop,” he says. The drop is seed. He deposits seed. “O powerful one,”
+…more submissively than even a wicked man. When he mixes the Pātnīvata with ghee, he brings it under control with the thunderbolt and draws it. “You are taken with a support,” he says. This earth is the support. That is why creatures are born upon her. “Of you pressed by Bṛhaspati,” he says. Bṛhaspati is the sacred utterance of the gods. By sacred utterance he begets offspring for the sacrificer. “O drop,” he says. The drop is seed. He deposits seed. “O powerful one,”
 
 ### Explanation
 
@@ -3358,7 +3358,7 @@ Tvaṣṭṛ’s power to shape animals and his refuge with the wives both expla
 
 ### Meaning
 
-a man condemned to death who seeks refuge is not handed over. Hence a share is drawn for Tvaṣṭṛ too in the Patnivata. He does not set it down, for offspring are born from what has not settled. He makes no second *vashat* aloud. If he did, he would loose Rudra upon the offspring. If he omitted it the Agnidh would drink Soma still dangerous. He gives the second call in a whisper. He does not loose Rudra upon the offspring and the Agnidh drinks Soma made safe. “Agnidh, sit in the Neshtar’s lap.
+a man condemned to death who seeks refuge is never handed over. That is why a share in the Pātnīvata cup is drawn for Tvaṣṭṛ too. He does not set it down, for offspring are born from what has not settled. He makes no second vaṣaṭ call aloud. If he did, he would loose Rudra upon the offspring. If he omitted it, the fire priest would drink Soma still unappeased. He makes the second call in a whisper. He does not loose Rudra upon the offspring, and the fire priest drinks Soma made safe. “Fire priest, sit in the Neṣṭṛ’s lap.
 
 ### Explanation
 
@@ -3368,7 +3368,7 @@ Whispering the second call protects both the children and the priest who drinks.
 
 ### Meaning
 
-Neshtar, bring the wife up,” he says. The Agnidh deposits seed in the Neshtar, the Neshtar in the wife. He has her exchange glances with the Udgatar. The Udgatar is Prajāpati, so this serves the birth of offspring. She sets the waters moving, pouring out seed. She moves them with her thigh, for with the thigh seed is poured out. She bares her thigh and sets them moving. For when the thigh is bare the two mate, then seed is shed, then offspring are born.
+Neṣṭṛ, bring the wife up,” he says. The fire priest deposits seed in the Neṣṭṛ and the Neṣṭṛ in the wife. He has her exchange glances with the Udgātṛ. The Udgātṛ is Prajāpati, so this serves the birth of offspring. She sets the waters moving, pouring out seed. She moves them with her thigh, for with the thigh seed is poured out. She bares her thigh and sets them moving. When the thigh is bare the two mate, then seed is shed, then offspring are born.
 
 ### Explanation
 
@@ -3378,7 +3378,7 @@ The successive gestures enact insemination, intercourse and birth.
 
 ### Meaning
 
-“He mixed,” “with the two still harnessed,” “few,” “they establish.”
+The index for section 9 gives “he mixed,” “with the two still harnessed,” “few” and “they establish.”
 
 ### Explanation
 
@@ -3388,7 +3388,7 @@ These are the ninth section’s cues for the offering for Indra’s two bays.
 
 ### Meaning
 
-Indra slew Vṛtra. The crown of his skull was forced up and became the wooden Soma trough. Soma flowed together from it and became the Hariyojana. Indra hesitated. “Shall I offer it or shall I refrain?” He thought, “If I offer, I shall offer it raw. If I refrain, I shall mutilate the sacrifice.” He resolved to offer. Agni said, “You shall offer nothing raw in me.” Indra mixed it with parched grains.
+Indra slew Vṛtra. He forced up the cap of Vṛtra’s skull and it became the wooden vat. The Soma that flowed from it became the Hāriyojana, the offering for Indra’s two bay horses. He hesitated. “Shall I offer it or shall I refrain?” He thought, “If I offer it, I shall offer it raw. If I refrain, I shall mutilate the sacrifice.” He resolved to offer it. Agni said, “You shall offer nothing raw in me.” He mixed it with parched grains.
 
 ### Explanation
 
@@ -3398,7 +3398,7 @@ The grain solves the problem of offering raw Soma to Fire.
 
 ### Meaning
 
-When it was cooked he offered it. He mixes parched grains with the Hariyojana to cook it and offers it cooked. He mixes in many. Just as many wish-granting cows will be his in the other world. Indeed they say, “These grains of the Hariyojana are Indra’s speckled cows that yield every wish.” Hence he should mix in many. Verse and chant are Indra’s two bay horses that drink Soma. The enclosing sticks are their harness. If he offered before throwing the sticks into the fire, he would be giving the pair
+Once it was cooked, he offered it. He mixes parched grains with the Hāriyojana to cook it and offers it cooked. He mixes in many grains. Just as many wish-granting cows will be his in the other world. They also say, “These grains of the Hāriyojana are Indra’s speckled cows that yield every wish.” That is why he should mix in many. Verse and chant are Indra’s two bay horses that drink Soma. The enclosing sticks are their harness. If he offered before throwing the sticks into the fire, he would give the pair…
 
 ### Explanation
 
@@ -3408,7 +3408,7 @@ The grains stand for cows and then serve as fodder for Indra’s horses.
 
 ### Meaning
 
-fodder while still harnessed. He throws in the sticks and offers, giving them fodder unharnessed. The Unnetar offers. By now the Adhvaryu has finished his service and been dismissed with good wishes. For him to offer would be like yoking one already released. The Unnetar offers with the vessel on his head, for it arose from a head. He offers with legs astride, for Indra strode out to slay Vṛtra. This ensures success. The grains are cattle. If he crushed them, few
+…fodder while still harnessed. He throws in the sticks and offers, feeding them unharnessed. The Unnetṛ offers. By now the Adhvaryu has finished his service and been dismissed with good wishes. For the Adhvaryu to offer would be like yoking an animal already released. The Unnetṛ offers with the vessel on his head, for it arose from a head. He offers with legs astride, for Indra strode out to slay Vṛtra. This ensures success. The grains of the Hāriyojana are cattle. If he crushed them, few…
 
 ### Explanation
 
@@ -3418,7 +3418,7 @@ The bearer’s posture recalls both Vṛtra’s skull and Indra’s stance.
 
 ### Meaning
 
-cattle would attend him, though they would eat. If he left them unbroken many cattle would attend him but would not eat. He presses them together in thought, doing both. Many cattle attend him and eat. They ask the Unnetar for an invitation and secure their share of the Soma draught there. He scatters the grains on the high altar. The high altar is cattle and the grains are cattle. They establish cattle upon cattle.
+…cattle would attend him, though they would eat. If he left the grains unbroken, many cattle would attend him but would not eat. He presses the grains together in thought, doing both. Many cattle attend him and eat. They ask the Unnetṛ for an invitation and secure their share of the Soma draught there. He scatters the grains on the high altar. The high altar is cattle and the grains are cattle. They establish cattle upon cattle.
 
 ### Explanation
 
@@ -3428,7 +3428,7 @@ Crushing the grains in thought alone is meant to secure a large herd that feeds 
 
 ### Meaning
 
-“As a father,” “hence,” “he steps away,” “just so,” “when,” and eighteen.
+The index for section 10 gives “as a father,” “hence,” “he steps away,” “just so” and “when.” It counts eighteen more words.
 
 ### Explanation
 
@@ -3438,7 +3438,7 @@ The tenth note points to the comparison between the vessels and a family.
 
 ### Meaning
 
-Offspring and livestock are born after the cups. Goats and sheep follow Upamshu and Antaryama, humans Shukra and Manthin, single-hoofed beasts the seasonal cups, cows the Āditya cup. The Āditya cup is drawn with the most verses. Hence cows are most numerous among cattle. Because he separates the Upamshu three times by hand a goat bears two or three, and ewes still more. The Agrayana is father, the jar son. If the Agrayana runs short he should draw from the jar, just as a father
+Offspring and livestock follow the cups in their birth. Goats and sheep follow the Upāṃśu and Antaryāma, humans the Śukra and Manthin, single-hoofed animals the seasonal cups and cows the Āditya cup. The Āditya cup is drawn with the most verses. That is why cows are the most numerous of livestock. Because he divides the Upāṃśu three times by hand, a she-goat bears two or three young and ewes still more. The Āgrayaṇa is the father, the jar the son. If the Āgrayaṇa runs short he should draw from the jar, just as a father…
 
 ### Explanation
 
@@ -3448,7 +3448,7 @@ The number of verses and movements of the hand account for differences in animal
 
 ### Meaning
 
-in want turns to his son. If the jar runs short he should draw from the Agrayana, just as a son in want turns to his father. The Agrayana is the self of the sacrifice. If a cup or jar runs short he should draw from the Agrayana. He completes the sacrifice from its own self. The Agrayana is drawn with its identity undetermined. He draws it with a pot and offers with a wooden cup. Hence
+…in need turns to his son. If the jar runs short he should draw from the Āgrayaṇa, just as a son in need turns to his father. The Āgrayaṇa is the self of the sacrifice. If a cup or jar runs short he should draw from the Āgrayaṇa. He completes the sacrifice from its own self. The Āgrayaṇa is drawn with its identity undetermined. He draws it with a pot and offers with a wooden cup. That is why…
 
 ### Explanation
 
@@ -3468,7 +3468,7 @@ The text connects grammatically feminine pots and masculine cups with its descri
 
 ### Meaning
 
-“They become,” “those again,” “he recites,” “that,” “in all directions,” “what,” and fourteen.
+The index for section 11 gives “they become,” “those again,” “he recites,” “that,” “in all directions” and “what.” It counts fourteen more words.
 
 ### Explanation
 
@@ -3498,7 +3498,7 @@ The Ajya recitation provides the connection between groups of cups.
 
 ### Meaning
 
-belongs to Upamshu and Antaryama, what he recites aloud to the other cups. This is the bond of the cups. He who knows this has a bond. He who knows the mating pair of the cups multiplies through offspring and pairs of cattle. Some portions are drawn with pots, others with wooden cups. This is their mating pair. He who knows this multiplies through offspring and pairs of cattle. Indra forcibly drank Tvaṣṭṛ’s Soma. In all directions
+belongs to the Upāṃśu and Antaryāma, and what he recites aloud belongs to the other cups. This is the bond of the cups. Whoever knows it has a bond of his own. Whoever knows how the cups form a mating pair multiplies through offspring and pairs of cattle. Some portions are drawn with pots, others with wooden cups. This is the mating pair of the cups. Whoever knows this multiplies through offspring and pairs of cattle. Indra drank Tvaṣṭṛ’s Soma by force. In every direction…
 
 ### Explanation
 
@@ -3518,7 +3518,7 @@ Five solid foods supply the five members associated with the Paṅkti metre.
 
 ### Meaning
 
-“For heaven,” “the offerings for the gifts,” “formulas of completion,” “formulas of the bath,” “with the wooden sword,” “Prajāpati,” “the set of eleven,” “Indra,” “with the wife,” “they strike,” “the gods indeed, power,” “the gods indeed, in the Adabhya,” “the gods indeed, arm to arm,” “Prajāpati to the gods,” “he, emptied,” “sixteenfold.” Eleven. “For heaven,” “he sacrifices,” “offspring,” “with the Soma offering,” “he should draw,” “facing back,” “he should draw,” “offspring,” “cattle.” Forty-three. “For heaven,” “the form of the thunderbolt,” “for success.” Hari Om. May this be an offering to Shri Krishna.
+The index gives these cues for eleven sections. “For heaven, the offerings for the priests’ gifts,” “the concluding formulas, the formulas of the final bath,” “with the wooden sword,” “Prajāpati, the set of eleven,” “Indra, with the wife, they strike,” “the gods indeed, power,” “the gods indeed, in the Adābhya,” “the gods indeed, arm in arm,” “Prajāpati to the gods,” “he, emptied” and “sixteenfold.” The markers for the forty-three groups are “for heaven,” “he sacrifices,” “offspring,” “with the offering to Soma,” “he should draw,” “facing back,” “he should draw,” “offspring” and “cattle.” The lesson runs from “for heaven” to “the form of the thunderbolt, for success.” Hari, Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -3528,7 +3528,7 @@ The register lists cues for eleven sections and forty-three counting units, endi
 
 ### Meaning
 
-“Gold,” “gift,” “may I prosper,” “there,” “sweet as honey,” “enter,” “thus,” and thirty-eight.
+The index for section 1 gives “gold,” “gift,” “may I prosper,” “there,” “sweet as honey,” “enter” and “thus.” It counts thirty-eight more words.
 
 ### Explanation
 
@@ -3538,7 +3538,7 @@ The first counting note concerns the gifts made to the priests.
 
 ### Meaning
 
-The offerings for the priests’ gifts are made for the heavenly world. He offers with two verses on the household fire. The sacrificer has two feet, so this gives him firm footing. He offers on the Agnidh’s fire, stepping into the middle air. He approaches the hall, bringing him to heaven. With two verses to the sun he offers on the household fire and makes him ascend to that world. With a verse containing “lead” he offers on the Agnidh’s fire to lead him to heaven. With “Go to heaven, fly to the light,” the gold
+The offerings for the priests’ gifts are made for the heavenly world. He offers with two verses on the household fire. The sacrificer has two feet, so this gives him firm footing. He offers on the fire priest’s hearth, stepping into the middle air. He approaches the priests’ hall, bringing the sacrificer to heaven. With two verses to the sun he offers on the household fire and makes him ascend to that world. With a verse containing “lead” he offers on the fire priest’s hearth to lead him to heaven. “Go to heaven, fly to the light.” With these words, the gold…
 
 ### Explanation
 
@@ -3548,7 +3548,7 @@ The movement from hearth to fire to hall enacts an ascent through three worlds.
 
 ### Meaning
 
-he raises after offering, bringing him to the heavenly world. “With form I approach your form,” he says, for with gold he approaches their form with form. “May all-knowing Tutha distribute you,” he says. All-knowing Tutha used to distribute the gifts of the gods. Through him he distributes them. “Agni, this gift of yours
+…he raises after offering, bringing the sacrificer to the heavenly world. “With form I approach your form,” he says, for when he uses gold he approaches the form of the gifts with form. “May all-knowing Tutha distribute you,” he says. All-knowing Tutha used to distribute the gifts of the gods. Through him he distributes them. “Agni, this gift of yours…
 
 ### Explanation
 
@@ -3578,7 +3578,7 @@ The giver asks the gifts to return to him in the other world.
 
 ### Meaning
 
-That is what he means. He gives gold. Gold is light. He sets light before himself to see the heavenly world. He gives to the Agnidh, gratifying the seasons led by Agni. He gives to the Brahman priest for authorization. He gives to the Hotar. The Hotar is the self of the sacrifice. With the gifts he enriches the very self of the sacrifice.
+That is what he means. He gives gold. Gold is light. He sets light before himself to see the heavenly world. He gives to the fire priest, gratifying the seasons led by Agni. He gives to the Brahman priest for authorisation. He gives to the Hotṛ. The Hotṛ is the self of the sacrifice. With these gifts he enriches the very self of the sacrifice.
 
 ### Explanation
 
@@ -3588,7 +3588,7 @@ The three priestly recipients serve distinct functions in the distribution.
 
 ### Meaning
 
-“Formulas,” “in the sacrifice,” and forty-one.
+The index for section 2 gives “formulas” and “in the sacrifice.” It counts forty-one more words.
 
 ### Explanation
 
@@ -3598,7 +3598,7 @@ The second count introduces the concluding offerings.
 
 ### Meaning
 
-He offers with the formulas of completion to complete the sacrifice. Whatever in it is harsh or torn apart, whatever he passes over or fails to pass over, whatever he does in excess or leaves undone, he appeases with them. He offers nine. A man has nine vital openings and the sacrifice is measured by a man. He appeases the whole sacrifice. He offers six in verse. There are six seasons, so he gratifies the seasons. He offers three sacrificial formulas.
+He offers with the concluding formulas to complete the sacrifice. With them he soothes whatever in it is injured or torn, whatever he passes over or fails to pass over, whatever he does in excess or leaves undone. He makes nine offerings. A man has nine vital breaths, and the sacrifice is measured by a man. He thus appeases the sacrifice in its full extent. He offers six formulas in verse. There are six seasons, so he gratifies the seasons. He offers three sacrificial formulas in prose.
 
 ### Explanation
 
@@ -3608,7 +3608,7 @@ The nine offerings cover errors of omission and excess alike.
 
 ### Meaning
 
-There are three worlds, so he gratifies these worlds. “Sacrifice, go to the sacrifice, go to the lord of sacrifice,” he says, sending it to its lord. “Go to your own womb,” he says, sending it to its own womb. “Here is your sacrifice, lord of sacrifice, with the well-spoken benediction, rich in heroes,” he says, putting strength in the sacrificer. Satyahavya of Vasishtha’s line asked Devabhaga, “When you officiated for the Srinjayas who sacrificed often, did you establish in sacrifice
+There are three worlds, so he gratifies these worlds. “Sacrifice, go to the sacrifice, go to the lord of sacrifice,” he says, sending it to its lord. “Go to your own womb,” he says, sending it to its own womb. “Here is your sacrifice, lord of sacrifice, together with the recitation of praise, rich in heroes,” he says, putting strength in the sacrificer. Sātyahavya of Vasiṣṭha’s line asked Devabhāga, “When you officiated for the Sṛñjayas, who sacrificed often, did you establish the sacrifice in the sacrifice
 
 ### Explanation
 
@@ -3618,17 +3618,17 @@ The conversation asks where the completed rite should finally be placed.
 
 ### Meaning
 
-the sacrifice, or in the lord of sacrifice?” He replied, “In the lord of sacrifice.” “Then it is true that the Srinjayas came to ruin,” he said. “The sacrifice should have been established in the sacrifice itself, so the sacrificer would escape ruin.” “Gods who know the way, having found the way, go your way,” he says. Thus he establishes the sacrifice in sacrifice itself so that the sacrificer escapes ruin.
+or in the lord of sacrifice?” He replied, “In the lord of sacrifice.” “Then it is true that the Sṛñjayas came to ruin,” he said. “The sacrifice should have been established in the sacrifice itself, so the sacrificer would escape ruin.” “Gods who know the way, having found the way, go your way,” he says. Thus he establishes the sacrifice in sacrifice itself so that the sacrificer escapes ruin.
 
 ### Explanation
 
-Satyahavya attributes the Srinjayas’ fall to Devabhaga’s choice.
+Sātyahavya attributes the Sṛñjayas’ fall to Devabhāga’s choice.
 
 ## 6.362
 
 ### Meaning
 
-“Demons,” “the fore-offerings,” “the seasons indeed,” “bowing,” and twelve.
+The index for section 3 gives “demons,” “the fore-offerings,” “the seasons indeed” and “bowing.” It counts twelve more words.
 
 ### Explanation
 
@@ -3638,7 +3638,7 @@ The third note marks the rites of the closing bath.
 
 ### Meaning
 
-He offers with the formulas of the closing bath, expiating whatever guilt he has incurred within the last year. He goes down to the waters for the bath. Varuṇa is in the waters. He directly appeases Varuṇa by sacrifice. Demons seek to kill the sacrifice by following its track. The Prastotar follows down with a chant. Chant kills demons, so this drives them off. Three times he reaches the chant’s close. There are three worlds. From these worlds the demons
+He offers with the formulas of the closing bath, expiating whatever guilt he has incurred within the last year. He goes down to the waters for the bath. Varuṇa is in the waters. He directly appeases Varuṇa by sacrifice. Demons seek to kill the sacrifice by following its track. The Prastotṛ follows down with a chant. The chant kills demons, so this drives them off. Three times he joins in the final refrain. There are three worlds. From these worlds the demons
 
 ### Explanation
 
@@ -3688,7 +3688,7 @@ Touching the drops alone reconciles the desire for cattle with fear of Varuṇa.
 
 ### Meaning
 
-“Indeed,” “for attainment,” “a male indeed,” “his,” “whom,” “he secures,” and thirty.
+The index for section 4 gives “indeed,” “for attainment,” “a male indeed is his,” “the very one whom” and “he secures.” It counts thirty more words.
 
 ### Explanation
 
@@ -3728,7 +3728,7 @@ The text uses the cords to explain marriage customs and prescribes different win
 
 ### Meaning
 
-is born to him. The Asuras advanced upon the gods from the south. The gods drove them away with the post laid alongside. Hence its name Upashaya, “lying beside.” It lies to the south to drive away rivals. All the other posts have animals. The Upashaya alone has none. The sacrificer is its victim. If he failed to designate another the sacrificer would suffer harm. “That man is your victim,” he should say, pointing out a man he hates. The very man
+is born to him. The Asuras advanced upon the gods from the south. The gods drove them away with the post laid alongside. This is how the Upāśaya came to be called “the one lying beside.” It lies to the south to drive away rivals. All the other posts have animals. The Upāśaya alone has none. The sacrificer is its victim. If he failed to designate another, the sacrificer would suffer harm. “That man is your victim,” he should say, pointing out a man he hates. The very man
 
 ### Explanation
 
@@ -3748,7 +3748,7 @@ The first ten posts make up the body of Virāj, leaving one more to be explained
 
 ### Meaning
 
-The eleventh is her teat. With it he milks her. This set of eleven when erected is a thunderbolt. It might crush the sacrifice from the front as it bears back upon it. He sets up the Patnivata post to brace the sacrifice against it and hold it together.
+The eleventh is her teat. With it he milks her. This set of eleven, once erected, is a thunderbolt. It might crush the sacrifice from the front as it bears back upon it. He sets up the Pātnīvata post to brace the sacrifice against it and hold it together.
 
 ### Explanation
 
@@ -3758,7 +3758,7 @@ The additional post associated with the wives supports the sacrifice against the
 
 ### Meaning
 
-“Seed,” “he puts in the sacrificer,” “in the place,” “Indra’s,” and thirty-seven.
+The index for section 5 gives “seed,” “he puts in the sacrificer,” “in the place” and “Indra’s.” It counts thirty-seven more words.
 
 ### Explanation
 
@@ -3778,7 +3778,7 @@ The first victims begin a sequence modelled on reproduction.
 
 ### Meaning
 
-he deposits with Soma’s, and with Pūṣan’s brings forth young. There is one for Bṛhaspati. Bṛhaspati is the sacred utterance of the gods. With sacred utterance he begets offspring for him. There is one for all the gods. Creatures belong to all the gods, so he begets offspring for him. With Indra’s he secures power, with the Maruts’ the people, with Indra and Agni’s might and strength. Savitri’s is for impulsion, Varuṇa’s for freedom from Varuṇa. He takes Indra’s in the middle, putting power in the sacrificer’s centre.
+he deposits with Soma’s, and with Pūṣan’s he brings forth young. There is a victim for Bṛhaspati. Bṛhaspati is the sacred utterance of the gods. With sacred utterance he begets offspring for him. There is a victim for all the gods. Creatures belong to all the gods, so he begets offspring for him. With Indra’s victim he secures power, with the Maruts’ the people, with Indra and Agni’s might and strength. Savitṛ’s is for impulsion, Varuṇa’s for freedom from Varuṇa. He takes Indra’s in the middle, putting power in the sacrificer’s centre.
 
 ### Explanation
 
@@ -3808,7 +3808,7 @@ The direction of drainage governs the choice of ground for Varuṇa’s animal.
 
 ### Meaning
 
-“With the omentum,” and thirty-six.
+The index for section 6 gives “with the omentum” and counts thirty-six more words.
 
 ### Explanation
 
@@ -3818,7 +3818,7 @@ The sixth count points to the interval between two offerings.
 
 ### Meaning
 
-Indra officiated for Manu at a sacrifice with Manu’s wife as victim. He released her when fire had been carried round her. Through her Manu prospered. In releasing the Patnivata animal after fire has been carried round it, the sacrificer attains the very prosperity Manu attained. When sacrifice lacks a foundation it fails. As the sacrifice fails the sacrificer fails with it. He completes the Patnivata with ghee to give the sacrifice a foundation. As the sacrifice stands firm the sacrificer stands firm with it. The offering of the omentum
+Indra officiated for Manu at a sacrifice with Manu’s wife as victim. He released her when fire had been carried round her. Through her Manu prospered. In releasing the Pātnīvata animal after fire has been carried round it, the sacrificer attains the very prosperity Manu attained. When the sacrifice lacks a foundation, it fails. As the sacrifice fails, the sacrificer fails with it. He completes the Pātnīvata with ghee to give the sacrifice a foundation. As the sacrifice stands firm, the sacrificer stands firm with it. The offering of the omentum
 
 ### Explanation
 
@@ -3828,7 +3828,7 @@ Manu’s wife is released alive, providing the precedent for releasing the anima
 
 ### Meaning
 
-has been made, that of the barren cow has yet to be made. Then he proceeds with the Patnivata. He acts at the proper juncture, for this is precisely its time. It belongs to Tvaṣṭṛ. Tvaṣṭṛ differentiates the forms of the seed once shed. He lets him loose as a bull among the wives. He fashions the forms for him.
+has been made, that of the barren cow has yet to be made. Then he proceeds with the Pātnīvata. He acts at the proper juncture, for this is precisely its time. The victim belongs to Tvaṣṭṛ. Tvaṣṭṛ gives distinct forms to the seed once shed. He lets him loose as a bull among the wives. He fashions the forms for him.
 
 ### Explanation
 
@@ -3838,7 +3838,7 @@ The released male embodies Tvaṣṭṛ’s power to give shape to offspring.
 
 ### Meaning
 
-“Down,” “he held fast,” “by Mitra himself,” “he replenishes,” and six.
+The index for section 7 gives “down,” “he held fast,” “by Mitra himself” and “he replenishes.” It counts six more words.
 
 ### Explanation
 
@@ -3858,7 +3858,7 @@ The pressing is treated as a death and the accompanying dish as a funerary offer
 
 ### Meaning
 
-they look into it. The Soma dish is a purifier. They purify themselves. A man who could not see his own image would be near death. He should look after making a reflective surface, for in it he sees himself and also purifies himself. One whose mind has wandered should look in, saying, “Whatever of my mind has gone far away or has stayed near, by King Soma we hold it fast within us.” He has held his mind fast within himself.
+they look into it. The Soma dish is a purifier. They purify themselves. A man who could not see his own image would be as good as dead. He should make a reflecting surface and look into it, for in it he sees himself and also purifies himself. One whose mind has wandered should look in, saying, “Whatever of my mind has gone away or has stayed with me, by King Soma we hold it fast within us.” He has held his mind fast within himself.
 
 ### Explanation
 
@@ -3888,7 +3888,7 @@ The difficult word *matya* appears to name an implement for smoothing ploughed g
 
 ### Meaning
 
-“At the Ukthya,” “the gods,” “in that world,” and thirty-nine.
+The index for section 8 gives “at the Ukthya,” “the gods” and “in that world.” It counts thirty-nine more words.
 
 ### Explanation
 
@@ -3898,7 +3898,7 @@ The eighth count introduces the extra Soma cups.
 
 ### Meaning
 
-The gods divided power and strength among themselves. What remained over became the Atigrahyas. That is how these extra cups got their name. When they are drawn the sacrificer puts power and strength in himself, brilliance through Agni’s cup, power through Indra’s, the lustre of sacred learning through Sūrya’s. The extra cups are the support of the sacrifice and the Pṛṣṭha chants its two wheels. If he failed to draw the cups at the Prishthya, the chants would crush the sacrifice as it went forward. If at the Ukthya
+The gods divided power and strength among themselves. What remained over became the Atigrāhyas. That is how these extra cups got their name. When they are drawn the sacrificer puts power and strength in himself, brilliance through Agni’s cup, power through Indra’s, the lustre of sacred learning through Sūrya’s. The extra cups are the support of the sacrifice and the Pṛṣṭha chants its two wheels. If he failed to draw the cups at the Pṛṣṭhya, the chants would crush the sacrifice as it went forward. If at the Ukthya
 
 ### Explanation
 
@@ -3908,7 +3908,7 @@ The extra cups have to balance the force of the chants at the proper rite.
 
 ### Meaning
 
-he drew them, the extra cups would crush the sacrifice as it moved back. At the Vishvajit with all the Pṛṣṭha chants they must be drawn to give the sacrifice strength. Prajāpati allotted sacrifices to the gods and laid his favourite bodies aside. They became the extra cups. “His sacrifice is bodiless,” they say of one for whom these cups are not drawn. They should be drawn even at the Agniṣṭoma to give the sacrifice a body. All the deities were alike, unable to distinguish themselves. These gods
+he drew them, the extra cups would crush the sacrifice as it moved back. At the Viśvajit with all the Pṛṣṭha chants they must be drawn to give the sacrifice strength. Prajāpati allotted sacrifices to the gods and laid his favourite bodies aside. They became the extra cups. “His sacrifice is bodiless,” they say of one for whom these cups are not drawn. They should be drawn even at the Agniṣṭoma to give the sacrifice a body. All the deities were alike, unable to distinguish themselves. These gods
 
 ### Explanation
 
@@ -3928,7 +3928,7 @@ Each god draws his own cup and supplies light to his own region.
 
 ### Meaning
 
-he puts light. These worlds become luminous for him and he makes them equal in strength. Bamba and Vishvavayas discovered these cups. For them these worlds shone both going away and coming towards them. For one who knows this and has these cups drawn, these worlds shine both going away and coming towards him.
+he puts light. These worlds become luminous for him and he makes them equal in strength. Bamba and Viśvavayas discovered these cups. For them these worlds shone both going away and coming towards them. For one who knows this and has these cups drawn, these worlds shine both going away and coming towards him.
 
 ### Explanation
 
@@ -3938,17 +3938,17 @@ The two discoverers experience the light of the worlds in both directions.
 
 ### Meaning
 
-“He overcomes,” “of the unpressed,” “he draws,” and nineteen.
+The index for section 9 gives “he overcomes,” “of the unpressed Soma” and “he draws.” It counts nineteen more words.
 
 ### Explanation
 
-The ninth count concerns the Adabhya, drawn before pressing.
+The ninth count concerns the Adābhya, drawn before pressing.
 
 ## 6.394
 
 ### Meaning
 
-Whatever the gods did at the sacrifice the Asuras did too. The gods brought the metres and pressings to completion in the Adabhya. Then the gods prospered and the Asuras fell. One who knows this and has the Adabhya drawn prospers himself and his rival falls. Because the gods overcame the Asuras with the Adabhya it has the name “unconquerable.” One who knows this overcomes his rival and his rival cannot overcome him.
+Whatever the gods did at the sacrifice the Asuras did too. The gods brought the metres and pressings to completion in the Adābhya cup. Then the gods prospered and the Asuras fell. One who knows this and has the Adābhya drawn prospers himself and his rival falls. Because the gods overcame the Asuras with the Adābhya it has the name “unconquerable.” One who knows this overcomes his rival and his rival cannot overcome him.
 
 ### Explanation
 
@@ -3958,7 +3958,7 @@ The name of the cup plays on the verb for overcoming an opponent.
 
 ### Meaning
 
-The Adabhya is the body of Prajāpati called Deliverance. He draws it from Soma still tied up, for deliverance. One who knows this escapes evil and his rival. When they press Soma they kill him. When Soma is killed the sacrifice is killed, and when sacrifice is killed so is the sacrificer. Those who discuss sacred lore ask, “What does the sacrificer do in the sacrifice to go to heaven alive?” The Adabhya is a cup drawn alive. He draws it from unpressed Soma and brings him alive to heaven. In completing the rite in the Adabhya they cut the sacrifice apart. He lets the stalks go back in to maintain its continuity.
+The Adābhya is the body of Prajāpati called the Deliverer. He draws it from Soma still tied up, for deliverance. One who knows this escapes evil and his rival. When they press Soma they kill him. When Soma is killed the sacrifice is killed, and when sacrifice is killed so is the sacrificer. Those who discuss sacred lore ask, “What does the sacrificer do in the sacrifice to go to heaven alive?” The Adābhya is a cup drawn alive. He draws it from unpressed Soma and brings him alive to heaven. In completing the rite in the Adābhya they cut the sacrifice apart. He lets the stalks go back in to maintain its continuity.
 
 ### Explanation
 
@@ -3968,7 +3968,7 @@ Unpressed Soma preserves life, while returning the stalks joins the act to the c
 
 ### Meaning
 
-“In the directions,” “he breathes,” and twenty.
+The index for section 10 gives “in the directions” and “he breathes.” It counts twenty more words.
 
 ### Explanation
 
@@ -3978,7 +3978,7 @@ The tenth note points to the corners of the vessel and the handling of breath.
 
 ### Meaning
 
-The gods drew their cups arm to arm. Prajāpati saw this Amshu cup and drew it. By it he prospered. One who knows this and has the Amshu drawn prospers. He draws it from Soma pressed once, for by it Prajāpati prospered at once. He draws it mentally, for Prajāpati is like mind. This gains Prajāpati. He draws it with a vessel of udumbara wood. Udumbara is nourishment, so he secures nourishment. It has four corners. In the directions
+The gods drew their cups arm to arm. Prajāpati saw this Aṃśu cup and drew it. By it he prospered. One who knows this and has the Aṃśu drawn prospers. He draws it from Soma pressed once, for a single drawing brought Prajāpati prosperity. He draws it mentally, for Prajāpati is like mind. This gains Prajāpati. He draws it with a vessel of udumbara wood. Udumbara is nourishment, so he secures nourishment. It has four corners. In the directions
 
 ### Explanation
 
@@ -3988,7 +3988,7 @@ A single pressing and a silent act repeat Prajāpati’s immediate success.
 
 ### Meaning
 
-he stands firm. Whoever knows the home of the Amshu has a home. The chant called Vamadevya is its home. He draws it singing silently and so has a home. If the Adhvaryu failed in drawing the Amshu, both Adhvaryu and sacrificer would fail. If he succeeded both would prosper. He draws it in one breath. That is his success. He breathes out over gold. Gold is immortality and breath is life. With life he quickens immortality. The gold weighs a hundred units. Man has a hundred years of life and a hundred powers. He stands firm in life and power.
+he stands firm. Whoever knows the home of the Aṃśu has a home. The chant called Vāmadevya is its home. He draws it singing silently and so has a home. If the Adhvaryu failed in drawing the Aṃśu, both Adhvaryu and sacrificer would fail. If he succeeded both would prosper. He draws it in one breath. That is his success. He breathes out over gold. Gold is immortality and breath is life. With life he quickens immortality. The gold weighs a hundred units. Man has a hundred years of life and a hundred powers. He stands firm in life and power.
 
 ### Explanation
 
@@ -3998,7 +3998,7 @@ Breath held during the drawing is released over a weight of gold corresponding t
 
 ### Meaning
 
-“World,” “of one who knows,” “the Ṣoḍaśin is drawn,” “if at the Ukthya,” “abode,” “they arrange,” and forty-seven.
+The index for section 11 gives “world,” “of one who knows,” “the Ṣoḍaśin is drawn,” “if at the Ukthya,” “abode” and “they arrange.” It counts forty-seven more words.
 
 ### Explanation
 

@@ -50,6 +50,8 @@ The [Taittirīya Saṃhitā](taittiriya-samhita.json) includes mnemonic indexes 
 
 [Book 5](../articles/taittiriya-samhita-chapter-05.md) has 530 readings and 20,213 individual meanings for 12,061 written forms. Entries 5.420, 5.424 and 5.507 contain only section numbers. Five damaged headings in the transcription read `Wrt म्sःrpton ॑out ॒nuv॒k॒`. The reader supplies the cue and count in brackets without reconstructing accents. The combined index at 5.354 supplies 5.346, 5.348, 5.350 and 5.352. The index at 5.360 supplies 5.358. Keep the two occurrences of section 7 at 5.475 and 5.482. The notes identify uncertain animal names and parts of the horse, especially in 5.500–524.
 
+[Book 6](../articles/taittiriya-samhita-chapter-06.md) has 405 readings and 17,475 individual meanings for 10,226 written forms. Keep the index cues and counts in sequence with the ritual instructions. The notes at 6.366, 6.385 and 6.387 flag uncertainty about the epithet addressed to the bath, the reflecting surface and the implement used to smooth the soil. The question at 6.360 continues into 6.361. Sātyahavya asks Devabhāga where he established the sacrifice.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

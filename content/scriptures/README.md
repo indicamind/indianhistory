@@ -42,6 +42,8 @@ The [Śukla Yajurveda Saṃhitā](shukla-yajurveda-samhita.json) has 2,029 entri
 
 The [Taittirīya Saṃhitā](taittiriya-samhita.json) includes mnemonic indexes among its numbered entries. In [Book 1](../articles/taittiriya-samhita-chapter-01.md) keep the catchwords and counts with each index. The source splits a single number with a space at 1.180 and joins words across a boundary at 1.207. Keep the original spacing and see the notes at both entries. The 475 entries have 16,976 individual meanings for 11,822 written forms. Check the prohibitions in 1.16 and 1.22 and the exchange between Saśravas and Tumiñja in 1.356–359. Their discussion distinguishes the body, food and foundation of Iḍā from Iḍā herself, identified as rain.
 
+[Book 2](../articles/taittiriya-samhita-chapter-02.md) has 19,532 individual meanings for 11,304 written forms in all 466 entries. Read 2.372–373 together for the dispute between Speech and Mind. In 2.405, *agatam* means that the cooked offering has yet to reach the gods. The notes at 2.60 and 2.150 discuss the animal called *vaḍaba* and the cloth given as a fee.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

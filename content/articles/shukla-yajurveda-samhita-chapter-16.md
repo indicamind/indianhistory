@@ -10,7 +10,7 @@ chapter: 16
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "9e7eea426e750d556dbc662e213072054e2b11fbd775b75a0ce9cc2f135ce84c"
+textSourceHash: "387b857d7ef60c7fef849eca3725aca03ce6c84c4a9e077696646f4f6c53fcb9"
 ---
 
 Adhyāya 16 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) is the renowned *Śatarudriya* (also called *Rudrādhyāya* or *Śrī Rudram*), recited once the five-layered *Agnicayana* fire-altar is complete. Offering wild *arka*-leaf oblations of *gavedhukā*, goat's milk, and *arka* twigs—or ghee—the priest addresses Rudra in his fierce (*ghora*) and benign (*śiva*) aspects alike, begging him to unstring his bow, turn away his arrows, and spare elders, children, cattle, and horses. At the heart of the hymn lies a sweeping sequence of *namas* ("homage") formulas that recognize Rudra's presence in every stratum of existence: forest and mountain, river and pond, cloud and storm, warrior and craftsman, thief and wayfarer, life and dissolution.
@@ -141,7 +141,7 @@ In direct ritual petition, the priest asks Rudra to slacken his bowstring from b
 
 ### Meaning
 
-16.10. Stringless is the bow of the Braided-haired one (*Kapardin*), and dartless his quiver; wasted/blunted are the arrows he had, and empty his scabbard/quiver (*niṣaṅgadhi*)!
+16.10. Let the bow of the one with braided hair be unstrung, his quiver bereft of arrowheads. Let his arrows perish and his weapon case lie empty.
 
 ### Explanation
 
@@ -161,7 +161,7 @@ Rudra's weapons are turned into a protective perimeter (*pari bhuja*) shielding 
 
 ### Meaning
 
-16.12. Let the weapon of your bow turn aside from us on every side; and that quiver which is yours, place it far away in the enemy/distance!
+16.12. May the missile of your bow turn aside from us on every side. Set your quiver far away, upon that one.
 
 ### Explanation
 
@@ -191,11 +191,11 @@ Even the unstrung weapon and Rudra's strong arms receive reverent homage (*namas
 
 ### Meaning
 
-16.15. Harm not our great one (*mahānta*), nor our little child (*arbhaka*); harm not our growing youth (*ukṣant*), nor the embryo in the womb (*ukṣita*); slay not our father, nor our mother; and harm not our dear bodies, O Rudra!
+16.15. Harm not our great one (*mahānta*), nor our little child (*arbhaka*); harm not our growing youth (*ukṣant*), nor our fully grown one (*ukṣita*); slay not our father, nor our mother; and harm not our dear bodies, O Rudra!
 
 ### Explanation
 
-Taken from *RV* 1.114.7, this deeply human prayer asks Rudra to spare every generation of the household—elders, infants, youths, unborn children, parents, and one's own body.
+The prayer also occurs in Ṛgveda 1.114.7. It asks Rudra to spare each generation, naming both father and mother before the speakers ask for the safety of their own bodies.
 
 ## 16.19
 
@@ -231,7 +231,7 @@ Rudra is honored across sustenance (*anna*), cosmos (*jagat*), cultivated fields
 
 ### Meaning
 
-16.19. Homage to the red architect/master (*sthapati*), to the Lord of Trees (*Vṛkṣāṇāṃ pati*), homage! Homage to the sustainer of the world, creator of wide room/wealth, to the Lord of Herbs (*Oṣadhīnāṃ pati*), homage! Homage to the counselor (*mantrin*) and merchant (*vāṇija*), to the Lord of Thickets (*Kakṣāṇāṃ pati*), homage! Homage to the loud-shouting one who makes foes wail, to the Lord of Foot-soldiers (*Pattīnāṃ pati*), homage!
+16.19. Homage to the red master builder (*sthapati*), to the Lord of Trees (*Vṛkṣāṇāṃ pati*), homage! Homage to the sustainer of the world, creator of ample space, to the Lord of Herbs (*Oṣadhīnāṃ pati*), homage! Homage to the counselor (*mantrin*) and merchant (*vāṇija*), to the Lord of Thickets (*Kakṣāṇāṃ pati*), homage! Homage to the loud-shouting one who makes foes wail, to the Lord of Foot-soldiers (*Pattīnāṃ pati*), homage!
 
 ### Explanation
 
@@ -241,7 +241,7 @@ The litany encompasses master builders, medicinal herbs, merchants and counselor
 
 ### Meaning
 
-16.20. Homage to him who runs fully stretched out, to the Lord of Warriors (*Satvanāṃ pati*), homage! Homage to the overcoming piercer, to the Lord of Wounding Hosts, homage! Homage to the quiver-bearing leader, to the Lord of Thieves (*Stenānāṃ pati*), homage! Homage to the prowler and wanderer, to the Lord of Foresters (*Araṇyānāṃ pati*), homage!
+16.20. Homage to him who runs fully stretched out, to the Lord of Warriors (*Satvanāṃ pati*), homage! Homage to the overcoming piercer, to the Lord of Wounding Hosts, homage! Homage to the tall bearer of a sheathed weapon, to the Lord of Thieves (*Stenānāṃ pati*), homage! Homage to the prowler and wanderer, to the Lord of the Forests (*Araṇyānāṃ pati*), homage!
 
 ### Explanation
 
@@ -301,7 +301,7 @@ Saluting *gaṇas*, *vrātas*, *gṛtsas*, and their leaders—culminating in *V
 
 ### Meaning
 
-16.26. Homage to armies (*senā*) and to army commanders (*senānī*)! Homage to chariot-fighters (*rathin*) and to the chariotless (*aratha*)! Homage to charioteers (*kṣattṛ*) and to drivers/collectors (*saṃgrahītṛ*)! Homage to the great (*mahat*) and to the small (*arbhaka*)!
+16.26. Homage to armies (*senā*) and to army commanders (*senānī*)! Homage to chariot-fighters (*rathin*) and to the chariotless (*aratha*)! Homage to attendants (*kṣattṛ*) and to rein-holders (*saṃgrahītṛ*)! Homage to the great (*mahat*) and to the small (*arbhaka*)!
 
 ### Explanation
 
@@ -331,31 +331,31 @@ Paired *namas* formulas (*ca ... ca*) begin here: dogs and their keepers lead in
 
 ### Meaning
 
-16.29. Homage to the braided-haired (*Kapardin*) and to the shaven-headed (*Vyuptakeśa*)! Homage to the thousand-eyed (*Sahasrākṣa*) and to the hundred-bowed (*Śatadhanvan*)! Homage to the mountain-dweller (*Giriśaya*) and to the pervader of rays/cattle (*Śipiviṣṭa*)! Homage to the most bountiful (*Mīḍhuṣṭama*) and to the arrow-bearer (*Iṣumat*)!
+16.29. Homage to the braided-haired (*Kapardin*) and to the shaven-headed (*Vyuptakeśa*)! Homage to the thousand-eyed (*Sahasrākṣa*) and to the hundred-bowed (*Śatadhanvan*)! Homage to the mountain-dweller (*Giriśaya*) and to Śipiviṣṭa! Homage to the most bountiful (*Mīḍhuṣṭama*) and to the arrow-bearer (*Iṣumat*)!
 
 ### Explanation
 
-Contrasting pairs highlight Rudra's paradoxical completeness: ascetic matted locks and shaven head, mountain seclusion and all-pervading *Śipiviṣṭa* light.
+The pairs place the man with matted hair beside the man with a shaven head. The precise sense of the epithet *Śipiviṣṭa* is uncertain.
 
 ## 16.33
 
 ### Meaning
 
-16.30. Homage to the short (*Hrasva*) and to the dwarf (*Vāmana*)! Homage to the vast (*Bṛhat*) and to the aged/great (*Varṣīyas*)! Homage to the grown (*Vṛddha*) and to him who grows with others (*Savṛdh*)! Homage to the foremost (*Agrya*) and to the first (*Prathama*)!
+16.30. Homage to the short (*Hrasva*) and to the dwarf (*Vāmana*)! Homage to the vast (*Bṛhat*) and to the greater (*Varṣīyas*)! Homage to the grown (*Vṛddha*) and to him who grows with others (*Savṛdh*)! Homage to the foremost (*Agrya*) and to the first (*Prathama*)!
 
 ### Explanation
 
-Rudra spans every scale of size and age: tiny and dwarf-like, vast and ancient, mature and primordial.
+The litany pairs different degrees of size, growth and precedence.
 
 ## 16.34
 
 ### Meaning
 
-16.31. Homage to the swift (*Āśu*) and to the agile (*Ajira*)! Homage to the rapid (*Śīghrya*) and to the rushing (*Śībhya*)! Homage to him in the waves (*Ūrmya*) and in still/resounding waters (*Avasvanya*)! Homage to him in rivers (*Nādeya*) and on islands (*Dvīpya*)!
+16.31. Homage to the swift (*Āśu*) and to the agile (*Ajira*)! Homage to him in the rapids (*Śīghrya*) and to him in rushing waters (*Śībhya*)! Homage to him in the waves (*Ūrmya*) and in resounding waters (*Avasvanya*)! Homage to him in rivers (*Nādeya*) and on islands (*Dvīpya*)!
 
 ### Explanation
 
-Dynamic motion and aquatic geography—surging waves, eddies, rivers, and river-islands—are revered as Rudra.
+As the names turn to waves, rivers and islands, the obscure *Śībhya* may also refer to moving water.
 
 ## 16.35
 
@@ -371,11 +371,11 @@ Temporal and generational polarity—oldest and youngest, first and last, center
 
 ### Meaning
 
-16.33. Homage to him in magical/mixed worlds (*Sobhya*) and in returning streams/chants (*Pratisarya*)! Homage to him in Yama's realm (*Yāmya*) and in peaceful safety (*Kṣemya*)! Homage to him in famed song (*Ślokya*) and at the goal/end (*Avasānya*)! Homage to him in fertile fields (*Urvarya*) and on threshing floors (*Khalya*)!
+16.33. Homage to him in the throng and to him who moves among them! Homage to him on the journey and to him at rest! Homage to him in the verse and at its close! Homage to him in the fertile field and on the threshing floor!
 
 ### Explanation
 
-From cosmic realms and Yama's judgment to peaceful rest, poetic fame, plowed soil, and threshing floors, Rudra pervades both ritual and agrarian life.
+The first pair, *sobhya* and *pratisarya*, is obscure. The second pair may contrast travel with secure rest, though *yāmya* can also refer to Yama.
 
 ## 16.37
 
@@ -401,7 +401,7 @@ Military gear—helmets, mail, shields—and martial music of drum and striker a
 
 ### Meaning
 
-16.36. Homage to the bold (*Dhṛṣṇu*) and to the cautious/deliberate (*Pramṛśa*)! Homage to the quiver-wearing (*Niṣaṅgin*) and arrow-case-bearing (*Iṣudhimat*)! Homage to him of keen shafts (*Tīkṣṇeṣu*) and armed (*Āyudhin*)! Homage to the well-weaponed (*Svāyudha*) and fair-bowed (*Sudhanvan*)!
+16.36. Homage to the bold (*Dhṛṣṇu*) and to the cautious/deliberate (*Pramṛśa*)! Homage to the bearer of a sheathed weapon (*Niṣaṅgin*) and to the quiver-bearer (*Iṣudhimat*)! Homage to him of keen shafts (*Tīkṣṇeṣu*) and armed (*Āyudhin*)! Homage to the well-weaponed (*Svāyudha*) and fair-bowed (*Sudhanvan*)!
 
 ### Explanation
 
@@ -411,7 +411,7 @@ Boldness paired with careful deliberation, alongside every refinement of archery
 
 ### Meaning
 
-16.37. Homage to him in narrow tracks (*Srutya*) and in broad paths (*Pathya*)! Homage to him in thorny ravines (*Kāṭya*) and in mountain slopes (*Nīpya*)! Homage to him in canals (*Kulya*) and in lakes (*Sarasya*)! Homage to him in rivers (*Nādeya*) and in ponds (*Vaiśanta*)!
+16.37. Homage to him in narrow tracks (*Srutya*) and in broad paths (*Pathya*)! Homage to him on rough ground (*Kāṭya*) and on low slopes (*Nīpya*)! Homage to him in canals (*Kulya*) and in lakes (*Sarasya*)! Homage to him in rivers (*Nādeya*) and in ponds (*Vaiśanta*)!
 
 ### Explanation
 
@@ -425,7 +425,7 @@ Topographical pairs cover paths, gorges, foothills, irrigation channels, lakes, 
 
 ### Explanation
 
-Subterranean water sources and atmospheric weather—sunlight, clouds, lightning, rain, and dry skies—belong equally to Rudra.
+The supplied text has *medhyāya* and two successive *ca* particles. The parallel with lightning suggests *meghyāya*, “to him in the cloud,” as read here.
 
 ## 16.42
 
@@ -441,7 +441,7 @@ Moving from violent winds and hail to domestic stability (*Vāstupa*), the verse
 
 ### Meaning
 
-16.40. Homage to him who brings prosperity to cattle (*Śaṃga*) and to Paśupati! Homage to the fierce (*Ugra*) and to the terrible (*Bhīma*)! Homage to him who slays in front (*Agrevadha*) and who slays from afar (*Dūrevadha*)! Homage to the slayer (*Hantṛ*) and to the supreme destroyer (*Hanīyas*)! Homage to the green-haired trees, homage to the Deliverer (*Tāra*)!
+16.40. Homage to him who brings prosperity to cattle (*Śaṃgu*) and to Paśupati! Homage to the fierce (*Ugra*) and to the terrible (*Bhīma*)! Homage to him who slays in front (*Agrevadha*) and who slays from afar (*Dūrevadha*)! Homage to the slayer (*Hantṛ*) and to the deadlier slayer (*Hanīyas*)! Homage to the green-haired trees, homage to the Deliverer (*Tāra*)!
 
 ### Explanation
 
@@ -451,7 +451,7 @@ Combining names of *Ugra* and *Bhīma* with the sacred *Tāra* ("Savior/Delivere
 
 ### Meaning
 
-16.41. Homage to the Source of Peace (*Śambhava*) and to the Source of Joy (*Mayobhava*)! Homage to the Maker of Peace (*Śaṃkara*) and to the Maker of Joy (*Mayaskara*)! Homage to the Auspicious (*Śiva*) and to the Most Auspicious (*Śivatara*)!
+16.41. Homage to the Source of Peace (*Śambhava*) and to the Source of Joy (*Mayobhava*)! Homage to the Maker of Peace (*Śaṃkara*) and to the Maker of Joy (*Mayaskara*)! Homage to the Auspicious (*Śiva*) and to the Still More Auspicious (*Śivatara*)!
 
 ### Explanation
 
@@ -461,7 +461,7 @@ This famous climactic mantra (*namaḥ śambhavāya... namaḥ śivāya ca śiva
 
 ### Meaning
 
-16.42. Homage to him on the far shore (*Pārya*) and on the near shore (*Avārya*)! Homage to him who ferries across (*Prataraṇa*) and who rescues over (*Uttaraṇa*)! Homage to him at sacred fords (*Tīrthya*) and on riverbanks (*Kūlya*)! Homage to him in young grass (*Śaṣpya*) and in foam (*Phenya*)!
+16.42. Homage to him on the far shore (*Pārya*) and on the near shore (*Avārya*)! Homage to him who ferries across (*Prataraṇa*) and who lifts us out (*Uttaraṇa*)! Homage to him at sacred fords (*Tīrthya*) and on riverbanks (*Kūlya*)! Homage to him in young grass (*Śaṣpya*) and in foam (*Phenya*)!
 
 ### Explanation
 
@@ -471,17 +471,17 @@ Extending the *Tāra* motif, Rudra is the ferryman across existence (*prataraṇ
 
 ### Meaning
 
-16.43. Homage to him in sand (*Sikatya*) and in flowing currents (*Pravāhya*)! Homage to him in pebbly soil (*Kiṃśila*) and in habitable land (*Kṣayaṇa*)! Homage to the braided-haired (*Kapardin*) and to him with smooth/flowing hair (*Pulastaya*)! Homage to him in barren salt-flats (*Iriṇya*) and on highways (*Prapathya*)!
+16.43. Homage to him in sand (*Sikatya*) and in flowing currents (*Pravāhya*)! Homage to him in pebbly soil (*Kiṃśila*) and in habitable land (*Kṣayaṇa*)! Homage to the braided-haired (*Kapardin*) and to him with flowing hair (*Pulastaya*)! Homage to him in barren salt-flats (*Iriṇya*) and on highways (*Prapathya*)!
 
 ### Explanation
 
-Sandbanks, currents, gravel, settlements, desert flats, and main roads all carry Rudra's imprint.
+The pairing with the wearer of braids suggests that the obscure *Pulastaya* may also refer to the hair.
 
 ## 16.47
 
 ### Meaning
 
-16.44. Homage to him in cattle-pens (*Vrajya*) and in cow-stalls (*Goṣṭhya*)! Homage to him on couches (*Talpya*) and in houses (*Gehya*)! Homage to him in pools/hearts (*Hṛdayya*) and in snow/whirlpools (*Niveṣya*)! Homage to him in thorny ravines (*Kāṭya*) and in deep caves (*Gahvareṣṭha*)!
+16.44. Homage to him in cattle-pens (*Vrajya*) and in cow-stalls (*Goṣṭhya*)! Homage to him on couches (*Talpya*) and in houses (*Gehya*)! Homage to him in the heart (*Hṛdayya*) and in the resting place (*Niveṣya*)! Homage to him on rough ground (*Kāṭya*) and in deep caves (*Gahvareṣṭha*)!
 
 ### Explanation
 
@@ -491,27 +491,27 @@ From pastoral pens and home interiors to deep mountain caverns (*gahvareṣṭha
 
 ### Meaning
 
-16.45. Homage to him in dry wood (*Śuṣkya*) and in green wood (*Haritya*)! Homage to him in dust (*Pāṃsavya*) and in mist/pollen (*Rajasya*)! Homage to him in barren earth (*Lopya*) and in sedge-grass (*Ulapya*)! Homage to him in the earth (*Ūrvya*) and in the sun/sound (*Sūrvya*)!
+16.45. Homage to him in dry wood (*Śuṣkya*) and in green wood (*Haritya*)! Homage to him in dust (*Pāṃsavya*) and in flying grit (*Rajasya*)! Homage to him in barren earth (*Lopya*) and in sedge-grass (*Ulapya*)! Homage to him on the broad earth (*Ūrvya*) and in the sun (*Sūrvya*)!
 
 ### Explanation
 
-Dry and green vegetation, dust and mist, sterile tracts and grassy reeds, earth and heaven/sound are praised together.
+Dry and green wood, dust and grit, bare soil and grass form pairs. The final names *Ūrvya* and *Sūrvya* are obscure, and their rendering here is tentative.
 
 ## 16.49
 
 ### Meaning
 
-16.46. Homage to the leaf (*Parṇa*) and to the falling of leaves (*Parṇaśada*)! Homage to him with raised weapon (*Udguramāṇa*) and to the striker (*Abhighnant*)! Homage to the tormentor (*Ākhidat*) and the deep-afflicter (*Prakhidat*)! Homage to you, arrow-makers and bow-makers! Homage to you, shining sparks, the hearts of the gods! Homage to the discerners/collectors (*Vicinvatka*)! Homage to the scatterers (*Vikṣiṇatka*)! Homage to the unextinguished/irresistible ones (*Ānirhata*)!
+16.46. Homage to the leaf (*Parṇa*) and to the falling of leaves (*Parṇaśada*)! Homage to him with raised weapon (*Udguramāṇa*) and to the striker (*Abhighnant*)! Homage to the one who tears (*Ākhidat*) and the one who tears apart (*Prakhidat*)! Homage to you, arrow-makers and bow-makers! Homage to you, scatterers, the hearts of the gods! Homage to the searchers (*Vicinvatka*)! Homage to the destroyers (*Vikṣiṇatka*)! Homage to the ones who strike home (*Ānirhata*)!
 
 ### Explanation
 
-Closing the *namas* litany, the verse moves from foliage and autumn leaf-fall through bow-crafters to the cosmic "hearts of the gods" (*devānāṃ hṛdayebhyaḥ*)—the subtle divine agencies of discernment, dissolution, and indestructible force.
+After the pairs in the singular, the speaker salutes makers of weapons and groups called the hearts of the gods. The sense of the final name *Ānirhata* is uncertain.
 
 ## 16.50
 
 ### Meaning
 
-16.47. O swift-running Lord of Soma-food (*Andhasas pati*), O wanderer/poor-garbed one, Blue-and-Red (*Nīlalohita*)! Of these people, of these cattle—let none be frightened, let none fall ill, and let nothing whatsoever injure us!
+16.47. O Drapi, lord of Soma, O poor one, blue and red! Do not frighten or harm any of these people or these beasts. Let nothing at all afflict us!
 
 ### Explanation
 
@@ -521,7 +521,7 @@ Transitioning into the concluding prayers (*VS* 16.47–66), the priest addresse
 
 ### Meaning
 
-16.48. To mighty Rudra, the braided-haired destroyer of heroes (*kṣayadvīra*), we offer these prayers, so that there may be peace for two-footed and four-footed creatures, and all in this village may thrive free from disease!
+16.48. To mighty Rudra, the braided-haired ruler of heroes (*kṣayadvīra*), we offer these prayers, so that there may be peace for two-footed and four-footed creatures, and all in this village may thrive free from disease!
 
 ### Explanation
 
@@ -531,7 +531,7 @@ Adapted from *RV* 1.114.1, this prayer seeks *śam* (well-being) and prosperity 
 
 ### Meaning
 
-16.49. That auspicious body of yours, O Rudra—auspicious and healing every day, auspicious healer of illness/crying (*ruta*)—with that, be merciful to us so that we may live!
+16.49. That auspicious body of yours, O Rudra—auspicious and healing every day, auspicious healer of pain (*ruta*)—with that, be merciful to us so that we may live!
 
 ### Explanation
 
@@ -551,7 +551,7 @@ Derived from *RV* 2.33.14, this *triṣṭubh* asks Rudra to spare the generous 
 
 ### Meaning
 
-16.51. O Most Bountiful, Most Auspicious One, become auspicious and kindly toward us! Laying down your weapon upon the highest tree, clad in an animal skin (*kṛtti*), come near—carrying your *pināka* bow (without shooting), come hither!
+16.51. O Most Bountiful, Most Auspicious One, become auspicious and kindly toward us! Laying down your weapon upon the highest tree, clad in an animal skin (*kṛtti*), come near—carrying your *pināka* bow, come hither!
 
 ### Explanation
 
@@ -561,7 +561,7 @@ A famous iconographic verse portraying Rudra hanging his weapon on a lofty tree,
 
 ### Meaning
 
-16.52. O Scatterer of Wealth (*Vikiridra*), Deep-red One (*Vilohita*), homage be to you, O Blessed Lord! Those thousand missiles of yours—let them fall upon someone other than us!
+16.52. O Scatterer (*Vikiridra*), Deep-red One (*Vilohita*), homage be to you, O Blessed Lord! Those thousand missiles of yours—let them fall upon someone other than us!
 
 ### Explanation
 
@@ -641,17 +641,17 @@ Disarming the spirit-lords (*bhūtapati*) among Rudra's retinue.
 
 ### Meaning
 
-16.60. Those who guard the paths, bringers of food-strife (*ailabṛda*), fighting against life—at a thousand *yojanas* away we unstring their bows!
+16.60. Those who guard the paths, bearers of food (*ailabṛda*), fighting against life—at a thousand *yojanas* away we unstring their bows!
 
 ### Explanation
 
-Disarming the highway-watching spirits that ambush travelers or assail vitality.
+The reading of *ailabṛda* as a bearer of food is uncertain. The line also calls the guardians of roads fighters against life.
 
 ## 16.64
 
 ### Meaning
 
-16.61. Those who prowl around fords (*tīrthāni*), javelin-in-hand, wearing quivers—at a thousand *yojanas* away we unstring their bows!
+16.61. Those who prowl around fords (*tīrthāni*), javelin-in-hand, with sheathed blades—at a thousand *yojanas* away we unstring their bows!
 
 ### Explanation
 

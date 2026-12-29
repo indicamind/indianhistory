@@ -21,7 +21,7 @@ In this Sanskrit Wikisource edition, entry `31.1` gives the chapter heading and 
 
 ### Meaning
 
-Adhyāya 31 (*Viṣṇu Sūktam* / *Puruṣasūktādhyāyaḥ*).
+Chapter 31. Hymn to Viṣṇu. The chapter of the Hymn to the Person.
 
 ### Explanation
 
@@ -41,7 +41,7 @@ Opening *RV* 10.90.1, this verse expresses both the immanence of *Puruṣa* fill
 
 ### Meaning
 
-31.2. *Puruṣa* alone is all this—whatever has been and whatever is yet to be; and he is the lord of immortality, since he grows/rises beyond through food!
+31.2. The Person alone is all this, what has been and what is to be. He is also lord of immortality, of what grows beyond through food.
 
 ### Explanation
 
@@ -81,7 +81,7 @@ From *RV* 10.90.5, articulating the reciprocal emergence of *Puruṣa* and *Vir�
 
 ### Meaning
 
-31.6. When the gods spread the sacrifice with *Puruṣa* as the oblation—from that sacrifice offered in full, speckled clarified butter (*pṛṣadājya*) was gathered; he made those beasts—those of the air, those of the forest, and those of the village!
+31.6. From that sacrifice in which all was offered they gathered ghee mixed with curds. He made the animals of the air, those of the wild and those of the village.
 
 ### Explanation
 
@@ -141,7 +141,7 @@ From *RV* 10.90.12, associating the four *varṇas* with the four parts of the C
 
 ### Meaning
 
-31.12. The Moon was born from his mind (*manas*); from his eye the Sun was born; from his mouth Indra and Agni (note: Vāyu and Prāṇa from ear, Agni from mouth); from his ear came Wind (*Vāyu*) and Vital Breath (*Prāṇa*), and from his mouth Agni was born!
+31.12. The moon was born from his mind and the sun from his eye. From his ear came wind and breath, and from his mouth Agni was born.
 
 ### Explanation
 
@@ -191,7 +191,7 @@ Concluding the Rigvedic *Puruṣa Sūkta* (*RV* 10.90.16), this famous verse aff
 
 ### Meaning
 
-31.17. Gathered from the waters and from the essence (*rasa*) of the earth, he arose in the beginning from Viśvakarman; fashioning his form, Tvaṣṭṛ comes—that was the mortal's (or primeval) divine birth in the beginning!
+31.17. Gathered from the waters and the essence of the earth, he arose in the beginning from Viśvakarman. Tvaṣṭṛ comes shaping his form. Such was the mortal’s birth into divinity in the beginning.
 
 ### Explanation
 
@@ -241,7 +241,7 @@ This verse promises spiritual mastery over the cosmic powers to the knower who r
 
 ### Meaning
 
-31.22. *Śrī* and *Lakṣmī* are your two consorts; Day and Night are your two sides; the Stars (*Nakṣatras*) are your form; the Aśvins are your open mouth! Desiring, grant me that; grant me all the world!
+31.22. Śrī and Lakṣmī are your wives, day and night your two sides, the stars your form and the Aśvins your open mouth. As you desire, grant it. Grant me that one. Grant me the whole world.
 
 ### Explanation
 

@@ -62,7 +62,7 @@ Invoking Agni as protector of the ritual enclosure (*saṃvaraṇa*), this praye
 
 ### Meaning
 
-27.4. Right here, O Agni, uphold wealth; let not earlier-piling detractors/humiliators cast you down! May dominion (*kṣatra*) be well-controlled for you, O Agni; may he who sits near you thrive unharmed!
+27.4. Hold wealth here, Agni. Let no enemies who built before us cast you down. May your rule be easy to guide, Agni, and may the man who sits beside you prosper undefeated.
 
 ### Explanation
 
@@ -72,7 +72,7 @@ This verse defends the newly established five-layered altar against rival ritual
 
 ### Meaning
 
-27.5. Through royal dominion, O Agni, take hold of a full lifespan; through friendship, O Agni, strive in the covenant of Mitra! Be the central pillar among kinsmen; shine forth here, O Agni, invoked by kings in rivalry!
+27.5. Agni, full of life, take hold of ruling power. Strive with Mitra in the bond of friendship. Stand in the midst of your kin. Shine here, Agni, as kings vie to invoke you.
 
 ### Explanation
 
@@ -162,7 +162,7 @@ The third *āprī* verse invokes *Narāśaṃsa* ("Praise of Men") alongside Sav
 
 ### Meaning
 
-27.14. Hither comes with might, with clarified butter, the conveyor of oblations (*vahni*), praised with homage—Agni—when the ladles are held forth at the sacrifices.
+27.14. This carrier comes with power and ghee, praised with homage, towards Agni as the ladles are held out at the sacrifices.
 
 ### Explanation
 
@@ -222,17 +222,17 @@ The *Tisro Devīḥ* station seats the three liturgical goddesses upon the sacre
 
 ### Meaning
 
-27.20. May Tvaṣṭṛ loosen/open for us that wondrous, swift-flowing, rich-pastured seed, noble heroism, and increase of wealth—our center/navel!
+27.20. May Tvaṣṭṛ release for us that wondrous seed rich in food, heroic strength and growing wealth. May he loosen the bond at our navel.
 
 ### Explanation
 
-The *Tvaṣṭṛ* station petitions the divine fashioner for procreative vigor (*turīpa*) and heroic lineage.
+The word *turīpa* is difficult. “Seed” is a tentative rendering in this prayer to Tvaṣṭṛ for vigor and prosperity.
 
 ## 27.22
 
 ### Meaning
 
-27.21. O Vanaspati (sacrificial post), release [the offering] of your own accord, showing favor among the gods; Agni the preparer shall sweeten/prepare the oblation!
+27.21. Lord of the forest, gladly release the offering among the gods in person. Agni the slaughterer will prepare the offering.
 
 ### Explanation
 
@@ -252,7 +252,7 @@ Concluding the *āprī* series, the *Svāhākṛti* verse dedicates the sacrific
 
 ### Meaning
 
-27.23. Fat with food, increaser of wealth, wise of thought, the radiant White One (*Vāyu*) attends the splendor of his team of steeds (*niyuts*); those men have stood together with one mind toward Vāyu, and all have performed fair deeds!
+27.23. Rich in food, increasing wealth and wise, the White One attends in the splendor of his teams. With one mind they have taken their places for Vāyu. All the men have begotten fine offspring.
 
 ### Explanation
 
@@ -262,7 +262,7 @@ Adapted from *RV* 7.90.5 (and *27.24* from *RV* 7.90.6), this verse opens a Vāy
 
 ### Meaning
 
-27.24. The god whom Heaven and Earth bore for wealth, whom goddess Dhiṣaṇā upholds for wealth—now his own teams (*niyuts*) follow Vāyu, and the White One, bestower of riches, in the forefront!
+27.24. For wealth these two worlds bore the god, for wealth the goddess Dhiṣaṇā sets him in place. Follow Vāyu now, his own teams. Follow the White One who bestows riches in time of need.
 
 ### Explanation
 
@@ -322,7 +322,7 @@ From *RV* 4.47.1, an invitation to Vāyu to visit the Soma-presser's home for th
 
 ### Meaning
 
-27.30. O Vāyu, the bright draught is offered to you—the first-portion of the sweet drink at the morning rites; come to drink the Soma, O desirable god, with your team!
+27.30. Vāyu, the bright draught has been offered to you, the first share of sweetness at rites that seek heaven. Come with your team to drink Soma, god whom we desire.
 
 ### Explanation
 
@@ -402,7 +402,7 @@ From *RV* 6.46.1 (variant), showing poets, warriors, and racers alike turning to
 
 ### Meaning
 
-27.38. Such as you are, O wondrous, thunderbolt-armed, boldly praised as great, O lord of the pressing-stones (*adrivas*)—pour together for us cattle, horses, and chariot-teams, O Indra, like strength for the victor!
+27.38. Wondrous Indra, thunderbolt in hand, praised for your daring and greatness, wielder of the stone, heap up for us cattle and horses fit for chariots, as prizes for a victor.
 
 ### Explanation
 
@@ -462,7 +462,7 @@ Adapted from *RV* 8.60.9 (variant), asking Agni for cumulative protection throug
 
 ### Meaning
 
-27.44. He is the Son of Nourishment (*Ūrjo Napāt*); may we, seeking him, offer gifts to him for the giving of oblations—may he be our helper in contests, our increaser, and savior of our bodies!
+27.44. May we serve the son of nourishment with offerings, for he desires us. May he protect us in contests, give us increase and guard our bodies.
 
 ### Explanation
 

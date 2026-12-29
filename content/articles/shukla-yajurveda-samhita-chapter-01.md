@@ -102,7 +102,7 @@ When heating the *havirdhāna* cart axle or touching the firebrand (*ulmukā*) t
 
 ### Meaning
 
-1.8. You are the yoke-pole (*dhūr*); injure him who injures us; injure him whom we injure! Among the gods you are the best bearer, the best bringer together, the most gratifying, the most pleasing, the best invoker of the gods.
+1.8. You are the yoke pole. Crush the aggressor. Crush him who attacks us. Crush him whom we attack. Among the gods you are the best bearer, the best gatherer, the most satisfying, the most welcome and the best at calling the gods.
 
 ### Explanation
 
@@ -192,7 +192,7 @@ While striking the pestle or stirring the winnowing basket (*śūrpa*, compared 
 
 ### Meaning
 
-1.17. You are the fire-shovel (*dhṛṣṭi*). O Agni, strike away the raw-flesh-eating fire (*āmāda*), drive out the corpse-eating fire (*kravyāda*); bring hither the fire that sacrifices to the gods! You are firm; make the earth firm! Brāhmaṇa-winning, Kṣatra-winning, kinsman-winning, I lay you down for the slaying of my rival!
+1.17. You are the fire shovel. Agni, strike away the fire that eats raw flesh. Drive out the corpse eater. Bring here the fire that sacrifices to the gods. You are firm. Make the earth firm. I lay you down to win sacred authority, royal power and kinsmen and to slay my rival.
 
 ### Explanation
 
@@ -202,7 +202,7 @@ Using the wooden shovel (*dhṛṣṭi*) to rake live embers from the *Gārhapat
 
 ### Meaning
 
-1.18. O Agni, grasp the sacred prayer (*brahman*)! You are the supporter; make the intermediate space firm—Brāhmaṇa-winning, Kṣatra-winning, kinsman-winning, I lay you down for the slaying of my rival. You are the upholder; make heaven firm—Brāhmaṇa-winning, Kṣatra-winning, kinsman-winning, I lay you down for the slaying of my rival. Toward all the quarters I lay you down. You are piled, piled upward! Glow with the heat (*tapas*) of the Bhṛgus and Aṅgirases!
+1.18. Agni, grasp sacred power. You are a support. Make the middle realm firm. I lay you down to win sacred authority, royal power and kinsmen and to slay my rival. You are an upholder. Make heaven firm. I lay you down to win sacred authority, royal power and kinsmen and to slay my rival. I lay you down for all the directions. You are piled up, piled high. Grow hot with the heat of the Bhṛgus and Aṅgirases.
 
 ### Explanation
 
@@ -212,7 +212,7 @@ Successively arranging the remaining *kapāla* potsherds on the embers to suppor
 
 ### Meaning
 
-1.19. You are a shelter; shaken off is the *rakṣas*, shaken off are the hostile powers. You are the skin of Aditi; may Aditi recognize you! You are the bowl (*dhiṣaṇā*) of mountain stone; may Aditi's skin recognize you! You are the prop of heaven; you are the daughter of the mountain—may the mountain-stone recognize you!
+1.19. You are shelter. The demon is shaken off, the hostile powers are shaken off. You are Aditi’s skin. May Aditi recognize you. You are the grinding stone, the mountain. May Aditi’s skin recognize you. You are the prop of heaven. You are the grinding stone, daughter of the mountain. May the mountain recognize you.
 
 ### Explanation
 
@@ -232,7 +232,7 @@ As the rice is poured onto the millstone and ground into flour, the *Adhvaryu* p
 
 ### Meaning
 
-1.21. At the impulsion of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, I pour you together. Unite, O waters, with the plants; unite, O plants, with sap! Let the wealthy ones mingle with the *jagatīs*; let the sweet ones mingle with the sweet ones!
+1.21. At the urging of the god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, I pour you together. Let the waters mingle with the plants and the plants with sap. Let the rich ones mingle with the moving ones, the sweet ones with the sweet.
 
 ### Explanation
 
@@ -292,7 +292,7 @@ Continuing the excavation of the *vedi* and casting away the dug clods (*utkara*
 
 ### Meaning
 
-1.27. With the *Gāyatrī* meter I encompass you; with the *Triṣṭubh* meter I encompass you; with the *Jagatī* meter I encompass you. You are fine and auspicious; you are soft and comfortable to sit upon; you are rich in vigor and rich in milk!
+1.27. With the Gāyatrī meter I enclose you, with the Triṣṭubh meter I enclose you, with the Jagatī meter I enclose you. You are good ground and auspicious. You are gentle and pleasant to sit on. You are rich in vigor and in milk.
 
 ### Explanation
 
@@ -302,7 +302,7 @@ Tracing the three boundary lines (*parigrāha*) of the *vedi* with the wooden sw
 
 ### Meaning
 
-1.28. Before the creeping forward of the cruel one, O abundant one, lifting up the life-giving Earth—her whom they raised up in the moon with *svadhā* offerings—looking toward her the wise perform sacrifice. Set down the sprinkling waters (*prokṣaṇī*)! You are the slayer of the hater!
+1.28. Before the cruel one crept forth, O bountiful one, you lifted up the life-giving earth and set her in motion in the moon by your own powers. It is toward her that the wise direct their sacrifice. Set down the sprinkling waters. You are the blow that kills the hater.
 
 ### Explanation
 
@@ -322,7 +322,7 @@ While heating and wiping the sacrificial ladles (*sruc*—the *juhū* and *upabh
 
 ### Meaning
 
-1.30. You are Aditi's girdle (*rāsnā*)! You are Viṣṇu's attendant/enveloper! For vigor, you! With an undeceivable eye I gaze down upon you. You are Agni's tongue, well-invoking for the gods; be mine at every abode, at every *yajus*!
+1.30. You are Aditi’s girdle. You are Viṣṇu’s attendant. I take you for vigor. With an eye that cannot be deceived I look down at you. You are Agni’s tongue, skilled at calling the gods. Be mine at every station and for every formula.
 
 ### Explanation
 

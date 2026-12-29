@@ -52,7 +52,7 @@ Echoed later in *Śvetāśvatara Upaniṣad* 4.19 and *Mahānārāyaṇa Upani�
 
 ### Meaning
 
-32.3. There is no likeness/image (*pratimā*) of him whose name is Great Renown (*Mahad Yaśaḥ*): "The Golden Embryo (*Hiraṇyagarbha*)"—this [verse]; "Let him not harm me (*Mā mā hiṃsīt*)"—this [verse]; "Than whom nothing older was born (*Yasmān na jātaḥ*)"—this [verse]!
+32.3. There is no likeness of him whose name is Great Glory. Here are the verses beginning “The golden embryo,” “May he do me no harm” and “Than whom none was born.”
 
 ### Explanation
 
@@ -92,7 +92,7 @@ From *RV* 10.121.5 (*Hiraṇyagarbha*), praising Prajāpati as cosmic architect 
 
 ### Meaning
 
-32.7. Toward whom the two opposing hosts (*krandasī*, Heaven and Earth), propped firm by his protection, gazed with trembling minds, whereover the risen Sun shines brightly—to what god (*Ka*) shall we offer worship with oblation? [Cue:] "When the mighty Waters (*Āpo ha yad bṛhatīḥ*)"; [Cue:] "He who indeed surveyed the Waters (*Yaś cid āpaḥ*)"!
+32.7. The two crying hosts, braced apart by his help, looked towards him in their minds as they trembled. Above them the risen sun shines. Which god shall we honor with our offering? “When the mighty waters…” “He who indeed, the waters…”
 
 ### Explanation
 
@@ -112,7 +112,7 @@ Closely parallel to *AV* 2.1.1 and *Mahānārāyaṇa Upaniṣad*, verses `32.8`
 
 ### Meaning
 
-32.9. May the Gandharva, knower of the immortal, declare that station (*dhāma*) distributed in secret! Three steps/quarters of it are hidden in the secret cave—whoever knows them shall be the father of his father!
+32.9. May the Gandharva, who knows, now proclaim that immortal abode, spread abroad yet hidden. Three steps of it are concealed in secret. Whoever knows them will be his father’s father.
 
 ### Explanation
 
@@ -122,7 +122,7 @@ Parallel to *AV* 2.1.2, this verse presents the paradox of spiritual realization
 
 ### Meaning
 
-32.10. He is our kinsman, our progenitor, he the ordainer (*vidhātṛ*); he knows all stations and all worlds—where the gods, attaining immortality, stirred/mounted upward in the third station!
+32.10. He is our kinsman, our father and our ordainer. He knows every station and every world, where the gods, having attained immortality, stirred in the third abode.
 
 ### Explanation
 
@@ -142,7 +142,7 @@ Describing the cosmic ascent and inward return of the *Sarvamedha* sacrificer (o
 
 ### Meaning
 
-32.12. Having gone swiftly around Heaven and Earth, around the worlds, around the quarters, around heaven (*svar*), unloosing/extending the outspread thread of cosmic order (*ṛta*)—he beheld That, he became That, he was That!
+32.12. Having gone at once around heaven and earth, around the worlds, the directions and the heavenly light, and having untied the outstretched thread of order, he saw That, he became That, he was That.
 
 ### Explanation
 
@@ -186,7 +186,7 @@ This *medhā* prayer invokes Varuṇa, Agni, Prajāpati, Indra, Vāyu, and Dhāt
 
 ### Explanation
 
-Closing Adhyāya 32, this prayer unites spiritual authority (*brahman*) and temporal sovereignty (*kṣatra*) in shared splendor (*śrī*) under divine blessing (the Wikisource text notes the variant *dadhavu* in brackets beside *dadhatu*).
+The source gives *dadhavu* in brackets after *dadhatu*. Both occupy the place of the prayer “may they place.”
 
 ## Sources
 

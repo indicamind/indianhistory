@@ -42,11 +42,11 @@ After completing the *Śatarudriya*, the priest touches or casts a stone away fr
 
 ### Meaning
 
-17.2. Let these bricks of mine, O Agni, be milk-cows: one and ten, and ten and a hundred, and a hundred and a thousand, and a thousand and ten thousand (*ayuta*), and *niyuta*, and *prayuta*, and *arbuda*, and *nyarbuda*, and *samudra*, and *madhya*, and *anta*, and *parārdha*! Let these bricks of mine, O Agni, be milk-cows in yonder world and in this world!
+17.2. Let these bricks of mine, O Agni, be milk-cows: one and ten, and ten and a hundred, and a hundred and a thousand, and a thousand and ten thousand (*ayuta*), and *niyuta*, and *prayuta*, and *arbuda*, and *nyarbuda*, and *samudra*, and *madhya*, and *anta*, and *parārdha*! Let these bricks of mine, O Agni, be milk-cows yonder in that world!
 
 ### Explanation
 
-Known as the *Iṣṭakā-dhenu* formula, this remarkable prayer enumerates Vedic decimal powers from 1 up to *parārdha* (traditionally 10^12), converting each brick of the altar into an inexhaustible wish-cow (*dhenu*) in both earthly and heavenly worlds.
+Each name in this sequence marks the next tenfold increase, from one to *parārdha*, a trillion. The wish for the altar bricks to become milk cows extends to the world beyond.
 
 ## 17.4
 
@@ -126,7 +126,7 @@ From *RV* 5.26.2, welcoming the deities to the consecrated altar.
 
 ### Explanation
 
-From *RV* 6.12.1 / *AV*, this *triṣṭubh* compares purifying Agni to dawn light and the solar steed *Etaśa*.
+The hymn compares Agni’s brightness to dawn and his speed to that of the solar steed Etaśa.
 
 ## 17.12
 
@@ -152,17 +152,17 @@ Five short *vaṣaṭ*-like (*veṭ*) oblations honor Agni across five abodes—
 
 ### Meaning
 
-17.13. Those gods among gods, worthy of sacrifice among the worthy, who attend their yearly share—let them, unoffered-to directly (*ahutādaḥ*), themselves drink of the honey and ghee of the oblation in this sacrifice!
+17.13. Those gods among gods, worthy of sacrifice among the worthy, who attend their yearly share—let them, eaters of what has not been offered (*ahutādaḥ*), themselves drink of the honey and ghee of the oblation in this sacrifice!
 
 ### Explanation
 
-Honoring the subtle or silent deities (*ahutādaḥ*) who do not receive separate named *āhuti*s, inviting them to partake directly of the sweet *ghṛta*.
+The invitation to drink honey and ghee extends even to the *ahutādaḥ*, those whose share has not been placed in the fire.
 
 ## 17.15
 
 ### Meaning
 
-17.14. Those gods who attained godhead among the gods, who are the leaders of this sacred word (*brahman*), without whom no abode whatsoever purifies—they are neither on the ridges of heaven nor of earth!
+17.14. Those gods who attained godhead among the gods, who are the leaders of this sacred word (*brahman*), without whom no abode whatsoever is purified—they are neither on the ridges of heaven nor of earth!
 
 ### Explanation
 
@@ -262,7 +262,7 @@ From *RV* 10.81.7, identifying Viśvakarman with Vācaspati ("Lord of Speech") a
 
 ### Meaning
 
-17.24. O Viśvakarman, with strengthening oblation you made Indra an unslayable savior; to him the many clans bowed down, that this fierce one might be widely invoked!
+17.24. O Viśvakarman, with strengthening oblation you made Indra an unslayable savior; to him the many clans bowed down, that this fierce one might be invoked in contests!
 
 ### Explanation
 
@@ -272,7 +272,7 @@ Here begins the second *Viśvakarman* hymn (*RV* 10.82.1–7, *VS* 17.25–31, p
 
 ### Meaning
 
-17.25. The Father of the eye, wise in mind indeed, begot these two bowing worlds like ghee; when the ancient ends were made fast, then indeed Heaven and Earth spread wide!
+17.25. The Father of the eye, wise in mind indeed, begot these two bowing worlds as ghee; when the ancient ends were made fast, then indeed Heaven and Earth spread wide!
 
 ### Explanation
 
@@ -302,17 +302,17 @@ From *RV* 10.82.3, one of the great monotheistic/henotheistic declarations of th
 
 ### Meaning
 
-17.28. Unto him the ancient Seers offered wealth together like singers in abundance—they who fashioned these creatures in the unlit and lit realms (*asūrte sūrte rajasi*)!
+17.28. The ancient seers together offered him wealth, like singers in abundance. They fashioned these beings when the expanse, sunless and sunlit, had settled into place.
 
 ### Explanation
 
-From *RV* 10.82.4, honoring the primordial *ṛṣis* who collaborated in shaping beings across manifest (*sūrta*) and unmanifest (*asūrta*) space.
+The contrast of *asūrta* with *sūrta* in the account of the first seers is obscure. The translation takes the pair as the absence and presence of sunlight.
 
 ## 17.30
 
 ### Meaning
 
-17.29. Beyond heaven, beyond this earth, beyond the gods and *asuras*—what indeed was that first embryo which the waters bore, wherein all the ancient gods beheld together?
+17.29. Beyond heaven, beyond this earth, beyond the gods and *asuras*—what indeed was that first embryo which the waters bore, into which the ancient gods gazed together?
 
 ### Explanation
 
@@ -332,11 +332,11 @@ From *RV* 10.82.6, answering the riddle with the famous image of the cosmic One 
 
 ### Meaning
 
-17.31. You do not know him who begot these worlds; something else has come between you! Wrapped in mist and idle chatter (*jalpyā*), the hymn-chanters walk about unsatisfied (*asutṛpaḥ*)!
+17.31. You do not know him who begot these worlds; something else has come between you! Wrapped in mist and idle chatter (*jalpyā*), the hymn-chanters walk about satisfying their own appetites (*asutṛpaḥ*)!
 
 ### Explanation
 
-From *RV* 10.82.7, ending the *Viśvakarman* hymn with a sharp philosophical rebuke against mechanical ritualists blinded by foggy speculation (*nīhāra*) and empty talk (*jalpyā*).
+The closing criticism turns on *asu-tṛp*, one who satisfies his own life or appetite, here applied to the men who recite hymns.
 
 ## 17.33
 
@@ -346,13 +346,13 @@ From *RV* 10.82.7, ending the *Viśvakarman* hymn with a sharp philosophical reb
 
 ### Explanation
 
-Found in *VS* (*TS* parallel), this verse links Viśvakarman, the Gandharva, and the sun/Agni ("Father of herbs") in the cosmic propagation of life.
+The line names Viśvakarman first, the Gandharva second and the father of plants third. It does not give this third figure a separate name.
 
 ## 17.34
 
 ### Meaning
 
-17.33. Swift, whetting his horns like a fearsome bull, smiting the dense hosts, shaker of peoples, loud-shouting, unwinking, sole hero—Indra conquered a hundred armies all at once!
+17.33. Swift, whetting his horns like a fearsome bull, striking blow after blow, shaker of peoples, loud-shouting, unwinking, sole hero—Indra conquered a hundred armies all at once!
 
 ### Explanation
 
@@ -392,7 +392,7 @@ From *RV* 10.103.4, invoking Bṛhaspati (priestly prayer personified as chariot
 
 ### Meaning
 
-17.37. Discerner of strength, ancient, foremost hero, mighty, swift, overcoming, fierce, surrounded by heroes, surrounded by warriors, born of might—mount the victorious chariot, O Indra, finder of cows!
+17.37. Discerner of strength, ancient, foremost hero, mighty, swift, overcoming, fierce, confronting heroes, overpowering warriors, born of might—mount the victorious chariot, O Indra, finder of cows!
 
 ### Explanation
 
@@ -412,7 +412,7 @@ From *RV* 10.103.6, calling the kindred warriors (*sajātāḥ*) to unite behind
 
 ### Meaning
 
-17.39. Plunging with might against the strongholds, pitiless hero, hundred-willed Indra, unshakeable, conqueror of armies, unconquered—may he protect our hosts forward in battles!
+17.39. Plunging with might against the cattle enclosures, pitiless hero, Indra of a hundred furies, unshakeable, conqueror of armies, unconquered—may he protect our hosts forward in battles!
 
 ### Explanation
 
@@ -422,11 +422,11 @@ From *RV* 10.103.7, invoking *Śatamanyu* Indra's relentless protective charge.
 
 ### Meaning
 
-17.40. Let Indra be their leader, Bṛhaspati the *dakṣiṇā*, let Sacrifice and Soma go in front! Ahead of the smashing, conquering armies of the gods, let the Maruts march!
+17.40. Let Indra be their leader. Let Bṛhaspati stand on the right, and let Sacrifice and Soma go in front! Ahead of the smashing, conquering armies of the gods, let the Maruts march!
 
 ### Explanation
 
-From *RV* 10.103.8, turning the battle formation into a moving *yajña* led by Indra, Bṛhaspati, Soma, and the Maruts.
+In this arrangement of the divine armies, *dakṣiṇā* can designate the right flank. It can also be read as the sacrificial gift, personified alongside the sacrifice.
 
 ## 17.42
 
@@ -502,7 +502,7 @@ From *AV* 3.2.6 / *TS*, calling on the Maruts to blind the enemy ranks in confus
 
 ### Meaning
 
-17.48. Where arrows fly together like boys with hair-locks/unshorn youths—there may Indra, Bṛhaspati, and Aditi grant us shelter, grant us shelter every day!
+17.48. Where arrows fly together like boys without topknots—there may Indra, Bṛhaspati, and Aditi grant us shelter, grant us shelter every day!
 
 ### Explanation
 
@@ -532,7 +532,7 @@ Here begins the *Agni-praṇayana* (carrying the sacred fire up onto the complet
 
 ### Meaning
 
-17.51. O Indra, lead this man forward, that he may be master over his kinsmen; unite him with splendor (*varcas*), that he may become a sharer of the gods' portion!
+17.51. O Indra, lead this man forward, that he may be master over his kinsmen; unite him with splendor (*varcas*), that he may become the giver of the gods’ shares!
 
 ### Explanation
 
@@ -552,17 +552,17 @@ A blessing on the patron's household (*gṛha*), joining Agni, the gods, and Bra
 
 ### Meaning
 
-17.53. Let all the gods lift you up, O Agni, with harmonious thoughts; become our great/auspicious protector, fair-faced, rich in radiance!
+17.53. Let all the gods lift you up in their thoughts, Agni. Be gracious to us, fair of face and rich in radiance.
 
 ### Explanation
 
-Echoing *VS* 12.31 (with *bahva* / *bṛhat* reading), recited as the fire-pan is lifted to be carried onto the great altar.
+The text reads *bahva*. The prayer for Agni’s favour appears to require the imperative *bhava*, “be.”
 
 ## 17.55
 
 ### Meaning
 
-17.54. May the five divine quarters protect the sacrifice, beating back unmindfulness and ill-will! Sharing the lord of the sacrifice in increase of wealth, the sacrifice has stood firm upon increase of wealth!
+17.54. May the five divine quarters protect the sacrifice, driving away folly and ill will and giving the sacrificer a share in growing wealth. Upon growing wealth the sacrifice has taken its stand.
 
 ### Explanation
 
@@ -572,7 +572,7 @@ Invoking the five cosmic directions to guard the sacrifice against *apamati* and
 
 ### Meaning
 
-17.55. Magnified upon the kindled Agni, winged with *uktha* hymns, praiseworthy, grasped—having embraced the heated *gharma* cauldron, with vigor the gods offered the sacrifice!
+17.55. Growing great over the kindled fire, with hymns for wings, the one worthy of praise was taken up. The gods took hold of the heated *gharma* and made an offering with nourishment when they performed the sacrifice.
 
 ### Explanation
 
@@ -582,7 +582,7 @@ Recalling the mythic archetype where the gods carried the glowing *pravargya*/*g
 
 ### Meaning
 
-17.56. To the divine Upholder, the Lover, of divine splendor, lovely-minded, hundred-streamed—having embraced the sacrifice, the gods came; the gods stood as *Adhvaryus* for the gods!
+17.56. To the divine Upholder, the Lover, of divine splendor, intent on splendour, yielding milk a hundredfold—having embraced the sacrifice, the gods came; the gods stood as *Adhvaryus* for the gods!
 
 ### Explanation
 
@@ -612,7 +612,7 @@ Adapted from *RV* 10.139.1, praising Savitṛ and Pūṣan as the priests step t
 
 ### Meaning
 
-17.59. This Measurer sits in the middle of heaven, having filled heaven and earth and mid-space; he gazes down upon all the *Viśvācī* and *Ghṛtācī* regions between the eastern and western banners!
+17.59. This Measurer sits in the middle of heaven, having filled heaven and earth and mid-space; he gazes down upon the regions stretching in every direction, glistening with ghee, between the eastern and western banners!
 
 ### Explanation
 
@@ -632,7 +632,7 @@ Recited while touching the central *svayamātṛṇṇā* brick ("speckled stone
 
 ### Meaning
 
-17.61. All songs have magnified Indra, vast as the ocean—best charioteer of charioteers, lord of strengths, true lord!
+17.61. All songs have magnified Indra, vast as the ocean—best charioteer of charioteers, lord of prizes, lord of the good!
 
 ### Explanation
 
@@ -662,7 +662,7 @@ The first *Udgrābha* formula, spoken as the priest raises the fire-vessel upwar
 
 ### Meaning
 
-17.64. Both the uplifting grasp (*udgrābha*) and the pressing-down grasp (*nigrābha*)—the gods have magnified *brahman*; then, O Indra and Agni, scatter my rivals in every direction!
+17.64. Both the uplifting grasp (*udgrābha*) and the pressing-down grasp (*nigrābha*)—the gods have magnified *brahman*; then, may Indra and Agni scatter my rivals in every direction!
 
 ### Explanation
 
@@ -752,7 +752,7 @@ Addressing the completed bird-shaped altar (*śyena-citi*) as the cosmic eagle G
 
 ### Meaning
 
-17.73. Invoked, fair-faced, sit well in the east in your womb, O Agni! Upon this higher seat, O All-gods and sacrificer, sit down together!
+17.73. Calling them here, fair-faced, sit well in the east in your womb, O Agni! Upon this higher seat, O All-gods and sacrificer, sit down together!
 
 ### Explanation
 
@@ -762,11 +762,11 @@ Welcoming Agni and the *Viśvedevas* alongside the sacrificer onto the elevated 
 
 ### Meaning
 
-17.74. That wondrous goodwill of choice Savitṛ I choose, embracing all people—which Kaṇva milked for him, the swelling, thousand-streamed, great cow with milk!
+17.74. I choose the wondrous goodwill of Savitṛ, worthy of our choice, for all peoples. Kaṇva milked that great cow of his, her udder swollen with milk flowing in a thousand streams.
 
 ### Explanation
 
-Adapted from *RV* 8.101.15 / *VS*, praising Savitṛ's universal grace as an abundant cow milked by the seer Kaṇva.
+The prayer pictures Savitṛ’s goodwill as a milch cow. The first pronoun appears as *taṃ* where the feminine *tām* would be expected with *sumatim*.
 
 ## 17.76
 
@@ -792,7 +792,7 @@ From *RV* 7.1.3, praying for Agni's steady, bright radiance.
 
 ### Meaning
 
-17.77. O Agni, him today—like a horse with praises, like an auspicious, heart-touching resolve—may we prosper with your transports/praises!
+17.77. Agni, today with songs of praise may we make him thrive like a horse, like a kindly purpose that touches the heart. May we prosper through your thoughts.
 
 ### Explanation
 
@@ -826,7 +826,7 @@ This celebrated *Saptārcis* / sevenfold verse enumerates Agni's septenary struc
 
 ### Explanation
 
-Here begins the *Marutvatīya* / *Saptagaṇa* Marut litany (*VS* 17.80–86), naming seven sets of seven Maruts—here the first troop characterized by pure light and deliverance from *aṃhas*.
+The Maruts receive a succession of names, beginning with a group of seven. Four names in the opening group contain the word for light, *jyotis*.
 
 ## 17.82
 
@@ -852,7 +852,7 @@ The third heptad of Maruts embodies cosmic law (*ṛta*), truth (*satya*), and s
 
 ### Meaning
 
-17.83. *Ṛtajit* ("Winning through *Ṛta*"), and *Satyajit* ("Winning through Truth"), and *Senajit* ("Army-conqueror"), and *Suṣeṇa* ("Fair-armed"), and *Antimitra* ("Near-friend"), and *Dūre-amitra* ("Foe-from-afar")—the troop (*gaṇa*)!
+17.83. *Ṛtajit* ("Winning through *Ṛta*"), and *Satyajit* ("Winning through Truth"), and *Senajit* ("Army-conqueror"), and *Suṣeṇa* ("Having a fine army"), and *Antimitra* ("Near-friend"), and *Dūre-amitra* ("Having foes far away")—the troop (*gaṇa*)!
 
 ### Explanation
 
@@ -872,7 +872,7 @@ Summoning the Marut hosts described in the preceding verses to attend the sacrif
 
 ### Meaning
 
-17.85. *Svatavān* ("Self-strong"), and *Praghāsin* ("Devouring"), and *Sāṃtapana* ("Scorching"), and *Gṛhamedhin* ("House-worshiped"), and *Krīḍin* ("Sportive"), and *Śākin* ("Mighty"), and *Ujjeṣin* ("Conquering")!
+17.85. *Svatavān* ("Self-strong"), and *Praghāsin* ("Devouring"), and *Sāṃtapana* ("Scorching"), and *Gṛhamedhin* ("Performing household rites"), and *Krīḍin* ("Sportive"), and *Śākin* ("Mighty"), and *Ujjeṣin* ("Conquering")!
 
 ### Explanation
 
@@ -882,7 +882,7 @@ The fifth heptad lists classical ritual names of the Maruts familiar from the *C
 
 ### Meaning
 
-17.86. *Ugra* ("Fierce"), and *Bhīma* ("Terrible"), and *Dhvānta* ("Dark/Roaring"), and *Dhuni* ("Thundering"), and *Sāsahvān* ("Overcoming"), and *Abhiyugvān* ("Assailing"), and *Vikṣipa* ("Scattering")—*svāhā*! The divine clans (*daivīr viśaḥ*), the Maruts, became followers of Indra; just as the divine clans, the Maruts, became followers of Indra, so let both divine and human clans become followers of this sacrificer!
+17.86. *Ugra* ("Fierce"), and *Bhīma* ("Terrible"), and *Dhvānta* ("Dark"), and *Dhuni* ("Thundering"), and *Sāsahvān* ("Overcoming"), and *Abhiyugvān* ("Assailing"), and *Vikṣipa* ("Scattering")—*svāhā*! The divine clans (*daivīr viśaḥ*), the Maruts, became followers of Indra; just as the divine clans, the Maruts, became followers of Indra, so let both divine and human clans become followers of this sacrificer!
 
 ### Explanation
 
@@ -896,7 +896,7 @@ Concluding the Marut libations, this formula models political and social allegia
 
 ### Explanation
 
-Here begin the final oblations and the *Ghṛta-sūkta* (*VS* 17.87–99). Agni is invited to drink the "breast of the waters"—the abundant ghee stream poured onto the fire.
+Agni is invited to drink from the breast of the waters. This and the next invocation introduce the hymn to ghee that begins at 17.89.
 
 ## 17.89
 
@@ -962,7 +962,7 @@ From *RV* 4.58.5, uniting ritual and contemplative psychology: the streams of *g
 
 ### Meaning
 
-17.94. Straightly flow like rivers the streams of praise/milk, purified within by heart and mind! These waves of ghee rush forth like deer speeding before the hunter!
+17.94. Voices of praise flow straight ahead like rivers, purified within by heart and mind! These waves of ghee rush forth like deer speeding before the hunter!
 
 ### Explanation
 
@@ -976,7 +976,7 @@ From *RV* 4.58.6, depicting inspired thoughts and poured oblations purified in t
 
 ### Explanation
 
-From *RV* 4.58.7, comparing the surging ghee oblations to torrential rapids and a charging red stallion.
+The streams of ghee resemble a river in flood and a horse breaking through barriers. The precise senses of *śūghanāsaḥ* and *vātapramiyaḥ* are uncertain.
 
 ## 17.97
 
@@ -1002,7 +1002,7 @@ From *RV* 4.58.9, continuing the nuptial imagery of brightness and festivity aro
 
 ### Meaning
 
-17.98. Stream forth fair praise, the cow-rich contest (*gavyam ājim*); bestow auspicious riches upon us! Lead this sacrifice of ours to the gods; the streams of ghee purify themselves with sweetness!
+17.98. Flow toward fine praise, toward the contest for cattle (*gavyam ājim*); bestow auspicious riches upon us! Lead this sacrifice of ours to the gods; the streams of ghee purify themselves with sweetness!
 
 ### Explanation
 
@@ -1012,7 +1012,7 @@ From *RV* 4.58.10, praying that the purified streams carry the sacrifice upward 
 
 ### Meaning
 
-17.99. Upon your abode rests the whole world, inside the ocean, inside the heart, inside lifespan! That honeyed wave of yours which is brought forth in the vanguard of the waters, in battle/meeting—may we attain it!
+17.99. The whole world rests in your abode, in the ocean, in the heart, in life itself. May we attain that honeyed wave of yours brought forth at the head of the waters in the clash.
 
 ### Explanation
 

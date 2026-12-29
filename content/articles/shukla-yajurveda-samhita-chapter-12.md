@@ -22,7 +22,7 @@ In this Sanskrit Wikisource edition, entry `12.1` gives the Sanskrit chapter hea
 
 ### Meaning
 
-Adhyāya 12: Mantras in the *Agnicayana* beginning with the wearing/holding of the *ukhā* fire-pan.
+Adhyāya 12: Mantras in the *Agnicayana* beginning with the carrying of the *ukhā* fire-pan.
 
 ### Explanation
 
@@ -62,7 +62,7 @@ From *RV* 5.81.2, this stanza honors Savitṛ as the cosmic *kavi* (sage) who as
 
 ### Meaning
 
-12.4. You are the fair-winged bird Garutman: the *Trivṛt* *stoma* is your head, the *Gāyatra* your eye, the *Bṛhat* and *Rathantara* your two wings, the *Stoma* your torso (*ātman*), the meters your limbs, the *Yajus* formulas your name; the *Sāman* is your body, the *Vāmadevya*, the *Yajñāyajñiya* your tail, the *Dhiṣṇya* hearths your hooves/claws. You are the fair-winged bird Garutman—go to heaven, fly to *svarga*!
+12.4. You are the fair-winged bird Garutman: the *Trivṛt* *stoma* is your head, the *Gāyatra* your eye, the *Bṛhat* and *Rathantara* your two wings, the *Stoma* your torso (*ātman*), the meters your limbs, the *Yajus* formulas your name; the *Sāman* is your body, the *Vāmadevya*, the *Yajñāyajñiya* your tail, the *Dhiṣṇya* hearths your claws. You are the fair-winged bird Garutman—go to heaven, fly to *svarga*!
 
 ### Explanation
 
@@ -202,7 +202,7 @@ The verse confirms that Agni has pacified all directions and taken his peaceful 
 
 ### Meaning
 
-12.18. From heaven first was Agni born; second from us, Jātavedas; third in the waters, the manly-hearted one. Kindling him unfailingly, the thoughtful worshiper praises him.
+12.18. From heaven first was Agni born; second from this place, Jātavedas; third in the waters, the manly-hearted one. Kindling him unfailingly, the thoughtful worshiper praises him.
 
 ### Explanation
 
@@ -222,7 +222,7 @@ From *RV* 10.45.2, the poet affirms esoteric knowledge of Agni's threefold manif
 
 ### Meaning
 
-12.20. In the ocean the manly-hearted one, within the waters the watcher of men kindled you, O Agni, in the udder of heaven; standing in the third luminous realm, in the lap of the waters, the mighty buffaloes/priests made you grow!
+12.20. In the ocean the manly-hearted one, within the waters the watcher of men kindled you, O Agni, in the udder of heaven; standing in the third luminous realm, in the lap of the waters, the mighty ones made you grow!
 
 ### Explanation
 
@@ -262,7 +262,7 @@ From *RV* 10.45.6, Agni fills *rodasī* (heaven and earth) at birth and shatters
 
 ### Meaning
 
-12.24. Eager, purifying, charioteer/steward, wise, immortal Agni has been established among mortals; he sends upward his ruddy smoke, bearing it aloft, striving to reach heaven with his bright flame.
+12.24. Eager, purifying, guide, wise, immortal Agni has been established among mortals; he sends upward his ruddy smoke, bearing it aloft, striving to reach heaven with his bright flame.
 
 ### Explanation
 
@@ -386,7 +386,7 @@ When ashes from the *ukhā* are carried to be immersed in water, the priest asks
 
 ### Explanation
 
-From *RV* 8.43.9, this *gāyatrī* expresses the cyclical rebirth of Agni from water into vegetation and fuel.
+The waters receive Agni’s ashes, and the plants become his place of rebirth. “Grow” in the second line and the form of “embryo” are uncertain in this text.
 
 ## 12.38
 
@@ -442,7 +442,7 @@ Repeating *VS* 12.10, it pairs with the preceding verse to restore abundance to 
 
 ### Meaning
 
-12.42. Heed this speech of mine, O youngest one, most generous, brought forward, O self-powerful lord! One reviles, another praises; praising, I praise your body, O Agni!
+12.42. Heed this generous speech of mine, youngest one, brought before you, lord of your own power. One man mocks and another sings in praise. As one of your singers, Agni, I honor your form.
 
 ### Explanation
 
@@ -452,7 +452,7 @@ From *RV* 1.147.2, the poet contrasts hostile critics with his own steadfast pra
 
 ### Meaning
 
-12.43. As such, heed—O sage, generous lord, lord of wealth, giver of wealth! Drive away hostilities from us! To Viśvakarman, *svāhā*!
+12.43. Be a patron, a generous lord, O master of wealth, giver of riches. Drive hostilities away from us. To Viśvakarman, svāhā.
 
 ### Explanation
 
@@ -522,7 +522,7 @@ From *RV* 3.22.3, the mantra links Agni to both the celestial waters above the s
 
 ### Meaning
 
-12.50. Let the *Purīṣya* fires, united in mind with the sloping streams, accept the sacrifice—guileless, disease-free, great nourishments!
+12.50. Let the *Purīṣya* fires, united in mind with those on the slopes, accept the sacrifice—guileless, disease-free, great nourishments!
 
 ### Explanation
 
@@ -602,7 +602,7 @@ Recited when uniting the *ukhā* fire with the *Gārhapatya* fire, bidding the t
 
 ### Meaning
 
-12.58. I have unified your minds, your vows, and also your thoughts! O Agni, be overlord of the *Purīṣya* fires; bestow upon us food and vigor for the sacrificer!
+12.58. I have brought your minds together, your vows together and your thoughts together. Agni of the loose earth, be our guardian. Give food and vigor to the sacrificer.
 
 ### Explanation
 
@@ -702,7 +702,7 @@ Now begins the ceremonial plowing (*karṣaṇa*) of the great altar site. From 
 
 ### Meaning
 
-12.68. Yoke the plows, stretch out the yokes; in the prepared womb sow the seed here! With our song may there be ready hearing and abundant yield; nearer let the sickles come to the ripe grain!
+12.68. Yoke the plows, stretch out the yokes; in the prepared womb sow the seed here! With our song may there be ready hearing and abundant yield; nearer let the sickle come to the ripe grain!
 
 ### Explanation
 
@@ -732,7 +732,7 @@ Addressing the plowed furrow personified as goddess Sītā, the *Adhvaryu* pours
 
 ### Meaning
 
-12.71. The lance-pointed plow, most kindly, with Soma-drinking handle—it turns up cow, sheep, a young plump maiden, and a sturdy chariot-bearing wagon!
+12.71. The plow with its sharp share, kindly, with a Soma drinker’s handle, turns up a cow, a sheep, a plump young woman and a chariot carrier with a platform.
 
 ### Explanation
 
@@ -822,7 +822,7 @@ From *RV* 10.97.5, the medicinal herbs are linked to the sacred *aśvattha* and 
 
 ### Meaning
 
-12.80. Where the herbs have gathered together like kings in an assembly—that sage is called a physician (*bhiṣaj*), slayer of *rakṣas*es, chaser away of disease!
+12.80. Where the herbs have gathered together like kings in an assembly—that sage is called a physician (*bhiṣaj*), slayer of demons, chaser away of disease!
 
 ### Explanation
 
@@ -852,7 +852,7 @@ From *RV* 10.97.8, the curative potencies surge forth eagerly like cattle releas
 
 ### Meaning
 
-12.83. *Iṣkṛti* ("Healing/Preparation") is the name of your mother, and you yourselves are *Niṣkṛti* ("Restoration"); winged rivers/streams are you—whatever ails, you restore!
+12.83. Your mother is called Iṣkṛti, Healing, and you are the healers. You are winged streams. Whatever ails a man, you remedy it.
 
 ### Explanation
 
@@ -872,7 +872,7 @@ From *RV* 10.97.10, with vivid simile, the herbal medicines slip past every bodi
 
 ### Meaning
 
-12.85. When, invigorating them, I take these herbs into my hand, the soul/life of *yakṣma* (wasting disease) perishes—as before a living-captor (*jīvagṛbh*)!
+12.85. When I take these plants in my hand and stir their power, the very life of wasting disease vanishes, as before one who takes his prey alive.
 
 ### Explanation
 
@@ -892,11 +892,11 @@ From *RV* 10.97.12, the medicines circulate through every limb and joint (*aṅg
 
 ### Meaning
 
-12.87. Fly away together, O *yakṣma*, with the blue jay (*cāṣa*, *kikidīvi*); vanish together with the gust of the wind, vanish together with the whirlwind/storm-bird (*nihākā*)!
+12.87. Fly away together, O *yakṣma*, with the blue jay (*cāṣa*, *kikidīvi*); vanish together with the gust of the wind, vanish together with the storm (*nihākā*)!
 
 ### Explanation
 
-From *RV* 10.97.13, the disease is banished into the air along with swift birds, wind-gusts, and storm-clouds.
+The disease is told to fly off with the calling bird and the wind. The identification of *nihākā* as a storm is tentative.
 
 ## 12.89
 
@@ -942,7 +942,7 @@ From *RV* 10.97.17, the herbs are depicted as descending from the sky with a sol
 
 ### Meaning
 
-12.92. Of all the herbs whose king is Soma—many, of a hundred forms (*śatavicakṣaṇā*)—you are the best among them: ready for desire, auspicious to the heart!
+12.92. Of all the herbs whose king is Soma—many, seeing in a hundred ways (*śatavicakṣaṇā*)—you are the best among them: ready for desire, auspicious to the heart!
 
 ### Explanation
 
@@ -992,11 +992,11 @@ From *RV* 10.97.22 (preceding 10.97.21 in *VS*), the plants pledge to King Soma 
 
 ### Meaning
 
-12.97. You are the destroyer of phlegm-swelling (*balāsa*), of hemorrhoids/excrescences (*arśas*), of tumors (*upacit*); and of the hundred *yakṣma*s you are the destroyer of *pākāru* (ulcerating sores)!
+12.97. You destroy balāsa disease, piles and swellings. You also destroy the hundred wasting illnesses and festering sores.
 
 ### Explanation
 
-Found in *VS* (*AV* parallels), this specific medical verse targets *balāsa*, *arśas*, *upacit*, and *pākāru* sores.
+The verse names several ailments. The identification of *balāsa* is uncertain, as is the rendering of *pākāru* as festering sores.
 
 ## 12.99
 
@@ -1052,7 +1052,7 @@ Taken from *RV* 10.121.9 (the *Hiraṇyagarbha* / *Ka-Prajāpati* hymn), this ve
 
 ### Meaning
 
-12.103. Turn hitherward, O Earth, with sacrifice and milk; Agni, impelled, has mounted your caul/fat (*vapā*)!
+12.103. Turn hitherward, O Earth, with sacrifice and milk; Agni, impelled, has mounted your caul (*vapā*)!
 
 ### Explanation
 
@@ -1072,7 +1072,7 @@ Spoken while spreading sand on the altar ground (or tending the *Āhavanīya*), 
 
 ### Meaning
 
-12.105. I have taken food and vigor from here, the womb of *ṛta*, the stream of the mighty one; may it enter into my cows, into my limbs—I cast off languor, hunger, and disease!
+12.105. From here I took food and vigor, the womb of cosmic order and the stream of the mighty one. May it enter me, my cattle and my limbs. I cast off exhaustion, hunger and sickness.
 
 ### Explanation
 
@@ -1082,7 +1082,7 @@ Drawing vital essence (*iṣam-ūrjam*) from the consecrated altar soil, the sac
 
 ### Meaning
 
-12.106. O Agni, great shine your fame, age/vigor, and flames, O rich in light; O great-rayed sage, with power you bestow praiseworthy strength upon the giver!
+12.106. O Agni, great shine your fame, vigor, and flames, O rich in light; O great-rayed sage, with power you bestow praiseworthy strength upon the giver!
 
 ### Explanation
 
@@ -1102,7 +1102,7 @@ From *RV* 3.55.14 / *RV* 10.11.6 (*VS* variant of *RV* 10.4.3 / *AV*), Agni is d
 
 ### Meaning
 
-12.108. O Son of Strength (*Ūrjo napāt*), Jātavedas, established with fair praises and thoughtful prayers, rejoice! In you, of many forms, of wondrous aids, born of good things, they have placed foods!
+12.108. Child of nourishment, Jātavedas, delight in the fine praises and prayers that have established you. Those of many forms, born for good and wondrous in their help, have placed food in you.
 
 ### Explanation
 
@@ -1122,17 +1122,17 @@ From *RV* 10.91.15 / *RV* 8.60.13 variant, the verse praises Agni's sovereignty,
 
 ### Meaning
 
-12.110. Wise arranger of the sacrifice, dwelling in a great gift—you bestow the gift of lovely, blessed, great nourishment and winning wealth!
+12.110. The discerning one who prepares the rite, who rules over great bounty… You give a gift of good things, blessed and ample food and wealth that brings gain.
 
 ### Explanation
 
-Continuing the *prauga*-like series of Agni praises, the mantra honors Agni as the skillful *iṣkartṛ* ("preparer/healer") of the *adhvara* rite.
+The first three descriptions are in the accusative. Their syntax is incomplete here. The next line names gifts of food and wealth.
 
 ## 12.112
 
 ### Meaning
 
-12.111. True to *ṛta*, mighty, visible to all—Agni, people have placed in front for goodwill; you, attentive-eared, widest-spreading, divine, human generations praise with song!
+12.111. The peoples placed Agni in front for favor, true to cosmic order, mighty and visible to all. With song the generations of men placed you there, divine, keen of ear and far-reaching.
 
 ### Explanation
 
@@ -1172,17 +1172,17 @@ From *RV* 1.91.17, this stanza completes the Soma triad, addressing Soma as a lo
 
 ### Meaning
 
-12.115. Like a calf its mother, may it draw your mind even from the farthest seat, O Agni, with my longing song!
+12.115. May Vatsa draw your mind here even from the farthest seat, Agni, and draw you here with a song of longing.
 
 ### Explanation
 
-The first of three final verses (*RV* 8.11.7 / *SV*), comparing the worshiper's affectionate hymn to a calf drawing its mother cow from afar.
+The word *vatsaḥ* means “calf” and can also be a personal name. The translation takes Vatsa to be the singer. The text has no explicit comparison with a calf’s mother.
 
 ## 12.117
 
 ### Meaning
 
-12.116. Toward you, O best of Aṅgirases, all well-settled abodes separately have turned for desire, O Agni!
+12.116. To you, foremost of the Aṅgirases, all those settled peoples have turned, each on its own, Agni, to fulfill their desire.
 
 ### Explanation
 

@@ -72,7 +72,7 @@ Prays that despite the ritual mishap, mental intention, truthful speech, livesto
 
 ### Meaning
 
-5 (39.5). Prajāpati while being assembled; Universal Sovereign (*Samrāṭ*) when assembled; belonging to the All-Gods (*Vaiśvadeva*) when set down; the *Gharma* when placed on the fire; fiery splendor (*Tejas*) when lifted up; belonging to the Aśvins while milk is poured in; belonging to Pūṣan while foaming/overflowing; belonging to the Maruts while boiling/bubbling; belonging to Mitra when skin forms on top; belonging to Vāyu while being carried; belonging to Agni while being offered; offered in Speech (*Vāgghuta*)!
+39.5. As it is gathered it is Prajāpati, once gathered the sovereign. Set down, it belongs to all the gods. On the fire it is Gharma, lifted up it is radiance. As the milk is poured in it belongs to the Aśvins, as it overflows to Pūṣan, as it boils to the Maruts, as a skin forms to Mitra, as it is carried to Vāyu, as it is offered to Agni. Once offered it is Speech.
 
 ### Explanation
 
@@ -102,11 +102,11 @@ Propitiates seven terrifying, storm-like aspects of Rudra (or the Maruts) whose 
 
 ### Meaning
 
-39.8. Agni with the heart, Aśani (Thunderbolt) with the tip of the heart, Paśupati with the whole heart, Bhava with the liver; Śarva with the two loins/kidneys, Īśāna with fury (*manyu*), Mahādeva with the intercostal flesh, Ugra Deva with the entrails (*vaniṣṭhu*), Vasiṣṭhahanu (or *Śiṅgīni* vessels) with the two pouches/testicles!
+39.8. Agni with the heart, Aśani with its tip, Paśupati with the whole heart, Bhava with the liver, Śarva with the flanks, Īśāna with wrath, Mahādeva with the flesh between the ribs, the god Ugra with the entrails. The last pairing mentions a “most excellent jaw,” horned things and the two pouches.
 
 ### Explanation
 
-Links forms of Rudra-Agni (corresponding to the eight *mūrtis* of Rudra: Agni, Aśani, Paśupati, Bhava, Śarva, Īśāna, Mahādeva, Ugra) to specific internal organs, mirroring *Aśvamedha* and *Śatarudriya* anatomical-cosmic homologizations to shield the sacrificer's body.
+The syntax of *vasiṣṭhahanuḥ śiṅgīni kośyābhyām* is uncertain. The final instrumental names a pair of pouches, but the objects assigned to them are unclear.
 
 ## 39.10
 

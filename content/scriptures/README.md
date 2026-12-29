@@ -38,6 +38,8 @@ The [Maitrāyaṇī Upaniṣad](../articles/maitrayani-upanishad-chapter-01.md) 
 
 The [Taittirīya Āraṇyaka](taittiriya-aranyaka.json) preserves eight praśnas in seven reader chapters. Keep the third praśna with [2.28](../articles/taittiriya-aranyaka-chapter-02.md#228), where the translation follows its 21 sections and 52 numbered units. All 687 entries have English readings and explanations. The 606 entries with words have 27,666 individual meanings for 17,274 written forms. The other 81 entries contain only numbers. The reader omits a stray Latin H at 2.28, 3.7, 3.16, 3.35 and 7.73 and a Wikisource category label at 7.121. The notes identify uncertain readings, including the count of ritual viewings at [7.61](../articles/taittiriya-aranyaka-chapter-07.md#761).
 
+The [Śukla Yajurveda Saṃhitā](shukla-yajurveda-samhita.json) has 2,029 entries in 40 chapters. All have English readings, explanations and individual meanings, with 41,001 glosses for 38,767 written forms. Printed numbers can differ from reader IDs where headings have their own entries. In [40.1](../articles/shukla-yajurveda-samhita-chapter-40.md#401) the heading and first verse share an entry. Preserve the Mādhyandina order and the references to the Kāṇva recension. The text retains the captions of 24 links embedded in the Wikisource text and omits their markup. At 2.4, the two parallel lines supply the reading ऽ ईडितः in place of a stray Latin vowel. The reader keeps ꣳ and ꣷ in the source and renders them as ं for word lookup and ṃ in transliteration. See also the notes on the readings at 38.15 and 39.9.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

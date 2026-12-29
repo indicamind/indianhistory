@@ -31,7 +31,7 @@ This Sanskrit editorial heading introduces the twenty-fourth *adhyāya*, the gre
 
 ### Meaning
 
-24.1. The horse, the hornless goat (*tūpara*), and the *gomṛga* (gayal/wild ox) belong to Prajāpati; a black-necked goat for Agni in front on the forehead; a ewe for Sarasvatī below the jaws; two *adhorāma* (dark-striped below) goats for the Aśvins on the two forelegs; a dark-colored goat for Soma-Pūṣan on the navel; a white and a black goat for Sūrya and Yama on the two flanks; two hairy-thighed goats for Tvaṣṭṛ on the two thighs; a white goat for Vāyu on the tail; a barren cow (*vehat*) for Indra Svapasya ("of good works"); and a dwarf ox (*vāmana*) for Viṣṇu.
+24.1. The horse, the hornless animal and the wild ox belong to Prajāpati. A black-necked animal for Agni goes in front on the forehead, a ewe for Sarasvatī below the jaws and two dark underneath for the Aśvins on the forelegs. A dark one for Soma and Pūṣan goes at the navel, a white and a black one for the Sun and Yama at the flanks, two with hairy thighs for Tvaṣṭṛ at the thighs and a white one for Vāyu at the tail. A cow that has miscarried belongs to Indra the skillful and a dwarf to Viṣṇu.
 
 ### Explanation
 
@@ -41,21 +41,21 @@ Section `24.1` assigns the sixteen victims tethered directly to the main *Aśvam
 
 ### Meaning
 
-24.2. A red goat, a smoky-red goat, and a jujube-red goat belong to Soma; a brown, a reddish-brown, and a parrot-brown goat belong to Varuṇa; one white-eared/white-necked, one white-spotted on one side, and one white-spotted all around belong to Savitṛ; one white-forelegged, one white on one foreleg, and one white on both forelegs belong to Bṛhaspati; a spotted doe/ewe, a small-spotted one, and a large-spotted one belong to Mitra-Varuṇa.
+24.2. A red animal, a smoky-red one and a jujube-red one are for Soma. A brown, a reddish-brown and a parrot-brown one are for Varuṇa. Three marked white at an opening, on one side or all around, are for Savitṛ. Three with white forelegs, on one side or all around, are for Bṛhaspati. A spotted female, one with small spots and one with large spots are for Mitra and Varuṇa.
 
 ### Explanation
 
-Here begins the allocation of victims in triplets to the other twenty sacrificial stakes (*yūpas*): each deity or dual deity receives three animals graded by coat color or marking.
+The animals come in groups of three distinguished by markings. *Randhra* means an opening. The part of the animal bearing Savitṛ’s white marking is uncertain.
 
 ## 24.4
 
 ### Meaning
 
-24.3. One with a white tail, one with an all-white tail, and one with a jewel-like tail belong to the Aśvins; a white one, a white-eyed one, and a ruddy one belong to Rudra Paśupati; long-eared (*karṇa*), twin-born (*yāma*), and haughty/streaked ones belong to Rudra; and cloud-colored ones belong to Parjanya.
+24.3. A white-tailed animal, an entirely white-tailed one and one with a jewel-like tail are for the Aśvins. A white one, a white-eyed one and a ruddy one are for Rudra, lord of animals. Long-eared ones are for Yama, smeared ones for Rudra and cloud-colored ones for Parjanya.
 
 ### Explanation
 
-This section assigns triads to the Aśvins, Rudra Paśupati ("Lord of Beasts"), Rudra, and the rain-god Parjanya.
+The short clauses *karṇā yāmā* and *avaliptā raudrā* are read here as two separate assignments. The precise marking of the ears is uncertain.
 
 ## 24.5
 
@@ -71,7 +71,7 @@ Triads graded by markings on coat, wool, ears, and flanks are assigned to the Ma
 
 ### Meaning
 
-24.5. Variegated ewes belong to the *Viśve Devāḥ*; red three-year-old heifers (*tryavī*) to Speech (*Vāc*); unmarked/indistinct ones to Aditi; like-colored ones to Dhātṛ; and young heifers (*vatsatarī*) to the Wives of the Gods.
+24.5. Patterned females belong to the All-gods. Red females eighteen months old belong to Speech, indistinct ones to Aditi, ones alike in appearance to Dhātṛ and young heifers to the wives of the gods.
 
 ### Explanation
 
@@ -91,7 +91,7 @@ These groups are tied to specific stakes around the central fire-stake, correlat
 
 ### Meaning
 
-24.7. A humped bull and a dwarf ox belong to Indra-Viṣṇu; a humped bull, a white-forelegged one, and a white-backed one belong to Indra-Bṛhaspati; parrot-colored ones belong to the *Vājins*; dappled/speckled ones belong to Agni-Maruts; and dark ones belong to Pūṣan.
+24.7. A tall animal, a bull and a dwarf are for Indra and Viṣṇu. A tall one, a white-forelegged one and a white-backed one are for Indra and Bṛhaspati. Parrot-colored animals are for the Vājins, mottled ones for Agni and the Maruts and dark ones for Pūṣan.
 
 ### Explanation
 
@@ -141,7 +141,7 @@ The six Vedic seasons are each assigned victims matching the seasonal atmosphere
 
 ### Meaning
 
-24.12. Three-year-old steers (*tryavi*) belong to *Gāyatrī*; five-year-old rams/ewes (*pañcāvi*) to *Triṣṭubh*; two-year-old steers (*dityavāh*) to *Jagatī*; three-year-old calves (*trivatsa*) to *Anuṣṭubh*; and four-year-old draft-oxen (*turyavāh*) to *Uṣṇih*.
+24.12. Animals eighteen months old belong to Gāyatrī, those two and a half years old to Triṣṭubh, two-year-olds to Jagatī, three-year-olds to Anuṣṭubh and those three and a half years old to Uṣṇih.
 
 ### Explanation
 
@@ -151,7 +151,7 @@ Sections `24.12` and `24.13` correlate age-grades of cattle with the Vedic meter
 
 ### Meaning
 
-24.13. Five-year-old bulls (*paṣṭhavāh*) belong to *Virāṭ*; breeding bulls (*ukṣan*) to *Bṛhatī*; full bulls (*ṛṣabha*) to *Kakubh*; draft-oxen (*anaḍvāh*) to *Paṅkti*; and milch cows (*dhenu*) to *Aticchandas*.
+24.13. Four-year-olds are for Virāj, breeding bulls for Bṛhatī, bulls for Kakubh, draft oxen for Paṅkti and milk cows for Aticchandas.
 
 ### Explanation
 
@@ -191,7 +191,7 @@ This formula assigns distinct victims to Agni Anīkavat and four specific classe
 
 ### Meaning
 
-24.17. The regular *saṃcara* victims are declared; these belong to Indra-Agni; forward-horned ones belong to Mahendra; and many-colored ones belong to Viśvakarman.
+24.17. The recurring victims have been named. Speckled animals belong to Indra and Agni, those with forward-pointing horns to Mahendra and those of many colors to Viśvakarman.
 
 ### Explanation
 
@@ -211,7 +211,7 @@ Three grades of Fathers (*Somavat*, *Barhiṣad*, *Agniṣvātta*) and Tryambaka
 
 ### Meaning
 
-24.19. The regular *saṃcara* victims are declared; these belong to Śunāsīra; white ones belong to Vāyu; and white ones belong to Sūrya.
+24.19. The recurring victims have been named. Speckled animals are for Śunāsīra, white ones for Vāyu and white ones for the Sun.
 
 ### Explanation
 
@@ -241,7 +241,7 @@ Aquatic creatures are paired with aquatic and meteorological deities: Ocean, rai
 
 ### Meaning
 
-24.22. For Soma he takes wild geese/swans (*haṃsa*); for Vāyu, cranes (*balākā*); for Indra-Agni, curlews/herons (*kruñca*); for Mitra, cormorants/divers (*madgu*); and for Varuṇa, ruddy shelducks (*cakravāka*).
+24.22. He takes wild geese for Soma, herons for Vāyu, cranes for Indra and Agni, diving birds for Mitra and ruddy shelducks for Varuṇa.
 
 ### Explanation
 
@@ -251,7 +251,7 @@ Five waterbirds are dedicated to Soma, Vāyu, Indrāgnī, Mitra, and Varuṇa.
 
 ### Meaning
 
-24.23. For Agni he takes cocks (*kuṭaru*); for the Forest Trees (*Vanaspatis*), owls (*ulūka*); for Agni-Soma, blue jays (*cāṣa*); for the Aśvins, peacocks (*mayūra*); and for Mitra-Varuṇa, pigeons (*kapota*).
+24.23. He takes kuṭaru birds for Agni, owls for the trees, rollers for Agni and Soma, peacocks for the Aśvins and doves for Mitra and Varuṇa.
 
 ### Explanation
 
@@ -281,7 +281,7 @@ Diurnal, nocturnal, crepuscular, and migratory birds correspond to divisions of 
 
 ### Meaning
 
-24.26. For the Earth he takes rats/mice (*ākhu*); for the Mid-air, *pāṅkta* (five-toed or flocking creatures); for the Sky, *kaśa* (shrews/weasels); for the Quarters, mongooses (*nakula*); and tawny-colored mongooses (*babhruka*) for the Intermediate Quarters.
+24.26. He takes rats for Earth, pāṅktas for midair, kaśas for heaven, mongooses for the cardinal directions and babhrukas for the intermediate directions.
 
 ### Explanation
 
@@ -315,7 +315,7 @@ Large wild ungulates and camels are allocated to Īśāna, Mitra, Varuṇa, Bṛ
 
 ### Explanation
 
-This remarkable entry pairs Prajāpati with humans and elephants (symbols of sovereign intelligence and strength) and pairs Speech, Sight, and Hearing with tiny buzzing or swarming insects.
+The text places *puruṣān* and *hastinaḥ* together without a conjunction. They are taken here as two groups, men and elephants. The following pairs link insects to speech, sight and hearing.
 
 ## 24.31
 
@@ -331,7 +331,7 @@ Here begins the final subgroup (`24.30`–`24.40`), pairing animals not only wit
 
 ### Meaning
 
-24.31. The *mayu* (kimpuruṣa/wild ape) belongs to Prajāpati; the *ula* (jackal), *halikṣṇa* (cat/lion-like beast), and *vṛṣadaṃśa* (wild cat) belong to Dhātṛ; the heron (*kaṅka*) of the Quarters and the *dhuṅkṣā* (white crow) belong to Agni; the sparrow (*kalaviṅka*), red snake (*lohitāhi*), and *puṣkarasāda* bird belong to Tvaṣṭṛ; and the curlew (*kruñca*) belongs to Speech (*Vāc*).
+24.31. The mayu belongs to Prajāpati. The ula, halikṣṇa and vṛṣadaṃśa belong to Dhātṛ. The heron belongs to the directions and the dhuṅkṣā to Agni. The sparrow, red snake and lotus-perching bird belong to Tvaṣṭṛ and the crane to Speech.
 
 ### Explanation
 
@@ -341,7 +341,7 @@ Wild carnivores, birds, and reptiles are distributed among Prajāpati, Dhātṛ,
 
 ### Meaning
 
-24.32. To Soma belongs the *kuluṅga* gazelle; the wild goat, mongoose, and *śakā* bird belong to Pūṣan; the jackal (*kroṣṭṛ*) belongs to *Māyu* (sound/gall); Indra's *gauramṛga* (wild ox), *pidva*, *nyaṅku* deer, and *kakkaṭa* belong to Anumati; and the *cakravāka* belongs to Echo (*Pratiśrutkā*).
+24.32. The kuluṅga belongs to Soma. The wild goat, mongoose and śakā belong to Pūṣan. The jackal belongs to Māyu and the wild ox to Indra. The pidva, nyaṅku deer and kakkaṭa belong to Anumati and the ruddy shelduck to Echo.
 
 ### Explanation
 
@@ -351,17 +351,17 @@ Echo (*Pratiśrutkā*) aptly receives the *cakravāka* bird, famed in Indian lit
 
 ### Meaning
 
-24.33. The *balākā* crane of the Sun, the *śārga* bird, the *sṛjaya*, and the *śayāṇḍaka* belong to Mitra; the human-voiced *śāri* (myna) belongs to Sarasvatī; the porcupine (*śvāvid*) of the Earth, the tiger (*śārdūla*), the wolf (*vṛka*), and the panther/viper (*pṛdāku*) belong to Wrath (*Manyu*); and the human-voiced parrot (*śuka*) belongs to Sarasvat (masculine Sarasvatī).
+24.33. The heron belongs to the Sun. The śārga, sṛjaya and śayāṇḍaka belong to Mitra. The myna that speaks like a human belongs to Sarasvatī and the porcupine to Earth. The tiger, wolf and pṛdāku belong to Wrath. The parrot that speaks like a human belongs to Sarasvat.
 
 ### Explanation
 
-Talking birds (myna and parrot) are paired with the deities of eloquence (Sarasvatī and Sarasvat), while fierce predators (tiger, wolf, panther) belong to Wrath (*Manyu*).
+The myna and the parrot share the epithet *puruṣavāk*, speaking with a human voice. The identification of the *pṛdāku* paired with the tiger and wolf is uncertain.
 
 ## 24.35
 
 ### Meaning
 
-24.34. The eagle (*suparṇa*) of Parjanya, the *ātirvāhasa* waterbird, and the woodpecker (*darvidā*) belong to Vāyu; the *paiṅgarāja* bird belongs to Bṛhaspati Vācaspati; the *alaja* bird of the sky, the diver (*plava*), the cormorant (*madgu*), and the fish belong to the Lord of Rivers (*Nadīpati*); and the tortoise (*kūrma*) belongs to Heaven and Earth.
+24.34. The eagle belongs to Parjanya. The āti, vāhasa and darvidā belong to Vāyu. The paiṅgarāja belongs to Bṛhaspati, lord of speech, and the alaja to midair. The plava, diving bird and fish belong to the lord of rivers and the tortoise to Heaven and Earth.
 
 ### Explanation
 
@@ -391,17 +391,17 @@ Nocturnal and cave-dwelling animals are assigned to Night and *Itarajana* (spiri
 
 ### Meaning
 
-24.37. The cuckoo (*anyavāpa*) belongs to the Half-months; the *ṛśya* antelope, peacock (*mayūra*), and eagle (*suparṇa*) belong to the Gandharvas; the otter (*apām udra*) belongs to the Months; the tortoise (*kaśyapa*), *rohit* doe, *kuṇḍṛṇācī* lizard, and *golattikā* belong to the Apsarases; and the black snake (*asita*) belongs to Death (*Mṛtyu*).
+24.37. The cuckoo belongs to the half-months. The ṛśya antelope, peacock and eagle belong to the Gandharvas. The otter belongs to the waters and the tortoise to the months. The red doe, kuṇḍṛṇācī and golattikā belong to the Apsarases and the black one to Death.
 
 ### Explanation
 
-Water and woodland creatures are assigned to the Gandharvas and Apsarases, the cuckoo to half-months, and the black venomous snake to Death (*Mṛtyu*).
+The sequence *apām udro māsāṃ kaśyapo* pairs each animal with the preceding genitive. The black creature assigned to Death may be a snake.
 
 ## 24.39
 
 ### Meaning
 
-24.38. The frog (*varṣāhū*, "caller in the rains") belongs to the Seasons; the rat (*ākhu*), *kaśa* shrew, and *mānthāla* (flying fox/bat) belong to the Fathers (*Pitṛs*); the boa constrictor (*ajagara*) for Strength (*Bala*) belongs to the Vasus; the partridge (*kapiñjala*), pigeon (*kapota*), owl (*ulūka*), and hare (*śaśa*) belong to Destruction (*Nirṛti*); and the wild ram belongs to Varuṇa.
+24.38. The rain caller belongs to the seasons. The rat, kaśa and mānthāla belong to the Fathers. The python belongs to Strength and the partridge to the Vasus. The pigeon, owl and hare belong to Nirṛti and the wild ram to Varuṇa.
 
 ### Explanation
 
@@ -411,11 +411,11 @@ Inauspicious or twilight birds (pigeon, owl) along with the hare are dedicated t
 
 ### Meaning
 
-24.39. The white bull/horse (*śvitra*) belongs to the Ādityas; the fierce camel (*uṣṭro ghṛṇīvān*) and the *vārdhrīṇasa* (rhinoceros or white-eared goat) belong to Thought/Purpose (*Mati*); the *sṛmara* deer and *ruru* deer belong to the Forest (*Araṇya*); and the *kvayi* bird, cock (*kuṭaru*), and gallinule (*dātyauha*) belong to Desire (*Kāma*) of the *Vājins* (or, *Vājins*; and the cuckoo *pika* to *Kāma*).
+24.39. The white one belongs to the Ādityas. The camel, the shining one and the vārdhrīṇasa belong to Thought. The sṛmara belongs to the forest and the ruru deer to Rudra. The kvayi, kuṭaru and dātyauha birds belong to the Vājins and the cuckoo to Desire.
 
 ### Explanation
 
-Wild forest beasts and birds are dedicated to the Ādityas, *Mati*, *Araṇya* (the Wilderness itself), the *Vājins*, and *Kāma* (desire, symbolized by the cuckoo *pika*).
+The sequence names the forest itself and Rudra separately. The precise identity of *ghṛṇīvat* is uncertain. It is read here as one of three animals assigned to Thought.
 
 ## 24.41
 

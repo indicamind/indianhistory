@@ -22,7 +22,7 @@ In this Sanskrit Wikisource edition, entry `37.1` gives the chapter heading (*Ma
 
 ### Meaning
 
-Adhyāya 37: Mantras for gathering the materials for and kindling the *Mahāvīra* vessel—the chapter beginning with the digging spade (*abhri*) and ending with the *Rauhiṇa* oblations.
+Chapter 37. Formulas for gathering the materials and taking up the Mahāvīra vessel. The chapter begins with the spade and ends with the Rauhiṇa cakes.
 
 ### Explanation
 
@@ -36,7 +36,7 @@ This Sanskrit editorial heading marks the scope of Adhyāya 37 within the *Prava
 
 ### Explanation
 
-Spoken by the *Adhvaryu* priest as he lifts the wooden digging spade (*abhri*) to dig clay for the *Mahāvīra*; calling the implement *nāri* ("woman") alludes to its feminine gender and generative role in fashioning the vessel.
+The priest takes up the spade to dig clay for the vessel. The reading “woman” treats *nārir asi* as an address to the spade. Dividing it as *na arir asi* would give “you are no enemy.”
 
 ## 37.3
 
@@ -222,7 +222,7 @@ Directs the rising fragrance and heat of the *Pravargya* offering straight to th
 
 ### Meaning
 
-37.20. You are our father—know us as our father! Homage be to you; do not injure me! Together with Tvaṣṭṛ may we serve you; grant me sons and cattle, grant us offspring; unharmed may I remain united with my husband!
+37.20. You are our father. Be our father. Homage to you. Do not harm me. With Tvaṣṭṛ may we serve you. Give me sons and livestock. Give us offspring. May I be safe with my husband.
 
 ### Explanation
 

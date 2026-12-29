@@ -11,7 +11,7 @@ chapter: 15
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "04bd34b9adff40d6e46d5475122b3cf71882be4ce1339a5a6cf5dd9335dfd668"
+textSourceHash: "60660de238b2e0ce6e58cdce1da855e517033d7e03047ee07c349ac121a28182"
 ---
 
 Adhyāya 15 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) completes the construction of the five-tiered *Agnicayana* brick altar with the fifth, heavenly layer (*pañcama-citi*). It begins with the *Asapatnā* ("free of rivals") and *Virāj* bricks, moves through forty metrical *Chandasya* bricks and twenty-nine *Stomabhāgā* formulas linking cosmic principles and ritual degrees, and seats the *Nākasad* ("firmament-dwelling") and *Pañcacūḍā* ("five-crested") bricks—accompanied by the famous catalog of the sun's seasonal rays, Gandharvas, Apsarases, and natural forces across the five directions. The chapter then chants Rigvedic Agni hymns during the consecration and placing of the *Viśvajyotis* and *Śiśira* (cool-season) bricks, installs the third and topmost *svayamātṛṇṇā* brick representing Heaven (*Div*) under Sūrya's lordship, and concludes with the *Punaściti* and *Sahasra* ("thousandfold") dedication formulas.
@@ -42,7 +42,7 @@ Opening the fifth layer, this verse accompanies the first *Asapatnā* ("rival-fr
 
 ### Meaning
 
-15.2. With might drive away our rivals already born; drive back those yet unborn, O Jātavedas! Speak favorably for us with kindly intent; may we abide victorious—drive away our rivals!
+15.2. With might drive away our rivals already born; drive back those yet unborn, O Jātavedas! Speak favorably for us with kindly intent; may we flourish—drive away our rivals!
 
 ### Explanation
 
@@ -82,7 +82,7 @@ The second group adds twenty-two more *Chandasya* bricks (including the famous *
 
 ### Meaning
 
-15.6. With the Ray (*raśmi*) quicken truth for Truth! With Onward Going (*preti*) quicken law for Law (*dharma*)! With Following (*anviti*) quicken heaven by Heaven! With Junction (*saṃdhi*) quicken mid-space by Mid-space! With Support (*pratidhi*) quicken earth by Earth! With Prop (*viṣṭambha*) quicken rain by Rain! With Forward Course (*pravā*) quicken day by Day! With Subsequent Course (*anuyā*) quicken night by Night! With Eager One (*uśij*) quicken the Vasus by the Vasus! With Forethought (*praketa*) quicken the Ādityas by the Ādityas!
+15.6. With the Ray (*raśmi*) quicken truth for Truth! With Onward Going (*preti*) quicken law for Law (*dharma*)! With Following (*anviti*) quicken heaven by Heaven! With Junction (*saṃdhi*) quicken mid-space by Mid-space! With Support (*pratidhi*) quicken earth by Earth! With Prop (*viṣṭambha*) quicken rain by Rain! With Forward Course (*pravā*) quicken day by Day! With Subsequent Course (*anuyā*) quicken night by Night! With Eager One (*uśij*) quicken the Vasus for the Vasus! With Forethought (*praketa*) quicken the Ādityas for the Ādityas!
 
 ### Explanation
 
@@ -176,13 +176,13 @@ At the center/zenith, *Adhipatnī* unites the Viśvedevas, Bṛhaspati, the 27- 
 
 ### Explanation
 
-Here begin the five *Pañcacūḍā* ("Five-crested") bricks laid atop the *Nākasad* bricks, naming the seasonal solar/Gandharva hosts of each direction (later echoed in the *Kūrma*, *Brahmāṇḍa*, and *Vāyu Purāṇas*, as noted in the Wikisource editorial header). Each formula pairs a solar regent with two commanders, two Apsarases, and a pair of dangers (*heti* and *praheti*) deflected onto enemies.
+The source invites comparison with the Kūrma Purāṇa 1.43.3, Brahmāṇḍa Purāṇa 1.2.24.68 and Vāyu Purāṇa 53.44. This is the first of five addresses to the five-crested bricks. Each regent has two commanders, two Apsarases and two weapons directed against enemies.
 
 ## 15.17
 
 ### Meaning
 
-15.16. This one in the South is *Viśvakarman*; his army-leader and troop-leader are *Rathasvana* and *Rathecitra*; *Menakā* and *Sahajanyā* are his two Apsarases; sorcerers (*Yātudhānas*) are his weapon, *Rakṣas*es are his missile. Homage be to them! May they protect us, may they be gracious to us! Whom we hate and who hates us, him we place between their jaws!
+15.16. This one in the South is *Viśvakarman*; his army-leader and troop-leader are *Rathasvana* and *Rathecitra*; *Menakā* and *Sahajanyā* are his two Apsarases; sorcerers (*Yātudhānas*) are his weapon, demons are his missile. Homage be to them! May they protect us, may they be gracious to us! Whom we hate and who hates us, him we place between their jaws!
 
 ### Explanation
 
@@ -262,7 +262,7 @@ From *RV* 10.8.6, celebrating Agni's mediating role between the earthly altar an
 
 ### Meaning
 
-15.24. Agni has been awakened by the kindling fuel of men to meet Dawn coming like a milk-cow; rising upward like swift branches, his bright rays stream toward the firmament (*nāka*)!
+15.24. Men’s kindling has awakened Agni to meet Dawn, coming like a milk cow. His rays rise like great branches and stream toward the vault of heaven.
 
 ### Explanation
 
@@ -272,7 +272,7 @@ From *RV* 5.1.1, depicting the morning awakening of the sacrificial fire as Dawn
 
 ### Meaning
 
-15.25. We have spoken a reverent word to the wise, sacrificial bull, to the male steed! Gaviṣṭhira with homage has spread his praise upon Agni, like a far-stretching golden ornament in heaven!
+15.25. We spoke a reverent word to the seer fit for sacrifice, the mighty bull. Gaviṣṭhira with homage set his praise upon Agni like a broad golden disc in heaven.
 
 ### Explanation
 
@@ -352,7 +352,7 @@ From *RV* 8.44.3 / *SV*, introducing a short *stotriya*-style sequence celebrati
 
 ### Meaning
 
-15.33. Immortal messenger of all, immortal messenger of all! He yokes his two ruddy, all-nourishing steeds; well-offered, he speeds forth!
+15.33. Immortal messenger of all, immortal messenger of all! He yokes his two ruddy, all-nourishing steeds; well-offered, he sped forth!
 
 ### Explanation
 
@@ -362,7 +362,7 @@ Echoing the *Sāmaveda* *stobha*-like repetition of the closing phrase from the 
 
 ### Meaning
 
-15.34. Well-offered he speeds forth, well-offered he speeds forth! Fair-prayered is the sacrifice, fair-labored the wealth of goods, divine gift of the peoples!
+15.34. Well served with offerings, he sped forth. Well served with offerings, he sped forth. The sacrifice has good prayers. He who works well among riches is a divine gift to the peoples.
 
 ### Explanation
 
@@ -392,7 +392,7 @@ From *RV* 8.44.11, praising multi-fronted Agni (*purvaṇīka*) to radiate wealt
 
 ### Meaning
 
-15.37. By night, O King, and by yourself, O Agni, at daybreak and at dawn—O sharp-tusked one, burn back the *rakṣas*es!
+15.37. By night, O King, and by yourself, O Agni, at daybreak and at dawn—O sharp-tusked one, burn back the demons!
 
 ### Explanation
 
@@ -462,7 +462,7 @@ From *RV* 5.6.9, depicting Agni receiving the *juhū* and *upabhṛt* ghee ladle
 
 ### Meaning
 
-15.44. O Agni, him today—like a horse with praises, like an auspicious, heart-touching resolve—may we prosper with your transports/praises!
+15.44. Agni, today with songs of praise may we make him thrive like a horse, like a kindly purpose that touches the heart. May we prosper through your thoughts.
 
 ### Explanation
 
@@ -556,17 +556,17 @@ From *VS* 15.52, Agni shines forth from the cosmic ocean toward the celestial *d
 
 ### Explanation
 
-Recalling *RV* 10.101 / *TS*, the priests prepare the upward ritual movement, renewing Heaven and Earth and extending the sacrificial thread (*tantu*).
+The unusual word break in the second line is read tentatively as a reference to stretching a thread. The parents are heaven and earth.
 
 ## 15.55
 
 ### Meaning
 
-15.54. Wake up, O Agni, keep watch yourself! Both offerings and pious gifts (*iṣṭāpūrta*) let this man and you unite! Upon this higher seat, O All-gods and sacrificer, sit down together!
+15.54. Wake up, Agni, keep watch. You and this man together, unite the sacrifice and the works of generosity. Sit down upon this higher seat, all you gods and the sacrificer.
 
 ### Explanation
 
-From *AV* / *TS*, this celebrated *triṣṭubh* invokes Agni's vigilance to unite the sacrificer's accumulated merit (*iṣṭāpūrta*) with the gods on the supreme altar seat.
+The translation reads *viśave* as *viśve*, “all.” The two asked to join the fruits of sacrifice and benefaction are Agni and the sacrificer.
 
 ## 15.56
 
@@ -592,7 +592,7 @@ From *RV* 3.29.10 (cf. *VS* 12.52), inviting Agni to mount the completed fifth l
 
 ### Meaning
 
-15.57. Tapas and Tapasya are the two cool/dewy seasons (*Śiśira*): you are the inner bond (*antaḥśleṣa*) of Agni! May heaven and earth be ordered, may waters and plants be ordered, may the fires separately bow to supremacy, united in vow! Those fires of one mind between heaven and earth, ordering these two cool seasons—like the gods around Indra let them enter together! With that deity sit firm in the manner of Aṅgiras!
+15.57. Tapas and Tapasya are the two late winter months. You are Agni’s inner bond. May heaven and earth fit together. May waters and plants fit together. May the fires each take their place. Homage to preeminence. May the fires of one mind and one vow between heaven and earth, fitting themselves to these two late winter months, gather around them as the gods gather around Indra. With that deity sit firm together as Aṅgiras did.
 
 ### Explanation
 

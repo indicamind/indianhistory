@@ -34,7 +34,7 @@ Entry `5.1` pairs the chapter rubric with the opening *Ātithya* mantra recited 
 
 ### Meaning
 
-5.2. You are the birthplace of Agni! You two are the two bulls/testers! You are Urvaśī! You are Āyu! You are Purūravas! With the *Gāyatrī* meter I churn you; with the *Triṣṭubh* meter I churn you; with the *Jagatī* meter I churn you!
+5.2. You are Agni’s birthplace. You two are the testicles. You are Urvaśī. You are Āyu. You are Purūravas. I churn you with the Gāyatrī meter. I churn you with Triṣṭubh. I churn you with Jagatī.
 
 ### Explanation
 
@@ -54,7 +54,7 @@ As the newly churned fire is united with the existing *Āhavanīya* fire, the *A
 
 ### Meaning
 
-5.4. Into Agni moves Agni, having entered—the son of the seers, guardian against curse! May he, gentle, sacrifice here with good sacrifice, unremittingly bearing the oblation to the gods—*svāhā*!
+5.4. Agni has entered fire and moves within it, son of the seers, protector against curses. Favorable to us, offer the oblation here to the gods with good worship, always watchful. Svāhā.
 
 ### Explanation
 
@@ -64,7 +64,7 @@ Offering clarified butter upon the united fire, the priest greets the newly merg
 
 ### Meaning
 
-5.5. For the Lord of Waters (*Āpati*), for the All-Encompassing Lord (*Paripati*), I take you—for the *Tānūnaptra* oath, for the mighty, powerful, most vigorous one! Unassailable are you, unassailable vigor of the gods, beyond curse, protector against curse, blameless—may I attain straight truth; establish me in well-being (*svite*)!
+5.5. I take you for the lord of approach and the lord of the circuit, for the Tānūnaptra oath, for the mighty one, the powerful one, the strongest of all. You are unassailed, the unassailable might of the gods, beyond a curse, guarding against curses, beyond reproach. May I go straight to truth. Set me in well-being.
 
 ### Explanation
 
@@ -84,7 +84,7 @@ Entering the *Avāntaradīkṣā* (intermediate stricter consecration) after tou
 
 ### Meaning
 
-5.7. Shoot by shoot, O god Soma, swell for Indra who knows the sole wealth (*ekadhana*)! Let Indra swell for you; swell for Indra! Make us, your friends, swell with gain and wisdom! In well-being, O god Soma, may I reach your pressing-day (*sutyā*)! Reached are riches, for food, for fortune; truth for the speakers of truth; homage to Heaven and Earth!
+5.7. Divine Soma, may shoot after shoot of yours swell for Indra, who knows the single treasure. May Indra swell for you. Swell for Indra. Make us, your friends, flourish in gain and understanding. Divine Soma, may I reach your pressing day in safety. Riches are sought for sustenance and good fortune. Truth for those who speak truth. Homage to heaven and earth.
 
 ### Explanation
 
@@ -224,7 +224,7 @@ Quoting *RV* 1.154.2 while inserting the central *akṣa* or *methī* posts of t
 
 ### Meaning
 
-5.21. You are Viṣṇu's forehead ornament (*rarāṭa*)! You two are the corners of Viṣṇu's jaw/lips! You are Viṣṇu's suture/needle! You are Viṣṇu's fixed peg! You belong to Viṣṇu—for Viṣṇu, you!
+5.21. You are Viṣṇu’s forehead. You two are the corners of Viṣṇu’s mouth. You are Viṣṇu’s suture. You are Viṣṇu’s fixed peg. You belong to Viṣṇu. I take you for Viṣṇu.
 
 ### Explanation
 
@@ -244,7 +244,7 @@ Taking up the wooden sword (*sphya*)—grammatically feminine, hence addressed a
 
 ### Meaning
 
-5.23. Slayer of *rakṣas*, slayer of buried sorcery (*valaga*), belonging to Viṣṇu! Here I dig up that buried charm (*valaga*) which an outsider or a kinsman buried for me! Here I dig up that buried charm which an equal or an unequal buried for me! Here I dig up that buried charm which a relative or a non-relative buried for me! Here I dig up that buried charm which a clansman or a stranger buried for me! I dig up witchcraft (*kṛtyā*)!
+5.23. Slayer of demons, destroyer of buried charms, you belong to Viṣṇu. I dig up the charm buried against me by an outsider or a member of my household. I dig up the charm buried against me by an equal or one of different standing. I dig up the charm buried against me by a relative or a stranger. I dig up the charm buried against me by a member of my clan or someone of another clan. I dig up the spell.
 
 ### Explanation
 
@@ -254,7 +254,7 @@ Digging each of the four *uparava* holes about arm-deep, the *Adhvaryu* symbolic
 
 ### Meaning
 
-5.24. Self-ruler (*Svarāṭ*) are you, slayer of rivals! Session-ruler (*Satrarāṭ*) are you, slayer of arrogance! People-ruler (*Janarāṭ*) are you, slayer of *rakṣases*! All-ruler (*Sarvarāṭ*) are you, slayer of enemies!
+5.24. You rule in your own right, slayer of rivals. You rule the session, destroyer of foes. You rule the people, slayer of demons. You rule all, slayer of enemies.
 
 ### Explanation
 
@@ -264,7 +264,7 @@ Touching the four completed *uparava* pits in succession, the priest confers fou
 
 ### Meaning
 
-5.25. Slayer of *rakṣas*, slayer of *valaga*, I sprinkle you, belonging to Viṣṇu! Slayer of *rakṣas*, slayer of *valaga*, I pour you down, belonging to Viṣṇu! Slayer of *rakṣas*, slayer of *valaga*, I strew you, belonging to Viṣṇu! You two slayers of *rakṣas*, slayers of *valaga*, I lay you down, belonging to Viṣṇu! You two slayers of *rakṣas*, slayers of *valaga*, I heap earth around you, belonging to Viṣṇu! You belong to Viṣṇu! You (plural) belong to Viṣṇu!
+5.25. Slayers of demons, destroyers of buried charms, I sprinkle you who belong to Viṣṇu. Slayers of demons, destroyers of buried charms, I pour you down for Viṣṇu. Slayers of demons, destroyers of buried charms, I spread you out for Viṣṇu. You two who belong to Viṣṇu, slayers of demons, destroyers of buried charms, I lay you down. You two who belong to Viṣṇu, slayers of demons, destroyers of buried charms, I heap earth around you. You belong to Viṣṇu. You all belong to Viṣṇu.
 
 ### Explanation
 
@@ -304,7 +304,7 @@ Placing the central roof-mats over the *Sadas* pavilion ("Indra's roof"), the pr
 
 ### Meaning
 
-5.29. May these songs, O lover of praise (*girvaṇas*), surround you on every side; let the welcome praises grow along with him of growing lifespan!
+5.29. Lover of song, may these songs surround you on every side. May increases follow the one whose life grows longer. May acts of favor be welcome.
 
 ### Explanation
 
@@ -324,7 +324,7 @@ Completing the stitching and pinning of the *Sadas* enclosures, the priest dedic
 
 ### Meaning
 
-5.31 (*cf.* editorial reference to *Brahmāṇḍa Purāṇa* 1.2.12.27 and *Vāyu Purāṇa* 29.26). You are the all-pervading *Pravāhaṇa*! You are *Vahni*, conveyor of oblations! You are *Śvātra*, the wise *Pracetas*! You are *Tutha*, the all-knowing!
+5.31. Brahmāṇḍa Purāṇa 1.2.12.27, Vāyu Purāṇa 29.26. You are all-pervading Pravāhaṇa. You are Vahni, bearer of offerings. You are Śvātra, the discerning one. You are Tutha, who knows all.
 
 ### Explanation
 
@@ -334,7 +334,7 @@ Verses `5.31`–`5.32` consecrate the *Dhiṣṇya* fire-hearths (specifically t
 
 ### Meaning
 
-5.32. You are *Uśij*, the sage (*kavi*)! You are *Aṅghāri*, *Bambhāri*! You are *Avasyu*, the worshipful! You are *Śundhyu*, the *Mārjālīya*! You are *Samrāṭ*, *Kṛśānu*! You are *Pariṣadya*, *Pavamāna*! You are *Nabhas*, the swift-gliding! You are *Mṛṣṭa*, sweetening the oblation (*havyasūdana*)! You are *Ṛtadhāman*, self-luminous light (*svarjyotis*)!
+5.32. You are Uśij the poet. You are Aṅghāri, Bambhāri. You are Avasyu, rich in service. You are Śundhyu of the cleansing hearth. You are the sovereign Kṛśānu. You are Pariṣadya, Pavamāna. You are mist moving forward. You are Mṛṣṭa, preparer of the offering. You are the abode of order, the light of heaven.
 
 ### Explanation
 
@@ -354,7 +354,7 @@ Consecrating the *cātvāla* pit, *śāmitra* hearth, and *audumbarī*/*sadas* e
 
 ### Meaning
 
-5.34. Gaze upon me with the eye of Mitra! O Fires, you are united (*sagarāḥ*), united are you; with the united name, with Rudra's host, protect me, O Fires, rescue me, O Fires, guard me, O Fires! Homage be to you—do not injure me!
+5.34. Look upon me with Mitra’s eye. United fires, you are united. With your shared name and with Rudra at your head, protect me, fires. Rescue me, fires. Guard me. Homage to you. Do me no harm.
 
 ### Explanation
 

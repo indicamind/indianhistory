@@ -81,7 +81,7 @@ The fifth *prayāja* (*Devīr Dvāraḥ*) calls on the sacrificial Doors to swin
 
 ### Meaning
 
-28.6. May the *Hotṛ* sacrifice to the two Dawns (*Uṣāsānaktā*), Indra's two well-milked milch cows, great mothers; like cows with their calf, may they two increase Indra with fiery brilliance—let them two partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.6. Let the Hotṛ worship the two dawns, Indra’s two cows rich in milk, the great mothers. Like mothers nourishing their calf, the two strengthened Indra with radiance. May both taste the ghee. Hotṛ, offer.
 
 ### Explanation
 
@@ -101,7 +101,7 @@ The seventh *prayāja* honors the two celestial *Hotṛs* as physician-friends r
 
 ### Meaning
 
-28.8. May the *Hotṛ* sacrifice to the Three Goddesses as medicine—the threefold waters, active Iḍā, Sarasvatī, and great Bhāratī, wives of Indra, rich in oblations—let them partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.8. Let the Hotṛ worship the three goddesses as a remedy, the three active powers of threefold nature, Iḍā, Sarasvatī and great Bhāratī, wives of Indra bearing offerings. May they taste the ghee. Hotṛ, offer.
 
 ### Explanation
 
@@ -141,21 +141,21 @@ The eleventh *prayāja* (*Svāhākṛti*) concludes the fore-offerings by consec
 
 ### Meaning
 
-28.12. The divine *barhis* grass, strewn with the gods and heroic offspring on the altar, magnified noble god Indra; chosen at dawn, borne forward before [daybreak], it surpassed [all] through wealth of the *barhis*-possessor—for winning wealth and bestowing treasure, let it partake! Offer!
+28.12. The divine grass spread on the altar with the gods, rich in heroes, strengthened Indra, favored by the gods. Chosen at dawn and brought at dusk, it surpassed in wealth those who had sacrificial grass. To win wealth let it partake of the treasure. Offer.
 
 ### Explanation
 
-Verses `28.12`–`28.22` give the eleven *anuyāja* (after-offering) *praiṣas* of the first Indra cycle, beginning with the *barhis* seat.
+The contrast between *vastor* and *prāktor* may refer to dawn and dusk. The second expression is uncertain.
 
 ## 28.14
 
 ### Meaning
 
-28.13. The divine Doors, firm in assembly and march, magnified Indra; together with the young calf and the boy, let them drive away the creeping, dusty *reṇukakāṭa* demon—for winning wealth and bestowing treasure, let them partake! Offer!
+28.13. The divine doors, firm when closed and on the march, strengthened Indra. With the young calf and the moving boy let them drive off the approaching Reṇukakāṭa. To win wealth let them partake of the treasure. Offer.
 
 ### Explanation
 
-The second *anuyāja* calls on the Divine Doors to repel *reṇukakāṭa* (an obscure hostile spirit associated with dust/barrenness) from child and calf.
+The division of *mīvatāpārvāṇam* is uncertain. The next word may be a name, here given as Reṇukakāṭa.
 
 ## 28.15
 
@@ -171,7 +171,7 @@ The third *anuyāja* celebrates Dawn and Night summoning Indra alongside the div
 
 ### Meaning
 
-28.15. The two loving goddesses, bestowers of wealth (*Joṣṭrī Vasudhitī*), magnified god Indra; one bore away evils and hostilities, and the other shall bring desirable wealth, teaching the sacrificer—for winning wealth and bestowing treasure, let them two partake! Offer!
+28.15. The two gracious goddesses, givers of wealth, strengthened the god Indra. One drove off evils and hostilities. May the other bring wealth. They give the sacrificer the things he desires. To win wealth let both partake of the treasure. Offer.
 
 ### Explanation
 
@@ -181,7 +181,7 @@ The fourth *anuyāja* pairs the dual goddesses *Joṣṭrī* in a protective and
 
 ### Meaning
 
-28.16. The two divine *Ūrjāhutī* (oblations of vigor), milch cows, magnified Indra with milk; one shall bring food-strength (*iṣam-ūrjam*), the other shared eating and drinking; apportioning the old with the new, they placed the new with the old—strengthening vigor, teaching desirable wealth to the sacrificer—for winning wealth and bestowing treasure, let them two partake! Offer!
+28.16. The two divine offerings of nourishment, like milch cows, strengthened Indra with milk. May one bring food and vigor, the other shared food and drink. Sharing the old with the new, they placed the new with the old. The two offerings foster vigor and give the sacrificer desirable wealth. To win wealth let both partake of the treasure. Offer.
 
 ### Explanation
 
@@ -191,7 +191,7 @@ The fifth *anuyāja* honors the twin *Ūrjāhutī* offerings as renewing the old
 
 ### Meaning
 
-28.17. The two divine *Hotṛ* gods magnified god Indra; slayers of the malicious, they brought desirable wealth, teaching the sacrificer—for winning wealth and bestowing treasure, let them two partake! Offer!
+28.17. The two divine Hotṛ priests strengthened the god Indra. Slayers of the malicious, they brought wealth and grant the sacrificer what he desires. To win wealth let both partake of the treasure. Offer.
 
 ### Explanation
 
@@ -261,7 +261,7 @@ This *sūktavāka* prose formula concludes the first cycle (`28.1`–`28.23`) fo
 
 ### Meaning
 
-28.24. May the *Hotṛ* sacrifice to the blazing one, great renown, well-kindled, worthy to be chosen—Agni as Indra Vayodhas ("Bestower of Vigor")—placing the *Gāyatrī* meter, vital power, and a three-year-old bull (*tryavi*) as vigor—let him partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.24. Let the Hotṛ worship Agni, kindling into flame, great in glory, well kindled and worthy of choice, Indra the giver of vigor. Let him bestow the Gāyatrī meter, power and an eighteen-month-old animal as vigor. May he taste the ghee. Hotṛ, offer.
 
 ### Explanation
 
@@ -281,7 +281,7 @@ The second *prayāja* of the *Indra Vayodhas* cycle pairs Tanūnapāt—describe
 
 ### Meaning
 
-28.26. May the *Hotṛ* sacrifice to the adorable, praised one, greatest slayer of Vṛtra, overpowering might to be praised with *Iḍā*-oblations—Soma as Indra Vayodhas—placing the *Anuṣṭubh* meter, vital power, and a five-year-old ox (*pañcāvi*) as vigor—let him partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.26. Let the Hotṛ worship Soma, worthy of praise and praised, greatest slayer of Vṛtra, the force worthy of praise with Iḍā offerings, Indra the giver of vigor. Let him bestow the Anuṣṭubh meter, power and an animal of two and a half years as vigor. May he taste the ghee. Hotṛ, offer.
 
 ### Explanation
 
@@ -301,7 +301,7 @@ The fourth *prayāja* pairs the *Barhis* station with *Bṛhatī* and a *trivats
 
 ### Meaning
 
-28.28. May the *Hotṛ* sacrifice to the wide-opening, easily traversed Doors, increasers of cosmic order (*ṛta*), the golden divine Doors—*Brahman* as Indra Vayodhas—placing the *Paṅkti* meter, vital power, and a four-year-old draft-ox (*turyavāh*) as vigor here—let them partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.28. Let the Hotṛ worship the golden divine doors, wide and easy to pass through, fostering order, and the Brahman priest, Indra the giver of vigor. Let him bestow here the Paṅkti meter, power and a draft animal of three and a half years as vigor. May they taste the ghee. Hotṛ, offer.
 
 ### Explanation
 
@@ -311,7 +311,7 @@ The fifth *prayāja* pairs the golden Divine Doors and *Brahman* with *Paṅkti*
 
 ### Meaning
 
-28.29. May the *Hotṛ* sacrifice to the two fair-adorned, fair-fashioned, lofty ones, both Night and Dawn (*Naktoṣāsā*), lovely to behold—the All as Indra Vayodhas—placing the *Triṣṭubh* meter, vital power, and a five-year-old bull (*paṣṭhavāh*) as vigor here—let them two partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.29. Let the Hotṛ worship both Night and Dawn, beautifully adorned, finely fashioned, lofty and lovely to see, and the All, Indra the giver of vigor. Let him bestow here the Triṣṭubh meter, power and a four-year-old draft animal as vigor. May both taste the ghee. Hotṛ, offer.
 
 ### Explanation
 
@@ -351,7 +351,7 @@ The ninth *prayāja* links Tvaṣṭṛ with *Dvipadā* and the *ukṣan* bull.
 
 ### Meaning
 
-28.33. May the *Hotṛ* sacrifice to Vanaspati, the preparer of a hundred powers, golden-leaved, rich in hymns, bearing the cord, controller—fortune (*bhaga*) as Indra Vayodhas—placing the *Kakubh* meter, vital power, and a barren cow (*vaśā vehat*) as vigor here—let him partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+28.33. Let the Hotṛ worship the lord of the forest, slaughterer of a hundred powers, golden-leaved, rich in hymns, the master who bears the tether, and Fortune, Indra the giver of vigor. Let him bestow here the Kakubh meter, power and a barren cow, a cow that has miscarried, as vigor. May he taste the ghee. Hotṛ, offer.
 
 ### Explanation
 

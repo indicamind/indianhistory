@@ -72,7 +72,7 @@ Accompanies the milking into the wooden milking-pails (and milking the she-goat 
 
 ### Meaning
 
-38.5. That inexhaustible breast of yours, comfort-bringing, treasure-giving, wealth-finding, freely bestowing, by which you nourish all choice blessings, O Sarasvatī—make that here for us to suck! Along the broad mid-region I follow!
+38.5. Sarasvatī, make that resting breast of yours ready here for us to suck. It brings joy, bestows treasures, finds wealth and gives freely. With it you nourish all that is desirable. I follow through the broad midair.
 
 ### Explanation
 
@@ -82,7 +82,7 @@ From *RV* 1.164.49, praising Sarasvatī's nourishing bounty as the milk is carri
 
 ### Meaning
 
-38.6. You are the *Gāyatra* meter; you are the *Triṣṭubh* meter! With Heaven and Earth I enclose you; with the mid-region I uphold you! O Indra and Aśvins, drink the *gharma* of bee-honey (*sāragha madhu*)! O Vasus, *yajaṭa vāṭ*! *Svāhā* to the ray of the Sun that wins rain (*vṛṣṭivani*)!
+38.6. You are the Gāyatrī meter. You are the Triṣṭubh meter. With heaven and earth I enclose you. With midair I support you. Indra and the Aśvins, drink the hot draught of the bees’ honey. Vasus, offer sacrifice. Vāṭ! Svāhā to the sun’s ray that wins rain.
 
 ### Explanation
 
@@ -162,11 +162,11 @@ Announces the successful acceptance of the *gharma* by the Aśvins and cosmic pa
 
 ### Meaning
 
-38.14. Swell for nourishment (*iṣ*)! Swell for vigor (*ūrj*)! Swell for priestly power (*brahman*)! Swell for royal power (*kṣatra*)! Swell for Heaven and Earth! You are *Dharma*, good *Dharma*! Uphold in us heroic energies, uphold *brahman*, uphold *kṣatra*, uphold the clan/people (*viś*)!
+38.14. Swell for food, swell for strength, swell for priestly power, swell for royal power, swell for heaven and earth. You are a support, a good support, harmless to us. Sustain heroic powers among us. Uphold priestly power. Uphold royal power. Hold the poison.
 
 ### Explanation
 
-Spoken over the remaining milk/curd in the *Mahāvīra*, praying that the *Gharma* (identified with *Dharma* itself) sustain material nourishment and the three orders of Vedic society (*brahman*, *kṣatra*, *viś*).
+The final word here is *viṣam*, “poison.” Reading *viśam*, “the people,” would complete a sequence of priests, rulers and people. The sense of *ameny* is uncertain.
 
 ## 38.16
 

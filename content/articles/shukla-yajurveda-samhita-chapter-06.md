@@ -42,11 +42,11 @@ Taking the wooden sword (*sphya*) to dig the pit (*avata*) for the *Yūpa* post 
 
 ### Meaning
 
-6.2. You are the leader (*agreṇī*), of easy access; upon the wealth of the *Unnetṛ* priests he shall mount you! May god Savitṛ anoint you with honey! You for the plants bearing good fruit! With your tip you have touched heaven, with your middle you have filled the intermediate space, with your base you have made the earth firm!
+6.2. You are the leader, easy of access for those who raise you. Take note of this one. He will stand upon you. May the god Savitṛ anoint you with honey. I take you for the plants that bear good fruit. With your tip you touched heaven, with your middle you filled the space between, with your base you made the earth firm.
 
 ### Explanation
 
-Anointing the wooden *caṣāla* (ring-top) and the *Yūpa* post with clarified butter ("honey") and placing wood-chips (*svaru*) and *darbha* grass beneath it, the priest praises the upright post as a cosmic axis uniting earth, atmosphere, and sky.
+The post unites earth and sky. The second phrase is difficult. This reading takes *vittāt* as an imperative, “take note,” and *unnetṝṇām* as referring to those lifting the post.
 
 ## 6.4
 
@@ -102,11 +102,11 @@ Holding the sacrificial goat near the *Yūpa* with a branch (*upākaraṇa*), th
 
 ### Meaning
 
-6.8. Wealthy ones (*revatīs*), take delight! O Bṛhaspati, uphold riches! With the noose of cosmic order (*ṛta*), O offering to the gods, I bind you—O fearless human one!
+6.8. Take pleasure, wealthy ones. Bṛhaspati, uphold our riches. Offering to the gods, I, a mortal, boldly fasten you with the noose of cosmic order.
 
 ### Explanation
 
-Placing the *raśanā* cord gently around the animal victim ("offering to the gods") and binding it to the *Yūpa*, the *Adhvaryu* declares the bond to be the cord of *ṛta* rather than mere human violence.
+The priest puts a cord around the animal. The final words *dharṣā mānuṣaḥ* are elliptical. Their reference to the speaker is tentative.
 
 ## 6.10
 
@@ -162,7 +162,7 @@ Fetching water for washing the animal after suffocation (*saṃjñapana* outside
 
 ### Meaning
 
-6.14. I purify your speech! I purify your breath! I purify your sight! I purify your hearing! I purify your navel! I purify your generative organ! I purify your anus! I purify your feet (*caritrān*)!
+6.14. I purify your speech. I purify your breath. I purify your sight. I purify your hearing. I purify your navel. I purify your penis. I purify your anus. I purify your feet.
 
 ### Explanation
 
@@ -222,7 +222,7 @@ Offering the *vasāhoma* (broth/fat libation drawn from the cooked flesh) to the
 
 ### Meaning
 
-6.20. May Indra's in-breath shine in every limb; Indra's up-breath is deposited in every limb! O god Tvaṣṭṛ, let much of yours come together—what is uniform/marked alike, let it become diverse-formed! To you going among the gods for help, let friends, mother, and father rejoice after you!
+6.20. May Indra’s breath shine in limb after limb. Indra’s upward breath is placed in limb after limb. Divine Tvaṣṭṛ, may much of what is yours come together with one mark, whatever takes different forms. As you go among the gods for help, let your friends, your mother and your fathers rejoice after you.
 
 ### Explanation
 
@@ -242,7 +242,7 @@ Pouring eleven *ājya* drops onto the *hṛdayaśūla* (the spit on which the vi
 
 ### Meaning
 
-6.22. Injure not the waters, injure not the plants! From every abode, O King Varuṇa, release us from that! What they call "inviolable cows" (*aghnyāḥ*), when we swear "by Varuṇa"—from that, O Varuṇa, release us! May the waters and plants be good friends to us; may they be bad friends to him who hates us and whom we hate!
+6.22. Do no harm to the waters or the plants. From every bond, King Varuṇa, release us. When they say “inviolable cows” and we swear “Varuṇa,” release us from that, Varuṇa. May the waters and plants be good friends to us and bad friends to him who hates us and whom we hate.
 
 ### Explanation
 
@@ -302,7 +302,7 @@ Drawing the *Nigrābhyā* waters (which are mixed with the Soma stalks during pr
 
 ### Meaning
 
-6.28. You are the drawer/plowman (*kārṣi*)! I lead you up from the imperishability of the ocean! The waters have united with the waters, the plants with the plants!
+6.28. You are the drawer. I draw you up so the ocean may never run dry. Waters have joined waters, plants have joined plants.
 
 ### Explanation
 
@@ -342,7 +342,7 @@ Holding the *Nigrābhyā* water cup, the *yajamāna* invokes the sacred waters t
 
 ### Meaning
 
-6.32. You for Indra accompanied by the Vasus and Rudras! You for Indra accompanied by the Ādityas! You for Indra, slayer of arrogance! You for the falcon (*śyena*), bearer of Soma! You for Agni, giver of thriving wealth!
+6.32. I take you for Indra with the Vasus and Rudras. For Indra with the Ādityas I take you. For Indra the destroyer of assailants I take you. For the falcon, bearer of Soma, I take you. For Agni who grants an increase of wealth I take you.
 
 ### Explanation
 
@@ -382,11 +382,11 @@ As the heavy pressing stones strike the *adhiṣavaṇa* wooden boards ("twin Bo
 
 ### Meaning
 
-6.36. Eastward, westward, northward, southward—from all sides let the quarters run unto you! O Mother (*Ambā*), rescue us; may we find our enemies (or, overcome foes)!
+6.36. East, west, north, south, from every side let the directions run to you. Mother, save us. May I find the foes.
 
 ### Explanation
 
-When the pressed Soma juice overflows or is strained through the woolen filter (*daśāpavitra*) into the *droṇakalaśa* trough, the priest invokes all cardinal directions and the maternal waters ("Mother") for protection and triumph.
+The last request is obscure. “Foes” is a tentative reading of *arīr*. The preceding call addresses the directions as they rush toward Soma.
 
 ## 6.38
 

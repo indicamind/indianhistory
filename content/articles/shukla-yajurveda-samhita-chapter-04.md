@@ -41,7 +41,7 @@ Upon entering the *devayajana* hall for the *Agniṣṭoma*, the *dīkṣita* un
 
 ### Meaning
 
-4.2. May the maternal Waters cleanse us; may the purifiers of clarified butter purify us with butter! For the goddesses carry away every defilement. Out from them I step upward, pure and cleansed! You are the body of consecration (*dīkṣā*) and ascetic heat (*tapas*); as such, auspicious and helpful, I put you on, nourishing a blessed complexion/caste!
+4.2. May the waters, our mothers, cleanse us. May those who purify with ghee purify us with ghee. The goddesses carry away every stain. I rise from them clean and purified. You are the body of consecration and austerity. I put you on, auspicious and helpful, to foster a healthy complexion.
 
 ### Explanation
 
@@ -101,7 +101,7 @@ These paired *āhuti* formulas dedicate mental faculties (intention, intelligenc
 
 ### Meaning
 
-4.8. Every mortal chooses the friendship of the guiding god; every man prays for riches—let him choose splendor for thriving! *Svāhā*!
+4.8. Let every mortal choose the friendship of the god who guides us. Everyone seeks wealth. Let him choose glory so that he may thrive. Svāhā.
 
 ### Explanation
 
@@ -131,7 +131,7 @@ The *dīkṣita* is girded with a triple *muñja*-grass cord (*mekhalā*), bound
 
 ### Meaning
 
-4.11. Prepare the *vrata* fast-milk! Agni is the *brahman* priest, Agni is the sacrifice, the sacrificial wood is fit for sacrifice. We meditate upon the divine thought, most gracious, for help, bestower of luster, bearer of the sacrifice—may it be well-forded under our control! May the gods born of mind, yoked by mind, possessing skill and insight, aid us, guard us—to them, *svāhā*!
+4.11. Prepare the vow offering. Agni is sacred power, Agni is the sacrifice. The tree is fit for sacrifice. For help we contemplate the divine thought, most gracious, bestowing radiance and bearing the sacrifice. May it give us an easy crossing and be in our power. May the gods born of mind, yoked by mind and endowed with skill and insight help us. May they guard us. To them, svāhā.
 
 ### Explanation
 
@@ -221,7 +221,7 @@ Addressing the red-brown, one-year-old *somakrayaṇī* heifer as she stands fac
 
 ### Meaning
 
-4.20. Let your mother approve of you, let your father, let your uterine brother, let your friend of the same herd! Go forth, O goddess, toward the god—for Indra, Soma! May Rudra turn you back safely; with Soma as your companion, return again!
+4.20. May your mother consent, and your father, your brother born of the same womb and your friend in the same herd. Goddess, come to the god Soma for Indra. May Rudra turn you back in safety. Come back with Soma for your companion.
 
 ### Explanation
 
@@ -231,7 +231,7 @@ Asking the heifer's bovine family to consent to her ceremonial role as the price
 
 ### Meaning
 
-4.21. You are *Vasvī* (mistress of wealth), you are *Aditi*, you are *Ādityā*, you are *Rudrā*, you are *Candrā*! May Bṛhaspati delight you in grace; I have loved/claimed you along with Rudra and the Vasus!
+4.21. You are Vasvī. You are Aditi. You are Ādityā, Rudrā and the lovely one. May Bṛhaspati keep you in favor. Rudra with the Vasus has desired you.
 
 ### Explanation
 
@@ -241,11 +241,11 @@ Inspecting the cow's seventh footprint (*saptama-pada*) as she walks eastward, t
 
 ### Meaning
 
-4.22. Upon the head of Aditi I pour clarified butter, on earth's place of divine worship; you are the footprint of Iḍā, rich in ghee—*svāhā*! Delight in us! In us is your kinship! In you are riches; in me are riches! May we never be parted from the thriving of wealth! *Toto rāyaḥ* (ever-increasing riches)!
+4.22. On the head of Aditi, on earth’s ground for worshipping the gods, I sprinkle you with ghee. You are Iḍā’s footprint, rich in ghee. Svāhā. Take delight among us. Your kin are among us. Riches are in you, riches in me. May we never be parted from growing wealth. From there come riches.
 
 ### Explanation
 
-Pouring a *juhū* oblation of ghee into the heifer's seventh footprint (*iḍāyāḥ padam*), the *Adhvaryu* sanctifies the soil where the exchange occurs, praying for unbroken prosperity and mutual kinship.
+The priest pours ghee into the cow’s footprint. The last phrase, *toto rāyaḥ*, is difficult. “From there come riches” is tentative.
 
 ## 4.24
 
@@ -261,7 +261,7 @@ The *yajamāna* exchanges a solemn gaze with the *somakrayaṇī* cow (who embod
 
 ### Meaning
 
-4.24. "This is your *Gāyatrī* portion"—so tell Soma for me! "This is your *Triṣṭubh* portion"—so tell Soma for me! "This is your *Jagatī* portion"—so tell Soma for me! "Go to the sovereignty of the meters' names"—so tell Soma for me! Ours are you; bright are your cups—let the discerners discern/measure you out!
+4.24. Tell Soma for me, “This is your Gāyatrī share.” Tell Soma for me, “This is your Triṣṭubh share.” Tell Soma for me, “This is your Jagatī share.” Tell Soma for me, “Go to sovereignty over the names of the meters.” You are ours. Bright is the part of you to be taken. Let those who discern sort you out.
 
 ### Explanation
 
@@ -281,7 +281,7 @@ Incorporating a *Sāvitrī* hymn (*cf. RV* 1.35 / *TS* 1.2.6) as he spreads the 
 
 ### Meaning
 
-4.26. Bright, I buy you with bright; gleaming, with gleaming; immortal, with immortal! Yours be the cow; ours be the gleaming treasures! You are the body of ascetic heat (*tapas*), the form/color of Prajāpati; with the highest animal you are bought—may I thrive with thousandfold thriving!
+4.26. Bright one, I buy you with brightness, gleaming one with what gleams, immortal one with the immortal. In the company of your cow, may your gleaming gifts be among us. You are the body of austerity, Prajāpati’s color. They buy you with the finest animal. May I foster a thousandfold increase.
 
 ### Explanation
 
@@ -331,7 +331,7 @@ Spreading the antelope skin on the Soma cart (or throne) and quoting a majestic 
 
 ### Meaning
 
-4.31. He stretched out the intermediate space over the forests; he placed speed in steeds, milk in cows, insight in hearts, Agni in the waters/settlements, Sūrya in heaven, and Soma upon the mountain rock!
+4.31. Varuṇa stretched out the middle realm over the forests. He put speed in horses, milk in cows, resolve in hearts, Agni in settlements, the sun in heaven and Soma in the rock.
 
 ### Explanation
 
@@ -351,7 +351,7 @@ As King Soma is lifted onto the Soma cart, the *Adhvaryu* bids him ascend to the
 
 ### Meaning
 
-4.33. Come hither, you two ruddy bullocks, yoke-bearers; be yoked, tearless, not slaying heroes, impellers of sacred prayer (*brahman*)! Go in well-being to the sacrificer's house!
+4.33. Come, you two ruddy bullocks who bear the yoke. Be yoked, free of tears, slaying no heroes, urged on by sacred speech. Go safely to the sacrificer’s home.
 
 ### Explanation
 

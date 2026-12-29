@@ -21,7 +21,7 @@ In this Sanskrit Wikisource edition, entry `22.1` provides the chapter heading (
 
 ### Meaning
 
-Adhyāya 22 (*Brahma Sūktam*): Mantras pertaining to the *Aśvamedha* (Horse Sacrifice).
+Chapter 22. The Brahma hymn and the formulas for the horse sacrifice.
 
 ### Explanation
 
@@ -71,7 +71,7 @@ This ritual dialogue takes place between the *Adhvaryu* and the *Brahman* priest
 
 ### Meaning
 
-22.5. For Prajāpati I sprinkle you, well-pleased; for Indra and Agni I sprinkle you, well-pleased; for Vāyu I sprinkle you, well-pleased; for all the gods I sprinkle you, well-pleased; for all beings I sprinkle you, well-pleased. Whoever seeks to slay the swift steed, him Varuṇa curses—away with the mortal, away with the dog!
+22.5. I sprinkle you as an offering dear to Prajāpati. I sprinkle you as one dear to Indra and Agni, to Vāyu, to the All-gods and to every god. Varuṇa curses whoever seeks to kill the steed. Away with the mortal, away with the dog!
 
 ### Explanation
 
@@ -121,7 +121,7 @@ This is the celebrated *Sāvitrī* (*Gāyatrī*) mantra (*RV* 3.62.10), recited 
 
 ### Meaning
 
-22.10. I invoke the golden-handed Savitṛ for aid; he knows the highest station of the gods.
+22.10. I call on golden-handed Savitṛ for help. He knows the place among the gods.
 
 ### Explanation
 
@@ -211,7 +211,7 @@ Adapted from *RV* 9.110.3, this verse addresses Soma Pavamāna as cosmic generat
 
 ### Meaning
 
-22.19. Vast through your mother, mighty through your father, you are *aśva* (steed), *haya* (charger), *atya* (courser), *maya* (swift one), *arvan* (racer), *sapti* (fleet one), *vājin* (strong runner), *vṛṣan* (stallion), *nṛmaṇas* (manly-minded); *Yayu* ("Swift Goer") is your name, *Śiśu* ("Young One") is your name—follow the flight-path of the Ādityas! O gods, guardians of the quarters, protect for the gods this horse sprinkled for the sacrifice! Here is delight; here let him delight! Here is firmness; here is self-firmness! *Svāhā*!
+22.19. Far-reaching through your mother, mighty through your father, you are horse, charger, courser, delight, steed, swift runner, prizewinner, stallion, mindful of men. Your name is Yayu, the goer. Your name is Śiśu, the young one. Follow the flight of the Ādityas. Gods who guard the quarters, protect for the gods this horse sprinkled for sacrifice. Here is delight. Let him delight here. Here is firmness. Here he stands firm on his own. Svāhā!
 
 ### Explanation
 
@@ -241,7 +241,7 @@ Adapted from *RV* 5.50.1 (addressed to *Netṛ* / Savitṛ), this verse links di
 
 ### Meaning
 
-22.22. O Brahman (or, in the sacred priesthood), may the *Brāhmaṇa* be born endowed with sacred splendor (*brahmavarcasin*); in the kingdom may the *Rājanya* (warrior-prince) be born a hero, skilled with the arrow, piercing through foes, a great chariot-warrior (*mahāratha*); may the milch cow be rich in milk, the draft-ox strong to bear, the courser swift, the woman a fruitful keeper of the home (*puraṃdhi*), and the young man of this sacrificer victorious, riding in the chariot, eloquent in the assembly! Whenever we desire it, may Parjanya rain for us; may our fruit-bearing plants ripen; may acquisition and secure possession (*yogakṣema*) be arranged for us!
+22.22. O Brahman, may a Brahmin radiant with sacred learning be born. In the kingdom may a warrior of the ruling class be born, heroic, skilled with arrows, able to pierce right through, a great chariot fighter. May the cow give milk, the ox carry loads, the horse be swift and the woman resourceful. May this sacrificer have a heroic son, victorious on his chariot, a young man fit for the assembly. May Parjanya rain whenever we wish, may our plants ripen with fruit, and may we gain and keep what we need.
 
 ### Explanation
 
@@ -335,7 +335,7 @@ These fourteen oblations honor the fourteen lunar-solar and calendrical concepts
 
 ### Explanation
 
-This oblation names the twelve Vedic seasonal months (arranged in pairs for the six seasons) plus the thirteenth intercalary month (*Aṃhasaspati*).
+In the sequence of months the seventh name is difficult. The text reads *svāhāheṣāya* where the pairing with Ūrja suggests Iṣa. The later month names in parentheses give approximate correspondences. Aṃhasaspati stands outside the twelve.
 
 ## 22.33
 

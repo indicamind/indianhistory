@@ -52,11 +52,11 @@ Recited while placing the lotus leaf (*puṣkaraparṇa*) at the center of the a
 
 ### Meaning
 
-13.3. Sacred Truth (*brahman*) that was born first in the east—the longing seer (*Vena*) uncovered it from the shining boundary; he uncovered its foundational, highest abodes, the womb of the existent and of the non-existent!
+13.3. Vena revealed the sacred power born first in the east, from there, from the bright lights. He uncovered its deepest and its nearest stations, the womb of what exists and of what does not exist.
 
 ### Explanation
 
-Taken from *AV* / *TS*, this celebrated cosmogonic mantra accompanies the laying of the golden breastplate (*rukma*) upon the lotus leaf, linking the solar disk to primeval *brahman* at the dawn boundary (*sīman*) of being and non-being.
+The distribution of *sīm ataḥ* and *surucaḥ* in the first line is uncertain. The second *vi vaḥ* resumes the opening verb of uncovering.
 
 ## 13.5
 
@@ -112,7 +112,7 @@ The third *Sarpanāma* verse honors celestial, solar, and aquatic serpent-powers
 
 ### Meaning
 
-13.9. Put forth your might like a broad net; go like a mighty king with his elephant! Bending toward your eager net, you are an archer—pierce the *rakṣas*es with your hottest shafts!
+13.9. Spread your might like a broad net. Advance like a mighty king with his retinue. Hurrying after the swift net, you are an archer. Pierce the demons with your hottest flames.
 
 ### Explanation
 
@@ -232,7 +232,7 @@ A sprig of living *dūrvā* grass (*dūrveṣṭakā*) is laid on the central *s
 
 ### Meaning
 
-13.21. You who spread out by a hundred and sprout up by a thousand—to such a goddess-brick (*devīṣṭakā*) of yours may we offer worship with oblation!
+13.21. You spread a hundredfold and sprout a thousandfold. To you, divine brick, may we offer worship with an oblation.
 
 ### Explanation
 
@@ -272,7 +272,7 @@ Recited while laying the *retahsik* ("seed-pouring") or *viśvajyotis* ("all-lig
 
 ### Meaning
 
-13.25. Madhu and Mādhava are the two spring seasons: you are the inner bond (*antaḥśleṣa*) of Agni! May heaven and earth be ordered, may waters and plants be ordered, may the fires separately bow to supremacy, united in vow! Those fires of one mind between heaven and earth, ordering these two spring seasons—like the gods around Indra let them enter together! With that deity sit firm in the manner of Aṅgiras!
+13.25. Madhu and Mādhava are the two months of spring. You are Agni’s inner bond. May heaven and earth fit together. May waters and plants fit together. May the fires each take their place. Homage to preeminence. May the fires of one mind and one vow between heaven and earth, fitting themselves to these two spring months, gather around them as the gods gather around Indra. With that deity sit firm together as Aṅgiras did.
 
 ### Explanation
 
@@ -302,7 +302,7 @@ The first verse of the celebrated *Madhumatī* triad (*RV* 1.90.6), recited whil
 
 ### Meaning
 
-13.28. Sweet be the night and the dawns; full of sweetness be the earthly dust/space; sweet be Heaven our Father!
+13.28. Sweet be the night and the dawns; full of sweetness be the earthly expanse; sweet be Heaven our Father!
 
 ### Explanation
 
@@ -322,7 +322,7 @@ From *RV* 1.90.8, completing the triad by blessing trees, sunlight, and cattle w
 
 ### Meaning
 
-13.30. Sit in the depth of the waters! Let not the sun scorch you, nor Agni Vaiśvānara! Look favorably upon unharmed offspring; may heavenly rain attend upon you!
+13.30. Sit in the depth of the waters! Let not the sun scorch you, nor Agni Vaiśvānara! Look favorably upon offspring with unbroken wings; may heavenly rain attend upon you!
 
 ### Explanation
 
@@ -402,7 +402,7 @@ From *RV* 8.75.2, repeating the chariot imagery as Agni assumes his ancient prie
 
 ### Meaning
 
-13.38. Straightly flow like rivers the streams of praise/milk, purified within by heart and mind! I gaze upon the streams of ghee—the golden reed (*hiraṇyaya vetasa*) in the midst of Agni!
+13.38. The voices flow together like rivers, purified within by heart and mind. I look upon the streams of ghee. A golden reed stands in the midst of Agni.
 
 ### Explanation
 
@@ -432,7 +432,7 @@ Celebrating the radiance of Agni and the gold chips placed upon the heads, the p
 
 ### Meaning
 
-13.41. Anoint the sun-born embryo with milk, the counterpart of a thousand, all-formed! Spare us with your heat, do not overpower us; being piled up, make us live a hundred years!
+13.41. Anoint the solar embryo with milk, the image of a thousand, bearing every form. Spare him your heat, harbor no ill will against him. As the altar rises, grant him a hundred years of life.
 
 ### Explanation
 
@@ -452,7 +452,7 @@ Addressing the horse's head (*aśva-śiras*), this verse praises the horse's myt
 
 ### Meaning
 
-13.43. The unfailing drop, ruddy, swift, Agni of foremost thought I praise with homages; arranging himself in due order by the seasons and joints, do not harm the cow, Aditi, *Virāj*!
+13.43. I praise with homage the unfailing drop, ruddy and swift, Agni, first in thought. Taking your place joint by joint, season by season, do no harm to the cow, Aditi, Virāj.
 
 ### Explanation
 
@@ -492,17 +492,17 @@ The famous *Sūrya-sūkta* verse (*RV* 1.115.1) honors the Sun as the cosmic *ā
 
 ### Meaning
 
-13.47. Do not harm this two-footed creature, O thousand-eyed one being piled for the sacrifice! Accept the wild man-ape (*mayu*) as sacrificial beast, O Agni; piling yourself with that, sit down in your own body! Let your scorching pain (*śuc*) seize the *mayu*; whom we hate, let your scorching pain seize him!
+13.47. Do not harm this two-footed creature, O thousand-eyed one being piled for the sacrifice! Accept the wild creature (*mayu*) as sacrificial beast, O Agni; piling yourself with that, sit down in your own body! Let your scorching pain (*śuc*) seize the *mayu*; whom we hate, let your scorching pain seize him!
 
 ### Explanation
 
-Here begins the substitution motif (*Śatapatha Brāhmaṇa* 7.5.2): to spare domestic beings, the destructive heat (*śuc*) of the sacrifice is ritually diverted onto a wild counterpart—here the *mayu* (wild primate/forest-man) in place of the domestic human (*dvipāda paśu*)—and onto the sacrificer's enemies.
+Agni is asked to spare the human victim and direct his heat against the *mayu* and the sacrificer’s enemies. The identity of the *mayu* is uncertain.
 
 ## 13.49
 
 ### Meaning
 
-13.48. Do not harm this single-hoofed creature, neighing, a swift steed among steeds! The wild *gaura* (gaur/wild ox) I assign to you; piling yourself with that, sit down in your own body! Let your scorching pain seize the *gaura*; whom we hate, let your scorching pain seize him!
+13.48. Do not harm this single-hoofed creature, neighing, a swift steed among steeds! The wild *gaura* (wild ox) I assign to you; piling yourself with that, sit down in your own body! Let your scorching pain seize the *gaura*; whom we hate, let your scorching pain seize him!
 
 ### Explanation
 
@@ -542,7 +542,7 @@ Celebrating the goat (*aja*) as Agni's firstborn companion by which gods and off
 
 ### Meaning
 
-13.52. O youngest one, protect the worshipful men of the giver, hear our songs; guard our offspring and ourselves!
+13.52. Youngest one, guard the giver’s men. Hear our songs. Protect the child in person.
 
 ### Explanation
 
@@ -556,7 +556,7 @@ From *RV* 8.84.3, a brief *gāyatrī* prayer asking Agni to protect the sacrific
 
 ### Explanation
 
-These twenty *yajus* formulas accompany the laying of the twenty *apasyā* (water-associated) bricks—fifteen named for cosmic forms of the waters and five for the classical Vedic meters (where *pāśrūna* in this Wikisource reading represents *paṅkti* / *pāṅktena*).
+The formulas set down the bricks in the waters, then with a succession of five meters. The final word *pāśrūna* is unclear. “Paṅkti” is supplied tentatively on the pattern of the meter lists.
 
 ## 13.55
 

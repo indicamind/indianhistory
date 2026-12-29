@@ -92,7 +92,7 @@ From *RV* 1.6.2, this continuation celebrates the yoking of Indra's steeds as th
 
 ### Meaning
 
-23.7. Whereas the swift wind went to the waters—Indra's dear body—O praiser, by this path bring the horse back again to us!
+23.7. When the wind went to the waters, Indra’s dear body, come, singer, and bring our horse back along that path.
 
 ### Explanation
 
@@ -152,7 +152,7 @@ The *Hotṛ* resolves the riddles in terms of sky, the *Aśvamedha* stallion ("g
 
 ### Meaning
 
-23.13. May Vāyu protect you with cooked offerings; the black-necked one with goats; the *nyagrodha* (banyan) with Soma-cups; the *śalmali* (silk-cotton tree) with growth. Here is that chariot-drawing stallion; on four feet he has come hither. May the black-spotted *Brahman* protect us! Homage to Agni!
+23.13. May Vāyu protect you with cooked offerings, the black-necked one with goats, the banyan with cups and the silk-cotton tree with growth. Here comes that chariot stallion on four feet. May the dark Brahman priest protect us. Homage to Agni!
 
 ### Explanation
 
@@ -212,11 +212,11 @@ After offering the three vital-breath oblations (*prāṇa*, *apāna*, *vyāna*)
 
 ### Meaning
 
-23.19. We invoke you, Lord of hosts (*Gaṇapati*) among the hosts; we invoke you, Lord of dear ones (*Priyapati*) among the dear ones; we invoke you, Lord of treasures (*Nidhipati*) among the treasures—O my wealth! I shall know/beget the womb-holder (*garbhadha*); you shall know/beget the womb-holder!
+23.19. We invoke you as lord of hosts among the hosts. We invoke you as lord of dear ones among the dear. We invoke you as lord of treasures among treasures. O my treasure, let me draw the impregnator here. May you drive the impregnator here.
 
 ### Explanation
 
-As the chief queen (*Mahiṣī*) lies down beside the horse beneath a linen garment (*adhivāsa*), the women recite this invocation (the famous *Gaṇānāṃ tvā* verse, here applied directly to the stallion as *Gaṇapati* and *garbhadha*, "impregnator of the womb").
+In this invocation the stallion bears the titles *gaṇapati* and *garbhadha*. The second suggests one who implants an embryo. The sense of the final verbs is uncertain. They are read here with *ā* as forms of *aj*, to drive or bring.
 
 ## 23.21
 
@@ -232,7 +232,7 @@ Covered by the ritual robe alongside the horse, the chief queen draws the stalli
 
 ### Meaning
 
-23.21. Place the rump/lower opening upward from the thighs; move the anointed member inward, O bull—that which is the life-enjoyment of women!
+23.21. Raise the thighs and set the anus down. O bull, move the anointed member in, the very delight of women’s lives.
 
 ### Explanation
 
@@ -302,21 +302,21 @@ The *Parivṛktā* and her attendants answer the *Udgātṛ* by reversing the gr
 
 ### Meaning
 
-23.28. When a stumpy, thick member enters her tight cleft (*aṃhubhedī*), her testicles/labia tremble like two *śakula* fish in a cow's hoofprint!
+23.28. When the short, thick thing entered her narrow cleft, her two sacs shook like a pair of śakula fish in a cow’s hoofprint.
 
 ### Explanation
 
-The *Hotṛ* priest directs this explicit simile to the *Pālāgalī* (fourth queen, daughter of the court courier/chamberlain).
+The word *muṣkau* normally denotes the testicles. The feminine possessive in this taunt makes the anatomical reference uncertain. The fish are imagined in water pooled in a hoofprint.
 
 ## 23.30
 
 ### Meaning
 
-23.29. When the gods entered the *lalāmagu* (spotted/penis) and *viṣṭīmin* (moist/womb), the woman is pointed out by her thighs, like the eyewitness of truth!
+23.29. When the gods came to the aid of the wet one with the marked cow, the woman was pointed out by her thigh, like an eyewitness to the truth.
 
 ### Explanation
 
-In this verse, spoken in response by the *Pālāgalī* or *Kṣattṛ*, physical intimacy is linked with visible, undeniable witness (*akṣibhū*).
+The terms *lalāmagu* and *viṣṭīmin* are obscure. The first may designate someone who has a cow marked on the forehead. The context suggests a sexual double meaning in the exchange.
 
 ## 23.31
 
@@ -412,7 +412,7 @@ From *RV* 10.131.2, this verse accompanies the start of the orderly carving of t
 
 ### Meaning
 
-23.39. Who cuts you? Who dissects you? Who prepares your limbs? Who, indeed, is your wise preparer (*śamitṛ*)?
+23.39. Who cuts you? Who carves you apart? Who prepares your limbs? Who is your skilled slaughterer?
 
 ### Explanation
 
@@ -422,7 +422,7 @@ Taken from *RV* 1.162.18–19 (adapted), this verse introduces the dissection fo
 
 ### Meaning
 
-23.40. Let the Seasons, season by season, as preparers dissect your joints; with the brilliance of the Year, let them quiet you with *śamī* acts!
+23.40. Let the seasons be your slaughterers. Each in its season, let them carve your joint. Let them prepare you by their labors, with the brilliance of the year.
 
 ### Explanation
 

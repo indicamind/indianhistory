@@ -10,7 +10,7 @@ chapter: 3
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "02964bd60f4efba03d31f6d2bb024fe6fb8028f410a40272aad2c0d6b42c8129"
+textSourceHash: "1bf1edd69ff363664028c4b38fa96019ff6135ad0d573320074ae8bb75b935dd"
 ---
 
 Adhyāya 3 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) compiles the core domestic and seasonal liturgies centered on the sacred household fires. It begins with *Agnyādhāna*—the formal establishment of the sacred fires (`3.1`–`3.8`)—moves to the morning and evening *Agnihotra* milk oblations (`3.9`–`3.10`), and presents the extensive *Agnyupasthāna* ("waiting upon the fires") prayers (`3.11`–`3.43`), which include the famous *Gāyatrī* mantra (`3.35`) and the householder's prayers upon departing on and returning from a journey. The final section (`3.44`–`3.63`) provides the mantras for the *Cāturmāsya* four-monthly seasonal sacrifices—specifically the *Varuṇapraghāsa*, the *Sākamedha* (featuring the *Pitṛyajña* and the *Tryambaka-homa* to Rudra, including *tryambakaṃ yajāmahe*), and the closing *Vaiśvadeva* tonsure rite.
@@ -21,7 +21,7 @@ In this Sanskrit Wikisource edition, entry `3.1` gives the Sanskrit chapter head
 
 ### Meaning
 
-Adhyāya 3: Establishment of the Sacred Fires (*Agnyādhāna*, `1`–`8`), Daily Fire Oblation (*Agnihotra*, `9`–`10`), Reverencing the Fire (*Agnyupasthāna*, `11`–`43`), and the Four-Monthly Seasonal Sacrifices (*Cāturmāsya*): *Varuṇapraghāsa* (`44`–`48`), *Sākamedha* (`49`–`61`), and *Vaiśvadeva* tonsure rite (`62`–`63`).
+Chapter 3. Establishing the fires (1–8), the Agnihotra (9–10), attending upon Agni (11 to perhaps 43) and the four-monthly sacrifices. These include the Varuṇapraghāsa (44–48), Sākamedha (49–61) and the shaving rite at the Vaiśvadeva (62–63).
 
 ### Explanation
 
@@ -91,7 +91,7 @@ Opening the famous three-verse *Sārparājñī* hymn (*RV* 10.189.1), this stanz
 
 ### Meaning
 
-3.7. Within the luminous sphere he moves, breathing out after his in-breath; the mighty buffalo has looked out across heaven!
+3.7. He moves within the luminous realms, breathing out after drawing breath. The mighty buffalo has surveyed heaven.
 
 ### Explanation
 
@@ -101,7 +101,7 @@ The second *Sārparājñī* verse (*RV* 10.189.2) contemplates vital breath (*pr
 
 ### Meaning
 
-3.8. Thirty abodes he rules over; speech (*vāc*) is directed toward the flying bird day by day at every dawn!
+3.8. He shines across thirty stations. At every dawn, day after day, speech is directed to the flying one.
 
 ### Explanation
 
@@ -181,7 +181,7 @@ From *RV* 4.7.1, this *jagatī* stanza recalls how the ancient seers Apnavāna a
 
 ### Meaning
 
-3.16. After his ancient radiance, the fearless ones milked the bright milk, the thousand-winning seer!
+3.16. Following his ancient radiance, the unabashed ones milked out the bright milk, the seer who wins a thousand.
 
 ### Explanation
 
@@ -301,7 +301,7 @@ Touching or saluting the cows or milk-offering in the *Agnyupasthāna*, the wors
 
 ### Meaning
 
-3.28. Make the Soma-offerer resounding/renowned, O Brahmaṇaspati, like Kakṣīvat, son of Uśij!
+3.28. Lord of prayer, make the Soma presser famous, Kakṣīvant the son of Uśij.
 
 ### Explanation
 
@@ -461,7 +461,7 @@ Closing the *Agnyupasthāna* and homecoming sequence, the householder welcomes h
 
 ### Meaning
 
-3.44 (*Varuṇapraghāsa*, `44`–`48`). We invoke the *Praghāsin* ("voracious/eating-together") Maruts, destroyers of foes, rejoicing together in the *karambha* porridge!
+3.44. Varuṇapraghāsa, 44–48. We invoke the great eaters and the Maruts, destroyers of foes, who share a taste for barley mash.
 
 ### Explanation
 
@@ -481,11 +481,11 @@ This celebrated confession and expiation formula (*avayajana*) is spoken during 
 
 ### Meaning
 
-3.46. Do not harm us here, O Indra, in battles with the gods, for there is indeed an appeasement (*avayās*) for you, O vigorous one! Even of the mighty bountiful one, the Maruts' hymn of praise, rich in oblations, greets the rushing stream!
+3.46. Indra, spare us here in battles with the gods. Mighty one, there is a way to appease you. Even the great and bountiful one is praised, O Maruts, by the song of the man who offers, a song that turns away harm.
 
 ### Explanation
 
-Taken from *RV* 1.173.12, this *triṣṭubh* verse appeases Indra's wrath alongside the Maruts, assuring him that proper propitiation (*avayās*) has been offered.
+The plea at the opening has no explicit verb. The senses of *avayāḥ* and *yavyā* and the relation of the phrases in the second line are uncertain.
 
 ## 3.48
 
@@ -501,7 +501,7 @@ At the close of the *Varuṇapraghāsa* (prior to the *avabhṛtha* bath), the p
 
 ### Meaning
 
-3.48. O *Avabhṛtha* bath, gently gliding one, gliding down you are gently gliding! With the gods I have expiated sin committed against the gods, with mortals sin committed against mortals. O God, protect us from injury by the *pururāvan* (the howling/harmful one)!
+3.48. O final bath, you who plunge down, you flow downward and plunge down. With the gods may I clear away guilt incurred against the gods, with mortals the guilt incurred against mortals. O god, protect us from the harm of the loud roarer.
 
 ### Explanation
 
@@ -531,7 +531,7 @@ This candid formula expresses the *do ut des* ("I give so that you may give") re
 
 ### Meaning
 
-3.51. They have eaten, they have rejoiced, the dear ones have shaken off [dust/sorrow]; the self-luminous sages have praised with settled thought. Now yoke, O Indra, your two bay steeds!
+3.51. They have eaten, they have rejoiced. The dear ones shook themselves off. The sages, bright with their own light, sang praise with settled thought. Now yoke your two bay horses, Indra.
 
 ### Explanation
 
@@ -581,7 +581,7 @@ From *RV* 10.57.5, this verse petitions the ancestors themselves to release the 
 
 ### Meaning
 
-3.56. O Soma, within your ordinance, bearing our mind within our bodies, may we be blessed with offspring!
+3.56. Soma, may we who carry our minds in our bodies and have children keep company with you under your rule.
 
 ### Explanation
 
@@ -601,7 +601,7 @@ Introducing the *Tryambaka-homa* at the end of *Sākamedha* (performed at a cros
 
 ### Meaning
 
-3.58. We pray down (i.e., propitiate and avert) Rudra, we pray down the god Tryambaka—that he may make us wealthier, that he may make us better/more prosperous, that he may make us resolute in action!
+3.58. We entreat Rudra now, we entreat the god Tryambaka, that he may make us wealthier, that he may make us better off, that he may settle us securely.
 
 ### Explanation
 
@@ -651,11 +651,11 @@ The closing verses (`3.62`–`3.63`) accompany the *Śunāsīrīya* or *Vaiśvad
 
 ### Meaning
 
-3.63. Auspicious (*śiva*) is your name; the axe/razor (*svadhiti*) is your father; homage be to you—do not injure me! I shave/cut for food, for progeny, for thriving wealth, for good offspring, for heroic strength!
+3.63. Auspicious is your name. The blade is your father. Homage to you. Do me no harm. I turn the blade for life and food, for procreation, for an increase of wealth, for good offspring and heroic strength.
 
 ### Explanation
 
-Concluding Adhyāya 3, the sacrificer addresses the razor with soothing reverence—calling it *śiva* ("gentle/auspicious") and son of the ritual axe—so that the ceremonial shaving brings vigor, progeny, and abundance without nicking or harm.
+The closing formula accompanies shaving. The first word after *vartayāmi* appears in a shortened form. “For life” is a tentative reading.
 
 ## Sources
 

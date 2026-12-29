@@ -10,7 +10,7 @@ chapter: 7
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "d2cda2251955af5d87a2c9b1a5b8d759bce61c0d48556e443a14f3807ee37d86"
+textSourceHash: "35df481cfed1cad9d7ecc934df130238d26042eed0f21e1a899d78a7456b1e59"
 ---
 
 Adhyāya 7 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) presents the Soma-cup drawing (*graha-grahaṇa*) formulas for the first two pressings of the *Agniṣṭoma* Soma sacrifice: the *Prātaḥsavana* (Morning Pressing) and the *Mādhyandinasavana* (Midday Pressing), ending with the distribution of sacrificial gifts (*dakṣiṇā*). The morning sequence moves through the *Upāṃśu*, *Antaryāma*, *Aindravāyava*, *Maitrāvaruṇa*, *Āśvina*, *Śukra*, *Manthin* (paired with the expulsion of the Asura-priests Śaṇḍa and Marka), *Āgrayaṇa*, *Ukthya*, and *Dhruva* cups, followed by the twelve seasonal *Ṛtugrahas* and the dual-deity cups. The midday sequence draws the *Marutvatīya* and *Māhendra* cups for Indra, celebrates the risen Sun (*Sūrya*), and closes with the *dakṣiṇā* offerings to the officiating priests.
@@ -31,7 +31,7 @@ This Sanskrit editorial heading outlines the seventh *adhyāya*, spanning the Mo
 
 ### Meaning
 
-7.1. Flow purely for the Lord of Speech (*Vācaspati*), O bull, purified by the hands from the two stalks! Flow purely as a god for the gods whose portion you are!
+7.1. Flow clear for the lord of speech, purified by hands from the bull’s two shoots. As a god, flow clear for the gods whose share you are.
 
 ### Explanation
 
@@ -51,7 +51,7 @@ Offering the *Upāṃśu* libation silently or in a low murmur into the *Āhavan
 
 ### Meaning
 
-7.3. Well-formed are you for all divine and earthly vital faculties (*indriyas*); may Mind partake of you—*svāhā* to you, O well-being Sūrya! You for the ray-drinking (*Marīcipa*) gods! O god-eater, him whom I praise—that is truth; struck by the upward-floating fragment is so-and-so, *phaṭ*! You for *prāṇa* (in-breath); you for *vyāna* (diffused breath)!
+7.3. You have been made our own for every power of heaven and earth. May the mind reach you. Svāhā. I take you, bringer of good fortune, for the sun. I take you for the gods who drink the rays. Devourer of gods, let that for which I invoke you come true. The fragment floating above has struck that man dead. Phaṭ! I take you for the inward breath, for the diffused breath.
 
 ### Explanation
 
@@ -81,7 +81,7 @@ Depositing the *Antaryāma* cup upon the earthen mound (*khara*), the priest sym
 
 ### Meaning
 
-7.6. Well-formed are you for all divine and earthly vital faculties; may Mind partake of you—*svāhā* to you, O well-being Sūrya! You for the ray-drinking (*Marīcipa*) gods! You for *udāna* (up-breath)!
+7.6. You have been made our own for every power of heaven and earth. May the mind reach you. Svāhā. I take you, bringer of good fortune, for the sun. I take you for the gods who drink the rays. I take you for the upward breath.
 
 ### Explanation
 
@@ -151,11 +151,11 @@ Quoting *RV* 1.22.3, the *Adhvaryu* draws the third *dvidevatya* cup—the *Āś
 
 ### Meaning
 
-7.12. Him, as of old, as aforetime, in every way, now—the preeminence sitting on the *barhis* grass, finder of heaven—the opposing force to milk the roaring, swift, victorious one, in whom you grow! Drawn with a support are you—you for Śaṇḍa! This is your birthplace; guard heroism! Wiped away is Śaṇḍa! May the gods who drink the bright draught (*śukrapāḥ*) lead you forward! Unassailable are you!
+7.12. As of old, as before, in every way, just so, you milk him, the foremost, seated on the sacred grass, the finder of heaven, the strong one facing us, roaring, swift and victorious, among those in whom you grow. You have been drawn with a support. I take you for Śaṇḍa. This is your place. Guard heroic strength. Śaṇḍa has been wiped away. May the gods who drink the bright draught lead you forward. You are inviolable.
 
 ### Explanation
 
-Drawing the *Śukra* ("Bright/Pure") Soma cup—paired symbolically with the eye and the sun—the *Adhvaryu* first utters the *Śaṇḍa* formula (recalling the Vedic myth in which the Asura priest Śaṇḍa had to be lured away and then "wiped off" / expelled so the bright-drinking gods could receive the pure Soma).
+The opening verse is difficult, particularly *vṛjanaṃ* and the reference of “among those.” The priest draws the Śukra cup of Soma and then wipes away Śaṇḍa.
 
 ## 7.15
 
@@ -191,7 +191,7 @@ Offering the libation into the *Āhavanīya* fire (and matching the *Āgnīdhra*
 
 ### Meaning
 
-7.16. This Seer (*Vena*) urged on those bearing dappled wombs, wrapped in light, in the measuring-out of the sky; him, in the confluence of the waters, the sages lick with their thoughts like a newborn calf of the sun! Drawn with a support are you—you for Marka!
+7.16. This Vena urges on the offspring of the speckled one, wrapped in light as in a birth membrane, as the expanse is measured out. Where the waters and the sun meet, the sages lick him with their thoughts like a newborn calf. You have been drawn with a support. I take you for Marka.
 
 ### Explanation
 
@@ -201,11 +201,11 @@ Opening the *Manthin* ("Stirred," mixed with roasted barley meal *saktu*) cup—
 
 ### Meaning
 
-7.17. Like thought in invocations, in whom you two, swift-running, win the sharp inspiration with skill—who with arrow-shafts, mighty in manhood, mingled the direction in his hand! This is your birthplace; guard offspring! Wiped away is Marka! May the gods who drink the stirred draught (*manthipāḥ*) lead you forward! Unassailable are you!
+7.17. In those invocations you two, running, win by skill the inspiration sharp as thought. With shafts the man of great strength mixed a portion of this in his hand. This is your place. Guard the offspring. Marka is wiped away. May the gods who drink the Manthin lead you forward. You are inviolable.
 
 ### Explanation
 
-Quoting *RV* 10.61.3 (adapted), the priest wipes away Marka (*apamṛṣṭo markaḥ*), dedicates the cup to the *Manthipa* deities, and prays for the protection of progeny.
+The opening echoes Ṛgveda 10.61.3. The construction of the second line and the sense of *śaryābhiḥ* are uncertain. The formula accompanies the wiping away of Marka.
 
 ## 7.20
 
@@ -271,7 +271,7 @@ Six formulaic drawings (or *vipruḍ-dhoma* / *ukthya* distributions depending o
 
 ### Meaning
 
-7.24. Head of heaven, steward/hub of earth, Vaiśvānara Agni born in cosmic order (*ṛta*)—the sage, the sovereign, the guest of peoples, a vessel in their mouth the gods generated!
+7.24. The gods brought forth Agni Vaiśvānara, head of heaven, traveler of earth, born in cosmic order, the poet, sovereign and guest of peoples, a vessel at the mouth.
 
 ### Explanation
 
@@ -291,7 +291,7 @@ Drawing the *Dhruva* cup (which remains unoffered until the end of the third pre
 
 ### Meaning
 
-7.26. Whatever drop (*drapsa*) of yours spills, whatever stalk (*aṃśu*) slips from the pressing-stone, from the lap of the two bowls (*dhiṣaṇā*), or from the *Adhvaryu*'s strainer—that I offer to you with the mind, consecrated with *vaṣaṭ*, *svāhā*! You are the ascending step of the gods!
+7.26. Whatever drop of yours spills, whatever shoot is dislodged by the stone from the lap of the two bowls, whatever falls from the Adhvaryu or from the filter, I offer that to you in thought with the call of vaṣaṭ. Svāhā. You are the gods’ upward step.
 
 ### Explanation
 
@@ -541,7 +541,7 @@ This editorial note cites the parallel *Śāṅkhāyana Śrautasūtra* rule gove
 
 ### Meaning
 
-Editorial citation: "With *agnaye tvā* one accepts gold (27); with *rudrāya tvā* a cow; with *bṛhaspataye tvā* a garment; with *yamāya tvā* a horse (28); with *ko 'dāt* anything else (29)" — *Kātyāyana Śrautasūtra* 10.2.32.
+The two accept gold with “You for Agni” (27), a cow with “You for Rudra,” a garment with “You for Bṛhaspati,” a horse with “You for Yama” (28) and anything else with “Who gave?” (29). The editor cites Kātyāyana Śrautasūtra 10.2.32.
 
 ### Explanation
 
@@ -561,9 +561,7 @@ Continuing a Purāṇic commentary note in the Wikisource edition, this half-ver
 
 ### Meaning
 
-Editorial quotation (*Skanda Purāṇa* 6.36.10): "...thinking of whatever maiden, he without doubt obtains her."
-
-7.48. Who gave? To whom did he give? Desire (*Kāma*) gave; to Desire he gave! Desire is the giver; Desire is the receiver! O Desire, this is yours!
+“…he obtains without doubt the maiden he has in mind.” The editor cites Skanda Purāṇa 6.36.10.
 
 ### Explanation
 

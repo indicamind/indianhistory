@@ -82,7 +82,7 @@ Recited as the bones are lowered into the earth, asking Savitṛ to commit them 
 
 ### Meaning
 
-35.6. In Prajāpati as deity, in the water-bordered realm (*upodake loke*), I deposit you, O N.N. (*asau*); drive away our guilt/evil!
+35.6. I lay you down, so-and-so, in the god Prajāpati, in the realm beside the water. May our evil burn away.
 
 ### Explanation
 
@@ -122,7 +122,7 @@ Aligns the four quarters, rivers, waters, and atmosphere harmoniously around the
 
 ### Meaning
 
-35.10. Stony flows the river—hold fast together, stand up, cross over, O friends! Here let us leave behind those who are inauspicious; let us, auspicious ones, cross over to bounties (*vājān*)!
+35.10. The stony river flows. Hold fast together, rise and cross, friends. Let us leave here those who brought ill fortune. May we cross over to good prizes.
 
 ### Explanation
 
@@ -152,7 +152,7 @@ A standard Vedic purification formula (also in `6.22`, `20.19`, `36.23`, `38.23`
 
 ### Meaning
 
-35.13. We lay hold of the bull, offspring of *Surabhi*, for well-being; like Indra among the gods, O carrier (*vahni*), become our bearer across!
+35.13. For our welfare we take hold of the draught ox, the offspring of Surabhi. As Indra did for the gods, be the bearer who takes us across.
 
 ### Explanation
 
@@ -182,7 +182,7 @@ From *RV* 10.18.4, spoken when the officiating priest places a stone or clod (*p
 
 ### Meaning
 
-35.16. O Agni, you purify our lifespans: send forth strength and nourishment for us; drive hostility far away!
+35.16. Agni, you purify our lives. Send us vigor and food. Drive misfortune far away.
 
 ### Explanation
 
@@ -232,7 +232,7 @@ Accompanies the *vapā* (caul-fat) offering to the ancestors in the *Pitṛyajñ
 
 ### Meaning
 
-35.21. Be soft and kindly (*syonā*) to us, O Earth, thornless, a sheltering resting-place; grant us broad protection! Drive away our guilt/evil!
+35.21. Earth, be gentle to us, free of thorns, a place to settle. Grant us ample shelter. May our evil burn away.
 
 ### Explanation
 

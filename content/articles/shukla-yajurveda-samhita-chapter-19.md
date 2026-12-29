@@ -11,7 +11,7 @@ chapter: 19
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "31503ac040e68492b96b0b2df93639b266f80611d1c0f5ffc7a5cdadb4cd5785"
+textSourceHash: "4ec6d68f87def1c16cde48b430fef2b73dc09fec28e7d7ccb5bdb1ebaf7f0ca5"
 ---
 
 Adhyāya 19 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) inaugurates the *Sautrāmaṇī* sacrifice—a restorative and healing *śrauta* rite dedicated to the Aśvins, Sarasvatī, and Indra Sutrāman ("Good Protector"). Its distinctive feature is the paired offering of milk-and-Soma libations alongside fermented grain-liquor (*surā* / *parisrut*), grounded in the myth of Indra's exhaustion and purification after slaying Namuci and drinking excess Soma. The chapter opens with the mixing, straining, and three-night fermentation of the *surā* ingredients, systematically equates every vessel and grain of the *Sautrāmaṇī* with the grand Soma ritual (*19.12–31*), presents a comprehensive *Pitṛyajña* liturgy honoring the ancestral *Pitṛs*, *Pitāmahas*, and *Prapitāmahas* (*19.36–70*), and concludes with the *Namuci* refrains and an anatomical hymn (*19.80–95*) in which the Aśvins, Sarasvatī, and Varuṇa weave and heal Indra's limbs.
@@ -62,7 +62,7 @@ Filtered through a hair-strainer (*vāla-pavitra*, "Vāyu's strainer") in opposi
 
 ### Meaning
 
-19.4. The Daughter of Sūrya purifies your overflowing Soma (*parisrut*) with an everlasting hair-strainer (*vāra*)!
+19.4. The daughter of the sun purifies your flowing Soma again and again with an unbroken filter of hair.
 
 ### Explanation
 
@@ -92,7 +92,7 @@ Combining *RV* 10.131.2 with the *graha*-drawing formula, the *Adhvaryu* draws t
 
 ### Meaning
 
-19.7. Separate indeed are your two god-appointed seats made—do not mingle together in the highest heaven! *Surā* are you, invigorating; this here is Soma—do not harm me as you enter your own seat!
+19.6 (second occurrence, in the place of 19.7). The gods have allotted you two separate seats. Do not mingle in the highest heaven. You are potent surā. This here is Soma. As you enter your own seat, do me no harm.
 
 ### Explanation
 
@@ -122,11 +122,11 @@ The *Adhvaryu* or sacrificer touches or gazes upon the six cups (three of milk, 
 
 ### Meaning
 
-19.10. She who guards both the tiger and the wolf against colic/strife (*viṣūcikā*), and the winged falcon and the lion—may she protect this man from distress (*aṃhas*)!
+19.10. Viṣūcikā guards both tiger and wolf, the winged falcon and the lion. May she protect this man from distress.
 
 ### Explanation
 
-Invoking the protective goddess/medicinal power of the *Sautrāmaṇī* that shields fierce predators—tiger, wolf, falcon, lion—to guard the sacrificer from digestive or mortal peril.
+The verse names Viṣūcikā as a female guardian. Its association with colic is difficult to reconcile with the action of guarding in this verse.
 
 ## 19.12
 
@@ -152,7 +152,7 @@ Here begins a systematic twenty-verse liturgical theology (*VS* 19.12–31) expl
 
 ### Meaning
 
-19.13. The young grass shoots (*śaṣpa*) are the form (*rūpa*) of the consecration (*dīkṣā*); the sprouted rice/barley (*tokman*) of the opening *Prāyaṇīya* rite; the roasted grains (*lājāḥ*) are the form of the Soma purchase; the Soma-shoots (*somāṃśavaḥ*) are honey!
+19.13. Young shoots stand for consecration and malted grains for the opening offering. Parched grains represent the purchase of Soma and honey represents the Soma stalks.
 
 ### Explanation
 
@@ -172,7 +172,7 @@ Continuing the ritual homology: *māsara*, *nagnahu*, and the three-night brewin
 
 ### Meaning
 
-19.15. Around the form of the purchased Soma the *parisrut* liquor is poured—the medicine milked by the Aśvins, belonging to Indra through Sarasvatī!
+19.15. The fermented liquor poured out stands for the purchased Soma. It is Indra’s remedy, milked for Indra by the Aśvins and Sarasvatī.
 
 ### Explanation
 
@@ -262,7 +262,9 @@ Completing the botanical-dairy correspondence between grains/fruits and the *Sau
 
 ### Meaning
 
-19.24. *"Ā śrāvaya"* is the *stotriyā* verse, the response (*pratyāśrāva*) is the *anurūpa*; *"Yaja"* is the form of the *dhāyyā* verse, and the *"Ye yajāmahe"* calls are the *pragātha*s! (Preceded in the source edition by a commentary note from *Vīramitrodaya Śrāddhaprakāśa* p. 141 counting the 17 syllables of the *yajña* calls as Viṣṇu.)
+19.24. The source first quotes Vīramitrodaya, Śrāddhaprakāśa, p. 141. “Om, make them hear” has four syllables, “Let it be heard” four, “Sacrifice” two, “We who sacrifice” five and “Vauṣaṭ” two. The sense is “May Viṣṇu, to whom the offering is made with these words, be gracious.”
+
+“Make them hear” represents the chant verses. The response represents the matching verse. “Sacrifice” stands for the inserted verse. The calls “We who sacrifice” are the paired stanzas.
 
 ### Explanation
 
@@ -292,11 +294,11 @@ Assigning the three daily pressings of the Soma day to the three deities of the 
 
 ### Meaning
 
-19.27. By the *Vāyavya* wooden vessels one obtains the *Vāyavya* cups; by the *sata* vessel the *Droṇakalaśa* trough; by the two *kumbhī* jars the two *ambhṛṇa* Soma vats when pressed; and by the *sthālī* pots one obtains the *sthālī* vessels!
+19.26 (second occurrence, in the place of 19.27). With the Vāyavya vessels one obtains the Vāyavya cups, with the sata vessel the Droṇakalaśa trough, with two jars the two Ambhṛṇa vats at the pressing and with the cooking pots the corresponding cooking pots.
 
 ### Explanation
 
-Equating the vessels of the *Sautrāmaṇī* with the classic Soma containers.
+The verse matches the vessels of the Sautrāmaṇī to those of the Soma sacrifice. The reading *satena* and the identification of the vessel are uncertain.
 
 ## 19.29
 
@@ -322,7 +324,7 @@ Tracing the closing sequence of an *iṣṭi*/Soma rite—*Iḍā*, *Sūktavāka
 
 ### Meaning
 
-19.30. By the vow (*vrata*) one obtains consecration (*dīkṣā*); by consecration one obtains priestly bounty (*dakṣiṇā*); by *dakṣiṇā* one obtains trust/faith (*śraddhā*); and by *śraddhā* Truth (*satya*) is obtained!
+19.30. Through the vow one gains consecration. Through consecration one gains the priestly fee. The fee wins trust. Through trust one reaches truth.
 
 ### Explanation
 
@@ -392,7 +394,7 @@ Here begins the extensive *Pitṛyajña* section of the *Sautrāmaṇī* (*VS* 1
 
 ### Meaning
 
-19.37. Let the Soma-loving Fathers purify me; let the Grandfathers purify me; let the Great-grandfathers purify me with the hundred-year purifier (*pavitra*)! Let the Soma-loving Grandfathers purify me, let the Great-grandfathers purify me—with the hundred-year purifier may I attain a full lifespan!
+19.36 (second occurrence, in the place of 19.37). May the fathers worthy of Soma purify me. May the grandfathers purify me. May the great-grandfathers purify me with the strainer that grants a hundred years. May the grandfathers worthy of Soma purify me. May the great-grandfathers purify me. With the strainer that grants a hundred years may I live out my whole life.
 
 ### Explanation
 
@@ -462,7 +464,7 @@ From *RV* 9.67.25, calling upon Savitṛ's twofold agency of cleansing (*pavitra
 
 ### Meaning
 
-19.44. The All-gods' purifying goddess has come, in whom are these many backs/bodies spread wide; rejoicing with her in common feasts, may we become lords of riches!
+19.44. The goddess who purifies, the goddess of all the gods, has come. In her are these many bodies with adorned backs. As we rejoice with her at our shared feasts, may we be masters of riches.
 
 ### Explanation
 
@@ -492,7 +494,7 @@ Balancing the previous verse: just as ancestors thrive in Yama's world, living k
 
 ### Meaning
 
-19.47. Two paths I have heard of—of the Fathers, and of the gods and mortals; by those two this whole moving world comes together, whatever lies between Father (Heaven) and Mother (Earth)!
+19.46 (second occurrence, in the place of 19.47). I have heard of two paths, that of the fathers and that of gods and mortals. By these two all that moves comes together, whatever lies between father and mother.
 
 ### Explanation
 
@@ -512,7 +514,7 @@ A fertility and continuity prayer asking Agni for self-preservation, descendants
 
 ### Meaning
 
-19.49. Let them rise up—the lower, the highest, and the middle Soma-loving Fathers! Those who, guileless (*avṛka*), knowing *ṛta*, have gone to the spirit-world (*asu*)—may those Fathers aid us at our calls!
+19.49. Let the lower fathers rise, let the higher rise, let those in the middle rise, all worthy of Soma. Harmless and knowing the order of things, they have gone to the life spirit. May those fathers help us when we call.
 
 ### Explanation
 
@@ -592,7 +594,7 @@ From *RV* 10.15.3, connecting the ancestors with Viṣṇu's cosmic stride and t
 
 ### Meaning
 
-19.57. Invited are the Soma-loving Fathers to their dear treasures on the *barhis*; let them come, let them hear here, let them speak for us, let them protect us!
+19.56 (second occurrence, in the place of 19.57). The fathers worthy of Soma are invited to these places dear to them on the sacrificial grass. Let them come here. Let them hear, speak for us and protect us.
 
 ### Explanation
 
@@ -692,7 +694,7 @@ From *RV* 10.15.12, confirming that Agni has delivered the fragrant *kavya* to t
 
 ### Meaning
 
-19.67. Those Fathers who are here and those who are not here, those whom we know and those whom we do not know—you know how many they are, O Jātavedas; with *svadhā* accept the well-made sacrifice!
+19.66 (second occurrence, in the place of 19.67). The fathers who are here and those who are absent, those we know and those we do not know, you know how many they are, Jātavedas. Accept this well-made sacrifice with its offerings of svadhā.
 
 ### Explanation
 
@@ -712,11 +714,11 @@ From *RV* 10.15.2, honoring ancestors across all generations and realms.
 
 ### Meaning
 
-19.69. And just as our ancient, former Fathers, O Agni, longing for *ṛta*, chanted hymns and shone forth radiance, splitting the earth, uncovering the ruddy cows/dawns!
+19.69. As our fathers long ago, the ancients eager for order, Agni, made the light shine as they recited their hymns and broke open the earth to uncover the ruddy ones.
 
 ### Explanation
 
-From *RV* 4.2.16, recalling the heroic ancient *ṛṣi*-ancestors who unlocked dawn and abundance through *ṛta*.
+The division of *śucīdayan* is uncertain. The verse leaves the identity of the ruddy ones implicit.
 
 ## 19.71
 
@@ -742,27 +744,27 @@ Here begins the *Namuci* / *Indra-śīrṣa* healing cycle (*VS* 19.71–79), gr
 
 ### Meaning
 
-19.72. King Soma, pressed as immortality (*amṛta*), cast off death along with the spent husks (*ṛjīṣa*)! By *ṛta*, truth (*satya*), vital faculty (*indriya*), the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.72. King Soma, pressed as immortality, left death behind with the spent stalks. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
-Introducing the famous *Sautrāmaṇī* refrain (*ṛtena satyam indriyaṃ...*), celebrating how pure Soma sheds mortality while its essence becomes Indra's *indriya*.
+The next eight verses describe acts of separation. Their refrain names the power of Indra in the drink. The construction of *vipānam* in this refrain is uncertain.
 
 ## 19.74
 
 ### Meaning
 
-19.73. The curlew (*kruṅ*) Aṅgirasa drank out the milk from the waters by insight (*dhī*)! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.73. By insight the curlew of the Aṅgirases drank the milk separately from the waters. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
-Alluding to the famous bird-sage (*krauñca* / curlew, which separates milk from watered milk), symbolizing discerning *dhī* that extracts pure *kṣīra* from *surā*/water.
+The bird separates milk from water by insight. Its identification as a curlew is tentative.
 
 ## 19.75
 
 ### Meaning
 
-19.74. The swan (*haṃsa*) seated in purity drank out Soma from the waters by sacred meter (*chandas*)! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.74. By the meter the goose dwelling in light drank Soma separately from the waters. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
@@ -772,7 +774,7 @@ Complementing the curlew, the *haṃsa* (swan/gander) separates pure Soma from w
 
 ### Meaning
 
-19.75. From food Prajāpati drank out the essence (*rasa*) of *parisrut*, royal power (*kṣatra*), milk, and Soma by sacred power (*brahman*)! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.75. Through sacred speech Prajāpati drank out of food the sap of fermented liquor, royal power, milk and Soma. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
@@ -782,7 +784,7 @@ Prajāpati's primeval discrimination separates the pure Soma-and-milk essence fr
 
 ### Meaning
 
-19.76. Seed leaves urine behind as vital power enters the womb; the embryo wrapped in caul leaves the *ulva* membrane at birth! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.76. The seed leaves urine behind as the vital force enters the womb. The embryo wrapped in the afterbirth sheds its membrane at birth. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
@@ -792,7 +794,7 @@ Using physiological embryology as a metaphor for ritual separation: just as seed
 
 ### Meaning
 
-19.77. Having beheld the two forms, Prajāpati separated truth and falsehood (*satyānṛte*); Prajāpati placed disbelief (*aśraddhā*) in falsehood and faith (*śraddhā*) in truth! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.77. Prajāpati saw the two forms and separated truth from falsehood. He put mistrust in falsehood and trust in truth. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
@@ -802,7 +804,7 @@ A foundational moral distinction: Prajāpati separates *satya* (anchored in *śr
 
 ### Meaning
 
-19.78. With the Veda, Prajāpati drank apart the two forms—pressed and unpressed (*sutāsutau*)! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.78. Through the Veda Prajāpati drank the two forms separately, the pressed and the unpressed. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
@@ -812,7 +814,7 @@ Through Vedic knowledge (*veda*), Prajāpati distills the pure pressed Soma (*su
 
 ### Meaning
 
-19.79. Having beheld the essence of *parisrut*, with the bright (*śukra*) Prajāpati drank out the bright, the milk, the Soma! By *ṛta*, truth, vital faculty, the bright draught of Soma—Indra's faculty is this immortal honeyed milk!
+19.79. Having seen the sap of the fermented liquor, Prajāpati drew off the bright milk, the Soma, with what is bright. Through cosmic order comes truth, through power the bright draught of the juice. This milk, this immortal honey, is Indra’s power.
 
 ### Explanation
 
@@ -832,7 +834,7 @@ Here begins the remarkable *Indra-rūpa* / anatomical-weaving hymn (*VS* 19.80�
 
 ### Meaning
 
-19.81. That immortal form of his the three deities (Aśvins, Sarasvatī, Varuṇa/Savitṛ), harmoniously sharing, established with mighty deeds: his body-hairs through young shoots (*śaṣpa*) and many sprouts (*tokman*), his skin and flesh through parched rice (*lājāḥ*)!
+19.81. Sharing their powers, three deities fashioned that immortal form of his. His hairs were like young shoots in their many forms, his skin like malted grains and his flesh like parched grains.
 
 ### Explanation
 
@@ -852,11 +854,11 @@ The *māsara* brew and *kārotara* filter-vessel supply Indra's bones and marrow
 
 ### Meaning
 
-19.83. Sarasvatī with mind, together with the Nāsatyas (Aśvins), weaves a lovely treasure, a handsome body: the red *rasa* by *parisrut*, the ferment *nagnahu* as the wise shuttle (*tasara*) and loom (*vema*)!
+19.83. With the Nāsatyas, Sarasvatī weaves in her mind a finely wrought treasure, a form lovely to behold. With fermented liquor she weaves the red sap. The nagnahu ferment is like a skillful weaver with shuttle and loom.
 
 ### Explanation
 
-Continuing the textile metaphor, *nagnahu* yeast acts as shuttle and loom weaving red vitality through the *parisrut*.
+The verse pairs the ingredients of the drink with the tools of the weaver. The syntax of the comparison in the last line is uncertain.
 
 ## 19.85
 
@@ -872,17 +874,17 @@ Contrasting pure milk-seed with expelled bodily impurities, securing physical di
 
 ### Meaning
 
-19.85. Indra Sutrāman with the heart generated truth (*satya*), Savitṛ with the sacrificial cake (*puroḍāśa*); Varuṇa, healing liver and lungs (*yakṛt-kloman*), does not injure the kidneys (*matasne*) and bile with the *Vāyavya* cups!
+19.85. Indra the good protector with the heart, Savitṛ with the sacrificial cake, brought forth truth. Varuṇa, healing liver and lung, does no injury to the flanks and bile with the Vāyavya vessels.
 
 ### Explanation
 
-Correlating internal organs—heart, liver, lungs, kidneys, and bile—with Savitṛ's cake and Varuṇa's healing *Vāyavya* vessels.
+The identification of *matasne* as the two flanks and the distribution of the organs among the deities are uncertain.
 
 ## 19.87
 
 ### Meaning
 
-19.86. The intestines (*āntrāṇi*) are like *sthālī* pots swelling with honey, the entrails (*gudāḥ*) like vessels, like an easy-milking cow; the spleen (*plīhā*) like a falcon's wing through mighty deeds, the throne (*āsandī*) the navel, the belly like a mother!
+19.86. The source introduces this verse with the words “Note on the intestine.” The intestines are cooking pots swelling with honey, the lower bowels vessels, like a cow easy to milk. By their powers the spleen is like a falcon’s feather. The seat is the navel and the belly like a mother.
 
 ### Explanation
 
@@ -892,21 +894,21 @@ Mapping abdominal organs—intestines, spleen, navel, and belly—onto ritual po
 
 ### Meaning
 
-19.87. The jar (*kumbha*) is the omentum/viscera (*vaniṣṭhu*), begetter by mighty deeds, wherein first the embryo was inside the womb; the manifest *plāśi* (organ/membrane), a hundred-streamed spring—like a *kumbhī* pot it milks *svadhā* for the Fathers!
+19.86 (second occurrence, in the place of 19.87). The jar is the entrails, the begetter through its powers, within which the embryo first lay in the womb. The distinct plāśi is a spring with a hundred streams. Like a pot it yields the fathers their portion of svadhā.
 
 ### Explanation
 
-Connecting the *kumbha* and *kumbhī* vessels with visceral nourishment and ancestral *svadhā*.
+The exact organs named *vaniṣṭhu* and *plāśi* are uncertain. The verse compares the body to vessels that supply the ancestral offering.
 
 ## 19.89
 
 ### Meaning
 
-19.88. The *Sadas* pavilion is his mouth, his head is the *sata* vessel, the hair-strainer (*pavitra*) is his tongue, O Aśvins, and Sarasvatī; his fundament is like the *capya* dish, the tail-whisk (*vāla*) is physician, the bladder (*vasti*) and member swift with ardor!
+19.88. The seat is his mouth, the sata vessel his head and the strainer his tongue. The Aśvins and Sarasvatī were there. His anus is like the capya dish. The tail hair is his healer. Like the bladder, the penis is vigorous with heat.
 
 ### Explanation
 
-Completing the body-to-sanctuary mapping with head, mouth, tongue, and lower organs.
+The readings of *sad*, *satena*, *capyam* and the words joining the Aśvins to Sarasvatī are uncertain. The comparisons continue to link the utensils with the body.
 
 ## 19.90
 
@@ -922,7 +924,7 @@ Moving to the sensory organs of the head: the Aśvins and goat sacrifice restore
 
 ### Meaning
 
-19.90. Like a sheep/ram in the nostril for vigor, the immortal path of breath (*prāṇa*) through the two *graha* cups; Sarasvatī with *upavāka* seeds begot the *vyāna* breath, and *badara* berries begot the nasal hairs!
+19.90. A sheep, like a ram in the nose, gives vigor. Through the two cups runs the immortal path of breath. With upavāka seeds Sarasvatī brought forth the breath that spreads through the body. With badara berries she brought forth the hairs of the nose, the sacrificial grass.
 
 ### Explanation
 
@@ -932,7 +934,7 @@ Through the ram victim, *upavāka* grains, and *badara* fruits, Sarasvatī resto
 
 ### Meaning
 
-19.91. The bull is Indra's form for strength (*bala*), immortal hearing (*śrotra*) in both ears through the two *graha* cups; barley grains are like the brow-hairs, and *karkandhu* berries were born as wild-bee honey from the mouth!
+19.91. The bull is Indra’s form for strength. With the two ears and the two cups comes immortal hearing. Barley is like the sacrificial grass, the hairs on the brow. The karkandhu berry was born from the mouth as honey made by bees.
 
 ### Explanation
 
@@ -942,7 +944,7 @@ Through the bull victim, barley, and *karkandhu* berries, Indra regains physical
 
 ### Meaning
 
-19.92. Upon the torso and lap like the wolf's fur, on the face the beard and mustache like the tiger's hair; on the head the hair like the lion's mane (*śikhā*) for glory and splendor—splendor (*tviṣi*) and vital faculties!
+19.92. On the body and in the lap, hair like a wolf’s. On the face, beard and mustache like a tiger’s hair. On the head, hair for fame and splendor, a crest like a lion’s mane, brilliance and powers.
 
 ### Explanation
 

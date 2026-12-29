@@ -141,7 +141,7 @@ Completing the pair (*RV* 7.38.8), this verse invites the *Vājins* to partake o
 
 ### Meaning
 
-21.12. Agni, well-kindled with fuel-sticks, worthy to be chosen: the *Gāyatrī* meter, vital power (*indriya*), and a three-year-old bull (*tryavi*) placed vigor (*vayas*) [in Indra].
+21.12. Agni, kindled with fuel, well alight and worthy of choice, the Gāyatrī meter, vital power and an eighteen-month-old bull calf together bestowed vigor.
 
 ### Explanation
 
@@ -161,11 +161,11 @@ The second *āprī* station invokes Tanūnapāt ("Son of Himself," an epithet of
 
 ### Meaning
 
-21.14. Agni to be praised with *iḍā*-oblations and Soma the immortal god: the *Anuṣṭubh* meter, vital power, and a five-year-old ox (*pañcāvi*) placed vigor [in him].
+21.14. Agni, worthy of praise with the Iḍā offerings, the immortal god Soma, the Anuṣṭubh meter, vital power and a bullock two and a half years old together bestowed vigor.
 
 ### Explanation
 
-Corresponding to the *Iḍa* station of *āprī* hymns, this verse pairs Agni and immortal Soma with the *Anuṣṭubh* meter and a five-year-old bull.
+*Pañcāvi* counts five half-years. The calf stands between the two-year-old and three-year-old animals in the sequence.
 
 ## 21.16
 
@@ -181,21 +181,21 @@ The *Barhis* station honors the sacred *kuśa* grass seat for the gods, pairing 
 
 ### Meaning
 
-21.16. The divine Doors, the great Quarters, and the god Brahmā Bṛhaspati: the *Paṅkti* meter, vital power, and a four-year-old draft-ox (*turyavāṭ*) placed vigor here.
+21.16. The divine Doors, the great quarters, Bṛhaspati the god who serves as Brahman priest, the Paṅkti meter, vital power and a draft ox three and a half years old together bestowed vigor here.
 
 ### Explanation
 
-The *Devīr Dvāraḥ* ("Divine Doors") station equates the sacrificial enclosure's doors with the spatial quarters and Bṛhaspati, joined to the *Paṅkti* meter and a four-year-old ox.
+The doors of the enclosure correspond to the quarters. The *turyavāh* ox has entered its fourth year.
 
 ## 21.18
 
 ### Meaning
 
-21.17. Dawn and Night (*Uṣāsā-Naktā*), youthful and fair-adorned, and all the immortal gods: the *Triṣṭubh* meter, vital power, and a five-year-old bull (*paṣṭhavāṭ*) placed vigor here.
+21.17. The two mighty, beautifully adorned Dawns, all the immortal gods, the Triṣṭubh meter, vital power and a four-year-old bull together bestowed vigor here.
 
 ### Explanation
 
-Addressing the dual Dawns (Dawn and Dusk) and the *Viśve Devāḥ*, this station links them with the *Triṣṭubh* meter and a mature five-year-old bull.
+The twin Dawns are dawn and dusk. The *paṣṭhavāh* is the oldest of the cattle named here by age.
 
 ## 21.19
 
@@ -231,7 +231,7 @@ Tvaṣṭṛ, divine fashioner of forms, and the dual deity Indrāgnī are linke
 
 ### Meaning
 
-21.21. Vanaspati the preparer (sacrificial post) and Savitṛ impelling fortune (*bhaga*): the *Kakubh* meter, vital power, and a barren cow (*vaśā vehat*) placed vigor here.
+21.21. Our slaughterer Vanaspati, Savitṛ who sets fortune in motion, the Kakubh meter, vital power and the barren cow that miscarried together bestowed vigor here.
 
 ### Explanation
 
@@ -391,11 +391,11 @@ The eighth *praiṣa* honors the two divine *Hotṛs* and mentions lead (*sīsa*
 
 ### Meaning
 
-21.37. May the *Hotṛ* sacrifice to the Three Goddesses as medicine; the threefold waters assume a golden form in Indra; Iḍā, Bhāratī, and Sarasvatī with speech, along with the Aśvins, milk great vital power for Indra: milk, *soma*, *parisrut*, clarified butter, and honey—let them partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+21.37. Let the Hotṛ worship the three goddesses as a remedy. The three are threefold, the golden form of the male organ in Indra. The Aśvins, Iḍā, Bhāratī and Sarasvatī with speech milk out great power for Indra, milk, Soma, fermented liquor, ghee and honey. Let them partake of the clarified butter. Offer, Hotṛ!
 
 ### Explanation
 
-The ninth *praiṣa* addresses the three goddesses (*Tisro Devīḥ*: Iḍā, Bhāratī, Sarasvatī), connecting the threefold waters with golden vitality (*hiraṇyayaṃ rūpam*) in Indra.
+These lines on Iḍā, Bhāratī and Sarasvatī have a difficult word division. Reading *paso* as the genitive of *pasas* gives a reference to Indra’s sexual potency. This reading is uncertain.
 
 ## 21.39
 
@@ -411,7 +411,7 @@ The tenth *praiṣa* invokes Tvaṣṭṛ as fashioner of strength, linking *sur
 
 ### Meaning
 
-21.39. May the *Hotṛ* sacrifice to Vanaspati, the preparer of a hundred powers, fierce as wrath, the king, the tiger; with homage the Aśvins and Sarasvatī the physician milk radiant fury (*bhāma*) and vital power for Indra: milk, *soma*, *parisrut*, clarified butter, and honey—let them partake of the *ājya*! O *Hotṛ*, recite the offering-verse!
+21.39. Let the Hotṛ worship Vanaspati the slaughterer of a hundred powers, terrible as wrath, the king, the tiger. In homage the Aśvins and Sarasvatī the healer milk out fury and power for Indra, milk, Soma, fermented liquor, ghee and honey. Let them partake of the clarified butter. Offer, Hotṛ!
 
 ### Explanation
 
@@ -451,31 +451,31 @@ This *praiṣa* accompanies the offering of the *surā-soma* cups (three cups fo
 
 ### Meaning
 
-21.43. May the *Hotṛ* sacrifice to the Aśvins; let them two eat today the fat drawn from the middle of the he-goat's oblation before enemies and before human seizure; let them eat now in the pasture of the unaging ones, spreading like meadow-grass, flowing sweetly, belonging to the *Śatarudriya*, tasted by Agni, rich in fat and suet, cut in portions from the flanks, the loins, the forelegs, the rump, and limb by limb—thus prepared, O Aśvins, enjoy the oblation! O *Hotṛ*, offer!
+21.43. Let the Hotṛ worship the Aśvins. May they both take today the fat drawn from the middle of the he-goat offering before enemies or human hands can seize it. At this meal may they eat the portions of the creatures of the open field, fed first on grass, dripping richly, belonging to the hundred Rudras, tasted by fire, clothed in fat. The cuts come from the flank, hip, pale flesh and haunch, limb by limb. Let the Aśvins enjoy the offering so prepared. Offer, Hotṛ!
 
 ### Explanation
 
-Verse `21.43` gives the *praiṣa* for the main *havis* (cooked flesh portions) of the he-goat offered to the Aśvins, using archaic anatomical terms for the apportioned cuts.
+This direction concerns the cooked portions of the he-goat for the Aśvins. The descriptions beginning with *ajrāṇām* are obscure. The identifications of the cuts called *śitāmataḥ* and *utsādataḥ* are tentative.
 
 ## 21.45
 
 ### Meaning
 
-21.44. May the *Hotṛ* sacrifice to Sarasvatī; may she partake today of the fat drawn from the middle of the ram's oblation before enemies and before human seizure; may she eat now in the pasture of the unaging ones, spreading like meadow-grass, flowing sweetly, belonging to the *Śatarudriya*, tasted by Agni, rich in fat and suet, cut in portions from the flanks, the loins, the forelegs, the rump, and limb by limb—thus prepared, may Sarasvatī enjoy the oblation! O *Hotṛ*, offer!
+21.44. Let the Hotṛ worship Sarasvatī. May she take today the fat drawn from the middle of the ram offering before enemies or human hands can seize it. At this meal may she eat the portions of the creatures of the open field, fed first on grass, dripping richly, belonging to the hundred Rudras, tasted by fire, clothed in fat. The cuts come from the flank, hip, pale flesh and haunch, limb by limb. Let Sarasvatī enjoy the offering so prepared. Offer, Hotṛ!
 
 ### Explanation
 
-Mirroring the preceding formula, this *praiṣa* directs the offering of the cooked portions of the ram (*meṣa*) to Sarasvatī.
+This direction concerns the cooked portions of the ram for Sarasvatī. The descriptions beginning with *ajrāṇām* are obscure. The identifications of the cuts called *śitāmataḥ* and *utsādataḥ* are tentative.
 
 ## 21.46
 
 ### Meaning
 
-21.45. May the *Hotṛ* sacrifice to Indra; may he partake today of the fat drawn from the middle of the bull's oblation before enemies and before human seizure; may he eat now in the pasture of the unaging ones, spreading like meadow-grass, flowing sweetly, belonging to the *Śatarudriya*, tasted by Agni, rich in fat and suet, cut in portions from the flanks, the loins, the forelegs, the rump, and limb by limb—thus prepared, may Indra enjoy the oblation! O *Hotṛ*, offer!
+21.45. Let the Hotṛ worship Indra. May he take today the fat drawn from the middle of the bull offering before enemies or human hands can seize it. At this meal may he eat the portions of the creatures of the open field, fed first on grass, dripping richly, belonging to the hundred Rudras, tasted by fire, clothed in fat. The cuts come from the flank, hip, pale flesh and haunch, limb by limb. Let Indra enjoy the offering so prepared. Offer, Hotṛ!
 
 ### Explanation
 
-Completing the triad of *havis* prompts, this formula offers the cooked portions of the bull (*ṛṣabha*) to Indra.
+This direction concerns the cooked portions of the bull for Indra. The descriptions beginning with *ajrāṇām* are obscure. The identifications of the cuts called *śitāmataḥ* and *utsādataḥ* are tentative.
 
 ## 21.47
 
@@ -621,7 +621,7 @@ Verses `21.59`–`21.61` form the closing *sūktavāka* prose formulas recited n
 
 ### Meaning
 
-21.60. Today god Vanaspati became of good approach with the he-goat for the Aśvins, the ram for Sarasvatī, and the bull for Indra; they cooked the fat-portions (*medas*), accepted them, waxed strong with the sacrificial cakes, and the Aśvins, Sarasvatī, and Indra Sutrāman drank the *surā-somas*.
+21.60. Today the god Vanaspati offered a good resting place for the he-goat for the Aśvins, the ram for Sarasvatī and the bull for Indra. The gods ate their fat and received the cooked portions. They grew strong with the cakes. The Aśvins, Sarasvatī and Indra the good protector drank the draughts of liquor and Soma.
 
 ### Explanation
 

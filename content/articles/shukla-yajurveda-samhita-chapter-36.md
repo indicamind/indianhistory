@@ -32,7 +32,7 @@ This Sanskrit editorial heading introduces the closing five-chapter block of the
 
 ### Meaning
 
-36.1. I take refuge in *Ṛc* as speech, I take refuge in *Yajus* as mind, I take refuge in *Sāman* as breath (*prāṇa*), I take refuge in sight and hearing; may speech, vigor, united strength, in-breath (*prāṇa*), and out-breath (*apāna*) abide in me!
+36.1. I turn to the Ṛc as speech, to the Yajus as mind, to the Sāman as breath. I turn to sight and hearing. In me are speech and vigor, might and strength, the breath drawn in and the breath let out.
 
 ### Explanation
 
@@ -42,7 +42,7 @@ Opening the *Pravargya* preliminary study (*avāntara-dīkṣā*), the student a
 
 ### Meaning
 
-36.2. Whatever gap or injury there may be in my eye, my heart, or my mind, may Bṛhaspati heal/restore that in me; may he who is Lord of the world be auspicious to us!
+36.2. May Bṛhaspati mend whatever gap there is in my eye, heart or mind, or whatever has been pierced through. May the lord of the world bring us well-being.
 
 ### Explanation
 
@@ -202,7 +202,7 @@ The celebrated *Śānti-pāṭha* of the *Yajurveda*, radiating tranquility thro
 
 ### Meaning
 
-36.18. O strong/firm one (*dṛte*), make me firm! With the eye of Mitra may all beings gaze upon me; with the eye of Mitra I gaze upon all beings; with the eye of Mitra let us gaze upon one another!
+36.18. Firm one, make me firm. May all beings look on me with the eye of a friend. I look on all beings with the eye of a friend. With the eye of a friend we look on one another.
 
 ### Explanation
 
@@ -262,7 +262,7 @@ Repeats the apotropaic water-and-herb blessing (cf. `35.12`) to seal the protect
 
 ### Meaning
 
-36.24. That bright eye appointed by the gods rising in the east—may we see for a hundred autumns, may we live for a hundred autumns, may we hear for a hundred autumns, may we speak clearly for a hundred autumns, may we remain unbroken/independent (*adīnāḥ*) for a hundred autumns, and even beyond a hundred autumns!
+36.24. That bright eye set in place by the gods has risen in the east. May we see for a hundred autumns, live for a hundred autumns, hear for a hundred autumns, speak out for a hundred autumns, stand undaunted for a hundred autumns and for more than a hundred autumns.
 
 ### Explanation
 

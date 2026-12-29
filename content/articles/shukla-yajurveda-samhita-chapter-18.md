@@ -11,7 +11,7 @@ chapter: 18
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "4fb228b90ea4487c47e2b8589896f78d389047269536bfd32920e6bb327c23f9"
+textSourceHash: "1ecbbd5407047324ab60371a1377a0d1c8cbd2b2c514afc05f52ec8f8fc02f4e"
 ---
 
 Adhyāya 18 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) brings the *Agnicayana* fire-altar liturgy to its radiant culmination. It opens with the famous *Vasordhārā* ("Stream of Wealth")—known in the Yajurvedic tradition as the *Camakam*—a continuous, unbroken pouring of clarified butter into the newly consecrated *Āhavanīya* accompanied by twenty-nine litanies praying that every faculty of mind, breath, body, moral virtue, grain, metal, deity, Soma cup, *stoma* number, and domestic animal prosper through the sacrifice. Following the *Vājaprasavīya* ("Impulsion of Vigor") food offerings, the *Rāṣṭrabhṛt* ("Kingdom-upholding") oblations to the six cosmic Gandharvas and their Apsarases, and the *Arka* and *Suparṇa* wing-hymns lifting the sacrificer's *iṣṭāpūrta* merit to heaven, the chapter closes with prayers for light across all four social orders and hymns to Indra and Agni Vaiśvānara.
@@ -72,7 +72,7 @@ This Sanskrit editorial heading introduces the eighteenth *adhyāya* of the *Vā
 
 ### Meaning
 
-18.1. May strength (*vāja*) for me, and impulsion (*prasava*) for me, and endeavor (*prayati*) for me, and spread/reach (*prasiti*) for me, and thought (*dhīti*) for me, and resolve (*kratu*) for me, and tone (*svara*) for me, and verse (*śloka*) for me, and fame/hearing (*śrava*) for me, and sacred revelation (*śruti*) for me, and light (*jyotis*) for me, and heaven (*svaḥ*) for me prosper through the sacrifice!
+18.1. Through sacrifice may all these prosper for me, strength and the impulse to act, effort and reach, thought and resolve, tone and verse, fame and what I hear, light and heaven.
 
 ### Explanation
 
@@ -102,7 +102,7 @@ The third litany prays for structural wholeness of the body—sinews, bones, joi
 
 ### Meaning
 
-18.4. May preeminence (*jyaiṣṭhya*) for me, and sovereignty (*ādhipatya*) for me, and ardor (*manyu*) for me, and brilliance (*bhāma*) for me, and force (*ama*) for me, and waters/depth (*ambhas*) for me, and greatness (*mahiman*) for me, and width (*variman*) for me, and expanse (*prathiman*) for me, and eminence (*varṣiman*) for me, and length (*drāghiman*) for me, and growth (*vṛddha*) for me, and increase (*vṛddhi*) for me prosper through the sacrifice!
+18.4. Through sacrifice may all these prosper for me, preeminence and lordship, ardor and brilliance, force and water, greatness and breadth, extent and height, length, what has grown and its increase.
 
 ### Explanation
 
@@ -112,7 +112,7 @@ The fourth litany invokes social leadership, heroic spirit, and multidimensional
 
 ### Meaning
 
-18.5. May truth (*satya*) for me, and trust/faith (*śraddhā*) for me, and movable wealth/world (*jagat*) for me, and riches (*dhana*) for me, and the all (*viśva*) for me, and festival/greatness (*mahas*) for me, and play (*krīḍā*) for me, and joy (*moda*) for me, and what is born (*jāta*) for me, and what is yet to be born (*janiṣyamāṇa*) for me, and well-spoken hymn (*sūkta*) for me, and well-done deed (*sukṛta*) for me prosper through the sacrifice!
+18.5. Through sacrifice may all these prosper for me, truth and trust, the moving world and wealth, the whole and its greatness, play and joy, what is born and what is yet to be born, a well-spoken hymn and a deed well done.
 
 ### Explanation
 
@@ -122,7 +122,7 @@ The fifth litany unites ethical foundation (*satya*, *śraddhā*), material abun
 
 ### Meaning
 
-18.6. May cosmic order (*ṛta*) for me, and immortality (*amṛta*) for me, and freedom from wasting disease (*ayakṣma*) for me, and health (*anāmaya*) for me, and medicine/life-force (*jīvātu*) for me, and longevity (*dīrghāyutva*) for me, and freedom from foes (*anamitra*) for me, and fearlessness (*abhaya*) for me, and ease (*sukha*) for me, and restful sleep (*śayana*) for me, and fair dawns (*sūṣāḥ*) for me, and fair days (*sudina*) for me prosper through the sacrifice!
+18.6. Through sacrifice may all these prosper for me, cosmic order and immortality, freedom from wasting disease and good health, the power of life and longevity, freedom from enemies and from fear, ease and sleep, fair dawns and fair days.
 
 ### Explanation
 
@@ -132,7 +132,7 @@ The sixth litany seeks *ṛta*, *amṛta*, health, peace without enemies, fearle
 
 ### Meaning
 
-18.7. May a controller (*yantṛ*) for me, and an upholder (*dhartṛ*) for me, and security (*kṣema*) for me, and steadfastness (*dhṛti*) for me, and the all (*viśva*) for me, and greatness (*mahas*) for me, and mutual understanding (*saṃvit*) for me, and knowledge (*jñātra*) for me, and impulsion (*sū*) for me, and generation (*prasū*) for me, and the plow (*sīra*) for me, and peaceful rest/union (*laya*) for me prosper through the sacrifice!
+18.7. Through sacrifice may all these prosper for me, a guide and a protector, security and steadfastness, the whole and its greatness, common understanding and knowledge, impulse and generation, the plow and rest.
 
 ### Explanation
 
@@ -142,7 +142,7 @@ The seventh litany balances governance, endurance, shared wisdom, procreation, a
 
 ### Meaning
 
-18.8. May peace (*śam*) for me, and delight (*mayas*) for me, and what is dear (*priya*) for me, and desire-fulfillment (*anukāma*) for me, and wish (*kāma*) for me, and gladness of heart (*saumanasa*) for me, and good fortune (*bhaga*) for me, and wealth (*draviṇa*) for me, and auspiciousness (*bhadra*) for me, and the better/higher good (*śreyas*) for me, and greater prosperity (*vasīyas*) for me, and renown (*yaśas*) for me prosper through the sacrifice!
+18.8. Through sacrifice may all these prosper for me, peace and delight, what I love and the fulfillment of desire, desire and gladness of heart, good fortune and wealth, good and higher good, greater prosperity and renown.
 
 ### Explanation
 
@@ -162,11 +162,11 @@ The ninth litany highlights communal hospitality (*sagdhi* and *sapīti*), dairy
 
 ### Meaning
 
-18.10. May wealth (*rayi*) for me, and riches (*rāyaḥ*) for me, and nourished thing (*puṣṭa*) for me, and nourishment (*puṣṭi*) for me, and pervasive power (*vibhu*) for me, and mastery (*prabhu*) for me, and fullness (*pūrṇa*) for me, and fuller fullness (*pūrṇatara*) for me, and unfailing grain/abundance (*akuyava* / *kuyava*) for me, and imperishability (*akṣita*) for me, and food (*anna*) for me, and freedom from hunger (*akṣut*) for me prosper through the sacrifice!
+18.10. Through sacrifice may all these prosper for me, wealth and riches, what thrives and what nourishes, pervasive power and mastery, fullness and greater fullness, even inferior grain and what never runs out, food and freedom from hunger.
 
 ### Explanation
 
-The tenth litany piles superlative upon superlative—fullness and fuller fullness, inexhaustible food, and freedom from famine or want.
+The text has *kuyavam*. Taken literally this suggests inferior grain. Its intended force in a prayer for plenty is uncertain.
 
 ## 18.16
 
@@ -182,7 +182,7 @@ The eleventh litany joins present and future attainment with safe roads, orderly
 
 ### Meaning
 
-18.12. May rice (*vrīhayaḥ*) for me, and barley (*yavāḥ*) for me, and black gram (*māṣāḥ*) for me, and sesame (*tilāḥ*) for me, and green gram (*mudgāḥ*) for me, and pulse/vetches (*khalvāḥ*) for me, and foxtail millet (*priyaṅgavaḥ*) for me, and panicum/fine millet (*aṇavaḥ*) for me, and barnyard millet (*śyāmākāḥ*) for me, and wild rice (*nīvārāḥ*) for me, and wheat (*godhūmāḥ*) for me, and lentils (*masūrāḥ*) for me prosper through the sacrifice!
+18.12. Through sacrifice may my rice, barley, black gram, sesame, green gram, khalva pulse, priyaṅgu millet, fine millet, barnyard millet, wild rice, wheat and lentils prosper.
 
 ### Explanation
 
@@ -192,7 +192,7 @@ The twelfth litany is a priceless botanical catalog of twelve cultivated and wil
 
 ### Meaning
 
-18.13. May stone (*aśman*) for me, and clay (*mṛttikā*) for me, and hills (*girayaḥ*) for me, and mountains (*parvatāḥ*) for me, and sand (*sikatāḥ*) for me, and forest trees (*vanaspatayaḥ*) for me, and gold (*hiraṇya*) for me, and copper/bronze (*ayas*) for me, and dark iron (*śyāma*) for me, and red metal/copper (*loha*) for me, and lead (*sīsa*) for me, and tin (*trapu*) for me prosper through the sacrifice!
+18.13. Through sacrifice may all these prosper for me, stone, clay, hills, mountains, sand, forest trees, gold, metal, dark metal, red metal, lead and tin.
 
 ### Explanation
 
@@ -322,7 +322,7 @@ The twenty-fifth litany chains multiples of four from 4 up to 48 (4–8, 8–12,
 
 ### Meaning
 
-18.26. May an eighteen-month steer (*tryavi*) and eighteen-month heifer (*tryavī*) for me, a two-year steer (*dityavāṭ*) and two-year heifer (*dityauhī*) for me, a two-and-a-half-year steer (*pañcāvi*) and heifer (*pañcāvī*) for me, a three-year steer (*trivatsa*) and heifer (*trivatsā*) for me, a four-year steer (*turyavāṭ*) and heifer (*turyauhī*) for me prosper through the sacrifice!
+18.26. Through sacrifice may my male and female calves of eighteen months prosper, my males and females of two years, of two and a half years, of three years and those in their fourth year.
 
 ### Explanation
 
@@ -332,7 +332,7 @@ The twenty-sixth litany prays for thriving young cattle in male and female pairs
 
 ### Meaning
 
-18.27. May a four-year bullock (*paṣṭhavāṭ*) and heifer (*paṣṭhauhī*) for me, a breeding bull (*ukṣan*) and barren/fatted cow (*vaśā*) for me, a mighty bull (*ṛṣabha*) and cow that miscarried/barren (*vehat*) for me, a draft-ox (*anaḍvān*) and milk-cow (*dhenu*) for me prosper through the sacrifice!
+18.27. Through sacrifice may my four-year-old bullock and heifer prosper, my breeding bull and barren cow, my bull and the cow that has miscarried, my draft ox and milk cow.
 
 ### Explanation
 
@@ -342,7 +342,7 @@ The twenty-seventh litany completes the *Vasordhārā* cattle inventory with mat
 
 ### Meaning
 
-18.28. To *Vāja* (Strength), *svāhā*! To *Prasava* (Impulsion), *svāhā*! To *Apija* (After-birth/Succession), *svāhā*! To *Kratu* (Resolve), *svāhā*! To *Vasu* (Wealth), *svāhā*! To *Aharpati* (Lord of Day), *svāhā*! To *Ahan* (Day), *svāhā*! To *Mugdha* (Bewildered/Infancy), *svāhā*! To *Mugdha Vainaṃśina* (Perishing/Transitory), *svāhā*! To *Vinaṃśin Āntyāyana* (Endmost Lineage), *svāhā*! To *Antya Bhauvana* (End of Being), *svāhā*! To *Bhuvanasya Pati* (Lord of Being), *svāhā*! To *Adhipati* (Overlord), *svāhā*! To *Prajāpati* (Lord of Creatures), *svāhā*! This is your sovereignty (*rāṭ*); for Mitra you are controller (*yantā*), controlling! For vigor, you; for rain, you; for overlordship of creatures, you!
+18.28. To Vāja, strength, svāhā. To Prasava, impulse, svāhā. To Apija, svāhā. To Kratu, resolve, svāhā. To Vasu, wealth, svāhā. To the lord of day, svāhā. To day, svāhā. To Mugdha, svāhā. To Mugdha Vainaṃśina, svāhā. To Vinaṃśin Āntyāyana, svāhā. To Antya Bhauvana, svāhā. To the lord of the world, svāhā. To the overlord, svāhā. To Prajāpati, svāhā. This is your sovereignty. You are a guide for Mitra, O guide. I take you for nourishment, for rain and for lordship over creatures.
 
 ### Explanation
 
@@ -352,7 +352,7 @@ Continuing the *Vasordhārā* with fourteen final *svāhā* libations (*Śatapat
 
 ### Meaning
 
-18.29. May lifespan (*āyus*) prosper through the sacrifice! May breath (*prāṇa*) prosper through the sacrifice! May sight (*cakṣus*) prosper through the sacrifice! May hearing (*śrotra*) prosper through the sacrifice! May speech (*vāc*) prosper through the sacrifice! May mind (*manas*) prosper through the sacrifice! May self (*ātman*) prosper through the sacrifice! May *Brahman* (priestly power/sacred truth) prosper through the sacrifice! May light (*jyotis*) prosper through the sacrifice! May heaven (*svaḥ*) prosper through the sacrifice! May the *Pṛṣṭha* chant prosper through the sacrifice! May the sacrifice (*yajña*) prosper through the sacrifice! And *Stoma*, and *Yajus*, and *Ṛc*, and *Sāman*, and *Bṛhat*, and *Rathantara*! We have gone to heaven (*svaḥ*), O gods; we have become immortal; we have become Prajāpati's children—*veṭ*, *svāhā*!
+18.29. May life prosper through sacrifice. May breath prosper through sacrifice. May sight prosper through sacrifice. May hearing prosper through sacrifice. May speech prosper through sacrifice. May mind prosper through sacrifice. May the self prosper through sacrifice. May the Brahman priest prosper through sacrifice. May light prosper through sacrifice. May heaven prosper through sacrifice. May the Pṛṣṭha chant prosper through sacrifice. May sacrifice prosper through sacrifice. And the stoma, the Yajus, the Ṛc, the Sāman, the Bṛhat and the Rathantara. Gods, we have reached heaven. We have become immortal. We have become Prajāpati’s children. Veṭ, svāhā!
 
 ### Explanation
 
@@ -412,7 +412,7 @@ Repeating the *Vājapati* declaration, placing strength before and within the sa
 
 ### Meaning
 
-18.35. I unite myself with the milk/sap of the earth; I unite myself with the waters and the herbs; as such may I win *Vāja*, O Agni!
+18.35. I unite myself with the milk of the earth. I unite myself with the waters and the plants. May I thus win strength, Agni.
 
 ### Explanation
 
@@ -432,7 +432,7 @@ Praying that all cosmic tiers and spatial directions overflow with nourishing *p
 
 ### Meaning
 
-18.37. At the impulsion of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with the guiding rein of Sarasvatī, controller of speech, I anoint/consecrate you with the universal sovereignty (*sāmrājya*) of Agni!
+18.37. At the urging of the god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with the guiding rein of Sarasvatī who governs speech, I anoint you with Agni’s sovereign power.
 
 ### Explanation
 
@@ -462,11 +462,11 @@ Second *Rāṣṭrabhṛt* pair: Sūrya as cosmic Gandharva and his solar rays a
 
 ### Meaning
 
-18.40. Candramas (the Moon), of the *Suṣumṇa* sun-ray, is the Gandharva; the Lunar Mansions (*Nakṣatrāṇi*) are his Apsarases, named "Luminous Ones" (*Bhekurayaḥ*)! May he protect this *brahman* and *kṣatra* of ours! To him, *svāhā*, *vāṭ*; to them, *svāhā*!
+18.40. The gracious moon, whose ray comes from the sun, is the Gandharva. The stars are his Apsarases, called the Bhekuris. May he protect this sacred power and royal power of ours. To him, svāhā, vāṭ. To them, svāhā.
 
 ### Explanation
 
-Third *Rāṣṭrabhṛt* pair: the Moon (*Candramas*, nourished by the *Suṣumṇa* solar ray) and the constellations (*Nakṣatras*).
+In the third pair the moon is the Gandharva and the stars are the Apsarases. The meaning of their name *Bhekurayaḥ* is uncertain.
 
 ## 18.46
 
@@ -502,7 +502,7 @@ Sixth *Rāṣṭrabhṛt* pair: Cosmic Mind (*Manas* / Prajāpati) paired with t
 
 ### Meaning
 
-18.44. As such, O Lord of Being, Prajāpati, whose houses are above and whose houses are here—grant great shelter (*mahi śarma*) to this *brahman* and to this *kṣatra*, *svāhā*!
+18.44. Lord of the world, Prajāpati, whose houses are above and whose are here, grant us great shelter for this sacred power and this royal power. Svāhā.
 
 ### Explanation
 
@@ -512,7 +512,7 @@ Concluding the *Rāṣṭrabhṛt* oblations with a direct plea to Prajāpati fo
 
 ### Meaning
 
-18.45. You are Ocean (*Samudra*), cloud-bearing, wet-gifted, source of peace and joy—blow toward me, *svāhā*! You are Wind-born (*Māruta*), troop of the Maruts, source of peace and joy—blow toward me, *svāhā*! You are Helper (*Avasyu*), generous/worshipful (*Duvasvān*), source of peace and joy—blow toward me, *svāhā*!
+18.45. You are the ocean, bearing clouds and giving moisture. Bring peace and delight as you blow toward me, svāhā. You belong to the Maruts, you are their troop. Bring peace and delight as you blow toward me, svāhā. You are helpful and generous. Bring peace and delight as you blow toward me, svāhā.
 
 ### Explanation
 
@@ -542,7 +542,7 @@ Repeating *VS* 13.23, drawing solar and pastoral radiance into the sacrifice.
 
 ### Meaning
 
-18.48. Bestow light (*ruc*) upon our *Brāhmaṇas*, make light in our *Rājanyas* (kings/warriors); bestow light upon *Vaiśyas* and *Śūdras*, and through your light bestow light upon me!
+18.48. Give us radiance among the Brahmins. Make us shine among kings. Give us radiance among the Vaiśyas and the Śūdras. With your radiance put radiance in me.
 
 ### Explanation
 
@@ -582,7 +582,7 @@ Here begins the *Agni-yojana* / *Suparṇa* ascent sequence (*VS* 18.51–67), y
 
 ### Meaning
 
-18.52. These two unaging, feathered wings of yours, O Agni, with which you beat off *rakṣas*es—with those two may we fly to the world of good deeds (*sukṛtām loka*), where the first-born ancient Seers have gone!
+18.52. Agni, these two ageless feathered wings are yours. With them you beat back demons. With them may we fly to the world of those who have done good, where the ancient seers, the firstborn, have gone.
 
 ### Explanation
 
@@ -642,7 +642,7 @@ Pronouncing *svaga* ("safe journey/fair offering") as the oblation reaches the g
 
 ### Meaning
 
-18.58. Whatever flowed together from intention (*ākūta*), or was gathered from heart (*hṛd*) or mind (*manas*) or eye (*cakṣus*)—go forward after that to the world of good deeds, where the first-born ancient Seers have gone!
+18.58. Whatever flowed together from intention or was gathered from the heart, the mind or the eye, follow it to the world of those who have done good, where the ancient seers, the firstborn, have gone.
 
 ### Explanation
 
@@ -672,7 +672,7 @@ Continuing the motif of *śevadhi* / *iṣṭāpūrta* recognition, calling the 
 
 ### Meaning
 
-18.61. Wake up, O Agni, keep watch yourself! Both offerings and pious gifts (*iṣṭāpūrta*) let this man and you unite! Upon this higher seat, O All-gods and sacrificers, sit down together!
+18.61. Wake up, Agni. Be watchful. You and this man together must unite the merit of sacrifices and the merit of good works. All you gods and sacrificers, sit down here in this higher gathering place.
 
 ### Explanation
 
@@ -712,7 +712,7 @@ Extending the *iṣṭāpūrta* inventory to charity, public works (*pūrta*, su
 
 ### Meaning
 
-18.65. Where unfailing streams of honey and of ghee flow—may Agni Vaiśvakarman place us/our merit in heaven among the gods!
+18.65. Where the streams of honey never fail, nor those of ghee, there in heaven among the gods may Agni Vaiśvakarman place it for us.
 
 ### Explanation
 
@@ -792,7 +792,7 @@ Here begins the closing *Vaiśvānara* sequence (*VS* 18.72–77). This *gāyatr
 
 ### Meaning
 
-18.73. Sought/asked in heaven, sought on earth, Agni has entered all the herbs! Sought with might, Agni Vaiśvānara—may he protect us from harm by day and by night!
+18.73. Invoked in heaven, invoked on earth, Agni has entered all the plants at our call. Invoked with might, may Agni Vaiśvānara guard us from harm by day and by night.
 
 ### Explanation
 
@@ -802,7 +802,7 @@ From *RV* 1.98.2, praising Vaiśvānara's presence in sky, earth, and vegetation
 
 ### Meaning
 
-18.74. May we attain that wish, O Agni, through your aid; may we attain wealth with noble sons, O lord of wealth! May we attain strength (*vāja*), striving for strength; may we attain your unaging, ever-fresh splendor (*dyumna*)!
+18.74. Agni, with your help may we attain that desire. Lord of wealth, may we gain riches and brave sons. Striving for strength, may we win strength. Ageless one, may we attain your unaging splendor.
 
 ### Explanation
 
@@ -832,11 +832,11 @@ Invoking Agni, Indra, Brahmā, Bṛhaspati, and the *Viśvedevas* together to cr
 
 ### Meaning
 
-18.77. O youngest one, protect the worshipful men of the giver, hear our songs; guard our offspring and ourselves!
+18.77. Youngest one, protect the men of the giver. Hear the songs. Guard the child yourself.
 
 ### Explanation
 
-From *RV* 8.84.3 (cf. *VS* 13.52), concluding Adhyāya 18 and the main *Agnicayana* altar liturgy with a tender prayer for family and self.
+This final prayer asks Agni to protect the worshipper’s people and to watch over the child in person.
 
 ## Sources
 

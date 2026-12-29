@@ -72,7 +72,7 @@ From *RV* 5.82.3, concluding the four opening Savitṛ invocations before the gr
 
 ### Meaning
 
-30.5. To Sacred Word/Priesthood (*Brahman*), a *Brāhmaṇa*; to Dominion (*Kṣatra*), a *Rājanya*; to the Maruts, a *Vaiśya*; to Austerity (*Tapas*), a *Śūdra*; to Darkness, a thief; to Hell (*Nāraka*), a hero-slayer (or sacrificial-fire-extinguisher); to Evil (*Pāpman*), a eunuch (*klība*); to Buying/Commerce (*Ākraya*), an *Ayogū* (person of mixed/unusual marriage); to Desire (*Kāma*), a courtesan/harlot (*puṃścalū*); and to Loud Outcry/Reproach (*Atikruṣṭa*), a *Māgadha* (bard/son of a Vaiśya mother and Śūdra father or royal panegyrist).
+30.5. To sacred authority a Brahmin, to dominion a Rājanya, to the Maruts a Vaiśya, to austerity a Śūdra, to darkness a thief, to hell a killer of heroes, to evil an impotent man, to buying an Ayogū, to desire a promiscuous woman, to loud outcry a Māgadha bard.
 
 ### Explanation
 
@@ -82,7 +82,7 @@ Section `30.5` opens the *Puruṣamedha* catalogue with the four Vedic *varṇas
 
 ### Meaning
 
-30.6. To Dancing, a *Sūta* (charioteer/bard); to Singing, an actor/dancer (*śailūṣa*); to Law/Duty (*Dharma*), a councillor (*sabhācara*); to Sport/Mirth (*Nariṣṭhā*), a terrible/jester figure (*bhīmala*); to Jesting, a chatterer (*rebha*); to Laughter, a mimic/jester (*kārin*); to Joy, a woman's companion (*strīṣakha*); to Delight (*Pramada*), the son of an unmarried maiden (*kumārīputra*); to Intelligence (*Medhā*), a chariot-maker (*rathakāra*); and to Steadfastness (*Dhairya*), a carpenter (*takṣan*).
+30.6. To dance a Sūta, to song a performer, to law a man who frequents the assembly, to merriment a Bhīmala, to jesting a noisy singer, to laughter a mimic, to joy a companion of women, to delight the son of an unmarried girl, to intelligence a chariot maker, to steadiness a carpenter.
 
 ### Explanation
 
@@ -92,7 +92,7 @@ Performing arts, legal assemblies, mirth, and skilled woodworking crafts are pai
 
 ### Meaning
 
-30.7. To Heat/Austerity (*Tapas*), a potter (*kaulāla*); to Skill/Wonder (*Māyā*), a smith/metalworker (*karmāra*); to Beauty (*Rūpa*), a jeweler (*maṇikāra*); to Splendor (*Śubha*), a barber/hair-shaver (*vapa*); to Arrow-flight (*Śaravyā*), a fletcher/arrow-maker (*iṣukāra*); to Weaponry (*Heti*), a bow-maker (*dhanuṣkāra*); to Action, a bowstring-maker (*jyākāra*); to Destiny (*Diṣṭa*), a rope-maker (*rajjusarja*); to Death (*Mṛtyu*), a hunter (*mṛgayu*); and to the Ender (*Antaka*), a dog-leader/hunter with hounds (*śvanin*).
+30.7. To heat a potter, to artifice a smith, to beauty a jeweler, to splendor a barber, to the flight of arrows a fletcher, to the missile a bow maker, to action a bowstring maker, to destiny a rope maker, to death a hunter and to the ender a man with hounds.
 
 ### Explanation
 
@@ -102,17 +102,17 @@ High-heat crafts (potter, blacksmith), jewelers, weapon-makers, rope-makers, and
 
 ### Meaning
 
-30.8. To the Rivers, a fisherman (*pauñjiṣṭha*); to the *Ṛkṣīkās* (she-bears/forest spirits), a *Niṣāda* (forest-dweller); to the Man-Tiger, an intoxicated/madman (*durmada*); to the Gandharvas and Apsarases, a *Vrātya* (uninitiated wanderer); to the Yoked/Possessed (*Prayuj*), a lunatic (*unmatta*); to the Serpent-gods and Folk (*Sarpadevajana*), an untrustworthy/stumbling man (*apratipadamaya*); to Fear, a gambler (*kitava*); to Activity/Energy (*Īryatā*), a non-gambler (*akitava*); to the *Piśācas*, a female basket-splitter (*bidalakārī*); and to the *Yātudhānas* (sorcerers), a female thorn-worker (*kaṇṭakīkārī*).
+30.8. To the rivers a fisherman, to the Ṛkṣīkās a Niṣāda, to the man-tiger a man crazed by drink, to the Gandharvas and Apsarases a Vrātya, to the yoked ones a madman, to the serpents and divine folk a man who cannot keep step, to the throws of dice a gambler, to activity a non-gambler, to the Piśācas a woman who works split cane and to the Yātudhānas a woman who works with thorns.
 
 ### Explanation
 
-Marginal, ecstatic, forest, and folk occupations—including the *Vrātya* and women making split-bamboo and thorn implements—are paired with rivers, spirits, and psychological states.
+The split before *ayebhyaḥ* is suggested by the gambler who follows. The designations of the madman’s patrons and of the man assigned to the serpents are uncertain.
 
 ## 30.10
 
 ### Meaning
 
-30.9. To Twilight/Union (*Saṃdhi*), a lover (*jāra*); to the Household (*Geha*), a paramour (*upapati*); to Distress (*Ārti*), an elder brother bypassed in marriage (*parivitta*); to Destruction (*Nirṛti*), a younger brother who marries before his elder (*parivividāna*); to Non-prosperity (*Arāddhi*), the husband of a remarried or younger-sister-preceded wife (*edidhiṣuḥpati*); to Atonement (*Niṣkṛti*), an embroideress/ornament-maker (*peśaskārī*); to Mutual Understanding (*Saṃjñāna*), a love-potion/love-charm maker (*smarakārī*); to Free Speech (*Prakāmodya*), an attendant/besieger (*upasada*); to Caste/Color (*Varṇa*), a compliant/obedient man (*anurudh*); and to Force (*Bala*), a bribe-taker/supporter (*upadā*).
+30.9. To union a lover, to the household a paramour, to distress an elder brother passed over in marriage, to destruction the younger brother who married first, to failure the husband of a woman passed over in marriage, to atonement an embroideress, to mutual understanding a maker of love charms, to free speech an attendant, to social rank a compliant man and to force a bearer of gifts.
 
 ### Explanation
 
@@ -122,7 +122,7 @@ This section catalogues marital-order anomalies (*parivitta*, *parivividāna*), 
 
 ### Meaning
 
-30.10. To Exhaustion/Disorders (*Utsāda*), a hunchback (*kubja*); to Joy (*Pramud*), a dwarf (*vāmana*); to the Doors, a lame man (*srāma*); to Sleep, a blind man (*andha*); to Unrighteousness (*Adharma*), a deaf man (*badhira*); to Purification (*Pavitra*), a physician (*bhiṣaj*); to Foreknowledge (*Prajñāna*), an astronomer/stargazer (*nakṣatradarśa*); to Inquiry (*Āśikṣā*), a questioner (*praśnin*); to Instruction (*Upaśikṣā*), a cross-questioner (*abhipraśnin*); and to Boundary/Law (*Maryādā*), a judge/arbiter of disputes (*praśnavivāka*).
+30.10. To disorders a hunchback, to joy a dwarf, to the doors a lame man, to sleep a blind man, to unrighteousness a deaf man, to purification a physician, to foreknowledge a watcher of the stars, to inquiry a questioner, to instruction a cross-questioner and to the limits of the law an arbiter of disputes.
 
 ### Explanation
 
@@ -132,7 +132,7 @@ Physical impairments are linked to sleep, doors, and infirmity, while intellectu
 
 ### Meaning
 
-30.11. To Desolation/Ruins (*Arma*), an elephant-keeper (*hastipa*); to Speed (*Java*), a groom/horse-keeper (*aśvapa*); to Nourishment (*Puṣṭi*), a cowherd (*gopāla*); to Heroism (*Vīrya*), a shepherd (*avipāla*); to Fiery Energy (*Tejas*), a goatherd (*ajapāla*); to Refreshment/Food (*Irā*), a plowman (*kīnāśa*); to Sweet Drink (*Kīlāla*), a brewer/distiller of *surā* (*surākāra*); to Welfare (*Bhadra*), a house-guardian (*gṛhapa*); to Prosperity (*Śreyas*), a treasurer/wealth-holder (*vittadha*); and to Supervision (*Ādhyakṣya*), a deputy chamberlain (*anukṣattṛ*).
+30.11. To ruins an elephant keeper, to speed a groom, to nourishment a cowherd, to valor a shepherd, to brilliance a goatherd, to food a plowman, to sweet drink a brewer of liquor, to welfare a guardian of the house, to prosperity a treasurer and to supervision a deputy chamberlain.
 
 ### Explanation
 
@@ -142,7 +142,7 @@ Pastoral, agricultural, brewing, and household-management vocations are listed i
 
 ### Meaning
 
-30.12. To Light (*Bhā*), a wood-gatherer (*dārvāhāra*); to Radiance (*Prabhā*), a fire-kindler (*agnyedha*); to the Summit of the Sun (*Bradhnasyaviṣṭapa*), an anointer/consecrator (*abhiṣektṛ*); to the Highest Heaven (*Varṣiṣṭha Nāka*), a server/attendant (*pariveṣṭṛ*); to the World of the Gods, a carver (*peśitṛ*); to the World of Men, a distributor (*prakaritṛ*); to All Worlds, a pourer/sprinkler (*upasektṛ*); to Downfall/Slaughter (*Avaṛti*/death), a stirrer-up of strife (*upamanthitṛ*); to Sacrifice (*Medha*), a washerwoman (*vāsaḥpalpūlī*); and to Desire (*Prakāma*), a female dyer (*rajayitrī*).
+30.12. To light a wood gatherer, to radiance a fire kindler, to the summit of the sun an anointer, to the highest vault of heaven a server, to the world of gods a carver, to the world of men a distributor, to all worlds a pourer, to ruin and slaughter one who stirs things up, to sacrifice a washerwoman and to desire a woman who dyes cloth.
 
 ### Explanation
 
@@ -152,27 +152,27 @@ Court and sacrificial attendants—wood-fetchers, consecrators, servers, meat-ca
 
 ### Meaning
 
-30.13. To Assault/Attack (*Ṛti*), one with a thief's heart (*stenahṛdaya*); to Enmity/Manslaughter (*Vairahatya*), a slanderer/informer (*piśuna*); to Discrimination (*Vivikti*), a chamberlain/carver (*kṣattṛ*); to Overseeing (*Aupadraṣṭrya*), a deputy chamberlain (*anukṣattṛ*); to Strength (*Bala*), a follower/retainer (*anucara*); to Abundance (*Bhūman*), a foot-runner (*pariṣkanda*); to Affection (*Priya*), a flatterer/sweet-speaker (*priyavādin*); to Unharmedness (*Ariṣṭi*), a horseman (*aśvasāda*); to the Heavenly World, a carver of portions (*bhāgadugha*); and to the Highest Heaven, a server (*pariveṣṭṛ*).
+30.13. To assault a man with a thief’s heart, to blood feud a slanderer, to discrimination a chamberlain, to oversight a deputy chamberlain, to a child an attendant, to abundance a runner, to affection a sweet talker, to safety a horseman, to the heavenly world a dispenser of portions and to the highest vault of heaven a server.
 
 ### Explanation
 
-Royal retainers—chamberlains, runners, courtiers, horsemen, and portion-servers—appear alongside ethical contrasts like the slanderer and flatterer.
+The source reads *bālāya*, “to a child,” before the attendant. The first two assignments are difficult to interpret.
 
 ## 30.15
 
 ### Meaning
 
-30.14. To Wrath (*Manyu*), a smelter/iron-heater (*ayastāpa*); to Anger (*Krodha*), one who slips away/sneaks (*nisara*); to Yoking (*Yoga*), a yoker (*yoktṛ*); to Grief (*Śoka*), one who runs after/attacks (*abhisartṛ*); to Rest/Peace (*Kṣema*), an unyoker (*vimoktṛ*); to Unbound/Loosened Stakes (*Utkīla*), a weaver/three-strand worker (*triṣṭhin*); to Handsome Form (*Vapus*), a maker of measures/ornaments (*mānaskṛt*); to Conduct/Character (*Śīla*), a female collyrium-maker (*añjanīkārī*); to Destruction (*Nirṛti*), a female scabbard/sheath-maker (*kośakārī*); and to Yama, a barren woman (*asū*).
+30.14. To wrath a man who heats metal, to anger one who slips away, to yoking a yoker, to grief one who rushes forward, to security an unyoker, to loosened pegs a weaver, to beauty a maker of measures, to conduct a woman who makes eye paint, to destruction a woman who makes sheaths and to Yama a barren woman.
 
 ### Explanation
 
-Workers in iron-smelting, chariot-yoking, weaving, cosmetics, and sheath-making are juxtaposed with emotional states and Yama.
+The assignments to the loosened pegs and to beauty are tentative. The words for the two trades are obscure.
 
 ## 30.16
 
 ### Meaning
 
-30.15. To Yama, a mother of twins (*yamasū*); to the Atharvans, a woman who miscarries (*avatokā*); to the *Saṃvatsara* year, a woman who bears in alternate years (*paryāyiṇī*); to the *Parivatsara* year, one who has never borne (*avijātā*); to the *Idāvatsara* year, a gadabout/wandering woman (*atītvarī*); to the *Idvatsara* year, a wanton/stepping-over woman (*atiṣkadvarī*); to the *Vatsara* year, a decrepit old woman (*vijarjarā*); to the *Saṃvatsara* year, a gray-haired woman (*paliknī*); to the Ṛbhus, a tanner/hide-joiner (*ajinasaṃdha*); and to the Sādhyas, a leather-currier (*carmamna*).
+30.15. To Yama a mother of twins, to the Atharvans a woman who loses her child, to Saṃvatsara a woman who bears in alternate years, to Parivatsara one who has never given birth, to Idāvatsara one who wanders, to Idvatsara one who oversteps, to Vatsara a decrepit woman, to Saṃvatsara a gray-haired woman, to the Ṛbhus a joiner of hides and to the Sādhyas a leather worker.
 
 ### Explanation
 
@@ -182,17 +182,17 @@ Eight female reproductive and aging stages are mapped onto Yama, the Atharvans, 
 
 ### Meaning
 
-30.16. To Lakes, a fisherman with nets (*dhaivara*); to Standing Pools, a fisherman (*dāśa*); to Ponds, a *Bainda* (reed-boat fisherman); to Reed-marshes, a *Śauṣkala* (fish-drier/catcher); to the Far Bank, a *Mārgāra* (fish-diver); to the Near Bank, a *Kevarta* (fisherman); to Fords, an *Ānda* (ford-watcher); to Rough/Uneven Waters, a *Maināla* (trap-fisherman); to Echoing Caves/Sounds, a *Parṇaka* (leaf-clad forest dweller); to Caves, a *Kirāta* (mountain tribesman); to Mountain Ridges, a *Jambhaka* (crusher/demoniac mountaineer); and to Mountains, a *Kimpuruṣa* (wild mountain man/spirit).
+30.16. To lakes a fisherman, to standing pools a ferryman, to ponds a Bainda, to reed beds a Śauṣkala, to the far bank a Mārgāra, to the near bank a Kevarta, to fords an Ānda, to uneven places a Maināla, to sounds a Parṇaka, to caves a Kirāta, to ridges a Jambhaka and to mountains a Kimpuruṣa.
 
 ### Explanation
 
-This remarkable ethnographic section lists specialized fishing castes across lakes, ponds, marshes, and riverbanks, followed by Himalayan and forest peoples (*Kirāta*, *Parṇaka*, *Kimpuruṣa*).
+Several names in the first part of the list appear to designate communities or trades associated with fishing and ferrying. Their exact occupations are uncertain.
 
 ## 30.18
 
 ### Meaning
 
-30.17. To Loathing (*Bībhatsā*), a *Paulkasa*; to Color/Gold (*Varṇa*), a goldsmith (*hiraṇyakāra*); to the Balance/Scales (*Tulā*), a merchant (*vāṇija*); to Remorse/After-blame (*Paścādoṣa*), a despairing/weary man (*glāvin*); to All Beings, a leprous/white-spotted man (*sidhmala*); to Prosperity (*Bhūti*), a wakeful man (*jāgaraṇa*); to Adversity (*Abhūti*), a sleepy man (*svapana*); to Distress (*Ārti*), a gossip/rumormonger (*janavādin*); to Failure (*Vyṛddhi*), a coward/unbold man (*apagalbha*); and to Destruction/Splitting (*Saṃśara*), a cutter/cleaver (*pracchid*).
+30.17. To loathing a Paulkasa, to color a goldsmith, to the balance a merchant, to blame after the event a weary man, to all beings a man with skin blemishes, to prosperity a wakeful man, to adversity a sleeper, to distress a gossip, to failure a timid man and to destruction a cutter.
 
 ### Explanation
 
@@ -202,7 +202,7 @@ Economic roles (goldsmith, merchant), bodily conditions, and character traits (w
 
 ### Meaning
 
-30.18. To the King of Dice (*Akṣarāja*), a gambler (*kitava*); to the *Kṛta* throw, one who inspects the stake/blemish (*ādinavadarśa*); to the *Tretā* throw, a planner/counter (*kalpin*); to the *Dvāpara* throw, an over-planner (*adhikalpin*); to Assault (*Āskanda*), a pillar of the gaming-hall (*sabhāsthāṇu*, inveterate gambler); to Death, a cow-tormentor (*govyaccha*); to the Ender (*Antaka*), a cow-slayer (*goghāta*); to Hunger, one who stands begging beside someone cutting up a cow; to Evil Deed (*Duṣkṛta*), a *Caraka* teacher (*carakācārya*); and to Sin (*Pāpman*), a *Sailaga* (robber/impious actor).
+30.18. To the king of dice a gambler, to the Kṛta throw a man who watches for losses, to Tretā a reckoner, to Dvāpara one who reckons too much, to assault a fixture of the gaming hall, to death a tormentor of cattle, to the ender a cattle killer, to hunger a man who stands begging beside someone cutting up a cow, to wrongdoing a Caraka teacher and to evil a Sailaga.
 
 ### Explanation
 
@@ -212,7 +212,7 @@ Terminology of the four Vedic dice throws (*Kṛta*, *Tretā*, *Dvāpara*, and *
 
 ### Meaning
 
-30.19. To Echo (*Pratiśrutkā*), a reviler/shouter (*artana*); to Noise (*Ghoṣa*), a barker/shouter (*bhaṣa*); to the End (*Anta*), a talkative chatterer (*bahuvādin*); to the Endless (*Ananta*), a mute (*mūka*); to Sound (*Śabda*), a drummer (*āḍambarāghāta*); to Radiance/Festivity (*Mahas*), a *vīṇā*-player (*vīṇāvāda*); to Outcry (*Krośa*), a flute-blower (*tūṇavadhma*); to Lower Sound (*Avaraspara*), a conch-blower (*śaṅkhadhma*); to the Forest (*Vana*), a forest-guard (*vanapa*); and to the Outskirts of the Forest (*Anyatoraṇya*), a forest-fire watcher (*dāvapa*).
+30.19. To the echo a shouter, to noise a barker, to the end a man who talks at length, to the endless a mute man, to sound a drummer, to greatness a vīṇā player, to outcry a flute blower, to the lower sound a conch blower, to the forest a forest guard and to the wilderness beyond it a watcher of wildfires.
 
 ### Explanation
 
@@ -222,17 +222,17 @@ Acoustic extremes (babbler vs. mute), musical instrumentalists (drum, *vīṇā*
 
 ### Meaning
 
-30.20. To Jesting (*Narma*), a courtesan (*puṃścalū*); to Laughter, a mimic (*kārin*); to Lust/Aquatic Spirit (*Yādas*), a variegated/wanton woman (*śābalyā*); to the Village Headman (*Grāmaṇī*), a calculator/astrologer (*gaṇaka*) and a herald/crier (*abhikrośaka*)—these to Festivity (*Mahas*): the *vīṇā*-player, the hand-clapper (*pāṇighna*), and the flute-blower; these to Dancing and Joy: the cymbal/drum-beater (*talava*).
+30.20. To jesting a promiscuous woman, to laughter a mimic, to the water spirit a mottled woman. The village headman, the reckoner and the public crier, these to greatness. The vīṇā player, the hand clapper and the flute blower, these to dancing. To delight a percussionist.
 
 ### Explanation
 
-This section gathers village functionaries, entertainers, and musical accompanists (*vīṇā*, clapping, flute, *talava* percussion).
+The plural “these” follows each group of three people. This translation takes it with the preceding group. The descriptions of the woman assigned to the water spirit and the final musician are uncertain.
 
 ## 30.22
 
 ### Meaning
 
-30.21. To Agni, a fat man (*pīvan*); to Earth, a cripple who crawls on a board (*pīṭhasarpin*); to Vāyu, a *Cāṇḍāla*; to Mid-air, an acrobat/bamboo-pole dancer (*vaṃśanartin*); to Sky, a bald man (*khalati*); to the Sun, a green/tawny-eyed man (*haryakṣa*); to the Stars (*Nakṣatras*), a speckled/freckled man (*kirmira*); to the Moon, a white-spotted/leprous man (*kilāsa*); to Day, a white yellow-eyed man (*śukla piṅgākṣa*); and to Night, a black yellow-eyed man (*kṛṣṇa piṅgākṣa*).
+30.21. To Agni a fat man, to earth a man who crawls on a board, to Vāyu a Cāṇḍāla, to the middle realm a dancer on a bamboo pole, to heaven a bald man, to the sun a tawny-eyed man, to the stars a freckled man, to the moon a man with white patches, to day a white man with yellow-brown eyes and to night a black man with yellow-brown eyes.
 
 ### Explanation
 
@@ -242,7 +242,7 @@ Physical traits and occupations—the pole-acrobat (*vaṃśanartin*) assigned t
 
 ### Meaning
 
-30.22. Next he takes these eight deformed/unusual persons (*virūpān*): one excessively tall, one excessively short, one excessively stout, one excessively thin, one excessively white, one excessively black, one excessively bald, and one excessively hairy. Being neither *Śūdras* nor *Brāhmaṇas*, these belong to Prajāpati. And a *Māgadha*, a courtesan (*puṃścalī*), a gambler (*kitava*), and a eunuch (*klība*)—being neither *Śūdras* nor *Brāhmaṇas*, these belong to Prajāpati!
+30.22. Then he takes these eight people of unusual appearance, one exceptionally tall, one exceptionally short, one exceptionally stout, one exceptionally thin, one exceptionally white, one exceptionally black, one exceptionally bald and one exceptionally hairy. Neither Śūdras nor Brahmins, they belong to Prajāpati. A Māgadha, a promiscuous woman, a gambler and an impotent man, neither Śūdras nor Brahmins, also belong to Prajāpati.
 
 ### Explanation
 

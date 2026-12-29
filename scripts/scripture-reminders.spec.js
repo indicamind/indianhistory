@@ -4,12 +4,18 @@ const assert = require('node:assert/strict');
 const {createHash} = require('node:crypto');
 const {build,plainText,compileGlosses,writtenForms} = require('../scripture-reminders/library.cjs');
 const {LANGUAGES} = require('./translation-languages');
+const {toIAST} = require('./sanskrit-transliteration');
 const {progress} = require('./scripture-progress');
 const {writeScriptures} = require('./build-scriptures');
 
 describe('Scripture Reminders', () => {
   it('keeps words with Vedic accent numerals intact and separates ordinary numbers', () => {
     assert.deepEqual(writtenForms('सु॒भ्व१॒॑ः क्वे॒३॒॑दानीं॒ अ१ब ॥३॥'), ['सुभ्वः','क्वेदानीं','अ','ब']);
+  });
+  it('preserves Vedic nasal sounds in word lookup and transliteration', () => {
+    const text = 'इदꣳ सꣳ ससवाꣷसो त꣣न्व꣢३ꣳ';
+    assert.deepEqual(writtenForms(text), ['इदं','सं','ससवांसो','तन्वं']);
+    assert.equal(toIAST(text), 'idaṃ saṃ sasavāṃso tanvaṃ3');
   });
   it('keeps repeated words distinct and counts joined words as one source form', () => {
     const verse = {id:'1.1',sanskrit:'अ॒ग्निमी॑ळे च च ॥१॥'};
@@ -28,7 +34,7 @@ describe('Scripture Reminders', () => {
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',
-      'kena-upanishad','mundaka-upanishad','prashna-upanishad','taittiriya-aranyaka',
+      'kena-upanishad','mundaka-upanishad','prashna-upanishad','taittiriya-aranyaka','shukla-yajurveda-samhita',
       'chandogya-upanishad','kaushitaki-upanishad','shvetashvatara-upanishad',...Object.keys(excerpts)];
     for (const slug of books) {
       const {chapters} = require('../content/scriptures/'+slug+'.json');

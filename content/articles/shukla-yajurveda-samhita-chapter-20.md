@@ -32,7 +32,7 @@ This Sanskrit editorial heading introduces the twentieth *adhyāya* of the *Vāj
 
 ### Meaning
 
-20.1. You are the womb of royal power (*kṣatra*), you are the navel of royal power! Let it not harm you; let it not harm me!
+20.1. You are the womb of royal power, you are its navel. May I do you no harm. Do me no harm.
 
 ### Explanation
 
@@ -42,7 +42,7 @@ Spoken while stepping onto the *kṛṣṇājina* (black antelope skin) spread b
 
 ### Meaning
 
-20.2. Varuṇa, of steadfast ordinances (*ghṛtavrata*), sat down among the dwellings (*pastyāsu*) for universal sovereignty (*sāmrājya*), wise in resolve! Protect from death! Protect from lightning (*vidyut*)!
+20.2. Varuṇa, whose observance is ghee, has taken his seat among the dwellings for sovereign rule, wise in purpose. Protect me from death. Protect me from lightning.
 
 ### Explanation
 
@@ -82,7 +82,7 @@ Here begins the nine-verse *Aṅga-pratiṣṭhā* ("establishment of the limbs,
 
 ### Meaning
 
-20.6. My tongue is auspiciousness (*bhadra*), speech greatness (*mahas*), mind (*manas*) ardor (*manyu*), self-ruler (*svarāṭ*) brilliance (*bhāma*); my fingers are joys (*modāḥ*) and delights (*pramodāḥ*), my limbs friendliness (*mitra*) and overcoming might (*sahas*)!
+20.6. My tongue is goodness, my speech greatness, my mind ardor. My blazing anger rules itself. My fingers are joys and delights. My limbs are friendship and strength.
 
 ### Explanation
 
@@ -92,7 +92,7 @@ Consecrating tongue, speech, mind, fingers, and limbs with moral joy, friendship
 
 ### Meaning
 
-20.7. My two arms are strength (*bala*) and vital power (*indriya*), my two hands are action (*karma*) and heroism (*vīrya*); my torso (*ātman*) is royal power (*kṣatra*), my chest (*uras*) is mine!
+20.7. My arms are strength and power, my hands action and heroism. My body, my chest, is royal power.
 
 ### Explanation
 
@@ -112,7 +112,7 @@ A striking political-bodily metaphor (paralleling the *Puruṣa-sūkta*): the ru
 
 ### Meaning
 
-20.9. My navel is consciousness (*citta*) and discernment (*vijñāna*), my fundament reverence/honor (*apaciti*) and seat; joy and delight are my loins, good fortune (*bhaga*) and felicity my generative organ—on shanks and feet I am *Dharma*, the king firmly established upon the people (*viś*)!
+20.9. My navel is thought and discernment. My anus and buttocks are honor. My testicles are joy and delight. My penis is fortune and good luck. On my shins and feet I stand as sustainer, a king firmly established among the people.
 
 ### Explanation
 
@@ -132,7 +132,7 @@ Tenfold *pratiṣṭhā* ("firm grounding") stabilizing political, economic, bod
 
 ### Meaning
 
-20.11. Thrice eleven (*trayastriṃśa*) gods, of fair bounties, with Bṛhaspati as *Purohita*, at the impulsion of god Savitṛ—may the gods with the gods protect me!
+20.11. Three groups of eleven gods, thirty-three rich in gifts, with Bṛhaspati as their priest, at the urging of the god Savitṛ, may the gods together with the gods protect me.
 
 ### Explanation
 
@@ -142,7 +142,7 @@ Invoking the traditional thirty-three Vedic deities led by Bṛhaspati under Sav
 
 ### Meaning
 
-20.12. First ones with second ones, second ones with third ones, truth with truth, sacrifice with sacrifice, *Yajus* with *Yajus*, *Sāman* with *Sāman*, *Ṛc* with *Ṛc*, *puronuvākyā* with *puronuvākyā*, *yājyā* with *yājyā*, *vaṣaṭ* with *vaṣaṭ*, oblations with oblations—let them fulfill my wishes! *Bhūḥ*, *svāhā*!
+20.12. May the first group with the second, the second with the third, the third with truth, truth with sacrifice, sacrifice with formulas, formulas with chants, chants with verses, verses with introductory verses, introductory verses with offering verses, offering verses with vaṣaṭ calls, vaṣaṭ calls with oblations and the oblations themselves fulfill my desires. Bhūḥ, svāhā.
 
 ### Explanation
 
@@ -152,7 +152,7 @@ Harmonizing every tier of ritual speech and offering so that the patron's prayer
 
 ### Meaning
 
-20.13. My body-hairs are endeavor (*prayati*), my skin is inclination (*ānati*) and arrival (*āgati*); my flesh is approach (*upanati*), wealth (*vasu*), bone and marrow are my attainment (*ānati*)!
+20.13. My body hair is effort, my skin inclination and arrival. My flesh is approach, my bone wealth, my marrow inclination.
 
 ### Explanation
 
@@ -202,11 +202,11 @@ This remarkable ethical confession (*VS* 20.17, also *VS* 3.45 / *TS* 1.8.3) see
 
 ### Meaning
 
-20.18. When, saying "O Waters, O Inviolable Ones," "O Varuṇa," we swear an oath—from that, O Varuṇa, release us! O softly gliding *Avabhṛtha* bath, gliding down are you, softly gliding! I have sacrificed away the god-made sin with the gods, and the mortal-made sin with mortals! O widely famed god, protect us from harm!
+20.18. When we swear an oath saying “O waters, inviolable ones,” or “O Varuṇa,” release us from it, Varuṇa. O final bath, plunging downward, you move downward and plunge. With the gods I have sacrificed away the guilt incurred by gods, and with mortals that incurred by mortals. O god, protect us from harm from the loud roarer.
 
 ### Explanation
 
-Addressing the flowing river-waters of the *Avabhṛtha* bath (*nicumpuṇa*) and Varuṇa, guardian of oaths, to wash away false oaths and sins against both gods and human beings.
+The final words *pururāvṇo deva riṣas pāhi* are difficult. The rendering takes the first word as referring to the source of danger.
 
 ## 20.20
 
@@ -252,7 +252,7 @@ Re-entering the sacrificial ground from the *Avabhṛtha*, asking Agni to crown 
 
 ### Meaning
 
-20.23. Fuel (*edha*) are you—may we prosper (*edhiṣīmahi*)! Kindling (*samidh*) are you, brilliance (*tejas*) are you—place brilliance in me! Earth has turned together, Dawn has turned together, Sūrya has turned together, this whole moving world has turned together! May I become the light of Vaiśvānara; may I attain abundant wishes! *Bhūḥ*, *svāhā*!
+20.23. You are fuel. May we flourish. You are kindling. You are brilliance. Put brilliance in me. Earth has turned toward us, so have Dawn and the sun and this whole moving world. May Vaiśvānara be my light. May I attain my many desires. Bhūḥ, svāhā.
 
 ### Explanation
 
@@ -362,7 +362,7 @@ Drawing and depositing the tripartite *Sautrāmaṇī* cup (*graha*) dedicated j
 
 ### Meaning
 
-20.34. Guardian of my *prāṇa*, guardian of my *apāna*, guardian of my sight, and guardian of my hearing; universal healer of my speech, and dissolver/purifier of my mind are you!
+20.34. You guard my in-breath and my out-breath, my sight and my hearing. You heal every ill of my speech and loosen the bonds of my mind.
 
 ### Explanation
 
@@ -442,7 +442,7 @@ Sixth *Āprī* stanza (*Uṣāsānaktā*): Dawn and Night weave the sacrificial 
 
 ### Meaning
 
-20.42. Measuring out divine rites for Manu in many places, the two Divine *Hotṛ* priests, foremost, fair-voiced, placing Indra at the head of the sacrifice with honey, magnify the ancient light with oblation!
+20.42. The two divine Hotṛ priests measure out Manu’s rites in many places. Foremost and eloquent, they set Indra at the head of the sacrifice with honey. May they strengthen the eastward light with the offering.
 
 ### Explanation
 
@@ -466,7 +466,7 @@ Eighth *Āprī* stanza (*Tisro Devīḥ*): Sarasvatī, Iḍā, and Bhāratī sus
 
 ### Explanation
 
-Ninth *Āprī* stanza (*Tvaṣṭṛ*): Tvaṣṭṛ, divine shaper of forms, infuses Indra with generative vigor.
+The verse invokes Tvaṣṭṛ’s generative power through the image of the bull. The reading of *aciṣṭuḥ* as “eager” is uncertain.
 
 ## 20.46
 
@@ -562,7 +562,7 @@ From *RV* 3.45.1, urging Indra's peacock-sheen horses to fly unhindered past any
 
 ### Meaning
 
-20.54. Thus indeed the Vasiṣṭhas worship bull Indra, thunderbolt-armed, with songs! Praised by us, let him grant wealth in heroes and cows; and do you gods protect us evermore with blessings!
+20.54. Thus indeed the Vasiṣṭhas praise Indra, the bull with the thunderbolt in his arm, in songs. May he, praised, grant us wealth in heroes and cattle. May you always protect us with blessings.
 
 ### Explanation
 
@@ -662,7 +662,7 @@ Uniting the three goddesses and the twin Aśvins in pressing the invigorating dr
 
 ### Meaning
 
-20.64. The Aśvins are honey-medicine, Sarasvatī is medicine for us; in Indra at the pressing Tvaṣṭṛ placed renown, glory, and every fair form (*rūpaṃ-rūpam*)!
+20.64. The Aśvins provided a remedy of honey and Sarasvatī a remedy for us. At the pressing they and Tvaṣṭṛ placed renown, splendor and form after form in Indra.
 
 ### Explanation
 
@@ -752,7 +752,7 @@ Distributing distinct royal blessings—*kṣatra* (Varuṇa), *śrī* (Savitṛ
 
 ### Meaning
 
-20.73. The Aśvins with cows (*indriya*) and with horses (*vīrya* and *bala*), and Sarasvatī with oblation, magnified Indra and the sacrificer!
+20.73. With cows the Aśvins and Sarasvatī increased power, with horses vigor, with the offering strength. They strengthened Indra and the sacrificer.
 
 ### Explanation
 
@@ -782,7 +782,7 @@ From *VS* 20.75, summarizing the healing collaboration of the Aśvins and Sarasv
 
 ### Meaning
 
-20.76. Drinking *surā* together, O Aśvins, and Sarasvatī in the affair of *asura* Namuci—you aided Indra in his deeds!
+20.76. You two Aśvins, drinking the liquor together with Sarasvatī in the affair of Namuci the Asura, helped Indra in his deeds.
 
 ### Explanation
 
@@ -792,7 +792,7 @@ Explicitly mentioning the *surā* draught (*surāmam*) shared in overcoming Namu
 
 ### Meaning
 
-20.77. Like two parents a son, both Aśvins aided you, O Indra, with poetic wisdoms and wondrous deeds; when with your powers you drank out the *surā*-Soma, Sarasvatī healed you, O Bountiful One!
+20.77. As parents help a son, both of you Aśvins helped Indra by your wisdom and marvelous deeds. When you drank off the liquor with your powers, bountiful Indra, Sarasvatī healed you.
 
 ### Explanation
 
@@ -852,7 +852,7 @@ Second Aśvin verse, praying for invulnerability from both foreign and domestic 
 
 ### Meaning
 
-20.83. Bring us that wealth, O Aśvins, of tawny-gold aspect, watchful, finding wide room!
+20.83. You two discerning Aśvins, bring us wealth of tawny gold that gives us room to live.
 
 ### Explanation
 
@@ -892,7 +892,7 @@ From *RV* 1.3.12, the famous verse celebrating Sarasvatī simultaneously as grea
 
 ### Meaning
 
-20.87. Come, O Indra of wondrous splendor! These pressed drops long for you, purified by slender fingers and strainers!
+20.87. Come, Indra of wondrous light. These pressed drops long for you, continually purified by slender fingers.
 
 ### Explanation
 
@@ -922,7 +922,7 @@ From *RV* 1.3.6, urging *Harivaḥ* Indra to delight in the offering.
 
 ### Meaning
 
-20.90. Let the Aśvins drink the honey, in accord with Sarasvatī; let Indra Sutrāman, slayer of Vṛtra, enjoy the Soma-sweetness!
+20.90. Let the Aśvins drink the honey in accord with Sarasvatī. With Indra the good protector and slayer of Vṛtra, may they enjoy the honey of Soma.
 
 ### Explanation
 

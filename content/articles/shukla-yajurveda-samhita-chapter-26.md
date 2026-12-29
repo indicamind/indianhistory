@@ -21,7 +21,7 @@ In this Sanskrit Wikisource edition, entry `26.1` gives the chapter heading and 
 
 ### Meaning
 
-Adhyāya 26: Mantras designated as *Khila* (supplementary/appendices).
+Chapter 26. Formulas called the supplements.
 
 ### Explanation
 
@@ -31,7 +31,7 @@ This Sanskrit editorial heading marks the transition into the *Khila* section of
 
 ### Meaning
 
-26.1. Agni and Earth are mutually bowed in concord—may they two bend in concord for me toward yonder [person/matter]! Vāyu and Mid-air are mutually bowed in concord—may they two bend in concord for me toward yonder! Āditya and Sky are mutually bowed in concord—may they two bend in concord for me toward yonder! The Waters and Varuṇa are mutually bowed in concord—may they two bend in concord for me toward yonder! Seven are the assemblies (*saṃsadaḥ*), the eighth is the accomplisher of beings; make the paths fulfill my desire; let there be harmony (*saṃjñāna*) between me and so-and-so!
+26.1. Agni and Earth bend together. May the two bend that way for me. Vāyu and the middle realm bend together. May the two bend that way for me. The sun and heaven bend together. May the two bend that way for me. The waters and Varuṇa bend together. May the two bend that way for me. There are seven assemblies. The eighth brings beings to fulfillment. Make the paths fulfill my wishes. Let there be understanding between me and that man.
 
 ### Explanation
 
@@ -41,7 +41,7 @@ Used in *sāṃjñānī* (concord and reconciliation) rites or as an opening *ya
 
 ### Meaning
 
-26.2. Just as I would speak this blessed, auspicious speech (*vācaṃ kalyāṇīm*) to the peoples—to the Brāhmaṇa and Rājanya (Kṣatriya), to the Śūdra and the Ārya (Vaiśya), to one's own kinsman and to the stranger—may I become dear here to the gods and to the giver of the sacrificial fee (*dakṣiṇā*)! May this wish of mine succeed; may yonder [blessing] bow down to me!
+26.2. As I proclaim this auspicious speech to the people, to the Brahmin and the man of the ruling class, to the Śūdra and the Ārya, to my own kin and to the stranger, may I be dear here to the gods and to the giver of the sacrificial fee. May this wish of mine succeed. May that which I seek bend towards me.
 
 ### Explanation
 
@@ -141,7 +141,7 @@ From *RV* 8.88.1, this *bṛhatī* verse compares the worshipers' chants for Ind
 
 ### Meaning
 
-26.12. Sing aloud to Agni, O bright-shining one, what is most conveying of offerings; like a great queen (*mahiṣī*), wealth and prizes surge forth from you!
+26.12. Sing out to Agni, O one of shining wealth, the song that best conveys the offering. Like a mighty cow, wealth rises from you, and from you come the prizes.
 
 ### Explanation
 
@@ -161,7 +161,7 @@ From *RV* 8.44.2, inviting Agni to receive fresh hymns and Soma libations.
 
 ### Meaning
 
-26.14. May the Seasons spread out your sacrifice; may the Months guard your oblation; may the Year establish the sacrifice for us and protect our offspring all around!
+26.14. May the seasons spread out your sacrifice, the months guard your offering and the year establish your sacrifice for us and protect our offspring on every side.
 
 ### Explanation
 
@@ -181,7 +181,7 @@ From *RV* 8.6.28 (originally of Indra's birth/inspiration), here associated with
 
 ### Meaning
 
-26.16. On high is the birth of your Soma-stalk; dwelling in heaven, the earth has received it—a fierce shelter, a great renown!
+26.16. High is the birth of your juice. Though it dwells in heaven, it has taken on earth a mighty shelter and great renown.
 
 ### Explanation
 
@@ -281,7 +281,7 @@ The famous opening verse of the ninth *Maṇḍala* of the *Rigveda* (*RV* 9.1.1
 
 ### Meaning
 
-26.26. Slayer of *Rakṣases*, beholding all beings, Soma has seated himself in the wooden trough (*droṇa*), his iron-forged/hammered birthplace!
+26.26. Slayer of demons, watching over all peoples, he has taken his seat in the wooden vat, his common resting place hammered from metal.
 
 ### Explanation
 

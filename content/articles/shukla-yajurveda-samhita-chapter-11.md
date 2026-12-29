@@ -35,7 +35,7 @@ This Sanskrit editorial heading introduces the eleventh *adhyāya* of the *Vāja
 
 ### Explanation
 
-Drawn from *RV* 10.149 / *VS* 11.1, this opening mantra accompanies the *Sāvitrī* offerings before digging the clay. Savitṛ is the archetype of the priest who focuses the mind (*manas*) and vision (*dhī*) to draw forth the terrestrial form of Agni concealed within the earth.
+Savitṛ first harnesses thought and then draws Agni’s light from the earth. The priest invokes him before digging for the clay of the fire-pan.
 
 ## 11.3
 
@@ -61,7 +61,7 @@ The gods themselves are pictured as yoked charioteers ascending toward *div* (he
 
 ### Meaning
 
-11.4. The inspired poets yoke their mind and yoke their thoughts—the sages of the great, all-knowing Sage. He alone, knowing the sacred paths, has apportioned the priestly offerings; great is the praise of god Savitṛ.
+11.4. The inspired poets yoke their mind and the thoughts of the great discerning seer. He alone, knowing the ways, has assigned the priestly offices. Great is the praise that surrounds the god Savitṛ.
 
 ### Explanation
 
@@ -71,7 +71,7 @@ This *RV* 5.81.1 verse identifies Savitṛ as the supreme *vipra* (inspired seer
 
 ### Meaning
 
-11.5. I yoke your ancient sacred word (*brahman*) with homages; may my praise go forth like the path of a patron/sun. Let all the sons of the Immortal hear—they who have taken their seats in heavenly abodes.
+11.5. With homage I harness the ancient prayer of you two. May the song go forth like a patron’s path. Let all the sons of the Immortal hear it, those who have taken their places in the heavenly abodes.
 
 ### Explanation
 
@@ -111,7 +111,7 @@ This *yajus* links the *Agnicayana* to the *Sāmaveda* chants (*stoma*, *Rathant
 
 ### Meaning
 
-11.9. At the impulsion of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, I take you up with the *Gāyatrī* meter in the manner of Aṅgiras. From the seat of the earth bring forth Agni *Purīṣya* ("dwelling in soil/cattle") in the manner of Aṅgiras; bring him forth with the *Triṣṭubh* meter in the manner of Aṅgiras!
+11.9. At the impulsion of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, I take you up with the *Gāyatrī* meter in the manner of Aṅgiras. From the seat of the earth bring forth Agni *Purīṣya* (“of the loose soil”) in the manner of Aṅgiras; bring him forth with the *Triṣṭubh* meter in the manner of Aṅgiras!
 
 ### Explanation
 
@@ -131,7 +131,7 @@ Addressing the *abhri* (a feminine noun) as a female helper, the priest pairs th
 
 ### Meaning
 
-11.11. Holding in hand the golden spade, Savitṛ, perceiving Agni's light, brought it forth from the earth. Bring it forth with the *Anuṣṭubh* meter in the manner of Aṅgiras!
+11.11. Savitṛ took the golden spade in hand and carried it. Having discerned Agni’s light, bring it from the earth with the Anuṣṭubh meter as Aṅgiras did.
 
 ### Explanation
 
@@ -161,7 +161,7 @@ Alongside the horse, an ass (*rāsabha*) is led to carry the dug clay back to th
 
 ### Meaning
 
-11.14. At every yoking, in every contest, we invoke the mightiest one—as friends, Indra for aid.
+11.14. At every yoking, in every contest, we invoke the stronger one—as friends, Indra for aid.
 
 ### Explanation
 
@@ -171,7 +171,7 @@ Taken from *RV* 1.30.7, this brief *gāyatrī* stanza calls upon Indra as a frie
 
 ### Meaning
 
-11.15. Pressing forward, come! Stepping down on the unblessed/cursed foe, come, O bringer of joy, to Rudra's troop-leadership (*gāṇapatya*). Traverse the wide mid-space, making safe pastures and fearlessness, together with Pūṣan as your companion!
+11.15. Come swiftly, trampling down hostile words. Come as a bringer of joy to lead Rudra’s troop. Cross the broad middle realm, with safe pastures, making places free from fear, yoked with Pūṣan as your companion.
 
 ### Explanation
 
@@ -221,7 +221,7 @@ The priest addresses the horse as a seer whose hoofprint on the clay marks the e
 
 ### Meaning
 
-11.20. Heaven is your back, earth your seat, the mid-space your self (*ātman*), the ocean your womb. Looking around with your eye, trample down those who battle against us!
+11.20. Heaven is your back, earth your seat, the mid-space your body, the ocean your womb. Looking around with your eye, trample down those who battle against us!
 
 ### Explanation
 
@@ -241,7 +241,7 @@ Once the horse has trodden the spot, it is urged to step aside so the priests ma
 
 ### Meaning
 
-11.22. The wealth-giving steed, swift courser, has stepped upward to a fair, well-made world upon the earth. From there let us dig out fair-faced Agni, ascending to heaven, to the highest firmament (*nāka*).
+11.22. The wealth-giving steed stepped up. The courser made a good, well-prepared place on earth. From there may we dig out fair-faced Agni, climbing to heaven, to the highest vault.
 
 ### Explanation
 
@@ -261,7 +261,7 @@ Taken from *RV* 2.10.4, this verse accompanies the offering of ghee (*ājya*) up
 
 ### Meaning
 
-11.24. Facing every side, I sprinkle you with a mind free of malice (*arakṣasā manasā*)—may he accept it! Having youthful splendor, of enviable hue, Agni is not to be touched carelessly as he flickers with his body.
+11.24. I sprinkle him who faces us on every side, with a mind free of demons. May he welcome it. Agni, splendid as a youth, of enviable color, flickers with his body. He is beyond reach of touch.
 
 ### Explanation
 
@@ -291,7 +291,7 @@ Derived from *RV* 10.87.22, the verse frames the perimeter drawn around the clay
 
 ### Meaning
 
-11.27. You, O Agni, from days/flames, you the swiftly shining one, you from the waters, you from the rock; you from the woods, you from the plants—you, O lord of men, are born pure!
+11.27. Day after day, Agni, you blaze up swiftly. From the waters, from stone, from the woods, from plants you are born pure, O lord of men.
 
 ### Explanation
 
@@ -341,7 +341,7 @@ This verse reinforces the protective bundling of the clay inside the antelope sk
 
 ### Meaning
 
-11.32. You are *Purīṣya*, all-sustaining; Atharvan first churned you out, O Agni. Atharvan churned you out from the lotus, O Agni, from the head of every priest/singer (*vāghat*).
+11.32. You are *Purīṣya*, all-sustaining; Atharvan first churned you out, O Agni. Atharvan churned you out from the lotus, O Agni, from the head of every priestly singer (*vāghat*).
 
 ### Explanation
 
@@ -411,7 +411,7 @@ Water is poured into the clay-mixing area (and back into the pit) with a prayer 
 
 ### Meaning
 
-11.39. May Vāyu Mātariśvan restore the heart of you, lying upturned and split open—you who move with the breath of the gods; to which god (*Ka*) be *vaṣaṭ* to you!
+11.39. May Vāyu Mātariśvan put back together your heart, torn open as you lie face upward. You who move with the breath of the gods, to Ka, to you, O god, let the cry of vaṣaṭ be raised.
 
 ### Explanation
 
@@ -421,7 +421,7 @@ Spoken to heal the earth where the clay pit was dug, invoking Vāyu to mend the 
 
 ### Meaning
 
-11.40. Well-born with light, he has sat down in his own shelter and defense. Clothe yourself in an all-formed garment, O Agni, rich in radiance!
+11.40. Born well, together with light, he entered shelter and protection, the light of heaven. Wrap yourself in a garment of every form, Agni, rich in splendor.
 
 ### Explanation
 
@@ -431,7 +431,7 @@ Drawn from *RV* 8.23.5 / *AV*, the verse marks the binding of the clay in its co
 
 ### Meaning
 
-11.41. Rise up, O lord of fair sacrifices, with our divine thought to aid us; shining with great light to be seen, O Agni, come with fair praises!
+11.41. Rise, lord of fair sacrifice. Aid us with divine thought. Shining with great light for all to see, Agni, come here with fine praises.
 
 ### Explanation
 
@@ -441,7 +441,7 @@ From *RV* 1.15.11 / *AV*, the priest summons Agni to rise from the pit and advan
 
 ### Meaning
 
-11.42. Stand upright for our aid like god Savitṛ—upright as winner of strength, when with bright ointments and singers we call upon you!
+11.42. Stand upright for our aid like god Savitṛ—upright as winner of strength, when with bright ornaments and singers we call upon you!
 
 ### Explanation
 
@@ -481,7 +481,7 @@ While the clay-bearing fire is carried, the *Adhvaryu* pacifies Agni (called A�
 
 ### Meaning
 
-11.46. Let the steed go forth neighing, the winged ass braying, bearing Agni *Purīṣya*—may he not fall before his full lifespan! The bull bearing the male Agni, the marine embryo of the waters—O Agni, come to the feast!
+11.46. Let the steed go forth neighing, the swift ass braying, bearing Agni *Purīṣya*—may he not fall before his full lifespan! The bull bearing the male Agni, the marine embryo of the waters—O Agni, come to the feast!
 
 ### Explanation
 
@@ -511,7 +511,7 @@ Addressing the herbs and ritual enclosure, the verse announces that Agni—their
 
 ### Meaning
 
-11.49. Blazing forth with broad might, beat back foes, *rakṣas*es, and diseases; may I abide in the shelter of the great, well-sheltering Agni, in the guidance of him who is easy to invoke!
+11.49. Blazing forth with broad might, beat back foes, demons, and diseases; may I abide in the shelter of the great, well-sheltering Agni, in the guidance of him who is easy to invoke!
 
 ### Explanation
 
@@ -591,7 +591,7 @@ This verse invokes Sinīvālī, richly adorned with braided hair (*sukapardā*),
 
 ### Meaning
 
-11.57. Let Aditi fashion the *ukhā* with power, with her two arms, with thought; as a mother bears a son in her lap, let her bear Agni in her womb! You are the head of Makha!
+11.57. May Aditi make the fire-pan with strength, with both arms and with thought. As a mother holds a son in her lap, may she carry Agni, the embryo. You are the head of Makha.
 
 ### Explanation
 
@@ -611,11 +611,11 @@ As the four sides/layers of the *ukhā* are built up, four cosmic classes of dei
 
 ### Meaning
 
-11.59. You are Aditi's girdle (*rāsnā*)! May Aditi grasp your rim/opening (*bila*)! Having made that great earthen *ukhā* as a womb for Agni, Aditi gave it to her sons, saying, "Let them bake it!"
+11.59. You are Aditi's girdle (*rāsnā*)! May Aditi grasp your opening (*bila*)! Having made that great earthen *ukhā* as a womb for Agni, Aditi gave it to her sons, saying, "Let them bake it!"
 
 ### Explanation
 
-Spoken while attaching the decorative clay belt (*rāsnā*) and shaping the rim (*bila*) of the pot, the mantra places the finished wet vessel under Aditi's care to be fired by her sons, the gods.
+The printed *rāmnāsi* is read here as *rāsnā asi*, “you are the girdle.” The opening and girdle belong to the clay fire-pan Aditi gives to her sons.
 
 ## 11.61
 
@@ -631,7 +631,7 @@ Before baking, the unfired *ukhā* is dried and smoked (*dhūpana*) over horse-d
 
 ### Meaning
 
-11.61. Let goddess Aditi, attended by all the gods, dig the firing pit in the seat of the earth in the manner of Aṅgiras! Let the wives of the gods, attended by all the gods, set you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the goddesses *Dhiṣaṇās*, attended by all the gods, kindle the fire around you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the goddesses *Varūtrīs*, attended by all the gods, heat you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the divine women (*Gnās*), attended by all the gods, bake you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the wives with unbroken wings, attended by all the gods, bake you in the seat of the earth in the manner of Aṅgiras, O *ukhā*!
+11.61. Let goddess Aditi, attended by all the gods, dig you, O firing pit, in the seat of the earth in the manner of Aṅgiras! Let the wives of the gods, attended by all the gods, set you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the goddesses *Dhiṣaṇās*, attended by all the gods, kindle the fire around you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the goddesses *Varūtrīs*, attended by all the gods, heat you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the divine women (*Gnās*), attended by all the gods, bake you in the seat of the earth in the manner of Aṅgiras, O *ukhā*! Let the wives with unbroken wings, attended by all the gods, bake you in the seat of the earth in the manner of Aṅgiras, O *ukhā*!
 
 ### Explanation
 
@@ -671,7 +671,7 @@ The pot is set upright and placed under Mitra's guardianship (*paridāna*) so th
 
 ### Meaning
 
-11.65. Let the Vasus pour/coat you with the *Gāyatrī* meter in the manner of Aṅgiras! Let the Rudras pour/coat you with the *Triṣṭubh* meter in the manner of Aṅgiras! Let the Ādityas pour/coat you with the *Jagatī* meter in the manner of Aṅgiras! Let the Viśvedevas Vaiśvānara pour/coat you with the *Anuṣṭubh* meter in the manner of Aṅgiras!
+11.65. Let the Vasus coat you with the *Gāyatrī* meter in the manner of Aṅgiras! Let the Rudras coat you with the *Triṣṭubh* meter in the manner of Aṅgiras! Let the Ādityas coat you with the *Jagatī* meter in the manner of Aṅgiras! Let the Viśvedevas Vaiśvānara coat you with the *Anuṣṭubh* meter in the manner of Aṅgiras!
 
 ### Explanation
 
@@ -731,11 +731,11 @@ Taken from *RV* 8.60.14 / *SV*, this *gāyatrī* praises Agni as he is establish
 
 ### Meaning
 
-11.71. From the farthest region cross over to the best things; wherever I am, protect them!
+11.71. Cross here from the farther path toward the better one. Protect her where I am.
 
 ### Explanation
 
-A brief prayer calling Agni to traverse the farthest distance and watch over the sacrificer's household and possessions wherever he may be.
+The feminine singular *tām*, “her,” points back to a feminine noun, possibly the nearer path. The interpretation of *saṃvataḥ* and *varām* is uncertain.
 
 ## 11.73
 
@@ -801,7 +801,7 @@ With the placing of kindling sticks (*samidh*) in the *ukhā*, a series of fierc
 
 ### Meaning
 
-11.78. With your tusks the plunderers (*malimlu*), with your grinders the robbers, with your jaws the thieves—O blessed lord, chew them well-chewed!
+11.78. With your tusks devour the prowlers, with your grinders the robbers, with your jaws the thieves. Blessed lord, chew them thoroughly.
 
 ### Explanation
 

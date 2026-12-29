@@ -11,7 +11,7 @@ chapter: 10
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "16c10e892c044aed95a37e7ec7a6fb0d10c7a6716a82ef3d57d5adccb4f71e54"
+textSourceHash: "4d49e1255bc6a702f8b54fcc2a1010f2d75d76333f24907afda6d0e717b09a1d"
 ---
 
 Adhyāya 10 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) completes the *Rājasūya* (Royal Consecration) liturgy (`10.1`–`10.30`) and closes with four introductory verses for the *Caraka Sautrāmaṇī* (`10.31`–`10.34`). The *Rājasūya* section opens with the solemn gathering and mixing of seventeen diverse waters—rivers like the Sarasvatī, ocean, rain, dew, and well waters (`10.1`–`10.4`)—followed by the *Pārtha* oblations (`10.5`), the vesting of the king in the *tārpya* and inner garments (`10.8`), the *Āvid* ("proclamation") formulas (`10.9`), the king's ascent through the five cosmic quarters (`10.10`–`10.14`), the *Abhiṣeka* royal unction (`10.17`–`10.18`), the *Viṣṇukrama* steps and ceremonial cattle-raid chariot drive (`10.19`–`10.23`), the *Haṃsavatī* verse (`10.24`), and the enthronement on a tiger-skin seat with the symbolic dice-throw and *Daśapeya* purification (`10.25`–`10.30`).
@@ -32,7 +32,7 @@ This Sanskrit editorial heading introduces the concluding *adhyāya* of the *Rā
 
 ### Meaning
 
-10.1. The gods took up the honeyed waters, rich in vigor, royal-impelling, gleaming—with which they anointed Mitra and Varuṇa, with which they led Indra past hostile powers!
+10.1. The gods gathered the sweet waters, shining and rich in nourishment, the waters that consecrate kings. With them they anointed Mitra and Varuṇa. With them they led Indra past his foes.
 
 ### Explanation
 
@@ -96,23 +96,23 @@ Purifying the mixed *abhiṣeka* waters with *darbha* blades and a small piece o
 
 ### Explanation
 
-Quoting *RV* 10.30.10 / *VS* *abhiṣeka* praise of Varuṇa dwelling among the cosmic waters, as the consecration vessels are set before the *Maitrāvaruṇa* / *Āhavanīya* hearth.
+After the waters gather for a common feast the hymn places Varuṇa among them like a child among mothers. The expression translated “active works” is uncertain.
 
 ## 10.9
 
 ### Meaning
 
-10.8. You are the outer caul (*ulba*) of sovereignty (*kṣatra*)! You are the inner womb-membrane (*jarāyu*) of sovereignty! You are the womb (*yoni*) of sovereignty! You are the navel (*nābhi*) of sovereignty! You are Indra's Vṛtra-slaying power! You belong to Mitra; you belong to Varuṇa! Through you may this man slay Vṛtra! You are the splitter (*dṛvā*), the shatterer (*rujā*), the shielder/earth (*kṣumā*)! Protect him in front! Protect him behind! Protect him sideways—protect him from all quarters!
+10.8. You are the caul of royal power. You are its placenta. You are its womb. You are its navel. You are Indra’s weapon against Vṛtra. You belong to Mitra and to Varuṇa. With you may this man kill Vṛtra. You are the Splitter. You are the Shatterer. You are Kṣumā. Guard him as he faces east. Guard him as he faces west. Guard him as he turns to either side. Guard him from every quarter.
 
 ### Explanation
 
-Dressing the king-elect in symbolic royal birth-garments—an inner *tārpya* linen garment (caul), a woollen *pāṇḍva* mantle (placenta), an upper *adhivāsa* robe (womb), and a headband (*uṣṇīṣa*, navel)—and handing him a bow and three arrows ("Indra's Vṛtra-slayer"), the priest births him ritually into *kṣatra* sovereignty and shields him on all sides.
+The clothing of the king evokes a birth into royal power. The priest then addresses a bow and three arrows. The meaning of the third arrow’s name, Kṣumā, is uncertain.
 
 ## 10.10
 
 ### Meaning
 
-10.9. Known (*āvitta*), O men (*maryāḥ*)! Known is Agni, Lord of the House! Known is Indra of wide renown! Known are Mitra and Varuṇa, upholders of cosmic law (*dhṛtavrata*)! Known is Pūṣan, all-knowing! Known are Heaven and Earth, all-beneficent! Known is Aditi of wide shelter!
+10.9. Let it be public, men! Agni, lord of the household, has been informed. Indra of great renown has been informed. Mitra and Varuṇa, steadfast in their vows, have been informed. Pūṣan, who knows all, has been informed. Heaven and Earth, benefactors of all, have been informed. Aditi, who gives wide shelter, has been informed.
 
 ### Explanation
 
@@ -192,7 +192,7 @@ Quoting *RV* 5.62.8 (adapted) as the king stands raising both arms like a pillar
 
 ### Meaning
 
-10.17. With the splendor of Soma I anoint you, with the brilliance of Agni, with the luster of Sūrya, with the vital power of Indra! Be the lord of domains (*kṣatrapati*) over domains; protect beyond missiles!
+10.17. I anoint you with Soma’s splendour, Agni’s brilliance, the sun’s radiance and Indra’s power. Be lord over all ruling powers. Keep us safe beyond the reach of flying missiles.
 
 ### Explanation
 
@@ -222,11 +222,11 @@ After rubbing the unction waters across his limbs with a black-antelope horn and
 
 ### Meaning
 
-10.20. O Prajāpati, no other than you has encompassed all these forms; whatever we desire when we offer to you, let that be ours! This man is the father of so-and-so, that one is his father! May we be lords of riches—*svāhā*! O Rudra, whatever is your supreme name *Krivi*—into that this is offered; you are well-offered (*ameṣṭa*)—*svāhā*!
+10.20. Prajāpati, no one but you has encompassed all these forms. May we have what we desire when we offer to you. This man is the father of so-and-so, and that man is his father. May we be masters of wealth. Svāhā! Rudra, Krivi is your highest name. In that name you are offered. You are offered at home. Svāhā!
 
 ### Explanation
 
-Offering the *Prāṇa-homa* / *Nāma-vyatīṣaṅga* oblation with *RV* 10.121.10 (*prajāpate na tvad...*), the priest formally weaves the names of the king and his heir together ("This is the father of N.; N. is his father") to secure dynastic continuity, followed by an appeasing oblation to Rudra under his ancient name *Krivi*.
+A prayer to Prajāpati encloses a declaration of kinship. The final words address Rudra. The rendering “offered at home” takes the obscure *ameṣṭam* as *amā* and *iṣṭam* and is uncertain.
 
 ## 10.22
 
@@ -272,7 +272,7 @@ This is the celebrated *Haṃsavatī* stanza (*RV* 4.40.5), recited as the king 
 
 ### Meaning
 
-10.25. So great are you, lifespan are you—place lifespan in me! Yoked-fellow are you, luster are you—place luster in me! Vigor are you—place vigor in me! I bring down the two arms of you two, Indra's deed-doers of heroism!
+10.25. So great are you. You are life. Place life in me. You are a yoke mate. You are radiance. Place radiance in me. You are nourishment. Place nourishment in me. I bring you both down close, Indra’s two arms that perform heroic deeds.
 
 ### Explanation
 
@@ -292,17 +292,17 @@ Seating the consecrated king upon the *khadira*-wood throne covered with the tig
 
 ### Meaning
 
-10.27. Varuṇa of true ordinances (*dhṛtavrata*) has sat down within the dwellings, of good insight, for supreme sovereignty (*sāmrājya*)!
+10.27. Varuṇa, whose observance calls for ghee, has taken his seat among the households. Wise in counsel, he takes his place for sovereign rule.
 
 ### Explanation
 
-Quoting *RV* 1.25.10 as the king sits enthroned, the priest identifies the enthroned monarch with Varuṇa Dhṛtavrata presiding over his subjects.
+The wording here is *ghṛtavrata*, which links Varuṇa’s observance to clarified butter. The verse associates his seat among the households with sovereignty.
 
 ## 10.29
 
 ### Meaning
 
-10.28. Overcomer are you—let these five quarters be ordered for you! O *Brahman* priest! You are *Brahman*, you are Savitṛ of true impulsion! You are Varuṇa of true vigor! You are Indra of all-pervading vigor! You are Rudra, most benign! Doer of much, doer of better, doer of more! You are Indra's thunderbolt—with that subdue (*radhya*) for me!
+10.28. You hold sway. May these five directions be in order for you. O Brahman priest, you are Brahman. You are Savitṛ, whose impulse comes true. You are Varuṇa of true might. You are Indra, whose strength lies in the people. You are kindly Rudra. You make much, you make better, you make more. You are Indra’s thunderbolt. With it succeed for me.
 
 ### Explanation
 
@@ -332,7 +332,7 @@ Concluding the *Rājasūya* section (`10.1`–`10.30`), this formula accompanies
 
 ### Meaning
 
-10.31. Ripen/ferment for the Aśvins! Ripen for Sarasvatī! Ripen for Indra Sutrāman ("Good Protector")! Purified by Vāyu with the strainer, the Soma has flowed out turning inward—the close companion of Indra!
+10.31. Ripen for the Aśvins, ripen for Sarasvatī, ripen for Indra the good protector. Vāyu has been purified with the strainer. Soma, Indra’s yokefellow and friend, has flowed through, turning inward.
 
 ### Explanation
 
@@ -342,7 +342,7 @@ Verses `10.31`–`10.34` introduce the *Caraka Sautrāmaṇī* (a shorter varian
 
 ### Meaning
 
-10.32. Willingly indeed, rich in barley as we are, just as reapers cut in due order, parting [the stalks]—here and here prepare meals for those who worship the utterance of homage of the *barhis* grass! Drawn with a support are you—you for the Aśvins, you for Sarasvatī, you for Indra Sutrāman!
+10.32. Might even we have barley? As reapers separate the stalks and cut them in order, prepare food here and here for those who worship with a word of homage at the sacrificial grass. You have been drawn with a support. I take you for the Aśvins, for Sarasvatī and for Indra the good protector.
 
 ### Explanation
 
@@ -352,11 +352,11 @@ Quoting *RV* 10.131.2 (the hymn of Indra healed by the Aśvins and Sarasvatī af
 
 ### Meaning
 
-10.33. We two, O Aśvins, drinking together the *surā* draught at the Asura Namuci's place, O lords of beauty, aided Indra in his deeds!
+10.33. We … O Aśvins, lords of beauty, having drunk the liquor together at the house of Namuci the Asura, you two helped Indra in his deeds.
 
 ### Explanation
 
-Quoting *RV* 10.131.4, recalling the Vedic myth in which Namuci tricked Indra into drinking an intoxicating *surā*-*soma* brew that drained his strength until the divine physicians, the Aśvins, intervened.
+The opening *vayam* means “we” but the rest of the line addresses the two Aśvins. The syntax is uncertain. The dual verb identifies the twins as the ones who helped Indra.
 
 ## 10.35
 

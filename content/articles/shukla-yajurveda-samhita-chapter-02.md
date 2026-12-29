@@ -10,7 +10,7 @@ chapter: 2
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "38776a736e86c49a52c3de5dac570ceb37f3590be2a9758cb4983a25a03cd938"
+textSourceHash: "04ce0f3357edaa39aa0a6c93cb62a25b097de89ad904d0d85a1413c94312548f"
 ---
 
 Adhyāya 2 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) carries the *Darśapūrṇamāseṣṭi* from altar preparation through its main oblations and concluding rites (`2.1`–`2.28`), and then supplies the formulas for the *Piṇḍapitṛyajña*—the monthly New Moon offering of rice balls (*piṇḍas*) to the departed Fathers (*Pitṛs*, `2.29`–`2.34`). In the main sacrifice, the *Adhvaryu* lays down the *barhis* grass, encloses the *Āhavanīya* fire with three *paridhi* sticks, seats the three butter ladles (*juhū*, *upabhṛt*, *dhruvā*), executes the *prayāja* fore-offerings, main *ājya* and *havis* oblations, *iḍā* communion, *anuyāja* after-offerings, *śaṃyuvāka*, *patnīsaṃyāja*, *Viṣṇukrama* steps, and the release of the *vrata* vow.
@@ -111,7 +111,7 @@ While ladling *ājya* from the *upabhṛt* into the *juhū* without spilling a d
 
 ### Meaning
 
-2.9. O Agni, accept the *Hotṛ*-office, accept the messenger-office! May Heaven and Earth protect you; protect Heaven and Earth! May Agni Sviṣṭakṛt ("Maker of Good Sacrifice") be with the clarified butter oblation for Indra and the gods—*svāhā*! Light with light!
+2.9. Agni, you have performed the Hotṛ’s office and the messenger’s task. May heaven and earth protect you. Protect heaven and earth. May Indra make the offering good for the gods with the ghee oblation. Svāhā. Let light join light.
 
 ### Explanation
 
@@ -121,7 +121,7 @@ Recited during the *Sviṣṭakṛt* oblation (the concluding share of the cooke
 
 ### Meaning
 
-2.10. May Indra place this vital faculty (*indriya*) in me; may bounteous riches attend us! May our blessings be fulfilled, may our prayers come true! Invoked is Mother Earth; may Mother Earth invite me! Agni from the *Āgnīdhra* hearth—*svāhā*!
+2.10. May Indra put this power in me. May riches and generous patrons attend us. May the blessings be ours. May our prayers come true. We have called Mother Earth. May Mother Earth call me. Agni from the fire tender’s hearth, svāhā.
 
 ### Explanation
 
@@ -191,7 +191,7 @@ Offering the *prastara* grass bundle into the fire after anointing its tips with
 
 ### Meaning
 
-2.17. That enclosure which you put around yourself, O god Agni, when hiding from the Paṇis—that very one I bring to you according to your pleasure, lest it fall away from your awareness. Enter into the dear abode (*pāthas*) of Agni!
+2.17. Divine Agni, the enclosing stick you put around yourself when the Paṇis hid you, that very stick I bring to you as you please, lest it escape your notice. Go, both of you, into Agni’s beloved abode.
 
 ### Explanation
 
@@ -201,7 +201,7 @@ Tossing the three *paridhi* enclosing sticks into the fire, the priest recalls t
 
 ### Meaning
 
-2.18. You are sharers of the drippings, mighty gods, standing on the *prastara*, dwelling by the enclosing sticks! All of you, welcoming this speech, seat yourselves on this *barhis* and rejoice—*svāhā vāṭ*!
+2.18. You share in the drippings, gods mighty with nourishment, you who stand on the bundle of grass and you at the enclosing sticks. All of you, acclaiming this speech, take your seats here on the sacred grass and rejoice. Svāhā, vāṭ.
 
 ### Explanation
 
@@ -221,11 +221,11 @@ Addressing the *juhū* and *upabhṛt* ladles as "yoke-bearers" (*dhuryau*) when
 
 ### Meaning
 
-2.20. O Agni of undeceived life, most cool/gracious, guard me from the missile! Guard from entanglement; guard from faulty sacrifice; guard from bad food—make our food free from poison! In a comfortable seat—*svāhā vāṭ*! To Agni, lord of rest/cohabitation—*svāhā*! To Sarasvatī, mistress of fame—*svāhā*!
+2.20. Agni of inviolate life, most gracious one, guard me against the bolt. Guard against the snare. Guard against faulty sacrifice. Guard against bad food. Make our food free of poison. In a comfortable resting place, svāhā, vāṭ. To Agni, lord of rest, svāhā. To Sarasvatī, who shares in fame, svāhā.
 
 ### Explanation
 
-During the *patnīsaṃyāja* (offerings made in the *Gārhapatya* fire with the sacrificer's wife, honoring Soma, Tvaṣṭṛ, the wives of the gods, and Agni Gṛhapati), the priest prays for wholesome food, protection from ritual error, and domestic harmony, closing with offerings to Agni Saṃveśapati and Sarasvatī.
+The opening address is difficult. The reading of *’śītama* as “most gracious” is tentative. The prayer asks for protection from harm and for wholesome food.
 
 ## 2.22
 
@@ -291,7 +291,7 @@ Gazing toward the sun (or the *Āhavanīya* fire) and turning clockwise (*pradak
 
 ### Meaning
 
-2.27. O Agni, lord of the house (*Gṛhapati*), through you, O Agni, the lord of the house, may I become a good householder; through me, O Agni, the lord of the house, may you be well-served as householder! May our householderships be not one-sided (i.e., harmoniously balanced) for a hundred winters! I turn following the turning course of the sun!
+2.27. Agni, lord of the house, with you as master of the house may I be a good householder. Agni, with me as master of the house may you be a good householder. May our two households stand together for a hundred winters. I turn with the turning sun.
 
 ### Explanation
 
@@ -321,11 +321,11 @@ Verses `2.29`–`2.34` introduce the *Piṇḍapitṛyajña*, performed on the a
 
 ### Meaning
 
-2.30. Those Asuras who, putting on various forms, roam about at their own will, bearing the distant forts and near forts—may Agni drive them away from this world!
+2.30. Those who are Asuras yet put on different forms and roam by their own power, those plunderers and robbers who carry things away, may Agni drive them out of this world.
 
 ### Explanation
 
-Drawing a protective boundary line or placing a firebrand (*ulmuka*) to the south of the *Piṇḍapitṛyajña* altar (*cf. RV* 10.162 / *AV* variants), the *yajamāna* calls on Agni to expel shape-shifting Asuras who try to intercept the ancestral offerings.
+The speaker seeks to keep the Asuras from carrying off the ancestral offerings. The senses “plunderers” and “robbers” for *parāpuraḥ* and *nipuraḥ* are uncertain.
 
 ## 2.32
 

@@ -33,7 +33,7 @@ This Sanskrit editorial heading introduces the thirty-fourth *adhyāya*, noting 
 
 ### Meaning
 
-34.1. That divine [mind] which travels far away from one who is awake, and likewise returns to one who is asleep—that far-going one, the single light of lights—may that mind of mine be of auspicious resolve (*śivasaṃkalpa*)!
+34.1. That divine light which goes far when I am awake and goes just as far when I sleep, that far-ranging light of lights, may that mind of mine resolve on what is good.
 
 ### Explanation
 
@@ -263,7 +263,7 @@ From *RV* 1.91.23, appealing to *Soma* to champion the worshipper's prosperity a
 
 ### Meaning
 
-34.24. He has surveyed the eight peaks of the earth, the three desert/plains leagues, and the seven rivers; golden-eyed god Savitṛ has come, bestowing choice treasures upon the giver!
+34.24. He surveyed the eight directions of the earth, the three stretches of wasteland and the seven rivers. Golden-eyed Savitṛ, the god, has come bearing treasures the giver desires.
 
 ### Explanation
 
@@ -313,11 +313,11 @@ From *RV* 8.5.11 (or *RV* 1.46-style *gāyatrī*), a brief invitation to the twi
 
 ### Meaning
 
-34.29. Place wealth-winning speech in us, O Aśvins; fashion a wise thought for us, O wondrous bulls! For help in non-gambling/contest-free peace (*adyūtye*) I call you both; be for our growth in the winning of strength!
+34.29. Aśvins, bring us fruitful speech. Fashion our thought, mighty workers of wonders. I call you both to help where there is no gambling. Help us grow as we win the prize.
 
 ### Explanation
 
-From *RV* 1.112.24 (or *AV* parallel), invoking the Aśvins for inspired speech, wisdom, and prosperity.
+The sense of *adyūtye* is uncertain.
 
 ## 34.31
 
@@ -343,7 +343,7 @@ From *RV* 1.35.2, the famous evening/cosmic Savitṛ stanza picturing the golden
 
 ### Meaning
 
-34.32. O Night, the earthly space has been filled with the ordinances/radiances (*dhāmabhiḥ*) of the Father; mighty, you spread abroad to the seats of heaven; the brilliant/intense darkness rolls onward!
+34.32. Night, the powers of the Father have filled the earthly expanse. Mighty one, you spread to the seats of heaven. Dense darkness rolls on.
 
 ### Explanation
 
@@ -463,7 +463,7 @@ From *RV* 1.22.18, celebrating Viṣṇu's cosmic three strides (*trivikrama*) t
 
 ### Meaning
 
-34.44. That supreme step of Viṣṇu the wakeful, inspired sages kindle/illumine with praise!
+34.44. With their praise the wakeful, inspired poets kindle that highest step of Viṣṇu.
 
 ### Explanation
 
@@ -603,7 +603,7 @@ From *RV* 1.40.5, declaring that the sacred mantra uttered by Brahmaṇaspati be
 
 ### Meaning
 
-34.58. O Brahmaṇaspati, you are the guide of this hymn (*sūkta*): take note and quicken our offspring! All that which the gods favor is auspicious; may we speak lofty words in the assembly, rich in heroes! [Cues: "He who all these (*Ya imā viśvā*)"; "Viśvakarman (*Viśvakarmā*)"; "He who is our father (*Yo naḥ pitā*)"; "Lord of food, give us of food (*Annapate 'nnasya no dehi*)"] (A.V. 17, 11.)
+34.58. Brahmaṇaspati, be the guide of this hymn and stir our offspring to life. All that the gods protect is good. With brave sons, may we speak great words at the assembly. The following opening words recall other formulas. “He who all these …” “Viśvakarman …” “He who is our father …” “Lord of food, give us food …” (A.V. 17, 11.)
 
 ### Explanation
 

@@ -32,31 +32,31 @@ This Sanskrit editorial heading introduces the twenty-fifth *adhyāya*, which be
 
 ### Meaning
 
-25.1. Young meadow grass (*śāda*) he gratifies with the teeth; water-moss (*avakā*) with the gums/tooth-roots; earth with the tooth-sockets; *tega* (stinging insects/worms) with the fangs; Sarasvatī's tip of the tongue with the tongue; loud noise with the neighing/snorting; the palate with strength/food; the waters with the jaws/mouth; the bull with the testicles; the Ādityas with the whiskers/beard; the path with the eyebrows; Heaven and Earth with the eyelids; lightning with the pupils; to the White, *svāhā*! To the Black, *svāhā*! The outer eyelashes are the near sugarcanes (*ikṣu*); the inner eyelashes are the far sugarcanes!
+25.1. Grass with the teeth, water weed with the roots of the teeth, clay with the sockets and tegas with the fangs. The tip of the tongue belongs to Sarasvatī. The tongue’s loud sound goes with the neigh, strength with the jaws, water with the mouth, the bull with the testicles, the Ādityas with the whiskers, the path with the eyebrows, heaven and earth with the eyelids and lightning with the pupils. To the white, svāhā! To the black, svāhā! The farther lashes are the nearer sugarcanes, the nearer lashes the farther sugarcanes.
 
 ### Explanation
 
-Verses `25.1`–`25.9` map the horse's entire anatomy onto cosmic equivalents while offering *svāhā* libations of horse-broth and fat. Section `25.1` covers the mouth, teeth, tongue, jaws, genitals, and eyes.
+The offerings pair parts of the horse with elements of its world. The division of the words around *jihvāyā* is uncertain. The isolated *tālu*, palate, may belong with the preceding sound of the neigh. The exact identity of the *tegas* is unclear.
 
 ## 25.3
 
 ### Meaning
 
-25.2. Wind with out-breath; the two nostrils with in-breath; the *upayāma* ladle with the lower lip; the *sad* (seat/being) with the upper lip; the inner world with brightness; the outer world with reflection; the *niveṣya* (whirlpool/eddy) with the crown of the head; thunder with the roar/snorting; the thunderbolt (*aśani*) with the brain; lightning with the pupils; the two ears with hearing; the two hearings with the ears; blood/clotted gore (*tedanī*) with the lower throat; the waters with the dry throat/gullet; thought with the nape-sinews; Aditi with the head; Destruction (*Nirṛti*) with the hairless/bald crown (*nirjarjalpa*); the vital airs with loud cries; and the whirlwind (*reṣman*) with the mane-tuft (*stupa*).
+25.2. Wind with out-breath, nostrils with in-breath, the support with the lower lip, being with the upper, the inside with brightness and the outside with reflection. The eddy with the crown, thunder with the snort, the thunderbolt with the brain, lightning with the pupils, hearing with the ears and ears with the organs of hearing. Piercing pain with the lower throat, waters with the dry throat, thought with the neck tendons, Aditi with the head, Nirṛti with the bare head, the breaths with the cries and the whirlwind with the tuft of hair.
 
 ### Explanation
 
-Continuing from the head and neck, this section connects breath, lips, skull, brain, ears, throat, and mane with wind, thunder, lightning, Aditi, and Nirṛti.
+The wording that pairs *tedanī* with the lower throat and *nirjarjalpena śīrṣṇā* with Nirṛti is obscure. The identifications of pain and the bare head are tentative.
 
 ## 25.4
 
 ### Meaning
 
-25.3. Gnats/mosquitoes with the hair; Indra Svapas ("of good works") with the shoulder-crest (*vaha*); Bṛhaspati with the perch of birds (*śakunisāda*, back/withers); tortoises with the hooves; the assault/stride with the fetlocks; partridges with the droppings; speed with the shanks; the road with the forelegs; the forest with the knee-hollow (*jāmbīla*); Agni with the swift-ache/pasterns (*atiruj*); Pūṣan with the fore-arms; the Aśvins with the shoulders; and Rudra with the *rorā* (knee-caps/joints).
+25.3. Gnats with the hairs, skillful Indra with the load-bearing part, Bṛhaspati with the birds’ perch, tortoises with the hooves, stride with the thick joints, partridges with the droppings, speed with the shanks and the road with the forelegs. The forest with the hollow of the knee, Agni with the two atiruj joints, Pūṣan with the forearms, the Aśvins with the shoulders and Rudra with the two rorā joints.
 
 ### Explanation
 
-This section treats the horse's coat, shoulders, back, hooves, legs, and joints, linking its swiftness and footing to Indra, Bṛhaspati, Agni, Pūṣan, the Aśvins, and Rudra.
+The precise parts denoted by *sthūra*, *ṛkṣalā*, *jāmbīla*, *atiruj* and *rorā* are uncertain. The pairings with speed and the road indicate that the passage concerns the legs and joints.
 
 ## 25.5
 
@@ -102,17 +102,17 @@ The anatomical inventory turns inward to the digestive, urinary, and reproductiv
 
 ### Meaning
 
-25.8. Indra's is the breast (*kroḍa*); Aditi's is the chest/belly-side (*pājasya*); of the Quarters are the collarbones; Aditi's is the rump/pelvis (*bhasad*); rain-clouds (*jīmūta*) with the pericardium/heart-covering (*hṛdayaupaśa*); the mid-air with the pericardium (*purītat*); sky-mist (*nabhas*) with the abdomen (*udarya*); two *cakravāka* birds with the two lungs/kidneys (*matasna*); the sky with the two kidneys (*vṛkka*); mountains with the *plāśi* organs; pebbles/stones with the spleen (*plīhan*); ant-hills with the lungs (*kloman*); lumps/clods with the *glau* (glands/wombs); thickets/bushes with the veins (*hirā*); flowing streams with the *hrada* (cavities/heart-pools); the ocean with the belly (*udara*); and Agni Vaiśvānara with the ash/residue (*bhasman*).
+25.8. The breast belongs to Indra, the underbelly to Aditi, the collarbones to the quarters and the rump to Aditi. Rain clouds with the covering of the heart, midair with the heart sac, the sky with the contents of the belly, two ruddy shelducks with the two matasnas and heaven with the kidneys. Mountains with the plāśis, stones with the spleen, anthills with the lungs, thickets with lumps of flesh, streams with the veins, pools with the flanks, ocean with the belly and Vaiśvānara with the ash.
 
 ### Explanation
 
-This section maps the thoracic and abdominal organs—heart, lungs, kidneys, spleen, veins, and stomach—onto grand landscape features such as clouds, mountains, streams, and the ocean.
+The pairs of landscape features and organs are clearest where the streams correspond to veins and the ocean to the belly. The identification of several organs, particularly *matasna*, *plāśi*, *kloman* and *glau*, is uncertain.
 
 ## 25.10
 
 ### Meaning
 
-25.9. Separation/support (*vidhṛti*) with the navel; butter (*ghṛta*) with the broth (*rasa*); waters with the soup (*yūṣan*); sunbeams with the scattered drops; mist with the steam; ice (*śīna*) with the marrow/fat (*vasā*); frost with the tears; hailstones with the eye-rheum (*dūṣīkā*); the *Rakṣases* with the blood; variegated things with the limbs; stars (*nakṣatras*) with the beauty/form; Earth with the skin—to Jumbaka, *svāhā*!
+25.9. Support with the navel, what is held firm with the juices, waters with the broth, rays with the droplets, mist with the steam, cold with the fat, drops with the tears and hail with the discharge from the eyes. Demons with the blood, variegated things with the limbs, the stars with the form and earth with the skin. To Jumbaka, svāhā!
 
 ### Explanation
 
@@ -166,7 +166,7 @@ From *RV* 10.121.2, declaring both death and immortality to stand within Prajāp
 
 ### Explanation
 
-Verses `25.14`–`25.23` reproduce the famous ten-verse *Viśvedevāḥ* hymn of Gotama Rāhūgaṇa (*RV* 1.89.1–10), widely chanted in Vedic liturgy as a *Śānti* (blessing and peace) hymn—here accompanying the *Aśvamedha* gifts and conclusion.
+The printed *viśvato dabdhāso* can be read with an elided initial vowel in *adabdhāsaḥ*, “undeceived.” This reading agrees with the following word for unhindered purposes.
 
 ## 25.16
 
@@ -342,7 +342,7 @@ From *RV* 1.162.8, sacralizing every piece of tack and fodder connected with the
 
 ### Meaning
 
-25.32. What of the horse's raw flesh the fly ate, or what stuck to the anointing-splinter (*svaru*) and the axe (*svadhiti*), or what was on the hands and nails of the preparer (*śamitṛ*)—let all those things of yours be even among the gods!
+25.32. Whatever the fly ate of the horse’s raw flesh, whatever stuck to the splinter or the axe, whatever clung to the slaughterer’s hands and nails, may all those parts of you be with the gods.
 
 ### Explanation
 
@@ -352,7 +352,7 @@ From *RV* 1.162.9, ensuring no particle of the consecrated victim is lost or pro
 
 ### Meaning
 
-25.33. Whatever undigested grass (*ūvadhya*) oozes from his belly, whatever smell of raw flesh there is—let the preparers make that well done, and cook the sacrificial victim to thorough ripeness!
+25.33. Whatever gut contents give off an odor from the belly, whatever smell there is of raw flesh, let the slaughterers put it right. Let them cook the sacrificial victim thoroughly.
 
 ### Explanation
 
@@ -382,7 +382,7 @@ From *RV* 1.162.12, describing the inspection of the cooked sacrificial meat and
 
 ### Meaning
 
-25.36. The testing-fork (*nīkṣaṇa*) for the meat-cooking cauldron (*ukhā*), the vessels for pouring the broth, the warm covers of the pots, the hooks, and the platters—all adorn the horse!
+25.36. The probe for the pot that cooks the meat, the vessels for pouring broth, the lids that cover the steaming pots, hooks and chopping blocks all adorn the horse.
 
 ### Explanation
 
@@ -422,7 +422,7 @@ From *RV* 1.162.16, dedicating the ceremonial blankets, gold trappings, and fett
 
 ### Meaning
 
-25.40. Where, as you rode or stood in might, someone struck you—loudly snorting—with heel or whip, all those injuries I heal/sweeten for you with sacred prayer (*brahman*), like the oblation with the ladle at sacrifices!
+25.40. Whatever blows a rider dealt you with force when you were shouted at, whether with heel or whip, I put all that right for you with sacred speech, as one prepares offerings with a ladle at the rites.
 
 ### Explanation
 
@@ -452,7 +452,7 @@ From *RV* 1.162.19, describing the three officiants (one carver and two attendan
 
 ### Meaning
 
-25.43. Let not your dear soul (*ātman*) burn with grief as you depart; let not the axe stay lingering in your body! Let not a greedy, unskilled dissector, missing the joints, hack your limbs wrongly with the knife!
+25.43. May your dear life breath cause you no pain as you depart. May the axe never lodge in your body. May no greedy, unskilled carver miss the joint and slash your limbs amiss with his blade.
 
 ### Explanation
 

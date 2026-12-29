@@ -32,7 +32,7 @@ This Sanskrit editorial heading introduces the twenty-ninth *adhyāya*, which su
 
 ### Meaning
 
-29.1. Kindled, anointing the storehouse/receptacle (*kṛdara*) of our thoughts, O Agni, swelling with honey-sweet clarified butter—a swift steed carrying the swift steed, O Jātavedas, convey him to the dear assembly of the gods!
+29.1. Kindled Agni, anointing the heart of our thoughts, swelling with honeyed ghee, swift steed bearing the steed, Jātavedas, carry him to the beloved meeting place of the gods.
 
 ### Explanation
 
@@ -102,7 +102,7 @@ The seventh *āprī* verse addresses the two divine *Hotṛ* priests riding toge
 
 ### Meaning
 
-29.8. May Bhāratī with the Ādityas desire our sacrifice; Sarasvatī with the Rudras has helped us; invoked with the Vasus, may Iḍā in concord—O goddesses, place our sacrifice among the immortals!
+29.8. May Bhāratī with the Ādityas desire our sacrifice. Sarasvatī with the Rudras has helped us. Iḍā is invoked in accord with the Vasus. Goddesses, place our sacrifice among the immortals.
 
 ### Explanation
 
@@ -112,7 +112,7 @@ The eighth *āprī* verse (*Tisro Devīḥ*) unites Bhāratī with the Ādityas,
 
 ### Meaning
 
-29.9. Tvaṣṭṛ begot the hero dear to the gods; from Tvaṣṭṛ was born the swift courser-horse; Tvaṣṭṛ begot all this world—worship here today the maker of much, O *Hotṛ*!
+29.9. Tvaṣṭṛ begot the hero who longs for the gods. From Tvaṣṭṛ was born the swift racing horse. Tvaṣṭṛ brought this whole world into being. Hotṛ, worship here the maker of so much.
 
 ### Explanation
 
@@ -122,7 +122,7 @@ The ninth *āprī* verse honors Tvaṣṭṛ as divine artisan of both the royal
 
 ### Meaning
 
-29.10. Let the horse, anointed by himself with clarified butter, go to the path of the gods in due season! May Vanaspati, knowing the world of the gods, bear the offerings sweetened by Agni!
+29.10. Let the horse, himself anointed with ghee, go to the gods at the appointed time for his portion. May the lord of the forest, who knows the world of gods, carry the offerings made savory by Agni.
 
 ### Explanation
 
@@ -202,11 +202,11 @@ From *RV* 1.163.6, envisioning the horse's true spirit as a solar bird gliding t
 
 ### Meaning
 
-29.18. Here I saw your highest form, eager to win food at the cow's station; whenever a mortal attained enjoyment through you, then you, greatest devourer, awakened/quickened the plants!
+29.18. Here I saw your highest form, eager to win food at the cow’s station. When a mortal gained enjoyment through you, then, most voracious one, you swallowed the plants.
 
 ### Explanation
 
-From *RV* 1.163.7, linking the horse's vitality with nourishment and thriving vegetation.
+The horse is seen at the place of the cow. The epithet *grasiṣṭha*, “most voracious,” suggests eating in the last line, though the verb is uncertain.
 
 ## 29.20
 
@@ -222,7 +222,7 @@ From *RV* 1.163.8, depicting the royal and martial procession trailing the victo
 
 ### Meaning
 
-29.20. Golden-horned (or golden-maned) is he, of bronze are his feet; swift as thought, Indra was his rider (*avara*); the gods themselves came to partake of his oblation—he who first mounted the courser!
+29.20. His horns are gold, his feet are metal. Swift as thought, Indra rode behind. The gods came to eat the offering. He was the first to mount the steed.
 
 ### Explanation
 
@@ -242,7 +242,7 @@ From *RV* 1.163.10, likening galloping *Aśvamedha* steeds to skeins of wild gee
 
 ### Meaning
 
-29.22. Your body is winged for flight, O courser, your mind is swift as the rushing wind; your horns (hooves/manes) spread out in many places go quivering through the forests!
+29.22. Your body is ready for flight, O steed. Your mind is swift as the wind. Your horns spread far and wide, tossing as they move through the forests.
 
 ### Explanation
 
@@ -332,7 +332,7 @@ From *RV* 10.110.6, the *Devīr Dvāraḥ* verse.
 
 ### Meaning
 
-29.31. Pressing out [blessings], adorable, closely joined—let Dawn and Night (*Uṣāsānaktā*) sit down in their womb/seat, the two lofty divine ladies adorned with gold, wearing radiant, bright-spangled splendor!
+29.31. Let Dawn and Night, worthy of worship, close together and resting side by side, sit down in their place, the two tall young women of heaven adorned with gold and wearing splendor flecked with light.
 
 ### Explanation
 
@@ -342,7 +342,7 @@ From *RV* 10.110.7, inviting Dawn and Night to the altar.
 
 ### Meaning
 
-29.32. May the two divine *Hotṛs*, first, fair-voiced, measuring out the sacrifice for man to worship—impelling [us] in assemblies, the two poets, pointing out the eastward light by their direction!
+29.32. The two divine Hotṛ priests stand first, eloquent, measuring out the sacrifice for man to offer. The two poets urge us on in the assemblies and point out the light in the east.
 
 ### Explanation
 
@@ -392,7 +392,7 @@ Closing *RV* 10.110.12 (*Svāhākṛti*), dedicating the offering to the assembl
 
 ### Meaning
 
-29.37. Making a banner (*ketu*) for the bannerless, and form/beauty (*peśas*) for the formless, O hero (*marya*), you were born together with the Dawns!
+29.37. Making a sign for one who had none and a form for one without a form, young man, you were born together with the dawns.
 
 ### Explanation
 
@@ -522,7 +522,7 @@ From *RV* 6.75.12, praying that enemy shafts turn aside and the warrior's body b
 
 ### Meaning
 
-29.50. It strikes their backs, it strikes their thighs—O horse-whip (*aśvājani*), wise one, urge on the horses in battles!
+29.50. It beats their backs and strikes their hindquarters. Horsewhip, urge the discerning horses on in battle.
 
 ### Explanation
 
@@ -572,7 +572,7 @@ From *RV* 6.47.28, invoking the war-chariot itself as a deity (*Deva Ratha*).
 
 ### Meaning
 
-29.55. Cause earth and sky to sigh/tremble; let the far-flung world take note of you! O war-drum (*dundubhi*), in concord with Indra and the gods, drive our enemies farther and farther away!
+29.55. Make earth and heaven resound. Let the far-flung world take notice of you. Drum, in accord with Indra and the gods, drive the enemy farther and farther away.
 
 ### Explanation
 
@@ -602,7 +602,7 @@ From *RV* 6.47.31, closing the battle-hymn with a prayer for the victory of the 
 
 ### Meaning
 
-29.58. A black-necked [goat] for Agni; a ewe for Sarasvatī; a brown [goat] for Soma; a dark one for Pūṣan; a white-backed one for Bṛhaspati; a variegated one for the *Viśve Devāḥ*; a ruddy one for Indra; a speckled one for the Maruts; a united/spotted one (*saṃhita*) for Indra-Agni; a dark-striped-below (*adhorāma*) one for Savitṛ; and a black goat with one white foot (*ekaśitipāt petva*) for Varuṇa.
+29.58. A black-necked animal for Agni, a ewe for Sarasvatī, a brown animal for Soma, a dark one for Pūṣan, a white-backed one for Bṛhaspati, a variegated one for all the gods, a ruddy one for Indra, a speckled one for the Maruts, a compact one for Indra and Agni, one dark underneath for Savitṛ and a black he-goat with one white foot for Varuṇa.
 
 ### Explanation
 
@@ -612,11 +612,11 @@ Sections `29.58`–`29.60` record supplementary victim and oblation lists for th
 
 ### Meaning
 
-29.59. For Agni Anīkavat a red-marked draft-ox (*anaḍvān*); two dark-striped-below ones for Savitṛ and Pūṣan; two silver-naveled ones for the *Viśve Devāḥ*; two tawny hornless goats (*tūparau*) and a speckled one for the Maruts; a black goat for Agni; a ewe for Sarasvatī; and a goat (*petva*) for Varuṇa.
+29.59. A red-marked draft ox for Agni Anīkavat, two dark underneath for Savitṛ, two silver-naveled animals for Pūṣan, two tawny ones for all the gods, a hornless animal, a speckled one for the Maruts, a black goat for Agni, a ewe for Sarasvatī and a he-goat for Varuṇa.
 
 ### Explanation
 
-This prose formula specifies an alternative/supplementary set of victims for Agni Anīkavat, Savitṛ, Pūṣan, the All-Gods, the Maruts, Sarasvatī, and Varuṇa.
+The pairing of the animals and deities in the middle of the list is uncertain, particularly the number and position of *tūparu*.
 
 ## 29.61
 

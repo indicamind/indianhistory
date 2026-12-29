@@ -11,7 +11,7 @@ chapter: 14
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "98b097bd8ee5bda3e531f7b315974fc44f849823228a14ff718e3d6acf49bff5"
+textSourceHash: "d74413ec57327b4ee3cf16100ca765404cc945eca06b93e6f5978d0877bb186d"
 ---
 
 Adhyāya 14 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) provides the liturgical formulas for building the middle three layers—the second (*dvitīyā*), third (*tṛtīyā*), and fourth (*caturthī*) *citis*—of the five-layered *Agnicayana* fire altar. For the second layer (associated with the atmosphere/mid-space and the Aśvins), the chapter presents the five *Āśvinī* bricks, the summer seasonal bricks (*Śukra* and *Śuci*), the *Vaiśvadevī* bricks, and the *Vayasyā* ("life-stage/meter") bricks. For the third layer, it consecrates the middle *svayamātṛṇṇā* brick, the *diśyā* directional bricks, the *Viśvajyotis* brick, the rainy and autumn seasonal bricks, and the *Prāṇabhṛt* and *Chandasya* (metrical and cosmic-item) bricks. For the fourth layer, it lays the eighteen *Stoma-bhāgā* bricks and concludes with the *Sṛṣṭi* ("Creation") bricks, recounting how Prajāpati brought forth creatures, priests, seasons, social orders, animals, and plants through progressive odd-numbered *stoma* praises from 1 to 33.
@@ -112,7 +112,7 @@ The fifth *Āśvinī* brick secures the mid-space (*antarikṣa*) and compass qu
 
 ### Meaning
 
-14.6. Śukra and Śuci are the two summer seasons: you are the inner bond (*antaḥśleṣa*) of Agni! May heaven and earth be ordered, may waters and plants be ordered, may the fires separately bow to supremacy, united in vow! Those fires of one mind between heaven and earth, ordering these two summer seasons—like the gods around Indra let them enter together! With that deity sit firm in the manner of Aṅgiras!
+14.6. Śukra and Śuci are the two summer months. You are Agni’s inner bond. May heaven and earth fit together. May waters and plants fit together. May the fires each take their place. Homage to preeminence. May the fires of one mind and one vow between heaven and earth, fitting themselves to these two summer months, gather around them as the gods gather around Indra. With that deity sit firm together as Aṅgiras did.
 
 ### Explanation
 
@@ -152,7 +152,7 @@ The first twelve *Vayasyā* ("vital-age/vigor") bricks correlate cosmic/animal p
 
 ### Meaning
 
-14.10. Draft-ox-vigor (*anaḍvān vayas*), *Paṅkti* is the meter! Milk-cow-vigor (*dhenu vayas*), *Jagatī* is the meter! Eighteen-month steer-vigor (*tryavi vayas*), *Triṣṭubh* is the meter! Two-year steer-vigor (*dityavāṭ vayas*), *Virāṭ* is the meter! Five-year steer-vigor (*pañcāvi vayas*), *Gāyatrī* is the meter! Three-year calf-vigor (*trivatsa vayas*), *Uṣṇik* is the meter! Four-year steer-vigor (*turyavāṭ vayas*), *Anuṣṭubh* is the meter! [Fill the space, fill the gap, and then sit firm! Indra, Agni, and Bṛhaspati have seated you in this womb! Those speckled cows, pouring sweet milk, mix his Soma at the birth of the gods, in the three clans in the luminous vault of heaven. All songs have magnified Indra, vast as the ocean—best charioteer of charioteers, lord of strengths, true lord!]
+14.10. Draft-ox-vigor (*anaḍvān vayas*), *Paṅkti* is the meter! Milk-cow-vigor (*dhenu vayas*), *Jagatī* is the meter! Eighteen-month steer-vigor (*tryavi vayas*), *Triṣṭubh* is the meter! Two-year steer-vigor (*dityavāṭ vayas*), *Virāṭ* is the meter! Vigor of a steer two and a half years old (*pañcāvi vayas*), *Gāyatrī* is the meter! Three-year calf-vigor (*trivatsa vayas*), *Uṣṇik* is the meter! Vigor of a steer three and a half years old (*turyavāṭ vayas*), *Anuṣṭubh* is the meter! [Fill the space, fill the gap, and then sit firm! Indra, Agni, and Bṛhaspati have seated you in this womb! Those speckled cows, pouring sweet milk, mix his Soma at the birth of the gods, in the three clans in the luminous vault of heaven. All songs have magnified Indra, vast as the ocean—best charioteer of charioteers, lord of strengths, true lord!]
 
 ### Explanation
 
@@ -162,7 +162,7 @@ The remaining seven *Vayasyā* bricks pair stages of cattle maturity with the se
 
 ### Meaning
 
-14.11. O Indra and Agni, make firm the unshakeable brick, you two; with your back you ward off heaven and earth and the mid-space!
+14.11. O Indra and Agni, make firm the unshakeable brick, you two; with your back you hold apart heaven and earth and the mid-space!
 
 ### Explanation
 
@@ -202,7 +202,7 @@ The *Viśvajyotis* ("All-Light") brick of the third layer is seated in the mid-s
 
 ### Meaning
 
-14.15. Nabha and Nabhasya are the two rainy seasons: you are the inner bond (*antaḥśleṣa*) of Agni! May heaven and earth be ordered, may waters and plants be ordered, may the fires separately bow to supremacy, united in vow! Those fires of one mind between heaven and earth, ordering these two rainy seasons—like the gods around Indra let them enter together! With that deity sit firm in the manner of Aṅgiras!
+14.15. Nabhas and Nabhasya are the two rainy months. You are Agni’s inner bond. May heaven and earth fit together. May waters and plants fit together. May the fires each take their place. Homage to preeminence. May the fires of one mind and one vow between heaven and earth, fitting themselves to these two rainy months, gather around them as the gods gather around Indra. With that deity sit firm together as Aṅgiras did.
 
 ### Explanation
 
@@ -212,7 +212,7 @@ Two *ṛtavya* bricks for the monsoon months *Nabha* and *Nabhasya* (*Varṣā*)
 
 ### Meaning
 
-14.16. Iṣa and Ūrja are the two autumn seasons: you are the inner bond (*antaḥśleṣa*) of Agni! May heaven and earth be ordered, may waters and plants be ordered, may the fires separately bow to supremacy, united in vow! Those fires of one mind between heaven and earth, ordering these two autumn seasons—like the gods around Indra let them enter together! With that deity sit firm in the manner of Aṅgiras!
+14.16. Iṣa and Ūrja are the two autumn months. You are Agni’s inner bond. May heaven and earth fit together. May waters and plants fit together. May the fires each take their place. Homage to preeminence. May the fires of one mind and one vow between heaven and earth, fitting themselves to these two autumn months, gather around them as the gods gather around Indra. With that deity sit firm together as Aṅgiras did.
 
 ### Explanation
 
@@ -282,7 +282,7 @@ The *Yantrī* brick formula paired with the *Lokampṛṇā* verses seals and co
 
 ### Meaning
 
-14.23. *Āśu* ("Swift") is the three-versed (*Trivṛt*); *Bhānta* ("Shining") the fifteen-versed (*Pañcadaśa*); *Vyoman* ("Sky") the seventeen-versed (*Saptadaśa*); *Dharuṇa* ("Upholding") the twenty-one-versed (*Ekaviṃśa*); *Pratūrti* ("Conquering") the eighteen-versed (*Aṣṭādaśa*); *Tapas* ("Ardor") the nineteen-versed (*Navadaśa*); *Abhīvarta* ("Advancing") the twenty-versed (*Saviṃśa*); *Varcas* ("Splendor") the twenty-two-versed (*Dvāviṃśa*); *Saṃbharaṇa* ("Gathering") the twenty-three-versed (*Trayoviṃśa*); *Yoni* ("Womb") the twenty-four-versed (*Caturviṃśa*); *Garbhāḥ* ("Embryos") the twenty-five-versed (*Pañcaviṃśa*); *Ojas* ("Vigor") the twenty-seven-versed (*Triṇava*); *Kratu* ("Resolve") the thirty-one-versed (*Ekatriṃśa*); *Pratiṣṭhā* ("Foundation") the thirty-three-versed (*Trayastriṃśa*); *Bradhnasyaviṣṭapa* ("Summit of the Sun") the thirty-four-versed (*Catustriṃśa*); *Nāka* ("Firmament") the thirty-six-versed (*Ṣaṭtriṃśa*); *Vivarta* ("Turning") the forty-eight-versed (*Aṣṭācatvāriṃśa*); *Dhartra* ("Upholder") the four-*stoma* (*Catuṣṭoma*)!
+14.23. *Āśu* ("Swift") is the ninefold praise in three sets (*Trivṛt*); *Bhānta* ("Shining") the fifteen-versed (*Pañcadaśa*); *Vyoman* ("Sky") the seventeen-versed (*Saptadaśa*); *Dharuṇa* ("Upholding") the twenty-one-versed (*Ekaviṃśa*); *Pratūrti* ("Conquering") the eighteen-versed (*Aṣṭādaśa*); *Tapas* ("Ardor") the nineteen-versed (*Navadaśa*); *Abhīvarta* ("Advancing") the twenty-versed (*Saviṃśa*); *Varcas* ("Splendor") the twenty-two-versed (*Dvāviṃśa*); *Saṃbharaṇa* ("Gathering") the twenty-three-versed (*Trayoviṃśa*); *Yoni* ("Womb") the twenty-four-versed (*Caturviṃśa*); *Garbhāḥ* ("Embryos") the twenty-five-versed (*Pañcaviṃśa*); *Ojas* ("Vigor") the twenty-seven-versed (*Triṇava*); *Kratu* ("Resolve") the thirty-one-versed (*Ekatriṃśa*); *Pratiṣṭhā* ("Foundation") the thirty-three-versed (*Trayastriṃśa*); *Bradhnasyaviṣṭapa* ("Summit of the Sun") the thirty-four-versed (*Catustriṃśa*); *Nāka* ("Firmament") the thirty-six-versed (*Ṣaṭtriṃśa*); *Vivarta* ("Turning") the forty-eight-versed (*Aṣṭācatvāriṃśa*); *Dhartra* ("Upholder") the four-*stoma* (*Catuṣṭoma*)!
 
 ### Explanation
 
@@ -322,7 +322,7 @@ The final two *Spṛt* formulas encompass the waxing and waning lunar halves (*y
 
 ### Meaning
 
-14.27. Sahas and Sahasya are the two winter seasons: you are the inner bond (*antaḥśleṣa*) of Agni! May heaven and earth be ordered, may waters and plants be ordered, may the fires separately bow to supremacy, united in vow! Those fires of one mind between heaven and earth, ordering these two winter seasons—like the gods around Indra let them enter together! With that deity sit firm in the manner of Aṅgiras!
+14.27. Sahas and Sahasya are the two early winter months. You are Agni’s inner bond. May heaven and earth fit together. May waters and plants fit together. May the fires each take their place. Homage to preeminence. May the fires of one mind and one vow between heaven and earth, fitting themselves to these two early winter months, gather around them as the gods gather around Indra. With that deity sit firm together as Aṅgiras did.
 
 ### Explanation
 

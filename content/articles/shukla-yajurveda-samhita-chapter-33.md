@@ -32,7 +32,7 @@ This Sanskrit editorial heading introduces the thirty-third *adhyāya*, which pr
 
 ### Meaning
 
-33.1. Unaging oarsmen of his dwellings, smoke-bannered, purifying fires, bright-rayed, invigorating, swift-moving, sitting in the woods like winds or *Somas*!
+33.1. His fires never age, oarsmen of the households. Their smoke shines. They purify and gleam white, swift and restless, seated in wood like winds, like Soma draughts.
 
 ### Explanation
 
@@ -102,7 +102,7 @@ From *RV* 3.9.9 (also *RV* 10.52.6), enumerating the traditional 3,339 deities w
 
 ### Meaning
 
-33.8. Head of the sky, hub/steward of the earth, Vaiśvānara, Agni born in cosmic order (*ṛta*)—sage, universal king, guest of peoples—the gods generated him as a vessel in their mouth!
+33.8. Head of heaven and traveler on earth, Agni Vaiśvānara born in cosmic order, seer, sovereign, guest of the peoples, the gods brought him forth as a vessel at their mouth.
 
 ### Explanation
 
@@ -152,7 +152,7 @@ From *RV* 5.28.3, asking Agni for household harmony (*jāspatya*) and victory ov
 
 ### Meaning
 
-33.13. You indeed, most gladdening, we have chosen with flame-rays of praise—hear our great [call], O Agni! Like Indra with might, the deities fill you—like Vāyu—with bounty, O most manly ones!
+33.13. We chose you, the most gladdening, with the flames of praise. Hear our great call, Agni. The best of men fill you among the gods with strength like Indra, with gifts like Vāyu.
 
 ### Explanation
 
@@ -202,7 +202,7 @@ From *RV* 4.54.3 / *AV*/*VS* composite (*cf. RV* 1.94), seeking faultless refuge
 
 ### Meaning
 
-33.18. Even the waters swelled like barren cows [made fertile]; the singers attained cosmic order (*ṛta*) for you, O Indra! Come toward us like Vāyu with his teams (*niyuts*), for through sacred thoughts (*dhīs*) you apportion prizes (*vājān*)!
+33.18. Even the waters swelled like barren cows. Your singers reached the truth, Indra. Come towards us as Vāyu comes to his teams. Through inspired thoughts you distribute prizes.
 
 ### Explanation
 
@@ -242,7 +242,7 @@ From *RV* 9.7.6 / *SV* (plus two *pratīka* cues printed in brackets in the Wiki
 
 ### Meaning
 
-33.22. All [the gods] adorned him as he mounted [the chariot/altar]; clothed in splendors, he moves self-luminous; great is that name of the vigorous *Asura*—all-formed, he stood over the immortal [realms]!
+33.22. All adorned him as he mounted. Clothed in splendors, he goes about shining by his own light. Great is the name of that mighty lord. Taking every form, he stood over the immortals.
 
 ### Explanation
 
@@ -272,7 +272,7 @@ From *RV* 8.45.17, blessing the ritualists who enjoy Indra's youthful friendship
 
 ### Meaning
 
-33.25. O Indra, come, rejoice in the Soma-plant at all the Soma-festivals, great, invincible in might!
+33.25. Come, Indra. Rejoice in the drink with all the portions of Soma, great helper in your might.
 
 ### Explanation
 
@@ -312,7 +312,7 @@ From *RV* 3.31.11 (variant), referring to the Aṅgiras/Āyu sages opening the V
 
 ### Meaning
 
-33.29. I bring forward this great thought/hymn to you, the great one, since in his praise Dhiṣaṇā anointed it; him, ever victorious in festival and impulse, all the gods applauded in might!
+33.29. I bring you this great thought, great one, since Dhiṣaṇā anointed it for your praise. The gods rejoiced in the strength of Indra, victorious at the festival and at the start.
 
 ### Explanation
 
@@ -402,7 +402,7 @@ From *RV* 1.115.4, poetically describing sunset as the Sun rolling up the woven 
 
 ### Meaning
 
-33.38. That form Sūrya makes in the lap of Heaven for Mitra and Varuṇa to behold: one radiance of his is boundless and bright; another dark [garment] his tawny mares gather together!
+33.38. In the lap of heaven the sun takes that form for Mitra and Varuṇa to see. One radiance of his is boundless and bright. His tawny mares gather the other, the dark one.
 
 ### Explanation
 
@@ -512,7 +512,7 @@ From *RV* 5.46.2, appealing to the full pantheon including the *gnāḥ* (wives 
 
 ### Meaning
 
-33.49. Indra-Agni, Mitra-Varuṇa, Aditi, Heaven (*Svaḥ*), Earth, Sky, Maruts, Mountains, Waters—I invoke Viṣṇu, Pūṣan, Brahmaṇaspati, Bhaga, Narāśaṃsa, and Savitṛ for protection!
+33.49. Indra and Agni, Mitra and Varuṇa, Aditi, heavenly light, earth, sky, Maruts, mountains and waters I invoke. I call on Viṣṇu, Pūṣan, Brahmaṇaspati, Bhaga, now a blessing, and Savitṛ for help.
 
 ### Explanation
 
@@ -602,7 +602,7 @@ From *RV* 1.2.7 (*Praüga* hymn), invoking Mitra and Varuṇa to bring the offer
 
 ### Meaning
 
-33.58. O wondrous, youth-loving Aśvins, the Somas are pressed, O Nāsatyas, by those whose *barhis* is plucked—come hither along your Rudra-paths! [Cues: "Him as of old (*Taṃ pratnathā*)"; "This Seer (*Ayaṃ venaḥ*)"]
+33.58. O wonder-workers, the pressed draughts of the man who has spread the sacred grass long for you, Nāsatyas. Come, you two whose course is fierce. “Him as of old…” “This Vena…”
 
 ### Explanation
 
@@ -662,7 +662,7 @@ From *RV* 3.47.4, recalling the Maruts' and seers' support of Indra in his mythi
 
 ### Meaning
 
-33.64. You were born fierce for swift overpowering, gladdening, most mighty, of great pride; even the Maruts strengthened Indra here when his wealthy Mother bore the hero!
+33.64. Fierce you were born for strength and swift victory, joyous, strongest, measuring out abundance. Even the Maruts strengthened Indra here when his wealthy mother bore the hero.
 
 ### Explanation
 
@@ -722,7 +722,7 @@ From *RV* 6.71.6 (variant), appealing to golden-tongued Savitṛ for domestic sa
 
 ### Meaning
 
-33.70. Forward by heroic vigor the pure, honey-sweet Somas have been seen pressed by the *Adhvaryus*; drive your teams, O Vāyu, come hither, and drink of the pressed Soma-plant for exhilaration!
+33.70. With vigor the Adhvaryus have given you both the pure, honeyed draughts they pressed. Bring your teams, Vāyu. Come here and drink the pressed juice for joy.
 
 ### Explanation
 
@@ -762,7 +762,7 @@ Repeating `33.33` with bracketed *pratīka* cues, marking the transition in the 
 
 ### Meaning
 
-33.74. Stretched across was their ray/cord: was it below, indeed, or was it above? Seed-bearers were there, greatnesses were there; self-impulse (*svadhā*) below, offering/effort (*prayati*) above!
+33.74. Their cord stretched across. Was it below? Was it above? There were bearers of seed, there were mighty powers. Innate power was below, impulse above.
 
 ### Explanation
 
@@ -842,11 +842,11 @@ From *RV* 3.39.1 / *8.3* (variant), praising hymns as radiant, pure offerings st
 
 ### Meaning
 
-33.82. Whose is all this *Ārya* and *Dāsa*, he the foe who guards the hoard—passing by the noble Ruśama and Parīravi, for you alone that wealth is driven/anointed!
+33.82. His is all this, Ārya and Dāsa. The rival guards the treasure. Even beyond the noble one, among the Ruśamas and Parīravi, that wealth is anointed for you alone.
 
 ### Explanation
 
-From *RV* 8.51.9 (Vālakhilya), an archaic historical-liturgical verse referring to treasures won among the Ruśama clan and directed to Indra.
+The names *Ruśama* and *Parīravi*, their relation to the preceding words and the sense of *ajyate* are uncertain.
 
 ## 33.84
 
@@ -912,7 +912,7 @@ From *RV* 8.8.1 / *AV*, inviting the Aśvins to the honey-and-milk offering (*ma
 
 ### Meaning
 
-33.89. Let Brahmaṇaspati go forward; let goddess *Sūnṛtā* (Joyful/True Speech) go forward! Toward the hero, the manly, fivefold-bountiful sacrifice may the gods lead us!
+33.89. Let Brahmaṇaspati go forward. Let the goddess Gracious Speech go forward to the valiant hero rich in fivefold gifts. Let the gods lead our sacrifice.
 
 ### Explanation
 
@@ -952,7 +952,7 @@ From *RV* 6.7.2-style / *RV* 3.26, celebrating Agni Vaiśvānara dispelling dark
 
 ### Meaning
 
-33.93. O Indra and Agni! She, footless, came before those with feet; leaving her head behind, she walked speaking with her tongue—she strode thirty steps!
+33.93. Indra and Agni, she who has no feet came before those who have feet. Leaving her head behind, she went on speaking with her tongue. She took thirty steps.
 
 ### Explanation
 

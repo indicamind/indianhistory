@@ -4,8 +4,14 @@ const consonants = Object.fromEntries([... 'कखगघङचछजझञटठ
 const vowels = {'अ':'a','आ':'ā','इ':'i','ई':'ī','उ':'u','ऊ':'ū','ऋ':'ṛ','ॠ':'ṝ','ऌ':'ḷ','ॡ':'ḹ','ए':'e','ऎ':'e','ऍ':'ê','ॲ':'ê','ऐ':'ai','ओ':'o','ऒ':'o','ऑ':'ô','औ':'au'};
 const signs = {'ा':'ā','ि':'i','ी':'ī','ु':'u','ू':'ū','ृ':'ṛ','ॄ':'ṝ','ॢ':'ḷ','ॣ':'ḹ','े':'e','ॆ':'e','ॅ':'ê','ै':'ai','ो':'o','ॊ':'o','ॉ':'ô','ौ':'au'};
 const marks = {'ं':'ṃ','ः':'ḥ','ँ':'m̐','\u0900':'m̐','ऽ':'’','ॐ':'oṃ','।':'|','॥':'||','॰':'.','\u0971':'','्':''};
+// The Vedic nasal signs carry sound even when surrounded by pitch marks.
+// Keep a pluta numeral after the nasal so it stays with its syllable.
+function normalizeVedicNasals(text) {
+  return text.replace(/(२?३)?[ꣳꣷ]/g, 'ं$1');
+}
+
 function toIAST(text) {
-  const letters = [...text.normalize('NFC').replace(/[\u200b-\u200d\ufeff\u093a\u093b\u093c\u094f\u0951-\u0957\u1cd0-\u1cff\ua8e0-\ua8ff]/g, '')];
+  const letters = [...normalizeVedicNasals(text.normalize('NFC')).replace(/[\u200b-\u200d\ufeff\u093a\u093b\u093c\u094f\u0951-\u0957\u1cd0-\u1cff\ua8e0-\ua8ff]/g, '')];
   let result = '';
   for (let i = 0; i < letters.length; i++) {
     const c = letters[i];
@@ -23,4 +29,4 @@ function toIAST(text) {
   }
   return result.replace(/\|\|/g, ' || ').replace(/(?<!\|)\|(?!\|)/g, ' | ').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').trim();
 }
-module.exports = { toIAST };
+module.exports = { toIAST, normalizeVedicNasals };

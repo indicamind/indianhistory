@@ -11,7 +11,7 @@ chapter: 9
 tags:
   - "Scriptures"
   - "Shukla Yajurveda Samhita"
-textSourceHash: "f3d093851faf026c8167ca2ac149078bd85fee6300824c56798f8434e6a35b7d"
+textSourceHash: "3276f5c77b6cbdedf0acff64151fafcc93be5bae0d318a9d02d58354580c0f20"
 ---
 
 Adhyāya 9 of the *Śukla Yajurveda Saṃhitā* (*Vājasaneyi Mādhyandina* recension) is devoted to two great royal and restorative Vedic *śrauta* rites: the *Vājapeya* ("Drink of Strength/Vigor," `9.1`–`9.34`) and the opening of the *Rājasūya* ("Royal Consecration," `9.35`–`9.40`). In the *Vājapeya*—marked by the sacred number seventeen, sacred to Prajāpati—the liturgy moves through the drawing of the seventeen Soma and *Madhu*/*Surā* cups (`9.2`–`9.4`), the thrilling seventeen-chariot race with prayers to Dadhikrāvan and the swift *Vājins* (`9.5`–`9.19`), the *Vājaprasavīya* grain libations (`9.20`–`9.29`), the royal *Bṛhaspatisava*/*Vājapeya* anointing and the climbing of the *yūpa* post (`9.10`, `9.21`, `9.30`), and the seventeen *Ujjiti* formulas matching syllables to cosmic realities (`9.31`–`9.34`). The final six verses (`9.35`–`9.40`) open the *Rājasūya* with the *Nirṛti* and *Anumati*/*Devasū* offerings, culminating in the royal proclamation before the assembled clans (`9.40`).
@@ -62,7 +62,7 @@ Drawing the *Madhu* ("Honey") cup (collected in a golden vessel) alongside the s
 
 ### Meaning
 
-9.4. The Soma-cups, oblations of vigor, hastening to the sage's thought—of you, dear to the clans (*viśipriya*), I have seized the food and vigor! Drawn with a support are you, I draw you pleasing to Indra! This is your birthplace—you most pleasing to Indra! You two are minglers—mingle me with blessing! You two are separators—separate me from evil (*pāpman*)!
+9.4. Cups of Soma, offerings of nourishment, you bring inspiration to the poet. From you, dear to the people, I have taken food and strength. Drawn with a support, you please Indra. I draw you for him. This is your seat. I take you for Indra, to whom you are most dear. You two unite. Unite me with good fortune. You two divide. Part me from evil.
 
 ### Explanation
 
@@ -72,7 +72,7 @@ Drawing the *Surā* cups (or the *Vājapeya* cups alongside the *śukra*/*surā*
 
 ### Meaning
 
-9.5. You are Indra's thunderbolt (*vajra*), winner of strength (*vājasā*); by you may this man win strength! Now at the impulsion of strength we make the great Mother *Aditi* by name with speech; she into whom all this world has entered—in her may god Savitṛ impel right law (*dharman*) for us!
+9.5. You are Indra’s thunderbolt, winner of the prize. Through you may this man win the prize. Now, as the race begins, we call the great mother Aditi by name. Into her this whole world has entered. May the god Savitṛ set right order in motion for us in her.
 
 ### Explanation
 
@@ -112,7 +112,7 @@ As the horses are harnessed to the yoke, the priest invokes the Maruts to yoke t
 
 ### Meaning
 
-9.9. That swiftness of yours, O steed, which is hidden in secret, which sped in the falcon and moved in the wind—with that strength, O strong steed, become both winner of strength and carrier-across in the contest! O steeds, winners of strength, about to run for strength, sniff the portion of Bṛhaspati!
+9.9. O powerful steed, draw on the speed hidden in you, the speed lodged in the falcon that moved in the wind. With that strength win the prize for us and carry us through the contest. Steeds, winners of prizes, about to run for the prize, bend down and smell Bṛhaspati’s share.
 
 ### Explanation
 
@@ -172,11 +172,11 @@ Verses `9.14`–`9.15` quote *RV* 4.40.4 and 4.40.3, offering *ājya* oblations 
 
 ### Meaning
 
-9.15. And behind him as he runs and speeds, it blows like a bird's wing—after him rushing forward like a swooping falcon—around the curve of Dadhikrāvan, speeding across with vigor—*svāhā*!
+9.15. As he runs, as he speeds eagerly ahead, something streams behind him like a bird’s wing. Like a falcon swooping round a bend, Dadhikrāvan sweeps across with vigour. Svāhā!
 
 ### Explanation
 
-Continuing the *RV* 4.40 hymn, the verse compares the wind streaming behind the galloping Dadhikrāvan to the beating wings of a diving falcon.
+The image of the horse in flight shifts from a bird’s feather to a diving falcon. The sense of *aṅkasam* is uncertain. Here it is taken as a bend in the course.
 
 ## 9.17
 
@@ -186,7 +186,7 @@ Continuing the *RV* 4.40 hymn, the verse compares the wind streaming behind the 
 
 ### Explanation
 
-Verses `9.16`–`9.18` adapt *RV* 7.38.7–8 and 10.64.6 / *Vājin* hymns (`9.18` = *RV* 10.66.13 / *Vājapeya* closing), praying that the consecrated racehorses ward off serpents, predators, demons, and sickness.
+In 9.16–9.18 the racers hear the call of the worshippers and defend them. The printed *hiṃ* is read here as *ahim*, “serpent,” with its first vowel lost after the preceding word.
 
 ## 9.18
 
@@ -222,7 +222,7 @@ Bringing the *yajamāna*'s horses back to the *bārhaspatya caru* after the race
 
 ### Meaning
 
-9.20. To *Āpi* ("Kinsman/Friend")—*svāhā*! To *Svāpi* ("Good Friend")—*svāhā*! To *Apija* ("After-born")—*svāhā*! To *Kratu* ("Insight/Will")—*svāhā*! To *Vasu* ("Good/Wealth")—*svāhā*! To *Aharpati* ("Lord of Day")—*svāhā*! To *Ahan Mugdha* ("Bewildered/Simple Day")—*svāhā*! To *Mugdha Vaināṃśina*—*svāhā*! To *Vināṃśin Āntyāyana*—*svāhā*! To *Antya Bhauvana*—*svāhā*! To *Bhuvanasya Pati* ("Lord of the World")—*svāhā*! To *Adhipati* ("Supreme Overlord")—*svāhā*!
+9.20. To Āpi, svāhā! To Svāpi, svāhā! To Apija, svāhā! To Kratu, svāhā! To Vasu, svāhā! To Aharpati, svāhā! To Ahan Mugdha, svāhā! To Mugdha Vainaṃśina, svāhā! To Vinaṃśin Āntyāyana, svāhā! To Antya Bhauvana, svāhā! To the lord of the world, svāhā! To the overlord, svāhā!
 
 ### Explanation
 
@@ -232,7 +232,7 @@ These twelve *Āpti* ("Attainment") *ājya* oblations—rising in a mystical cha
 
 ### Meaning
 
-9.21. May lifespan prosper through the sacrifice! May breath prosper through the sacrifice! May sight prosper through the sacrifice! May hearing prosper through the sacrifice! May the back/hymn (*pṛṣṭha*) prosper through the sacrifice! May the sacrifice prosper through the sacrifice! We have become the offspring of Prajāpati! We have gone to heaven, to the gods! We have become immortal!
+9.21. Through sacrifice may life be set in good order, through sacrifice the breath, through sacrifice sight, through sacrifice hearing, through sacrifice the back, through sacrifice the sacrifice itself. We have become Prajāpati’s children. Gods, we have reached heaven. We have become immortal.
 
 ### Explanation
 

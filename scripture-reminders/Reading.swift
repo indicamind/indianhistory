@@ -116,6 +116,9 @@ struct Glossary: Decodable {
         // Match scripts/scripture-glosses.js. A Vedic kampa marker can
         // separate a consonant from its ending. Plain digits still delimit words.
         var source = text.precomposedStringWithCanonicalMapping
+        if source.unicodeScalars.contains(where: { $0 == "ꣳ" || $0 == "ꣷ" }) {
+            source = source.replacingOccurrences(of: "(२?३)?[ꣳꣷ]", with: "ं$1", options: .regularExpression)
+        }
         if source.unicodeScalars.contains("\u{0952}") {
             for marker in ["१\u{0952}\u{0951}", "३\u{0952}\u{0951}"] {
                 source = source.replacingOccurrences(of: marker, with: "", options: .literal)

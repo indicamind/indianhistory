@@ -64,7 +64,7 @@ Quoting *RV* 8.18.1, the priest entreats the Ādityas to turn kindly toward the 
 
 ### Meaning
 
-8.5. O Vivasvat Āditya, this is your Soma-draught—revel in it! Place faith, O men, in this word, that the blessing-giving couple (*dampatī*) obtain good fortune: a male son is born, he wins wealth, and all his days he prospers cleanly in the house!
+8.5. Vivasvat, son of Aditi, rejoice in this draught of Soma, yours to drink. Men, put your trust in this word. Husband and wife who give blessings find good fortune. A son is born, he gains wealth and prospers all his days at home.
 
 ### Explanation
 
@@ -104,7 +104,7 @@ Drawing the *Vaiśvadeva* cup of the Third Pressing (using the *Prasṛta* / *P�
 
 ### Meaning
 
-8.9. Drawn with a support are you—of the Soma pressed by Bṛhaspati, O god Soma, of you the drop (*indu*), may I prosper the cups endowed with vital power and accompanied by the Wives (*Patnīvat*)! I am above, I am below; what is the intermediate space, that became my father! I have beheld the sun from both sides; I am that supreme secret (*guhya*) of the gods!
+8.9. You have been drawn with a support. O god Soma, may I bring to fulfilment the potent cup for the one accompanied by the wives, drawn from you, the drop pressed by Bṛhaspati. I am above and I am below. The space between became my father. I have seen the sun from both sides. I am the highest thing the gods keep hidden.
 
 ### Explanation
 
@@ -114,7 +114,7 @@ Drawing the *Pātnīvata* cup (for Agni accompanied by the wives of the gods, *g
 
 ### Meaning
 
-8.10. O Agni *Patnīvat* ("accompanied by the Wives"), in concord with god Tvaṣṭṛ, drink the Soma—*svāhā*! O Prajāpati, you are the virile bull, placer of seed; place seed in me! From you, O Prajāpati, the virile placer of seed, may I obtain the seat of seed!
+8.10. Agni, accompanied by the wives, drink Soma together with the god Tvaṣṭṛ. Svāhā! You are Prajāpati, the bull, the depositor of seed. Place seed in me. From you, Prajāpati, bull who deposits seed, may I gain the power to beget.
 
 ### Explanation
 
@@ -134,7 +134,7 @@ Drawing the final Soma cup of the *Agniṣṭoma*—the *Hāriyojana* cup—mixe
 
 ### Meaning
 
-8.12. That draught of yours which wins horses, which wins cattle—of that of you whose *yajus* has been offered, whose Soma-stotras have been chanted, whose *uktha* hymns have been recited, invited I partake, being invited!
+8.12. I have been invited to drink and I taste that draught of yours which wins horses and cattle. You too have been invited. Your offering formulas have been used, your Soma praised and your hymns recited.
 
 ### Explanation
 
@@ -144,11 +144,11 @@ Before drinking the *Hāriyojana* remnant (and consuming the *dhānāḥ* grains
 
 ### Meaning
 
-8.13. You are the expiation (*avayajana*) of sin committed against the gods! You are the expiation of sin committed against human beings! You are the expiation of sin committed against the Fathers! You are the expiation of sin committed against oneself! You are the expiation of every sin! Whatever sin I have committed knowingly and whatever unknowingly, of all that sin you are the expiation!
+8.13. You atone for guilt incurred in dealings with the gods. You atone for guilt incurred in dealings with men. You atone for guilt incurred in dealings with the Fathers. You atone for guilt of my own making. You atone for each and every sin. Whatever wrong I have done knowingly or unknowingly, you atone for it all.
 
 ### Explanation
 
-Touching or offering the *Hāriyojana* / *Samiṣṭayajus* oblations (or the *patnīsaṃyāja* / *pūrṇāhuti* expiation), the sacrificer cleanses every transgression—against gods, mortals, ancestors, or self, whether intentional or unwitting.
+The same formula of expiation returns after each kind of guilt. The compounds ending in *kṛta* can also refer to the doer of the act, as in *ātmakṛta*, “done by oneself.”
 
 ## 8.14
 
@@ -204,7 +204,7 @@ Offering another *Samiṣṭayajus* libation, the priest thanks the deities for 
 
 ### Meaning
 
-8.19. Those willing gods whom you brought hither, O god Agni—send them forth into your own gathering-place (*sadhastha*)! Having eaten and drunk, all of you, follow along that warm *gharma* heavenward—*svāhā*!
+8.19. O god Agni, send those willing gods you brought here back to their own meeting place. Now that you have all eaten and drunk, ascend to heaven following the life breath and the hot offering. Svāhā!
 
 ### Explanation
 
@@ -214,7 +214,7 @@ Adapted from *RV* 10.15.10 / *VS* *Samiṣṭayajus*, this formula bids Agni esc
 
 ### Meaning
 
-8.20. For as this sacrifice moves forward, O Agni, we have chosen you here as *Hotṛ*; separately you have sacrificed, separately you have labored—foreknowing, O wise one, approach the sacrifice—*svāhā*!
+8.20. As this sacrifice advanced, Agni, we chose you here as our Hotṛ. You sacrificed well and laboured well. Come to the sacrifice, fully aware of it, wise in its conduct. Svāhā!
 
 ### Explanation
 
@@ -254,7 +254,7 @@ Verses `8.23`–`8.27` belong to the *Avabhṛtha* purificatory bath at the rive
 
 ### Meaning
 
-8.24. Agni's front has entered the waters—the Child of the Waters (*Apāṃ Napāt*), guarding his divine *asura* power! In house after house, O Agni, I will sacrifice kindling wood; let your tongue leap upward toward the clarified butter—*svāhā*!
+8.24. The face of Agni has entered the waters, the Child of the Waters guarding his sovereign might. Agni, offer the kindling in house after house. Let your tongue leap up towards the ghee. Svāhā!
 
 ### Explanation
 
@@ -274,7 +274,7 @@ Immersing the *Soma*-residue vessels (*śukra*/*manthin* pots and husks, personi
 
 ### Meaning
 
-8.26. O divine Waters, this is your embryo (*garbha*); bear him well-pleased and well-cherished! O god Soma, this is your world; therein speak peace and speak safety all around!
+8.26. Divine waters, here is your child. Carry him, content and well nourished. God Soma, this is your world. Bring well-being there and bring it all around.
 
 ### Explanation
 
@@ -284,7 +284,7 @@ Addressing the river waters as mothers cradling Soma's pressed residue ("your em
 
 ### Meaning
 
-8.27. O *Avabhṛtha* bath, gently gliding one, gliding down you are gently gliding! With the gods I have expiated sin committed against the gods, with mortals sin committed against mortals. O God, protect us from injury by the howling/harmful one! You are the kindling wood of the gods!
+8.27. O Avabhṛtha, bath of immersion, you move downwards and plunge deep. With the gods I have cast off my guilt towards the gods, with mortals my guilt towards mortals. O god, guard us from injury by the loud roarer. You are the kindling of the gods.
 
 ### Explanation
 
@@ -304,7 +304,7 @@ Verses `8.28`–`8.29` (following *RV* 5.78.7–8) preserve an ancient *garbha-s
 
 ### Meaning
 
-8.29. Of her whose sacrificial embryo is yours, whose womb is golden, whose limbs are uncrooked—him I have brought together with his mother—*svāhā*!
+8.29. You whose young is fit for sacrifice, whose womb is golden, I have reunited that young one, all his limbs intact, with his mother. Svāhā!
 
 ### Explanation
 
@@ -368,7 +368,7 @@ From *RV* 1.10.3 (adapted), this second *Ṣoḍaśin* drawing formula invites I
 
 ### Explanation
 
-Quoting *RV* 6.44.19 (or *SV* variant), this third *Ṣoḍaśin* verse celebrates Indra's unmatched vigor carried directly to the human *yajña*.
+The two bay horses carry Indra to a single destination described twice, as the praise of the seers and as the sacrifice of men.
 
 ## 8.36
 
@@ -494,11 +494,11 @@ Drawing the *Chandoma* or *Vājapeya*/*Dvādaśāha* metrical cups, the priest a
 
 ### Meaning
 
-8.48. In the flight of the swift/twisting ones I shake you! In the flight of the *Kukūnana*s I shake you! In the flight of the rejoicing ones (*Bhandanā*) I shake you! In the flight of the most exhilarating ones I shake you! In the flight of the sweetest ones I shake you! Bright, I shake you in the bright—in the form of the day, in the rays of the sun!
+8.48. I shake you in the flight of the Vreśīs. I shake you in the flight of the Kukūnanas. I shake you in the flight of the rejoicing ones. I shake you in the flight of those most intoxicating. I shake you in the flight of the sweetest. Bright as you are, I shake you in the brightness, in the form of day, in the rays of the sun.
 
 ### Explanation
 
-Drawing the esoteric *Adābhya* ("Undeceivable") cup by soaking and shaking Soma stalks in the *Āhavanīya*/*Āditya* vessel without crushing them with stones, the priest celebrates the stalks' radiant intoxication in sunlight.
+The formula marks each shake with a different description of those in flight. The first two names are obscure. The final movement brings Soma into the light of day.
 
 ## 8.49
 
@@ -544,21 +544,21 @@ Recited at the close of a *Sattra* (multi-day communal Soma session) or *Vājape
 
 ### Meaning
 
-8.53. You two, Indra and Parvata, fighters in the van—whoever assails us, strike each one down, strike each one down with the thunderbolt (*vajra*)! To him hiding afar, let the thicket seem near as he seeks refuge! O hero, shatter our enemies on every side—shatterer, shatter on every side! *Bhūr, Bhuvaḥ, Svaḥ*! May we have good offspring through children, good heroes through heroes, good thriving through prosperity!
+8.53. Indra and Parvata, you two who fight in the front rank, drive off each man who attacks us. Strike each with the thunderbolt. May the thicket he seeks to reach appeal to him as a hiding place far away. Hero, surround our enemies on every side. May the breaker break through on every side. Earth, midair, heaven! May our children make us rich in offspring, our warriors rich in heroes, our gains rich in prosperity.
 
 ### Explanation
 
-Quoting *RV* 1.132.6 (*Indrāparvatā*) in *Atirātra* / *Dvādaśāha* battle-prayers, the priest calls on Indra and Parvata (Mountain-Cloud) to hunt down concealed foes and secure thriving descendants.
+The appeal to Indra and Parvata moves from battle to the wish for children, warriors and prosperity. The line about the thicket is obscure. This reading takes it as the retreat of a fleeing enemy.
 
 ## 8.54
 
 ### Meaning
 
-8.54. *Parameṣṭhin* ("Supreme Dweller"), when thought of! *Prajāpati*, when speech is uttered! *Andhas* (the dark/unpressed Soma), when selected (*accheta*)! *Savitṛ*, at the winning/gift! *Viśvakarman*, at the consecration (*dīkṣā*)! *Pūṣan*, at the Soma-buying cow!
+8.54. He is Parameṣṭhin when conceived in thought, Prajāpati when the word is spoken, Andhas when sought out, Savitṛ at procurement, Viśvakarman at consecration and Pūṣan in the cow used to buy Soma.
 
 ### Explanation
 
-Verses `8.54`–`8.59` form the famous *Āpigraha* (or *Somopākhyāna* / *Devatā-anukrama*) litany of the *Dvādaśāha*, mapping every physical stage of Soma—from conception and purchase to pressing, offering, and disposal—onto a progressive revelation of deities. Here, Soma is *Parameṣṭhin* in intention, *Prajāpati* in speech, *Andhas* when chosen, *Savitṛ* at procurement, *Viśvakarman* at *dīkṣā*, and *Pūṣan* with the purchase cow.
+In 8.54–8.59 the names of Soma change with each step of the rite. The list begins with thought and speech, before anyone has actually bought the plant.
 
 ## 8.55
 
@@ -624,7 +624,7 @@ Verses `8.60`–`8.63` offer concluding *prāyaścitta* / *samāpti* blessings f
 
 ### Meaning
 
-8.61. The thirty-four threads that have been stretched out, which bind/give this sacrifice with *svadhā*—whatever of them was broken, that very part I mend together! *Svāhā*! Let the *gharma* offering reach the gods!
+8.61. Thirty-four threads have been stretched out. They give us this sacrifice through their own power. Wherever one has broken I join it again. Svāhā! Let the hot offering reach the gods.
 
 ### Explanation
 
@@ -634,7 +634,7 @@ A restorative (*prāyaścitta*) oblation mending any tear in the "thirty-four th
 
 ### Meaning
 
-8.62. The milking of the sacrifice is stretched out in many places; eightfold it has stretched along toward heaven! That sacrifice, milk for me greatly with offspring and thriving wealth—may I attain a full lifespan, *svāhā*!
+8.62. The yield of the sacrifice spreads far and wide. In eight streams it reaches up to heaven. Sacrifice, give me a rich yield of offspring and increase of wealth. May I live out my full span. Svāhā!
 
 ### Explanation
 

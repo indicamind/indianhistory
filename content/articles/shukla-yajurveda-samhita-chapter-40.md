@@ -3,7 +3,7 @@ title: "Shukla Yajurveda Samhita — Chapter 40"
 excerpt: >-
   An English translation and explanation of Adhyāya 40 of the Śukla Yajurveda
   Saṃhitā (Vājasaneyi Mādhyandina)—the celebrated Īśāvāsya Upaniṣad (Mādhyandina
-  recension)—teaching non-covetous action in an Lord-pervaded world, the unity
+  recension)—teaching non-covetous action in a world pervaded by the Lord, the unity
   of all beings in the Self (Ātman), the synthesis of vidyā/avidyā and
   saṃbhūti/vināśa, and the dying prayer to the Sun and Agni.
 scriptureChapterFor: "shukla-yajurveda-samhita"
@@ -54,7 +54,7 @@ Matching *Kāṇva* 3, *ātmahanaḥ* ("slayers of the Self") refers to those wh
 
 ### Meaning
 
-40.4. Unmoving, One, swifter than the mind—the gods (senses) could not overtake It, as It ran ahead! Standing still, It outstrips others that run; in It Mātariśvan (the cosmic Wind/Life-breath) establishes the waters/actions (*apaḥ*).
+40.4. Unmoving, the One is swifter than mind. The gods could not catch it, for it ran ahead. Standing still, it outstrips the others who run. In it Mātariśvan sets the waters.
 
 ### Explanation
 
@@ -74,7 +74,7 @@ Matching *Kāṇva* 5, deepening the paradoxical non-duality of *Brahman*: beyon
 
 ### Meaning
 
-40.6. Now he who beholds all beings right within the Self (*Ātman*), and the Self in all beings—from that realization he feels no revulsion/doubt (*na vi cikitsati*)!
+40.6. Whoever sees all beings in the Self alone, and the Self in all beings, no longer doubts.
 
 ### Explanation
 
@@ -134,7 +134,7 @@ Corresponding to *Kāṇva* 14, teaching an integral synthesis: recognizing tran
 
 ### Meaning
 
-40.12. Into blind darkness enter those who worship non-knowledge/ritual action (*avidyā*); into a darkness deeper still, as it were, enter those who delight in knowledge (*vidyā*) alone!
+40.12. Those who worship ignorance enter blind darkness. Those who delight in knowledge enter what seems an even deeper darkness.
 
 ### Explanation
 
@@ -154,7 +154,7 @@ Corresponding to *Kāṇva* 10, citing the authoritative tradition of sages who 
 
 ### Meaning
 
-40.14. He who knows both *vidyā* and *avidyā* together—having crossed over death through *avidyā*, by *vidyā* he attains immortality!
+40.14. Whoever knows knowledge and ignorance together passes beyond death through ignorance and reaches immortality through knowledge.
 
 ### Explanation
 
@@ -164,11 +164,11 @@ Corresponding to *Kāṇva* 11, concluding the second triad: disciplined action/
 
 ### Meaning
 
-40.15. Breath (*vāyu*) to the immortal wind (*anilam amṛtam*), and now this body ends in ashes! *O3ṃ*! O will/performer (*krato*), remember! Remember the deed/past (*klibe* / *kṛtam*), remember what was done!
+40.15. Let breath go to the immortal wind. Now let this body end in ashes. Oṃ. O will, remember. Klibe, remember. Remember what was done.
 
 ### Explanation
 
-Corresponding to *Kāṇva* 17 (in *Mādhyandina*, placed at 15; note the *Mādhyandina* reading *klibe smara* alongside *kṛtaṃ smara*, often explained by commentators as a doubled call on the dying mind/will, *kratu*, to recall its essential realization and past deeds as the body dissolves into ash and breath merges into cosmic air).
+The word *klibe* stands between two calls to remember. Its meaning here is uncertain.
 
 ## 40.16
 
@@ -184,7 +184,7 @@ Corresponding to *Kāṇva* 18 (quoted from *RV* 1.189.1), a prayer at death's t
 
 ### Meaning
 
-40.17. With a golden vessel the face of Truth (*satya*) is covered over! He who is that Person (*Puruṣa*) yonder in the Sun—that very One am I! *O3ṃ khaṃ brahma* (Om, Space/Ether is *Brahman*)!
+40.17. A golden vessel covers the face of truth. That Person there in the sun, that very one am I. Oṃ. Space is Brahman.
 
 ### Explanation
 

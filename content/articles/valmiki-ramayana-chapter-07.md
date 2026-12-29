@@ -3,7 +3,7 @@ title: "Valmiki Ramayana — Uttara Kanda, The Story of Ravana and the Rakshasas
 excerpt: "Rama asks why the seers single out the death of Indrajit. Agastya traces Ravana’s ancestry and tells how he took Lanka and challenged the gods."
 scriptureChapterFor: valmiki-ramayana
 chapter: 7
-publishedThroughVerse: 1193
+publishedThroughVerse: 2327
 tags: [Scriptures, Ramayana, Valmiki, Uttara Kanda]
 textSourceHash: e9035e9620f130fabb4bed60e21654555779caff1652fd51f89ef22991c3a678
 ---
@@ -18,7 +18,17 @@ On the way home Ravana kills the kinsmen of women he carries off in Pushpaka. Th
 
 On Kailasa Ravana rapes Rambha. She tells Nalakubara what happened and he pronounces a curse on Ravana. As the rakshasa army approaches the world of the gods, Indra goes to Vishnu for help. [1]
 
-This translation covers the first 27 sargas of Uttara Kanda, 7.1.1–7.27.50, entries 7.1–7.1193 in this reader. [1]
+Ravana’s son captures Indra and earns the name Indrajit. To explain how the king of the gods came to be taken prisoner, Brahma reminds Indra of what he did to Ahalya. In her own account to Gautama, Ahalya says she did not recognise Indra in her husband’s form. [1]
+
+Ravana himself falls into the hands of the thousand-armed Arjuna on the banks of the Narmada. Vali carries him under his arm from ocean to ocean. Rama asks why Hanuman never used his strength against Vali on Sugriva’s behalf. Agastya tells him what the sages did when the young Hanuman would not leave their hermitages in peace. [1]
+
+In Ayodhya, Sita asks to visit the hermitages on the Ganga. Rama promises she can go the next day. Then he hears what people are saying about his having taken Sita back. He tells his brothers that he knows she is innocent and orders Lakshmana to leave her beyond the river. Valmiki takes her in. [1]
+
+When Lakshmana returns, Rama asks him to see who is waiting at the gate for justice. He tells him how King Nriga kept two Brahmins waiting, how Nimi and Vasishtha cursed each other and how Yayati asked his sons to take his old age upon themselves. [1]
+
+Seers from the Yamuna come to Rama for protection against Lavana. His father Madhu left him a spear that makes him invulnerable while he holds it. Rama anoints Shatrughna king and tells him where to wait for Lavana when he comes home from the hunt. [1]
+
+This translation covers the first 63 sargas of Uttara Kanda, 7.1.1–7.63.31, entries 7.1–7.2327 in this reader. [1]
 
 ## 7.1
 
@@ -11950,6 +11960,11346 @@ Seeing him struck down in battle, the rakshasas on every side all fled together,
 
 The fall of Ravana’s grandfather reverses the rout. The Vasu here is Savitra.
 
+## 7.1194
+
+### Meaning
+
+“He saw that the Vasu had slain Sumali and reduced him to ashes. He saw his own army scattering under the gods’ blows.
+
+### Explanation
+
+The Vasu is Savitra. The next verse names the witness who sees both the death of the commander and the rout of his men.
+
+## 7.1195
+
+### Meaning
+
+Furious, Ravana’s mighty son Meghanada turned all the rakshasas back and took his stand.
+
+### Explanation
+
+Meghanada first has to rally the fleeing troops. He then places himself at the point of attack.
+
+## 7.1196
+
+### Meaning
+
+In a fine, flame-coloured chariot that went wherever he wished, the great warrior charged that army like a blazing fire sweeping through forests.
+
+### Explanation
+
+The colour of the chariot prepares the comparison with a forest fire. The mass of the divine army stands in the path of the flames.
+
+## 7.1197
+
+### Meaning
+
+As he broke into their ranks bearing weapons of every kind, the gods fled in all directions at the mere sight of him.
+
+### Explanation
+
+The phrase ‘at the mere sight’ places the flight before the account of any blows Meghanada strikes.
+
+## 7.1198
+
+### Meaning
+
+No one stood before him, eager as he was to fight. Shakra wheeled all the terrified gods round and spoke to them.
+
+### Explanation
+
+Shakra is Indra. He now has to turn back his fleeing army just as Meghanada had turned back the rakshasas.
+
+## 7.1199
+
+### Meaning
+
+‘Have no fear, gods! Do not leave the field. Turn back and fight! Here goes my son, still undefeated, to give battle.’
+
+### Explanation
+
+Indra appeals to his son’s record in battle to restore the gods’ courage. He himself has yet to enter the fight.
+
+## 7.1200
+
+### Meaning
+
+Then the god renowned as Jayanta, Shakra’s son, advanced into battle in a chariot of marvellous design.
+
+### Explanation
+
+The name Jayanta carries the sense of one who conquers, fitting Indra’s introduction of his undefeated son.
+
+## 7.1201
+
+### Meaning
+
+All the gods gathered round Shachi’s son, closed with Ravana’s son in battle and struck at him.
+
+### Explanation
+
+Shachi is Indra’s wife. The change from the father’s name to the mother’s still identifies Jayanta, now at the centre of the divine host.
+
+## 7.1202
+
+### Meaning
+
+It was an evenly matched fight between the gods and the rakshasas, between great Indra’s son and the son of the rakshasa king.
+
+### Explanation
+
+The verse sets the two armies alongside their two champions. Each king has a son fighting on his behalf.
+
+## 7.1203
+
+### Meaning
+
+The rakshasa’s son rained arrows adorned with gold upon the charioteer Gomukha, Matali’s son.
+
+### Explanation
+
+Gomukha drives Jayanta’s chariot. His father Matali will take the reins when Indra himself rides out.
+
+## 7.1204
+
+### Meaning
+
+Jayanta, Shachi’s son, did the same to Meghanada’s driver. In fury Ravana’s son struck back, piercing Jayanta on every side.
+
+### Explanation
+
+The first line leaves the action to be supplied from the previous verse. Jayanta answers the attack on his driver in kind before Meghanada turns on Jayanta himself.
+
+## 7.1205
+
+### Meaning
+
+His eyes wide with rage, the powerful son of Ravana buried Shakra’s son under showers of arrows.
+
+### Explanation
+
+The description shifts from the direction of the counterattack to its sheer volume. The arrows fall so thickly that they cover Jayanta.
+
+## 7.1206
+
+### Meaning
+
+In his fury Ravana’s son sent thousands of sharp-edged weapons of every kind crashing down on the armies of the gods.
+
+### Explanation
+
+The target widens from the prince to the forces around him. The following list gives the scale of this onslaught.
+
+## 7.1207
+
+### Meaning
+
+Ravana’s son hurled down spiked shataghni weapons, pestles, lances, maces, swords, battleaxes and great mountain peaks.
+
+### Explanation
+
+A shataghni takes its name from its power to kill a hundred. The list passes from weapons wielded by hand to whole summits torn from mountains.
+
+## 7.1208
+
+### Meaning
+
+The worlds trembled and darkness fell as Ravana’s son slaughtered the enemy ranks.
+
+### Explanation
+
+The darkness extends the effects of the fighting beyond the two chariots. It soon makes recognition impossible even at close quarters.
+
+## 7.1209
+
+### Meaning
+
+All round Shachi’s son, the arrows tore into the army of the gods and threw it into utter confusion.
+
+### Explanation
+
+The gods had gathered in a ring around Jayanta. That same formation now bears the brunt of the arrows.
+
+## 7.1210
+
+### Meaning
+
+They could no longer tell one another apart. Was it a rakshasa or a god? The disordered army ran this way and that in every direction.
+
+### Explanation
+
+The alternatives give the question confronting each fighter in the dark. The singular verb at the end treats the entire force as one milling body.
+
+## 7.1211
+
+### Meaning
+
+Gods killed gods and rakshasas killed rakshasas. Others fled, bewildered and enveloped in darkness.
+
+### Explanation
+
+The matching phrases name the victims first on one side and then on the other, making clear that both armies are killing their own men.
+
+## 7.1212
+
+### Meaning
+
+Just then a valiant hero named Puloma, king of the Daityas, caught up Shachi’s son and carried him away.
+
+### Explanation
+
+The sudden appearance of a Daitya king on Jayanta’s behalf calls for an explanation. Agastya gives it in terms of their kinship.
+
+## 7.1213
+
+### Meaning
+
+Taking his daughter’s son in his arms, Puloma entered the ocean. He was Jayanta’s grandfather, for it was he who had fathered Shachi.
+
+### Explanation
+
+The word for grandson here specifies a daughter’s son. The Sanskrit breaks off after naming Shachi, leaving the verb of her parentage understood.
+
+## 7.1214
+
+### Meaning
+
+When the gods realised that Jayanta had vanished, they lost heart and fled headlong in distress.
+
+### Explanation
+
+The gods see only that Jayanta is gone. Agastya has already told Rama where Puloma has taken him.
+
+## 7.1215
+
+### Meaning
+
+Furious, Ravana’s son charged after those gods with his own troops around him and gave a mighty roar.
+
+### Explanation
+
+The armies have exchanged positions since Sumali’s death. The rakshasas who fled are now pursuing the gods.
+
+## 7.1216
+
+### Meaning
+
+Seeing his son gone and the gods in flight, their lord said to Matali, ‘Bring up my chariot.’
+
+### Explanation
+
+The two sights that move Indra to act echo the two sights that brought Meghanada into the battle at the start of the sarga.
+
+## 7.1217
+
+### Meaning
+
+Driven by Matali, the great celestial chariot drew up ready for action, fearsome and swift.
+
+### Explanation
+
+The chariot is already harnessed when Indra calls for it. Matali now takes the place his son occupied in Jayanta’s engagement.
+
+## 7.1218
+
+### Meaning
+
+Ahead of that chariot, mighty clouds charged with lightning raced on the wind and thundered with a tremendous roar.
+
+### Explanation
+
+Clouds in motion form the advance guard of the god of storms. Their thunder opens the procession before the music begins.
+
+## 7.1219
+
+### Meaning
+
+As the lord of the gods set out, instruments of many kinds sounded, the gandharvas stood intent and companies of apsarases danced.
+
+### Explanation
+
+The verse places the celestial musicians and dancers at Indra’s departure. It gives the dance explicitly and leaves the gandharvas’ part in the music implicit.
+
+## 7.1220
+
+### Meaning
+
+The lord of the gods rode out surrounded by the Rudras, the Vasus, the Adityas, the Sadhyas and the hosts of Maruts, armed with many kinds of weapons.
+
+### Explanation
+
+The names distinguish several groups within the divine army. The Vasus include Savitra, whose killing of Sumali began this exchange of attacks.
+
+## 7.1221
+
+### Meaning
+
+As Shakra went forth, a harsh wind blew, the sun lost its radiance and great meteors fell.
+
+### Explanation
+
+The departure music gives way to ominous signs. The fading of the sun also anticipates the darkness that will cover the field again.
+
+## 7.1222
+
+### Meaning
+
+Meanwhile the valiant and powerful ten-necked Ravana mounted a celestial chariot built by Vishvakarman.
+
+### Explanation
+
+Agastya turns to the other king. Ravana too has a celestial vehicle, the work of the divine craftsman himself.
+
+## 7.1223
+
+### Meaning
+
+Hair-raising serpents capable of great feats coiled round it. In the blast of their breath the chariot seemed ablaze on the battlefield.
+
+### Explanation
+
+The supplied reading suggests ‘of mighty deeds’, though the description may intend serpents of enormous size. Their breath accounts for the appearance of fire.
+
+## 7.1224
+
+### Meaning
+
+Daityas and night-roving rakshasas surrounded that chariot. Facing battle, the Daitya advanced on great Indra.
+
+### Explanation
+
+The verse calls the advancing warrior a Daitya here. The surrounding verses identify him as Ravana, who has just mounted his chariot.
+
+## 7.1225
+
+### Meaning
+
+He held his son back and took his stand in person. Ravana’s son left the fighting and sat down.
+
+### Explanation
+
+The two fathers now face one another. Jayanta was carried off the field, while Meghanada withdraws at Ravana’s command.
+
+## 7.1226
+
+### Meaning
+
+Then a terrible battle began between the gods and the rakshasas as they showered down weapons like rain clouds.
+
+### Explanation
+
+The showers of arrows that marked the princes’ duel now become a downpour of weapons from both armies.
+
+## 7.1227
+
+### Meaning
+
+The wicked Kumbhakarna had so many different weapons raised that no one could tell whom he was fighting.
+
+### Explanation
+
+Agastya gives no single opponent for Kumbhakarna at first. His blows range across the divine host until the Rudras meet him.
+
+## 7.1228
+
+### Meaning
+
+In his fury he battered the gods with his teeth, both arms and both feet, with spears, javelins and arrows, with whatever he could use.
+
+### Explanation
+
+The unusual written form पद्मां appears to stand for पद्भ्याम्, ‘with both feet’, in the sequence of body parts paired with his weapons.
+
+## 7.1229
+
+### Meaning
+
+Then the night-rover met the dread Rudras and fought them. Their weapons wounded him all over, leaving no space between the wounds.
+
+### Explanation
+
+The expression for ‘without an interval’ takes on a visible sense in the next verse, where weapons cover Kumbhakarna’s body.
+
+## 7.1230
+
+### Meaning
+
+Bristling with weapons and streaming blood, Kumbhakarna loomed like a rain cloud pouring down its waters amid lightning and rolling thunder.
+
+### Explanation
+
+The gleam of the weapons answers to lightning and the blood running off his body to the streams of rain.
+
+## 7.1231
+
+### Meaning
+
+The whole rakshasa army fighting the gods and their hosts of Maruts was put to flight by sharp weapons of every kind.
+
+### Explanation
+
+The narrative draws back from Kumbhakarna’s wounds to the breaking of the entire line. The Maruts had ridden out with Indra.
+
+## 7.1232
+
+### Meaning
+
+Some lay struck down and hacked to pieces, still writhing on the ground. Others remained upright in battle, caught fast on their mounts.
+
+### Explanation
+
+The fallen still move, while some who seem to stand are held there by their own vehicles. The following verses explain the strange sight.
+
+## 7.1233
+
+### Meaning
+
+There were chariots, elephants, asses, camels, serpents and horses on that field, river dolphins, boars and creatures with the faces of pishachas.
+
+### Explanation
+
+The long list supplies the objects of the embrace in the next verse. It includes the uncanny creatures that serve the rakshasas as mounts.
+
+## 7.1234
+
+### Meaning
+
+Some of the night-rovers clutched these with both arms and stiffened upright. Pierced through by the gods’ weapons, they died.
+
+### Explanation
+
+Their arms remain locked around what carried them. This is how a warrior can appear to hold his place after death.
+
+## 7.1235
+
+### Meaning
+
+The tumult of battle, with those frenzied rakshasas slain on the ground, looked like a painting.
+
+### Explanation
+
+The dead remain in the postures they held in combat. Even the turmoil of the battle can now be seen in a single still picture.
+
+## 7.1236
+
+### Meaning
+
+A river began to flow at the battlefront. Blood seeped forth for its waters, carrion birds and vultures crowded it, and its crocodiles were weapons.
+
+### Explanation
+
+The weapons retain their power to tear flesh in the river image. The birds gathering over the dead belong equally to the battlefield and its bloody stream.
+
+## 7.1237
+
+### Meaning
+
+Just then the mighty ten-necked Ravana saw his whole army struck down by the gods and flew into a rage.
+
+### Explanation
+
+The scene of the dead is now seen through Ravana’s eyes. His response is to force his way through to the enemy king.
+
+## 7.1238
+
+### Meaning
+
+He plunged swiftly into that swelling ocean of troops and made straight for Shakra, killing gods as he went.
+
+### Explanation
+
+An ocean of soldiers follows the river of blood. The word for plunging into deep water describes Ravana’s passage through their ranks.
+
+## 7.1239
+
+### Meaning
+
+Shakra came to meet him, twanging his great bow with such a mighty sound that all ten directions rumbled in reply.
+
+### Explanation
+
+The ten directions take in the eight points of the compass together with the spaces above and below. The whole expanse echoes the bowstring.
+
+## 7.1240
+
+### Meaning
+
+Drawing back that great bow, Indra sent arrows bright as fire and the sun down upon Ravana’s head.
+
+### Explanation
+
+The verse singles out the brilliance of the shafts as the two kings come face to face. Their volleys will soon blot out the light.
+
+## 7.1241
+
+### Meaning
+
+The mighty-armed ten-necked king stood his ground and in turn covered Shakra with showers of arrows loosed from his bow.
+
+### Explanation
+
+Ravana answers the attack without yielding his position. The exchange between the kings repeats the evenly matched opening of their sons’ duel.
+
+## 7.1242
+
+### Meaning
+
+As the two fought, showers of arrows poured from every side. Nothing could be made out, for darkness covered everything.”
+
+### Explanation
+
+The sarga closes with the field lost to sight. The next begins inside that same darkness as the armies go on fighting.
+
+## 7.1243
+
+### Meaning
+
+“When darkness fell, all those gods and rakshasas fought on, drunk with their own strength, slaughtering one another.
+
+### Explanation
+
+The blindness of the battlefield is matched by the fighters’ confidence in their own might. Neither side breaks off the action.
+
+## 7.1244
+
+### Meaning
+
+Of the vast rakshasa force the army of the gods left one tenth standing in battle. The rest it sent to Yama’s abode.
+
+### Explanation
+
+The reckoning is exact. Nine out of ten have been killed, as the reference to the abode of the god of death makes clear.
+
+## 7.1245
+
+### Meaning
+
+In that battle in the dark the gods and the rakshasas fought one another without knowing whom they faced.
+
+### Explanation
+
+The scale of the casualties has just been given from outside the fighting. On the field the combatants cannot even identify their opponents.
+
+## 7.1246
+
+### Meaning
+
+Indra, Ravana and Ravana’s mighty son were the only three to keep their wits in that net of darkness.
+
+### Explanation
+
+The image of a net suggests how completely the darkness has closed round them. The three commanders can still judge what is happening.
+
+## 7.1247
+
+### Meaning
+
+When Ravana saw his whole force cut down in an instant, fierce anger seized him and he let out a mighty roar.
+
+### Explanation
+
+To Ravana the army has been destroyed at a stroke. The surviving tenth will still play a part in the battle.
+
+## 7.1248
+
+### Meaning
+
+In his anger the formidable king said to the driver standing in his chariot, ‘Take me right through the middle of the enemy army to its farthest end.
+
+### Explanation
+
+Ravana specifies both the path and its extent. The driver is to keep going through the centre until he emerges on the far side.
+
+## 7.1249
+
+### Meaning
+
+Today I myself shall fight my way through all these gods and send them to Yama’s abode with weapons of every terrible kind.
+
+### Explanation
+
+Ravana repeats the very expression used of the fate of his own troops. He means to visit the same death on the gods.
+
+## 7.1250
+
+### Meaning
+
+I shall kill Indra, Kubera the giver of wealth, Varuna and Yama. Once I have killed the gods I myself shall stand above them all. Do not lose heart. Drive my chariot fast!
+
+### Explanation
+
+The four named gods guard the quarters of the world. Even Yama, to whose realm Ravana threatens to send the others, is on his list.
+
+## 7.1251
+
+### Meaning
+
+I tell you now for the second time, take me all the way through!
+
+### Explanation
+
+The king counts his own commands. He repeats the exact phrase for reaching the far end of the array.
+
+## 7.1252
+
+### Meaning
+
+Here we are in the region of Nandana. Take me now to the place where Mount Udaya stands.’
+
+### Explanation
+
+Nandana is Indra’s pleasure grove. Udaya, the mountain of sunrise, gives the driver a destination to the east.
+
+## 7.1253
+
+### Meaning
+
+Hearing those words, the charioteer directed his horses, swift as thought, straight through the midst of the enemy.
+
+### Explanation
+
+The driver makes no reply. The emphatic ‘straight through the midst’ shows how precisely he obeys Ravana’s order.
+
+## 7.1254
+
+### Meaning
+
+Shakra, lord of the gods, understood Ravana’s purpose. Standing in his chariot on the field, he addressed the gods.
+
+### Explanation
+
+Indra can follow the course of the charge through the darkness. He now tells the whole army how to meet it.
+
+## 7.1255
+
+### Meaning
+
+‘Gods, hear what I have to say. This is the course I favour. Let us take the ten-necked rakshasa alive.
+
+### Explanation
+
+The stress falls on ‘alive’. Indra has to devise a way to defeat Ravana within the terms of the boon protecting him.
+
+## 7.1256
+
+### Meaning
+
+Immensely strong, he will sweep forward with his troops in a chariot that has the force of the wind, like the ocean swelling into waves at the turn of the moon.
+
+### Explanation
+
+The lunar turning point is the new or full moon, when the tide runs high. The wind-driven chariot heads the surge of troops.
+
+## 7.1257
+
+### Meaning
+
+The boon he has been granted makes him utterly fearless. We cannot kill him today, so we shall capture him. Stay alert in battle.
+
+### Explanation
+
+Indra distinguishes two possible outcomes of the fight. Ravana’s protection against death still leaves him open to capture.
+
+## 7.1258
+
+### Meaning
+
+With Bali bound I enjoy dominion over the three worlds. I favour putting this wicked one under the same restraint.’
+
+### Explanation
+
+Bali is the earlier rival whose confinement left Indra in possession of the three worlds. Indra proposes using that precedent against Ravana.
+
+## 7.1259
+
+### Meaning
+
+Then, great king, Shakra broke off his encounter with Ravana, took up another position and fought there, striking terror into the rakshasas.
+
+### Explanation
+
+‘Great king’ is Agastya’s address to Rama. The change of position is Indra’s first move after announcing his plan.
+
+## 7.1260
+
+### Meaning
+
+The ten-necked king pressed in from the north without turning back. Indra of the hundred sacrifices entered from the southern flank.
+
+### Explanation
+
+The two kings have separated. Their approaches from opposite sides of the field set up the encirclement that follows.
+
+## 7.1261
+
+### Meaning
+
+The lord of the rakshasas penetrated a hundred yojanas and covered the whole army of the gods with showers of arrows.
+
+### Explanation
+
+The distance in yojanas gives an epic measure of the depth of the divine ranks and of how far Ravana has advanced into them.
+
+## 7.1262
+
+### Meaning
+
+Shakra saw his own troops scattering. Without losing his composure he rallied them and closed in around the ten-faced king.
+
+### Explanation
+
+Ravana’s deep advance has left divine troops on every side of him. Indra turns their flight into a movement around Ravana.
+
+## 7.1263
+
+### Meaning
+
+Then the Danavas and rakshasas saw Ravana caught in Shakra’s grip and raised a cry, ‘Alas, we are done for!’
+
+### Explanation
+
+They speak of their own destruction the moment their king appears trapped. Their cry brings his son back into the fight.
+
+## 7.1264
+
+### Meaning
+
+Overcome with fury, Ravana’s son mounted his chariot and plunged in great anger into that formidable army.
+
+### Explanation
+
+Meghanada had withdrawn when his father took the field. The threat to Ravana ends that withdrawal.
+
+## 7.1265
+
+### Meaning
+
+Shrouding himself in the great illusion he had long ago obtained through the Lord of Cattle, he charged furiously into the army.
+
+### Explanation
+
+Sarga 25 names Pashupati, Shiva, as the giver of the power to create darkness. Here the wording with Gopati, ‘Lord of Cattle’, leaves the exact relation to the gift less clear.
+
+## 7.1266
+
+### Meaning
+
+He passed all the gods by and rushed at Shakra alone. Great Indra in all his splendour could see nothing of his enemy’s son.
+
+### Explanation
+
+Meghanada singles out the very god who has trapped Ravana. His illusion gives him sight of an opponent who cannot see him in return.
+
+## 7.1267
+
+### Meaning
+
+Though stripped of his armour there and under the blows of gods of immense valour, Ravana’s son did nothing to them.
+
+### Explanation
+
+The statement that he did nothing follows his decision to pass the other gods by. His next shots are aimed at Indra’s own chariot.
+
+## 7.1268
+
+### Meaning
+
+He struck the advancing Matali with his finest shafts and once again buried great Indra under a shower of arrows.
+
+### Explanation
+
+Meghanada first attacked Jayanta’s driver Gomukha. Now he uses the same tactic against Gomukha’s father Matali.
+
+## 7.1269
+
+### Meaning
+
+Shakra left his chariot and sent his driver away. Mounting Airavata, he searched for Ravana’s son.
+
+### Explanation
+
+Airavata is Indra’s elephant. Even after changing mounts, Indra still has to find the warrior who is shooting at him.
+
+## 7.1270
+
+### Meaning
+
+Powerful in magic, invisible and moving through the air, Meghanada hemmed Indra in with illusion and rushed at him with arrows.
+
+### Explanation
+
+The advantage of invisibility now extends to movement above the field. Indra, who had just surrounded Ravana, is himself hemmed in.
+
+## 7.1271
+
+### Meaning
+
+When Ravana’s son saw that Indra was exhausted, he bound him by magic and led him towards his own army.
+
+### Explanation
+
+Meghanada waits for exhaustion before using his power to bind. He accomplishes against Indra what Indra planned to do to Ravana.
+
+## 7.1272
+
+### Meaning
+
+All the immortals saw great Indra being dragged by force from the field of that mighty battle. ‘What will happen now?’ they wondered.
+
+### Explanation
+
+The captive is visible to the watching gods. The next verse makes clear why they cannot intervene against his captor.
+
+## 7.1273
+
+### Meaning
+
+The master of illusion, victorious in battle, had conquered Shakra and could not be seen. By his magic he was carrying off even Indra, for all Indra’s knowledge, by force.
+
+### Explanation
+
+The title ‘conqueror of Shakra’ anticipates the name Indrajit. Shakra and Indra are names for the same captive god.
+
+## 7.1274
+
+### Meaning
+
+Meanwhile all the hosts of gods turned on Ravana in anger, drove him back and covered him with showers of arrows.
+
+### Explanation
+
+Unable to see Meghanada, the gods still have his father before them. Their attack continues after the loss of their king.
+
+## 7.1275
+
+### Meaning
+
+Ravana came up against the Adityas and Vasus. So hard did his enemies press him that he could no longer fight.
+
+### Explanation
+
+The two groups of gods had accompanied Indra onto the field. They are still able to bring Ravana to a standstill.
+
+## 7.1276
+
+### Meaning
+
+Seeing his father exhausted in battle and battered by blows, Ravana’s son came into view and spoke to him.
+
+### Explanation
+
+Meghanada is visible again just as he addresses his father. He alone can explain to Ravana why the fighting can end.
+
+## 7.1277
+
+### Meaning
+
+‘Come, Father, let us go. Let the fighting cease. Know that we have won. Put your fever of anxiety behind you and be at ease.
+
+### Explanation
+
+The word for fever describes the agitation of battle. When Ravana sets out for home, Agastya repeats the image to show the effect of his son’s words.
+
+## 7.1278
+
+### Meaning
+
+Here is the lord of the army of the gods and of the three worlds. By the power of destiny he is our prisoner. The gods’ pride is broken.
+
+### Explanation
+
+‘Here’ draws Ravana’s attention to the captive. Meghanada presents possession of the sovereign as decisive for both his army and his realms.
+
+## 7.1279
+
+### Meaning
+
+Now that you have subdued your enemy by force, enjoy the three worlds as you please. Why wear yourself out here in vain? There is nothing more to gain by fighting now.’
+
+### Explanation
+
+The son gives his father the credit for victory. His argument for withdrawal rests on the very prize Ravana claimed at the start of his charge.
+
+## 7.1280
+
+### Meaning
+
+Then the companies of gods withdrew from battle. Hearing his son’s words, Ravana’s mind grew calm.
+
+### Explanation
+
+The Sanskrit shifts from the plural hosts to an unnamed singular subject. The reference to a mind at ease picks up Meghanada’s appeal to his father.
+
+## 7.1281
+
+### Meaning
+
+Victorious, the lord of the night-rovers had shaken off the fever of battle. He set off joyfully towards home, came up to his son and spoke.
+
+### Explanation
+
+The return begins before Ravana gives the orders for the march. The movement towards home leads into a personal exchange with his son.
+
+## 7.1282
+
+### Meaning
+
+‘By those exploits worthy of your extraordinary strength you have raised the honour of my house. Today you have conquered this matchless lord of the gods and the gods themselves.
+
+### Explanation
+
+Ravana now gives the credit back to Meghanada. The honour won by the son belongs to the whole lineage.
+
+## 7.1283
+
+### Meaning
+
+Put Indra in the chariot and take him away. Go on to the city surrounded by the army. I shall follow close behind you with my ministers.’
+
+### Explanation
+
+The order of march places the victor and his captive at the head of the returning force. Ravana travels separately with his counsellors.
+
+## 7.1284
+
+### Meaning
+
+Then Ravana’s valiant son took charge of the lord of the gods. With his own conveyance and the army around him, he reached home and dismissed the rakshasas who had fought.”
+
+### Explanation
+
+Meghanada releases the troops from service on their return. Indra remains in his custody, the question that will bring the gods to Lanka.
+
+## 7.1285
+
+### Meaning
+
+“When Ravana’s son had conquered the immensely powerful Indra, the gods went to Lanka with Prajapati at their head.
+
+### Explanation
+
+Prajapati, the lord of creatures, is Brahma. The gods approach the victor’s city under his leadership to secure Indra’s release.
+
+## 7.1286
+
+### Meaning
+
+There Prajapati came upon Ravana surrounded by his sons and brothers. Remaining in the sky, he began with words of conciliation.
+
+### Explanation
+
+Brahma speaks from above to a king in the midst of his family. His opening praise prepares the way for a negotiation.
+
+## 7.1287
+
+### Meaning
+
+‘My child Ravana, I am pleased with your son’s conduct in battle. What splendid valour he has shown! He is your equal, perhaps even your superior.
+
+### Explanation
+
+Brahma addresses Ravana as a kinsman and measures the son’s strength against the father he has come to persuade.
+
+## 7.1288
+
+### Meaning
+
+By your own might you have conquered all three worlds. You have fulfilled your vow. I am well pleased with my own child.
+
+### Explanation
+
+The affectionate expression ‘my own child’ follows Brahma’s opening address to Ravana. It recognises the victor as one of his own line.
+
+## 7.1289
+
+### Meaning
+
+Ravana, this son of yours, so powerful and valiant, will be famed throughout the world as Indrajit, conqueror of Indra.
+
+### Explanation
+
+The name preserves the event that earned it. From this point the account can call the same warrior either Meghanada or Indrajit.
+
+## 7.1290
+
+### Meaning
+
+Mighty indeed and hard to conquer will this rakshasa be, O king. It was by relying on him that you brought the gods under your control.
+
+### Explanation
+
+Brahma distinguishes the king’s dominion from the feat that secured it. Ravana holds sway because of his son’s victory.
+
+## 7.1291
+
+### Meaning
+
+So, mighty-armed one, let great Indra, the vanquisher of Paka, go free. What shall the dwellers in heaven give for his release?’
+
+### Explanation
+
+The epithet recalls an earlier victory of the present prisoner. Brahma offers to have the gods pay a price for their king.
+
+## 7.1292
+
+### Meaning
+
+Then the resplendent Indrajit, victorious in battle, said, ‘O god, if he is to go free, I choose immortality.
+
+### Explanation
+
+The captive’s conqueror answers the question put to Ravana. His price would place his own life beyond any future enemy’s reach.
+
+## 7.1293
+
+### Meaning
+
+From four-footed creatures and those that move in the sky to other beings of immense power, trees, bushes, shrubs, creepers, grass, stones and mountains,
+
+### Explanation
+
+This list has no finite verb of its own. It ranges from animals to plants and rocks before the following verse states the point about fear.
+
+## 7.1294
+
+### Meaning
+
+all living beings fear one another when danger arises. In this world, then, anyone may have reason to fear anything.’
+
+### Explanation
+
+The argument extends danger to every possible source. It explains the attraction of a boon that would leave no exception.
+
+## 7.1295
+
+### Meaning
+
+Then radiant Prajapati said to Meghanada, ‘No living being on earth enjoys absolute immortality, whether beast on four feet, bird or creature of immense power.’
+
+### Explanation
+
+Brahma picks up the list of beings and rules out an unrestricted grant. The word for ‘absolute’ leaves room for a more limited protection.
+
+## 7.1296
+
+### Meaning
+
+Indrajit heard the unalterable word spoken by the lord, the Grandsire.
+
+### Explanation
+
+The Sanskrit gives only the first part of a sentence here. Its opening ‘having heard’ leads to Meghanada’s reply in the next passage.
+
+## 7.1297
+
+### Meaning
+
+Then mighty Meghanada said to the lord who stood there, ‘Hear, then, how my wish may be fulfilled when I release Indra of the hundred sacrifices.
+
+### Explanation
+
+The opening fragment ्वं हि कस्यचित्प्राणिनो भुवि repeats the broken end of Brahma’s statement about any living being on earth. The reply begins with ‘then he spoke’.
+
+## 7.1298
+
+### Meaning
+
+Whenever I wish to enter battle to conquer my enemies, let me first worship the god of fire with offerings and sacred formulas.
+
+### Explanation
+
+Indrajit sets out a rite he will have to perform before each engagement. The unusual spelling हर्व्यैः is understood here as the offerings made into the fire.
+
+## 7.1299
+
+### Meaning
+
+Let a chariot yoked to horses rise out of the fire for me, and let me be immortal while I stand in it. This is the boon I have settled on.
+
+### Explanation
+
+The chariot must issue from the sacrificial fire. The protection is tied to his place in that particular vehicle.
+
+## 7.1300
+
+### Meaning
+
+But if I should fight a battle, O god, while the recitation and offering in the fire are still unfinished, let me meet my death then.
+
+### Explanation
+
+Indrajit states the exception himself. His enemy can bring about his death by making him fight before the rite is complete.
+
+## 7.1301
+
+### Meaning
+
+Every man, O god, seeks immortality through austerity. I have brought this immortality about by my valour.’
+
+### Explanation
+
+The rite determines when the protection applies. Meghanada claims that he earned the right to ask for it in battle by capturing Indra.
+
+## 7.1302
+
+### Meaning
+
+The divine Grandsire said to him, ‘So be it.’ Indrajit freed Shakra, and the gods went to heaven.
+
+### Explanation
+
+The assent seals the exchange. Agastya now turns from the departing gods as a group to the plight of their released king.
+
+## 7.1303
+
+### Meaning
+
+Meanwhile, Rama, Indra sank into deep thought, wretched and beset with worry, the lustre gone from his robes.
+
+### Explanation
+
+The loss of outward splendour accompanies Indra’s distress. The word for his covering can also mean the sky, lending a celestial sense to the fading light.
+
+## 7.1304
+
+### Meaning
+
+Seeing him in that state, the god Prajapati said, ‘Lord of the hundred sacrifices, what grievous wrong was done long ago?
+
+### Explanation
+
+Brahma’s question takes Indra back to the cause of his defeat. The Sanskrit shifts to a third-person verb in this question addressed to Indra.
+
+## 7.1305
+
+### Meaning
+
+King of the immortals, my lord, I once created many beings, all of one colour, all alike in speech and form in every respect.
+
+### Explanation
+
+Brahma begins his answer with the first creation of living beings. Their likeness supplies his reason for fashioning a woman with distinguishing qualities.
+
+## 7.1306
+
+### Meaning
+
+There was no difference between them in appearance or even in their individual marks. I fixed my mind on those creatures and pondered.
+
+### Explanation
+
+An individual mark would allow one creature to be picked out from the rest. Brahma considers how such distinctions might arise.
+
+## 7.1307
+
+### Meaning
+
+To introduce a distinction among them, I fashioned one woman. From each part of the creatures’ bodies I took whatever was most excellent.
+
+### Explanation
+
+The repeated ‘whatever’ and ‘that’ describe a selection made feature by feature. The chosen excellences are brought together in a single person.
+
+## 7.1308
+
+### Meaning
+
+From those qualities of beauty I fashioned the woman Ahalya. Here ugliness is called hala, and what arises from it would be halya.
+
+### Explanation
+
+Brahma explains the name through two related sounds. In his account hala is ugliness itself and halya is a blemish it produces.
+
+## 7.1309
+
+### Meaning
+
+Since there was no such blemish in her, she was known as Ahalya. It was I, Shakra, who gave her the name Ahalya.
+
+### Explanation
+
+The initial a of Ahalya expresses absence. In Brahma’s explanation the name means a woman free of every halya.
+
+## 7.1310
+
+### Meaning
+
+When I had created that woman, O Indra, foremost of the gods, a thought came to me. “Whose wife will she be?”
+
+### Explanation
+
+The Sanskrit asks simply ‘whose will she be?’ The next verse makes clear that the question concerns marriage.
+
+## 7.1311
+
+### Meaning
+
+But you, Shakra, my lord, had already decided in your own mind, “By virtue of my higher station she is to be my wife,” O destroyer of cities.
+
+### Explanation
+
+Indra takes his rank among the gods as sufficient claim to Ahalya. Brahma has yet to make his choice.
+
+## 7.1312
+
+### Meaning
+
+I entrusted her to the great-souled Gautama for many years, to be held in his keeping. In due time he returned her to me.
+
+### Explanation
+
+The language is that of a trust faithfully discharged. Brahma distinguishes this long period of guardianship from the marriage that follows.
+
+## 7.1313
+
+### Meaning
+
+Having learnt how steadfast that great sage was and how much he had achieved through austerity, I then gave her hand to him in marriage.
+
+### Explanation
+
+The verb evokes the touch of the hand in giving a bride. Gautama’s conduct while Ahalya was in his keeping has established his constancy.
+
+## 7.1314
+
+### Meaning
+
+You were furious, righteous one. You went to that sage’s hermitage and saw the woman there, radiant as a flame.
+
+### Explanation
+
+Brahma keeps the honorific ‘righteous one’ even as he describes Indra’s anger at the marriage. The flame recalls the beauty the creator bestowed on her.
+
+## 7.1315
+
+### Meaning
+
+Shakra, tormented by lust and full of anger, you violated her. That great sage saw you there in the hermitage.
+
+### Explanation
+
+Brahma names both desire and anger as motives and directly charges Indra with the violation. Ahalya will speak for herself when Gautama rebukes her.
+
+## 7.1316
+
+### Meaning
+
+Then that sage of supreme splendour cursed you in his anger. It is through his curse, king of the gods, that you have suffered this reversal of fortune.
+
+### Explanation
+
+The narrative returns for a moment to Indra’s recent captivity. Brahma is about to repeat the words that foretold it.
+
+## 7.1317
+
+### Meaning
+
+“Because you violated my wife without fear, Indra, you in turn, O king, will fall into an enemy’s hands in battle.
+
+### Explanation
+
+Gautama’s first sentence specifies capture in war. Meghanada’s seizure of Indra fulfils it even though the gods later obtain his release.
+
+## 7.1318
+
+### Meaning
+
+The conduct you have set in motion here, you fool, will spread even to the worlds of men. Of that there is no doubt.
+
+### Explanation
+
+The curse reaches beyond the single act. Gautama declares that Indra’s conduct will set a precedent among human beings.
+
+## 7.1319
+
+### Meaning
+
+Half the guilt in each such case will belong to the man who commits the deed. Half will fall upon you. Your position will never be secure, of that there is no doubt.
+
+### Explanation
+
+Gautama apportions the guilt of future offences between the offender and Indra, who set the example. He then turns to the tenure of Indra’s office.
+
+## 7.1320
+
+### Meaning
+
+Whoever becomes king of the gods will have no permanent hold on the throne. This is the curse I pronounce.” That is what he told you then.
+
+### Explanation
+
+The repeated ‘whoever’ extends the uncertainty of rule to every holder of the title. Brahma now resumes the account in his own voice.
+
+## 7.1321
+
+### Meaning
+
+Then the sage of immense austerity rebuked his wife and said to her, “Wayward woman, be gone from the neighbourhood of my hermitage!
+
+### Explanation
+
+Gautama addresses Ahalya separately after cursing Indra. In this account he orders her away from the hermitage.
+
+## 7.1322
+
+### Meaning
+
+Endowed with beauty and youth, you have been inconstant. Therefore you shall no longer be the only beautiful woman in the world.
+
+### Explanation
+
+This is Gautama’s accusation. His sentence concerns the uniqueness of the beauty Brahma had concentrated in Ahalya.
+
+## 7.1323
+
+### Meaning
+
+All creatures will come to share your beauty, without doubt. It was reliance on that beauty alone that brought about this error.”
+
+### Explanation
+
+Gautama speaks of other beings gaining Ahalya’s beauty. The curse thus supplies an explanation for the spread of beauty through creation.
+
+## 7.1324
+
+### Meaning
+
+From that time onwards most creatures have possessed beauty. Then Ahalya sought to win the great sage Gautama’s favour.
+
+### Explanation
+
+Brahma first describes the effect of the sentence on the world and then returns to the exchange between husband and wife.
+
+## 7.1325
+
+### Meaning
+
+“Brahmin, I did not know. A god in your form violated me. I did not act of my own desire, Brahmin sage. Have mercy on me.”
+
+### Explanation
+
+Here Ahalya says she did not recognise the god in Gautama’s form. In Bala Kanda 48.20, Vishvamitra says she recognised Indra beneath the disguise. The two tellings differ on this point.
+
+## 7.1326
+
+### Meaning
+
+When Ahalya spoke to him in this way, Gautama replied, “A great chariot warrior of surpassing splendour will be born among the Ikshvakus.
+
+### Explanation
+
+The answer establishes a future limit to Ahalya’s separation from Gautama. The promised warrior belongs to Rama’s royal line.
+
+## 7.1327
+
+### Meaning
+
+He will be known throughout the world as Rama. The mighty-armed one, Vishnu in human form, will come to the forest on a Brahmin’s behalf. When you see him, good lady, you will be purified.
+
+### Explanation
+
+The Brahmin is Vishvamitra, who takes Rama into the forest. Gautama explicitly identifies the coming prince with Vishnu.
+
+## 7.1328
+
+### Meaning
+
+He has the power to cleanse you of the wrong you have done. After you have offered him a guest’s welcome, you will come back to me.
+
+### Explanation
+
+Gautama still speaks of a wrong on Ahalya’s part after hearing her plea. He gives her a specific duty when Rama arrives, the reception of a guest.
+
+## 7.1329
+
+### Meaning
+
+Then, lovely one, you will live with me again.” With these words the Brahmin sage returned to his own hermitage.
+
+### Explanation
+
+The promise ends with the restoration of their life together. Gautama’s address has changed from ‘wayward woman’ to ‘lovely one’.
+
+## 7.1330
+
+### Meaning
+
+The wife of the sage versed in sacred knowledge practised severe austerity. All this has come about through the curse that sage pronounced.
+
+### Explanation
+
+Brahma closes the account of Ahalya’s penance and brings Indra back to the results of the same sage’s curse on him.
+
+## 7.1331
+
+### Meaning
+
+Remember, mighty-armed one, the wrong you did. It was through that alone, Indra, that you fell into your enemy’s hands.
+
+### Explanation
+
+Brahma answers the question with which he began. Meghanada’s victory is the occasion on which Indra pays for his earlier act.
+
+## 7.1332
+
+### Meaning
+
+Quickly perform a sacrifice to Vishnu with your whole mind intent upon it. Purified by that sacrifice, you will then go to heaven.
+
+### Explanation
+
+Release from the bonds of Indrajit has already been secured. Brahma now prescribes the rite by which Indra can return to his place in heaven.
+
+## 7.1333
+
+### Meaning
+
+And your son, king of the gods, did not perish in the great battle. His grandfather carried him away and has kept him safe in the mighty ocean.’
+
+### Explanation
+
+This resolves Indra’s other cause for distress. Puloma, Shachi’s father, took Jayanta into the sea during the first rout of the gods.
+
+## 7.1334
+
+### Meaning
+
+Hearing this, great Indra performed the sacrifice to Vishnu. The king of the gods ascended to heaven once more and resumed his rule.
+
+### Explanation
+
+The reference to ruling again completes the reversal of Indra’s captivity. Gautama’s curse still denies permanence to the office.
+
+## 7.1335
+
+### Meaning
+
+Such is the strength of Indrajit that I have described to you. He defeated the king of the gods himself. What need be said of other living beings?”
+
+### Explanation
+
+Agastya returns to his reason for telling the story. Conquest of the greatest opponent supplies his measure of Indrajit’s power.
+
+## 7.1336
+
+### Meaning
+
+“How astonishing!” said Rama and Lakshmana on hearing Agastya’s words, and so too the vanaras and rakshasas.
+
+### Explanation
+
+The last pair of groups shares the brothers’ exclamation. The narrative has returned to the gathering around Rama.
+
+## 7.1337
+
+### Meaning
+
+Vibhishana, standing beside Rama, said, “How marvellous! Today I have been reminded of what I saw so long ago.”
+
+### Explanation
+
+For Vibhishana, Ravana’s brother, the account has brought back a personal memory. His testimony connects the gathering to the events in Lanka.
+
+## 7.1338
+
+### Meaning
+
+Rama said to Agastya, “It is true. I too have heard this.”
+
+### Explanation
+
+Rama speaks of what he has heard, immediately after Vibhishana’s recollection of what he saw.
+
+## 7.1339
+
+### Meaning
+
+“Such, Rama, was the rise of Ravana, that thorn in the world, and of his son, who defeated Shakra, lord of the gods, in battle.”
+
+### Explanation
+
+The address to Rama marks Agastya’s voice again. The closing line brings the son’s victory into the larger account of Ravana’s rise.
+
+## 7.1340
+
+### Meaning
+
+Then radiant Rama bowed and, still filled with wonder, spoke once more to Agastya, best of sages.
+
+### Explanation
+
+Agastya’s account of Indrajit has ended. Rama now returns to an earlier question about Ravana’s career on earth.
+
+## 7.1341
+
+### Meaning
+
+“Revered sir, when that cruel rakshasa began to roam the earth, were the worlds empty then, best of the twice-born?
+
+### Explanation
+
+Rama’s question expresses his astonishment at how far Ravana could travel without being stopped. The next verse identifies the people he expected to oppose him.
+
+## 7.1342
+
+### Meaning
+
+Was there no king here then, no royal officer even, at whose hands Ravana, lord of the rakshasas, met with a challenge?
+
+### Explanation
+
+Rama extends his question from sovereigns to those who exercise their authority. He wants to hear of anyone who stood up to Ravana.
+
+## 7.1343
+
+### Meaning
+
+Or had those rulers of the earth lost their strength? Were many kings driven out and defeated by superior weapons?”
+
+### Explanation
+
+Rama considers a second possibility. Kings may have resisted and been overcome by the weapons Ravana possessed.
+
+## 7.1344
+
+### Meaning
+
+Hearing Raghava’s words, the venerable sage Agastya smiled and spoke to Rama as the Grandsire might speak to the Lord.
+
+### Explanation
+
+The comparison places the exchange between sage and king beside a conversation between Brahma and the one called Ishvara, the Lord.
+
+## 7.1345
+
+### Meaning
+
+“Yes, Rama, foremost of kings, lord of the earth, Ravana ranged over the earth harassing its rulers in this way.
+
+### Explanation
+
+Agastya repeatedly addresses Rama as a king while recalling what befell other kings. His answer will focus on one ruler Ravana sought out.
+
+## 7.1346
+
+### Meaning
+
+In time he reached a city called Mahishmati, splendid as the city of heaven, where Agni was always present.
+
+### Explanation
+
+The name used for the fire god is Vasuretas, ‘he whose seed is gold’. The next verse names Agni directly and links him to the city’s king.
+
+## 7.1347
+
+### Meaning
+
+Its king, Arjuna by name, was Agni’s equal through the power of that god. There Agni lay forever in a hollow among the reeds.
+
+### Explanation
+
+The unusual compound शरकुण्डेशयः is taken here to describe a resting place among reeds. Sharakunda may also be the name of the place.
+
+## 7.1348
+
+### Meaning
+
+That very day the mighty ruler of the Haihayas, King Arjuna, had gone with his women to sport in the Narmada.
+
+### Explanation
+
+This Arjuna is the Haihaya king, son of Kritavirya. His absence from the capital will bring the two kings together by the river.
+
+## 7.1349
+
+### Meaning
+
+On that very same day Ravana arrived there. The lord of the rakshasas questioned Arjuna’s ministers.
+
+### Explanation
+
+The repetition of ‘that very day’ brings Arjuna’s outing and Ravana’s arrival into a single sequence.
+
+## 7.1350
+
+### Meaning
+
+‘Where is King Arjuna? Tell me at once and tell me exactly. I am Ravana. I have come to fight that best of men. Announce my arrival to him in person.’
+
+### Explanation
+
+Ravana presents himself by name and declares the reason for his visit to the royal officers. He expects them to arrange an audience for a challenge.
+
+## 7.1351
+
+### Meaning
+
+Thus addressed by Ravana, the shrewd ministers told the lord of the rakshasas that the king was away.
+
+### Explanation
+
+The ministers confirm Arjuna’s absence. No answer to the challenge has yet come from the king himself.
+
+## 7.1352
+
+### Meaning
+
+When Vishravas’s son heard from the townspeople that Arjuna had gone, he withdrew and came to Mount Vindhya, a mountain like the Himalaya.
+
+### Explanation
+
+Vishravas’s son is Ravana. The comparison with the Himalaya begins a description of Vindhya that continues as he travels towards the Narmada.
+
+## 7.1353
+
+### Meaning
+
+Ravana saw Vindhya as though it had sprung up from the earth, plunged into a cloud and was scratching the very sky.
+
+### Explanation
+
+Three comparisons give a stationary mountain the motion of a sudden upward leap, from the ground to the clouds and beyond.
+
+## 7.1354
+
+### Meaning
+
+It had a thousand peaks and caves inhabited by lions. With waters tumbling down its precipices it was like an ocean laughing aloud.
+
+### Explanation
+
+The roar of falling water supplies the laughter. An ocean is the unexpected image for a mountain covered in cascades.
+
+## 7.1355
+
+### Meaning
+
+Gods, Danavas and gandharvas, companies of apsarases and kinnaras sported there with their own consorts. The lofty mountain had become heaven itself.
+
+### Explanation
+
+The height of Vindhya first brought it into the clouds. The presence of celestial beings at play gives it the character of heaven.
+
+## 7.1356
+
+### Meaning
+
+With rivers pouring out water clear as crystal, it stood like the serpent Ananta with his hoods spread and tongues flickering.
+
+### Explanation
+
+The peaks suggest the serpent’s many hoods, the bright moving streams the tongues darting out beneath them.
+
+## 7.1357
+
+### Meaning
+
+Gazing at Vindhya as it rose aloft, a mountain full of caverns and the equal of the Himalaya, Ravana came to the Narmada,
+
+### Explanation
+
+The repeated comparison with the Himalaya closes the description of the mountain. The sentence carries straight on into the course of the river.
+
+## 7.1358
+
+### Meaning
+
+the sacred river whose waters roll stones along as she flows to the western ocean.
+
+### Explanation
+
+The current is strong enough to move the stones in its bed. Its westward direction will matter when the waters suddenly begin to run the other way.
+
+## 7.1359
+
+### Meaning
+
+Buffaloes, deer, lions, tigers, bears and great elephants, parched with thirst and scorched by the heat, churned up her pools.
+
+### Explanation
+
+Predators and their prey come to the same water in the heat. The river’s pools are already in motion before the rakshasas enter them.
+
+## 7.1360
+
+### Meaning
+
+Ruddy sheldrakes, ducks, swans, waterfowl and cranes thronged her, ever joyful and calling sweetly.
+
+### Explanation
+
+Agastya turns from animals disturbing the water to the sounds of birds. Two of these birds will furnish features of the river’s human form.
+
+## 7.1361
+
+### Meaning
+
+Flowering trees adorned her hair. A pair of ruddy sheldrakes were her breasts, broad sandbanks her hips and a line of swans her lovely girdle.
+
+### Explanation
+
+The Narmada takes the form of a woman through a succession of paired images. The swans form a belt along the edge of the sandbanks.
+
+## 7.1362
+
+### Meaning
+
+Pollen anointed her limbs, the foam on her waters was her spotless robe, a dip in her waters was her touch and open water lilies were her lovely eyes. Ravana quickly descended from Pushpaka to the Narmada, best of rivers.
+
+### Explanation
+
+The comparison now includes the sensation of a bather entering the water. The descent from the flying chariot brings Ravana within reach of that touch.
+
+## 7.1363
+
+### Meaning
+
+The ten-faced one plunged into her as into the arms of a lovely woman he desired. He came to her delightful sandbank, frequented by many sages.
+
+### Explanation
+
+The physical act of entering the river completes the comparison with a beloved woman. The presence of sages introduces the sandbank as a place of worship.
+
+## 7.1364
+
+### Meaning
+
+With his ministers seated close beside him, Ravana, foremost of the rakshasas, looked upon the Narmada and declared, ‘This is the Ganga!’
+
+### Explanation
+
+Ravana gives the river the highest praise by identifying her with the Ganga. In his next speech he calls her by her own name again.
+
+## 7.1365
+
+### Meaning
+
+Delighted at the sight of the Narmada, the lord of the rakshasas spoke playfully to his ministers there, Shuka and Sarana.
+
+### Explanation
+
+The playful tone introduces a string of boasts in which Ravana treats the sun, the wind and the river as subjects of his own.
+
+## 7.1366
+
+### Meaning
+
+‘See how the sun, giver of fierce heat, has turned the world to gold with his thousand rays and reached the middle of the sky.
+
+### Explanation
+
+Ravana fixes the hour at midday, when the sun’s heat should be at its height. This makes his next claim all the more extravagant.
+
+## 7.1367
+
+### Meaning
+
+Yet the moment the maker of day knows I am seated here, he behaves like the moon.
+
+### Explanation
+
+The Sanskrit turns the word for moon into a verb. Ravana claims that even the midday sun becomes cool for his comfort.
+
+## 7.1368
+
+### Meaning
+
+Cooled by the waters of the Narmada, fragrant and dispelling weariness, even this wind blows here with the greatest care for fear of me.
+
+### Explanation
+
+The breeze comes across the water carrying its coolness. Ravana attributes the gentleness of the wind to fear of offending him.
+
+## 7.1369
+
+### Meaning
+
+Even this finest of rivers, the Narmada who quickens mirth, with crocodiles, fish and birds amid her waves, stands still like a frightened woman.
+
+### Explanation
+
+Narmada is paired with narma, ‘mirth’ or ‘play’. Ravana imagines the very river that fosters delight trembling before him.
+
+## 7.1370
+
+### Meaning
+
+Now, gentlemen, kings the equal of Indra have wounded you with their weapons in battle. You are spattered with blood as though with sandalwood paste.
+
+### Explanation
+
+Ravana’s own words answer part of Rama’s question. Human kings have fought back hard enough to wound the rakshasa ministers.
+
+## 7.1371
+
+### Meaning
+
+Plunge into the blessed Narmada, giver of comfort, as elephants in rut led by Mahapadma plunge into the Ganga. By bathing in this great river you will rid yourselves of sin.
+
+### Explanation
+
+The name Narmada is echoed by sharmada, ‘giver of comfort’. The first part of गहागजाः is obscure, but the reference to elephants led by Mahapadma is clear.
+
+## 7.1372
+
+### Meaning
+
+I too shall take my time here on this sandbank, bright as the autumn moon, and make an offering of flowers to the god with matted hair.’
+
+### Explanation
+
+Kapardin, ‘he of the matted locks’, is Shiva. Ravana sets aside time for the worship for which he carries a golden linga on his travels.
+
+## 7.1373
+
+### Meaning
+
+At Ravana’s words Prahasta, Shuka and Sarana, together with Mahodara and Dhumraksha, plunged into the Narmada.
+
+### Explanation
+
+The two ministers Ravana addressed by name are joined in the water by three more members of his company.
+
+## 7.1374
+
+### Meaning
+
+Those lordly elephants among the rakshasas churned up the Narmada as the great elephants Vamana, Anjana, Padma and their fellows churn up the Ganga.
+
+### Explanation
+
+The comparison Ravana proposed becomes the narrator’s description of the bath. The elephants of the Ganga are now named individually.
+
+## 7.1375
+
+### Meaning
+
+The mighty rakshasas bathed in the Narmada, came ashore and brought flowers for Ravana’s offering.
+
+### Explanation
+
+The bath prepares the ministers to gather the materials for their king’s rite. The offering itself is still to come.
+
+## 7.1376
+
+### Meaning
+
+In a moment the rakshasas had piled a mountain of flowers on the lovely sandbank of the Narmada, bright as a white cloud.
+
+### Explanation
+
+The sandbank that Ravana compared to an autumn moon now has the whiteness of a cloud beneath the sudden mountain of flowers.
+
+## 7.1377
+
+### Meaning
+
+Once the flowers had been brought, Ravana, lord of the rakshasas, went down into the river to bathe like a great elephant entering the Ganga.
+
+### Explanation
+
+Ravana had already plunged into the river on arrival. This bath comes immediately before his worship and includes a prescribed recitation.
+
+## 7.1378
+
+### Meaning
+
+Ravana bathed there according to rule, murmured the supreme prayer and came up out of the waters of the Narmada.
+
+### Explanation
+
+Japa is the quiet repetition of a sacred formula. The verse praises the formula without giving its words.
+
+## 7.1379
+
+### Meaning
+
+He put aside his wet garment and wrapped himself in white. All the rakshasas followed Ravana as he walked with palms joined.
+
+### Explanation
+
+The change into white clothes and the joined hands mark the passage from the ritual bath to worship on the bank.
+
+## 7.1380
+
+### Meaning
+
+They moved at his bidding like mountains come to life. Wherever Ravana, lord of the rakshasas, went, a linga of pure gold was carried there.
+
+### Explanation
+
+The first image describes the great bodies of Ravana’s followers in motion. They carry the sacred emblem of Shiva with them from place to place.
+
+## 7.1381
+
+### Meaning
+
+Ravana set that linga in the centre of an altar of sand and worshipped it with perfumes and flowers fragrant as nectar.
+
+### Explanation
+
+The sandy riverbank supplies the material for the altar. The golden linga stands at its centre amid the flowers gathered by the ministers.
+
+## 7.1382
+
+### Meaning
+
+Then the night-rover sang and, stretching out his hands, danced before the god he had worshipped, the supreme and excellent one who relieves the distress of the good, grants boons and wears the rays of the moon as his ornament.”
+
+### Explanation
+
+The moonbeams identify Shiva by the crescent he wears. Ravana’s worship ends in song and a dance that brings his many arms into view.
+
+## 7.1383
+
+### Meaning
+
+“On the sandbank of the Narmada the fearsome king of the rakshasas was making his offering of flowers. A short way from that very spot,
+
+### Explanation
+
+The opening draws the two scenes on the river together. Ravana has yet to learn how close he is to the king he sought in Mahishmati.
+
+## 7.1384
+
+### Meaning
+
+Arjuna, foremost of conquerors, lord and ruler of Mahishmati, was sporting with his women in the waters of the Narmada.
+
+### Explanation
+
+The two kings are occupied in very different ways on the same river. The water will carry the effects of Arjuna’s sport to Ravana’s altar.
+
+## 7.1385
+
+### Meaning
+
+There among them King Arjuna shone like a bull elephant in the midst of a thousand cow elephants.
+
+### Explanation
+
+The comparison with bathing elephants has passed from Ravana and his men to the other king in the river.
+
+## 7.1386
+
+### Meaning
+
+Wishing to test the full strength of his thousand arms, he spread those many arms around him and blocked the current of the Narmada.
+
+### Explanation
+
+Agastya gives the reason for damming the river. Arjuna is testing his strength in play and has received no word of Ravana’s challenge.
+
+## 7.1387
+
+### Meaning
+
+The clear water met the arms of Kartavirya and was held fast against them. Tearing away the banks, it raced back upstream.
+
+### Explanation
+
+Kartavirya means the son of Kritavirya and refers to Arjuna. His arms form a barrier across the river.
+
+## 7.1388
+
+### Meaning
+
+The rushing Narmada carried fish, crocodiles and makaras, with flowers and kusha grass spread over the water. She looked as she does in the rains.
+
+### Explanation
+
+The rush resembles a monsoon flood. The presence of flowers and sacred grass links the flooded banks to the preparations for worship.
+
+## 7.1389
+
+### Meaning
+
+As though Kartavirya had sent it on purpose, the rush of water carried away Ravana’s entire offering of flowers.
+
+### Explanation
+
+The words ‘as though’ matter here. The account has shown Arjuna testing his arms, while the flood strikes Ravana’s offering with apparent purpose.
+
+## 7.1390
+
+### Meaning
+
+Breaking off his observance half completed, Ravana looked at the lovely Narmada as a man might look at a beloved who had turned against him.
+
+### Explanation
+
+The word for ‘contrary’ suits both the reversed current and the change of heart Ravana imagines in the woman he had embraced.
+
+## 7.1391
+
+### Meaning
+
+He saw the water surging up from the west, swelling like an outpouring of the ocean and forcing its way towards the east.
+
+### Explanation
+
+The Narmada ordinarily flows west to the sea. To Ravana the surge now looks as if the sea itself were pouring inland.
+
+## 7.1392
+
+### Meaning
+
+Ravana saw the river standing still in her natural course, birds wheeling about her, her face as impassive as that of a woman who betrays no change.
+
+### Explanation
+
+The expression for the cessation of the river’s natural movement is compressed. The normal westward flow has stopped even as the backwash rushes east.
+
+## 7.1393
+
+### Meaning
+
+With an audible snap of a finger of his right hand, the ten-faced one ordered Shuka and Sarana to find the cause of the surge.
+
+### Explanation
+
+The text specifies a sound made with a finger of the hand ‘other than the left’. The gesture summons the two ministers who were seated near him.
+
+## 7.1394
+
+### Meaning
+
+The two heroic brothers Shuka and Sarana, sent by Ravana, rose into the sky and set off westwards.
+
+### Explanation
+
+They fly towards the source of the disturbance, downstream in relation to the river’s normal course.
+
+## 7.1395
+
+### Meaning
+
+The two night-rovers had gone only half a yojana when they saw a man playing in the water with women.
+
+### Explanation
+
+The short flight supplies a measure for the ‘short way’ between the two parties at the opening of the sarga.
+
+## 7.1396
+
+### Meaning
+
+He was like a great sal tree. The water had tousled his hair, drink had reddened the corners of his eyes and intoxication clouded his splendour.
+
+### Explanation
+
+The brothers see unmistakable signs that the king has been drinking. His ministers will later question Ravana’s choice of such a moment for combat.
+
+## 7.1397
+
+### Meaning
+
+That crusher of foes held back the river with a thousand arms, like a mountain pressing down upon the earth with a thousand feet.
+
+### Explanation
+
+The many spurs at a mountain’s base are imagined as feet. Together they give a sense of the breadth of the barrier formed by Arjuna’s arms.
+
+## 7.1398
+
+### Meaning
+
+A thousand lovely young women surrounded him as a thousand cow elephants in heat might surround a bull.
+
+### Explanation
+
+The first elephant comparison described what Agastya saw in the scene. Now the same image conveys what the two scouts encounter.
+
+## 7.1399
+
+### Meaning
+
+At the sight of this most marvellous man the two rakshasas Shuka and Sarana turned back, approached Ravana and told him,
+
+### Explanation
+
+The scouts have found the cause of the flood. They report what the man looks like before anyone identifies him by name.
+
+## 7.1400
+
+### Meaning
+
+‘Lord of the rakshasas, there is a man there as tall as a great sal tree. He has dammed the Narmada with his body and is entertaining the women.
+
+### Explanation
+
+The king’s body serves as an embankment. The scouts describe an act of play capable of changing the course of a river.
+
+## 7.1401
+
+### Meaning
+
+Held back by those thousand arms, the river sends out surge after surge like the outpourings of the ocean.’
+
+### Explanation
+
+The scouts’ description repeats Ravana’s own impression of the sea pouring inland and explains why the waves keep coming.
+
+## 7.1402
+
+### Meaning
+
+Hearing what Shuka and Sarana had to say, Ravana exclaimed, ‘Arjuna!’ and set out eagerly for battle.
+
+### Explanation
+
+A single name is Ravana’s answer. The thousand arms have identified the ruler whose ministers he questioned at Mahishmati.
+
+## 7.1403
+
+### Meaning
+
+As Ravana, lord of the rakshasas, headed towards Arjuna, a fierce wind blew up, roaring and thick with dust.
+
+### Explanation
+
+Earlier Ravana boasted that the wind blew carefully for fear of him. Its violence now accompanies his advance to battle.
+
+## 7.1404
+
+### Meaning
+
+All at once the clouds sent forth a roar mingled with blood. Mahodara, Mahaparshva, Dhumraksha, Shuka and Sarana
+
+### Explanation
+
+The wording joins the sound and the blood in a single portent without specifying how the blood fell. The names in the second line belong with the following verse.
+
+## 7.1405
+
+### Meaning
+
+surrounded the rakshasa king as he went to where Arjuna was. In a very short time the mighty rakshasa, dark as collyrium, reached that fearsome pool of the Narmada.
+
+### Explanation
+
+The word for the deep pool distinguishes this stretch of water from the sandbank where Ravana had set up his altar. Collyrium is the dark pigment used around the eyes.
+
+## 7.1406
+
+### Meaning
+
+There the king of the rakshasas saw Arjuna, king of men, surrounded by women like a bull elephant among cow elephants in heat.
+
+### Explanation
+
+Ravana now sees for himself the scene described by the brothers. The titles ‘king of the rakshasas’ and ‘king of men’ put the two opponents face to face.
+
+## 7.1407
+
+### Meaning
+
+The rakshasa king’s eyes were red with rage and his strength had made him arrogant.
+
+### Explanation
+
+The verse pauses over Ravana before he speaks. His eyes are red from anger, while the redness of Arjuna’s eyes was attributed to drink.
+
+## 7.1408
+
+### Meaning
+
+In a deep voice he addressed Arjuna’s ministers. ‘Ministers, tell the Haihaya king at once
+
+### Explanation
+
+Ravana again makes his demand through the ministers. This time the king is within sight, in the water with his women.
+
+## 7.1409
+
+### Meaning
+
+that a rakshasa named Ravana has come here seeking battle.’ Hearing Ravana’s words, Arjuna’s ministers rose with weapons and missiles in hand and addressed him.
+
+### Explanation
+
+The ministers arm themselves before answering. They take their places between the challenger and their king.
+
+## 7.1410
+
+### Meaning
+
+‘One must know the proper time for a fight. Well done, sir! Well done, Ravana!
+
+### Explanation
+
+The repetition of praise is mocking. The ministers are about to spell out what they think of Ravana’s timing.
+
+## 7.1411
+
+### Meaning
+
+What a man to challenge a king drunk and surrounded by women! How can you bring yourself to fight Arjuna in front of the women, like a tiger attacking a bull elephant in rut among his cows?
+
+### Explanation
+
+The damaged opening चः श्रुत्वा मन्त्रिणो ऽथार्जुनस्य ते repeats part of the earlier line about the ministers hearing Ravana’s words. Their rebuke continues with the challenge to a drunken king.
+
+## 7.1412
+
+### Meaning
+
+Be patient today, ten-necked one. Spend the night here. If you really want to fight, my dear sir, meet Arjuna in battle tomorrow.
+
+### Explanation
+
+The line ends with Arjuna’s name in the accusative. The invitation to meet him in battle is understood from the ministers’ preceding words.
+
+## 7.1413
+
+### Meaning
+
+But if the thirst for battle possesses you and you have set your heart on fighting today, kill us first. Then you may fight Arjuna.’
+
+### Explanation
+
+The ministers give Ravana the choice between waiting for the king and breaking through his defenders immediately.
+
+## 7.1414
+
+### Meaning
+
+Then Ravana’s ministers killed the king’s ministers in battle, and the hungry rakshasas ate them.
+
+### Explanation
+
+Agastya gives the result with two successive verbs, ‘killed’ and ‘eaten’. Ravana’s men carry out the terms of the challenge at once.
+
+## 7.1415
+
+### Meaning
+
+A great clamour rose on the bank of the Narmada from Arjuna’s followers and Ravana’s ministers.
+
+### Explanation
+
+The fighting spreads to the king’s retinue. The form for ‘followers’ has an irregular break in the Sanskrit, but the contrast between the two parties is clear.
+
+## 7.1416
+
+### Meaning
+
+Arjuna’s men rushed in on every side, assailing Ravana and his companions with arrows, javelins, spears, tridents and weapons that drew down thunderbolts.
+
+### Explanation
+
+The exact weapon meant by the final compound is uncertain. Its two elements suggest a thunderbolt and the act of drawing or pulling.
+
+## 7.1417
+
+### Meaning
+
+Terrible was the charge of the Haihaya king’s warriors. Its roar was like that of the ocean teeming with crocodiles, fish and makaras.
+
+### Explanation
+
+The same three kinds of water creature appeared in the river’s backward surge. The sound of the advancing troops is now another flood.
+
+## 7.1418
+
+### Meaning
+
+In their fury Ravana’s ministers Prahasta, Shuka and Sarana burnt through Kartavirya’s army with their might.
+
+### Explanation
+
+Two of the fighters were the scouts who discovered Arjuna. Prahasta, who bathed with them earlier, now joins them in the counterattack.
+
+## 7.1419
+
+### Meaning
+
+While Arjuna was still at play, the men guarding the entrance told him what Ravana and his ministers had done.
+
+### Explanation
+
+The guards’ report is the first direct notice the king receives of the challenge and the fighting on the bank.
+
+## 7.1420
+
+### Meaning
+
+On hearing it Arjuna told the women, ‘Have no fear.’ He came up out of the water like the elephant Anjana rising from the Ganga.
+
+### Explanation
+
+Anjana was one of the elephants named when the rakshasas entered the Narmada. Now the same comparison marks Arjuna’s emergence to meet them.
+
+## 7.1421
+
+### Meaning
+
+His eyes discoloured by anger, Arjuna blazed up, a terrible fire like the fire at the end of an age.
+
+### Explanation
+
+The Sanskrit calls him ‘the fire that was Arjuna’. The king has just stepped out of the river, yet the image is of a blaze capable of consuming the world.
+
+## 7.1422
+
+### Meaning
+
+The king with the fine gold armlets snatched up his mace and rushed at the rakshasas as the sun rushes at darkness.
+
+### Explanation
+
+The sun and the night-rovers are natural opponents in the comparison. The gold on the king’s arms adds to the impression of light.
+
+## 7.1423
+
+### Meaning
+
+Arjuna raised his great mace for a swing of his arms and swooped down with the speed of Garuda.
+
+### Explanation
+
+Garuda’s speed enters the description first. The full comparison of the great bird seizing a serpent comes when Arjuna lays hands on Ravana.
+
+## 7.1424
+
+### Meaning
+
+Prahasta, armed with a pestle club, barred his path as Mount Vindhya bars the sun’s. He stood there as unshakable as Vindhya itself.
+
+### Explanation
+
+Vindhya enters twice, first as an obstacle in the sun’s course and then as the measure of Prahasta’s firmness. The battle is being fought near that very mountain.
+
+## 7.1425
+
+### Meaning
+
+Furious and full of pride, Prahasta hurled his terrible iron-bound pestle at Arjuna and roared like a thundercloud.
+
+### Explanation
+
+The iron binding reinforces the heavy club. Prahasta throws it at the approaching king before the two can close.
+
+## 7.1426
+
+### Meaning
+
+At the head of the pestle flying from Prahasta’s hand a fire blazed up like a wreath of ashoka blossoms, as though it would burn everything before it.
+
+### Explanation
+
+The clustered red blossoms suggest both the colour of the flame and the ring it makes around the head of the weapon.
+
+## 7.1427
+
+### Meaning
+
+Arjuna, son of Kritavirya, mace in hand and unimpaired in valour, skilfully dodged the oncoming pestle.
+
+### Explanation
+
+The Sanskrit pairs sagada, ‘with a mace’, with agada, ‘unimpaired’. The sound play accompanies the king’s quick evasion.
+
+## 7.1428
+
+### Meaning
+
+Then the Haihaya king charged Prahasta, whirling his heavy mace aloft with five hundred arms.
+
+### Explanation
+
+The compound describing the raised mace links its height to five hundred arms. It may describe the arms lifting it or the extraordinary height to which it rose.
+
+## 7.1429
+
+### Meaning
+
+Struck with such tremendous force by the mace, Prahasta fell like a mountain struck where it stands by the thunderbolt of Indra.
+
+### Explanation
+
+Prahasta had seemed as immovable as Vindhya. Only a thunderbolt can bring down such a mountain.
+
+## 7.1430
+
+### Meaning
+
+Seeing Prahasta fall, Maricha, Shuka and Sarana, with Mahodara and Dhumraksha, withdrew from the field.
+
+### Explanation
+
+Maricha joins the rout alongside the two brothers who first sighted Arjuna. Prahasta has fallen under the mace and will later recover.
+
+## 7.1431
+
+### Meaning
+
+With his ministers in retreat and Prahasta struck down, Ravana charged swiftly at Arjuna, best of kings.
+
+### Explanation
+
+With Prahasta down, the two rulers can at last meet in the duel Ravana sought at Mahishmati.
+
+## 7.1432
+
+### Meaning
+
+There began a dreadful, hair-raising battle between the king and the rakshasa, the warrior with a thousand arms and the warrior with twenty.
+
+### Explanation
+
+The two opponents are identified by the number of their arms. Each is about to wield the same kind of weapon.
+
+## 7.1433
+
+### Meaning
+
+They were like two oceans in turmoil, two mountains shaken to their roots, two suns in full splendour, two fires burning everything before them.
+
+### Explanation
+
+Each comparison doubles a force normally vast enough on its own. The sequence moves from surging water and shaking earth to light and fire.
+
+## 7.1434
+
+### Meaning
+
+They were like two elephants proud of their strength, two bulls fighting over a cow in heat, two roaring clouds, two lions fierce in their might.
+
+### Explanation
+
+The comparisons now give the fight the rivalry of animals, the roar of thunder and the ferocity of lions.
+
+## 7.1435
+
+### Meaning
+
+Like Rudra and Kala in their wrath, Arjuna and the rakshasa struck each other furiously with their maces.
+
+### Explanation
+
+The long sequence of comparisons ends with Rudra and Kala, the power of destruction and time as death. The sentence finally brings the two maces together in action.
+
+## 7.1436
+
+### Meaning
+
+As mountains withstand the terrible blows of thunderbolts, so man and rakshasa withstood the blows of the maces.
+
+### Explanation
+
+A blow likened to a thunderbolt felled Prahasta a few moments earlier. Both kings can endure repeated blows of that force.
+
+## 7.1437
+
+### Meaning
+
+As an echo follows the crash of a thunderbolt, so every quarter echoed with the pounding of their maces.
+
+### Explanation
+
+The verse repeats the word for an echo, first for the thunderbolt and then for the sound returning from every direction.
+
+## 7.1438
+
+### Meaning
+
+As Arjuna’s mace came down on his enemy’s chest it turned the sky to gold like a streak of lightning.
+
+### Explanation
+
+The blow lands on Ravana’s chest, but the flash seems to fill the sky. Arjuna’s mace carries forward the brightness of the sun and fire.
+
+## 7.1439
+
+### Meaning
+
+Again and again Ravana brought his mace down on Arjuna’s chest, where it flashed like a meteor striking a great mountain.
+
+### Explanation
+
+Arjuna’s chest supplies the massive surface against which the meteor flashes. Each king now receives the kind of blow he has just delivered.
+
+## 7.1440
+
+### Meaning
+
+Neither Arjuna nor the lord of the rakshasa hosts grew weary. Their battle was like the battle long ago between Bali and Indra.
+
+### Explanation
+
+The comparison introduces an earlier struggle for supremacy. Bali’s defeat and capture will figure again when the duel ends.
+
+## 7.1441
+
+### Meaning
+
+The foremost of men and the foremost of rakshasas battered one another like bulls fighting with their horns, like two elephants with the tips of their tusks.
+
+### Explanation
+
+The earlier animal comparisons return with attention to the parts that strike. Horns and tusks take the place of the two maces.
+
+## 7.1442
+
+### Meaning
+
+Then in anger Arjuna put all his strength into his mace and hurled it at Ravana’s broad chest, between his breasts.
+
+### Explanation
+
+The target is specified precisely. The account distinguishes this release of the mace with all Arjuna’s strength from the repeated swings before it.
+
+## 7.1443
+
+### Meaning
+
+Ravana’s chest was protected by the boon he had been granted. On striking it the mace, as though powerless, split in two under the force of its own flight and fell to the ground.
+
+### Explanation
+
+The weapon breaks where it meets the protection of the boon. The next verse measures how much force still reached Ravana.
+
+## 7.1444
+
+### Meaning
+
+Yet the blow of the mace Arjuna had hurled drove Ravana back a bow’s length. He sank down groaning.
+
+### Explanation
+
+A bow laid out lengthwise supplies the measure of the recoil. Ravana has survived the blow but lost his footing.
+
+## 7.1445
+
+### Meaning
+
+Seeing the ten-necked one dazed, Arjuna suddenly sprang forward and seized him as Garuda seizes a serpent.
+
+### Explanation
+
+The king acts in the brief interval before Ravana can recover. He now uses the speed of Garuda to seize his opponent directly.
+
+## 7.1446
+
+### Meaning
+
+The powerful king gripped the ten-faced Ravana by force with his thousand arms and bound him as Narayana bound Bali.
+
+### Explanation
+
+The arms that stopped the Narmada now hold Ravana. Here the model for the binding is Narayana, Vishnu, in his encounter with Bali.
+
+## 7.1447
+
+### Meaning
+
+As the ten-necked one was being bound, the siddhas, charanas and gods cried, ‘Well done!’ and showered flowers on Arjuna’s head.
+
+### Explanation
+
+The celestial witnesses celebrate the capture. Their shower of flowers recalls the flower offering whose loss brought Ravana to this spot.
+
+## 7.1448
+
+### Meaning
+
+Like a tiger that has caught a deer or the king of beasts a tusker, the Haihaya king roared again and again for joy like a thundercloud.
+
+### Explanation
+
+The comparisons separate the grip of a predator on its prey from the sound of the victor’s repeated shouts.
+
+## 7.1449
+
+### Meaning
+
+Prahasta recovered and saw the ten-faced one in bonds. Furious, he charged the king with the other rakshasas.
+
+### Explanation
+
+The rescue attempt confirms that the earlier fall of Prahasta was a stunning blow. He has recovered in time to see his master taken prisoner.
+
+## 7.1450
+
+### Meaning
+
+The onset of those charging night-rovers was like a mass of rain clouds rising over the ocean at the end of the hot season.
+
+### Explanation
+
+The change of season brings the sudden gathering of clouds above the water. The next verse gives the downpour its form in weapons.
+
+## 7.1451
+
+### Meaning
+
+They cried again and again, ‘Let him go! Let him go! Stand still! Stand still!’ Then Prahasta hurled pestles and spears at Arjuna.
+
+### Explanation
+
+The cries are plural, while the verb for throwing is singular. Prahasta, who leads the charge, is taken as the one who throws.
+
+## 7.1452
+
+### Meaning
+
+Calmly and swiftly Arjuna, destroyer of foes, caught the weapons of those enemies of the gods before they could strike him.
+
+### Explanation
+
+The king’s hands are free to intercept the weapons even while he holds Ravana. The thousand arms continue to determine the fight.
+
+## 7.1453
+
+### Meaning
+
+With those very weapons, the finest and hardest to withstand, he pierced the rakshasas and scattered them as the wind scatters clouds.
+
+### Explanation
+
+Arjuna turns the attackers’ own weapons against them. The cloud image of their united advance becomes an image of their dispersal.
+
+## 7.1454
+
+### Meaning
+
+Having struck terror into the rakshasas, Arjuna, son of Kritavirya, took Ravana and entered the city surrounded by his friends.
+
+### Explanation
+
+The city is Mahishmati, where Ravana had demanded that his arrival be announced. He now enters it in Arjuna’s custody.
+
+## 7.1455
+
+### Meaning
+
+Brahmins and townspeople showered him with flowers and whole grains of rice. Arjuna entered that city in the likeness of much-invoked Indra, as the thousand-eyed god might enter after subduing Bali.”
+
+### Explanation
+
+The grains are left unbroken for the auspicious welcome. The final comparison turns from Narayana binding Bali to Indra celebrating victory over him.
+
+## 7.1456
+
+### Meaning
+
+“Then Pulastya heard the gods in heaven telling how Ravana had been taken prisoner, a feat like catching the wind.
+
+### Explanation
+
+The gods who witnessed the binding pass on word of it in heaven. The wind gives a measure of the difficulty of holding Ravana fast.
+
+## 7.1457
+
+### Meaning
+
+Great was the sage’s fortitude, yet he trembled with affection for his child and came to see the lord of Mahishmati.
+
+### Explanation
+
+Pulastya is the father of Vishravas and grandfather of Ravana. He speaks of his grandson as his child when he asks for his release.
+
+## 7.1458
+
+### Meaning
+
+Taking the path of the wind and moving as swiftly as the wind, the twice-born sage reached Mahishmati with a stride as swift as thought.
+
+### Explanation
+
+The wind that seemed impossible to capture now supplies both the route and the speed of the journey to Ravana’s captor.
+
+## 7.1459
+
+### Meaning
+
+The city resembled Amaravati and was crowded with happy, well-fed people. Pulastya entered it as Brahma might enter Indra’s Amaravati.
+
+### Explanation
+
+The prosperity of the inhabitants sustains the comparison between Arjuna’s capital and the city of the gods. Pulastya’s arrival completes the likeness.
+
+## 7.1460
+
+### Meaning
+
+So dazzling was he as he came down that he seemed the sun walking on foot. Those who recognised him announced his arrival to Arjuna.
+
+### Explanation
+
+The visitor has come by air but approaches on foot. His brilliance makes him as difficult to look at as the sun.
+
+## 7.1461
+
+### Meaning
+
+On learning from their report that it was Pulastya, the lord of the Haihayas raised his joined hands to his head and went out to meet the ascetic.
+
+### Explanation
+
+The height at which Arjuna holds his joined hands expresses his reverence. He goes out personally to receive the sage.
+
+## 7.1462
+
+### Meaning
+
+His priest took the offering of welcome and the ceremonial mixture of honey and went ahead of the king as Brihaspati goes ahead of Shakra.
+
+### Explanation
+
+Brihaspati is the priest of the gods. The earthly king and his priest repeat the order of a procession led out to meet a guest in heaven.
+
+## 7.1463
+
+### Meaning
+
+When Arjuna saw the sage approaching like the rising sun, he bowed in awe as Indra bows to the Lord.
+
+### Explanation
+
+The image of the rising sun returns as the view changes from that of the people who recognised Pulastya to Arjuna’s own first sight of him.
+
+## 7.1464
+
+### Meaning
+
+He offered Pulastya the honey mixture, a cow, water for his feet and the offering of welcome. Then the king of kings spoke to him, his voice faltering with joy.
+
+### Explanation
+
+The objects brought forward by the priest now form part of the formal reception. Water for washing the feet is distinguished from the offering of honour.
+
+## 7.1465
+
+### Meaning
+
+‘Today Mahishmati has indeed been made the equal of Amaravati, best of the twice-born, for today I see you, so rarely seen.
+
+### Explanation
+
+Arjuna echoes Agastya’s comparison of the two cities. For Arjuna it is the presence of the sage that makes his capital the equal of Indra’s.
+
+## 7.1466
+
+### Meaning
+
+Today all is well with me, divine one. Today all is well with my vow. Today my birth has borne fruit. Today my austerity has borne fruit, for I bow at your feet, which even the hosts of gods revere.
+
+### Explanation
+
+Arjuna begins four successive declarations with ‘today’. Meeting Pulastya gives value to the whole of his life as well as to his particular observances.
+
+## 7.1467
+
+### Meaning
+
+Here is my kingdom, here are my sons, here are my wives, here we stand ourselves. Brahmin, what shall I do? What needs doing? Give us your command.’
+
+### Explanation
+
+Arjuna places his kingdom, household and person at the sage’s disposal before Pulastya has stated the purpose of his visit.
+
+## 7.1468
+
+### Meaning
+
+Pulastya asked the king whether all was well with his duties, his sacred fires and his sons. Then he spoke to Arjuna, king of the Haihayas.
+
+### Explanation
+
+The sage’s formal enquiry covers the king’s conduct, the maintenance of his ritual fires and the welfare of his family.
+
+## 7.1469
+
+### Meaning
+
+‘King of men, with eyes like lotus petals and a face like the full moon, matchless is the strength with which you conquered the ten-necked one.
+
+### Explanation
+
+Pulastya begins his appeal by acknowledging Arjuna’s victory. He gives the king full credit for the strength it took to defeat Ravana.
+
+## 7.1470
+
+### Meaning
+
+The ocean and the wind would stand motionless before him out of fear. Yet you have bound him in combat, my grandson, so hard to conquer in battle.
+
+### Explanation
+
+The sage now names his relationship to the prisoner. The stillness of both sea and wind recalls Ravana’s boast beside the Narmada.
+
+## 7.1471
+
+### Meaning
+
+You have drunk up my dear child’s glory and made your own name ring out. Now I ask you, heed my word and release my child, the ten-faced one.’
+
+### Explanation
+
+The image of drinking up another’s glory makes victory a transfer of renown. Pulastya appeals for the release of a grandson whose defeat is already known.
+
+## 7.1472
+
+### Meaning
+
+Arjuna accepted Pulastya’s command without a word. Joyfully the lord of kings set the lord of the rakshasas free.
+
+### Explanation
+
+Arjuna’s answer to the request is the immediate act of release. The matching royal titles restore the two men to their positions as rulers.
+
+## 7.1473
+
+### Meaning
+
+Having freed that enemy of the gods, Arjuna honoured him with celestial ornaments, garlands and robes. Before the sacred fire he pledged friendship with him and agreed that neither would harm the other. Then he bowed to Brahma’s son and went home.
+
+### Explanation
+
+Arjuna honours Ravana as a guest and seals a pact of mutual safety in the presence of fire. The son of Brahma to whom he bows is Pulastya.
+
+## 7.1474
+
+### Meaning
+
+Embraced and offered hospitality, the mighty rakshasa king was ashamed of his defeat. Pulastya too let him go.
+
+### Explanation
+
+The formal honours accorded to Ravana leave him acutely aware that he has been beaten. His grandfather now takes leave of him.
+
+## 7.1475
+
+### Meaning
+
+Pulastya, son of the Grandsire and foremost of sages, having secured the release of the ten-necked one, went to Brahma’s world.
+
+### Explanation
+
+The visit ends with Pulastya’s return to the realm of his father. His intervention has accomplished the purpose for which he left it.
+
+## 7.1476
+
+### Meaning
+
+Thus mighty Ravana suffered humiliation at Kartavirya’s hands and regained his freedom at Pulastya’s word.
+
+### Explanation
+
+The word for humiliation answers Rama’s question at the start of sarga 31 about whether any king had ever humbled Ravana.
+
+## 7.1477
+
+### Meaning
+
+Even the strong have their betters, joy of Raghu’s line. Whoever wishes himself well should never despise another.
+
+### Explanation
+
+Agastya addresses Rama directly to draw the lesson from the encounter. It applies to the judgement of any opponent, however secure one feels in one’s own power.
+
+## 7.1478
+
+### Meaning
+
+Then the king of the flesh-eaters, having won the friendship of the thousand-armed king, resumed his slaughter of kings and in his pride roamed the whole earth.”
+
+### Explanation
+
+The pledge of friendship protects the two men from one another. Ravana’s conduct towards the other kings shows how little the defeat has curbed his pride.
+
+## 7.1479
+
+### Meaning
+
+“When Arjuna released him, Ravana, lord of the rakshasas, wandered over the whole earth, undaunted even after such treatment.
+
+### Explanation
+
+Agastya resumes the story of Ravana after his captivity at the hands of Arjuna, the king of the Haihayas.
+
+## 7.1480
+
+### Meaning
+
+Whenever Ravana heard of a rakshasa or a man of exceptional strength, he went to him and proudly challenged him to battle.
+
+### Explanation
+
+The Sanskrit shifts to the present tense to describe Ravana’s habit. A mere report of someone’s strength was enough to bring him out in search of a fight.
+
+## 7.1481
+
+### Meaning
+
+One day he went to the city of Kishkindha, ruled by Vali, and challenged Vali of the golden garland to fight.
+
+### Explanation
+
+The golden garland identifies the opponent Ravana has come to seek, the reigning vanara king.
+
+## 7.1482
+
+### Meaning
+
+The mighty vanara minister, Tara, father of Tara, spoke to the newcomer who was so eager for battle.
+
+### Explanation
+
+The minister’s name is Tāra, with a short final vowel. His daughter is Tārā, with a long final vowel.
+
+## 7.1483
+
+### Meaning
+
+‘King of the rakshasas, Vali, who could match you, has gone out. What other vanara could stand before you?
+
+### Explanation
+
+The address to the rakshasa king appears in the shortened form राक्षसेन्द here. Tara first concedes that Ravana has few equals.
+
+## 7.1484
+
+### Meaning
+
+Ravana, Vali will be back any moment from the four oceans, once he has performed his twilight devotions. Wait a little.
+
+### Explanation
+
+Vali worships at all four oceans in a single twilight. The minister treats the immense journey as part of the king’s daily routine.
+
+## 7.1485
+
+### Meaning
+
+Look at these heaps of bones, white as conch shells. They are the remains of those who sought battle, O king, brought to this by the might of the lord of the vanaras.
+
+### Explanation
+
+The heaps supply the warning left implicit in Tara’s first words. Others have come here with the same request.
+
+## 7.1486
+
+### Meaning
+
+Even if you have drunk the nectar of immortality, Ravana, you rakshasa, the moment you meet Vali your life will end.
+
+### Explanation
+
+Tara goes so far as to say that even amrita, the drink of immortality, would fail to save a challenger.
+
+## 7.1487
+
+### Meaning
+
+Take a look at this wondrous world now, son of Vishravas. Stay this one moment. You will find it hard to come by again.
+
+### Explanation
+
+The second request to wait has a sting. Tara offers Ravana one last moment in which to enjoy the world.
+
+## 7.1488
+
+### Meaning
+
+Or if you are in a hurry to die, go to the southern ocean. There you will see Vali like a fire standing on the earth.’
+
+### Explanation
+
+The southern shore is Vali’s present station. The other three oceans still lie before him.
+
+## 7.1489
+
+### Meaning
+
+Ravana, who made the world cry out, rebuked Tara, mounted Pushpaka and set out for the southern ocean.
+
+### Explanation
+
+The epithet Lokaravana plays on Ravana’s name and the cries he draws from the world.
+
+## 7.1490
+
+### Meaning
+
+There Ravana saw Vali intent on his twilight worship. He looked like a mountain of gold, his face like the newly risen sun.
+
+### Explanation
+
+The two comparisons distinguish the great mass of Vali’s body from the radiance of his face.
+
+## 7.1491
+
+### Meaning
+
+Ravana, dark as collyrium, descended from Pushpaka and hurried up on silent feet to seize Vali.
+
+### Explanation
+
+The black pigment used to line the eyes supplies Ravana’s colour, set against the gold of Vali.
+
+## 7.1492
+
+### Meaning
+
+Vali too happened to catch sight of Ravana. He saw the evil purpose of his visitor and showed no alarm.
+
+### Explanation
+
+Ravana’s attempt at concealment has already failed, though Vali gives him no sign of it.
+
+## 7.1493
+
+### Meaning
+
+Vali paid as little heed to Ravana and his wicked design as a lion pays to a hare it has spotted, or Garuda to a snake.
+
+### Explanation
+
+The second comparison anticipates the way Vali will actually take hold of his enemy.
+
+## 7.1494
+
+### Meaning
+
+‘This evil-minded Ravana is coming to seize me. I shall tuck him under my arm and go on to the three great oceans.
+
+### Explanation
+
+Vali’s thought turns Ravana’s plan back upon him without interrupting the rest of the twilight observance.
+
+## 7.1495
+
+### Meaning
+
+They will see my enemy, the ten-necked one, dangling at my side, thighs, hands and clothes hanging loose, like a serpent hanging from Garuda.’
+
+### Explanation
+
+Vali imagines how the spectacle will look to others. The hands meant to seize him will hang helplessly.
+
+## 7.1496
+
+### Meaning
+
+Having made up his mind, Vali trusted to his ears. He stood like the king of mountains, murmuring Vedic mantras.
+
+### Explanation
+
+The phrase about relying on his ear explains how Vali can continue to face away from the approaching Ravana.
+
+## 7.1497
+
+### Meaning
+
+Proud of their strength, the kings of the vanaras and the rakshasas each bent all their efforts to seizing the other.
+
+### Explanation
+
+The repeated dual forms put both kings in the same posture of readiness, each thinking himself the captor.
+
+## 7.1498
+
+### Meaning
+
+When Vali knew from the sound of Ravana’s footsteps that he was within reach, he seized him without even turning round, as a bird seizes a snake.
+
+### Explanation
+
+The sound of steps betrays the very approach Ravana had meant to make in silence.
+
+## 7.1499
+
+### Meaning
+
+The vanara caught the lord of the rakshasas who had come to catch him, clamped him under his arm and sprang swiftly into the sky.
+
+### Explanation
+
+The two forms of the verb for seizing put the intended capture and the actual one side by side.
+
+## 7.1500
+
+### Meaning
+
+Though Ravana squeezed him and dug his nails into him again and again, Vali swept him away as the wind carries off a cloud.
+
+### Explanation
+
+Ravana struggles throughout the flight. The wind and cloud show how little effect his resistance has on Vali’s course.
+
+## 7.1501
+
+### Meaning
+
+Then the rakshasa ministers, eager to free the ten-faced one as he was borne away, rushed roaring after Vali.
+
+### Explanation
+
+The ministers have to chase their own king through the air to attempt his rescue.
+
+## 7.1502
+
+### Meaning
+
+With them in pursuit Vali shone in mid-air like the sun in the sky followed by banks of cloud.
+
+### Explanation
+
+The cloud image now passes from Ravana to the whole company of pursuing rakshasas.
+
+## 7.1503
+
+### Meaning
+
+Those foremost rakshasas could not catch Vali. Worn out by the speed of his arms and thighs, they came to a halt.
+
+### Explanation
+
+The vanara’s flight is described through the powerful movement of his limbs. His pursuers exhaust themselves trying to keep pace.
+
+## 7.1504
+
+### Meaning
+
+Even the king of mountains would move out of Vali’s path as he went. How much more would a creature of flesh and blood that wished to live!
+
+### Explanation
+
+The mountain, earlier an image of Vali standing still, now gives way before him when he moves.
+
+## 7.1505
+
+### Meaning
+
+At twilight the swift king of the vanaras paid homage in turn at all the oceans, beyond the flight of flocks of birds.
+
+### Explanation
+
+The unusual compound opening the verse is taken to describe reaches of ocean beyond the range of birds in flight.
+
+## 7.1506
+
+### Meaning
+
+Honoured by the beings that roam the sky, Vali, foremost of all who travel the air, came to the western ocean with Ravana.
+
+### Explanation
+
+The account now follows the circuit shore by shore, beginning with the flight west from the southern ocean.
+
+## 7.1507
+
+### Meaning
+
+There the vanara performed his twilight devotions, bathed and recited his mantras. Then he set off for the northern ocean, carrying the ten-faced one.
+
+### Explanation
+
+The bathing and recitation give concrete details of the worship that Vali continues with his captive beside him.
+
+## 7.1508
+
+### Meaning
+
+Carrying his enemy for many thousands of yojanas, the great vanara travelled as swiftly as the wind, as swiftly as thought.
+
+### Explanation
+
+A yojana is a measure of distance. The two comparisons for speed will recur in Ravana’s own assessment of Vali.
+
+## 7.1509
+
+### Meaning
+
+Having performed his twilight worship at the northern ocean, Vali went on to the great eastern ocean, still carrying the ten-faced one.
+
+### Explanation
+
+The eastern ocean is the fourth and last station of the circuit Tara described.
+
+## 7.1510
+
+### Meaning
+
+After performing his devotions there too, the lord of the vanaras, son of Vasava, turned back towards Kishkindha with Ravana in his grip.
+
+### Explanation
+
+Vasava is Indra. The patronymic here identifies Vali as the son of the king of the gods.
+
+## 7.1511
+
+### Meaning
+
+His twilight devotions at all four oceans complete, the vanara, weary from carrying Ravana, alighted in a grove at Kishkindha.
+
+### Explanation
+
+The narrator acknowledges Vali’s fatigue. To Ravana the journey will seem to have cost him no effort at all.
+
+## 7.1512
+
+### Meaning
+
+Then the foremost of vanaras let Ravana out from under his arm and asked him, laughing again and again, ‘Where have you come from?’
+
+### Explanation
+
+Only after completing the circuit does Vali put the ordinary question one might ask a stranger on arrival.
+
+## 7.1513
+
+### Meaning
+
+Utterly astonished, his gaze unsteady with fatigue, the king of the rakshasas addressed the king of the vanaras.
+
+### Explanation
+
+Ravana’s eyes betray the strain of the journey before he can introduce himself.
+
+## 7.1514
+
+### Meaning
+
+‘King of the vanaras, you are like great Indra himself. I am Ravana, king of the rakshasas. I came here looking for a fight, and today you caught me.
+
+### Explanation
+
+Ravana opens by likening Vali to the very god whom Agastya has just named as Vali’s father.
+
+## 7.1515
+
+### Meaning
+
+What strength! What prowess! What perfect composure! You seized me like a beast and carried me round the four oceans.
+
+### Explanation
+
+Ravana marvels at Vali’s self-possession as well as his strength. Vali kept up his worship through the whole encounter.
+
+## 7.1516
+
+### Meaning
+
+Hero, what other warrior could cross the great oceans so swiftly, carrying me besides, as though he felt no fatigue?
+
+### Explanation
+
+The words “as though” preserve the difference between the captive’s impression and the weariness Agastya has described.
+
+## 7.1517
+
+### Meaning
+
+O vanara, only the mind, the wind and Suparna have such speed, just those three. And you have it too. Of that there is no doubt.
+
+### Explanation
+
+Suparna is Garuda. Ravana adds Vali to the three familiar examples of unsurpassed speed.
+
+## 7.1518
+
+### Meaning
+
+Now that I have seen your strength, foremost of vanaras, I wish to enter into a close and lasting friendship with you before the fire.
+
+### Explanation
+
+Ravana asks for a formal bond, with the sacred fire present as witness.
+
+## 7.1519
+
+### Meaning
+
+Wives, sons, city, kingdom, pleasures, clothing and food, everything shall be ours in common, lord of the vanaras.’
+
+### Explanation
+
+Ravana’s pledge extends from his own household to the whole realm and even the necessities of daily life.
+
+## 7.1520
+
+### Meaning
+
+Then the vanara and the rakshasa kindled a fire, embraced each other and became brothers.
+
+### Explanation
+
+The two kings give the friendship Ravana proposed the standing of brotherhood.
+
+## 7.1521
+
+### Meaning
+
+Resting their hands on each other, the vanara and the rakshasa entered Kishkindha in delight, like two lions entering a mountain cave.
+
+### Explanation
+
+The rivals who each tried to lay hands on the other now walk together in an embrace.
+
+## 7.1522
+
+### Meaning
+
+Ravana lived there for a month like Sugriva, until his ministers came and led him away, intent on laying waste the three worlds.
+
+### Explanation
+
+Sugriva is Vali’s own brother. The comparison shows the place the newly sworn brother enjoyed in Kishkindha.
+
+## 7.1523
+
+### Meaning
+
+So it happened long ago, my lord, that Vali overpowered Ravana and then made him his brother in the presence of fire.
+
+### Explanation
+
+Agastya turns back to his listener, Rama, bringing the defeat and the oath together in a single recollection.
+
+## 7.1524
+
+### Meaning
+
+Rama, Vali’s strength was supreme, without equal. Yet even he was burnt up by you as a moth is burnt by fire.”
+
+### Explanation
+
+Agastya closes by measuring Rama’s power against the warrior who could carry Ravana round the world under one arm.
+
+## 7.1525
+
+### Meaning
+
+Then Rama, joining his palms in humility, put a question to the sage whose hermitage was in the south. He spoke these weighty words.
+
+### Explanation
+
+Rama addresses Agastya after hearing how Vali humbled Ravana. The question shifts attention to another vanara whose strength Rama knows at first hand.
+
+## 7.1526
+
+### Meaning
+
+“Unsurpassed indeed is this strength of Vali and Ravana. Yet in my judgement neither of the two is a match for Hanuman.
+
+### Explanation
+
+Rama takes the two adversaries in Agastya’s story as the measure of Hanuman’s power.
+
+## 7.1527
+
+### Meaning
+
+Valour, skill, strength, steadfastness, intelligence, the ability to carry out a policy, prowess and might have all made their home in Hanuman.
+
+### Explanation
+
+Rama includes the skill to put sound counsel into effect among the qualities of a great warrior.
+
+## 7.1528
+
+### Meaning
+
+When he saw the vanara army lose heart at the very sight of the ocean, that mighty-armed hero rallied them and leapt a hundred yojanas.
+
+### Explanation
+
+Hanuman’s first service at the shore was to restore the courage of the search party. His leap followed.
+
+## 7.1529
+
+### Meaning
+
+He forced his way into the city of Lanka and saw Ravana’s inner apartments. He found Sita, spoke with her and reassured her.
+
+### Explanation
+
+The account moves from entry into the guarded city to the personal task of restoring Sita’s hope.
+
+## 7.1530
+
+### Meaning
+
+There Hanuman single-handedly struck down the army commanders, the sons of the ministers, the Kinkaras and Ravana’s own son.
+
+### Explanation
+
+The Kinkaras were Ravana’s retainers. The son killed in this encounter was Aksha.
+
+## 7.1531
+
+### Meaning
+
+Then, freed from his bonds, he spoke with the ten-faced one and reduced Lanka to ashes as fire consumes the earth.
+
+### Explanation
+
+Rama compresses the encounter at Ravana’s court and the burning of the city into a single recollection.
+
+## 7.1532
+
+### Meaning
+
+We hear of no deeds of Kala, Shakra, Vishnu or the lord of wealth like those Hanuman performed in battle.
+
+### Explanation
+
+Kala is Time in its power to destroy, Shakra is Indra, and the lord of wealth is Kubera.
+
+## 7.1533
+
+### Meaning
+
+Through the strength of his arms I won Lanka, regained Sita and Lakshmana, and gained victory, my kingdom, my friends and my kin.
+
+### Explanation
+
+The mention of Lakshmana recalls Hanuman’s part in saving his life. Rama traces even his own return to kingship to Hanuman.
+
+## 7.1534
+
+### Meaning
+
+If Hanuman had not been my friend and the friend of the vanara king, who could have learnt even a little news of Janaka’s daughter?
+
+### Explanation
+
+The transmitted नः sits awkwardly after मे. The question is read here as a negative condition, asking who could have found Sita without Hanuman.
+
+## 7.1535
+
+### Meaning
+
+When the feud broke out, why did Hanuman himself, out of a desire to serve Sugriva, not burn up Vali as easily as one burns creepers?
+
+### Explanation
+
+The quarrel was between Vali and Sugriva. Rama asks why a warrior capable of burning a city allowed his own friend to suffer.
+
+## 7.1536
+
+### Meaning
+
+I think Hanuman must have been unaware of his own strength, since he saw the vanara king, dear to him as life itself, in torment.
+
+### Explanation
+
+Rama offers a possible explanation before asking Agastya to tell him what actually happened.
+
+## 7.1537
+
+### Meaning
+
+Venerable sage, honoured by the immortals, tell me in full the truth of all this about the wise Hanuman.”
+
+### Explanation
+
+The contrast between Hanuman’s great intelligence and his apparent ignorance of his strength is the heart of Rama’s question.
+
+## 7.1538
+
+### Meaning
+
+Hearing the reasoning behind Raghava’s words, the sage answered him in Hanuman’s presence.
+
+### Explanation
+
+Hanuman himself is listening as Agastya tells Rama the story of his childhood.
+
+## 7.1539
+
+### Meaning
+
+“What you say of Hanuman is true, best of Raghu’s line. No one equals him in strength or speed, and none surpasses him in judgement.
+
+### Explanation
+
+Agastya confirms Rama’s assessment of Hanuman before explaining why he once failed to use that strength.
+
+## 7.1540
+
+### Meaning
+
+But long ago sages whose curses never fail laid a curse on him. Through it, mighty crusher of foes though he was, he did not know his own strength.
+
+### Explanation
+
+The wording around the giving of the curse is uneven, and the final epithet appears in an irregular form. The effect is clear. Hanuman lost awareness of his power.
+
+## 7.1541
+
+### Meaning
+
+Mighty Rama, what he accomplished even in childhood defies description, yet it is passed over because he was so young.
+
+### Explanation
+
+The final words contain two successive marks of elision. The sense of something being passed over on account of his infancy is tentative.
+
+## 7.1542
+
+### Meaning
+
+If you wish to hear it, Raghava, fix your mind on what I say. Listen, Rama, and I shall tell you.
+
+### Explanation
+
+Agastya begins further back than the quarrel between the brothers, with an exploit of the infant Hanuman.
+
+## 7.1543
+
+### Meaning
+
+There is a mountain called Sumeru, rich in fine gold bestowed by the Sun. There his father, Kesari, rules a kingdom.
+
+### Explanation
+
+Kesari is named as Hanuman’s father in the royal household. The following verse describes Vayu’s part in his birth.
+
+## 7.1544
+
+### Meaning
+
+His wife was widely known as Anjana. On her Vayu begot an illustrious son.
+
+### Explanation
+
+Vayu, the Wind, is the divine father whose care for his son drives the events that follow.
+
+## 7.1545
+
+### Meaning
+
+Anjana gave birth to this child, whose sheen was like the awn of rice. Then, accustomed as she was to roaming the forest depths, she went out to gather fruit.
+
+### Explanation
+
+The awn is the fine bristle on a grain of rice. Anjana’s search for food leaves her infant alone and hungry.
+
+## 7.1546
+
+### Meaning
+
+Sorely distressed by hunger and separation from his mother, the infant cried aloud like the babe in the bed of reeds.
+
+### Explanation
+
+The babe among the reeds is Skanda, another divine child whose infancy is marked by extraordinary power.
+
+## 7.1547
+
+### Meaning
+
+Just then he saw the rising sun, Vivasvat, like a mass of hibiscus blossoms. Longing for fruit, he sprang towards the sun.
+
+### Explanation
+
+The clustered red flowers give the rising disc the appearance that tempts the hungry child.
+
+## 7.1548
+
+### Meaning
+
+Facing the young sun, the child bounded through mid-air to catch it, himself like the young sun in bodily form.
+
+### Explanation
+
+The Sanskrit repeats bāla, meaning young, in the descriptions of both the child and the newly risen sun.
+
+## 7.1549
+
+### Meaning
+
+At the sight of Hanuman making such a leap in his infancy, the gods, Danavas and yakshas were filled with wonder.
+
+### Explanation
+
+The leap draws an audience from several orders of celestial beings. Their astonishment finds voice in the next two verses.
+
+## 7.1550
+
+### Meaning
+
+‘Neither the Wind nor Garuda nor even the mind moves as fast as this son of the Wind crossing the heights of heaven!
+
+### Explanation
+
+The three standards of speed are the same ones Ravana used in praising Vali. Here even Vayu is outpaced by his son.
+
+## 7.1551
+
+### Meaning
+
+If this is the power of his flight while he is still an infant, what will his speed be when he attains youth and strength?’
+
+### Explanation
+
+Even the fastest things the spectators can name fall short of the infant’s speed. His adult powers lie beyond their reckoning.
+
+## 7.1552
+
+### Meaning
+
+Vayu followed his son in flight, cool as a bank of snow, guarding him for fear the sun would burn him.
+
+### Explanation
+
+The Wind’s first response is to cool the air around the child as he approaches the sun.
+
+## 7.1553
+
+### Meaning
+
+Once in the sky he covered many thousands of yojanas. His father’s power and his own childish daring brought him close to the sun.
+
+### Explanation
+
+The verse gives childhood itself a share in the feat. The boy sees something to eat where an older traveller would see danger.
+
+## 7.1554
+
+### Meaning
+
+The Sun thought, ‘He is only a baby and knows no wrong. Besides, a task depends upon him.’ So he did not burn him.
+
+### Explanation
+
+The Sun recognises that the child has work ahead of him. Agastya leaves the nature of that work unstated here.
+
+## 7.1555
+
+### Meaning
+
+The very day Hanuman leapt up to seize the sun, Rahu too sought to seize it.
+
+### Explanation
+
+The repeated verb brings together two very different pursuits, a hungry child’s leap and Rahu’s attempt to eclipse the sun.
+
+## 7.1556
+
+### Meaning
+
+Rama, when this child laid a hand on Rahu upon the Sun’s chariot, Rahu, the scourge of sun and moon, took fright and drew back.
+
+### Explanation
+
+The being feared by both heavenly lights retreats at a touch from the infant.
+
+## 7.1557
+
+### Meaning
+
+Furious, the son of Simhika went to Indra’s abode and, knitting his brows, spoke to the god amid his hosts of gods.
+
+### Explanation
+
+The son of Simhika is Rahu. He appeals to Indra as the authority who assigned him his share.
+
+## 7.1558
+
+### Meaning
+
+‘Vasava, you gave me the moon and sun to satisfy my hunger. How is it, slayer of Bala and Vritra, that you have given that share to someone else?
+
+### Explanation
+
+Rahu understands the eclipse as his allotted meal. He takes the child at the chariot for a rival with a claim to it.
+
+## 7.1559
+
+### Meaning
+
+Today, at the appointed juncture of the moon, I came to seize the sun. Suddenly another Rahu came up and seized it!’
+
+### Explanation
+
+The word parvan marks a junction in the lunar cycle. Rahu calls the unknown child by his own name because he has seen him do what Rahu does.
+
+## 7.1560
+
+### Meaning
+
+Alarmed at Rahu’s words, Vasava sprang up from his seat, wearing a garland of gold.
+
+### Explanation
+
+Indra acts at once on the complaint. His garland is the first of several golden ornaments in the scene.
+
+## 7.1561
+
+### Meaning
+
+There was a towering elephant like a peak of Kailasa, four-tusked, streaming with ichor, decked in ornaments and laughing aloud through his golden bells.
+
+### Explanation
+
+The ringing of the elephant’s bells becomes a great peal of laughter. The four tusks mark the exceptional mount as Indra’s Airavata.
+
+## 7.1562
+
+### Meaning
+
+Indra mounted that king of elephants and, with Rahu leading the way, set out for the place where the Sun was with this very Hanuman.
+
+### Explanation
+
+Agastya’s words point to Hanuman, present as an adult while his early adventure is told.
+
+## 7.1563
+
+### Meaning
+
+Then Rahu sped ahead in great haste, leaving Vasava behind. Hanuman saw him racing along like a mountain peak in motion.
+
+### Explanation
+
+Rahu has gone ahead of his protector and so becomes the first object to catch the child’s eye.
+
+## 7.1564
+
+### Meaning
+
+Leaving the sun, Hanuman took Rahu for a fruit and sprang into the sky again to catch the son of Simhika.
+
+### Explanation
+
+The pursuer of the sun has himself become the next morsel the boy means to eat.
+
+## 7.1565
+
+### Meaning
+
+Rama, when Rahu, of whom only the face remained, saw the vanara leave the sun and race towards him, he turned his back and fled.
+
+### Explanation
+
+The expression “only the face remained” identifies Rahu as the severed head that survives to seize the heavenly lights.
+
+## 7.1566
+
+### Meaning
+
+Looking to Indra to save him, the son of Simhika cried out again and again in terror, ‘Indra! Indra!’
+
+### Explanation
+
+Rahu’s formal appeal at Indra’s court has given way to a repeated cry for help.
+
+## 7.1567
+
+### Meaning
+
+Hearing Rahu cry out in a voice he already knew, Indra said, ‘Have no fear. I shall kill him.’
+
+### Explanation
+
+Indra recognises Rahu’s voice before intervening. His promise to slay the pursuer gives the following blow its force.
+
+## 7.1568
+
+### Meaning
+
+Then the son of the Wind saw Airavata. ‘Here is a great fruit too!’ he thought, and rushed at the king of elephants.
+
+### Explanation
+
+Airavata is Indra’s mount. The child now turns from Rahu to the elephant that has carried Indra to his rescue.
+
+## 7.1569
+
+### Meaning
+
+For a moment, as Hanuman charged in his eagerness to seize Airavata, his form grew terrible, radiant like Indra and Agni.
+
+### Explanation
+
+A child in pursuit of food appears for an instant with the brilliance of the gods of storm and fire together.
+
+## 7.1570
+
+### Meaning
+
+As he came rushing up, Shachi’s husband, though scarcely angry, struck him with the thunderbolt hurled from his fingertips.
+
+### Explanation
+
+Shachi’s husband is Indra. The telling distinguishes the slightness of his anger from the effect of his weapon.
+
+## 7.1571
+
+### Meaning
+
+Struck by Indra’s thunderbolt, the child fell upon a mountain. As he fell, the left side of his jaw broke.
+
+### Explanation
+
+The word for jaw, hanu, will become the basis of the name Indra gives the child.
+
+## 7.1572
+
+### Meaning
+
+When the child fell, stunned by the blow of the thunderbolt, Vayu’s anger flared against Indra, to the hurt of all living creatures.
+
+### Explanation
+
+The father’s anger is directed at Indra. Its consequences reach every being that depends on the Wind for life.
+
+## 7.1573
+
+### Meaning
+
+The mighty Wind stilled his currents within living creatures, gathered up his infant son and entered a cave.
+
+### Explanation
+
+The withdrawal begins within living bodies. Vayu takes the child into seclusion and the vital currents cease to flow.
+
+## 7.1574
+
+### Meaning
+
+Blocking the bowels and bladders of living creatures, he caused them extreme agony. He held all beings in check as Vasava holds back the rains.
+
+### Explanation
+
+The account includes the bodily functions governed by wind. Indra’s power over rain supplies a comparison for Vayu’s power to withhold movement.
+
+## 7.1575
+
+### Meaning
+
+Through Vayu’s wrath creatures everywhere were left without breath. Their joints were splitting apart and their bodies grew stiff as wood.
+
+### Explanation
+
+The stiffness of wood gives visible form to the loss of movement. Brahma will use the same image to explain what has happened.
+
+## 7.1576
+
+### Meaning
+
+Through Vayu’s wrath the three worlds fell into a state like hell. Vedic recitation and the sacrificial cry of vashat ceased, rites came to a standstill and dharma was forsaken.
+
+### Explanation
+
+The cry of vashat accompanies an offering. With breath withdrawn, even the words required for sacrifice cannot be uttered.
+
+## 7.1577
+
+### Meaning
+
+In distress, seeking relief, the creatures hurried to Prajapati, the gandharvas with them, as well as gods, asuras and men.
+
+### Explanation
+
+The common affliction brings gods and asuras together before Prajapati, the lord of created beings.
+
+## 7.1578
+
+### Meaning
+
+With bellies swollen as in dropsy, the gods joined their palms and said, ‘Lord of creatures, venerable one, you created us in all our four kinds.
+
+### Explanation
+
+The swollen bellies show the effect of the stoppage just described. The appeal invokes Brahma’s responsibility for every kind of life.
+
+## 7.1579
+
+### Meaning
+
+You gave us this Wind as lord of our life. Why, most excellent one, has he who rules our breath today
+
+### Explanation
+
+The gods begin their question by recalling that Vayu’s authority over life came from Brahma himself. The question continues in the next verse.
+
+## 7.1580
+
+### Meaning
+
+confined us like women in the inner apartments, causing us pain? Afflicted by Vayu, we have therefore come to you for refuge.’
+
+### Explanation
+
+The comparison is with the confinement of women in the inner quarters of a palace. The form वायुनोहता is irregular, but the appeal makes the source of distress clear.
+
+## 7.1581
+
+### Meaning
+
+Hearing this from the creatures, Prajapati, their lord, said, ‘There is a reason for it.’ Then he spoke to them again.
+
+### Explanation
+
+The creatures have told Brahma what the Wind has done to them. His reply turns their attention to what has been done to the Wind.
+
+## 7.1582
+
+### Meaning
+
+‘Hear the whole reason why Vayu grew angry and held living creatures in check. It is in your own interest to hear it.
+
+### Explanation
+
+Those who seek relief need to understand the wrong done to the Wind before they can approach him.
+
+## 7.1583
+
+### Meaning
+
+Today Indra, lord of the immortals, acting on Rahu’s word, struck down Vayu’s son. That is why the Wind is angry.
+
+### Explanation
+
+Brahma traces the disaster back through Indra’s blow to Rahu’s complaint.
+
+## 7.1584
+
+### Meaning
+
+Bodiless himself, Vayu moves within bodies and sustains them. Without the Wind a body is no different from a piece of wood.
+
+### Explanation
+
+The repeated word for body brings out how a being without a body gives movement to every embodied creature.
+
+## 7.1585
+
+### Meaning
+
+Vayu is breath. Vayu is happiness. Vayu is this whole world. Forsaken by Vayu, the world finds no happiness.
+
+### Explanation
+
+The repetition widens the Wind’s reach from the breath of an individual to the life of the world.
+
+## 7.1586
+
+### Meaning
+
+Today Vayu, the very life of the world, has abandoned it. This very day its creatures stand breathless, like walls of timber.
+
+### Explanation
+
+The doubled “today” stresses how immediately living bodies become as motionless as a wooden wall.
+
+## 7.1587
+
+### Meaning
+
+Then let us go where the Wind who causes us this pain now sits. Sons of Aditi, let us not perish for failing to appease him.’
+
+### Explanation
+
+Brahma addresses the gods as Aditi’s sons and calls on them to go together to the bereaved father.
+
+## 7.1588
+
+### Meaning
+
+Then Prajapati went with the creatures, the gods, gandharvas, serpents and guhyakas to where Vayu sat holding his son, struck down by the king of the gods.
+
+### Explanation
+
+The gathering moves from Brahma’s presence to Vayu’s cave. The Wind is still cradling the child he carried away.
+
+## 7.1589
+
+### Meaning
+
+The four-faced one saw the son of the ever-moving Wind lying in his father’s lap, bright as the sun, fire and gold. He felt pity, and so did the gods, gandharvas, sages, yakshas and rakshasas.”
+
+### Explanation
+
+Brahma sees the child’s radiance even as he lies stricken. The name Sadagati means the one who is always moving. Here the Wind sits still, his son in his lap.
+
+## 7.1590
+
+### Meaning
+
+“Then Vayu, tormented by the death of his son, saw the Grandsire. Taking the little one in his arms, he rose before the creator.
+
+### Explanation
+
+Agastya resumes the scene in the cave. What looked like a stunned child after the fall is now described as a son whom Vayu has lost.
+
+## 7.1591
+
+### Meaning
+
+Adorned with swaying earrings, a crown, a garland and ornaments of gold, Vayu approached the creator three times and fell at his feet.
+
+### Explanation
+
+The text gives the number three without naming the acts of homage. It may refer to three circuits made in reverence.
+
+## 7.1592
+
+### Meaning
+
+The knower of the Vedas raised Vayu up and stroked the child with his hand, bright with dangling ornaments.
+
+### Explanation
+
+The creator’s hand first lifts the grieving father and then reaches out to the infant.
+
+## 7.1593
+
+### Meaning
+
+At the mere touch of the lotus-born god, gently bestowed, the boy came back to life like a crop sprinkled with water.
+
+### Explanation
+
+The lotus-born god is Brahma. The image of water reviving crops conveys how little effort the restoration takes him.
+
+## 7.1594
+
+### Meaning
+
+Seeing the child alive, the bearer of scents, himself the breath of life, joyfully flowed once more through all beings as he had before he was checked.
+
+### Explanation
+
+The same word for life breath links the child who has recovered it with the father who supplies it to all creatures.
+
+## 7.1595
+
+### Meaning
+
+Released from the Wind’s restraint, those creatures rejoiced like lotus plants with their flowers when freed from the scorch of frost.
+
+### Explanation
+
+Frost burns tender lotus plants. The image of the whole plant recovering includes its flowers as well as its stems.
+
+## 7.1596
+
+### Meaning
+
+Then Brahma, he of the three pairs, the three crests and the three abodes, worshipped by the gods, spoke to the deities in his desire to please Vayu.
+
+### Explanation
+
+The three titles form a sequence built on the number three. The exact reference of the pairs and crests is left unexplained, and the spelling of the third title is irregular here.
+
+## 7.1597
+
+### Meaning
+
+‘Great Indra, Isha, Varuna, lord of creatures, lord of wealth! Though you know it all, I shall tell you what is for your good. Listen.
+
+### Explanation
+
+Brahma calls several gods by their titles. Isha is Shiva, and the lord of wealth is Kubera.
+
+## 7.1598
+
+### Meaning
+
+This child will have a task to perform for you. So each of you declare a boon to give pleasure to Vayu here.’
+
+### Explanation
+
+The future task recalls the Sun’s reason for sparing the boy. Brahma now asks the gods to equip him for it.
+
+## 7.1599
+
+### Meaning
+
+Then the fair-faced, thousand-eyed god, filled with delight, raised a garland of lotuses and spoke.
+
+### Explanation
+
+The first to respond is Indra, whose thunderbolt brought the child down.
+
+## 7.1600
+
+### Meaning
+
+‘Since the thunderbolt I hurled from my hand struck his jaw, this tiger among vanaras shall bear the name Hanuman.
+
+### Explanation
+
+Indra connects the name Hanuman with hanu, the jaw injured when the boy fell. The narrator has used the familiar name in advance.
+
+## 7.1601
+
+### Meaning
+
+I shall grant him a wonderful boon, the highest of gifts. From this day on, my thunderbolt shall never kill him.’
+
+### Explanation
+
+Indra removes the mortal danger of the very weapon that broke the child’s jaw.
+
+## 7.1602
+
+### Meaning
+
+Then the blessed Martanda, dispeller of darkness, said, ‘I give him a hundredth part of this radiance of mine.
+
+### Explanation
+
+Martanda is the Sun. A measured share of his own brilliance is the first of two gifts he promises.
+
+## 7.1603
+
+### Meaning
+
+When he is able to study the shastras, I shall teach him that learning by which he will become eloquent.
+
+### Explanation
+
+The Sun undertakes to be Hanuman’s teacher once the child is old enough. His gift will be heard in Hanuman’s speech.
+
+## 7.1604
+
+### Meaning
+
+No one will equal him in understanding the shastras.’ Varuna too granted a boon. ‘Neither my noose nor water shall bring him death, even in a million years.’
+
+### Explanation
+
+The Sun’s promise ends with mastery of the texts. Varuna’s span of a hundred times ten thousand years applies to death by his noose or by water.
+
+## 7.1605
+
+### Meaning
+
+Yama said, ‘Well pleased, I grant him that my staff shall never kill him, that he shall always be free from illness and that he shall never lose heart in battle.’
+
+### Explanation
+
+Yama, lord of death, extends his protection to health and courage as well as to his own instrument of punishment.
+
+## 7.1606
+
+### Meaning
+
+‘This mace of mine shall never kill him in battle,’ said the giver of boons with one tawny eye.
+
+### Explanation
+
+The distinctive eye identifies Kubera, the lord of wealth whom Brahma addressed among the gods.
+
+## 7.1607
+
+### Meaning
+
+‘Neither I nor any of my weapons shall kill him.’ Such was the supreme boon Shankara also gave him.
+
+### Explanation
+
+Shankara is Shiva. His undertaking names both the wielder and the weapons.
+
+## 7.1608
+
+### Meaning
+
+Brahma spoke these words. ‘No rod of sacred authority shall kill him. He shall be long-lived and great of soul.’
+
+### Explanation
+
+The term brahmadanda can denote punishment backed by sacred power. The promise concerns death, a distinction that matters when the sages curse Hanuman.
+
+## 7.1609
+
+### Meaning
+
+Seeing the child who looked like the rising sun, the wise Vishvakarma, foremost of craftsmen, granted him a boon.
+
+### Explanation
+
+As maker of divine weapons, Vishvakarma can speak for a whole class of arms.
+
+## 7.1610
+
+### Meaning
+
+‘None of the heavenly weapons I have made shall kill him in battle. He shall live long.’
+
+### Explanation
+
+The protection follows the maker’s workmanship, whoever happens to wield the weapon.
+
+## 7.1611
+
+### Meaning
+
+Then the four-faced teacher of the world, pleased to see the boy adorned with the boons of the gods, addressed Vayu.
+
+### Explanation
+
+Brahma now speaks to the father about what the gifts taken together will mean for his son.
+
+## 7.1612
+
+### Meaning
+
+‘Vayu, your son Maruti will be invincible, bringing terror to his enemies and safety to his friends.
+
+### Explanation
+
+Maruti means the son of the Wind. The paired words for fear and freedom from fear describe his power from opposite sides of a battle.
+
+## 7.1613
+
+### Meaning
+
+He will take whatever form he wishes, roam at will and go wherever he pleases. Foremost among those who leap, he will move unhindered and win fame.
+
+### Explanation
+
+The Sanskrit repeats the word for desire three times, giving Hanuman a free choice of form, movement and destination.
+
+## 7.1614
+
+### Meaning
+
+In battle he will perform deeds that make the hair stand on end, deeds that will bring about Ravana’s destruction and give Rama joy.’
+
+### Explanation
+
+Brahma at last names the task for which the gods will need the boy. Rama hears the prediction after seeing it fulfilled.
+
+## 7.1615
+
+### Meaning
+
+Having spoken thus, the Grandsire and the immortals took leave of Vayu. With the Grandsire at their head, they all went back the way they had come.
+
+### Explanation
+
+Brahma led the company to the cave and now leads it away, with the child alive and the movement of the Wind restored.
+
+## 7.1616
+
+### Meaning
+
+The bearer of scents took his son home, told Anjana of the boons granted to him and went away.
+
+### Explanation
+
+Anjana had gone out to find fruit. Vayu brings the child back to her with news of all the gods have given him.
+
+## 7.1617
+
+### Meaning
+
+Rama, once he had received those boons, this child, endowed with all their gifts, grew full as the ocean with the strength that dwelt within him.
+
+### Explanation
+
+The comparison is to the fullness of the sea. The strength is already in Hanuman, even before he learns to govern it.
+
+## 7.1618
+
+### Meaning
+
+Brimming with vigour, the foremost of vanaras fearlessly began to make trouble in the hermitages of the great sages.
+
+### Explanation
+
+Agastya now explains how a boy protected by the gods came to incur the anger of ascetics.
+
+## 7.1619
+
+### Meaning
+
+He broke the quiet sages’ sacrificial ladles and vessels, disrupted their fire offerings, tore up their bark garments and scattered their stores of hides.
+
+### Explanation
+
+The damage reaches both the equipment used in daily worship and the simple clothing and bedding of forest ascetics.
+
+## 7.1620
+
+### Meaning
+
+Mighty Hanuman kept up such pranks, for Shambhu had made him proof against death from any rod of sacred authority.
+
+### Explanation
+
+This verse names Shambhu as the giver of the protection against brahmadandas. Earlier in this very account the same promise was spoken by Brahma.
+
+## 7.1621
+
+### Meaning
+
+Knowing this about him, the sages put up with him as long as they could.
+
+### Explanation
+
+The short line explains the delay before the sages act. They recognise what the gods have granted the child.
+
+## 7.1622
+
+### Meaning
+
+Yet however Kesari and Vayu tried to restrain him, the vanara, Anjana’s son, continued to overstep the bounds.
+
+### Explanation
+
+Both fathers intervene. Their efforts fail to stop the boy from disturbing the hermitages.
+
+## 7.1623
+
+### Meaning
+
+Then, best of Raghu’s line, the great sages descended from Bhrigu and Angiras grew angry and cursed him. For all the force of their wrath, they kept it within bounds.
+
+### Explanation
+
+The descendants of the two seers are capable of terrible anger. Their measured curse leaves a way for Hanuman’s strength to return to him.
+
+## 7.1624
+
+### Meaning
+
+‘Vanara, for a long time, bewildered by our curse, you shall have no knowledge of the strength you rely on to torment us. When you are reminded of your renown, your strength will grow.’
+
+### Explanation
+
+The terms of the curse explain why recalling Hanuman’s former feats to him can restore his confidence and power.
+
+## 7.1625
+
+### Meaning
+
+Then the force of the great sages’ words took away his splendour and vigour. Now gentle in disposition, he wandered through those very hermitages.
+
+### Explanation
+
+The boy still visits the places where he caused trouble. The change is visible in his behaviour there.
+
+## 7.1626
+
+### Meaning
+
+Now the father of Vali and Sugriva, a king named Riksharajas, ruled all the vanaras. He shone with the brilliance of the sun.
+
+### Explanation
+
+Agastya turns from Hanuman’s childhood to the royal family whose quarrel prompted Rama’s question.
+
+## 7.1627
+
+### Meaning
+
+After reigning over the vanaras for a long time, their lord Riksharajas came under the law of Time.
+
+### Explanation
+
+To come under the law of Time is to die. The king’s death opens the succession.
+
+## 7.1628
+
+### Meaning
+
+When he had passed away, ministers skilled in counsel installed Vali in his father’s position and Sugriva in Vali’s former place.
+
+### Explanation
+
+The ministers advance both brothers in order of seniority. Vali takes the throne and Sugriva takes the place Vali occupied as heir.
+
+## 7.1629
+
+### Meaning
+
+From childhood Hanuman had enjoyed an undivided, unbroken friendship with Sugriva, like that between wind and fire.
+
+### Explanation
+
+Wind feeds a flame. The comparison makes the bond between the son of the Wind and his friend an active source of strength.
+
+## 7.1630
+
+### Meaning
+
+Rama, it was solely because of the curse that Hanuman did not know his own strength when enmity arose between Vali and Sugriva.
+
+### Explanation
+
+Here Agastya gives the direct answer to Rama’s question about Hanuman’s failure to overthrow Vali.
+
+## 7.1631
+
+### Meaning
+
+For, Rama, even though Vali drove Sugriva from place to place, he did not …
+
+### Explanation
+
+The transmitted half-verse breaks off after naming Sugriva’s persecution. The negative has no clear verb here, and the subject of the unfinished clause is uncertain.
+
+## 7.1632
+
+### Meaning
+
+My lord, the son of the Wind did not know the strength within him. At that time the curse of the sages had robbed this foremost of vanaras of his power.
+
+### Explanation
+
+The sage speaks of the loss of power alongside the loss of the knowledge of it, echoing the two parts of the curse.
+
+## 7.1633
+
+### Meaning
+
+Or like a lion hemmed in by an elephant, standing his ground in the thick of battle …
+
+### Explanation
+
+The text gives only a half-verse here. The lion and elephant are clear, but the comparison has no secure connection to a complete sentence in the surrounding lines.
+
+## 7.1634
+
+### Meaning
+
+Who in this world surpasses Hanuman in valour, energy, intelligence, majesty, good nature, sweetness, discernment of good policy and bad, depth of judgement, skill, prowess and steadfastness?
+
+### Explanation
+
+The list takes up Rama’s earlier praise and adds the gentler qualities of character and the ability to distinguish wise conduct from folly.
+
+## 7.1635
+
+### Meaning
+
+When that chief of vanaras set out to learn grammar, he faced the Sun, eager to ask questions. From the mountain of sunrise to the mountain of sunset he travelled, that immeasurable one, holding a great text in his memory.
+
+### Explanation
+
+The Sun’s promise to teach him is fulfilled in motion. Hanuman keeps his face towards his teacher throughout the journey across the sky.
+
+## 7.1636
+
+### Meaning
+
+The chief of vanaras masters the profound work with its rules, commentary, meanings, words and summary. None equals him in knowledge of the shastras, in scholarship or in the rhythms of verse.
+
+### Explanation
+
+The form साद्ध्यति is unusual. The surrounding list suggests mastery of a text at every level, from its compact rules to their detailed exposition.
+
+## 7.1637
+
+### Meaning
+
+In every branch of learning and in the practice of austerities he rivals the teacher of the gods. This knower of the meaning of the nine grammars will even become Brahma through your grace.
+
+### Explanation
+
+The teacher of the gods is Brihaspati. The form ऽयो is irregular here. The prediction that Hanuman will become Brahma is addressed to Rama.
+
+## 7.1638
+
+### Meaning
+
+Who could stand before Hanuman, any more than before the ocean about to surge in, fire eager to burn the worlds, or Death itself at the end of an age?
+
+### Explanation
+
+The first verbal form is unclear. The ocean is understood to be advancing in flood, alongside the consuming fire and the destroyer at the close of an age.
+
+## 7.1639
+
+### Meaning
+
+Rama, the gods created him and the other great vanara chiefs for your sake, Sugriva, Mainda, Dvivida, Nila, Tara, Tara’s son, Nala and Rambha.
+
+### Explanation
+
+The two similar names in the list are Tāra and Tāreya. The latter means the son of Tārā and refers to Angada.
+
+## 7.1640
+
+### Meaning
+
+I have told you all that you asked me. I have related this deed of Hanuman’s childhood.”
+
+### Explanation
+
+Agastya closes the long reply that began in Hanuman’s presence with Rama’s question about the brothers.
+
+## 7.1641
+
+### Meaning
+
+When they heard Agastya’s account, Rama and Sumitra’s son, the vanaras and the rakshasas together were filled with the greatest wonder.
+
+### Explanation
+
+The narration returns to the gathering around Rama. Sumitra’s son here is Lakshmana.
+
+## 7.1642
+
+### Meaning
+
+Then Agastya said to Rama, “You have heard it all. We have seen you and spoken with you, Rama. We shall take our leave.”
+
+### Explanation
+
+Agastya speaks on behalf of the sages who came to visit Rama.
+
+## 7.1643
+
+### Meaning
+
+Hearing these words of Agastya, the sage of fierce splendour, Raghava bowed, joined his palms and addressed the great seer.
+
+### Explanation
+
+Rama’s respectful posture repeats the gesture with which he asked Agastya about Hanuman.
+
+## 7.1644
+
+### Meaning
+
+“Today my gods rejoice. The very sight of you all has brought lasting contentment to my ancestors, my great-grandfathers and all my kin.
+
+### Explanation
+
+Rama counts the visit a blessing extending beyond himself to past generations of his family.
+
+## 7.1645
+
+### Meaning
+
+I have a request to make, for a wish has risen in me. In your kindness, please do for me what I now ask.
+
+### Explanation
+
+The departing sages are asked to undertake a continuing role in Rama’s reign.
+
+## 7.1646
+
+### Meaning
+
+Now that I have returned, once I have settled the people of town and countryside in their own duties, I shall perform sacrifices through the power of you holy men.
+
+### Explanation
+
+Rama places the settlement of his subjects’ affairs before the royal rites he intends to conduct.
+
+## 7.1647
+
+### Meaning
+
+Men of great spiritual power, if you wish to show me favour, serve always as members of the assembly at my sacrifices.
+
+### Explanation
+
+A sadasya sits in the sacrificial assembly and helps oversee the correct performance of the rite.
+
+## 7.1648
+
+### Meaning
+
+Relying on you, whose austerities have washed away every stain, I shall receive my ancestors’ blessing and be perfectly content.
+
+### Explanation
+
+Rama links the sages’ presence at the rites with the approval of his forefathers.
+
+## 7.1649
+
+### Meaning
+
+So you must all gather here regularly.” Hearing this, the sages of strict vows, led by Agastya,
+
+### Explanation
+
+The plural invitation includes the whole company. Their reply follows in the brief next verse.
+
+## 7.1650
+
+### Meaning
+
+said to him, “So be it,” and made ready to depart.
+
+### Explanation
+
+The assent commits the sages to return for the sacrifices Rama has proposed.
+
+## 7.1651
+
+### Meaning
+
+With these words all the sages went back the way they had come. Raghava, still amazed, pondered what he had heard.
+
+### Explanation
+
+The sages’ visit ends, but their account continues to occupy Rama’s thoughts.
+
+## 7.1652
+
+### Meaning
+
+When the sun had set, that foremost of men dismissed the kings and the vanaras and duly performed his twilight devotions. As night fell he withdrew to the inner apartments.
+
+### Explanation
+
+The day closes with the prescribed worship at twilight, followed by Rama’s withdrawal from the public gathering.
+
+## 7.1653
+
+### Meaning
+
+The first night after the rightful consecration of Kakutstha, who knew himself, had passed, a night that brought the citizens ever greater joy.
+
+### Explanation
+
+The narrative marks time from Rama’s anointing as king. His first night on the throne is a celebration for the whole city.
+
+## 7.1654
+
+### Meaning
+
+When that night gave way to dawn, the gracious bards charged with waking the king took their places in the palace.
+
+### Explanation
+
+The king’s day begins with a formal service entrusted to court singers.
+
+## 7.1655
+
+### Meaning
+
+All of them sweet-voiced, trained like kinnaras and filled with delight, they duly sang the praises of the heroic king.
+
+### Explanation
+
+Kinnaras are celestial musicians. The form नपतिं in the song’s introduction appears to stand for nripatim, the king.
+
+## 7.1656
+
+### Meaning
+
+“Awake, gentle hero, joy of Kausalya! Lord of men, when you sleep, the whole world sleeps with you.
+
+### Explanation
+
+The bards begin with Rama’s place in his mother’s heart, then call on him as the sovereign on whose waking the world depends.
+
+## 7.1657
+
+### Meaning
+
+Your prowess is like Vishnu’s, your beauty like that of the twin Ashvins. In understanding you equal Brihaspati. You are the peer of Prajapati himself.
+
+### Explanation
+
+The singers praise one quality at a time. The form विष्णो is read here as a comparison with Vishnu, in parallel with the comparisons that follow.
+
+## 7.1658
+
+### Meaning
+
+Your forbearance equals the earth’s. In splendour you are like the sun. Your speed equals the Wind’s and your depth is like the ocean’s.
+
+### Explanation
+
+The earth bears all that rests on it, an image of the king’s patience. The depths of the sea suggest the measure of his mind.
+
+## 7.1659
+
+### Meaning
+
+You are unshakeable as Sthanu. Such gentleness is found in the moon. Lord of men, no king before you was like you, nor will any king to come be so.
+
+### Explanation
+
+Sthanu, the immovable one, is a name of Shiva. The form यता is understood here as the word of comparison yatha.
+
+## 7.1660
+
+### Meaning
+
+So hard are you to assail, so constant in dharma, so devoted to your subjects’ welfare. Fame and Lakshmi never leave you, bull among men.
+
+### Explanation
+
+The singers couple the power to withstand attack with the duty to protect those under the king’s rule.
+
+## 7.1661
+
+### Meaning
+
+Prosperity and dharma abide in you always, descendant of Kakutstha.” These and other sweet praises the bards sang aloud.
+
+### Explanation
+
+The singers end by joining Shri, royal good fortune, to dharma. The narration resumes within the verse.
+
+## 7.1662
+
+### Meaning
+
+The heralds too roused Raghava with heavenly songs of praise. To the sound of their praises Raghava awoke.
+
+### Explanation
+
+The sutas add their voices to those of the court bards, completing the morning service.
+
+## 7.1663
+
+### Meaning
+
+He left his bed spread with a white coverlet and rose as Hari Narayana rises from his serpent couch.
+
+### Explanation
+
+The image recalls Vishnu reclining on the great serpent. The white bedding in the palace becomes the point of comparison.
+
+## 7.1664
+
+### Meaning
+
+As the great-souled king rose, men came by the thousand, bowing with joined palms and bringing him water in gleaming vessels.
+
+### Explanation
+
+The attendants bring the water Rama will use for his morning purification.
+
+## 7.1665
+
+### Meaning
+
+Having purified himself with water and made his offering to the fire at the proper hour, he went quickly to the sacred shrine where Ikshvaku had worshipped.
+
+### Explanation
+
+The reference to Ikshvaku places the king’s morning worship in a practice handed down through his royal house.
+
+## 7.1666
+
+### Meaning
+
+There Rama duly honoured the gods, the ancestors and the Brahmins. Then, surrounded by his people, he came out into the outer court.
+
+### Explanation
+
+The written form पितऽन् is irregular. The sequence of those honoured points to the ancestors between the gods and the Brahmins.
+
+## 7.1667
+
+### Meaning
+
+The noble ministers, accompanied by the priests, came to attend him, Vasishtha at their head, all shining like blazing fires.
+
+### Explanation
+
+The arrival of the ministers and priests marks the beginning of the public audience after the rites within the palace.
+
+## 7.1668
+
+### Meaning
+
+Noble Kshatriyas who ruled many different lands sat beside Rama as the immortals sit beside Shakra.
+
+### Explanation
+
+Shakra is Indra. The arrangement of the earthly kings around Rama recalls the assembly of the gods.
+
+## 7.1669
+
+### Meaning
+
+Bharata, Lakshmana and renowned Shatrughna gladly attended him, like the three Vedas attending a sacrifice.
+
+### Explanation
+
+Rama stands at the centre like the sacrifice itself. His three brothers correspond to the three Vedas used in its performance.
+
+## 7.1670
+
+### Meaning
+
+The attendants came with hands joined and faces bright with joy. Many of them sat down happily at his side.
+
+### Explanation
+
+The word kinkara here names the servants in the royal court, whose delight shows on their faces.
+
+## 7.1671
+
+### Meaning
+
+Twenty vanaras of great prowess and vigour, able to change form at will, waited on Rama with Sugriva at their head.
+
+### Explanation
+
+The verse counts the vanaras present in court and gives Sugriva his place as their leader.
+
+## 7.1672
+
+### Meaning
+
+Vibhishana, surrounded by four rakshasas, attended the great-souled king as the guhyakas attend the lord of wealth.
+
+### Explanation
+
+The lord of wealth is Kubera. His attendants, the guhyakas, supply the comparison for Vibhishana and his company.
+
+## 7.1673
+
+### Meaning
+
+The elders of the town and discerning men of noble family likewise bowed their heads to the king and took their places in attendance.
+
+### Explanation
+
+The gathering includes representatives of the town alongside rulers, priests and Rama’s allies from the war.
+
+## 7.1674
+
+### Meaning
+
+Thus the king sat encircled by illustrious sages, by kings of great prowess and by vanaras together with rakshasas.
+
+### Explanation
+
+The description gathers up the several groups that have entered the court in succession.
+
+## 7.1675
+
+### Meaning
+
+As the lord of the gods is ever attended by sages, so was Rama, and in that splendour he outshone even the thousand-eyed god.
+
+### Explanation
+
+The lord of the gods and the thousand-eyed one are both Indra. The comparison ends by placing Rama above him.
+
+## 7.1676
+
+### Meaning
+
+As they sat together, great-souled men versed in ancient lore told them many delightful stories concerning dharma.
+
+### Explanation
+
+The assembly listens to the custodians of ancient tradition. Their narratives bring questions of right conduct into the royal court.
+
+## 7.1677
+
+### Meaning
+
+Thus day after day mighty-armed Raghava sat in court, directing all the affairs of the people of town and countryside.
+
+### Explanation
+
+The audience just described becomes Rama’s daily practice as king. His jurisdiction takes in the entire realm beyond the capital.
+
+## 7.1678
+
+### Meaning
+
+After a few days Raghava joined his palms and spoke these words to the king of Videha, ruler of Mithila.
+
+### Explanation
+
+The first royal guest Rama addresses is Janaka, Sita’s father. Videha is his realm and Mithila his capital.
+
+## 7.1679
+
+### Meaning
+
+“You are our unfailing refuge. You have protected us. Through your formidable power I killed Ravana.
+
+### Explanation
+
+Rama gives his father-in-law a share in the victory as he prepares to bid him farewell.
+
+## 7.1680
+
+### Meaning
+
+O king, incomparable bonds of affection unite all the Ikshvakus with all the people of Mithila, beginning with our ties of marriage.
+
+### Explanation
+
+The marriages of Rama and his brothers have joined the two royal houses. Rama extends the resulting affection to their people.
+
+## 7.1681
+
+### Meaning
+
+So take these treasures, O king, and return to your own city. Bharata will follow behind to assist you.”
+
+### Explanation
+
+Rama offers both a parting gift and the personal escort of one of his brothers.
+
+## 7.1682
+
+### Meaning
+
+The king agreed and said to Raghava, “O king, the sight of you and the way you conduct yourself give me joy.
+
+### Explanation
+
+Janaka welcomes the chance to see Rama and praises how he has behaved towards his guest.
+
+## 7.1683
+
+### Meaning
+
+All these jewels that have been gathered for me, O king, I give to my daughter.”
+
+### Explanation
+
+Janaka accepts the treasures as his to dispose of and gives the whole collection to Sita.
+
+## 7.1684
+
+### Meaning
+
+Having spoken thus to Kakutstha, the illustrious Janaka took leave of Raghava and set out for Mithila, glad at heart.
+
+### Explanation
+
+The two names Kakutstha and Raghava both refer to Rama, from whom Janaka now parts.
+
+## 7.1685
+
+### Meaning
+
+When Janaka had gone, Lord Raghava joined his palms and addressed his maternal uncle, the prince of Kekaya.
+
+### Explanation
+
+The next guest is Yudhajit, Kaikeyi’s brother and Bharata’s maternal uncle. Rama addresses him as an uncle of his own household.
+
+## 7.1686
+
+### Meaning
+
+“This kingdom, I myself, Bharata and Lakshmana all depend on you. King, bull among men, you are our refuge.
+
+### Explanation
+
+Rama acknowledges his debt to the family of Kaikeyi, Bharata’s mother, by placing the kingdom itself under Yudhajit’s protection.
+
+## 7.1687
+
+### Meaning
+
+The aged king will be anxious about you. So I think it best, O prince, that you leave this very day.
+
+### Explanation
+
+The elderly ruler awaiting Yudhajit in Kekaya gives Rama a reason to urge an immediate departure.
+
+## 7.1688
+
+### Meaning
+
+Take abundant wealth and jewels of many kinds. Lakshmana will follow behind as your escort.”
+
+### Explanation
+
+Rama appoints Lakshmana to accompany the prince, just as he appointed Bharata to accompany Janaka.
+
+## 7.1689
+
+### Meaning
+
+Yudhajit agreed to depart, but he told Raghava, “Let the jewels and wealth stay with you, undiminished.”
+
+### Explanation
+
+Yudhajit accepts the arrangements for the journey and leaves the entire gift with Rama.
+
+## 7.1690
+
+### Meaning
+
+The pride of Kekaya walked round the king, keeping him on his right. Rama had first saluted him and walked round him in the same way.
+
+### Explanation
+
+The two men exchange the reverential circuit called pradakshina. Rama pays his respects to his elder first.
+
+## 7.1691
+
+### Meaning
+
+The lord of Kekaya set out with Lakshmana at his side, as Vasava went with Vishnu when the asura Vritra had been slain.
+
+### Explanation
+
+The comparison pairs Yudhajit and Lakshmana with Indra and Vishnu after a great victory.
+
+## 7.1692
+
+### Meaning
+
+Having seen him off, Rama embraced his fearless friend Pratardana, lord of Kashi, and said,
+
+### Explanation
+
+Rama greets this king as a friend. The embrace introduces a different relationship from those with the two elders.
+
+## 7.1693
+
+### Meaning
+
+“You have shown your affection and proved your deep friendship. O king, Bharata made his preparations together with you.
+
+### Explanation
+
+Rama recalls Pratardana’s cooperation with Bharata when forces were being raised to help him.
+
+## 7.1694
+
+### Meaning
+
+Now, prince of Kashi, go today to Varanasi, the delightful, radiant city you guard, with its beautiful gateways.”
+
+### Explanation
+
+Kashi names the kingdom and Varanasi the city to which Pratardana is returning.
+
+## 7.1695
+
+### Meaning
+
+Having said this, righteous Kakutstha rose from his high seat and held his friend tight against his breast.
+
+### Explanation
+
+Rama rises from the royal seat to give Pratardana another close embrace before they part.
+
+## 7.1696
+
+### Meaning
+
+Then the joy of Kausalya bade him farewell. Given leave by Raghava and sent on his way, the fearless lord of Kashi hastened to Varanasi.
+
+### Explanation
+
+The repeated farewell marks both the king’s formal permission to depart and the friend’s actual leave-taking.
+
+## 7.1697
+
+### Meaning
+
+After seeing off the lord of Kashi, Raghava smiled and addressed three hundred kings in gentle words.
+
+### Explanation
+
+The three individual farewells give way to a single address to the large body of visiting rulers.
+
+## 7.1698
+
+### Meaning
+
+“Your affection is unwavering, guarded by your strength. Your devotion to dharma is constant and your word is always true.
+
+### Explanation
+
+Rama praises the kings for the power behind their friendship and the reliability of their promises.
+
+## 7.1699
+
+### Meaning
+
+Through your influence and your might, great-souled kings, the wicked, evil-minded Ravana, vilest of rakshasas, was slain.
+
+### Explanation
+
+Rama credits the assembled kings with the outcome of a battle fought far from their own lands.
+
+## 7.1700
+
+### Meaning
+
+I was merely the instrument. It was your power that killed Ravana in battle with his retinue, his sons, his ministers and his kin.
+
+### Explanation
+
+The contrast is between the immediate agent of Ravana’s death and the power to which Rama attributes the victory.
+
+## 7.1701
+
+### Meaning
+
+When the noble Bharata heard that King Janaka’s daughter had been carried off from the forest, he gathered you together.
+
+### Explanation
+
+Bharata’s summons explains why so many rulers have assembled in Ayodhya.
+
+## 7.1702
+
+### Meaning
+
+All you noble kings have spent a very long time in readiness. That is why I now give you leave to go.”
+
+### Explanation
+
+Rama recognises how long the rulers have been kept from their own kingdoms while ready to serve.
+
+## 7.1703
+
+### Meaning
+
+Filled with great joy, the kings replied, “What good fortune, Rama, that you have won and are established in your own kingdom!
+
+### Explanation
+
+The kings begin with the two outcomes of the campaign that matter to them, victory and Rama’s restoration.
+
+## 7.1704
+
+### Meaning
+
+What good fortune that Sita has been brought back! What good fortune that the enemy has been defeated! Our dearest wish and greatest joy
+
+### Explanation
+
+The expression for joy appears as पीति here, apparently for priti. The next line completes the kings’ statement of what they wished for.
+
+## 7.1705
+
+### Meaning
+
+is to see you victorious, Rama, with your foes slain.
+
+### Explanation
+
+This short line completes the preceding verse. The allies’ reward is the sight of Rama after his victory.
+
+## 7.1706
+
+### Meaning
+
+It is just like you to praise us so, you who deserve all praise. We do not know how to speak such words of praise ourselves.
+
+### Explanation
+
+The kings turn Rama’s compliments back towards him through a succession of forms of the same word for praise.
+
+## 7.1707
+
+### Meaning
+
+We take our leave and shall go. You dwell always in our hearts. Mighty-armed one, we are filled with deep affection for you here. Great king, may your affection for us endure for ever.”
+
+### Explanation
+
+Their leave-taking ends with a wish for the bond between the kings and Rama to outlast their visit.
+
+## 7.1708
+
+### Meaning
+
+Eager to leave and filled with the greatest joy, all the kings joined their palms and said to Raghava, “So be it.”
+
+### Explanation
+
+The brief assent formally accepts the leave Rama has granted them.
+
+## 7.1709
+
+### Meaning
+
+Honoured by Rama, they went, each to his own land.
+
+### Explanation
+
+The repetition of the word for their own distributes the departing rulers among their several kingdoms.
+
+## 7.1710
+
+### Meaning
+
+Those noble kings set out in high spirits, shaking the earth with the massed thousands of their elephants and horses.
+
+### Explanation
+
+The sound and weight of the departing animals give the first indication of the size of the force Bharata had gathered.
+
+## 7.1711
+
+### Meaning
+
+At Bharata’s command many akshauhinis had stood ready there for Raghava, their troops and mounts in high spirits.
+
+### Explanation
+
+An akshauhini is a large traditional division of an army, with chariots, elephants, cavalry and infantry.
+
+## 7.1712
+
+### Meaning
+
+Proud of their strength, the rulers of the earth said, “We never got to see Rama and Ravana face each other in battle.
+
+### Explanation
+
+The wording of the second line is compressed. The kings’ regret at missing the encounter becomes clear from what follows.
+
+## 7.1713
+
+### Meaning
+
+Bharata gathered us too late, all to no purpose. The kings would have killed the rakshasas in no time. Of that there is no doubt.
+
+### Explanation
+
+The kings imagine how quickly they would have won had their armies reached the fighting in time.
+
+## 7.1714
+
+### Meaning
+
+Protected by the strength of Rama’s arms and Lakshmana’s, we could have fought at ease on the far shore of the ocean, free of all anxiety.”
+
+### Explanation
+
+The confidence of the kings rests on the protection of the two brothers they had set out to help.
+
+## 7.1715
+
+### Meaning
+
+Talking over these and a thousand other matters, the kings went joyfully back to their own realms.
+
+### Explanation
+
+The conversation belongs to the journey home. The speakers are already on the road when they discuss the battle they missed.
+
+## 7.1716
+
+### Meaning
+
+Their splendid kingdoms were prosperous and happy, with abundant wealth and grain, full storehouses and riches of every kind.
+
+### Explanation
+
+The description of the returning rulers’ resources prepares for the scale of their parting gifts.
+
+## 7.1717
+
+### Meaning
+
+Once the kings had reached their several cities, they made gifts of treasures of many kinds to give Rama pleasure.
+
+### Explanation
+
+The gifts are gathered in the kings’ own capitals. Rama’s brothers will carry them back to Ayodhya.
+
+## 7.1718
+
+### Meaning
+
+They gave horses, vehicles, jewels, elephants fierce in musth, the finest sandalwood and heavenly ornaments,
+
+### Explanation
+
+The first part of the inventory ranges from the means of royal transport to fragrant woods and adornments.
+
+## 7.1719
+
+### Meaning
+
+gems, pearls and coral, beautiful slave women, goats and sheep of many kinds and chariots of every sort.
+
+### Explanation
+
+The Sanskrit calls the women dasis, female slaves, and includes them among the property transferred by the kings.
+
+## 7.1720
+
+### Meaning
+
+Mighty Bharata, Lakshmana and Shatrughna took those treasures and returned to their own city.
+
+### Explanation
+
+All three of Rama’s brothers now appear together on the return journey with the gifts.
+
+## 7.1721
+
+### Meaning
+
+On reaching lovely Ayodhya, those bulls among men presented the varied treasures to Rama.
+
+### Explanation
+
+The brothers deliver the offerings to the person for whom the kings intended them.
+
+## 7.1722
+
+### Meaning
+
+The great-souled Rama gladly accepted it all and gave gifts to King Sugriva, who had accomplished his task.
+
+### Explanation
+
+Sugriva is the first recipient as Rama begins distributing the wealth among the allies who served him.
+
+## 7.1723
+
+### Meaning
+
+Raghava gave gifts to Vibhishana too, and to the other rakshasas and vanaras in whose company he had won the victory.
+
+### Explanation
+
+The gifts recognise service in the campaign across the divisions between the two peoples.
+
+## 7.1724
+
+### Meaning
+
+All those mighty vanaras and rakshasas wore the jewels Rama gave them on their heads and arms.
+
+### Explanation
+
+The placement of the treasures identifies them here as ornaments, among the many kinds of wealth just listed.
+
+## 7.1725
+
+### Meaning
+
+The valiant king of the Ikshvakus, that great chariot warrior, lifted Hanuman and mighty-armed Angada onto his lap.
+
+### Explanation
+
+Rama singles out two of the vanaras for a particularly intimate mark of affection before addressing their king.
+
+## 7.1726
+
+### Meaning
+
+Lotus-eyed Rama said to Sugriva, “Here is Angada, a good son to you, and here is your minister, the son of the Wind.
+
+### Explanation
+
+Angada is Vali’s son by birth. Rama speaks of the filial relationship he now bears to Sugriva, his uncle.
+
+## 7.1727
+
+### Meaning
+
+Lord of the vanaras, both have served in your counsels and both have devoted themselves to my welfare. For your sake they deserve honours of many kinds.”
+
+### Explanation
+
+Rama commends the two for their service to Sugriva as well as for what they have done for him.
+
+## 7.1728
+
+### Meaning
+
+With these words the renowned Rama took costly ornaments from his own body and fastened them on Angada and Hanuman.
+
+### Explanation
+
+The personal source of these ornaments distinguishes the honour from the distribution of the kings’ gifts.
+
+## 7.1729
+
+### Meaning
+
+Then Raghava addressed those mighty bulls among the troop leaders, Nila, Nala, Kesari, Kumuda, Gandhamadana,
+
+### Explanation
+
+The roll of honour begins with five leaders. Kesari, named earlier as Hanuman’s father, appears among them.
+
+## 7.1730
+
+### Meaning
+
+Sushena, valiant Panasa, Mainda, Dvivida, Jambavan, Gavaksha, Vinata, Dhumra,
+
+### Explanation
+
+Jambavan’s place among the troop leaders brings the bears into the company being honoured alongside the vanaras.
+
+## 7.1731
+
+### Meaning
+
+Valimukha, Prajangha, mighty Sannada, Darimukha, Dadhimukha and the troop commander Indrajanu.
+
+### Explanation
+
+The list ends with the title of troop commander, returning to the collective rank with which Rama began the address.
+
+## 7.1732
+
+### Meaning
+
+As if drinking them in with his eyes, he spoke sweetly in a gentle voice. “You are my friends, my very body and my brothers.
+
+### Explanation
+
+The look Rama gives the assembled chiefs matches the closeness of his words. He counts them as part of himself.
+
+## 7.1733
+
+### Meaning
+
+Dwellers in the forest, you rescued me from calamity. King Sugriva is fortunate to have you, the best of friends.”
+
+### Explanation
+
+Rama speaks as the one rescued and then turns the compliment towards the king these friends serve.
+
+## 7.1734
+
+### Meaning
+
+With these words that bull among men gave them ornaments according to each one’s deserts, and diamonds of great value. Then he embraced them.
+
+### Explanation
+
+Vajra here means a diamond. The word comes in a list of precious gifts, alongside ornaments.
+
+## 7.1735
+
+### Meaning
+
+Tawny as honey, they drank fragrant honey drinks and ate well-prepared meats, roots and fruits.
+
+### Explanation
+
+The repeated word madhu links the colour of the guests to the drink they enjoy at Rama’s table.
+
+## 7.1736
+
+### Meaning
+
+A little over a month passed as they lived this way. In their devotion to Rama they all thought it scarcely a moment.
+
+### Explanation
+
+The difference between a month and a moment expresses the guests’ pleasure in Rama’s company.
+
+## 7.1737
+
+### Meaning
+
+Rama too delighted in the company of the vanaras who could change form at will, the valiant rakshasas and the mighty bears.
+
+### Explanation
+
+Rama shares his guests’ pleasure. The three groups of his wartime allies are named together.
+
+## 7.1738
+
+### Meaning
+
+So the second month of the cold season passed happily for all the delighted vanaras and rakshasas.
+
+### Explanation
+
+The reckoning shifts from the length of the visit to the season of Shishira, the cold part of the year.
+
+## 7.1739
+
+### Meaning
+
+In the lovely city of Ikshvaku, enjoying the greatest delight, they passed their days happily in acts that gave Rama pleasure.
+
+### Explanation
+
+The city of Ikshvaku is Ayodhya. The closing line joins the pleasure of the guests to the pleasure they give their host.
+
+## 7.1740
+
+### Meaning
+
+While the bears, vanaras and rakshasas were staying there in this way, Raghava of great splendour spoke to Sugriva.
+
+### Explanation
+
+After the long visit in Ayodhya, Rama begins his farewells to the allies who fought beside him.
+
+## 7.1741
+
+### Meaning
+
+“Gentle friend, return to Kishkindha, which even gods and asuras can scarcely assail. With your ministers govern your kingdom, now rid of its thorns.
+
+### Explanation
+
+Thorns are the dangers and enemies that trouble a kingdom. Rama sends Sugriva home to rule with his council.
+
+## 7.1742
+
+### Meaning
+
+Mighty-armed one, look with the deepest affection upon Angada, Hanuman, immensely strong Nala,
+
+### Explanation
+
+Rama asks for particular care towards the warriors he is about to name. The list extends through several verses.
+
+## 7.1743
+
+### Meaning
+
+your valiant father-in-law Sushena, Tara, foremost of the strong, Kumuda, so hard to assail, and mighty Nila.
+
+### Explanation
+
+Sushena’s family relationship to Sugriva is singled out among the warriors’ titles and descriptions of strength.
+
+## 7.1744
+
+### Meaning
+
+Look with affection too upon valiant Shatavali, Mainda and Dvivida, Gaja, Gavaksha, Gavaya, mighty Sharabha and Gandhamadana,
+
+### Explanation
+
+The renewed appeal to look on them with affection holds the long list together. Gaja, Gavaksha and Gavaya are three separate chiefs.
+
+## 7.1745
+
+### Meaning
+
+upon gallant Rishabha and mighty Jambavan, and upon all these noble souls who gave up their very lives for my sake.
+
+### Explanation
+
+Rama includes all who had given their lives for him. The words recall the fallen vanaras restored to life after the war.
+
+## 7.1746
+
+### Meaning
+
+Look on them with love and do nothing to displease them.”
+
+### Explanation
+
+Rama’s last words to Sugriva make the welfare of his former comrades a charge on the king.
+
+## 7.1747
+
+### Meaning
+
+Having spoken thus and embraced Sugriva again and again, Rama addressed Vibhishana in a gentle voice.
+
+### Explanation
+
+The repeated embrace closes the farewell to the vanara king. Rama turns to the ruler of Lanka.
+
+## 7.1748
+
+### Meaning
+
+“Rule Lanka according to dharma. I know you for one who understands dharma. You have the esteem of the city, the rakshasas and your own brother.
+
+### Explanation
+
+Rama speaks of the regard in which the people of Lanka hold their new ruler. The text also names his own brother, without specifying which brother.
+
+## 7.1749
+
+### Meaning
+
+Never, O king, under any circumstances set your mind on adharma. Wise kings surely enjoy the earth.
+
+### Explanation
+
+The warning joins the moral choice before a ruler to his continued enjoyment of his kingdom.
+
+## 7.1750
+
+### Meaning
+
+King, always remember me and Sugriva with the deepest affection. Go now, free of care.”
+
+### Explanation
+
+Rama asks Vibhishana to keep both his allies in mind once the sea again lies between them.
+
+## 7.1751
+
+### Meaning
+
+Hearing Rama’s words, the bears, vanaras and rakshasas praised Kakutstha again and again, crying, “Well said! Well said!
+
+### Explanation
+
+The three peoples respond together to the advice Rama has given the two departing kings.
+
+## 7.1752
+
+### Meaning
+
+Mighty-armed Rama, your wisdom, your wondrous prowess and your surpassing gentleness are ever like those of the Self-born.”
+
+### Explanation
+
+The Self-born is Brahma. The company praises Rama’s gentleness in the same breath as his strength.
+
+## 7.1753
+
+### Meaning
+
+As the vanaras and rakshasas were speaking in this way, Hanuman bowed and addressed Raghava.
+
+### Explanation
+
+A personal request from Hanuman follows the praise offered by the whole gathering.
+
+## 7.1754
+
+### Meaning
+
+“King, may my deepest love always rest in you, and my devotion be constant. Hero, may my heart turn nowhere else.
+
+### Explanation
+
+Hanuman asks first for steadfastness in his own love for Rama as they face separation.
+
+## 7.1755
+
+### Meaning
+
+As long as the story of Rama travels over the earth, hero, so long will my life’s breaths remain in this body. Of that I have no doubt.
+
+### Explanation
+
+The opening वायद् appears to stand for yavat, paired with tavat in the next line. Hanuman measures his life by the continuing telling of Rama’s story.
+
+## 7.1756
+
+### Meaning
+
+Joy of Raghu’s line, bull among men, may the apsaras tell me this divine story of your deeds.
+
+### Explanation
+
+The words joined in तन्मयाप्सरसो are irregular. Hanuman’s reference to hearing the story in the next verse suggests that he asks to hear it from the celestial women.
+
+## 7.1757
+
+### Meaning
+
+Then, hero, my lord, when I hear the nectar of your deeds, I shall drive away that longing as the wind scatters a wisp of cloud.”
+
+### Explanation
+
+Hearing the story will relieve the pain of separation. Hanuman likens its effect to the action of his own father, the Wind.
+
+## 7.1758
+
+### Meaning
+
+As Hanuman spoke, Rama rose from his high seat, embraced him affectionately and said,
+
+### Explanation
+
+Rama answers Hanuman’s fear of separation first with an embrace and then with a promise.
+
+## 7.1759
+
+### Meaning
+
+“It shall be so, best of vanaras. There is no doubt of it. As long as this story of mine circulates in the world, so long shall your fame endure and the breath of life remain in your body.
+
+### Explanation
+
+Rama takes up Hanuman’s own measure of life and promises that his fame will endure for the same span.
+
+## 7.1760
+
+### Meaning
+
+For as long as the worlds endure, so long shall my story endure.
+
+### Explanation
+
+The promise now links three things together, the duration of the worlds, the telling of Rama’s story and Hanuman’s life.
+
+## 7.1761
+
+### Meaning
+
+… and mine in the world. For each single service you have done me, O vanara, I would give you my life. A man becomes a fit recipient of help in return when he falls into adversity.”
+
+### Explanation
+
+The opening fragment repeats words from verse 20. The last line appears to mean ‘in adversity’ where the text has आपस्त्वा. For Rama to repay Hanuman in kind, Hanuman would first have to be in trouble.
+
+## 7.1762
+
+### Meaning
+
+Then Raghava took a moon-bright necklace from his own neck and fastened it round Hanuman’s. At its centre was a gem of vaidurya.
+
+### Explanation
+
+The central stone is called vaidurya. Rama gives Hanuman a necklace he has himself been wearing.
+
+## 7.1763
+
+### Meaning
+
+With that great necklace fastened across his breast, the vanara shone like the golden king of mountains with the moon resting on its summit.
+
+### Explanation
+
+The necklace supplies the moon’s brightness in the comparison, and Hanuman’s great form the mountain of gold.
+
+## 7.1764
+
+### Meaning
+
+Hearing these words of Raghava, the mighty vanaras rose one after another, bowed their heads at his feet and went out.
+
+### Explanation
+
+The repeated verb for rising gives the leave-taking its pace as each vanara comes forward to bow.
+
+## 7.1765
+
+### Meaning
+
+Rama drew Sugriva close to his breast, and righteous Vibhishana too. They were all overcome with tears.
+
+### Explanation
+
+Rama’s two royal allies share the same close embrace at the moment of parting.
+
+## 7.1766
+
+### Meaning
+
+Their voices choked with tears, their eyes streaming, they were beside themselves, as if stunned by grief at leaving Raghava.
+
+### Explanation
+
+The description follows the grief from their voices and eyes to their loss of composure.
+
+## 7.1767
+
+### Meaning
+
+Thus favoured by the noble Raghava, all went to their several homes, like the embodied self leaving the body.
+
+### Explanation
+
+The comparison gives the pain of going home the force of a separation at death.
+
+## 7.1768
+
+### Meaning
+
+Then the rakshasas, bears and vanaras bowed to Rama, who brought glory to Raghu’s line. Their eyes brimming with tears of parting, they set out for the places where they lived.
+
+### Explanation
+
+The final verse names the three groups together once more as their roads lead them back to their separate homes.
+
+## 7.1769
+
+### Meaning
+
+So ends the fortieth sarga of the glorious Uttara Kanda in Valmiki’s Ramayana, the sacred first poem of the sage.
+
+### Explanation
+
+The colophon closes the account of Hanuman’s request, Rama’s promise and the departure of the allies from Ayodhya.
+
+## 7.1770
+
+### Meaning
+
+After dismissing the bears, vanaras and rakshasas, mighty-armed Rama rejoiced, happy and at ease with his brothers.
+
+### Explanation
+
+The three groups leave together. Rama now has the company of his own brothers after the departure of his allies.
+
+## 7.1771
+
+### Meaning
+
+That afternoon, while he was with his brothers, Rama heard a sweet voice speaking from the sky.
+
+### Explanation
+
+Rama hears the visitor before he sees it. Its voice reaches the brothers from the space above them.
+
+## 7.1772
+
+### Meaning
+
+“Gentle Rama, turn a kindly face towards me. Know, lord, that I am Pushpaka. I have come from Kubera’s abode.
+
+### Explanation
+
+The flying car speaks in its own person. The repeated word for gentleness appeals both to Rama’s nature and to the welcome Pushpaka hopes to receive.
+
+## 7.1773
+
+### Meaning
+
+Best of men, on receiving your command I went to the palace to attend upon Kubera. He answered me in these words.
+
+### Explanation
+
+Pushpaka had gone to offer its services to Kubera. It will now repeat his reply to Rama.
+
+## 7.1774
+
+### Meaning
+
+‘The great king Rama won you when he killed Ravana, the formidable lord of the rakshasas, in battle.
+
+### Explanation
+
+Kubera treats the flying car as part of what Rama won by defeating Ravana.
+
+## 7.1775
+
+### Meaning
+
+I too felt the greatest delight when that wicked Ravana was slain along with his followers, his sons and his kinsmen.
+
+### Explanation
+
+Kubera explicitly shares the victors’ joy. The compressed reading प्रीतर्हते is understood here as प्रीतिः हते, “delight when he was slain”.
+
+## 7.1776
+
+### Meaning
+
+Since Rama, the supreme Self, won you in Lanka, carry him alone, gentle one. This is my command to you.
+
+### Explanation
+
+Kubera names Rama as the one entitled to use the car and directs Pushpaka to carry him exclusively.
+
+## 7.1777
+
+### Meaning
+
+My dearest wish is that you, the world’s conveyance, should carry the delight of Raghu’s line. Go with an easy mind.’
+
+### Explanation
+
+The phrase लोकस्य संयानम्, “the conveyance of the world”, is taken here as a description of Pushpaka. Its relation to the rest of the sentence is loose.
+
+## 7.1778
+
+### Meaning
+
+Having learnt the command of the noble giver of wealth, I have come into your presence free of all doubt. Look upon me.
+
+### Explanation
+
+Pushpaka resumes its own account. The giver of wealth is Kubera, whose command has put the car’s doubts to rest.
+
+## 7.1779
+
+### Meaning
+
+By the wealth-giver’s command I travel under my own power, unseen by any living being, carrying out your orders.”
+
+### Explanation
+
+Kubera gives Pushpaka leave to range unseen while remaining subject to Rama’s instructions.
+
+## 7.1780
+
+### Meaning
+
+When Pushpaka had spoken, mighty Rama saw the flying car back again and addressed it.
+
+### Explanation
+
+The sight of the car follows its report of the journey to Kubera.
+
+## 7.1781
+
+### Meaning
+
+“If so, welcome, Pushpaka, finest of flying cars. With the lord of wealth’s consent, there can be no fault in our conduct.”
+
+### Explanation
+
+Rama’s concern is whether he may properly accept the use of Kubera’s car. Kubera’s express consent settles the question.
+
+## 7.1782
+
+### Meaning
+
+Mighty-armed Rama then honoured Pushpaka with parched grain, flowers and fragrant incense.
+
+### Explanation
+
+The car receives offerings in its own right before Rama gives it leave to go.
+
+## 7.1783
+
+### Meaning
+
+He said, “You may go. Come whenever I think of you. Gentle one, cause no distress on the path of the siddhas. May nothing hinder you as you travel in whatever direction you please.”
+
+### Explanation
+
+A thought from Rama will summon the car. The injunction about the path of the perfected beings leaves unstated whom Pushpaka must spare distress.
+
+## 7.1784
+
+### Meaning
+
+“So be it,” said Pushpaka. Honoured and dismissed by Rama, it set off from there in the direction it chose.
+
+### Explanation
+
+Pushpaka immediately exercises the freedom of movement Rama has granted it.
+
+## 7.1785
+
+### Meaning
+
+When the good-hearted Pushpaka had vanished, Bharata joined his palms and spoke to Rama, the delight of Raghu.
+
+### Explanation
+
+Bharata has witnessed the exchange with the flying car. His joined palms mark the respect with which he addresses his brother.
+
+## 7.1786
+
+### Meaning
+
+“Hero of manifold nature, now that you rule, we hear non-human beings speak time and again.
+
+### Explanation
+
+Bharata treats the speech of Pushpaka as one instance of a wonder that recurs under Rama’s rule.
+
+## 7.1787
+
+### Meaning
+
+More than a month has now gone by without sickness among living creatures. Rama, even the aged are spared death.
+
+### Explanation
+
+Bharata gives a definite interval for freedom from illness and singles out the aged when he speaks of death.
+
+## 7.1788
+
+### Meaning
+
+Women give birth free of illness, men are well built, and the people who live in the city are exceptionally happy, my king.
+
+### Explanation
+
+Bharata moves from the health of all living beings to childbirth, bodily vigour and the spirits of the citizens.
+
+## 7.1789
+
+### Meaning
+
+Parjanya rains in season, pouring down water like nectar. These kindly winds blow, pleasant to the touch.
+
+### Explanation
+
+The rain god provides water at the right time. Even the feel of the wind bears witness to the good fortune of the kingdom.
+
+## 7.1790
+
+### Meaning
+
+In the city, my king, townspeople and country folk alike say, ‘May such a king, such a lord of men, never pass away!’”
+
+### Explanation
+
+Bharata ends by quoting the wish he hears from people of both town and countryside.
+
+## 7.1791
+
+### Meaning
+
+When Rama, foremost of kings, heard these sweet words from Bharata, he was filled with joy.
+
+### Explanation
+
+The report of the people’s happiness gives Rama joy of his own, echoing the opening of the sarga.
+
+## 7.1792
+
+### Meaning
+
+After dismissing the gold-adorned Pushpaka, mighty-armed Rama entered the ashoka grove.
+
+### Explanation
+
+The narrative picks up the moment of the car’s departure to follow Rama into his own garden.
+
+## 7.1793
+
+### Meaning
+
+Sandalwood, agarwood and mango trees, tungas and kaleyakas, and whole stands of deodar adorned it on every side.
+
+### Explanation
+
+Several of the trees are prized for their scent. The description ranges from individual kinds of tree to entire groves.
+
+## 7.1794
+
+### Meaning
+
+Champaka, ashoka, punnaga, mahua, jackfruit and asana trees graced the grove, and parijatas shone like smokeless fire.
+
+### Explanation
+
+The last comparison singles out the brilliance of the parijatas. Nothing dims their colour.
+
+## 7.1795
+
+### Meaning
+
+There were lodhra, nipa, arjuna and naga trees, saptaparnas and atimuktakas. Mandaras, plantains, thickets and a tangle of creepers enclosed the grove.
+
+### Explanation
+
+The list moves down from the trees to the dense growth that forms an enclosure around the garden.
+
+## 7.1796
+
+### Meaning
+
+Priyangu shrubs, kadambas, bakulas, rose apples, pomegranates and kovidaras added to its beauty.
+
+### Explanation
+
+Jambu and dadima name the trees here. Their familiar fruits are the rose apple and the pomegranate.
+
+## 7.1797
+
+### Meaning
+
+There were always lovely blossoms and delightful fruit-bearing trees of heavenly fragrance and flavour, with tender shoots and fresh leaves.
+
+### Explanation
+
+The description of the trees runs into the next verse. Blossom, fruit and new growth are all present together.
+
+## 7.1798
+
+### Meaning
+
+There were also heavenly trees arranged by craftsmen, rich in lovely young leaves and flowers and thronged with intoxicated bees.
+
+### Explanation
+
+The craftsmen’s work is part of the garden’s splendour. The verse leaves open how they fashioned or arranged these trees.
+
+## 7.1799
+
+### Meaning
+
+Koels, bhringarajas and birds of many colours, hundreds of them, made the garden bright with variety as they perched like ornaments on the mango trees.
+
+### Explanation
+
+Bhringaraja, literally “king of bees”, is taken here as a bird name alongside the koels. The word for an ear ornament makes the birds into jewels set among the mango branches.
+
+## 7.1800
+
+### Meaning
+
+Some trees there gleamed like gold, some like tongues of flame and others like blue-black eye paint.
+
+### Explanation
+
+Three comparisons distinguish the colours of the trees. The last draws on the dark lustre of the pigment used around the eyes.
+
+## 7.1801
+
+### Meaning
+
+There were fragrant flowers and garlands of many kinds, and long pools of various shapes full of the finest water.
+
+### Explanation
+
+The long ornamental pools introduce a second part of the garden, with its own architecture and bird life.
+
+## 7.1802
+
+### Meaning
+
+The pools had steps made of rubies and inner pavements of crystal. Beds of lotuses and water lilies were in full bloom, and chakravaka ducks graced the water.
+
+### Explanation
+
+The steps lead the eye from the jewels of the constructed pools to the living flowers and water birds within them.
+
+## 7.1803
+
+### Meaning
+
+The pools rang with the cries of datyuha birds and parrots and the calls of swans and cranes. Flowering trees adorned their banks.
+
+### Explanation
+
+The two compounds describing the birds give the garden a sound as well as a colour.
+
+## 7.1804
+
+### Meaning
+
+Walls of many shapes and platforms of stone adorned the pools. In that very part of the grove the lawns gleamed like vaidurya gems.
+
+### Explanation
+
+The comparison with vaidurya runs across the verse boundary. The word for the lawns comes at the start of the next verse.
+
+## 7.1805
+
+### Meaning
+
+The grove abounded in these lawns and in woods of flowering trees. There the trees grew close, as if vying with one another, laden with blossom.
+
+### Explanation
+
+The compressed expression सङ्घर्षजातानाम् suggests trees growing in close rivalry. Their blossoms account for the pattern on the stones in the next verse.
+
+## 7.1806
+
+### Meaning
+
+Flowers dappled the stone slabs like clusters of stars in the sky. Rama’s garden was laid out like Indra’s Nandana and like Brahma’s Chaitraratha.
+
+### Explanation
+
+The reading ब्राह्मम् here associates Chaitraratha with Brahma. The comparison takes in the plan of the whole garden.
+
+## 7.1807
+
+### Meaning
+
+Rama, the delight of Raghu, entered the luxuriant ashoka grove with its many seats and pavilions, enclosed by bowers of creepers.
+
+### Explanation
+
+After the long description, the poem resumes Rama’s entrance, first mentioned at the opening of the sarga.
+
+## 7.1808
+
+### Meaning
+
+Rama sat down on a beautifully shaped seat decked with heaps of flowers and spread with a mat of kusha grass.
+
+### Explanation
+
+The grass forms his seat covering, while the flowers serve as decoration.
+
+## 7.1809
+
+### Meaning
+
+Rama took Sita by the hand and gave her pure honey-maireya liquor to drink, as Indra does for Shachi.
+
+### Explanation
+
+Maireya is an alcoholic drink, here qualified by madhu, “honey”. The irregular आदायं is read as आदाय, “having taken”. The phrase “by hand” could also describe how Rama gives her the drink.
+
+## 7.1810
+
+### Meaning
+
+Servants hurried to bring well-prepared meats and fruits of many kinds for Rama to eat.
+
+### Explanation
+
+The plural मांसानि refers to portions or varieties of meat. The verse expressly names Rama as the person for whom the food was brought.
+
+## 7.1811
+
+### Meaning
+
+Young and beautiful women skilled in dancing and singing, under the influence of drink, danced before the king.
+
+### Explanation
+
+The phrase about drink describes the women who perform before Rama.
+
+## 7.1812
+
+### Meaning
+
+Righteous Rama, splendidly adorned and foremost among those who give pleasure, always delighted those lovely women who charmed the heart.
+
+### Explanation
+
+The repeated sounds of Rama’s name link the beautiful women, the pleasure they give and the pleasure he gives them.
+
+## 7.1813
+
+### Meaning
+
+Seated beside Sita, he shone in splendour like Vasishtha seated with Arundhati.
+
+### Explanation
+
+A second comparison for the couple draws on the sage Vasishtha and his wife Arundhati.
+
+## 7.1814
+
+### Meaning
+
+Day after day, joyful Rama, like a god, delighted Sita, the princess of Videha, herself like a daughter of the gods.
+
+### Explanation
+
+The repeated अहनि, “on a day”, makes the couple’s enjoyment a daily occurrence.
+
+## 7.1815
+
+### Meaning
+
+As Sita and Rama spent a long time taking their pleasure together, the lovely season of late winter passed, a season ever full of delights.
+
+### Explanation
+
+Shishira is the latter part of winter. Its passing marks time in the garden narrative.
+
+## 7.1816
+
+### Meaning
+
+Ten thousand years had gone by for those two great souls as they enjoyed their many pleasures. The coming of late winter, too, had passed.
+
+### Explanation
+
+The text explicitly gives ten thousand years here, then returns to the seasonal reckoning. It gives no further account of how the two measures of time fit together.
+
+## 7.1817
+
+### Meaning
+
+Rama knew his duty. In the morning he duly attended to the business of dharma and spent the remaining half of the day in the inner apartments.
+
+### Explanation
+
+The division of the day assigns the morning to the king’s obligations and the other half to his household.
+
+## 7.1818
+
+### Meaning
+
+Sita too performed the morning rites for the gods and paid her respects to all her mothers-in-law without distinction.
+
+### Explanation
+
+The plural includes each of the queens who stood in the relation of mother to Rama.
+
+## 7.1819
+
+### Meaning
+
+Then, wearing clothes and jewels of many colours, she went to Rama as Shachi goes to the thousand-eyed Indra seated in heaven.
+
+### Explanation
+
+The comparison with Shachi and Indra returns as Sita approaches her husband after her morning duties.
+
+## 7.1820
+
+### Meaning
+
+When Rama saw the auspicious sign in his wife, he felt incomparable joy and cried, “Wonderful, wonderful!”
+
+### Explanation
+
+The verse initially calls what Rama sees a blessing. His next words reveal the particular cause of his delight.
+
+## 7.1821
+
+### Meaning
+
+To lovely-hipped Sita, who resembled a daughter of the gods, he said, “Princess of Videha, I can see that I am to have a child by you.
+
+### Explanation
+
+Rama recognises Sita’s pregnancy. His words describe the prospect of a child without specifying its sex.
+
+## 7.1822
+
+### Meaning
+
+What do you wish for, lovely one? What desire of yours shall I fulfil?”
+
+### Explanation
+
+Rama invites Sita to name a wish of her own now that she is expecting a child.
+
+## 7.1823
+
+### Meaning
+
+Sita smiled and said to Rama, “Descendant of Raghu, I want to see the sacred forest retreats of the ascetics.
+
+### Explanation
+
+Sita first names the place she longs to visit. She goes on to describe the company she hopes to find there.
+
+## 7.1824
+
+### Meaning
+
+My lord, I want to spend time at the feet of the sages of fierce spiritual power who live on the bank of the Ganga and eat fruit and roots.
+
+### Explanation
+
+To remain at the sages’ feet expresses reverence and a wish to attend upon them.
+
+## 7.1825
+
+### Meaning
+
+My dearest wish, descendant of Kakutstha, is to spend even a single night in the forest retreat of those who live on roots and fruit.”
+
+### Explanation
+
+Sita asks for an overnight stay. Even one night in the ascetics’ company would satisfy her.
+
+## 7.1826
+
+### Meaning
+
+“So it shall be,” promised Rama, untiring in action. “Rest assured, princess of Videha. You shall certainly go tomorrow.”
+
+### Explanation
+
+Rama fixes a day for the visit, turning his general offer into a definite promise.
+
+## 7.1827
+
+### Meaning
+
+Having spoken thus to Sita of Mithila, Janaka’s daughter, Rama went out among his friends into the middle court.
+
+### Explanation
+
+The move from the inner apartments to the palace court brings Rama into the company from whom he will hear about public opinion.
+
+## 7.1828
+
+### Meaning
+
+As the king sat there, jesters versed in stories of every kind gathered round to attend him.
+
+### Explanation
+
+The men who bring Rama news of his subjects are court entertainers skilled in telling stories.
+
+## 7.1829
+
+### Meaning
+
+They were Vijaya, Madhumatta, Kashyapa, Mangala, Kuta, Suraja, Kaliya, Bhadra, Dantavakra and Sumagadha.
+
+### Explanation
+
+Bhadra, eighth in this list of ten, will speak for the company when Rama questions them.
+
+## 7.1830
+
+### Meaning
+
+In high spirits they told the noble Rama all sorts of stories interspersed with jokes.
+
+### Explanation
+
+The men’s cheerful talk establishes the mood of the gathering before Rama turns the conversation to himself.
+
+## 7.1831
+
+### Meaning
+
+In the course of one story Rama asked, “Bhadra, what stories are going round in the city and in the outlying districts?
+
+### Explanation
+
+Rama asks for reports from both the capital and the wider territory under his rule.
+
+## 7.1832
+
+### Meaning
+
+What do people in town and country say about me? What do they say of Sita, of Bharata and of Lakshmana?
+
+### Explanation
+
+The question now takes in the conduct of the royal household as well as the king himself.
+
+## 7.1833
+
+### Meaning
+
+What of Shatrughna? And what of Mother Kaikeyi? Even in the best of kingdoms, kings come in for criticism.”
+
+### Explanation
+
+Rama expressly includes Kaikeyi among those whose public standing he wants to know. He allows for the possibility of censure.
+
+## 7.1834
+
+### Meaning
+
+At Rama’s question Bhadra joined his palms and said, “King, the reports current among the townspeople are favourable.
+
+### Explanation
+
+Bhadra begins with the good things generally said of Rama, despite the king’s mention of criticism.
+
+## 7.1835
+
+### Meaning
+
+Gentle lord, bull among men, the people in your own city speak above all of the victory you won by killing ten-necked Ravana.”
+
+### Explanation
+
+The words “above all” refer to how often the citizens discuss the victory. They leave room for other talk.
+
+## 7.1836
+
+### Meaning
+
+Hearing this from Bhadra, Rama said, “Tell me everything just as it is, leaving nothing out.
+
+### Explanation
+
+Rama presses Bhadra for both accuracy and completeness after hearing only praise.
+
+## 7.1837
+
+### Meaning
+
+Let me hear now what the townspeople say, good and bad, so that I may do what is good and refrain from evil.
+
+### Explanation
+
+Rama says that hearing his subjects’ judgements will guide his own future conduct.
+
+## 7.1838
+
+### Meaning
+
+Speak freely, without fear or anxiety. Tell me just what the townspeople say and what the wicked say in the countryside.”
+
+### Explanation
+
+The word पापाः introduces the wicked among those whose words Bhadra is to report. Rama grants him leave to repeat even their remarks.
+
+## 7.1839
+
+### Meaning
+
+Thus addressed by Rama, Bhadra collected himself, joined his palms and answered the mighty-armed king in most gracious words.
+
+### Explanation
+
+Bhadra takes care over his own manner of speaking before quoting others directly.
+
+## 7.1840
+
+### Meaning
+
+“Hear, my king, the good and the bad the citizens speak of in squares, markets and streets, in woods and pleasure gardens.
+
+### Explanation
+
+Bhadra lists the public places where the talk can be heard. The words that follow are his account of what people say.
+
+## 7.1841
+
+### Meaning
+
+‘Rama accomplished a difficult feat in bridging the sea. None of our forebears had ever heard of such a thing. Even the gods and Danavas had never heard of it.
+
+### Explanation
+
+The reported talk begins with praise for a deed said to be unprecedented even among supernatural beings.
+
+## 7.1842
+
+### Meaning
+
+He killed the formidable Ravana along with his army and his mounts. He brought the vanaras, bears and rakshasas under his sway.
+
+### Explanation
+
+The citizens describe the relations between Rama and these three groups in terms of royal power.
+
+## 7.1843
+
+### Meaning
+
+Yet when Rama had killed Ravana in battle and recovered Sita, he set his indignation aside and brought her back to his own house.
+
+### Explanation
+
+The speakers make Rama’s decision to receive Sita the turning point in their account of his victory.
+
+## 7.1844
+
+### Meaning
+
+What pleasure can he feel in his heart when he takes Sita on his lap and makes love to her, knowing that Ravana once carried her off by force?
+
+### Explanation
+
+The speakers question Rama’s sexual intimacy with Sita. “Taking her on his lap” is read here of Rama, though the phrase could also refer to Ravana when he carried her off by force.
+
+## 7.1845
+
+### Meaning
+
+She was taken to Lanka, went to the ashoka grove and fell into the power of the rakshasas. How can Rama fail to despise her?
+
+### Explanation
+
+The question expresses the citizens’ contempt for Sita on account of her captivity. The ashoka grove here is the one in Lanka.
+
+## 7.1846
+
+### Meaning
+
+We too shall have to put up with this in our own wives. For the people follow the example the king sets.’
+
+### Explanation
+
+The speakers apply the king’s conduct to their own marriages. Their argument rests on the expectation that subjects imitate their ruler.
+
+## 7.1847
+
+### Meaning
+
+Such are the many things the townspeople say, my king, in all the cities and in the country districts too.”
+
+### Explanation
+
+Bhadra has finished quoting the speakers. He tells Rama how widely he believes such talk has spread.
+
+## 7.1848
+
+### Meaning
+
+When Rama heard him speak like this, he turned in great anguish to all his friends. “How can this be? Tell me.”
+
+### Explanation
+
+Rama now seeks confirmation from everyone present, giving the other companions a chance to speak.
+
+## 7.1849
+
+### Meaning
+
+All bowed their heads to the ground in salutation and answered the stricken Rama, “It is so. There is no doubt.”
+
+### Explanation
+
+The companions confirm Bhadra’s account of what people are saying. The question before them concerns the report.
+
+## 7.1850
+
+### Meaning
+
+Hearing what they all said, Rama of Kakutstha’s line, destroyer of enemies, dismissed his companions.
+
+### Explanation
+
+The gathering ends with the companions’ unanimous answer. Rama has yet to tell them what he intends to do.
+
+## 7.1851
+
+### Meaning
+
+Once his circle of friends had gone, Rama made up his mind and spoke to the doorkeeper seated nearby.
+
+### Explanation
+
+Rama reaches a decision in his own mind before calling for his brothers. The narrator has yet to disclose it.
+
+## 7.1852
+
+### Meaning
+
+“Quickly bring Lakshmana, Sumitra’s son who bears auspicious marks, the greatly blessed Bharata and unconquered Shatrughna.”
+
+### Explanation
+
+The order of the names is also the order in which the doorkeeper will approach the three princes.
+
+## 7.1853
+
+### Meaning
+
+Hearing Rama’s command, the doorkeeper raised his joined palms to his head, went to Lakshmana’s house and entered unhindered.
+
+### Explanation
+
+The raised hands acknowledge the royal order. The messenger has immediate access to Lakshmana.
+
+## 7.1854
+
+### Meaning
+
+With joined palms he greeted the noble prince with good wishes and said, “The king wishes to see you. Go to him without delay.”
+
+### Explanation
+
+The customary greeting precedes a brief summons. The doorkeeper gives no reason for the urgency.
+
+## 7.1855
+
+### Meaning
+
+“Very well” was all Sumitra’s son said when he heard Rama’s command. He mounted a chariot and sped to Rama’s residence.
+
+### Explanation
+
+Lakshmana responds with a single word of assent and sets off in a chariot.
+
+## 7.1856
+
+### Meaning
+
+Seeing Lakshmana on his way, the doorkeeper approached Bharata. With joined palms he greeted Bharata with good wishes and spoke.
+
+### Explanation
+
+The messenger waits only long enough to see the first prince depart before going on to the second.
+
+## 7.1857
+
+### Meaning
+
+Bowing humbly, he said, “The king wishes to see you.” From the doorkeeper Bharata heard the message Rama had sent.
+
+### Explanation
+
+The opening words describe the messenger’s posture. The second half turns to Bharata’s response, which continues in the next verse.
+
+## 7.1858
+
+### Meaning
+
+Powerful Bharata sprang straight up from his seat and went on foot. Seeing Bharata leave, the doorkeeper hurried on with palms joined.
+
+### Explanation
+
+Bharata sets out without taking time to mount a chariot. The subject changes halfway through the verse from the prince to the doorkeeper.
+
+## 7.1859
+
+### Meaning
+
+He went to Shatrughna’s house and said, “Come, come along, best of Raghu’s line. The king wishes to see you.
+
+### Explanation
+
+The two successive imperatives give the last summons particular urgency.
+
+## 7.1860
+
+### Meaning
+
+Lakshmana and the renowned Bharata have already gone.” Hearing his words, Shatrughna rose from his fine seat.
+
+### Explanation
+
+Shatrughna learns that his brothers are already on their way. The movement from his seat leads into the salutation that follows.
+
+## 7.1861
+
+### Meaning
+
+He touched his head to the ground and went to Rama. The doorkeeper returned, joined his palms and told Rama that all his brothers were there.
+
+### Explanation
+
+The unusual written form भ्रातऽन् is read in context as भ्रातॄन्, “brothers”. The messenger reports the arrival of all three.
+
+## 7.1862
+
+### Meaning
+
+Hearing the princes had arrived, Rama, his senses troubled by anxiety, hung his head and spoke despondently to the doorkeeper.
+
+### Explanation
+
+The command has been carried out quickly, yet Rama remains so anxious that he cannot look up.
+
+## 7.1863
+
+### Meaning
+
+“Bring the princes in to me at once. My life rests in them. They are my own dear life’s breath.”
+
+### Explanation
+
+Rama twice expresses how much his brothers mean to him, first as the support of his life and then as the very breaths that sustain it.
+
+## 7.1864
+
+### Meaning
+
+Summoned by the king, the princes, radiant as Indra, bowed low, joined their palms and entered with minds composed.
+
+### Explanation
+
+The brothers have the splendour of the king of the gods, yet enter in the posture of men awaiting a command.
+
+## 7.1865
+
+### Meaning
+
+They saw his face like the moon in the grip of an eclipse, like the sun at twilight stripped of its radiance.
+
+### Explanation
+
+A graha is a heavenly body that seizes the moon. The image of an eclipse is followed by the fading of sunlight at dusk.
+
+## 7.1866
+
+### Meaning
+
+They saw wise Rama’s eyes brimming with tears and his face like a lotus that had lost its beauty.
+
+### Explanation
+
+The two celestial comparisons give way to the close sight of Rama’s eyes and the image of a fading flower.
+
+## 7.1867
+
+### Meaning
+
+All three hastened to bow their heads at Rama’s feet, then stood attentively before him. Rama let his tears fall.
+
+### Explanation
+
+The tears that filled Rama’s eyes now fall as his brothers pay their respects.
+
+## 7.1868
+
+### Meaning
+
+Mighty Rama clasped them in both arms and raised them up. “Take your seats,” he said, and then addressed them.
+
+### Explanation
+
+Rama answers the brothers’ formal obeisance with an embrace before he begins to speak.
+
+## 7.1869
+
+### Meaning
+
+“You are everything to me. You are my life. Lords of men, the kingdom I govern was established by you.
+
+### Explanation
+
+Rama acknowledges his brothers’ part in securing the kingdom he now rules.
+
+## 7.1870
+
+### Meaning
+
+You have mastered the meaning of the sacred treatises and are sound in judgement. Lords of men, together you must look into this matter that concerns me.”
+
+### Explanation
+
+Rama appeals to two qualifications in his brothers, knowledge of the texts and the judgement needed to apply it.
+
+## 7.1871
+
+### Meaning
+
+As Rama spoke, all three listened intently, uneasy at heart. “What is the king going to say?” they wondered.
+
+### Explanation
+
+The brothers share an unspoken question. The sarga ends before Rama names the matter he has raised.
+
+## 7.1872
+
+### Meaning
+
+As they all sat there downcast, Rama of Kakutstha’s line spoke to them, his mouth going dry.
+
+### Explanation
+
+The brothers’ anxiety is visible in their bearing. Rama feels his own distress physically as he begins to speak.
+
+## 7.1873
+
+### Meaning
+
+“Listen, all of you, and may it go well with you. Keep your minds on what I say. Hear what my citizens are saying about Sita.
+
+### Explanation
+
+Rama identifies the subject of the meeting as public talk about his wife.
+
+## 7.1874
+
+### Meaning
+
+The townspeople speak bitterly against me and so do the country people. The disgust they feel for me cuts me to the quick.
+
+### Explanation
+
+The target of the disgust Rama describes is himself. He likens its effect to a blade cutting into vital parts of his body.
+
+## 7.1875
+
+### Meaning
+
+I was born in the line of the noble Ikshvakus, and Sita too was born in a fine family, the line of the noble Janakas.
+
+### Explanation
+
+The plural Janakas refers to the royal line into which Sita was born. Rama places the two houses side by side.
+
+## 7.1876
+
+### Meaning
+
+Gentle one, you know how Ravana carried Sita off in the lonely Dandaka forest and how I destroyed him.
+
+### Explanation
+
+Rama turns from addressing all three brothers to one who shared the exile. He names him as Sumitra’s son in the account of the fire ordeal.
+
+## 7.1877
+
+### Meaning
+
+There in Lanka a thought came to me about Janaka’s daughter. ‘How can I bring Sita back to the city after she has lived here?’
+
+### Explanation
+
+Rama recalls his own question at the time of the rescue. In the quoted thought, “here” is Lanka and “the city” is Ayodhya.
+
+## 7.1878
+
+### Meaning
+
+Then Sita entered the fire to give proof. Son of Sumitra, before your very eyes Agni, bearer of offerings to the gods, declared the princess of Mithila innocent. So did Vayu, who ranges through the sky.
+
+### Explanation
+
+Lakshmana is a witness to the declarations of the gods of fire and wind. Rama recalls the ordeal as evidence of Sita’s innocence.
+
+## 7.1879
+
+### Meaning
+
+The moon and the sun too declared Janaka’s daughter innocent then in the presence of the gods and all the sages.
+
+### Explanation
+
+Rama names another pair of witnesses and stresses the public setting of their testimony.
+
+## 7.1880
+
+### Meaning
+
+Thus on the island of Lanka, before the gods and gandharvas, great Indra placed her, pure in conduct, in my hand.
+
+### Explanation
+
+In Rama’s account here it is Indra who places Sita’s hand in his after the declarations of her innocence.
+
+## 7.1881
+
+### Meaning
+
+My own inner self knows that glorious Sita is pure. So I took the princess of Videha with me and came to Ayodhya.
+
+### Explanation
+
+Rama adds his personal certainty to the testimony of the gods and gives that certainty as his reason for bringing Sita home.
+
+## 7.1882
+
+### Meaning
+
+Yet now this great outcry is raised against me, and grief fills my heart. The censure of townspeople and country folk alike is severe.
+
+### Explanation
+
+Rama repeats his earlier description of the public outcry immediately after declaring his own conviction about Sita.
+
+## 7.1883
+
+### Meaning
+
+If a man’s disgrace is sung abroad, he will surely fall into the lowest worlds and remain there as long as the tale is repeated.
+
+### Explanation
+
+Rama links the duration of the fall to the length of time the disgrace remains a subject of public talk.
+
+## 7.1884
+
+### Meaning
+
+The gods condemn disgrace. All the worlds honour a good name. Great souls strive for renown in all they undertake.
+
+### Explanation
+
+Rama gives the pursuit of honour a religious dimension by appealing to the judgement of the gods.
+
+## 7.1885
+
+### Meaning
+
+Bulls among men, for fear of censure I would give up even my life or you yourselves. How much more readily, then, would I give up Janaka’s daughter!
+
+### Explanation
+
+Rama has just called his brothers his very life. He now says that fear of disgrace outweighs even those attachments.
+
+## 7.1886
+
+### Meaning
+
+See, then, how I have fallen into an ocean of grief. I have never known anyone to suffer more than this.
+
+### Explanation
+
+The image of an ocean conveys how completely the conflict has overwhelmed him.
+
+## 7.1887
+
+### Meaning
+
+Tomorrow at dawn, son of Sumitra, mount the chariot driven by Sumantra, help Sita aboard and abandon her at the border of the kingdom.
+
+### Explanation
+
+The order is addressed to Lakshmana alone. Rama assigns Sumantra the task of driving the chariot.
+
+## 7.1888
+
+### Meaning
+
+Beyond the Ganga, on the bank of the Tamasa, stands the hermitage of the noble Valmiki, heavenly to behold.
+
+### Explanation
+
+The two rivers serve different purposes in the directions. Lakshmana must cross the Ganga to reach the region of the Tamasa.
+
+## 7.1889
+
+### Meaning
+
+Leave her there in a deserted place, delight of Raghu, and come back quickly. May all go well with you. Carry out my command.
+
+### Explanation
+
+Rama names a hermitage as a landmark but directs Lakshmana to leave Sita in solitude and return.
+
+## 7.1890
+
+### Meaning
+
+I am to hear no objection whatever in this matter concerning Sita. Go, then, son of Sumitra. There is to be no deliberation.
+
+### Explanation
+
+The opportunity for discussion suggested by Rama’s appeal to his brothers’ judgement has now closed.
+
+## 7.1891
+
+### Meaning
+
+It would displease me greatly if you tried to prevent this. By my two arms and by my life I put you all under oath.
+
+### Explanation
+
+Rama begins with the singular “you” addressed to Lakshmana and then binds all three brothers by the oath.
+
+## 7.1892
+
+### Meaning
+
+Anyone who says another word to try to change my mind will be thwarting my wish. I shall count him my enemy for ever.
+
+### Explanation
+
+The warning covers even an attempt to persuade Rama by further conversation.
+
+## 7.1893
+
+### Meaning
+
+If you stand by my command, show me respect. Let Sita be taken away from here today. Carry out my order.
+
+### Explanation
+
+Rama says “today” here after specifying “tomorrow at dawn” in his earlier instruction. The journey begins after the night has passed.
+
+## 7.1894
+
+### Meaning
+
+She told me before, ‘I should like to see the hermitages on the bank of the Ganga.’ Let this wish of hers be fulfilled.”
+
+### Explanation
+
+Rama invokes Sita’s request to visit the hermitages. Her stated wish was to spend even a single night there.
+
+## 7.1895
+
+### Meaning
+
+Having spoken, righteous Rama of Kakutstha’s line went inside, his face veiled in tears, surrounded by his brothers.
+
+### Explanation
+
+The narrator continues to call Rama dharmatma, one whose nature is righteous, as he withdraws after giving the order.
+
+## 7.1896
+
+### Meaning
+
+With grief fastened on his heart, he sighed like an elephant.
+
+### Explanation
+
+The short closing verse leaves only the sound of Rama’s heavy breathing.
+
+## 7.1897
+
+### Meaning
+
+When the night had passed, Lakshmana, downcast and with his mouth going dry, spoke to Sumantra.
+
+### Explanation
+
+Lakshmana now experiences the same dryness of mouth that marked Rama’s address to his brothers.
+
+## 7.1898
+
+### Meaning
+
+“Charioteer, quickly harness the horses to the finest chariot. Prepare a well-cushioned seat for Sita with furnishings from the royal palace.
+
+### Explanation
+
+Lakshmana attends particularly to Sita’s comfort on the journey. The words “from the royal palace” indicate where the seat or its covering is to come from.
+
+## 7.1899
+
+### Meaning
+
+By the king’s order I must take Sita to the hermitage of the great sages of holy deeds. Bring the chariot quickly.”
+
+### Explanation
+
+Lakshmana tells Sumantra the destination and invokes the king’s authority. The unusual श्रीघ्रम् is understood as शीघ्रम्, “quickly”.
+
+## 7.1900
+
+### Meaning
+
+“So be it,” said Sumantra. He harnessed splendid horses to a magnificent chariot and lined it with comfortable bedding.
+
+### Explanation
+
+The description of the prepared chariot continues into the next verse, where Sumantra brings it to the prince.
+
+## 7.1901
+
+### Meaning
+
+He brought it to Lakshmana, who brings honour to his friends, and said, “My lord, the chariot is here. Let what must be done be done.”
+
+### Explanation
+
+The words for Sumitra’s son and for friends echo one another in the Sanskrit. Sumantra leaves the next step to Lakshmana.
+
+## 7.1902
+
+### Meaning
+
+At these words from Sumantra, Lakshmana, a bull among men, entered the palace, approached Sita and spoke.
+
+### Explanation
+
+Once the chariot is ready, Lakshmana goes in person to tell Sita of the journey.
+
+## 7.1903
+
+### Meaning
+
+“I understand that you asked our lord the king for a boon. The king gave his promise, and I have received his orders concerning the hermitage.
+
+### Explanation
+
+Lakshmana connects the command he has received with Rama’s earlier promise to Sita.
+
+## 7.1904
+
+### Meaning
+
+My queen, princess of Videha, by our king’s command I must take you away at once to the lovely hermitages of the seers on the bank of the Ganga, in the forest frequented by sages.”
+
+### Explanation
+
+The text here has गङ्गीतीरे for the bank of the Ganga. Lakshmana describes the outward journey and says nothing about a return.
+
+## 7.1905
+
+### Meaning
+
+When noble Lakshmana addressed her in this way, Sita felt incomparable joy and gladly agreed to go.
+
+### Explanation
+
+Sita understands the journey as the fulfilment of her wish to visit the hermitages.
+
+## 7.1906
+
+### Meaning
+
+Taking costly clothes and jewels of various kinds, the princess of Videha began to prepare for the journey.
+
+### Explanation
+
+Sita’s next words explain why she takes valuables with her on a visit to forest ascetics.
+
+## 7.1907
+
+### Meaning
+
+“I shall give these ornaments, these precious garments and valuables of many kinds to the wives of the sages.”
+
+### Explanation
+
+Sita names the sages’ wives as the recipients of her gifts. The compressed ending of दास्याम्याभरणान्हम् is read as “I shall give ornaments”.
+
+## 7.1908
+
+### Meaning
+
+“Very well,” said Sumitra’s son. He helped the princess of Mithila into the chariot and set out with swift horses, keeping Rama’s order in mind.
+
+### Explanation
+
+While Sita is thinking of her gifts, Lakshmana’s thoughts remain fixed on the command he has received.
+
+## 7.1909
+
+### Meaning
+
+Then Sita said to Lakshmana, bringer of prosperity, “Delight of Raghu, I see many evil omens.
+
+### Explanation
+
+The epithet describing Lakshmana as one who increases good fortune stands beside Sita’s first report of ill fortune.
+
+## 7.1910
+
+### Meaning
+
+My eye is twitching today, my limbs are trembling and my heart feels uneasy, son of Sumitra.
+
+### Explanation
+
+Sita names three bodily signs of alarm. She gives no indication of which eye is twitching.
+
+## 7.1911
+
+### Meaning
+
+I am terribly anxious and cannot steady myself. Wide-eyed one, the whole earth looks empty to me.
+
+### Explanation
+
+The last sign extends beyond Sita’s body to the way the entire world appears to her.
+
+## 7.1912
+
+### Meaning
+
+Hero, so devoted to your brother, may all be well with that brother of yours and with every one of my mothers-in-law.
+
+### Explanation
+
+Sita’s immediate concern is for Rama and the queens at home. She again speaks of all her mothers-in-law without distinction.
+
+## 7.1913
+
+### Meaning
+
+May every living creature in the city and the countryside be well too.” With palms joined, Sita made this prayer to the gods.
+
+### Explanation
+
+The wish for the royal family’s safety widens into a prayer for every living being in the realm.
+
+## 7.1914
+
+### Meaning
+
+Hearing what she meant, Lakshmana bowed his head to the princess of Mithila. “All is well,” he said cheerfully, though his heart was withering.
+
+### Explanation
+
+The contrast between his cheerful response and his inward distress reveals how much he is keeping from Sita.
+
+## 7.1915
+
+### Meaning
+
+They spent the night at a hermitage on the bank of the Gomati. Rising again at dawn, Sumitra’s son spoke to the charioteer.
+
+### Explanation
+
+The first overnight halt is on the Gomati. The travellers have yet to reach the Ganga.
+
+## 7.1916
+
+### Meaning
+
+“Harness the chariot quickly. Today I shall bear the water of the Bhagirathi on my head as three-eyed Shiva did on the mountain.”
+
+### Explanation
+
+Bhagirathi is the Ganga. Lakshmana recalls the descent of the river, when Shiva received its waters on his head.
+
+## 7.1917
+
+### Meaning
+
+Using a rope, the charioteer harnessed four horses as swift as thought to the chariot. Joining his palms, he said to Sita, “Please climb aboard.”
+
+### Explanation
+
+The team is now specified as four horses. The simile measures their speed against the swiftness of a thought.
+
+## 7.1918
+
+### Meaning
+
+At the charioteer’s word Sita boarded that finest of chariots with Sumitra’s son and wise Sumantra.
+
+### Explanation
+
+The three travellers set out together again after their night at the hermitage.
+
+## 7.1919
+
+### Meaning
+
+Wide-eyed Sita reached the Ganga, destroyer of sin. They had travelled half a day when the waters of the Bhagirathi came into view.
+
+### Explanation
+
+The two names refer to the same river. The second half of the verse leads into Lakshmana’s reaction at the sight of it.
+
+## 7.1920
+
+### Meaning
+
+At the sight, grief-stricken Lakshmana broke into loud weeping.
+
+### Explanation
+
+The brief verse interrupts the account of the journey with the first open outburst of Lakshmana’s grief.
+
+## 7.1921
+
+### Meaning
+
+Deeply concerned to see Lakshmana in distress, Sita, who knew dharma, said, “Why are you weeping like this?
+
+### Explanation
+
+The reading परमायत्ता suggests how completely Sita’s attention is drawn to Lakshmana. His tears still have no explanation for her.
+
+## 7.1922
+
+### Meaning
+
+We have reached the bank of the Jahnavi, something I have wanted for so long. Why sadden me at a time for joy, Lakshmana?
+
+### Explanation
+
+Jahnavi is another name for the Ganga. The river that brings Lakshmana to tears is the place Sita has been longing to see.
+
+## 7.1923
+
+### Meaning
+
+Bull among men, you are always at Rama’s side. Can it be that two nights away from him have plunged you into grief?
+
+### Explanation
+
+Sita guesses that Lakshmana is homesick for Rama. Her reference to two nights may include the night she expects to spend across the river.
+
+## 7.1924
+
+### Meaning
+
+Rama is dearer than life to me too, Lakshmana, yet I do not grieve like this. Do not be so childish.
+
+### Explanation
+
+Sita measures Lakshmana’s supposed grief at separation from Rama against her own and rebukes him.
+
+## 7.1925
+
+### Meaning
+
+Take me across the Ganga and show me the ascetics. Then I shall give the sages garments and ornaments.
+
+### Explanation
+
+The irregular वांसास्याभरणानि is understood from the earlier list of gifts as वासांसि आभरणानि, “garments and ornaments”.
+
+## 7.1926
+
+### Meaning
+
+When we have paid the great sages the respect due to them and spent one night there, we shall go back to the city.
+
+### Explanation
+
+Sita confidently includes Lakshmana and herself in the return journey. Her plan still allows just one night at the retreat.
+
+## 7.1927
+
+### Meaning
+
+My heart too is impatient to see Rama, foremost of those who give delight, with his lotus-petal eyes, his lion’s chest and his slender waist.”
+
+### Explanation
+
+Sita ends her attempt to console Lakshmana with a vivid picture of the husband she expects to see again so soon.
+
+## 7.1928
+
+### Meaning
+
+Hearing her words, Lakshmana, slayer of enemy heroes, wiped his beautiful eyes and called the boatmen.
+
+### Explanation
+
+Lakshmana can answer Sita’s request for a crossing even though he has yet to answer her question about his tears.
+
+## 7.1929
+
+### Meaning
+
+With joined palms the boatmen said, “Here is the boat, all ready.”
+
+### Explanation
+
+The boatmen’s gesture of respect repeats the charioteer’s when he invited Sita to board the chariot.
+
+## 7.1930
+
+### Meaning
+
+Intent on crossing the Ganga, Lakshmana boarded a fine boat. With his mind collected he took Sita across the river.
+
+### Explanation
+
+The end of the sarga gives the crossing in brief. The next sarga returns to the moment of embarkation.
+
+## 7.1931
+
+### Meaning
+
+Then Rama’s younger brother helped Sita aboard first and climbed into the spacious, fully equipped boat of the Nishadas.
+
+### Explanation
+
+The narrative returns to the departure to specify whose boat it was and how Lakshmana made sure Sita boarded first.
+
+## 7.1932
+
+### Meaning
+
+Tormented by grief, Lakshmana told Sumantra, “Stay here with the chariot,” and said to the boatman, “Set off.”
+
+### Explanation
+
+Sumantra remains on the near bank with the chariot. He will be waiting there for Lakshmana’s return.
+
+## 7.1933
+
+### Meaning
+
+On reaching the bank of the Bhagirathi, Lakshmana, his face bathed in tears, joined his palms and addressed Sita.
+
+### Explanation
+
+Only after crossing the river does Lakshmana begin to tell Sita why he has been weeping.
+
+## 7.1934
+
+### Meaning
+
+“A great shaft has pierced my heart, princess of Videha, for my wise elder brother has made me a target of the world’s reproach in this affair.
+
+### Explanation
+
+The shaft is the pain of having to carry out the order. Lakshmana expects the world to hold him answerable for his part in it.
+
+## 7.1935
+
+### Meaning
+
+Better for me to die today, or face whatever lies beyond death, than be charged with such a deed as the world condemns.
+
+### Explanation
+
+The wording repeats two terms for death, मरणम् and मृत्युः. The phrase that follows is taken to mean whatever may lie beyond it.
+
+## 7.1936
+
+### Meaning
+
+Be gracious, fair lady. Do not lay this sin at my door.” With palms joined Lakshmana fell to the ground.
+
+### Explanation
+
+Lakshmana asks Sita to spare him blame before he has told her what he has been ordered to do.
+
+## 7.1937
+
+### Meaning
+
+Seeing Lakshmana weep with joined palms and long for his own death, the princess of Mithila was deeply alarmed and spoke to him.
+
+### Explanation
+
+The wish for death makes Sita realise that the trouble is more serious than a brief separation from Rama.
+
+## 7.1938
+
+### Meaning
+
+“What is this? I do not understand. Tell me the truth, Lakshmana. I can see you are distressed. Is all well with the king?
+
+### Explanation
+
+Sita’s first question about anyone beyond the two of them concerns Rama’s safety.
+
+## 7.1939
+
+### Meaning
+
+I adjure you by the king. Tell me here to my face what has brought you to such anguish. I command you.”
+
+### Explanation
+
+शापितो ऽसि नरेन्द्रेण can also be heard as “you are bound by the king’s oath”. Here Sita invokes the king as she insists on a direct answer.
+
+## 7.1940
+
+### Meaning
+
+Pressed by Sita, dejected Lakshmana lowered his face and spoke these words in a voice thick with tears.
+
+### Explanation
+
+The lowered face recalls Rama’s posture when he called in his brothers. Lakshmana must now transmit the order he received.
+
+## 7.1941
+
+### Meaning
+
+“Daughter of Janaka, in the midst of his assembly Rama heard of the terrible slander going round the city and countryside on your account. In anguish of heart he told me of it and went inside.
+
+### Explanation
+
+The short form मा is taken as “me” with “having informed”. Lakshmana identifies the source of the report without yet repeating its contents.
+
+## 7.1942
+
+### Meaning
+
+My queen, I cannot repeat in your presence the words the king took to heart and then put behind him in indignation.
+
+### Explanation
+
+The last clause is grammatically uneven. The image of putting something behind one is clear, though the singular कृतः leaves its precise reference uncertain.
+
+## 7.1943
+
+### Meaning
+
+In my presence the king renounced you, blameless though you are, for fear of the townspeople’s censure. My queen, do not take it otherwise.
+
+### Explanation
+
+Lakshmana explicitly affirms Sita’s innocence and gives fear of public criticism as the king’s motive.
+
+## 7.1944
+
+### Meaning
+
+Having received the king’s command, I must leave you near the hermitages. I understand that this was the visit you longed for in pregnancy.
+
+### Explanation
+
+Dauhrida refers specifically to a pregnant woman’s longing. Lakshmana has just distinguished the visit she wished for from the abandonment he must carry out.
+
+## 7.1945
+
+### Meaning
+
+Here on the bank of the Jahnavi is that sacred and lovely forest retreat of the Brahmarshis. Do not despair, gracious lady.
+
+### Explanation
+
+Lakshmana turns Sita’s attention to the nearby retreat and to the order of sages who live there.
+
+## 7.1946
+
+### Meaning
+
+Valmiki, the greatly renowned Brahmin, foremost among sages, was a dear and most intimate friend of my father, King Dasharatha.
+
+### Explanation
+
+Lakshmana offers a personal reason to trust the sage by recalling Valmiki’s friendship with the princes’ father.
+
+## 7.1947
+
+### Meaning
+
+Take shelter at the feet of that great soul, daughter of Janaka, and live at ease, single-minded in your observance of fasts.
+
+### Explanation
+
+The image of shade at a teacher’s feet conveys the protection Lakshmana expects Valmiki to afford Sita.
+
+## 7.1948
+
+### Meaning
+
+Hold fast to your vow of fidelity to your husband and keep Rama always in your heart. By doing so, my queen, you will attain the highest good.”
+
+### Explanation
+
+Lakshmana ends by urging Sita to maintain her duties as a devoted wife even after Rama has renounced her.
+
+## 7.1949
+
+### Meaning
+
+When Janaka’s daughter Sita heard Lakshmana’s terrible words, she sank into utter despair and fell to the ground.
+
+### Explanation
+
+Lakshmana had fallen at Sita’s feet before delivering his message. Now the force of the news makes Sita herself collapse.
+
+## 7.1950
+
+### Meaning
+
+For a moment Janaka’s daughter seemed to lose consciousness. Her eyes clouded with tears, she spoke to Lakshmana in a desolate voice.
+
+### Explanation
+
+The word इव, “as if”, qualifies the account of the brief swoon. Sita is soon able to speak.
+
+## 7.1951
+
+### Meaning
+
+“Surely, Lakshmana, the Creator fashioned this body of mine for sorrow. See how I stand revealed today as the very embodiment of grief.
+
+### Explanation
+
+Sita first speaks of the body the Creator gave her and then of sorrow itself taking bodily form in her.
+
+## 7.1952
+
+### Meaning
+
+What sin did I commit in the past? Whom did I separate from his wife, that the king should abandon me, a faithful wife pure in conduct?
+
+### Explanation
+
+Sita wonders whether she once inflicted the separation she now suffers. She expressly affirms the purity of her conduct.
+
+## 7.1953
+
+### Meaning
+
+In the past, son of Sumitra, even when I willingly lived in a hermitage following in Rama’s footsteps, I was beset by hardship.
+
+### Explanation
+
+The Sanskrit leaves the first-person statement elliptical. Sita recalls that forest life was hard even when she shared it with Rama.
+
+## 7.1954
+
+### Meaning
+
+How then, gentle one, am I to live alone in a hermitage? Overwhelmed by sorrow, whom shall I tell of my pain?
+
+### Explanation
+
+Sita’s fear is the solitude of a second stay in the forest. She asks who will be there to hear her.
+
+## 7.1955
+
+### Meaning
+
+What shall I say among the sages? What good have I done? For what reason has noble Rama abandoned me?
+
+### Explanation
+
+The question containing सत्कृतम्, “well done”, is unusually terse. Sita is trying to imagine how she can account for her abandonment before the sages.
+
+## 7.1956
+
+### Meaning
+
+I cannot give up my life in the waters of the Jahnavi this very day, son of Sumitra. My husband’s royal line would suffer loss.
+
+### Explanation
+
+Sita is carrying Rama’s child. Her concern for the continuation of his dynasty holds her back.
+
+## 7.1957
+
+### Meaning
+
+Do as you have been commanded, son of Sumitra. Leave me to my share of sorrow. Abide by the king’s order and listen to what I have to say.
+
+### Explanation
+
+Sita releases Lakshmana to carry out Rama’s order and gives him a message of her own to take back.
+
+## 7.1958
+
+### Meaning
+
+Raise your joined hands and bow your head at the feet of all my mothers-in-law without distinction. Convey my greetings to the king.
+
+### Explanation
+
+Sita entrusts Lakshmana with the same gesture of reverence towards all the queens that she performed herself in the palace.
+
+## 7.1959
+
+### Meaning
+
+Bow your head and give my greetings to every one of them, Lakshmana. Say also to the king, so attentive to his duties,
+
+### Explanation
+
+The instructions about the queens continue from the preceding verse. Sita now dictates the words Lakshmana is to repeat to Rama.
+
+## 7.1960
+
+### Meaning
+
+‘Rama, you know in truth that Sita is pure, utterly devoted to you and always intent on your welfare.
+
+### Explanation
+
+Sita begins her message by speaking of herself by name and appealing to what Rama already knows.
+
+## 7.1961
+
+### Meaning
+
+Hero, you have abandoned me for fear of disgrace among the people. Any reproach that might fall on you through their slander I must avert, for you are my highest refuge.’
+
+### Explanation
+
+Sita names the motive for Rama’s decision and says that she herself must shield him from the blame arising from the rumours.
+
+## 7.1962
+
+### Meaning
+
+Give the king, so firmly grounded in dharma, this counsel too. ‘Always treat the citizens as you would your own brothers.
+
+### Explanation
+
+The message turns from Sita’s innocence to the conduct of a king. The irregular धमेण is understood here as धर्मेण.
+
+## 7.1963
+
+### Meaning
+
+That is your highest duty. From it comes unsurpassed renown.
+
+### Explanation
+
+In Sita’s account the king’s good name follows from treating his subjects as his brothers.
+
+## 7.1964
+
+### Meaning
+
+King, let the people of the city have what is rightfully theirs. Bull among men, I grieve less for my own body
+
+### Explanation
+
+The opening relative clause leaves its conclusion implicit. It is read here as a wish for the citizens to receive their due. The comparison continues in the next verse.
+
+## 7.1965
+
+### Meaning
+
+than for the censure of the citizens, delight of Raghu. For a woman, her husband is her god, her husband her kinsman, her husband her teacher.
+
+### Explanation
+
+The three repetitions of “husband” give equal emphasis to the religious, familial and guiding roles Sita attributes to him.
+
+## 7.1966
+
+### Meaning
+
+Therefore, above all else, she must do what pleases her husband, even at the cost of her life.’ Give Rama, my support, this message from me. Now look at me before you go and see that my monthly time has passed.”
+
+### Explanation
+
+Sita asks Lakshmana to take note of her pregnancy before he leaves. The expression ऋतुकालातिवर्तिनीम् refers to the passing of the expected time for menstruation.
+
+## 7.1967
+
+### Meaning
+
+As Sita spoke, despondent Lakshmana bowed his head to the ground and could not speak.
+
+### Explanation
+
+The gesture directs Lakshmana’s eyes to the earth at the very moment Sita has asked him to look at her.
+
+## 7.1968
+
+### Meaning
+
+Still weeping aloud, he walked round her with his right side towards her. After a moment’s thought he said, “What are you asking of me, fair lady?
+
+### Explanation
+
+Walking clockwise round Sita is an act of reverence. Lakshmana’s question concerns her final request.
+
+## 7.1969
+
+### Meaning
+
+I have never looked at your figure before. I have seen only your feet, blameless lady. How can I look at you here in the forest without Rama beside you?”
+
+### Explanation
+
+Lakshmana explains the restraint he has always observed towards his elder brother’s wife. His answer makes clear why he cannot inspect her pregnancy.
+
+## 7.1970
+
+### Meaning
+
+With these words he bowed to her and boarded the boat again. Once aboard, he urged the boatman on.
+
+### Explanation
+
+The repetition of boarding marks the moment Lakshmana leaves Sita to make the return crossing.
+
+## 7.1971
+
+### Meaning
+
+He reached the northern bank and, weighed down with grief, seemed dazed by sorrow as he climbed quickly into the chariot.
+
+### Explanation
+
+The direction identifies the northern shore as the one where the chariot has been waiting.
+
+## 7.1972
+
+### Meaning
+
+Again and again Lakshmana turned to look back at Sita moving about on the opposite bank like one without a protector. Then he set off.
+
+### Explanation
+
+The distance now separating them lets Lakshmana see how alone Sita is on the riverbank.
+
+## 7.1973
+
+### Meaning
+
+Seeing the chariot far away, Sita anxiously looked again and again for Lakshmana, and grief took possession of her.
+
+### Explanation
+
+As Lakshmana repeatedly looks back, Sita repeatedly looks after him. The two verses describe the parting from opposite banks.
+
+## 7.1974
+
+### Meaning
+
+Bowed beneath the weight of sorrow, that renowned and faithful wife, whose wealth was her honour, could see no sign of her lord. Abandoned to grief, she wept aloud in the forest echoing with the calls of peacocks.
+
+### Explanation
+
+The pairs “renowned” and “rich in honour”, “weight of sorrow” and “abandoned to grief” frame the sound of Sita’s cries among the birds.
+
+## 7.1975
+
+### Meaning
+
+The young sons of the sages saw Sita weeping there and ran to where the venerable Valmiki, a sage of powerful intellect, was staying.
+
+### Explanation
+
+The first people to come upon Sita are children from the nearby hermitage. They immediately seek out Valmiki.
+
+## 7.1976
+
+### Meaning
+
+The boys bowed at the great seer’s feet and told him all they had heard of her weeping.
+
+### Explanation
+
+The children begin with the sound that has filled the forest, then describe the woman they have seen.
+
+## 7.1977
+
+### Meaning
+
+“Venerable sir, we have never seen her before. She must be the wife of some great man. She is like the goddess Shri, yet she cries out in bewilderment, her face contorted.
+
+### Explanation
+
+The children try to place the stranger by her appearance. The comparison with the goddess of splendour conveys how striking she looks even in grief.
+
+## 7.1978
+
+### Meaning
+
+Please come and see her, venerable sir. She looks like a goddess fallen from the sky. On the riverbank, sir, is a woman of exceptional beauty in distress.
+
+### Explanation
+
+The repeated address to the sage conveys the boys’ urgency. They still have no name for the woman.
+
+## 7.1979
+
+### Meaning
+
+We saw her weeping bitterly, utterly given over to grief. She deserves neither pain nor sorrow, yet she is alone and wretched like one without a protector.
+
+### Explanation
+
+Their description of Sita as apparently without protection repeats the image of her on the bank as Lakshmana left.
+
+## 7.1980
+
+### Meaning
+
+We do not think she is human. Let her be received with honour. She is close to the hermitage and has come to you for refuge.
+
+### Explanation
+
+The children take Sita’s presence near their hermitage as an appeal to Valmiki for protection.
+
+## 7.1981
+
+### Meaning
+
+This virtuous woman seeks a protector. Venerable sir, you must protect her.” Hearing their words, the sage who knew dharma made up his mind. Gifted with sight gained through austerity, he ran to where Sita was.
+
+### Explanation
+
+The boys can only guess at Sita’s identity. Valmiki possesses a power of sight that the poem attributes to his practice of austerity.
+
+## 7.1982
+
+### Meaning
+
+His disciples came up to the wise sage as he set out. Valmiki went a little way on foot towards the spot.
+
+### Explanation
+
+The opening clause about the disciples breaks off after a participle. The translation takes them to have approached Valmiki as he started out.
+
+## 7.1983
+
+### Meaning
+
+Taking a fine offering of welcome, he came to the bank of the Jahnavi. There he saw Sita, Rama’s beloved wife, looking like one with no protector.
+
+### Explanation
+
+Valmiki has brought an arghya, the offering made to an honoured guest, even before he speaks to Sita.
+
+## 7.1984
+
+### Meaning
+
+To Sita, bowed down beneath the burden of grief, Valmiki, foremost of sages, spoke sweetly, as if his radiance itself were bringing her relief.
+
+### Explanation
+
+The verse credits the sage’s presence as well as his words with the power to comfort her.
+
+## 7.1985
+
+### Meaning
+
+“You are Dasharatha’s daughter-in-law, Rama’s beloved queen and King Janaka’s daughter. Welcome, faithful wife.
+
+### Explanation
+
+Without asking Sita her name, Valmiki identifies her by three family ties and welcomes her as a wife true to her husband.
+
+## 7.1986
+
+### Meaning
+
+Through my concentration on dharma I knew you were coming. In my heart I discerned the whole reason for it.
+
+### Explanation
+
+Valmiki explains why he needs no account from Sita of the events that brought her here.
+
+## 7.1987
+
+### Meaning
+
+Noble lady, I know the truth about you. Indeed, everything that happens in the three worlds is known to me.
+
+### Explanation
+
+The sage expands his claim from knowledge of Sita’s circumstances to knowledge embracing the three worlds.
+
+## 7.1988
+
+### Meaning
+
+Sita, by the sight I have gained through austerity I know you are innocent. Be at ease, princess of Videha. You are in my care now.
+
+### Explanation
+
+Valmiki’s assurance of protection follows his own unqualified declaration of Sita’s innocence.
+
+## 7.1989
+
+### Meaning
+
+Near my hermitage live women devoted to austerities. My child, they will always look after you as they would a child of their own.
+
+### Explanation
+
+The affectionate address vatse is echoed by vatsam, the child whose care provides the comparison.
+
+## 7.1990
+
+### Meaning
+
+Accept this offering of welcome. Be at ease and free of anxiety, as if you had come home to your own house. Do not despair.”
+
+### Explanation
+
+The offering is the one Valmiki brought to the riverbank. The spelling अर्ध्यम् here is understood as अर्घ्यम् in light of that earlier mention.
+
+## 7.1991
+
+### Meaning
+
+Hearing the sage’s most extraordinary words, Sita bowed her head at his feet and, joining her palms, said, “So be it.”
+
+### Explanation
+
+Sita accepts the shelter Valmiki offers with a brief response and a gesture of reverence.
+
+## 7.1992
+
+### Meaning
+
+As the sage set out, Sita followed behind him with her palms joined.
+
+### Explanation
+
+The short verse carries Sita away from the riverbank under Valmiki’s protection.
+
+## 7.1993
+
+### Meaning
+
+When the sages’ wives saw Valmiki approaching with Sita, they came forward joyfully and spoke to him.
+
+### Explanation
+
+The women who receive Sita are introduced here as the wives of the sages, the very people for whom she had brought gifts.
+
+## 7.1994
+
+### Meaning
+
+“Welcome, foremost of sages. It is a long time since you came here. We all salute you. Tell us what we can do.”
+
+### Explanation
+
+The women greet Valmiki as a visitor to their part of the settlement and offer their collective service.
+
+## 7.1995
+
+### Meaning
+
+Hearing them, Valmiki said, “This is Sita, wife of wise Rama. She has come to us.
+
+### Explanation
+
+Valmiki makes the introduction himself, sparing Sita the explanation she feared having to give the sages.
+
+## 7.1996
+
+### Meaning
+
+She is Dasharatha’s daughter-in-law and Janaka’s daughter, a faithful wife. Her husband has abandoned her though she is innocent. I must protect her always.
+
+### Explanation
+
+Valmiki affirms both the fact of the abandonment and Sita’s freedom from blame before those who will care for her.
+
+## 7.1997
+
+### Meaning
+
+Ladies, look upon her with the deepest affection. Out of respect for me and at my request, give her particular honour.”
+
+### Explanation
+
+The supplied text marks भवन्त्यः with a question mark. The feminine plural fits Valmiki’s respectful address to the assembled women.
+
+## 7.1998
+
+### Meaning
+
+Having repeatedly commended Sita to their care, the renowned sage of great austerities returned to his own hermitage surrounded by his disciples.
+
+### Explanation
+
+Valmiki leaves Sita in the women’s care while retaining the responsibility for her protection that he has just declared.
+
+## 7.1999
+
+### Meaning
+
+Even after seeing Sita of Mithila ushered into the hermitage, downcast Lakshmana suffered terrible anguish.
+
+### Explanation
+
+The account returns to Lakshmana. It credits him with seeing Sita enter the hermitage, although the preceding sarga had already described his departure.
+
+## 7.2000
+
+### Meaning
+
+Radiant Lakshmana said to Sumantra, his charioteer and counsellor, “Charioteer, see the pain that Sita’s anguish brings Rama.
+
+### Explanation
+
+Lakshmana turns to a man whose role includes giving counsel. His first concern is the suffering Sita’s distress will cause Rama.
+
+## 7.2001
+
+### Meaning
+
+Now that Rama has given up his wife, Janaka’s daughter, whose conduct is pure, what could be more painful for him than this?
+
+### Explanation
+
+Lakshmana has affirmed Sita’s innocence to her face and repeats that judgement in speaking privately to Sumantra.
+
+## 7.2002
+
+### Meaning
+
+Charioteer, to me it is plain that fate has made Rama live apart from Sita. Fate is always hard to escape.
+
+### Explanation
+
+The words विना भवम् describe living without someone. Lakshmana sees fate at work in the separation of the couple.
+
+## 7.2003
+
+### Meaning
+
+In his anger Rama could slay the gods and gandharvas, the asuras and rakshasas together. Yet even he must follow the course of fate.
+
+### Explanation
+
+The power to defeat whole orders of beings in battle gives Rama no exemption from fate.
+
+## 7.2004
+
+### Meaning
+
+Long ago, at his father’s bidding, Rama lived nine years and five more in the vast and lonely Dandaka forest.
+
+### Explanation
+
+Lakshmana counts the fourteen years in two groups. The memory of that exile supplies the measure for his next comparison.
+
+## 7.2005
+
+### Meaning
+
+To banish Sita in turn on hearing the citizens’ words seems to me more painful still, and cruel.
+
+### Explanation
+
+The judgement “cruel” belongs to Lakshmana as he weighs Sita’s banishment against Rama’s earlier exile.
+
+## 7.2006
+
+### Meaning
+
+Charioteer, what grounds in dharma can the citizens with their base talk find for this deed against Sita that destroys one’s good name?”
+
+### Explanation
+
+Lakshmana challenges the citizens to justify what has been done to Sita. The expression यशोहरे leaves open whose honour the deed destroys.
+
+## 7.2007
+
+### Meaning
+
+Hearing all these varied words from Lakshmana, wise Sumantra respectfully replied.
+
+### Explanation
+
+Lakshmana has asked about the justice of the act. Sumantra’s answer will take up his earlier thought about fate.
+
+## 7.2008
+
+### Meaning
+
+“Son of Sumitra, do not torment yourself over Sita. Lakshmana, Brahmins foresaw this long ago in your father’s presence.
+
+### Explanation
+
+Sumantra locates the prediction in the reign of Dasharatha, before the events Lakshmana has just witnessed.
+
+## 7.2009
+
+### Meaning
+
+Rama’s lot will certainly be one of much sorrow, though he will have his share of happiness too. The mighty-armed prince will surely suffer separation from those dear to him.
+
+### Explanation
+
+Sumantra gives the substance of the prediction in the future tense in which it was made.
+
+## 7.2010
+
+### Meaning
+
+In the course of many years that great and righteous man will forsake you, Sita, and both Shatrughna and Bharata.
+
+### Explanation
+
+The prediction extends beyond Sita to all three brothers, including the one now listening to Sumantra.
+
+## 7.2011
+
+### Meaning
+
+Son of Sumitra, your king declared that I must not tell you or Bharata what Durvasa said.
+
+### Explanation
+
+Sumantra identifies the seer who made the prediction and recalls Dasharatha’s restriction on passing it on.
+
+## 7.2012
+
+### Meaning
+
+Bull among men, Vasishtha and other eminent men were there when the sage spoke, and I was there too.
+
+### Explanation
+
+Sumantra can give a first-hand account. He explicitly includes himself among those who heard the sage.
+
+## 7.2013
+
+### Meaning
+
+On hearing the sage, that bull among men said to me, ‘Charioteer, you must never repeat this anywhere in the presence of others.’
+
+### Explanation
+
+Sumantra quotes Dasharatha’s warning against making the prophecy public.
+
+## 7.2014
+
+### Meaning
+
+Gentle one, I have kept the words of that guardian of the world firmly in mind. I hold that I must never make them false.
+
+### Explanation
+
+To make the king’s words false would be to let his injunction fail through disobedience.
+
+## 7.2015
+
+### Meaning
+
+By rights, gentle one, I should say none of this in your presence. Yet if you wish to hear it, delight of Raghu, listen.
+
+### Explanation
+
+Sumantra openly acknowledges that the restriction extends to Lakshmana himself before offering to tell him.
+
+## 7.2016
+
+### Meaning
+
+Though the king let me hear this in confidence long ago, I shall tell you all the same. Fate is hard to escape.
+
+### Explanation
+
+Sumantra repeats Lakshmana’s own words about the difficulty of escaping fate as he decides to reveal the secret.
+
+## 7.2017
+
+### Meaning
+
+It is through fate that such grief-laden suffering has come to pass. You must not speak of this to Bharata or in Shatrughna’s presence.”
+
+### Explanation
+
+Sumantra places a new obligation of silence on Lakshmana, naming the two brothers from whom the account is to be kept.
+
+## 7.2018
+
+### Meaning
+
+Hearing the weighty words of Sumantra, so deep in meaning, Sumitra’s son said to the charioteer, “Tell me the truth.”
+
+### Explanation
+
+Lakshmana’s response gives Sumantra the assurance he wanted that the prince wishes to hear the full account.
+
+## 7.2019
+
+### Meaning
+
+Thus urged by noble Lakshmana, the charioteer began to repeat the words the sage had spoken.
+
+### Explanation
+
+Sumantra’s account goes back to the occasion on which he heard Durvasa speak to Dasharatha.
+
+## 7.2020
+
+### Meaning
+
+“Long ago a great sage named Durvasa, son of Atri, passed the rainy season at Vasishtha’s sacred hermitage.
+
+### Explanation
+
+The seasonal stay explains why Durvasa was present when the king went to visit his own priest.
+
+## 7.2021
+
+### Meaning
+
+Your father, a man of great splendour and renown, went to that hermitage wishing to see his noble priest.
+
+### Explanation
+
+The priest is Vasishtha. The irregular verb in दिदृक्षुरगमस्त्वयम् is understood from the context as “he went”.
+
+## 7.2022
+
+### Meaning
+
+He saw the great sage Durvasa seated on Vasishtha’s left. Like the sun, Durvasa seemed to blaze with his own radiance.
+
+### Explanation
+
+The description locates Durvasa beside the priest whom Dasharatha had come to see.
+
+## 7.2023
+
+### Meaning
+
+Humbly the king saluted the two sages, foremost of ascetics. Both honoured him with words of welcome and a seat.
+
+### Explanation
+
+The king first pays his respects to the ascetics, who in turn receive him as their guest.
+
+## 7.2024
+
+### Meaning
+
+They offered water for his feet, fruit and roots, and he stayed with the sages.
+
+### Explanation
+
+The short verse completes the list of ways in which the two ascetics welcomed the king.
+
+## 7.2025
+
+### Meaning
+
+As they sat there with the sun high at midday, the great seers told one delightful story after another.
+
+### Explanation
+
+The repeated ताः ताः conveys the succession of different stories that occupied the company.
+
+## 7.2026
+
+### Meaning
+
+In the course of one story, the king raised his joined palms and addressed the noble son of Atri, whose wealth was his austerity.
+
+### Explanation
+
+Although the king came to visit Vasishtha, he puts the question about his dynasty to Durvasa.
+
+## 7.2027
+
+### Meaning
+
+‘Venerable sir, how far will my line extend? How long will my Rama live, and what will be the lifespans of my other sons?
+
+### Explanation
+
+Dasharatha asks about the endurance of the family as a whole and then about the lives of individual sons.
+
+## 7.2028
+
+### Meaning
+
+And whatever sons Rama may have, how long will they live? Kindly tell me, venerable sir, the course my dynasty will take.’
+
+### Explanation
+
+The king’s question extends to a generation yet to be born. The reading बूहि is understood as the imperative ब्रूहि, “tell”.
+
+## 7.2029
+
+### Meaning
+
+When the immensely radiant Durvasa heard King Dasharatha’s words, he began to answer.
+
+### Explanation
+
+Sumantra now gives Durvasa’s answer, which begins well before the birth of Dasharatha’s sons.
+
+## 7.2030
+
+### Meaning
+
+‘Listen, king, to what happened long ago. In the war between the gods and the asuras, the Daityas, threatened by the gods, sought refuge with Bhrigu’s wife.
+
+### Explanation
+
+The Daityas are the party seeking protection. The decision of Bhrigu’s wife to give them shelter sets the events of the prophecy in motion.
+
+## 7.2031
+
+### Meaning
+
+She pledged them safety, and they lived there free from fear.
+
+### Explanation
+
+The repeated word abhaya denotes first the promise of protection and then the absence of fear that follows from it.
+
+## 7.2032
+
+### Meaning
+
+When the lord of the gods saw that she had taken them under her protection, he grew angry and cut off the head of Bhrigu’s wife with his sharp-edged discus.
+
+### Explanation
+
+The next verse identifies the wielder of the discus here as Vishnu.
+
+## 7.2033
+
+### Meaning
+
+Seeing his wife slain, Bhrigu, upholder of his line, flared up in anger and at once cursed Vishnu, destroyer of the hosts of his enemies.
+
+### Explanation
+
+Bhrigu directs his curse at Vishnu himself in response to the killing of his wife.
+
+## 7.2034
+
+### Meaning
+
+“Janardana, in a fit of rage you killed my wife, who should never have been killed. For that you shall be born in the world of men.
+
+### Explanation
+
+Janardana is the name by which Bhrigu addresses Vishnu. The word अवध्याम् declares that his wife was someone Vishnu had no right to kill.
+
+## 7.2035
+
+### Meaning
+
+There you shall suffer separation from your wife for many years.”
+
+### Explanation
+
+The second part of the curse specifies what Vishnu must undergo during his human birth.
+
+## 7.2036
+
+### Meaning
+
+His mind shaken by the curse, he fell to reflecting within himself.
+
+### Explanation
+
+The verse supplies only the pronoun “he”. The next verse names Bhrigu as the one troubled by the curse, which favours taking him as the subject here.
+
+## 7.2037
+
+### Meaning
+
+Distressed by the curse, Bhrigu worshipped the god. Won over by his austerities, the god who loves his devotees spoke. He said that the curse must be accepted for the common good of the worlds.
+
+### Explanation
+
+Vishnu accepts the force of Bhrigu’s curse even after the sage has sought to propitiate him.
+
+## 7.2038
+
+### Meaning
+
+Best of kings, that radiant god, cursed in a former birth by Bhrigu, has come here to be your son.
+
+### Explanation
+
+Durvasa now tells Dasharatha that the human birth decreed by the curse has taken place in his own family.
+
+## 7.2039
+
+### Meaning
+
+Giver of honour, he is renowned as Rama in the three worlds. He will also experience the momentous consequence of Bhrigu’s curse.
+
+### Explanation
+
+Durvasa identifies Rama as Vishnu and connects the earlier prediction of a long separation with Rama’s life.
+
+## 7.2040
+
+### Meaning
+
+Rama will be lord of Ayodhya for a long time. Those who follow him will be happy and prosperous.
+
+### Explanation
+
+The prediction of private sorrow stands alongside an assurance of lasting good fortune for Rama’s followers.
+
+## 7.2041
+
+### Meaning
+
+After ruling for ten thousand years and another thousand, Rama will go to the world of Brahma.
+
+### Explanation
+
+“Ten thousand years” is followed by “ten hundred years”. Together they give a reign of eleven thousand years.
+
+## 7.2042
+
+### Meaning
+
+That king, so hard to conquer, will offer lavish horse sacrifices and on many occasions establish numerous royal lines.
+
+### Explanation
+
+The prophecy describes both the sacrifices Rama will sponsor and the dynasties he will establish during his reign.
+
+## 7.2043
+
+### Meaning
+
+Sita will bear Rama two sons. They will be born elsewhere, outside Ayodhya. This is true beyond doubt.
+
+### Explanation
+
+Durvasa gives the number of Rama’s sons in answer to Dasharatha’s question about their lives. The verse specifies only that the birth will take place away from the capital.
+
+## 7.2044
+
+### Meaning
+
+Then Rama will anoint both of Sita’s sons as kings.’
+
+### Explanation
+
+The verb for anointing denotes royal consecration. Durvasa’s quoted prediction ends with the succession of both sons.
+
+## 7.2045
+
+### Meaning
+
+He told the king the entire history of his line, past and yet to come. Having related it, the great sage of immense splendour fell silent.
+
+### Explanation
+
+Sumantra summarises the rest of the account of the dynasty without giving separate lifespans for each of the sons.
+
+## 7.2046
+
+### Meaning
+
+When the sage fell silent, King Dasharatha saluted both great souls and returned to that finest of cities.
+
+### Explanation
+
+The king takes leave of Durvasa and Vasishtha together, just as he saluted both when he arrived.
+
+## 7.2047
+
+### Meaning
+
+I heard those words spoken by the sage there long ago and laid them up in my heart. Things will turn out just as he said.
+
+### Explanation
+
+Sumantra returns to his own testimony and affirms that the prophecy he has kept in memory will be fulfilled.
+
+## 7.2048
+
+### Meaning
+
+Now that things have come to this, descendant of Raghu, you must not torment yourself over Sita or over Rama. Stand firm, best of men.”
+
+### Explanation
+
+Sumantra addresses Lakshmana by the same family name that also designates Rama in this verse. His counsel concerns both the abandoned wife and her husband.
+
+## 7.2049
+
+### Meaning
+
+When Lakshmana heard the charioteer’s marvellous account, he felt incomparable joy and exclaimed, “Wonderful, wonderful!”
+
+### Explanation
+
+The same exclamation marked Rama’s joy on seeing the sign of Sita’s pregnancy. Here it is Lakshmana’s response to the prophecy.
+
+## 7.2050
+
+### Meaning
+
+As the charioteer and Lakshmana talked together on the road, the sun set, and the two spent the night at Keshini.
+
+### Explanation
+
+The end of Sumantra’s account brings the narrative back to the return journey. Keshini is the name given here for the overnight halt.
+
+## 7.2051
+
+### Meaning
+
+After spending that night at Keshini, Lakshmana, delight of Raghu’s line, rose again at dawn and set out.
+
+### Explanation
+
+The journey resumes where Lakshmana and the charioteer stopped at sunset.
+
+## 7.2052
+
+### Meaning
+
+At midday the great chariot warrior entered Ayodhya, full of treasures and thronged with happy, well-fed people.
+
+### Explanation
+
+The sight of a prosperous city comes just before the account of Lakshmana’s own state of mind.
+
+## 7.2053
+
+### Meaning
+
+But Sumitra’s son, for all his great wisdom, fell into the deepest distress. “When I get there and approach Rama’s feet, what shall I say?”
+
+### Explanation
+
+Lakshmana frames the meeting with his elder brother as an approach to the feet of his king.
+
+## 7.2054
+
+### Meaning
+
+As he pondered this, Rama’s magnificent palace, bright as the moon, came into view ahead of him.
+
+### Explanation
+
+The palace appears while Lakshmana is still asking himself how he will speak.
+
+## 7.2055
+
+### Meaning
+
+At the palace gate he stepped down from his fine chariot and went in unhindered, his head bowed and his heart heavy.
+
+### Explanation
+
+There is no delay at the gate to give him more time to prepare.
+
+## 7.2056
+
+### Meaning
+
+He saw Rama sitting dejected on his high seat. Through eyes full of tears he saw his elder brother before him.
+
+### Explanation
+
+The verse twice describes the act of seeing. The man on the throne is also Lakshmana’s brother.
+
+## 7.2057
+
+### Meaning
+
+Sorrowful at heart, Lakshmana took hold of his feet. Then, with palms joined, he collected himself and spoke in a sad voice.
+
+### Explanation
+
+Taking the feet and joining the palms are successive gestures of respect.
+
+## 7.2058
+
+### Meaning
+
+“Putting your command first, my honoured brother, I left Janaka’s daughter on the bank of the Ganges, at the holy hermitage of Valmiki, just where you directed.
+
+### Explanation
+
+Lakshmana begins by saying whose command he carried out. Janaka’s daughter is Sita.
+
+## 7.2059
+
+### Meaning
+
+I left that illustrious woman of blameless conduct there at the edge of the hermitage and have come back, hero, to wait at your feet.
+
+### Explanation
+
+The first line returns to Sita and specifies how far he took her. The second gives the purpose of his return.
+
+## 7.2060
+
+### Meaning
+
+Do not grieve, tiger among men. Such is the course of time. Wise men of spirit like you do not grieve.
+
+### Explanation
+
+Lakshmana moves from reporting his mission to offering counsel.
+
+## 7.2061
+
+### Meaning
+
+All that is gathered ends in loss. Every rise ends in a fall. Meeting ends in parting and life ends in death.
+
+### Explanation
+
+Each of the four statements pairs something attained with the event that ends it.
+
+## 7.2062
+
+### Meaning
+
+So one should never be too attached to sons, wives, friends or wealth. Parting from them is certain.
+
+### Explanation
+
+Lakshmana draws a rule for conduct from the certainty of separation.
+
+## 7.2063
+
+### Meaning
+
+You can master yourself by your own strength and govern all the worlds by your mind alone, descendant of Kakutstha. How much more easily can you master your own grief!
+
+### Explanation
+
+The word for oneself follows a doubled vowel mark. The argument moves from ruling all the worlds to controlling a single grief.
+
+## 7.2064
+
+### Meaning
+
+Men like you, bulls among men, do not lose their way at such times. That reproach will come back to you, descendant of Raghu.
+
+### Explanation
+
+The warning about public reproach is picked up immediately in the next verse.
+
+## 7.2065
+
+### Meaning
+
+King, the very reproach you feared when you abandoned the princess of Mithila will certainly be heard in the city.
+
+### Explanation
+
+Lakshmana repeats the word for reproach on either side of the reference to Sita’s abandonment.
+
+## 7.2066
+
+### Meaning
+
+So, tiger among men, steady yourself with courage, give up this weakness of mind and do not torment yourself.”
+
+### Explanation
+
+The counsel ends with an appeal to the same courage Lakshmana invoked at the outset.
+
+## 7.2067
+
+### Meaning
+
+When great-hearted Lakshmana had spoken, Rama, devoted to his friends, replied to Sumitra’s son with the greatest affection.
+
+### Explanation
+
+The epithet for Rama emphasises affection for those close to him.
+
+## 7.2068
+
+### Meaning
+
+“It is just as you say, Lakshmana, best of men. Hero, it gives me satisfaction to have you instruct me in my duty.
+
+### Explanation
+
+The king accepts instruction from the younger brother who has just carried out his orders.
+
+## 7.2069
+
+### Meaning
+
+Relief has come, dear one, and my distress has passed. Your gracious words have comforted me, Lakshmana.”
+
+### Explanation
+
+Rama answers the appeal to put away distress by repeating Lakshmana’s own word for it.
+
+## 7.2070
+
+### Meaning
+
+Rama was delighted to hear those remarkable words of Lakshmana and spoke to him again.
+
+### Explanation
+
+Rama’s reply continues after the break between sargas.
+
+## 7.2071
+
+### Meaning
+
+“A kinsman like you is hard to find, especially at such a time, dear and wise Lakshmana. You follow the very workings of my mind.
+
+### Explanation
+
+The expression for following the mind conveys the brother’s ability to anticipate Rama’s wishes.
+
+## 7.2072
+
+### Meaning
+
+Now listen, bearer of auspicious marks, to what is in my heart. When you have heard it, do as I say.
+
+### Explanation
+
+Rama moves from acknowledging his brother’s sympathy to giving him a task.
+
+## 7.2073
+
+### Meaning
+
+For four days, dear son of Sumitra, I have left the business of the citizens unattended. It cuts me to the quick.
+
+### Explanation
+
+Rama measures his absence from public duties in days. The verb for cutting takes the vital parts of the body as its object.
+
+## 7.2074
+
+### Meaning
+
+Summon the representatives of the realm, the royal priest and the ministers. Call in the men and women who have business to bring before me, bull among men.
+
+### Explanation
+
+The summons extends from the officers of the kingdom to the people seeking a decision.
+
+## 7.2075
+
+### Meaning
+
+A king who fails to attend to his citizens’ affairs day by day falls into a terrible, closed-in hell. There is no doubt of it.
+
+### Explanation
+
+The requirement is daily. Rama has just counted four days in which he failed to meet it.
+
+## 7.2076
+
+### Meaning
+
+For we hear that long ago there lived a king of great renown named Nriga, a protector of the earth, devoted to Brahmins, truthful and pure.
+
+### Explanation
+
+Rama begins his warning with a king remembered for his virtues.
+
+## 7.2077
+
+### Meaning
+
+Once at Pushkara that king, a god among men, gave the gods on earth tens of millions of cows with their calves, all adorned with gold.
+
+### Explanation
+
+The “gods on earth” are the Brahmins who receive the gift. The number is in crores.
+
+## 7.2078
+
+### Meaning
+
+A cow with her calf had joined the herd and was touched for the gift, blameless one. She belonged to a poor Brahmin who tended the sacred fires and lived by gleaning.
+
+### Explanation
+
+The word for touching occurs again when the recipient describes the gift. Gleaning means gathering grain left in the fields.
+
+## 7.2079
+
+### Meaning
+
+Tormented by hunger, he searched here and there for his lost cow. For many long years he looked through all the kingdoms without finding her.
+
+### Explanation
+
+The one cow means a livelihood to the man searching for her.
+
+## 7.2080
+
+### Meaning
+
+At last he reached Kanakhala. There in a Brahmin’s home he saw his own milk cow, in good health, her calf grown old.
+
+### Explanation
+
+The age of the calf gives a measure of the years of searching.
+
+## 7.2081
+
+### Meaning
+
+He called her by her own name. ‘Come, Shabala!’ The cow heard his voice.
+
+### Explanation
+
+Shabala, a name that means “dappled,” is the call by which he tests whether she knows him.
+
+## 7.2082
+
+### Meaning
+
+Recognising the voice of the hungry Brahmin, the cow followed behind the man, who was radiant as fire, as he walked away.
+
+### Explanation
+
+Her response to the voice establishes the bond with her first owner.
+
+## 7.2083
+
+### Meaning
+
+The Brahmin who was keeping the cow hurried after her in turn. He caught up with the seer and at once said, ‘The cow is mine!
+
+### Explanation
+
+Now the second Brahmin follows the cow as she follows the first.
+
+## 7.2084
+
+### Meaning
+
+Nriga, lion among kings, touched her and gave her to me.’ A great dispute arose between those two learned Brahmins.
+
+### Explanation
+
+The claimant appeals to the act of transfer by the king himself.
+
+## 7.2085
+
+### Meaning
+
+Still disputing, they went to the giver. At the gate of the royal palace neither could obtain a ruling from Nriga.
+
+### Explanation
+
+Both claims lead back to the king who gave the cow away.
+
+## 7.2086
+
+### Meaning
+
+They waited through many days and nights and grew angry. At the height of their anger those two great men, foremost of the twice-born, spoke words of dreadful intent.
+
+### Explanation
+
+A double stop interrupts the entry before the description of their anger reaching its height.
+
+## 7.2087
+
+### Meaning
+
+‘Since you do not show yourself to settle the affairs of petitioners, you shall become a lizard hidden from the sight of every living being.
+
+### Explanation
+
+The curse makes the king’s refusal to be seen the condition of his new life.
+
+## 7.2088
+
+### Meaning
+
+For many thousands and many hundreds of years, a long time indeed, you shall live as a lizard in this pit.
+
+### Explanation
+
+The pit gives a place to the concealment just pronounced on the king.
+
+## 7.2089
+
+### Meaning
+
+Vishnu will be born in human form in this world, known as Vasudeva, a man who will increase the fame of the Yadus.
+
+### Explanation
+
+The divine name and the reference to the Yadus identify the future deliverer.
+
+## 7.2090
+
+### Meaning
+
+He will release you, king. You will be free of that curse. In time he will bring about your deliverance.
+
+### Explanation
+
+The second-person verb in the first line leaves the result to be understood from the promise of release.
+
+## 7.2091
+
+### Meaning
+
+When the age of Kali draws near, the two mighty ones, Nara and Narayana, will be born to lighten the burden.’
+
+### Explanation
+
+The curse ends with a prediction of the birth of both figures. The burden itself is left unnamed here.
+
+## 7.2092
+
+### Meaning
+
+Having pronounced this curse, the two Brahmins, their anger spent, gave the weak old cow to a Brahmin.
+
+### Explanation
+
+Both claimants give up the cow on which their dispute centred.
+
+## 7.2093
+
+### Meaning
+
+So that king endures the terrible curse.
+
+### Explanation
+
+The present tense brings the fate of Nriga into Rama’s account of his own duties.
+
+## 7.2094
+
+### Meaning
+
+The mistreatment of petitioners counts as a fault in kings. So let those who have business with me come at once for an audience.
+
+### Explanation
+
+The instruction to admit petitioners answers the image of the two men waiting at a closed palace gate.
+
+## 7.2095
+
+### Meaning
+
+A king does not lose the fruit of a duty well done. So go, son of Sumitra, and look out for anyone with a matter to bring before me.”
+
+### Explanation
+
+The Sanskrit ends with the person who has business at court. Lakshmana is to see who is waiting.
+
+## 7.2096
+
+### Meaning
+
+Hearing Rama’s words, Lakshmana, who knew the highest truth, joined his palms and spoke to the radiant scion of Raghu.
+
+### Explanation
+
+Lakshmana has a question about what became of the king in Rama’s story.
+
+## 7.2097
+
+### Meaning
+
+“Descendant of Kakutstha, what a terrible curse the two Brahmins laid on the royal sage Nriga for so slight an offence! It was like a second Rod of Yama.
+
+### Explanation
+
+The rod of the lord of death is the measure Lakshmana uses for the severity of the punishment.
+
+## 7.2098
+
+### Meaning
+
+When King Nriga heard what sin was laid at his door, bull among men, what did he say to those two angry Brahmins?”
+
+### Explanation
+
+The question asks whether the king had a chance to answer the men he had kept waiting.
+
+## 7.2099
+
+### Meaning
+
+Thus addressed by Lakshmana, Rama spoke again. “Listen, dear one, to what happened long ago when the curse struck that king.
+
+### Explanation
+
+The answer begins with what Nriga learnt of the complainants’ movements.
+
+## 7.2100
+
+### Meaning
+
+When Nriga learnt that the two Brahmins were already on their way, he summoned his ministers, all the townspeople and the priests.
+
+### Explanation
+
+The men had gone before the king could reply to them.
+
+## 7.2101
+
+### Meaning
+
+Overcome with grief, King Nriga addressed them and all the orders of the realm. ‘Give me your full attention.
+
+### Explanation
+
+The people assembled now hear the king’s arrangements for his absence.
+
+## 7.2102
+
+### Meaning
+
+Narada and Parvata have filled me with great fear. Those two good and blameless men have taken the form of wind and gone their way through the three worlds.
+
+### Explanation
+
+Nriga gives the two Brahmins their names here for the first time.
+
+## 7.2103
+
+### Meaning
+
+Let this prince named Vasu be consecrated king today. Let craftsmen make me a comfortable pit where I can live out the curse the Brahmins pronounced.
+
+### Explanation
+
+The king’s first concern is the succession. His next is how to spend the long years in the pit.
+
+## 7.2104
+
+### Meaning
+
+Let the craftsmen make one pit to keep out the rain, another to ward off the cold and a third, pleasant to the touch, to keep out the summer heat.
+
+### Explanation
+
+The one pit in the first order becomes three shelters suited to different seasons.
+
+## 7.2105
+
+### Meaning
+
+Plant fruit trees, flowering vines and many kinds of bushes that give shade.
+
+### Explanation
+
+The instructions extend to the ground around the shelters.
+
+## 7.2106
+
+### Meaning
+
+Make the approaches to the pits delightful on every side. I shall live here in comfort until my time runs out.
+
+### Explanation
+
+The time is the long term fixed by the two Brahmins.
+
+## 7.2107
+
+### Meaning
+
+Keep fragrant flowers there always, so that they surround me for a yojana and a half.’
+
+### Explanation
+
+The expression adhyardha adds half a unit to the first whole one.
+
+## 7.2108
+
+### Meaning
+
+Having made these arrangements, he gave Vasu his instructions. ‘Son, be constant in dharma. Protect your subjects according to the duty of a Kshatriya.
+
+### Explanation
+
+The prince’s name is written in a shortened form here. The king now addresses his successor directly.
+
+## 7.2109
+
+### Meaning
+
+You saw for yourself, best of men, how those two angry Brahmins laid a curse on me even for an offence like that.
+
+### Explanation
+
+The king expects the son who witnessed the consequences to remember them as ruler.
+
+## 7.2110
+
+### Meaning
+
+Do not torment your body on my account, bull among men. Fate, which has brought this trouble on me, knows its work, my son.
+
+### Explanation
+
+Nriga asks Vasu to spare himself physical suffering over his father’s fate.
+
+## 7.2111
+
+### Meaning
+
+One reaches only what one is to reach, goes only where one is to go and receives only what one is to receive, both pain and pleasure,
+
+### Explanation
+
+The three clauses each match a verb with the corresponding expression of necessity.
+
+## 7.2112
+
+### Meaning
+
+from another, earlier birth. Do not despair, my child.’
+
+### Explanation
+
+The brief reference to an earlier birth completes the thought about what a person is destined to receive.
+
+## 7.2113
+
+### Meaning
+
+Having spoken thus to his son, that renowned king went to live in the well-made pit, bull among men.
+
+### Explanation
+
+The address to the bull among men marks Rama’s return to Lakshmana after Nriga’s speech.
+
+## 7.2114
+
+### Meaning
+
+So the great-hearted king entered that pit adorned with precious jewels and brought to fulfilment the curse the two Brahmins had pronounced in anger.”
+
+### Explanation
+
+The jewels recall the splendour of the king’s former life even in the place where he must live as a lizard.
+
+## 7.2115
+
+### Meaning
+
+“I have told you in full how Nriga came to be cursed. If you wish to listen, hear another story now.”
+
+### Explanation
+
+The speaker is still Rama, who has just described Nriga entering the pit.
+
+## 7.2116
+
+### Meaning
+
+At these words of Rama, Sumitra’s son replied, “King, I can never have enough of such wonderful stories.”
+
+### Explanation
+
+Lakshmana’s readiness to listen prompts the next account of a royal curse.
+
+## 7.2117
+
+### Meaning
+
+So addressed by Lakshmana, Rama, delight of Ikshvaku’s line, began a story deeply concerned with dharma.
+
+### Explanation
+
+The name of Rama’s own royal line introduces a king of that same family.
+
+## 7.2118
+
+### Meaning
+
+“Among the great-hearted Ikshvakus there was a king named Nimi, the twelfth son, firmly established in valour and dharma.
+
+### Explanation
+
+The following account names his father as Ikshvaku, son of Manu.
+
+## 7.2119
+
+### Meaning
+
+That valiant king founded a city like the city of the gods close to where Gautama lived.
+
+### Explanation
+
+Gautama’s proximity matters when Nimi needs a priest for his sacrifice.
+
+## 7.2120
+
+### Meaning
+
+The city where the renowned royal sage Nimi made his home bore the apt name Vaijayanta, so we hear.
+
+### Explanation
+
+The name carries a suggestion of victory.
+
+## 7.2121
+
+### Meaning
+
+After founding that vast city he thought, ‘Let me perform a long sacrificial session and gladden my father’s heart.’
+
+### Explanation
+
+The word sattra denotes a session of sacrifice extending over a period of time.
+
+## 7.2122
+
+### Meaning
+
+He consulted his father Ikshvaku, son of Manu, and chose Vasishtha first, the foremost of Brahmin seers.
+
+### Explanation
+
+The order in which Nimi invites the priests is important to the dispute that follows.
+
+## 7.2123
+
+### Meaning
+
+Next the royal sage Nimi, joy of Ikshvaku, chose Atri and Angiras and Bhrigu, whose wealth was austerity.
+
+### Explanation
+
+These three names complete the list begun with Vasishtha.
+
+## 7.2124
+
+### Meaning
+
+But Vasishtha said to Nimi, best of royal sages, ‘Indra has already chosen me. Wait until I am free.’
+
+### Explanation
+
+Vasishtha has a prior engagement to officiate at another sacrifice.
+
+## 7.2125
+
+### Meaning
+
+At once the great Brahmin Gautama filled the vacancy. Radiant Vasishtha went on to perform Indra’s sacrifice.
+
+### Explanation
+
+The king’s choice of a substitute leaves the two priests at different rites.
+
+## 7.2126
+
+### Meaning
+
+King Nimi, lord of men, assembled those Brahmins and sacrificed on the flank of the Himalaya near his own city. The king undertook the vows of consecration for five thousand years.
+
+### Explanation
+
+The five thousand years are stated in connection with the king’s diksha, his consecration for the rite.
+
+## 7.2127
+
+### Meaning
+
+When Indra’s sacrifice ended, the venerable seer Vasishtha, blameless in conduct, came to the king to perform the duties of the Hotri.
+
+### Explanation
+
+The Hotri is the priest who recites the invocations at a sacrifice.
+
+## 7.2128
+
+### Meaning
+
+Then he saw that Gautama had filled the vacancy. Vasishtha, son of Brahma, was seized by terrible anger.
+
+### Explanation
+
+The same word for an opening or interval was used when Vasishtha asked the king to wait.
+
+## 7.2129
+
+### Meaning
+
+Wishing to see the king, he sat down for a while. That day the royal sage was deep in sleep.
+
+### Explanation
+
+The delay now falls on the priest who had asked the king to wait.
+
+## 7.2130
+
+### Meaning
+
+When he failed to see the royal sage, the wrath of great-hearted Vasishtha broke out and he began to speak.
+
+### Explanation
+
+The two men have still had no opportunity to speak to each other.
+
+## 7.2131
+
+### Meaning
+
+‘King, because you have slighted me and chosen another, your body shall be bereft of consciousness.’
+
+### Explanation
+
+The curse specifies a separation of the body from consciousness.
+
+## 7.2132
+
+### Meaning
+
+Then the royal sage woke and heard the curse that had been pronounced. In agitation, overcome with anger, he spoke to the son of Brahma.
+
+### Explanation
+
+The king’s first knowledge of the encounter comes after the curse.
+
+## 7.2133
+
+### Meaning
+
+‘Your judgement clouded by anger, you have loosed the fire of a curse like a second Rod of Yama on me as I lay asleep, knowing nothing.
+
+### Explanation
+
+Nimi uses the same comparison with Yama’s rod that Lakshmana used in speaking of Nriga’s fate.
+
+## 7.2134
+
+### Meaning
+
+So your own beautiful body too, Brahmin seer, shall certainly be deprived of consciousness.’
+
+### Explanation
+
+The counter-curse repeats the priest’s own terms.
+
+## 7.2135
+
+### Meaning
+
+In the grip of anger the king and the chief of the twice-born cursed one another. Equal in the power they had acquired, both at once became bodiless.”
+
+### Explanation
+
+The final word for their condition is videha, literally “without a body.”
+
+## 7.2136
+
+### Meaning
+
+Hearing Rama’s words, Lakshmana, slayer of enemy heroes, joined his palms and spoke to the radiant scion of Raghu.
+
+### Explanation
+
+The exchange returns to the two brothers after the account of the curses.
+
+## 7.2137
+
+### Meaning
+
+“Descendant of Kakutstha, when the Brahmin and the king, both honoured by the gods, had laid aside their bodies, how did they come to be joined to bodies again?”
+
+### Explanation
+
+Lakshmana asks one question about two men. Rama begins his answer with Vasishtha.
+
+## 7.2138
+
+### Meaning
+
+At Lakshmana’s question radiant Rama, delight of Ikshvaku’s line, a bull among men, replied to him,
+
+### Explanation
+
+The narrator identifies the speaker by the same lineage as King Nimi.
+
+## 7.2139
+
+### Meaning
+
+“By each other’s curse those two righteous seers, one a king and the other a Brahmin, left their bodies and became wind. Austerity was the wealth of both.
+
+### Explanation
+
+The two retain their identities even as they take on the form of wind.
+
+## 7.2140
+
+### Meaning
+
+Bodiless, the great sage Vasishtha of surpassing splendour went to his father to obtain another body.
+
+### Explanation
+
+His father is Brahma, who was named when Vasishtha discovered that Gautama had taken his place.
+
+## 7.2141
+
+### Meaning
+
+Still in the form of wind, he who knew dharma bowed at the feet of the god of gods and spoke these words to the Grandsire.
+
+### Explanation
+
+The account describes a formal salutation even though the speaker has lost his body.
+
+## 7.2142
+
+### Meaning
+
+‘Lord, Nimi’s curse has left me without a body. Lord of the world, great god, you were born from the egg and also from the lotus.
+
+### Explanation
+
+Both birth titles here address Brahma. The egg is the cosmic egg.
+
+## 7.2143
+
+### Meaning
+
+Great is the suffering of all who have no body. Lord, a man without a body loses the power to perform any of his duties. Do me the favour of bringing another body into being for me.’
+
+### Explanation
+
+Vasishtha’s plea rests on the need for a body in order to act.
+
+## 7.2144
+
+### Meaning
+
+Then the self-born Brahma, boundless in splendour, said to him, ‘Greatly renowned one, enter the generative power of Mitra and Varuna.
+
+### Explanation
+
+The word tejas denotes vital power. The story that follows gives it the concrete sense of seed.
+
+## 7.2145
+
+### Meaning
+
+Even there you will be born without a womb, best of the twice-born. Endowed with great righteousness, you will come under my authority again.’
+
+### Explanation
+
+Brahma promises a new birth and a return to their former relationship.
+
+## 7.2146
+
+### Meaning
+
+At the god’s words Vasishtha saluted the Grandsire, walked round him keeping him on his right and set off at once for Varuna’s abode.
+
+### Explanation
+
+The circuit around Brahma is a gesture of reverence before departure.
+
+## 7.2147
+
+### Meaning
+
+At that very time Mitra too was exercising the office of Varuna. He had come with the Ocean of Milk and was being honoured by the foremost gods.
+
+### Explanation
+
+The unusual word varunatva means the state or office of Varuna. The line associates Mitra with that office.
+
+## 7.2148
+
+### Meaning
+
+Just then Urvashi, foremost of the apsarases, happened to come to that place surrounded by her companions.
+
+### Explanation
+
+Her arrival coincides with the presence of both gods.
+
+## 7.2149
+
+### Meaning
+
+When Varuna saw the beautiful Urvashi at play in his dwelling, he was filled with intense delight at the sight of her.
+
+### Explanation
+
+The name Varuna appears both in the name of the dwelling and as the god who sees her.
+
+## 7.2150
+
+### Meaning
+
+Varuna asked that fairest of the apsarases, with eyes like lotus petals and a face like the full moon, to have intercourse with him.
+
+### Explanation
+
+The verb used for choosing or asking is taken up in Urvashi’s reply.
+
+## 7.2151
+
+### Meaning
+
+Urvashi stood with palms joined and answered Varuna, ‘Lord of the gods, Mitra himself has already chosen me.’
+
+### Explanation
+
+The claim she acknowledges rests on Mitra having chosen her first.
+
+## 7.2152
+
+### Meaning
+
+Pierced by the arrow of Love, Varuna said, ‘I shall release my seed into this jar made by the gods.
+
+### Explanation
+
+The jar is the vessel in which Brahma’s promise to Vasishtha will be fulfilled.
+
+## 7.2153
+
+### Meaning
+
+By releasing it in this way, fair-hipped woman of lovely complexion, I shall satisfy my desire for you if you do not wish to unite with me.’
+
+### Explanation
+
+Varuna’s proposal concerns the fulfilment of his own desire while Urvashi is pledged to Mitra.
+
+## 7.2154
+
+### Meaning
+
+Delighted to hear those gracious words from Varuna, guardian of the world, Urvashi replied,
+
+### Explanation
+
+The title of guardian recalls the position Varuna holds among the gods.
+
+## 7.2155
+
+### Meaning
+
+‘By all means let it be so. My heart is set on you. I feel even greater affection for you. But my body belongs to Mitra, lord.’
+
+### Explanation
+
+Urvashi distinguishes where her affection lies from the claim she has already acknowledged.
+
+## 7.2156
+
+### Meaning
+
+At these words from Urvashi he released into that jar his great and wondrous seed, bright as the flame of a blazing fire.
+
+### Explanation
+
+The word here is retas, explicitly naming the seed that Varuna called his tejas.
+
+## 7.2157
+
+### Meaning
+
+Then Urvashi went to where the god Mitra was. Mitra came up to her and said,
+
+### Explanation
+
+The narrative follows Urvashi from one god to the other.
+
+## 7.2158
+
+### Meaning
+
+‘I had invited you first. Why, once released, did you choose another husband? You have acted wickedly.
+
+### Explanation
+
+The word for being released has no clear agent here. The charge that she chose another husband is Mitra’s.
+
+## 7.2159
+
+### Meaning
+
+For this misdeed, stained by my anger, you shall go to the world of men and live there for a time.
+
+### Explanation
+
+The curse specifies a temporary stay among mortals.
+
+## 7.2160
+
+### Meaning
+
+Pururavas, the royal sage, king of Kashi, is the son of Budha. Go to him today, foolish woman. He shall be your husband.’
+
+### Explanation
+
+Mitra names both the father and the kingdom of the husband he assigns her.
+
+## 7.2161
+
+### Meaning
+
+Then, under the burden of the curse, she went to Pururavas. When he had gone back … to Pururavas, Budha’s own son.
+
+### Explanation
+
+The second line gives the name again in a shorter form. The words about returning lack a clear subject and connection with the first line.
+
+## 7.2162
+
+### Meaning
+
+To him was born a glorious and mighty son, Ayus, whose own son Nahusha equalled Indra in splendour.
+
+### Explanation
+
+The line traces three generations from Pururavas through Ayus to Nahusha.
+
+## 7.2163
+
+### Meaning
+
+When the lord of heaven wandered away after hurling his thunderbolt at Vritra, Nahusha held the office of Indra for a hundred thousand years.
+
+### Explanation
+
+The relative pronoun refers to Nahusha, the last man named in the preceding verse.
+
+## 7.2164
+
+### Meaning
+
+Under that curse Urvashi, with her lovely teeth and beautiful eyes, came to earth. The fair-browed one lived here for many years. When the curse ran out she went to Indra’s assembly hall.”
+
+### Explanation
+
+The end of Urvashi’s time on earth closes the account of Mitra’s curse.
+
+## 7.2165
+
+### Meaning
+
+Delighted to hear this story of wonders that seemed to belong to heaven, Lakshmana spoke to Rama.
+
+### Explanation
+
+The account of Urvashi has brought the story down to earth and then back to heaven.
+
+## 7.2166
+
+### Meaning
+
+“Descendant of Kakutstha, when the Brahmin and the king, both honoured by the gods, had laid aside their bodies, how did they come to be joined to bodies again?”
+
+### Explanation
+
+Lakshmana repeats his question from the beginning of the preceding sarga, with a slight change in the verb in this copy.
+
+## 7.2167
+
+### Meaning
+
+On hearing his words, Rama of unfailing valour told the story of great-hearted Vasishtha.
+
+### Explanation
+
+Rama now returns to the jar at Varuna’s abode.
+
+## 7.2168
+
+### Meaning
+
+“Best of Raghu’s line, in that jar filled with the seed of the two great beings there arose two radiant Brahmins, foremost of seers.
+
+### Explanation
+
+The two great beings are Mitra and Varuna. Tejas describes both the seed and the splendour of the seers born from it.
+
+## 7.2169
+
+### Meaning
+
+First the venerable seer Agastya came into being there. ‘I am no son of yours,’ he told Mitra and went away.
+
+### Explanation
+
+Agastya is the first to emerge from the jar. His words expressly deny a claim of paternity.
+
+## 7.2170
+
+### Meaning
+
+The seed of Mitra, deposited earlier on account of Urvashi, came to be in the same jar in which Varuna’s seed lay.
+
+### Explanation
+
+This verse supplies the connection between Mitra and the jar. The form of Urvashi’s name and its relation to the act of depositing the seed are uncertain.
+
+## 7.2171
+
+### Meaning
+
+After some time Vasishtha was born of Mitra and Varuna, full of splendour, an object of worship for Ikshvaku.
+
+### Explanation
+
+The second birth from the jar answers the part of Lakshmana’s question that concerned the priest.
+
+## 7.2172
+
+### Meaning
+
+The moment the blameless child was born, radiant Ikshvaku chose him as royal priest for the welfare of this line of ours, dear one.
+
+### Explanation
+
+Rama places his own family in the line that Ikshvaku entrusted to Vasishtha.
+
+## 7.2173
+
+### Meaning
+
+So, dear one, I have told you how great-hearted Vasishtha came forth in a new body. Now hear what became of Nimi.
+
+### Explanation
+
+The two men who lost their bodies together have different destinies.
+
+## 7.2174
+
+### Meaning
+
+When all those wise seers saw that the king was without a body, they kept him bound to the vows of consecration for the sacrifice.
+
+### Explanation
+
+The king’s ritual obligations continue even after the curse takes effect.
+
+## 7.2175
+
+### Meaning
+
+Those foremost of the twice-born, joined by the citizens and servants, preserved the king’s body with perfumes, garlands and clothes.
+
+### Explanation
+
+The body that Nimi’s consciousness has left remains in the care of the priests and the household.
+
+## 7.2176
+
+### Meaning
+
+At the end of the sacrifice Bhrigu said, ‘King, I am pleased with you. I shall bring back your consciousness.’
+
+### Explanation
+
+It is the completion of the rite that prompts Bhrigu’s offer.
+
+## 7.2177
+
+### Meaning
+
+All the gods were well pleased too. They addressed Nimi’s consciousness. ‘Choose a boon, royal sage. Where shall your consciousness be placed?’
+
+### Explanation
+
+The gods address the very consciousness whose future abode they are asking about.
+
+## 7.2178
+
+### Meaning
+
+At these words from all the gods, Nimi’s consciousness replied, ‘Best of gods, let me live in the eyes of all beings.’
+
+### Explanation
+
+Nimi chooses a place in every living being.
+
+## 7.2179
+
+### Meaning
+
+‘So be it,’ the gods told Nimi’s consciousness. ‘You shall move as wind in the eyes of all beings.
+
+### Explanation
+
+The form of wind that the curse had given Nimi now becomes part of his boon.
+
+## 7.2180
+
+### Meaning
+
+Because of you, lord of the earth, moving there in the form of wind, eyes will blink again and again to rest.’
+
+### Explanation
+
+The sound of nimishyanti, “they will blink,” recalls the king’s name, Nimi.
+
+## 7.2181
+
+### Meaning
+
+Having said this, all the gods went back the way they had come. The great-hearted seers gathered up Nimi’s body.
+
+### Explanation
+
+The account turns from the fate of Nimi’s consciousness to what the seers did with his body.
+
+## 7.2182
+
+### Meaning
+
+They placed a fire stick there and churned it vigorously. Those great men recited mantras and offered oblations to obtain a son for Nimi.
+
+### Explanation
+
+An arani is a stick used to kindle fire by friction. The churning here is to produce an heir.
+
+## 7.2183
+
+### Meaning
+
+As the stick was churned, a man of great austerity appeared. From the churning, they call him Mithi. From the act of birth, he became Janaka. Because he was born of the bodiless one, he is remembered as Vaideha.
+
+### Explanation
+
+The poem connects three names with mathana, “churning,” janana, “birth,” and videha, “bodiless.”
+
+## 7.2184
+
+### Meaning
+
+Thus the first Janaka, king of Videha, was the radiant man named Mithi. Through him this king came to be called Maithila.”
+
+### Explanation
+
+The closing line traces the designation Maithila back to the ancestor Mithi.
+
+## 7.2185
+
+### Meaning
+
+As Rama spoke, Lakshmana, slayer of enemy heroes, answered the great-hearted prince who seemed ablaze with splendour.
+
+### Explanation
+
+The narrator returns to Lakshmana’s reaction to the story of the two curses.
+
+## 7.2186
+
+### Meaning
+
+“Tiger among kings, what an astonishing marvel came to pass long ago in the case of Vasishtha and the bodiless Nimi!
+
+### Explanation
+
+The title “bodiless” recalls the explanation just given of the name Vaideha.
+
+## 7.2187
+
+### Meaning
+
+Yet Nimi was a brave Kshatriya and, what is more, consecrated for a sacrifice. The king showed no forbearance towards great-hearted Vasishtha.”
+
+### Explanation
+
+What puzzles Lakshmana is that Nimi answered the curse in kind while under vows.
+
+## 7.2188
+
+### Meaning
+
+Thus addressed, that glorious chief of Kshatriyas spoke to Lakshmana, versed in all the treatises,
+
+### Explanation
+
+The two men are identified here by martial rank and by learning.
+
+## 7.2189
+
+### Meaning
+
+Rama, best of those who give delight, speaking to his radiant brother. “Hero, one does not find forbearance in all men.
+
+### Explanation
+
+The repetition of Rama’s name beside the word ramayatam plays on the sound of his name and the act of giving joy.
+
+## 7.2190
+
+### Meaning
+
+Listen carefully, son of Sumitra, to how Yayati gave first place to the promptings of his better nature and restrained an anger almost impossible to bear.
+
+### Explanation
+
+Rama chooses Yayati to illustrate the forbearance Lakshmana missed in Nimi.
+
+## 7.2191
+
+### Meaning
+
+Nahusha’s son was King Yayati, who made his people prosper. Dear one, he had two wives whose beauty was unequalled on earth.
+
+### Explanation
+
+Nahusha is the son of Ayus mentioned in the account of Urvashi.
+
+## 7.2192
+
+### Meaning
+
+One, the royal sage’s favourite, was a daitya woman named Sharmishtha, daughter of Vrishaparvan.
+
+### Explanation
+
+The father’s name identifies the family of Yayati’s preferred wife.
+
+## 7.2193
+
+### Meaning
+
+The other wife of Yayati, bull among men, was Devayani, daughter of Ushanas. Slender-waisted though she was, the king did not love her.
+
+### Explanation
+
+The word for daughter is supplied from the preceding description of Sharmishtha.
+
+## 7.2194
+
+### Meaning
+
+Two handsome and self-possessed sons were born to them. Sharmishtha bore Puru and Devayani bore Yadu.
+
+### Explanation
+
+The verse links each son to his mother before describing the father’s preference.
+
+## 7.2195
+
+### Meaning
+
+Puru was dear to the king both for his virtues and for his mother’s sake. Overcome with grief, Yadu said to his mother,
+
+### Explanation
+
+The father’s preference extends to Sharmishtha’s son, and the other son speaks out.
+
+## 7.2196
+
+### Meaning
+
+‘You were born in the family of the divine descendant of Bhrigu for whom no deed is difficult. How can you bear this pain in your heart and this unbearable insult?
+
+### Explanation
+
+The descendant of Bhrigu is Ushanas, Devayani’s father.
+
+## 7.2197
+
+### Meaning
+
+Queen, let the two of us enter the fire together. Let the king enjoy many nights with the daughter of the daitya.
+
+### Explanation
+
+Yadu addresses his mother as queen even as he bewails her treatment at court.
+
+## 7.2198
+
+### Meaning
+
+Or if you can bear it, give me leave. You may put up with it. I will not. I shall certainly die.’
+
+### Explanation
+
+Yadu withdraws his demand that his mother join him but repeats his own resolve.
+
+## 7.2199
+
+### Meaning
+
+Hearing her son speak in such deep distress, weeping, Devayani grew angry and thought of her father.
+
+### Explanation
+
+The act of calling her father to mind brings him into the story.
+
+## 7.2200
+
+### Meaning
+
+Sensing what his daughter meant, the descendant of Bhrigu hurried to the place where Devayani was.
+
+### Explanation
+
+Her father understands the unspoken summons.
+
+## 7.2201
+
+### Meaning
+
+Seeing his daughter beside herself, joyless and bereft of her senses, her father asked, ‘What is this?’
+
+### Explanation
+
+He sees the effect of the quarrel before hearing its cause.
+
+## 7.2202
+
+### Meaning
+
+He asked her again and again. At last Devayani spoke in anger to her father, the radiant descendant of Bhrigu.
+
+### Explanation
+
+The repeated questions draw out Devayani’s account of her humiliation.
+
+## 7.2203
+
+### Meaning
+
+‘Best of sages, I shall enter the fire, swallow deadly poison or throw myself into the water. I cannot go on living.
+
+### Explanation
+
+The Sanskrit groups the three alternatives before giving the verbs for swallowing and entering.
+
+## 7.2204
+
+### Meaning
+
+Do not disregard me in my misery and humiliation. Brahmin, when a tree is treated with contempt, those who live on it are cut off.
+
+### Explanation
+
+Devayani’s comparison makes the fate of dependants inseparable from the standing of the one on whom they depend.
+
+## 7.2205
+
+### Meaning
+
+Descendant of Bhrigu, the royal sage slights you and in his contempt treats me with disdain. He sets little value on me.’
+
+### Explanation
+
+The person slighted first is implied. Her father’s reply shows that he understands the insult to extend to himself.
+
+## 7.2206
+
+### Meaning
+
+When he heard her words, the descendant of Bhrigu was overwhelmed with anger and began to address the son of Nahusha.
+
+### Explanation
+
+The two men about to confront each other are named through their families.
+
+## 7.2207
+
+### Meaning
+
+‘Wicked son of Nahusha, because you slight me, extreme old age shall wear you out and you shall become infirm.’
+
+### Explanation
+
+The curse takes the form of sudden bodily decline.
+
+## 7.2208
+
+### Meaning
+
+Having spoken and consoled his daughter, the renowned Brahmin seer of Bhrigu’s line went back home.
+
+### Explanation
+
+His departure leaves Yayati to deal with the curse.
+
+## 7.2209
+
+### Meaning
+
+Having spoken thus and comforted his daughter Devayani, that foremost of the best of the twice-born, radiant as the sun, went back after laying his curse on Nahusha’s son.”
+
+### Explanation
+
+The sarga closes by recounting the departure a second time, naming Devayani and repeating the curse’s recipient.
+
+## 7.2210
+
+### Meaning
+
+“When Nahusha’s son heard the angry words of Ushanas, he was stricken with extreme old age. Then he spoke to Yadu.
+
+### Explanation
+
+The marks before the word for being stricken are doubled. The curse takes effect as soon as the king hears it.
+
+## 7.2211
+
+### Meaning
+
+‘Yadu, you know your duty. Son, take this extreme old age upon yourself for my sake. I would enjoy the pleasures of life, illustrious one.
+
+### Explanation
+
+The father first turns to the son who had complained that he was neglected.
+
+## 7.2212
+
+### Meaning
+
+I have yet to have my fill of the pleasures of the senses, bull among men. Once I have satisfied my desire, I shall take old age upon myself again.’
+
+### Explanation
+
+Yayati asks for a temporary exchange and promises to take back his age.
+
+## 7.2213
+
+### Meaning
+
+Hearing this, Yadu replied to that bull among men, ‘Let your beloved son Puru take on your old age.
+
+### Explanation
+
+Yadu answers his father’s appeal to duty by pointing to the son the king favours.
+
+## 7.2214
+
+### Meaning
+
+King, I am shut out of your affairs and kept away from your side. Let the one who eats his meals with you take it on, king.’
+
+### Explanation
+
+The words before “eats with” are incomplete. The relative sense is supplied from Yadu’s reference to Puru.
+
+## 7.2215
+
+### Meaning
+
+Hearing these words from Yadu, the king then said to Puru, ‘Mighty-armed one, take this old age upon yourself for my sake.’
+
+### Explanation
+
+The second request is shorter and leaves out the king’s reason for wishing to be young.
+
+## 7.2216
+
+### Meaning
+
+When Nahusha’s son spoke to him thus, Puru joined his palms and said, ‘I am fortunate. You have shown me favour. I stand ready to obey your command.’
+
+### Explanation
+
+Puru calls the opportunity to take on old age a favour.
+
+## 7.2217
+
+### Meaning
+
+On hearing Puru’s words the son of Nahusha rejoiced exceedingly. In his boundless delight he transferred that old age to Puru.
+
+### Explanation
+
+The transfer follows immediately upon Puru’s consent.
+
+## 7.2218
+
+### Meaning
+
+Young again, the king performed sacrifices by the thousand and protected the earth for many thousands of years.
+
+### Explanation
+
+The verse measures the king’s renewed youth in sacrifices as well as in years.
+
+## 7.2219
+
+### Meaning
+
+After a long time the king said to Puru, ‘Bring me my old age, son. Give me back what I left in your keeping.
+
+### Explanation
+
+The word nyasa denotes something entrusted to another for safekeeping.
+
+## 7.2220
+
+### Meaning
+
+Son, I transferred my old age to you as a trust. I shall therefore take it back. Do not be troubled.
+
+### Explanation
+
+Yayati acknowledges that the burden still belongs to him.
+
+## 7.2221
+
+### Meaning
+
+Mighty-armed one, I am pleased that you accepted my command. With joy I shall consecrate you king.’
+
+### Explanation
+
+Puru’s acceptance of the burden is the reason the king gives for his choice of successor.
+
+## 7.2222
+
+### Meaning
+
+Having spoken thus to his son Puru, King Yayati, son of Nahusha, turned in anger to Devayani’s son and said,
+
+### Explanation
+
+The change in the king’s mood accompanies the change from one son to the other.
+
+## 7.2223
+
+### Meaning
+
+‘I have fathered in you a formidable rakshasa in the guise of a son. Since you thwart my command, may you have no fruit of your offspring!
+
+### Explanation
+
+The curse on Yadu’s prospects as a father is qualified in the next two verses by what Yayati says about his descendants.
+
+## 7.2224
+
+### Meaning
+
+Because you despise me, your father and your elder, you shall beget terrible rakshasas, yatudhanas.
+
+### Explanation
+
+Yayati extends the description he has just applied to his son to the line that will spring from him.
+
+## 7.2225
+
+### Meaning
+
+The line of a fool like you will have no place in the dynasty sprung from the house of Soma. Your descendants too will be as unruly as you are.’
+
+### Explanation
+
+The curse excludes Yadu’s descendants from the royal succession in this account.
+
+## 7.2226
+
+### Meaning
+
+Having spoken to him thus, the royal sage honoured Puru, who would make the kingdom prosper, by consecrating him. Then he entered a hermitage.
+
+### Explanation
+
+The consecration fulfils the promise Yayati made when taking back his old age.
+
+## 7.2227
+
+### Meaning
+
+Long afterwards King Yayati, son of Nahusha, came to the end of his allotted span and went to heaven.
+
+### Explanation
+
+His life in the hermitage continues for a considerable time after the transfer of power.
+
+## 7.2228
+
+### Meaning
+
+Renowned Puru, steeped in great righteousness, ruled that kingdom from the splendid city of Pratishthana in the realm of Kashi.
+
+### Explanation
+
+The verse names both Puru’s city and the kingdom in which this account places it.
+
+## 7.2229
+
+### Meaning
+
+Yadu, cast out of the royal line, begot yatudhanas by the thousand in the fortified city in Krauncha forest.
+
+### Explanation
+
+The account of Yadu’s offspring takes up the words of his father’s curse.
+
+## 7.2230
+
+### Meaning
+
+Yayati bore the curse pronounced by Ushanas in accordance with the duty of a Kshatriya. Nimi could not show such forbearance.
+
+### Explanation
+
+Rama’s comparison concerns how each king responded to a seer’s curse. Nimi cursed Vasishtha in return.
+
+## 7.2231
+
+### Meaning
+
+I have told you all this, dear one. Let us make a practice of giving audience to everyone who has business with us, so that we do not incur the fault that Nriga did.”
+
+### Explanation
+
+The end of the story returns to the obligation to hear petitioners that began the exchange between the brothers.
+
+## 7.2232
+
+### Meaning
+
+As moon-faced Rama told these stories, the stars grew ever sparser in the sky. The east glowed red in the rays of dawn, like a woman wrapped in cloth dyed with the juice of flowers.
+
+### Explanation
+
+The last comparison has an irregular form for wrapping the garment. The red rays suggest the colour of flower dye.
+
+## 7.2233
+
+### Meaning
+
+As Rama and Lakshmana talked together in this way, a spring night came on, neither cold nor hot.
+
+### Explanation
+
+The previous sarga ends with the light of dawn. The present opening speaks of night coming on before another mention of dawn.
+
+## 7.2234
+
+### Meaning
+
+Then at clear daybreak the scion of Kakutstha, mindful of his citizens’ business, completed his morning observances and came out to give audience.
+
+### Explanation
+
+The first public duty of the day follows directly on the lesson Rama drew from the fate of Nriga.
+
+## 7.2235
+
+### Meaning
+
+Sumantra came to Rama and said, “King, there are ascetics waiting at the gate. They have been stopped there.
+
+### Explanation
+
+The gate is where the two Brahmins in Rama’s story had waited in vain.
+
+## 7.2236
+
+### Meaning
+
+The great seers, with Chyavana of Bhrigu’s line at their head, are pressing for an audience with you, great king. They are in haste, tiger among men, these happy dwellers on the banks of the Yamuna.”
+
+### Explanation
+
+Sumantra names the leader of the visitors and the river on whose banks they live.
+
+## 7.2237
+
+### Meaning
+
+Hearing this, Rama, who knew his duty, said, “Let those noble Brahmins led by the descendant of Bhrigu come in.”
+
+### Explanation
+
+The descendant of Bhrigu in this audience is Chyavana.
+
+## 7.2238
+
+### Meaning
+
+The doorkeeper took the king’s command to heart. Raising his joined palms to his head, he ushered in the formidable ascetics.
+
+### Explanation
+
+The gesture at the head marks the doorkeeper’s reception of the royal order.
+
+## 7.2239
+
+### Meaning
+
+More than a hundred great-hearted ascetics entered the palace, blazing with their own splendour.
+
+### Explanation
+
+The Sanskrit describes the entire company as a single radiant body.
+
+## 7.2240
+
+### Meaning
+
+The Brahmins brought Rama full jars made precious by water from all the sacred bathing places, along with a great quantity of fruit and roots.
+
+### Explanation
+
+The gifts bring the waters of many holy places into the royal residence.
+
+## 7.2241
+
+### Meaning
+
+Rama gladly accepted it all, the waters from the sacred places and the many kinds of fruit.
+
+### Explanation
+
+The list of offerings is repeated from the perspective of the recipient.
+
+## 7.2242
+
+### Meaning
+
+Then the mighty-armed prince said to all the great sages, “Here are the finest seats. Let each be seated in the place that befits him.”
+
+### Explanation
+
+The invitation recognises differences in standing among the visitors.
+
+## 7.2243
+
+### Meaning
+
+At Rama’s words all the great seers sat down on lovely golden seats.
+
+### Explanation
+
+The word brisi usually denotes a seat for an ascetic. These seats are described as golden.
+
+## 7.2244
+
+### Meaning
+
+Seeing the seers seated there, Rama, conqueror of enemy cities, composed himself, joined his palms and said,
+
+### Explanation
+
+The king waits until the visitors have taken their places before asking about their purpose.
+
+## 7.2245
+
+### Meaning
+
+“What brings you here? What shall I give my attention to? It is for the great seers to command me. I will gladly fulfil all your wishes.
+
+### Explanation
+
+Rama offers his services before learning what the seers have come to ask.
+
+## 7.2246
+
+### Meaning
+
+This entire kingdom of mine and the very life in my heart are all at the service of the twice-born. I tell you the truth.”
+
+### Explanation
+
+The unusual dvidartham appears to stand for dvijartham, “for the sake of the twice-born.” Rama is addressing the Brahmins before him.
+
+## 7.2247
+
+### Meaning
+
+At these words a great cry of “Well done!” rose from the seers of stern austerities who lived by the Yamuna.
+
+### Explanation
+
+The acclamation comes from the visiting ascetics as a group.
+
+## 7.2248
+
+### Meaning
+
+Filled with joy, those great men said, “Best of men, this is what one would expect from you alone and from no one else on earth.
+
+### Explanation
+
+The visitors are about to compare Rama’s response with their experience of other rulers.
+
+## 7.2249
+
+### Meaning
+
+King, we have passed by many mighty rulers. When they considered the gravity of the task, they were unwilling to give their word.
+
+### Explanation
+
+The weight of the undertaking is the reason the seers give for the other kings’ refusal.
+
+## 7.2250
+
+### Meaning
+
+You, however, out of respect for Brahmins, have given your word without even looking into our purpose. You will carry it out too, we have no doubt. You must save the seers from a terrible danger.”
+
+### Explanation
+
+The appeal ends without naming the danger. The final compound has a stray mark just before the word for rescuing.
+
+## 7.2251
+
+### Meaning
+
+As the seers spoke, Rama said, “What must be done? Tell me, sages. First set your fears aside.”
+
+### Explanation
+
+Rama has already pledged to help. Only now does he ask what the undertaking involves.
+
+## 7.2252
+
+### Meaning
+
+When Rama spoke in this way, the descendant of Bhrigu replied, “Lord of men, hear what lies at the root of the fears of this country.
+
+### Explanation
+
+Chyavana, who came at the head of the party, speaks on behalf of the seers living by the Yamuna.
+
+## 7.2253
+
+### Meaning
+
+Long ago in the Krita age, king, there lived an immensely powerful descendant of Diti. He was Lola’s eldest son, a great asura named Madhu.
+
+### Explanation
+
+The speaker gives both Madhu’s immediate parentage and his place among the Daityas.
+
+## 7.2254
+
+### Meaning
+
+He honoured Brahmins, gave shelter to those who sought it and was accomplished in wisdom. A matchless affection bound him to the most generous of the gods.
+
+### Explanation
+
+The seer begins by describing the friendship Madhu enjoyed even among the gods.
+
+## 7.2255
+
+### Meaning
+
+Strong and steadfast in his duty, Madhu practised austerities for many thousands of years out of love for Rudra.
+
+### Explanation
+
+The practice of tapas is directed towards a particular god, Rudra.
+
+## 7.2256
+
+### Meaning
+
+Pleased with him, Rudra went to grant him a boon. Such was Rudra’s regard for him that the boon he gave was extraordinary.
+
+### Explanation
+
+Rudra goes to Madhu of his own accord before the asura has made a request.
+
+## 7.2257
+
+### Meaning
+
+Delighted, the great god drew from his own spear another spear of tremendous power and brilliance. He gave it to Madhu and said,
+
+### Explanation
+
+The repetition of the word for spear distinguishes the weapon that Rudra gives away from the one he carries.
+
+## 7.2258
+
+### Meaning
+
+‘This incomparable devotion to duty has won you my favour. In my great delight I give you the finest of weapons.
+
+### Explanation
+
+Rudra names Madhu’s conduct as the reason for his gift.
+
+## 7.2259
+
+### Meaning
+
+Great asura, the spear will be yours as long as you keep peace with the gods and Brahmins. Otherwise it will perish.
+
+### Explanation
+
+The verb at the end is irregularly written. The accompanying noun clearly indicates destruction.
+
+## 7.2260
+
+### Meaning
+
+If anyone challenges you to battle without a tremor of fear, the spear will reduce him to ashes and return to your hand.’
+
+### Explanation
+
+The weapon strikes an attacker and returns to its owner of its own accord.
+
+## 7.2261
+
+### Meaning
+
+Having received this boon from Rudra, the great asura bowed once more before the great god and said,
+
+### Explanation
+
+Madhu now has a request of his own concerning the future of the gift.
+
+## 7.2262
+
+### Meaning
+
+‘Lord, may this peerless spear belong to my line for ever. For you, god, are lord of the gods.’
+
+### Explanation
+
+Madhu asks for possession to pass through the generations without limit.
+
+## 7.2263
+
+### Meaning
+
+The radiant god Shiva, lord of all beings, answered Madhu as he spoke, ‘That will not be so.
+
+### Explanation
+
+Shiva and Rudra are names of the same speaker here.
+
+## 7.2264
+
+### Meaning
+
+Still, let the good request my favour has prompted you to make bear fruit. This spear will pass to just one son of yours.
+
+### Explanation
+
+The god allows a single heir to receive the weapon.
+
+## 7.2265
+
+### Meaning
+
+As long as your son holds this spear in his hand, no being will be able to kill him while he is armed with it.’
+
+### Explanation
+
+The twice-mentioned hand makes the precise condition of the son’s invulnerability clear.
+
+## 7.2266
+
+### Meaning
+
+Having obtained this great and wondrous boon from the god, Madhu, foremost of asuras, had a splendid residence built.
+
+### Explanation
+
+The house is commissioned by Madhu after Shiva has settled the question of inheritance.
+
+## 7.2267
+
+### Meaning
+
+His beloved wife, the blessed and radiant Kumbhinasi, was the daughter of Vishvavasu and Anala.
+
+### Explanation
+
+Chyavana identifies Kumbhinasi here by both parents. The name also occurs in the earlier genealogy of the rakshasas.
+
+## 7.2268
+
+### Meaning
+
+Her son was the fearsome Lavana, a warrior of immense power. Wicked at heart, he did nothing but evil from childhood.
+
+### Explanation
+
+The son to whom the spear will pass is introduced through his mother.
+
+## 7.2269
+
+### Meaning
+
+When Madhu saw how badly his son behaved, he was filled with anger and sank into grief. He said nothing to the boy.
+
+### Explanation
+
+Madhu’s anger gives way to grief without a word of rebuke.
+
+## 7.2270
+
+### Meaning
+
+He entrusted the spear to Lavana and explained the boon to him. Then he left this world and entered the abode of Varuna.
+
+### Explanation
+
+Varuna’s home is the ocean. Lavana receives both the weapon and knowledge of its powers.
+
+## 7.2271
+
+### Meaning
+
+With the power of the spear and his own wickedness, he torments the three worlds and the ascetics in particular.
+
+### Explanation
+
+The account moves into the present as Chyavana describes the danger to his own community.
+
+## 7.2272
+
+### Meaning
+
+Such is Lavana’s might and such is his spear. Having heard this, you must judge for yourself, descendant of Kakutstha. You are our last refuge.
+
+### Explanation
+
+The word pramana gives Rama the authority to decide how to act on what he has heard.
+
+## 7.2273
+
+### Meaning
+
+Rama, the terrified seers have asked many kings for protection before now. Yet, hero, we know of no one who can save us.
+
+### Explanation
+
+Chyavana returns to the earlier account of approaching one ruler after another.
+
+## 7.2274
+
+### Meaning
+
+Now we have heard that Ravana was killed along with his army and mounts. Dear child, we know of no other king on earth who can save us. We ask you to rescue those who live in dread of Lavana.
+
+### Explanation
+
+Ravana’s defeat explains why the seers have come to Rama. The appeal here extends over three lines.
+
+## 7.2275
+
+### Meaning
+
+Rama, we have told you of the trouble that has arisen and brought us here in fear. You can put an end to it. Warrior of undiminished valour, grant us this wish.”
+
+### Explanation
+
+Chyavana closes the account by asking Rama to remove the cause of the seers’ fear.
+
+## 7.2276
+
+### Meaning
+
+At this, Rama joined his palms and asked the seers, “What does Lavana eat? How does he conduct himself? Where does he live?”
+
+### Explanation
+
+Rama’s three questions concern the daily habits of the adversary.
+
+## 7.2277
+
+### Meaning
+
+Hearing Rama’s words, all the seers told him how Lavana had grown strong.
+
+### Explanation
+
+The seers answer together after Chyavana’s account of the spear.
+
+## 7.2278
+
+### Meaning
+
+“He eats all living creatures, ascetics in particular. Cruelty is his constant practice. His home is Madhuvana.
+
+### Explanation
+
+Madhuvana means Madhu’s forest. The reply follows the order of Rama’s questions.
+
+## 7.2279
+
+### Meaning
+
+He kills many thousands of lions, tigers, deer and elephants, and human beings too, for his regular daily meal.
+
+### Explanation
+
+The seers stress the scale of a single day’s hunt.
+
+## 7.2280
+
+### Meaning
+
+Then the mighty Lavana eats other creatures as well, like Death with jaws agape when the time comes for the destruction of the world.”
+
+### Explanation
+
+Antaka, the one who brings life to an end, personifies Death in the comparison.
+
+## 7.2281
+
+### Meaning
+
+Hearing this, Rama told the great sages, “I will have that rakshasa killed. Let your fear be gone.”
+
+### Explanation
+
+Rama undertakes to bring about Lavana’s death. The choice of a warrior follows.
+
+## 7.2282
+
+### Meaning
+
+Having made this promise to the sages of fierce spiritual power, the delight of Raghu’s line addressed his brothers, who had all gathered together.
+
+### Explanation
+
+The word for brothers is damaged in the text. The following exchange identifies the men Rama addresses.
+
+## 7.2283
+
+### Meaning
+
+“Which hero will kill Lavana? To whom shall we assign the task, mighty-armed Bharata or wise Shatrughna?”
+
+### Explanation
+
+Rama names two of his brothers as possible champions.
+
+## 7.2284
+
+### Meaning
+
+At these words of Rama, Bharata said, “I will kill him. Give me the task.”
+
+### Explanation
+
+Bharata takes up Rama’s word amsha, the share of work that falls to someone.
+
+## 7.2285
+
+### Meaning
+
+When Lakshmana’s younger brother heard Bharata’s steady, courageous words, he rose from his golden seat.
+
+### Explanation
+
+The brother who rises is Shatrughna.
+
+## 7.2286
+
+### Meaning
+
+Shatrughna bowed to the king and said, “Our mighty-armed middle brother, the delight of Raghu’s line, has done his duty.
+
+### Explanation
+
+Shatrughna opens by speaking of Bharata, whom he calls the middle brother again when explaining his reluctance to take precedence over him.
+
+## 7.2287
+
+### Meaning
+
+It was my noble brother who guarded Ayodhya when you were away and the city stood empty. His heart ached as he waited for your return.
+
+### Explanation
+
+The same term of honour, arya, refers first to Bharata and then to Rama.
+
+## 7.2288
+
+### Meaning
+
+He endured many hardships here, king. In those days he lived at Nandigrama and slept on hard beds.
+
+### Explanation
+
+Bharata governed in Rama’s absence while living outside Ayodhya.
+
+## 7.2289
+
+### Meaning
+
+He lived on fruit and roots, wore his hair matted and dressed in bark. After all that suffering, king, let this son of Raghu’s line be spared further hardship while I stand here ready to be sent.”
+
+### Explanation
+
+Shatrughna offers his own service on the grounds of what Bharata has already borne.
+
+## 7.2290
+
+### Meaning
+
+As Shatrughna spoke, Rama replied, “So be it, descendant of Kakutstha. Carry out my command.
+
+### Explanation
+
+Rama accepts the offer and immediately sets the terms of the commission.
+
+## 7.2291
+
+### Meaning
+
+I shall anoint you king in Madhu’s fair city. Mighty-armed one, establish a settlement there if you have regard for Bharata.
+
+### Explanation
+
+The object of the command to settle is left unstated. Bharata is taken here with the appeal to Shatrughna’s regard for him.
+
+## 7.2292
+
+### Meaning
+
+You are brave and well instructed, and you have the skill to found a settlement.
+
+### Explanation
+
+This brief verse gives Rama’s assessment of Shatrughna’s qualifications.
+
+## 7.2293
+
+### Meaning
+
+A man who uproots an enemy and then, when the ruler has fallen, fails to appoint a king there goes to hell.
+
+### Explanation
+
+Rama makes provision for the defeated territory a duty of the victor.
+
+## 7.2294
+
+### Meaning
+
+So kill Madhu’s son Lavana, whose mind is set on evil, and rule the kingdom justly, if you have any regard for my words.
+
+### Explanation
+
+The command now makes Shatrughna himself responsible for governing.
+
+## 7.2295
+
+### Meaning
+
+Hero, do not answer back when I pause in speaking. A younger brother must obey his elder’s command. There is no doubt about it.
+
+### Explanation
+
+Rama invokes seniority within the family to forestall an objection.
+
+## 7.2296
+
+### Meaning
+
+Descendant of Kakutstha, accept the consecration I offer you, with the prescribed rites and mantras performed first by the Brahmins under Vasishtha.”
+
+### Explanation
+
+The anointing will take place before Shatrughna leaves on the expedition.
+
+## 7.2297
+
+### Meaning
+
+At these words from Rama, the valiant Shatrughna felt deeply ashamed. Very softly he said,
+
+### Explanation
+
+The doubled adverb conveys the hesitation in Shatrughna’s voice.
+
+## 7.2298
+
+### Meaning
+
+“Lord of men, descendant of Kakutstha, we know there is a wrong in this matter. How can a younger brother be anointed while his elders are still here?
+
+### Explanation
+
+Shatrughna is troubled by the precedence that kingship would give him over his older brothers.
+
+## 7.2299
+
+### Meaning
+
+Yet an order must be obeyed, bull among men. And your order in particular, noble one, is hard to defy.
+
+### Explanation
+
+Rama’s seniority obliges Shatrughna to accept the very honour about which he has doubts.
+
+## 7.2300
+
+### Meaning
+
+I have heard it from you, hero, and I have heard it from the sacred texts. When my middle brother makes a pledge, I have no right to speak against him.
+
+### Explanation
+
+The pledge in question is Bharata’s offer to kill Lavana.
+
+## 7.2301
+
+### Meaning
+
+Yet I uttered those dreadful, rash words, ‘I shall kill Lavana in battle.’ What trouble that ill-considered speech has brought me, bull among men!
+
+### Explanation
+
+Shatrughna treats the offer of kingship as the unhappy consequence of speaking out of turn.
+
+## 7.2302
+
+### Meaning
+
+Once an elder has spoken, one should give no answer back. Such a reply is a wrong that costs one the world to come.
+
+### Explanation
+
+Shatrughna gives a consequence beyond the immediate breach of family duty.
+
+## 7.2303
+
+### Meaning
+
+So I shall give you no second answer, descendant of Kakutstha. Let no punishment fall on me for a second offence, giver of honour.
+
+### Explanation
+
+A refusal now would repeat the offence against another elder brother.
+
+## 7.2304
+
+### Meaning
+
+King, bull among men, I am yours to do your will. Descendant of Kakutstha, delight of Raghu’s line, remove this wrong for my sake.”
+
+### Explanation
+
+Shatrughna submits to Rama and appeals to him to resolve the difficulty.
+
+## 7.2305
+
+### Meaning
+
+When the brave and great-hearted Shatrughna had spoken, Rama in delight said to Bharata and Lakshmana,
+
+### Explanation
+
+The two elder brothers are now to help prepare the consecration.
+
+## 7.2306
+
+### Meaning
+
+“Give this your full attention. Bring the materials for the consecration. Today itself I shall anoint that tiger among men, the descendant of Raghu.
+
+### Explanation
+
+The descendant of Raghu to be anointed is Shatrughna.
+
+## 7.2307
+
+### Meaning
+
+By my command bring the royal priest, the descendant of Kakutstha, the townsmen, the officiating priests and the ministers. Bring them all.”
+
+### Explanation
+
+The text includes a descendant of Kakutstha in the summons without giving a personal name.
+
+## 7.2308
+
+### Meaning
+
+The great chariot warriors understood the king’s command and made the preparations for the consecration. With the royal priest at their head, kings and Brahmins entered the palace.
+
+### Explanation
+
+The household priest leads the procession into the royal residence.
+
+## 7.2309
+
+### Meaning
+
+Thus the splendid consecration of the great-hearted Shatrughna proceeded, to the great delight of Rama and the city.
+
+### Explanation
+
+The joy of the capital is coupled with that of the reigning king.
+
+## 7.2310
+
+### Meaning
+
+Once anointed, Shatrughna shone like the sun, as Skanda did long ago when the hosts of Maruts anointed him together with Indra.
+
+### Explanation
+
+Skanda’s consecration by the gods supplies the comparison for the young warrior’s splendour.
+
+## 7.2311
+
+### Meaning
+
+When Rama, untiring in action, had anointed Shatrughna, the citizens and the learned Brahmins rejoiced.
+
+### Explanation
+
+The verse names the people whose delight was attributed to the whole city.
+
+## 7.2312
+
+### Meaning
+
+Kausalya, Sumitra and Kaikeyi performed auspicious rites in the palace, as did the other women of the royal house.
+
+### Explanation
+
+The three mothers act together on the occasion of Shatrughna’s consecration.
+
+## 7.2313
+
+### Meaning
+
+The great seers who lived on the banks of the Yamuna took heart from Shatrughna’s anointing and hoped to see Lavana slain.
+
+### Explanation
+
+The visitors connect the public ceremony with the purpose of their journey.
+
+## 7.2314
+
+### Meaning
+
+Then Rama lifted the newly anointed Shatrughna onto his lap and spoke gently, filling him with spirit.
+
+### Explanation
+
+Rama addresses the new king with the affection of an elder brother.
+
+## 7.2315
+
+### Meaning
+
+“Here is an unfailing heavenly arrow for you, a conqueror of enemy cities. With it, dear brother, delight of Raghu’s line, you will kill Lavana.
+
+### Explanation
+
+Rama places a particular weapon at Shatrughna’s disposal for this encounter.
+
+## 7.2316
+
+### Meaning
+
+This arrow was made, descendant of Kakutstha, when there lay upon the great ocean
+
+### Explanation
+
+The short line opens a sentence that continues with the identity of the one lying on the waters.
+
+## 7.2317
+
+### Meaning
+
+the unconquered, self-born god. Neither gods nor asuras saw it. Invisible to all beings, he made this finest of arrows
+
+### Explanation
+
+The relative clause may refer to what the gods could not see of the act of creation. The maker too is described as unseen.
+
+## 7.2318
+
+### Meaning
+
+in a fury, hero, to destroy the two wicked beings Madhu and Kaitabha. He wished to create the three worlds and the two were obstructing him. With this arrow both were killed in battle.
+
+### Explanation
+
+Madhu here is the companion of Kaitabha in the story of creation. The narrative shortly returns to Madhu the father of Lavana.
+
+## 7.2319
+
+### Meaning
+
+Having killed Kaitabha and Madhu with this foremost of arrows, he made the worlds for living beings to enjoy.
+
+### Explanation
+
+With the two opponents dead, the work of creation can proceed.
+
+## 7.2320
+
+### Meaning
+
+Shatrughna, even when I sought to kill Ravana I did not let this arrow fly. I thought it would bring great terror to living beings.
+
+### Explanation
+
+Rama explains why he kept the weapon in reserve during the war in Lanka.
+
+## 7.2321
+
+### Meaning
+
+As for Lavana’s great spear, that finest weapon of Madhu given by the great three-eyed god to destroy his enemies,
+
+### Explanation
+
+The three-eyed god is Shiva, who granted Madhu the boon recounted by Chyavana.
+
+## 7.2322
+
+### Meaning
+
+Lavana leaves it at home, where it is worshipped again and again. He ranges in every direction to find the best food.
+
+### Explanation
+
+Lavana’s daily hunt takes him away from the weapon that protects him.
+
+## 7.2323
+
+### Meaning
+
+But should anyone seeking battle challenge him, the rakshasa takes up the spear and reduces that man to ashes.
+
+### Explanation
+
+The usual response to a challenge depends on having access to the spear.
+
+## 7.2324
+
+### Meaning
+
+So, tiger among men, stand armed at the gate before he enters the city, while he is still without his weapon.
+
+### Explanation
+
+Rama specifies where Shatrughna can intercept Lavana on his return.
+
+## 7.2325
+
+### Meaning
+
+Challenge him to battle before he enters his house, mighty-armed bull among men. Then you will kill the rakshasa.
+
+### Explanation
+
+The house is the last point at which Lavana can be cut off from his spear.
+
+## 7.2326
+
+### Meaning
+
+Do otherwise and he will be impossible to kill. Do as I say, hero, and he will meet his end.
+
+### Explanation
+
+Rama sets out the two possible outcomes of the encounter.
+
+## 7.2327
+
+### Meaning
+
+I have told you everything, including how the advantage of the spear may be reversed. What the glorious dark-throated god has done is hard to overcome.”
+
+### Explanation
+
+The plan depends on the exact terms of Shiva’s gift, which protects Lavana while the spear is in his hand.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Uttara Kanda, sargas 1–27. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Uttara Kanda, sargas 1–63. The English translation follows the Devanagari text in this reader.

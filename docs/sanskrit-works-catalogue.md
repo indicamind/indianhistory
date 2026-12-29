@@ -72,7 +72,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 42,940 have complete passage-specific word meanings and 1,995 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+**All 45,902 indexed entries in the 30 works under the four Vedas have original English readings.** Of the 44,935 entries containing words, 43,527 have complete passage-specific word meanings and 1,408 still need them. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Coverage and notes |
 | --- | ---: | --- |
@@ -86,14 +86,15 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | [Taittirīya Āraṇyaka](../content/articles/taittiriya-aranyaka-chapter-02.md) | 687 of 687 | All seven reader chapters have English readings and explanations. Entry 2.28 includes all 21 sections of the third praśna. All 606 entries containing words have individual meanings. The remaining 81 contain only numbers. |
 | [Śukla Yajurveda Saṃhitā](../content/articles/shukla-yajurveda-samhita-chapter-40.md) | 2,029 of 2,029 | All 40 chapters have English readings, explanations and individual word meanings. The final chapter gives the seventeen verses of the Īśāvāsya Upaniṣad in the Mādhyandina order. |
 | [Taittirīya Saṃhitā](../content/articles/taittiriya-samhita-chapter-01.md) | 2,873 of 2,873 | All seven books have English readings. Books 1, [2](../content/articles/taittiriya-samhita-chapter-02.md), [3](../content/articles/taittiriya-samhita-chapter-03.md), [4](../content/articles/taittiriya-samhita-chapter-04.md), [5](../content/articles/taittiriya-samhita-chapter-05.md), [6](../content/articles/taittiriya-samhita-chapter-06.md) and [7](../content/articles/taittiriya-samhita-chapter-07.md) have individual word meanings for all 2,870 entries with words, including the indexes. Three more entries contain only section numbers. See the discussion of Iḍā at 1.356–359 and the dispute between Speech and Mind at 2.372–373. |
-| Other 20 works | 6,711 of 6,711 | Check source completeness before describing any edition as a complete Sanskrit text. |
+| [Taittirīya Brāhmaṇa](../content/articles/taittiriya-brahmana-chapter-01.md) | 1,995 of 1,995 | All three books have English readings. Book 1 has individual word meanings for all 587 entries, including the mnemonic indexes. The next entry is [2.1](../content/articles/taittiriya-brahmana-chapter-02.md). |
+| Other 19 works | 4,716 of 4,716 | Check source completeness before describing any edition as a complete Sanskrit text. |
 
 Only the Taittirīya Brāhmaṇa in the Yajurveda collection still needs individual word meanings. Counts below are passages that need individual meanings. They exclude headings or fragments with no indexed words.
 
 | Collection | Works with word meanings pending | Passages left |
 | --- | --- | ---: |
 | Ṛgveda | All six works complete | 0 |
-| Yajurveda | [Taittirīya Brāhmaṇa](../content/articles/taittiriya-brahmana-chapter-01.md) | 1,995 |
+| Yajurveda | Taittirīya Brāhmaṇa [Book 2](../content/articles/taittiriya-brahmana-chapter-02.md) and [Book 3](../content/articles/taittiriya-brahmana-chapter-03.md) | 1,408 |
 | Sāmaveda | All six works complete | 0 |
 | Atharvaveda | All five works complete | 0 |
 

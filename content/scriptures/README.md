@@ -54,6 +54,10 @@ The [Taittirīya Saṃhitā](taittiriya-samhita.json) includes mnemonic indexes 
 
 [Book 7](../articles/taittiriya-samhita-chapter-07.md) has 363 readings and 12,810 individual meanings for 8,295 written forms. Brackets identify editorial headings supplied from the edition’s numbering. The transcription has `Wrt म्sःrpton ॑out Pr॒sn॒` at 7.1 and 7.74 and `Wrt म्sःrpton ॑out ॒nuv॒k॒` at 7.57, 7.59, 7.61, 7.63, 7.65, 7.68 and 7.72. The text omits a stray Latin H in 7.283 and the source page’s category label after 7.363. Keep the prolonged calls in 7.279, the two accounts of the cows’ session at 7.286–294 and the closing identification of the horse with the world at 7.362–363. See the notes on uncertain terms in the ritual exchanges at 7.274–277 and the weather invocations at 7.328.
 
+## Taittiriya Brahmana
+
+[Book 1](../articles/taittiriya-brahmana-chapter-01.md) has 21,335 individual meanings for 13,818 written forms across 587 entries. Keep the mnemonic indexes in source order, including the closing formula at 1.539 before the eighth lesson begins at 1.540. Read 1.483–488 together for the twelve royal offerings. The notes distinguish uncertain names for animals in 1.486–488 and the uncertain identification of *sthūri* in 1.548. Books 2 and 3 have English readings. Continue the word meanings at 2.1.
+
 See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
 
 ## Mahabharata

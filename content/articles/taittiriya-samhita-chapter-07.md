@@ -7,22 +7,22 @@ chapter: 7
 tags:
   - Scriptures
   - Taittiriya Samhita
-textSourceHash: "d61da864174f093104c0cfdd32f9f4bcaf3c719bc75735f240bcb260da0d8691"
+textSourceHash: "cafe95e4822a619469890ff67165a93d4260d62cc95b57f91e657e868d4cdab7"
 ---
 
 The seventh book of the *Taittirīya Saṃhitā* measures a sacrifice in days, nights, seasons and years. It sets out how singers arrange their chants over the course of a session and what the participants seek to gain. The formulas for the *Aśvamedha* include counted offerings and exchanges of riddles. In the final passages dawn becomes the horse’s head, the sun its eye and the year its body.
 
-The numbered entries follow the Sanskrit edition, including its lists of cue words and recitation counts. A sentence may continue into the next entry. For nine damaged editorial headings, the labels give the divisions identified by the source edition’s numbering. The Sanskrit below each label preserves the fragment as supplied.
+The numbered entries follow the Sanskrit edition, including its lists of cue words and recitation counts. A sentence may continue into the next entry. Brackets mark nine editorial headings supplied from the edition’s numbering. They identify the first two *praśnas* and sections 14–20 of the first *praśna*. The transcription at those positions contains mixed-script fragments. At 7.283 the stray Latin H between *svāhā* and the following avagraha has been removed. The source page’s category label after 7.363 is omitted.
 
 ## 7.1
 
 ### Meaning
 
-Damaged editorial heading for the first *praśna* of Book 7.
+[Section 1]
 
 ### Explanation
 
-The edition numbers this heading 7.1.0.0. The mixed-script fragment at this position contains no complete Sanskrit statement.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the first *praśna* of Book 7.
 
 ## 7.2
 
@@ -38,7 +38,7 @@ The first counting note gives cues for the account of creation through the Agni�
 
 ### Meaning
 
-Generation is light. Agni is the light of the deities, Virāj the light of the metres, Virāj the light of speech. It ends in Agni and comes to the measure of Virāj. Hence it is called Light. Two chant arrangements carry the morning pressing like breath outgoing and incoming, two the midday pressing like sight and hearing, two the third pressing like speech and the power to stand. This sacrifice is measured by a man, fully equipped.
+Generation is light. Agni is the light of the deities, Virāj the light of the metres, Virāj the light of speech. It ends in Agni and comes to the measure of Virāj. Hence it is called Light. Two chant arrangements carry the morning pressing like breath outgoing and incoming, two the midday pressing like sight and hearing, two the third pressing like speech and the power to stand. This fully equipped sacrifice has the measure of a man.
 
 ### Explanation
 
@@ -88,7 +88,7 @@ The text assigns the middle group the position of food for others and connects i
 
 ### Meaning
 
-was created, Vairaja among chants, the Shudra among men, the horse among animals. Hence horse and Shudra carry others about. Hence the Shudra has no place in the sacrifice, for no deity was created after that chant. Hence both live by their feet, for they were created from the feet. The threefold chant is the breaths, the fifteenfold the half-months, the seventeenfold Prajāpati. These three worlds and that sun complete the twenty-onefold. On him these rest, in him they stand firm. One who knows this rests in him and stands firm in him.
+was created, Vairaja among chants, the Shudra among men, the horse among animals. Hence horse and Shudra carry others about. Hence the Shudra has no place in the sacrifice, for no deity was created after that chant. Hence both live by their feet, for they were created from the feet. The threefold chant is the breaths, the fifteenfold the half-months, the seventeenfold Prajāpati. Next come these three worlds. The sun yonder is the twenty-first. On him these rest, in him they stand firm. One who knows this rests in him and stands firm in him.
 
 ### Explanation
 
@@ -188,7 +188,7 @@ The two days combine the lustre of learning with physical power.
 
 ### Meaning
 
-day is the chant. This earth is Rathantara. On her he stands firm. Bṛhat on the second. That heaven is Bṛhat. There he stands firm. They ask, “Where then are Jagatī and Anuṣṭubh?” On the first day the Vaikhanasa chant keeps him from leaving out Jagatī, on the second the Ṣoḍaśin does the same for Anuṣṭubh. They also say, “If both fell in the same half-month one day would take over the strength of the other.” The first day falls at new moon, the second on the next day. They fall in separate half-months and their strengths are distinct. The first day closes with Havishman, the second with Havishkrit, for stability.
+day is the chant. This earth is Rathantara. On her he stands firm. Bṛhat on the second. That heaven is Bṛhat. There he stands firm. They ask, “Where then are Jagatī and Anuṣṭubh?” On the first day the Vaikhānasa chant keeps him from departing from Jagatī. On the second the Ṣoḍaśin does the same for Anuṣṭubh. They also say, “If both fell in the same half-month one day would take over the strength of the other.” The first day falls at new moon, the second on the next day. They fall in separate half-months and their strengths are distinct. The first day closes with Havishman, the second with Havishkrit, for stability.
 
 ### Explanation
 
@@ -298,7 +298,7 @@ Yama asks for one animal because he recognizes that she holds the strength of al
 
 ### Meaning
 
-Let each of us take a share.” They took shares in her. They sent her into the waters saying, “Come up for Soma.” Taking the form of a red, tawny-eyed yearling, she came out with three hundred and thirty-three. Hence one should buy Soma with a red, tawny-eyed yearling. For one who knows this and buys Soma with a red, tawny-eyed yearling, with thirty-three and three
+Let each of us take a share.” They took shares in her. They sent her into the waters saying, “Come up for Soma.” Taking the form of a red, tawny-eyed yearling, she came out with three hundred and thirty-three. Hence one should buy Soma with a red, tawny-eyed yearling. When one who knows this buys Soma with a red, tawny-eyed yearling, his Soma counts as bought for thirty-three cows and three
 
 ### Explanation
 
@@ -308,7 +308,7 @@ The first appearance from the water determines the kind of animal used to purcha
 
 ### Meaning
 
-hundred cows his Soma has been bought. He sacrifices with Soma well bought. They sent her into the waters saying, “Come up for Indra.” She took the form of a red, distinctively marked heifer in her fourth year, a slayer of Vṛtra, and came out with three hundred and thirty-three. Hence one should give a red, marked heifer in her fourth year, a slayer of Vṛtra. For one who knows this and gives such a red, marked heifer, a slayer of Vṛtra, she counts as a gift of three hundred and thirty-three.
+hundred more. He sacrifices with Soma well bought. They sent her into the waters saying, “Come up for Indra.” She took the form of a red, distinctively marked heifer in her fourth year, a slayer of Vṛtra, and came out with three hundred and thirty-three. Hence one should give a red, marked heifer in her fourth year, a slayer of Vṛtra. For one who knows this and gives such a red, marked heifer, a slayer of Vṛtra, she counts as a gift of three hundred and thirty-three.
 
 ### Explanation
 
@@ -348,7 +348,7 @@ The prayer links the cow’s milk, the drops of Soma and rivers flowing into the
 
 ### Meaning
 
-enriches him. One who knows this has offspring, cattle and wealth. Going with her round the Agnidh’s fire, with her standing in front facing west, he should offer. “You both conquered and neither suffers defeat. Neither of these two was defeated. Indra and Viṣṇu, when you contended, you set the thousand moving in three divisions.” In the three-night rite the thousand are divided in three. He gives her the value of a thousand. He makes her equal in measure
+enriches him. One who knows this has offspring, cattle and wealth. Going with her round the Agnidh’s fire, with her standing in front facing west, he should offer. “You both conquered. Neither of you suffers defeat. Neither of these two was defeated. Indra and Viṣṇu, when you contended, you set the thousand moving in three divisions.” In the three-night rite the thousand are divided in three. He gives her the value of a thousand. He makes her equal in measure
 
 ### Explanation
 
@@ -378,7 +378,7 @@ The seventh note anticipates the formula for accepting the cow.
 
 ### Meaning
 
-Through the thousandth cow the sacrificer goes to heaven. She brings him to the heavenly world. “Bring me to the heavenly world,” he says. She brings him there. “Bring me to the world of light,” he says. She brings him to the world of light. “Bring me to all the blessed worlds,” he says. She brings him to all the blessed worlds. “Do you
+Through the thousandth cow the sacrificer goes to heaven. She brings him to the heavenly world. “Bring me to the heavenly world,” he says. She brings him there. “Bring me to the world of light,” he says. She brings him to the world of light. “Bring me to all the blessed worlds,” he says. She brings him to all the blessed worlds. “You yourself
 
 ### Explanation
 
@@ -388,7 +388,7 @@ The requests widen from heaven to every world of merit.
 
 ### Meaning
 
-bring me to firm standing with offspring and cattle. May wealth enter me again.” She establishes him in offspring, cattle and wealth. One who knows this has offspring, cattle and wealth. He should give her to the Agnidh, the Brahman priest, the Hotar, the Udgatar or the Adhvaryu. Given by him she counts as a thousand. A thousand has been accepted by anyone who without this knowledge
+bring me to firm standing with offspring and cattle. May wealth enter me again.” Thus he gains firm standing through offspring, cattle and wealth. One who knows this has offspring, cattle and wealth. He should give her to the Agnidh, the Brahman priest, the Hotar, the Udgatar or the Adhvaryu. Given by him she counts as a thousand. A thousand has been accepted by anyone who without this knowledge
 
 ### Explanation
 
@@ -398,7 +398,7 @@ Five possible recipients are named, each facing the same consequence of acceptin
 
 ### Meaning
 
-accepts her. He should accept her with “You are one, no thousand. I accept you as one, no thousand. Enter me as one. Let no thousand enter me.” One who knows this accepts her as just one, no thousand. “You are gentle, easy to settle, kindly. Enter me gently. Enter me easy to settle. Enter me kindly,”
+accepts her. He should accept her saying, “You are one. You are no thousand. I accept you as one. I accept no thousand. Enter me as one. Let no thousand enter me.” One who knows this accepts her as one alone. He accepts no thousand. “You are gentle, easy to settle and kindly. Enter me gently. Enter me and settle easily. Enter me kindly,”
 
 ### Explanation
 
@@ -408,7 +408,7 @@ The recipient states the number he accepts and then asks for a benign entry.
 
 ### Meaning
 
-he says. Gentle, easy to settle and kindly she enters him. She does him no harm. Those who discuss sacred lore ask, “Does the thousandth follow the thousand or the thousand follow the thousandth?” If he let her go east, the thousandth would follow the thousand. Lacking a guide, the thousand would fail to find heaven. He releases her westward. The thousand turn about after her. Knowing the way she goes to heaven. He releases her towards the sacrificer. A thousand are born quickly. Led last, she goes first to the gods.
+he says. Gentle, easy to settle and kindly, she enters him. She does him no harm. Those who discuss sacred lore ask, “Does the thousandth follow the thousand or the thousand follow the thousandth?” If he let her go east, the thousandth would follow the thousand. Lacking a guide, the thousand would fail to find heaven. He releases her westward. The thousand turn about after her. Knowing the way she goes to heaven. He releases her towards the sacrificer. A thousand are born quickly. Led last, she goes first to the gods.
 
 ### Explanation
 
@@ -438,7 +438,7 @@ The four sons excel in three priestly offices and in public deliberation.
 
 ### Meaning
 
-The ascending chant arrangements are prosperity. Four powers eluded Atri Shraddhadeva as he sacrificed, brilliance, power, sacred lustre and food to eat. He saw these four Soma rites with four chant arrangements, procured them and sacrificed with them. He won brilliance by the first, power by the second, sacred lustre by the third and food by the fourth. One who knows this and procures and performs these four Soma rites with four chant arrangements wins brilliance by the first, power by the second, sacred lustre by the third and food by the fourth. The sacrificer attains the very prosperity Atri attained.
+The ascending chant arrangements are prosperity. As Atri Śraddhādeva sacrificed, four powers eluded him. They were brilliance, power, sacred lustre and food to eat. He saw these four Soma rites with four chant arrangements, procured them and sacrificed with them. He won brilliance by the first, power by the second, sacred lustre by the third and food by the fourth. One who knows this and procures and performs these four Soma rites with four chant arrangements wins brilliance by the first, power by the second, sacred lustre by the third and food by the fourth. The sacrificer attains the very prosperity Atri attained.
 
 ### Explanation
 
@@ -528,7 +528,7 @@ The eleventh note gives a cue from the words addressed to the horse and its halt
 
 ### Meaning
 
-At the impulse of divine Savitri, with the arms of the Aśvins, with the hands of Pūṣan, I take you. The wise of old grasped this halter of order in the assemblies at the beginning of life. With it the gods became mighty, as it set the shuttle moving in the chant of order. You are a bridle, you are a world, you guide and uphold. Go to far-spreading Agni Vaiśvānara, consecrated with *svāhā*, a guide on earth, a king. You guide and restrain, you uphold and support. For cultivation I take you, for security, for wealth, for increase, for earth, for the middle air, for heaven, for what is, for what is not, for the waters, for plants, for all beings.
+At the impulse of divine Savitri, with the arms of the Aśvins, with the hands of Pūṣan, I take you. The wise of old grasped this halter of order in the assemblies at the beginning of life. With it the gods came to the pressed Soma as it set the shuttle moving in the chant of order. You are a bridle, you are a world, you guide and uphold. Go to far-spreading Agni Vaiśvānara, consecrated with *svāhā*, a guide on earth, a king. You guide and restrain, you uphold and support. For cultivation I take you, for security, for wealth, for increase, for earth, for the middle air, for heaven, for what is, for what is not, for the waters, for plants, for all beings.
 
 ### Explanation
 
@@ -548,7 +548,7 @@ The twelfth note cues an offering for delight.
 
 ### Meaning
 
-Mighty through your mother, powerful through your father, you are horse, courser, racer, hero, steed, runner, prizewinner, stallion, friendly to men. Your name is Traveller. Follow the course of the Ādityas. To Agni, svāhā. To Indra and Agni, svāhā. To Prajāpati, svāhā. To all the gods, svāhā. To all deities, svāhā. Here be firmness, svāhā. Here be support, svāhā. Here be delight, svāhā. Here be pleasure, svāhā. You are being. For becoming I take you, for what is to be, for what will be, for all beings. Gods who guard the quarters, guard this horse sprinkled for sacrifice to the gods.
+Mighty through your mother, powerful through your father, you are horse, courser, racer, hero, steed, runner, prizewinner, stallion, friendly to men. Your name is Traveller. Follow the course of the Ādityas. To Agni, svāhā. Svāhā to Indra and Agni, svāhā. To Prajāpati, svāhā. To all the gods, svāhā. To all deities, svāhā. Here be firmness, svāhā. Here be support, svāhā. Here be delight, svāhā. Here be pleasure, svāhā. You are being. For becoming I take you, for what is to be, for what will be, for all beings. Gods who guard the quarters, guard this horse sprinkled for sacrifice to the gods.
 
 ### Explanation
 
@@ -578,11 +578,11 @@ The paired calls cover the horse’s actions in progress and completed, towards 
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 14 of the first *praśna* (7.1.14).
+[Recitation 14]
 
 ### Explanation
 
-This broken editorial line precedes the offerings to named gods.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the offerings to named gods.
 
 ## 7.58
 
@@ -598,11 +598,11 @@ Ten particular invocations lead to the inclusive final offering.
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 15 of the first *praśna* (7.1.15).
+[Recitation 15]
 
 ### Explanation
 
-The mixed-script wording recurs here before the offerings to space and time.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the offerings to space and time.
 
 ## 7.60
 
@@ -618,11 +618,11 @@ The offerings move from regions of space and celestial bodies to divisions of ti
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 16 of the first *praśna* (7.1.16).
+[Recitation 16]
 
 ### Explanation
 
-This editorial line stands before a second series of divine names.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the second series of divine names.
 
 ## 7.62
 
@@ -638,11 +638,11 @@ Pūṣan appears in this sequence and Mitra and Varuṇa again close the individ
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 17 of the first *praśna* (7.1.17).
+[Recitation 17]
 
 ### Explanation
 
-The wording is broken at the boundary before the list beginning with earth.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the list beginning with earth.
 
 ## 7.64
 
@@ -658,17 +658,17 @@ Hunger and fullness, sickness and the extremes of weather receive offerings alon
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 18 of the first *praśna* (7.1.18).
+[Recitation 18]
 
 ### Explanation
 
-This heading precedes the consecration by metres and seasons.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the consecration by metres and seasons.
 
 ## 7.66
 
 ### Meaning
 
-You came into being by the work of the gods. You are the path of sacred order. With the Vasus as divine powers I yoke you by the Gāyatrī metre. With spring as season and with the offering I consecrate you. With the Rudras as divine powers I yoke you by the Triṣṭubh metre. With summer as season and with the offering I consecrate you. With the Ādityas as divine powers I yoke you by the Jagatī metre. With the rains as season and with the offering I consecrate you. With all the gods as divine powers I yoke you by the Anuṣṭubh metre.
+You came into being through the work and skill of the gods. You are the path of sacred order. With the Vasus as divine powers I yoke you by the Gāyatrī metre. With spring as season and with the offering I consecrate you. With the Rudras as divine powers I yoke you by the Triṣṭubh metre. With summer as season and with the offering I consecrate you. With the Ādityas as divine powers I yoke you by the Jagatī metre. With the rains as season and with the offering I consecrate you. With all the gods as divine powers I yoke you by the Anuṣṭubh metre.
 
 ### Explanation
 
@@ -688,11 +688,11 @@ Both parts of winter share the fifth consecration, followed by a brief verse cue
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 19 of the first *praśna* (7.1.19).
+[Recitation 19]
 
 ### Explanation
 
-This broken heading introduces the long enumeration of the horse’s actions.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the long account of the horse’s actions.
 
 ## 7.69
 
@@ -728,17 +728,17 @@ After the horse stands and moves, the offerings encompass feeding, excretion and
 
 ### Meaning
 
-Damaged editorial heading for *anuvāka* 20 of the first *praśna* (7.1.20).
+[Recitation 20]
 
 ### Explanation
 
-The incomplete editorial cue precedes a declaration of sacred order and truth.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the declaration of sacred order and truth.
 
 ## 7.73
 
 ### Meaning
 
-To Agni, svāhā. To Vāyu, svāhā. To Sūrya, svāhā. You are order, the order of order. You are truth, the truth of truth. You are the path of order, the shadow of the gods, the name of immortality. It is true that you are Prajāpati. When over this powerful steed the peoples vie in splendour with the sun of heaven, choosing the waters he flows clear, acting as a sage, moving all around like a herdsman about a beast.
+To Agni, svāhā. To Vāyu, svāhā. To Sūrya, svāhā. You are order, the order of order. You are truth, the truth of truth. You are the path of order, the shadow of the gods, the name of immortality. It is true that you are Prajāpati. When the peoples vie in splendour with the sun of heaven as if over this powerful steed, he chooses the waters and flows clear. Acting as a sage, he moves all around like a herdsman circling an animal.
 
 ### Explanation
 
@@ -748,11 +748,11 @@ The subject of the last verse is uncertain. The circling herdsman gives an image
 
 ### Meaning
 
-Damaged editorial heading for the second *praśna* of Book 7.
+[Section 2]
 
 ### Explanation
 
-The new sequence of counting notes begins immediately after this editorial fragment.
+The brackets mark an editorial heading supplied from the numbering where the source mixes scripts. It introduces the second *praśna* of Book 7.
 
 ## 7.75
 
@@ -798,7 +798,7 @@ Wheeled shelters allow the session to move, while the base of the post provides 
 
 ### Meaning
 
-world lies as it were to the east. They go along the Sarasvatī. This is the path of the gods and they mount it. They go shouting insults, fastening want on another and attaining firm footing. When ten become a hundred, that is one occasion to rise from the session. Man has a hundred years and a hundred powers. They stand firm in life and power. When a hundred become a thousand that is another occasion to rise. That world measures a thousand. They win that world. If one of them dies or they suffer defeat, that too is an occasion to rise, for it is a point of passage.
+world lies as it were to the east. They go along the Sarasvatī. This is the path of the gods and they mount it. They go shouting insults, fastening want on another and attaining firm footing. When ten become a hundred, that is one occasion to rise from the session. A man lives a hundred years and has a hundredfold power. They stand firm in life and power. When a hundred become a thousand that is another occasion to rise. That world measures a thousand. They win that world. If one of them dies or they suffer defeat, that too is an occasion to rise, for it is a point of passage.
 
 ### Explanation
 
@@ -968,17 +968,17 @@ The protective enclosure of the gods is applied to the sacrificer in his rivalry
 
 ### Meaning
 
-they make when after using a greater chant arrangement they use a lesser. The Agniṣṭoma chants come before and after to avoid sameness. There is a threefold Agniṣṭoma, the Agnishtut, on verses to Agni. He wins brilliance. A fifteenfold Ukthya on verses to Indra. He wins power. A threefold Agniṣṭoma on verses to all the gods. He wins prosperity. A seventeenfold Agniṣṭoma on verses to Prajāpati, with strong Soma, to secure food. By it he reproduces.
+they make when they use a lesser chant arrangement after a greater one. The Agniṣṭoma chants come before and after to avoid sameness. There is a Trivṛt Agniṣṭoma, the Agniṣṭut, on verses to Agni. He wins brilliance. A fifteenfold Ukthya on verses to Indra. He wins power. A Trivṛt Agniṣṭoma on verses to all the gods. He wins prosperity. A seventeenfold Agniṣṭoma on verses to Prajāpati, with strong Soma, to secure food. By it he reproduces.
 
 ### Explanation
 
-The first four days place the fifteenfold Ukthya between two threefold rites and begin the second rise.
+On the first three days the fifteenfold Ukthya stands between two Agniṣṭomas with the Trivṛt arrangement of three groups of three. The fourth day begins the second rise.
 
 ## 7.97
 
 ### Meaning
 
-A twenty-onefold Ukthya on verses to Sūrya for stability, and he puts splendour in himself. A seventeenfold Agniṣṭoma on verses to Prajāpati, the Upahavya. He gains an invitation. Two twenty-sevenfold Agnishtomas on verses to Indra stand on either side for victory. Between them is a thirty-threefold Ukthya on verses to all the gods for stability. A Vishvajit Atirātra with all the Pṛṣṭha chants follows to win everything.
+A twenty-onefold Ukthya on verses to Sūrya for stability, and he puts splendour in himself. A seventeenfold Agniṣṭoma on verses to Prajāpati, the Upahavya. He gains an invitation. Two twenty-sevenfold Agniṣṭomas on verses to Indra stand on either side for victory. Between them is a thirty-threefold Ukthya on verses to all the gods for stability. A Viśvajit Atirātra with all the Pṛṣṭha chants follows to win everything.
 
 ### Explanation
 
@@ -998,7 +998,7 @@ The sixth counting note gives cues for the eleven nights.
 
 ### Meaning
 
-The seasons desired offspring but found none. They desired, “May we create offspring, secure offspring, obtain offspring, have offspring.” They saw this eleven-night rite, procured it and sacrificed with it. Then they created offspring, secured offspring, obtained offspring, had offspring. They became seasons. Hence the name of those who belong to the seasons. These are the sons of the seasons. Hence
+The seasons desired offspring but found none. They desired, “May we create offspring, secure offspring, obtain offspring, have offspring.” They saw this eleven-night rite, procured it and sacrificed with it. Then they created offspring, secured offspring, obtained offspring and had offspring. They became seasons. This accounts for the seasonal nature of the Ārtavas. These are the sons of the seasons. Hence
 
 ### Explanation
 
@@ -1008,7 +1008,7 @@ The fourfold wish is answered word for word in the account of its fulfilment.
 
 ### Meaning
 
-they are called Artavas, children of the seasons. Those who know this and sit in an eleven-night session create offspring, secure offspring, obtain offspring and have offspring. There is a Jyotis Atirātra. They set light in front to see the heavenly world. There is a six-day Prishthya. There are six seasons and six Pṛṣṭha chants. By the chants they climb the seasons, by the seasons the year. In the year they stand firm. There is a twenty-fourfold chant. Gāyatrī has twenty-four syllables.
+they are called Ārtavas. Those who know this and sit in an eleven-night session create offspring, secure offspring, obtain offspring and have offspring. There is a Jyotis Atirātra. They set light in front to see the heavenly world. There is a six-day Pṛṣṭhya. There are six seasons and six Pṛṣṭha chants. By the chants they climb the seasons, by the seasons the year. In the year they stand firm. There is a twenty-fourfold chant. Gāyatrī has twenty-four syllables.
 
 ### Explanation
 
@@ -1018,7 +1018,7 @@ The opening light and six seasonal days lead to an arrangement matching the full
 
 ### Meaning
 
-Sacred lustre belongs to Gāyatrī. They stand firm in Gāyatrī, in sacred lustre. There is a forty-fourfold chant. Triṣṭubh has forty-four syllables and Triṣṭubh is power. They stand firm in Triṣṭubh, in power. There is a forty-eightfold chant. Jagatī has forty-eight syllables and cattle belong to Jagatī. They stand firm in Jagatī, in cattle. It lasts eleven nights. There are five seasons and five children of the seasons. Standing firm in seasons, their children and the year, they secure offspring. Atiratras stand at either end to enclose the offspring.
+Sacred lustre belongs to Gāyatrī. They stand firm in Gāyatrī, in sacred lustre. There is a forty-fourfold chant. Triṣṭubh has forty-four syllables and Triṣṭubh is power. They stand firm in Triṣṭubh, in power. There is a forty-eightfold chant. Jagatī has forty-eight syllables and cattle belong to Jagatī. They stand firm in Jagatī, in cattle. It lasts eleven nights. There are five seasons and five children of the seasons. Standing firm in seasons, their children and the year, they secure offspring. Atirātras stand at either end to enclose the offspring.
 
 ### Explanation
 
@@ -1028,11 +1028,11 @@ Five seasons, five seasonal children and the year give eleven.
 
 ### Meaning
 
-“Should one die,” “a man,” “he fails,” “whose father and grandfather,” “worthy,” “speech indeed,” “full cups,” and twenty-five.
+“Should one die,” “a man,” “he succeeds,” “whose father and grandfather,” “worthy,” “speech indeed,” “indeed,” “full cups,” and twenty-five.
 
 ### Explanation
 
-The seventh counting note introduces the choice of the first Soma cup under different circumstances.
+The count gives ṛdhyate, “he succeeds.” In the passage about a sick man the prefix vi changes the sense to “he is deprived.” The first Soma cup varies with the circumstances.
 
 ## 7.103
 
@@ -1048,7 +1048,7 @@ The normal first cup maintains seniority and represents breath, while a death ca
 
 ### Meaning
 
-Those who lose a member of their consecrated company suffer loss of outgoing and incoming breath. Mitra and Varuṇa are these two breaths. They carry the two breaths round at the head. A younger son should begin with the Aśvins. The Aśvins were the younger among the gods and afterwards took the lead. They are the deities of the younger son. They lead him to the front. A man who has attained prosperity and desires stability should begin with Shukra. That sun is Shukra. He is the limit. A man reaching the limit
+Those who lose a member of their consecrated company suffer loss of outgoing and incoming breath. Mitra and Varuṇa are these two breaths. They carry the two breaths round at the head. A younger son should begin with the Aśvins. The Aśvins were the younger among the gods and came to the front from behind, as it were. They are the deities of the younger son. They lead him to the front. A man who has attained prosperity and desires stability should begin with the Śukra cup. That sun is Śukra. He is the limit. A man reaching the limit
 
 ### Explanation
 
@@ -1058,17 +1058,17 @@ The Aśvins enable a younger man to advance, while the sun marks the furthest re
 
 ### Meaning
 
-of prosperity turns back. From one limit he grasps the other. He does not become worse off. One working a hostile spell should begin with Manthin. The Manthin vessel is a vessel of affliction. He has Death seize his victim, who at once suffers harm. A man whose father and grandfather were worthy but who falls short of their standing should begin with the Agrayana. Such a man lacks speech and power, one whose father and grandfather were worthy
+of prosperity turns back. From one limit he grasps the other. He does not become worse off. One working a hostile spell should begin with Manthin. The Manthin vessel is a vessel of affliction. He has Death seize his victim, who at once suffers harm. A man whose father and grandfather were worthy but who falls short of their standing should begin with the Āgrayaṇa. Such a man lacks speech and power, one whose father and grandfather were worthy
 
 ### Explanation
 
-Shukra secures a position already reached, Manthin afflicts an enemy and Agrayana addresses a decline in family standing.
+Śukra secures a position already reached, Manthin afflicts an enemy and Āgrayaṇa addresses a decline in family standing.
 
 ## 7.106
 
 ### Meaning
 
-but who falls short of them. The Agrayana is like the chest of the sacrifice, like speech. He restores him to speech and power. He does not become worse off. One under a hostile spell should begin with the Ukthya. The Ukthya vessel is the power of all the vessels. He harnesses all that power to carry him beyond danger. He should use as preliminary verse “Sarasvatī, lead us on to better things.” Speech indeed
+but who falls short of them. The Āgrayaṇa is like the chest of the sacrifice, like speech. He restores him to speech and power. He does not become worse off. One under a hostile spell should begin with the Ukthya. The Ukthya vessel is the power of all the vessels. He harnesses all that power to carry him beyond danger. He should use as preliminary verse “Sarasvatī, lead us on to better things.” Speech indeed
 
 ### Explanation
 
@@ -1098,7 +1098,7 @@ The eighth note marks the rotation of cups through successive days.
 
 ### Meaning
 
-The cup for Indra and Vāyu belongs to Gāyatrī and so does the opening day. Hence on the opening day the cup for Indra and Vāyu is drawn. He draws it in its own place. Shukra belongs to Triṣṭubh and so does the second day. Hence on the second day Shukra is drawn. He draws it in its own place. The Agrayana belongs to Jagatī and so does the third day. Hence on the third day the Agrayana is drawn. He draws it in its own place. This indeed
+The cup for Indra and Vāyu belongs to Gāyatrī and so does the opening day. Hence on the opening day the cup for Indra and Vāyu is drawn. He draws it in its own place. Śukra belongs to Triṣṭubh and so does the second day. Hence on the second day Śukra is drawn. He draws it in its own place. The Āgrayaṇa belongs to Jagatī and so does the third day. Hence on the third day the Āgrayaṇa is drawn. He draws it in its own place. This indeed
 
 ### Explanation
 
@@ -1108,27 +1108,27 @@ Each of the first three days shares a metre with its leading cup.
 
 ### Meaning
 
-is to enter upon sacrifice when one reaches the metres. When the Agrayana is drawn the next day, he sets the sacrifice in motion again from the very point where they saw it. The second three-night group starts with Jagatī. The Agrayana belongs to Jagatī. Drawing the Agrayana on the fourth day, he draws it in its own place. They also turn back following their own metre. The cup for Indra and Vāyu belongs to Rathantara and so does the fifth day. Hence on the fifth day
+is to enter upon sacrifice when one reaches the metres. When the Āgrayaṇa is drawn the next day, he sets the sacrifice in motion again from the very point where they saw it. The second three-night group starts with Jagatī. The Āgrayaṇa belongs to Jagatī. Drawing the Āgrayaṇa on the fourth day, he draws it in its own place. They also turn back following their own metre. The cup for Indra and Vāyu belongs to Rathantara and so does the fifth day. Hence on the fifth day
 
 ### Explanation
 
-Repeating the Agrayana joins the end of the first group to the start of the second.
+Repeating the Āgrayaṇa joins the end of the first group to the start of the second.
 
 ## 7.111
 
 ### Meaning
 
-the cup for Indra and Vāyu is drawn. He draws it in its own place. Shukra belongs to Bṛhat and so does the sixth day. Hence on the sixth day Shukra is drawn. He draws it in its own place. This is to enter upon sacrifice a second time when one reaches the metres. When Shukra is drawn the next day he sets it in motion again from the point where they saw the sacrifice. The third three-night group starts with Triṣṭubh and to Triṣṭubh belongs
+the cup for Indra and Vāyu is drawn. He draws it in its own place. Śukra belongs to Bṛhat and so does the sixth day. Hence on the sixth day Śukra is drawn. He draws it in its own place. This is to enter upon sacrifice a second time when one reaches the metres. When Śukra is drawn the next day he sets it in motion again from the point where they saw the sacrifice. The third three-night group starts with Triṣṭubh and to Triṣṭubh belongs
 
 ### Explanation
 
-Shukra links the sixth and seventh days through the Bṛhat chant and the Triṣṭubh metre.
+Śukra links the sixth and seventh days through the Bṛhat chant and the Triṣṭubh metre.
 
 ## 7.112
 
 ### Meaning
 
-Shukra. Drawing Shukra on the seventh day, he draws it in its own place. They also turn back following their own metre. The Agrayana is speech and the eighth day is speech. Hence on the eighth day the Agrayana is drawn. He draws it in its own place. The cup for Indra and Vāyu is breath and the ninth day is breath. Hence on the ninth day the cup for Indra and Vāyu is drawn. He draws it in its own place. This
+Śukra. Drawing Śukra on the seventh day, he draws it in its own place. They also turn back following their own metre. The Āgrayaṇa is speech and the eighth day is speech. Hence on the eighth day the Āgrayaṇa is drawn. He draws it in its own place. The cup for Indra and Vāyu is breath and the ninth day is breath. Hence on the ninth day the cup for Indra and Vāyu is drawn. He draws it in its own place. This
 
 ### Explanation
 
@@ -1148,7 +1148,7 @@ Returning to the initial cup restores the customary order at the end.
 
 ### Meaning
 
-they reach the very end and come back from the byway to the path. It is like using a stronger draught animal to haul a load back. The metres coveted one another’s places. By this means the gods married them to one another. The fourth day is the place of Indra and Vāyu’s cup. On it the Agrayana is drawn. Hence on the ninth day, the Agrayana’s place, the cup for Indra and Vāyu is drawn. The place of Shukra is the fifth
+they reach the very end and come back from the byway to the path. It is like using a stronger draught animal to haul a load back. The metres coveted one another’s places. By this means the gods married them to one another. The fourth day is the place of Indra and Vāyu’s cup. On it the Āgrayaṇa is drawn. Hence on the ninth day, the Āgrayaṇa’s place, the cup for Indra and Vāyu is drawn. The place of Śukra is the fifth
 
 ### Explanation
 
@@ -1158,7 +1158,7 @@ The exchange between days four and nine is the first of three reciprocal matches
 
 ### Meaning
 
-day. On it the cup for Indra and Vāyu is drawn. Hence on the seventh day, the place of Indra and Vāyu’s cup, Shukra is drawn. The sixth day is the place of the Agrayana. On it Shukra is drawn. Hence on the eighth day, Shukra’s place, the Agrayana is drawn. Thus he marries the metres to one another. One who knows this gains a marriage alliance with someone better off. He also establishes agreement among the deities at the sacrifice. Hence people give to one another here.
+day. On it the cup for Indra and Vāyu is drawn. Hence on the seventh day, the place of Indra and Vāyu’s cup, Śukra is drawn. The sixth day is the place of the Āgrayaṇa. On it Śukra is drawn. Hence on the eighth day, Śukra’s place, the Āgrayaṇa is drawn. Thus he marries the metres to one another. One who knows this gains a marriage alliance with someone better off. He also establishes agreement among the deities at the sacrifice. Hence people give to one another here.
 
 ### Explanation
 
@@ -1168,7 +1168,7 @@ The matches between days five and seven and days six and eight complete the exch
 
 ### Meaning
 
-“The two Agnishtomas,” “when,” “the heavenly world,” “dear to creatures,” and five.
+“The two Agniṣṭomas,” “when,” “the heavenly world,” “dear to creatures,” and five.
 
 ### Explanation
 
@@ -1178,7 +1178,7 @@ The ninth note gives cues for the twelve-night rite.
 
 ### Meaning
 
-Prajāpati desired, “May I reproduce.” He saw this twelve-night rite, procured it and sacrificed with it. Then he reproduced. One desiring, “May I reproduce,” should sacrifice with the twelve-night rite. He reproduces. Those who discuss sacred lore ask, “Sacrifices begin with the Agniṣṭoma. Why then is the Atirātra used first?” The two Atiratras are the eyes of the sacrifice and the two Agnishtomas the pupils. If
+Prajāpati desired, “May I reproduce.” He saw this twelve-night rite, procured it and sacrificed with it. Then he reproduced. One desiring, “May I reproduce,” should sacrifice with the twelve-night rite. He reproduces. Those who discuss sacred lore ask, “Sacrifices begin with the Agniṣṭoma. Why then is the Atirātra used first?” The two Atirātras are the eyes of the sacrifice and the two Agniṣṭomas the pupils. If
 
 ### Explanation
 
@@ -1188,21 +1188,21 @@ The image of a pair of eyes explains why this rite opens with an overnight sacri
 
 ### Meaning
 
-they used the Agniṣṭoma first they would put the pupils on the outside. Hence the Atirātra is used first. Having put eyes in the sacrifice, they set the pupils in their midst. He who knows Gāyatrī with wings of light goes to heaven by radiant light. The two Agnishtomas are the wings and the eight Ukthyas between them are the body. This is Gāyatrī with wings of light. One who knows this goes by radiant light
+they used the Agniṣṭoma first they would put the pupils on the outside. Hence the Atirātra is used first. Having put eyes in the sacrifice, they set the pupils in their midst. He who knows Gāyatrī with wings of light goes to heaven by radiant light. The two Agniṣṭomas are the wings and the eight Ukthyas between them are the body. This is Gāyatrī with wings of light. One who knows this goes by radiant light
 
 ### Explanation
 
-The two Agnishtomas that acted as pupils now form wings on either side of eight days.
+The two Agniṣṭomas that acted as pupils now form wings on either side of eight days.
 
 ## 7.119
 
 ### Meaning
 
-to the heavenly world. The twelve-night rite is Prajāpati divided into twelve. The two Atiratras are the wings and the eight Ukthyas between are the body. This is Prajāpati himself, the existent one. By a session he redeems what exists. The breaths are what exists. He redeems the breaths. Those who sit in a session sit with the breaths of all these creatures. Hence people ask, “How fare these participants?” One who knows this is dear to creatures when he rises from the session.
+to the heavenly world. The twelve-night rite is Prajāpati divided into twelve. The two Atirātras are the wings and the eight Ukthyas between are the body. This is Prajāpati himself, the existent one. By a session he redeems what exists. The breaths are what exists. He redeems the breaths. Those who sit in a session sit with the breaths of all these creatures. Hence people ask, “How fare these participants?” One who knows this is dear to creatures when he rises from the session.
 
 ### Explanation
 
-The wings here are the outer Atiratras. The session is linked by wordplay with *sat*, what exists.
+The wings here are the outer Atirātras. The session is linked by wordplay with *sat*, what exists.
 
 ## 7.120
 
@@ -1248,7 +1248,7 @@ The twelve nights of consecration parallel a year, while the Upasads are grouped
 
 ### Meaning
 
-with the third three he washes the vessels, with the fourth three they cleanse themselves inwardly too. Whoever eats his victim eats his flesh. Whoever eats the cake eats his brain, whoever the scattered grain his excrement, whoever the ghee his marrow, whoever the Soma his sweat. One accepting a gift at the twelve-day rite accepts even the discharges from his head. Hence one should not officiate for another at the twelve-day rite, to keep clear of evil.
+with the third three he washes the vessels, and with the fourth three he cleanses himself inwardly too. Whoever eats his victim eats his flesh. Whoever eats the cake eats his brain, whoever the scattered grain his excrement, whoever the ghee his marrow, whoever the Soma his sweat. One accepting a gift at the twelve-day rite accepts even the discharges from his head. Hence one should not officiate for another at the twelve-day rite, to keep clear of evil.
 
 ### Explanation
 
@@ -1458,7 +1458,7 @@ The large number names from *ayuta* to *parārdha* are read here as successive p
 
 ### Meaning
 
-“At speed,” “those who discuss sacred lore,” “what,” “this indeed is attained,” “the Ādityas,” “of both,” “Prajāpati,” “they followed,” “Indra indeed was like,” “Indra indeed was slack,” “Prajāpati desired to eat food,” “that Virāj,” “that sun,” “hither,” “what has been,” “to me,” “with Agni,” “svāhā upon,” “to teeth,” “to the marked one,” “to the black one,” “to plants,” “to trees.” Twenty. “At speed,” “Prajāpati,” “when without Chandomas,” “the end,” “I invoke,” “I myself,” “to plants.” Forty-two. “At speed,” “to everything, svāhā.” Hari Om. May this be an offering to Shri Krishna.
+“At speed,” “those who discuss sacred lore,” “what,” “this indeed is attained,” “the Ādityas,” “of both,” “Prajāpati,” “they followed,” “Indra indeed was like,” “Indra indeed was slack,” “Prajāpati desired to eat food,” “that Virāj,” “that sun,” “hither,” “what has been,” “to me,” “with Agni,” “svāhā upon,” “to teeth,” “to the marked one,” “to the black one,” “to plants,” “to trees.” Twenty. “At speed,” “Prajāpati,” “when without Chandomas,” “they,” “I invoke,” “I myself,” “to plants.” Forty-two. “At speed,” “to everything, svāhā.” Hari Om. May this be an offering to Śrī Kṛṣṇa.
 
 ### Explanation
 
@@ -1478,7 +1478,7 @@ The first counting note of the next division cues the rule for correcting a mist
 
 ### Meaning
 
-On the tenth day they go at speed. On the tenth day they leave the weaker ones behind. Among those going at speed, a man who takes a wrong road, strikes a stump or stumbles falls behind. So on the tenth day, called Avivakya, a man who makes a mistake falls behind. He catches up by taking hold of the very man who speaks out to correct him. But the one who speaks out
+On the tenth day they go at speed. On the tenth day they leave the weaker ones behind. Among those going at speed, a man who takes a wrong road, strikes a stump or stumbles falls behind. So on the tenth day, called Avivākya, a man who makes a mistake falls behind. He catches up by taking hold of the very man who speaks out to correct him. But the one who speaks out
 
 ### Explanation
 
@@ -1518,7 +1518,7 @@ The mind can travel the whole earth, and sacred utterance extends beyond the fin
 
 ### Meaning
 
-“Shakvari,” “thus,” and forty-one.
+“Śakvarī,” “thus,” and forty-one.
 
 ### Explanation
 
@@ -1528,7 +1528,7 @@ The second count marks the question about the seventh day’s metre.
 
 ### Meaning
 
-Those who discuss sacred lore ask, “What does the sacrificer take from the priests on the first day of the twelve-day rite?” “Brilliance and power.” “What on the second?” “The breaths and food to eat.” “What on the third?” “These three worlds.” “What on the fourth?” “Four-footed cattle.” “What on the fifth?” “Paṅkti of five syllables.” “What on the sixth?” “The six seasons.” “What on the seventh?” “Shakvari of seven feet.”
+Those who discuss sacred lore ask, “What does the sacrificer take from the priests on the first day of the twelve-day rite?” “Brilliance and power.” “What on the second?” “The breaths and food to eat.” “What on the third?” “These three worlds.” “What on the fourth?” “Four-footed cattle.” “What on the fifth?” “Paṅkti of five syllables.” “What on the sixth?” “The six seasons.” “What on the seventh?” “Śakvarī of seven feet.”
 
 ### Explanation
 
@@ -1538,11 +1538,11 @@ From day three onward the number of the day matches what is taken from the offic
 
 ### Meaning
 
-“What on the eighth?” “Gāyatrī of eight syllables.” “What on the ninth?” “The threefold chant arrangement.” “What on the tenth?” “Virāj of ten syllables.” “What on the eleventh?” “Triṣṭubh of eleven syllables.” “What on the twelfth?” “Jagatī of twelve syllables.” This much is all there is. All that exists he takes from them.
+“What on the eighth?” “Gāyatrī of eight syllables.” “What on the ninth?” “The Trivṛt chant arrangement.” “What on the tenth?” “Virāj of ten syllables.” “What on the eleventh?” “Triṣṭubh of eleven syllables.” “What on the twelfth?” “Jagatī of twelve syllables.” This much is all there is. All that exists he takes from them.
 
 ### Explanation
 
-The threefold chant has three groups of three. The surrounding metres are counted by syllables in a line.
+The Trivṛt chant has three groups of three, matching the ninth day. The surrounding metres are counted by syllables in a line.
 
 ## 7.154
 
@@ -1558,7 +1558,7 @@ The third count recalls the image of speech extended through the rite.
 
 ### Meaning
 
-The thirteen-night rite is the twelve-day rite brought to completion, for the opening and closing days are the same day in form. It has three Atiratras. There are three worlds, and by these they attain them. The first Atirātra is the outgoing breath, the second the spreading breath, the third the incoming breath. They stand firm in outgoing, incoming and ascending breath and in food. Those who know this and sit through the thirteen nights live a full life. They say, “Speech stretched out
+The thirteen-night rite is the twelve-day rite brought to completion, for the opening and closing days are the same day in form. It has three Atirātras. There are three worlds, and by these they attain them. The first Atirātra is the outgoing breath, the second the spreading breath, the third the incoming breath. They stand firm in outgoing, incoming and ascending breath and in food. Those who know this and sit through the thirteen nights live a full life. They say, “Speech stretched out
 
 ### Explanation
 
@@ -1568,11 +1568,11 @@ The second list of breaths uses *udāna*, the ascending breath, where the first 
 
 ### Meaning
 
-is the twelve-day rite. They would cut her off if they put an Atirātra in the middle. The householder’s voice would be liable to fail.” They perform the Mahavrata after the Chandoma days. They secure uninterrupted speech and the householder’s voice does not fail. The Chandomas are cattle and the Mahavrata is food. They perform the Mahavrata after the Chandomas and stand firm in cattle and food to eat.
+is the twelve-day rite. They would cut her off if they put an Atirātra in the middle. The householder’s voice would be liable to fail.” They perform the Mahāvrata after the Chandoma days. They secure uninterrupted speech and the householder’s voice does not fail. The Chandomas are cattle and the Mahāvrata is food. They perform the Mahāvrata after the Chandomas and stand firm in cattle and food to eat.
 
 ### Explanation
 
-Placing the Mahavrata after the metrical chants preserves the continuity of speech.
+Placing the Mahāvrata after the metrical chants preserves the continuity of speech.
 
 ## 7.157
 
@@ -1598,7 +1598,7 @@ The fourteen nights embrace both classes of plants just as they embrace both wor
 
 ### Meaning
 
-they win that other world by them. When the Pṛṣṭha chants run in reverse they win this world by them. Two thirty-threefold chant arrangements stand in the middle. They attain universal sovereignty. The two are overlords. They become overlords among their equals. Atiratras stand at either end to enclose the whole.
+they win that other world by them. When the Pṛṣṭha chants run in reverse they win this world by them. Two thirty-threefold chant arrangements stand in the middle. They attain universal sovereignty. The two are overlords. They become overlords among their equals. Atirātras stand at either end to enclose the whole.
 
 ### Explanation
 
@@ -1618,7 +1618,7 @@ The fifth note cues a second account of the fourteen nights.
 
 ### Meaning
 
-Prajāpati went to the heavenly world. The gods followed him. The Ādityas and the cattle followed them. The gods said, “The very cattle we lived on have followed us here.” They devised this fourteen-night rite in response. By the Pṛṣṭha chants the Ādityas climbed to heaven. By the two three-day groups they sent the cattle back to this world. By the Pṛṣṭhas the Ādityas prospered in that other world and by the two three-day groups in this
+Prajāpati went to the heavenly world. The gods followed him. The Ādityas and the cattle followed them. The gods said, “The very cattle we lived on have followed us here.” They devised this fourteen-night rite for them. By the Pṛṣṭha chants the Ādityas climbed to heaven. By the two three-day groups they sent the cattle back to this world. By the Pṛṣṭhas the Ādityas prospered in that other world and by the two three-day groups in this
 
 ### Explanation
 
@@ -1638,7 +1638,7 @@ The central chants balance the two groups on either side like a load on a carryi
 
 ### Meaning
 
-The Pṛṣṭhas are might and strength. They place might and strength in the middle. They go by Bṛhat and Rathantara. This earth is Rathantara and that heaven Bṛhat. By these two they go and on these two they stand firm. These are the two straight paths of sacrifice. By them they go to heaven. Those who undertake the Pṛṣṭhas in forward order climb onward to heaven. A three-day group runs in reverse for their descent and their firm footing. They rise having prospered in both worlds. There are fourteen nights. Of these ten correspond to the ten syllables of Virāj. Virāj is food. By Virāj they secure food. The other four are the four quarters. They stand firm in the quarters. Atiratras stand at either end to enclose the whole.
+The Pṛṣṭhas are might and strength. They place might and strength in the middle. They go by Bṛhat and Rathantara. This earth is Rathantara and that heaven Bṛhat. By these two they go and on these two they stand firm. These are the two straight paths of sacrifice. By them they go to heaven. Those who undertake the Pṛṣṭhas in forward order climb onward to heaven. A three-day group runs in reverse for their descent and their firm footing. They rise having prospered in both worlds. There are fourteen nights. Of these ten correspond to the ten syllables of Virāj. Virāj is food. By Virāj they secure food. The other four are the four quarters. They stand firm in the quarters. Atirātras stand at either end to enclose the whole.
 
 ### Explanation
 
@@ -1688,7 +1688,7 @@ The seventh counting note preserves cue words and a final count for recitation.
 
 ### Meaning
 
-Indra was as if slack, without a footing. He feared the Asuras and turned to Prajāpati. He gave him this thunderbolt, the fifteen-night rite. With it Indra routed the Asuras, won victory and attained glory. With the Agniṣṭut he burnt evil away. With the fifteen nights he put vigour, strength, power and prowess into himself. Those who knowingly sit through the fifteen nights rout their rivals, win victory and attain glory. With the Agniṣṭut they burn evil away.
+Indra was slack, as it were, and had no firm footing. He feared the Asuras and turned to Prajāpati. Prajāpati gave him this thunderbolt, the fifteen-night rite. With it Indra routed the Asuras, won victory and attained glory. With the Agniṣṭut he burnt evil away. With the fifteen nights he put vigour, strength, power and prowess into himself. Those who knowingly sit through the fifteen nights rout their rivals, win victory and attain glory. With the Agniṣṭut they burn evil away.
 
 ### Explanation
 
@@ -1698,7 +1698,7 @@ Indra’s recovery supplies the pattern for the human performers. The Agniṣṭ
 
 ### Meaning
 
-With the fifteen nights they put vigour, strength, power and prowess into themselves. These nights bring livestock. Fifteen nights make a half-month, and half-month by half-month the year is reached. Livestock breed in step with the year. Hence these nights bring livestock. These nights lead to heaven. Fifteen nights make a half-month, and half-month by half-month the year is reached. The year is the heavenly world. Hence they lead to heaven. There is a three-day sequence of Light, Cow and Life. This earth is Light, the middle region is Cow.
+With the fifteen nights they put vigour, strength, power and prowess into themselves. These nights bring livestock. Fifteen nights make a half-month, and half-month by half-month the year is reached. Livestock breed in step with the year. Hence these nights bring livestock. These nights lead to heaven. Fifteen nights make a half-month, and half-month by half-month the year is reached. The year is the heavenly world. Hence they lead to heaven. There is a three-day sequence of Light, Cow and Life. This earth is Light, the middle region
 
 ### Explanation
 
@@ -1708,7 +1708,7 @@ Two arguments begin with the same half-month. One turns on the breeding cycle an
 
 ### Meaning
 
-That world is Life. They climb these very worlds. If the Pṛṣṭhas were to one side, the carrying pole would be out of balance. The Pṛṣṭhas come in the middle to balance the load. The Pṛṣṭhas are vigour and prowess. They put vigour and prowess in the middle. They proceed by the Bṛhat and Rathantara. This earth is the Rathantara, that world the Bṛhat. By these two they proceed, and on these two they gain a footing. These are the two straight paths of the sacrifice. By them they reach the heavenly world.
+is Cow and that world is Life. They climb these very worlds. If the Pṛṣṭhas were to one side, the carrying pole would be out of balance. The Pṛṣṭhas come in the middle to balance the load. The Pṛṣṭhas are vigour and prowess. They put vigour and prowess in the middle. They proceed by the Bṛhat and Rathantara. This earth is the Rathantara, that world the Bṛhat. By these two they proceed, and on these two they gain a footing. These are the two straight paths of the sacrifice. By them they reach the heavenly world.
 
 ### Explanation
 
@@ -1798,7 +1798,7 @@ The outward and returning sequences balance one another. The closing pair of ben
 
 ### Meaning
 
-“They enclose,” “by the Divākīrtya itself,” “on both sides,” “without a footing,” “they sit,” and twenty-one.
+“They take hold,” “by the Divākīrtya itself,” “on both sides,” “not without a footing,” “they sit,” and twenty-one.
 
 ### Explanation
 
@@ -1828,7 +1828,7 @@ The two sets of chants keep the ascending performers within bounds, just as they
 
 ### Meaning
 
-The Divākīrtya is the back and the days with Para melodies are the flanks. They flank the Divākīrtya. Hence the flanks lie on either side of the back. Here the most cups are drawn and the most praise recited. Thus they tie a knot in the middle of the sacrifice to keep it from coming apart. Seven cups are drawn. There are seven vital openings in the head. They put the vital breaths into the sacrificers. By the Pṛṣṭhas in forward order they climb to that world.
+The Divākīrtya is the back and the days with Para melodies are the flanks. They flank the Divākīrtya. Hence the flanks lie on either side of the back. Here the most cups are drawn and the most praise recited. Thus they tie a knot in the middle of the sacrifice to keep it from coming apart. Seven cups are drawn. There are seven vital breaths in the head. They put the vital breaths into the sacrificers. By the Pṛṣṭhas in forward order they climb to that world.
 
 ### Explanation
 
@@ -1878,7 +1878,7 @@ The speaker seeks to take over another man’s sacrifice while leaving its harmf
 
 ### Meaning
 
-I call it here with the offering. I gather in your good work, your offspring and your livestock. I hear your commands, the verses for kindling, the two streams of ghee, the two portions of butter, the summons and the response. I claim the fore-offerings and after-offerings, the offering to Sviṣṭakṛt, Iḍā, the blessings and heaven. With Agni, Indra, Soma, Sarasvatī, Viṣṇu and the deities, with the offering verse and the invitatory verse, I call your Svāhā here. I take your sacrifice over which Vaṣaṭ was cried, the chant, the recitation, the response, the cup, Iḍā and the blessings.
+I call it here with the offering. I gather in your good work, your offspring and your livestock. I shatter your ritual commands, the kindling verses, the two streams of ghee, the two portions of ghee, the summons and the response. I claim the fore-offerings and after-offerings, the offering to Sviṣṭakṛt, Iḍā, the blessings and heaven. With Agni, Indra, Soma, Sarasvatī, Viṣṇu and the deities, with the offering verse and the invitatory verse, I call your Svāhā here. I take your sacrifice over which Vaṣaṭ was cried, the chant, the recitation, the response, the cup, Iḍā and the blessings.
 
 ### Explanation
 
@@ -2308,7 +2308,7 @@ Thirty-two is now divided into the thirty syllables of Virāj and the pair of da
 
 ### Meaning
 
-“Day,” “in these,” “within,” “sixteen,” “together,” and seventeen.
+“They brought,” “in these,” “intervening,” “sixteen,” “together,” and seventeen.
 
 ### Explanation
 
@@ -2588,11 +2588,11 @@ The twelfth recitation note gives the first animal as its cue.
 
 ### Meaning
 
-May the ram protect you with the beasts for cooking, the red-necked one with goats, the silk-cotton tree with growth, the parṇa with sacred knowledge, the plakṣa with sacrificial power, the banyan with drinking cups, the udumbara with nourishment, Gāyatrī with the metres, the threefold form with the praise forms. You are protectors. May the protectors protect you. We call you, beloved among the beloved, greatest among those who swell with plenty. We call you, lord of treasures among treasures, O treasure of mine.
+May the ram protect you with the beasts for cooking, the red-necked one with goats, the silk-cotton tree with growth, the parṇa with sacred knowledge, the plakṣa with sacrificial power, the banyan with drinking cups, the udumbara with nourishment, Gāyatrī with the metres, the threefold form with the praise forms. You are protectors. May the protectors protect you. We call you, beloved among the beloved, greatest among kinsmen. We call you, lord of treasures among treasures, O treasure of mine.
 
 ### Explanation
 
-Animals, trees and forms of sacred verse each bring a particular protection. The expression for those who swell with plenty is uncertain.
+Animals, trees and forms of sacred verse each bring a particular protection. The closing invocation addresses the horse as a beloved kinsman and lord of treasures.
 
 ## 7.259
 
@@ -2748,7 +2748,7 @@ The nineteenth note links cues from the exchanges around the horse to the final 
 
 ### Meaning
 
-Mother, Ambālī, Ambikā, no one leads me. The little horse sleeps. Fortunate woman, dweller in Kāmpīla, cover yourselves together in the heavenly world. Let me urge on the bearer of seed, urge on the bearer of seed yourself. Let us two stretch out our four legs together. May the male who deposits seed deposit seed for you two. Put the eager member between the raised thighs. Drive on the anointed one, the upraised one, the one who gives women the pleasure of life.
+“Mother, Ambālī, Ambikā, no one leads me. The little horse sleeps.” Fortunate woman, dweller in Kāmpīla, cover yourselves together in the heavenly world. Let me urge on the begetter. You too, urge on the begetter. Let us two stretch out our four legs together. May the male who deposits seed deposit seed for you two. Put the eager member between the raised thighs. Drive on the anointed one, the upraised one, who gives women the pleasure of life, who…
 
 ### Explanation
 
@@ -2758,7 +2758,7 @@ The queen and the horse are addressed as a pair in the fertility rite. The terms
 
 ### Meaning
 
-He runs into their opening, the hidden darling of women, who struck the quivering member into their black mark. Mother, Ambālī, Ambikā, no one fucks me. The little horse sleeps. Raise her upright like a load of bamboo on a hill. Then let her middle swell as when one winnows in a cold wind. Mother, Ambālī, Ambikā, no one fucks me. The little horse sleeps. When the doe eats barley…
+…runs into their opening, the hidden darling of women, who thrust the quivering member into their black mark. “Mother, Ambālī, Ambikā, no one fucks me. The little horse sleeps.” Raise her upright like a load of bamboo on a hill. Then let her middle swell as when one winnows in a cold wind. “Mother, Ambālī, Ambikā, no one fucks me. The little horse sleeps.” When the doe eats barley…
 
 ### Explanation
 
@@ -2788,7 +2788,7 @@ The father’s exclamation is obscure. The prayer for fragrant mouths and the wa
 
 ### Meaning
 
-“The ruddy one,” and twenty-five.
+The index for section 20 gives “the tawny one” and counts twenty-five more words.
 
 ### Explanation
 
@@ -2798,7 +2798,7 @@ The twentieth note points to the figure being yoked in the chant.
 
 ### Meaning
 
-Bhūr, Bhuvas, Suvar. May the Vasus anoint you with Gāyatrī metre, the Rudras with Triṣṭubh metre, the Ādityas with Jagatī metre. By the path the wind took to the waters, Indra’s dear body, by that path, singer, bring our horse back to us. Puffed grains (3), powers (3), glory for me (4)! For barley and cattle. Gods, eat this food. Prajāpati, eat this food. They yoke the great ruddy one who moves around those standing still. The lights shine in heaven. They yoke his two lovely bays to the chariot, winged, red, bold, bearing men. Making a sign for the one without a sign and beauty for the one without beauty, O young men, you were born together with the dawns.
+Earth, air, heaven. May the Vasus anoint you with Gāyatrī metre, the Rudras with Triṣṭubh metre, the Ādityas with Jagatī metre. Come, singer. By the path the wind took to the waters, Indra’s dear body, bring our horse back to us. Puffed grains (3), powers (3), glory for me (4)! For barley and cattle. Gods, eat this food. Prajāpati, eat this food. They yoke the tawny, ruddy one who moves around those standing still. The lights shine in heaven. They yoke his two lovely bays to the chariot, winged, red, bold, bearing men. Making a sign for the one without a sign and beauty for the one without beauty, O young man, you were born together with the dawns.
 
 ### Explanation
 
@@ -2808,7 +2808,7 @@ The numbers mark prolonged sounds in the call over the food. Its wording is unce
 
 ### Meaning
 
-“To the breath drawn in,” twenty-eight.
+The index for section 21 gives “to the breath drawn in” and counts twenty-eight more words.
 
 ### Explanation
 
@@ -2828,7 +2828,7 @@ The calls pass from the breaths and tissues that hold a body together to the rit
 
 ### Meaning
 
-“To the bound one,” thirty-eight.
+The index for section 22 gives “to the bound one” and counts thirty-eight more words.
 
 ### Explanation
 
@@ -2858,7 +2858,7 @@ The index gives twenty-five section openings, a shorter set of cues with a count
 
 ### Meaning
 
-“The cows’ session,” “he goes,” “the year,” “half-months,” “a pair in the middle,” “by the gods’ path itself,” “prowess,” and thirteen.
+The index for section 1 gives “the cows’ session indeed,” “he goes,” “the year,” “half-months,” “a pair in the middle,” “by the gods’ path itself” and “prowess.” It counts thirteen more words.
 
 ### Explanation
 
@@ -2868,7 +2868,7 @@ The first counting note introduces the account of the year-long session.
 
 ### Meaning
 
-The cows, having no horns, sat through this session with the desire, “May horns grow on us.” They had sat for ten months when horns grew. They rose, saying, “We have succeeded.” Those on whom none grew rose after completing the year, saying, “We have succeeded.” Both groups, those on whom horns grew and those on whom they did not, rose saying, “We have succeeded.” This is the cows’ session.
+The cows, having no horns, sat through this session with the desire, “May horns grow on us.” They had sat for ten months when horns grew. They rose, saying, “We have succeeded.” Those on whom none grew rose after completing the year, saying, “We have succeeded.” Both groups, those on whom horns grew and those on whom they did not, rose saying, “We have succeeded.” The cows’ session is…
 
 ### Explanation
 
@@ -2878,7 +2878,7 @@ Both groups claim success, though only one has obtained the horns for which the 
 
 ### Meaning
 
-The year is the cows’ session. Those who knowingly undertake the year succeed. Hence the hornless cow goes about at ease through the two rainy months, for she won this by the session. Hence whatever is done at the home of one sitting through the year is done as something gained, secured and won. Those who undertake the year launch out on the ocean. Whoever cannot see the far shore of the ocean does not emerge from it.
+…the year. Those who undertake the year knowing this succeed. Hence the hornless cow goes about at ease through the two rainy months, for she won this by the session. Hence whatever is done at the home of one sitting through the year is done as something gained, secured and won. Those who undertake the year launch out on the ocean. Whoever cannot see the far shore of the ocean does not emerge from it. The year…
 
 ### Explanation
 
@@ -2888,7 +2888,7 @@ The precise description of the hornless cow’s movement in the rains is uncerta
 
 ### Meaning
 
-The year is the ocean. Its far shore is the pair of Atirātras. Those who knowingly undertake the year reach the closing verse unharmed. The first Atirātra is this earth, the last that world. The first is mind, the last speech. The first is breath drawn in, the last breath going out. The first is the start, the last the way out. The Atirātra is a Vaiśvānara Jyotiṣṭoma. They put light in front of themselves to give a glimpse of heaven. The opening day has the twenty-fourfold form. There are twenty-four half-months.
+…is the ocean. Its far shore is the pair of Atirātras. Those who knowingly undertake the year reach the closing verse unharmed. The first Atirātra is this earth, the last that world. The first is mind, the last speech. The first is breath drawn in, the last breath going out. The first is the start, the last the way out. The Atirātra is a Vaiśvānara Jyotiṣṭoma. They put light in front of themselves to give a glimpse of heaven. The opening day has the twenty-fourfold form. Twenty-four half-months…
 
 ### Explanation
 
@@ -2898,7 +2898,7 @@ The two overnight rites mark the limits of the year through a series of pairs, f
 
 ### Meaning
 
-Those half-months make the year. As they set out they gain a footing in the year. Its chant verses number three hundred and sixty. So many are the nights of the year. They attain both forms of the year. They perform the subsequent days to bring it to completion unharmed. There are six-day sequences. The six seasons make the year. They gain a footing in the seasons and the year. Cow and Life are the two praise forms in the middle. They place a mating pair in the middle of the year.
+…make a year. As they set out, they gain a footing in the year. Its chant verses number three hundred and sixty. So many are the nights of the year. They attain both forms of the year. They perform the subsequent days to bring it to completion unharmed. There are six-day sequences. The six seasons make the year. They gain a footing in the seasons and the year. Cow and Life are the two praise forms in the middle. A mating pair in the middle of the year…
 
 ### Explanation
 
@@ -2908,7 +2908,7 @@ The opening chant measures the year twice, by twenty-four half-months and by thr
 
 ### Meaning
 
-They place it there for reproduction. Light is on either side. That is the unyoking. The metres themselves come to release. Further, by the six-day sequence with Light at both ends they go to heaven. The expounders of sacred knowledge ask, “They sit. By what do they travel?” One should answer, “By the path of the gods.” The metres are the path of the gods, Gāyatrī, Triṣṭubh and Jagatī. Gāyatrī is Light, Triṣṭubh Cow, Jagatī Life. With these praise forms they travel by the very path of the gods.
+…they place there for procreation. Light is on either side. That is the unyoking. The metres themselves come to release. Further, by the six-day sequence with Light at both ends they go to heaven. The expounders of sacred knowledge ask, “They sit. By what do they travel?” One should answer, “By the path of the gods.” The metres Gāyatrī, Triṣṭubh and Jagatī are the path of the gods. Gāyatrī is Light, Triṣṭubh Cow, Jagatī Life. With these praise forms they travel by the very path of the gods.
 
 ### Explanation
 
@@ -2928,7 +2928,7 @@ The fixed melody and changing verses explain continuity and movement. The positi
 
 ### Meaning
 
-“Let us rise,” “of them,” “therefore,” and two.
+The index for section 2 gives “let us rise,” “of them” and “therefore.” It counts two more words.
 
 ### Explanation
 
@@ -2958,7 +2958,7 @@ The second group receives nourishment in place of horns. The cows’ track becom
 
 ### Meaning
 
-“The ocean indeed,” and thirty-four.
+The index for section 3 gives “the ocean indeed” and counts thirty-four more words.
 
 ### Explanation
 
@@ -2988,7 +2988,7 @@ Two principal melodies serve as the raft. The junction of the rites is pictured 
 
 ### Meaning
 
-“The Āditya cup,” “of that very thing,” and two.
+The index for section 4 gives “the Āditya cup” and “of that very thing.” It counts two more words.
 
 ### Explanation
 
@@ -3018,7 +3018,7 @@ The alternating cups and the ten-night sequence both serve generation. The latte
 
 ### Meaning
 
-“With the metres themselves,” “of these,” “down,” and nineteen.
+The index for section 5 gives “with the metres themselves,” “of these” and “down.” It counts nineteen more words.
 
 ### Explanation
 
@@ -3028,7 +3028,7 @@ The fifth counting note cues the contest over the metres.
 
 ### Meaning
 
-If two Soma pressings coincide, he should begin the morning recitation deep in the night. Being first, he takes speech, the deities and the metres for himself first. He should make the opening verse one containing “bull.” He takes Indra away from their morning pressing. Further, they say it should be done at the beginning of each pressing. He takes Indra away from them at the beginning of each pressing. “For lying down, for sitting down, for mastery over Gāyatrī, Triṣṭubh, Jagatī, Anuṣṭubh and Paṅkti, Svāhā!” The metres are the lying down and the sitting down.
+If Soma is pressed at two rites at the same time, he should begin the morning recitation deep in the night. By going first he takes away their speech, by going first their deities, by going first their metres. He should make the opening verse one containing “bull.” He takes Indra away from their morning pressing. Further, they say it should be used at the start of each pressing. At each such start he takes Indra away from them. “For lying down, for sitting down, for mastery over Gāyatrī, Triṣṭubh, Jagatī, Anuṣṭubh and Paṅkti, Svāhā!” The metres are the lying down and the sitting down.
 
 ### Explanation
 
@@ -3038,7 +3038,7 @@ The two sacrifices compete for divine attendance. Beginning before the rival and
 
 ### Meaning
 
-With the metres themselves he takes away their metres. He should recite the Sajanīya, the Vihavya and Agastya’s Kayāśubhīya. All that exists extends just so far. He takes from them all that exists. If the vat should split at the morning pressing, they should chant on verses to Viṣṇu containing “Śipiviṣṭa.” Whatever overflows the sacrifice flows over to Viṣṇu Śipiviṣṭa. That is Viṣṇu Śipiviṣṭa. He puts the excess into the excess. Further, by reaching the excess through the excess he secures it. If it splits at midday, they should make the melody end in Vaṣaṭ. Vaṣaṭ is the foundation of sacrifice. They bring it to a firm footing. At the third pressing they do the same.
+With the metres themselves he takes away their metres. The Sajanīya should be recited, the Vihavya should be recited, Agastya’s Kayāśubhīya should be recited. All that exists extends just so far. He takes from them all that exists. If the vat splits at the morning pressing, they should chant on verses to Viṣṇu containing “Śipiviṣṭa.” Whatever overflows the sacrifice flows over to Viṣṇu Śipiviṣṭa. That is Viṣṇu Śipiviṣṭa. He puts the excess into the excess. Further, by reaching the excess through the excess they secure it. If the vat splits at midday, they should make the melody end in Vaṣaṭ. Vaṣaṭ is the foundation of sacrifice. They bring it to a firm footing. At the third pressing they do the same.
 
 ### Explanation
 
@@ -3048,7 +3048,7 @@ The remedies for a split Soma vat vary by pressing. Morning overflow goes to Vi�
 
 ### Meaning
 
-“He draws out,” “up,” “those who,” “day,” “having reached,” and fifteen.
+The index for section 6 gives “he draws out,” “up,” “those who,” “day” and “having reached.” It counts fifteen more words.
 
 ### Explanation
 
@@ -3098,7 +3098,7 @@ The milk mixture, cakes and porridge preserve the shares of the missing Soma day
 
 ### Meaning
 
-“No fixed day,” “they make,” “with twelve,” and twenty.
+The index for section 7 gives “no fixed day,” “they make” and “with twelve, thus.” It counts twenty more words.
 
 ### Explanation
 
@@ -3138,7 +3138,7 @@ Indra retains a separate share of curds in addition to the cake offered to him w
 
 ### Meaning
 
-They seize a victim for Prajāpati. Prajāpati is the sacrifice. Thus they do not let the sacrifice go. For six months going out from here the Brahman’s chant is the Abhivarta. The Abhivarta is sacred utterance. By sacred utterance they go turning towards heaven, for heaven lies uphill from here. “Indra, bring us resolve as a father does for his sons. Help us on this journey, much-invoked one. May we live to reach the light.” This is the Brahman’s chant for six months coming back from there. This world is light, offspring are light. They come back looking upon this world and greeting it.
+They seize a victim for Prajāpati. Prajāpati is the sacrifice. Thus they do not let the sacrifice go. For six months going out from here the Brahman’s chant is the Abhivarta. The Abhivarta is sacred utterance. By sacred utterance they go turning heaven towards themselves, for the way to heaven from here is like going upstream. “Indra, bring us resolve as a father does for his sons. Help us on this journey, much-invoked one. May we live to reach the light.” This is the Brahman’s chant of those returning from there for six months. This world is light, offspring are light. They come back looking upon this world and greeting it.
 
 ### Explanation
 
@@ -3148,7 +3148,7 @@ The outward half-year calls for a chant of turning towards heaven. The homeward 
 
 ### Meaning
 
-“Of the hall,” “seventeenfold,” “of Prajāpati,” “he sings,” “from the directions themselves food to eat,” “towards,” and eleven.
+The index for section 8 gives “of the hall,” “seventeenfold,” “of Prajāpati,” “he sings,” “from the directions themselves food to eat” and “towards.” It counts eleven more words.
 
 ### Explanation
 
@@ -3168,7 +3168,7 @@ The cry retrieves the power lost at the close of the rite. The other chants are 
 
 ### Meaning
 
-Behind it they chant the Anuśloka. Reaching the end of the sacrifice, they win a share of praise. The Adhvaryu sings the main chant with nine verses. A person has nine vital openings. He puts the vital breaths into the sacrificers. All the verses belong to Indra. They put power in the breaths. He sings without a response. Hence a person can bend back all the other limbs towards the head, but not the head itself. The Rathantara is fifteenfold. They secure power.
+Behind it they chant the Anuśloka. Reaching the end of the sacrifice, they win a share of praise. The Adhvaryu sings the main chant with nine verses. A person has nine vital breaths. He puts these breaths into the sacrificers. All the verses belong to Indra. They put power in the breaths. He sings without a response. Hence a person can bend back all the other limbs except the head. The Rathantara is fifteenfold. They secure power.
 
 ### Explanation
 
@@ -3208,7 +3208,7 @@ The three priests rise on different supports. Each ascent gives the whole group 
 
 ### Meaning
 
-“Unsuccessful,” “free of hunger,” “that year,” “creatures,” “the highest indeed,” and thirty.
+The index for section 9 gives “unsuccessful,” “free of hunger,” “that year,” “creatures” and “the highest indeed.” It counts thirty more words.
 
 ### Explanation
 
@@ -3218,7 +3218,7 @@ The ninth note anticipates a striking reversal in the account of hunger.
 
 ### Meaning
 
-With the Arkya Prajāpati created creatures by the thousand. With the Ilānda he secured cut food for them. With the Arkya the sacrificers create creatures. With the Ilānda they secure cut food for the creatures already created. Hence in a year when the session succeeds, creatures are hungry, for the performers take their food and nourishment. In a year when it fails, creatures are free of hunger.
+With the Arkya chant Prajāpati created creatures by the thousand. With the Ilānda he secured harvested food for them. With the Arkya the sacrificers create creatures. With the Ilānda they secure harvested food for the creatures already created. Hence in a year when the session succeeds, creatures are hungry, for the performers take their food and nourishment. In a year when it fails, creatures are free of hunger.
 
 ### Explanation
 
@@ -3258,7 +3258,7 @@ The paired origins of the chants are followed by a human pair. The couple’s in
 
 ### Meaning
 
-“The hide,” forty-nine.
+The index for section 10 gives “the hide” and counts forty-nine words.
 
 ### Explanation
 
@@ -3268,7 +3268,7 @@ The tenth note takes its cue from the hide pierced in the rite.
 
 ### Meaning
 
-They pierce the hide. They pierce away the participants’ evil. “Do not miss. Do not shoot beyond,” he says. Thus they pierce away their evil exactly. Slave women place water pots on their heads and dance around the Mārjālīya fire, stamping their feet and singing “Here is honey.” Honey is the gods’ highest food. They secure the highest food. They stamp their feet and put greatness into the participants.
+They pierce the hide. They pierce away the participants’ evil. “Do not miss. Do not shoot beyond,” he says. Thus they strike directly at the evil in them and pierce it away. Slave women place water pots on their heads and dance around the Mārjālīya fire, stamping their feet and singing “Here is honey.” Honey is the gods’ highest food. They secure the highest food. They stamp their feet and put greatness into the participants.
 
 ### Explanation
 
@@ -3278,7 +3278,7 @@ The shot must hit its mark. The women’s song and stamping each bring a separat
 
 ### Meaning
 
-“To the one raining together,” “to the Raibhī songs, Svāhā,” and two.
+The index for section 11 gives “to what rains all together” and “to the Raibhī songs, Svāhā!” It counts two more words.
 
 ### Explanation
 
@@ -3308,7 +3308,7 @@ As the rain ceases and heat returns, the list turns to different kinds of recite
 
 ### Meaning
 
-“To the one with a mind, Svāhā,” “to the one without a self, Svāhā,” and two.
+The index for section 12 gives “to the one with a mind, Svāhā!” and “to the one without a self, Svāhā!” It counts two more words.
 
 ### Explanation
 
@@ -3338,7 +3338,7 @@ The pairs extend from reproduction to the tissues of the body and finally to the
 
 ### Meaning
 
-“Who you,” thirty-eight.
+The index for section 13 gives the opening words “who” and “you” and counts thirty-eight words.
 
 ### Explanation
 
@@ -3358,7 +3358,7 @@ The opening verb “yoke” continues to govern the repeated dedications for lif
 
 ### Meaning
 
-“To Agni,” “to Aditi,” “to Anumati,” forty-seven.
+The index for section 14 gives “for Agni,” “for Aditi” and “for Anumati.” It counts forty-seven words.
 
 ### Explanation
 
@@ -3378,7 +3378,7 @@ Six offerings each link a deity, metre, praise form, melody and season. Four add
 
 ### Meaning
 
-“Unappeased,” “by one who has pressed Soma,” and forty-one.
+The index for section 15 gives “unappeased” and “by one who has pressed Soma.” It counts forty-one more words.
 
 ### Explanation
 
@@ -3398,7 +3398,7 @@ The reception for the two guests leaves a further obligation to Rudra, identifie
 
 ### Meaning
 
-Rudra does not rise unappeased in anger against his offspring and livestock. There are ten offerings. A person has nine vital openings, the navel making ten. He puts the vital breaths into the sacrificer. Further, Virāj has ten syllables. Virāj is food. He gains a footing in Virāj, in food to eat. They say, “He must be built with the seasons, metres, praise forms and Pṛṣṭhas.” When he prepares these offerings he builds him with the seasons, metres, praise forms and Pṛṣṭhas. They say, “One who has pressed Soma must conquer the directions.”
+Rudra does not rise unappeased in anger against his offspring and livestock. There are ten offerings. A person has nine vital breaths, the navel making ten. He puts the vital breaths into the sacrificer. Further, Virāj has ten syllables. Virāj is food. He gains a footing in Virāj, in food to eat. They say, “He must be built with the seasons, metres, praise forms and Pṛṣṭhas.” When he prepares these offerings he builds him with the seasons, metres, praise forms and Pṛṣṭhas. They say, “One who has pressed Soma must conquer the directions.”
 
 ### Explanation
 
@@ -3418,7 +3418,7 @@ The same rite bears two names from its divine and human precedents. The verses e
 
 ### Meaning
 
-“Who of what breathes,” “heaven,” “the sun,” thirty-eight.
+The index for section 16 gives “who of what breathes,” “heaven” and “the sun.” It counts thirty-eight words.
 
 ### Explanation
 
@@ -3438,7 +3438,7 @@ The question about the divine ruler is followed by the explicit dedication of th
 
 ### Meaning
 
-“He who gives the self,” “earth,” “Agni,” thirty-nine.
+The index for section 17 gives “he who gives the self,” “earth” and “Agni.” It counts thirty-nine words.
 
 ### Explanation
 
@@ -3458,7 +3458,7 @@ Earth, vegetation and fire correspond to the heaven, stars and sun of the preced
 
 ### Meaning
 
-“O Brahman, may there,” forty-one.
+The index for section 18 gives “O Brahman, may there” and counts forty-one words.
 
 ### Explanation
 
@@ -3478,7 +3478,7 @@ The prayer names the people, working animals and crops that sustain a kingdom. T
 
 ### Meaning
 
-“Vāyu is your yokemate, racer,” “I take hold of you,” “safely take me across,” and forty-three.
+The index for section 19 gives “Vāyu is your yokemate, racer,” “I take hold of you” and “safely carry me across.” It counts forty-three more words.
 
 ### Explanation
 
@@ -3508,7 +3508,7 @@ After the third crossing the requests turn to sustaining the speaker’s breathi
 
 ### Meaning
 
-“The seed has sprung,” thirty-one.
+The index for section 20 gives “the seed has sprung” and counts thirty-one words.
 
 ### Explanation
 
@@ -3528,7 +3528,7 @@ The pronouncement joins a good harvest and favourable conditions in all three wo
 
 ### Meaning
 
-“For Agni,” twenty-four.
+The index for section 21 gives “for Agni” and counts twenty-four words.
 
 ### Explanation
 
@@ -3548,7 +3548,7 @@ The list gives offerings for contingencies concerning the horse. The precise ref
 
 ### Meaning
 
-“To Agni the deliverer from distress,” thirty.
+The index for section 22 gives “to Agni the deliverer from distress” and counts thirty words.
 
 ### Explanation
 
@@ -3568,7 +3568,7 @@ Three expressions for release distinguish distress, offence and guilt. The last 
 
 ### Meaning
 
-“It bowed to the waters,” “as,” “to me,” and four.
+The index for section 23 gives “it bowed to the waters,” “as” and “to me.” It counts four more words.
 
 ### Explanation
 
@@ -3598,7 +3598,7 @@ The pairs now include complementary powers of worship, government and transport.
 
 ### Meaning
 
-“Those of yours,” forty-four.
+The index for section 24 gives “those of yours” and counts forty-four words.
 
 ### Explanation
 
@@ -3618,7 +3618,7 @@ The gods of the three regions are each asked to secure a place for the sacrifice
 
 ### Meaning
 
-“The open mouth,” “he carried,” and twelve.
+The index for section 25 gives “the open mouth” and “he carried.” It counts twelve more words.
 
 ### Explanation
 

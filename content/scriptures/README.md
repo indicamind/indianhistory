@@ -82,6 +82,8 @@ In Sabha Parva the supplied numbering goes from 23 to 25 in chapter 2.23, at rea
 
 In 2.34.24 the introduction and Ghatotkacha’s first words form a single entry. The source numbers the next passage 26. The English notes retain the different accounts of Chitrangada’s father in 1.235.17 and 2.33.29, and mark uncertain names and divisions in the catalogue of plants at 2.57.44–57.
 
+The accounts of Duryodhana’s fall and those who laughed differ at 2.74.6–9, 2.76.44–45 and 2.77.31–32. The game retains its repeated declarations of victory, including the clipped word at 2.85.33. The reading follows Draupadi’s question about the order of the stakes at 2.89.19–22, the appearances of new garments at 2.90.49–50 and the break after “mother” in Prahlada’s answer at 2.90.88.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

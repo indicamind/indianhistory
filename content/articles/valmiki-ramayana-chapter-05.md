@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Sundara Kanda, Hanuman Crosses the Ocean and Finds Sita"
-excerpt: "Hanuman leaps from Mount Mahendra, enters Lanka after dark and searches Ravana’s palace. From a tree in the ashoka grove he sees a woman in a worn yellow cloth."
+title: "Valmiki Ramayana — Sundara Kanda, Hanuman’s Journey to Lanka and Sita’s Message"
+excerpt: "Hanuman crosses the ocean and finds Sita in the ashoka grove. He shows her Rama’s ring and offers to carry her home. Sita gives him a jewel and a message for Rama."
 scriptureChapterFor: valmiki-ramayana
 chapter: 5
-publishedThroughVerse: 819
+publishedThroughVerse: 1769
 tags: [Scriptures, Ramayana, Valmiki, Sundara Kanda]
 textSourceHash: e491b3e7a0df009bbc58c5cd4ec6ac2067a8f4d1ee828916d69467ba66c0aa34
 ---
@@ -16,7 +16,13 @@ From the rampart Hanuman imagines telling Rama that he has failed. He thinks of 
 
 Hidden in the leaves of a shimshapa tree, Hanuman sees a woman surrounded by rakshasis. He studies her clothes and the shape of her ornaments. He remembers the pieces of jewellery that fell from the sky and looks to see which ones are missing. [1]
 
-This translation covers the first 15 sargas of Sundara Kanda, 5.1.1–5.15.54, entries 5.1–5.819 in this reader. [1]
+Ravana comes to the grove. Sita sets a blade of grass between them and tells him to return her to Rama. The rakshasis threaten to eat her. One of them, Trijata, tells the others of a dream in which she saw Rama and Sita together and Ravana on his way south. [1]
+
+Hanuman wonders how he can speak to Sita without frightening her. Still hidden among the branches, he begins to tell the story of Rama. Sita looks up, hears him out and asks how he came to know the brothers. [1]
+
+When Hanuman shows her the ring engraved with Rama’s name, Sita takes it in her hands. He offers to carry her back across the ocean. She asks him instead to bring Rama to Lanka. For proof that they have met, she gives Hanuman a memory to recount and a jewel she has kept tied in her garment. [1]
+
+This translation covers the first 40 sargas of Sundara Kanda, 5.1.1–5.40.25, entries 5.1–5.1769 in this reader. [1]
 
 ## 5.1
 
@@ -8208,6 +8214,9506 @@ At the sight of Sita the Wind’s son rejoiced. In thought he went to Rama and p
 
 Hanuman is still in the tree. His first journey back to Rama takes place in his mind.
 
+## 5.820
+
+### Meaning
+
+Having praised Sita, who deserved all praise, and Rama, delightful in his virtues, the foremost vanara fell once more into anxious thought.
+
+### Explanation
+
+The echo of the verb for praising in Sita’s epithet gives her the first place in Hanuman’s reflections.
+
+## 5.821
+
+### Meaning
+
+Radiant Hanuman thought for a moment. With eyes clouded by tears he lamented over Sita.
+
+### Explanation
+
+His joy at finding her gives way to grief over her condition.
+
+## 5.822
+
+### Meaning
+
+“Lakshmana, trained by his elders, honours her. She is dear to his elder brother. If even Sita suffers distress, the power of time is hard indeed to escape.
+
+### Explanation
+
+Rama is the elder to whom Lakshmana looks up.
+
+## 5.823
+
+### Meaning
+
+The queen knows the resolve of Rama and wise Lakshmana. Like the Ganga at the coming of the rain clouds, she is not shaken beyond measure.
+
+### Explanation
+
+Her knowledge of the brothers’ determination steadies her under the strain.
+
+## 5.824
+
+### Meaning
+
+Raghava deserves Vaidehi and this dark-eyed woman deserves him. They match in disposition, age and conduct, in birth and the marks they bear.”
+
+### Explanation
+
+Hanuman sees their fitness for each other in both character and appearance.
+
+## 5.825
+
+### Meaning
+
+Looking at her, bright as new gold, like Shri beloved of all the world, he went to Rama in thought and spoke these words,
+
+### Explanation
+
+Shri is the goddess of prosperity. Sita’s radiance recalls her even here in captivity.
+
+## 5.826
+
+### Meaning
+
+“For this wide-eyed woman’s sake mighty Vali was slain and Kabandha, Ravana’s equal in valour, was struck down.
+
+### Explanation
+
+Hanuman reckons up the victories won in the course of the search.
+
+## 5.827
+
+### Meaning
+
+Rama attacked and killed the rakshasa Viradha of terrible prowess in battle in the forest, as great Indra killed Shambara.
+
+### Explanation
+
+The likeness pairs a victory in the forest with one of Indra’s battles.
+
+## 5.828
+
+### Meaning
+
+Fourteen thousand rakshasas of dreadful deeds were slain at Janasthana with arrows like tongues of fire.
+
+### Explanation
+
+The number belongs to the force that fought Rama at Janasthana.
+
+## 5.829
+
+### Meaning
+
+Khara was killed in battle, Trishiras struck down and mighty Dushana too, by Rama who knows himself.
+
+### Explanation
+
+The first name is printed *karaḥ*. The companions named with him point to Khara.
+
+## 5.830
+
+### Meaning
+
+On her account Sugriva gained sovereignty over the vanaras, so hard to win, honoured throughout the world and once guarded by Vali.
+
+### Explanation
+
+Rama’s search for Sita brought him into alliance with Sugriva.
+
+## 5.831
+
+### Meaning
+
+For the sake of this wide-eyed woman I too crossed the glorious ocean, lord of streams and rivers, and searched this city.
+
+### Explanation
+
+Hanuman adds his own journey to the deeds he has recalled.
+
+## 5.832
+
+### Meaning
+
+If Rama were to turn the earth to its ocean bounds upside down for her sake, and the whole universe too, I would think it right.
+
+### Explanation
+
+The scale of what Rama might do grows from the earth to the universe.
+
+## 5.833
+
+### Meaning
+
+Sovereignty over the three worlds or Sita, daughter of Janaka? The whole kingdom of the three worlds would fall short of a fraction of Sita’s worth.
+
+### Explanation
+
+Hanuman answers his own choice between dominion and Sita.
+
+## 5.834
+
+### Meaning
+
+This is Sita, steadfast in her vow to her husband, daughter of great Janaka, the righteous king of Mithila.
+
+### Explanation
+
+The name of her father leads Hanuman to recall her birth.
+
+## 5.835
+
+### Meaning
+
+She rose through the earth in a field cut by the tip of a plough, covered with the lovely dust of tilled ground, fine as lotus pollen.
+
+### Explanation
+
+The comparison turns the soil of the furrow into the dust of a flower.
+
+## 5.836
+
+### Meaning
+
+She is the renowned eldest daughter-in-law of King Dasharatha, valiant, noble in character and never turning back in battle.
+
+### Explanation
+
+Her place in Dasharatha’s family follows the account of her birth in Janaka’s land.
+
+## 5.837
+
+### Meaning
+
+This is the beloved wife of Rama, who knows dharma, remembers kindness and knows himself. She has fallen into the power of rakshasis.
+
+### Explanation
+
+The wife of so accomplished a man now answers to her captors.
+
+## 5.838
+
+### Meaning
+
+She gave up every pleasure. Driven by the strength of her love for her husband, she entered the lonely forest without a thought for its hardships.
+
+### Explanation
+
+Hanuman recalls Sita’s choice to share Rama’s exile.
+
+## 5.839
+
+### Meaning
+
+Content with fruit and roots, devoted to serving her husband, she knew as great a joy in the forest as at home.
+
+### Explanation
+
+The source of that joy was being with Rama.
+
+## 5.840
+
+### Meaning
+
+And now this woman of golden limbs, who always speaks with a lovely smile, bears this torment, though she deserves no misfortune.
+
+### Explanation
+
+The remembered smile makes the present suffering especially hard for Hanuman to see.
+
+## 5.841
+
+### Meaning
+
+Raghava longs to see this virtuous woman, snatched away by Ravana, as a thirsty traveller longs to see a place that offers water.
+
+### Explanation
+
+A *prapā* is a place set up to give passers-by drinking water.
+
+## 5.842
+
+### Meaning
+
+Surely Raghava will rejoice to regain her, like a king driven from his kingdom who recovers his land.
+
+### Explanation
+
+A kingdom could never equal Sita in value, but recovering one can suggest the joy of reunion.
+
+## 5.843
+
+### Meaning
+
+Deprived of the pleasures she desired and parted from her kin, she keeps herself alive in the hope of meeting him again.
+
+### Explanation
+
+Hanuman sees that hope as her reason for living.
+
+## 5.844
+
+### Meaning
+
+She sees neither the rakshasis nor these flowering, fruit-bearing trees. Surely with her heart fixed on one thing she sees Rama alone.
+
+### Explanation
+
+Her gaze seems to pass through everything in the grove.
+
+## 5.845
+
+### Meaning
+
+A husband is a woman’s finest ornament, dearer than any jewel. Deprived of him, she who deserves adornment has lost her lustre.
+
+### Explanation
+
+The word for ornament applies first to a husband and then to jewellery.
+
+## 5.846
+
+### Meaning
+
+Lord Rama does something very hard. Parted from her, he keeps himself alive and does not sink under his grief.
+
+### Explanation
+
+Hanuman considers what it costs Rama to endure the same separation.
+
+## 5.847
+
+### Meaning
+
+Even my heart aches to know that this dark-haired woman, with eyes like a hundred-petalled lotus, deserves happiness and suffers instead.
+
+### Explanation
+
+The printed fragments *j* and *ātvā* appear to represent *jñātvā*, knowing.
+
+## 5.848
+
+### Meaning
+
+Patient as the earth, her eyes like lotuses, she used to have Rama and Lakshmana to protect her. Now rakshasis with misshapen eyes guard her at the foot of a tree.
+
+### Explanation
+
+The repeated verb for guarding changes its sense with the change of guards.
+
+## 5.849
+
+### Meaning
+
+Like a lotus pool struck by frost she has lost her beauty. Crushed by one misfortune after another, like a chakravaki parted from her mate, Janaka’s daughter has come to a pitiable state.
+
+### Explanation
+
+The female ruddy goose gives a second image, this time of separation.
+
+## 5.850
+
+### Meaning
+
+The ashokas with their branch tips bent down under flowers bring her deep grief. So too does the cool moon rising with its many thousands of rays as the chill passes.”
+
+### Explanation
+
+Trees whose name promises freedom from sorrow now deepen it. The opening of the verb for rising is irregular.
+
+## 5.851
+
+### Meaning
+
+Having considered the matter, the mighty, swift champion of the vanaras settled in the tree, his mind made up that this was indeed Sita.
+
+### Explanation
+
+Hanuman’s reflections confirm his identification of the captive.
+
+## 5.852
+
+### Meaning
+
+Then the moon rose clear and bright as a bed of white water lilies and moved through the cloudless sky like a wild goose through blue water.
+
+### Explanation
+
+The white bird against the blue recalls the bright moon in the open sky.
+
+## 5.853
+
+### Meaning
+
+With his spotless radiance the moon waited on the Wind’s son with cool rays, as though lending him a hand.
+
+### Explanation
+
+The moonlight helps Hanuman see what lies below.
+
+## 5.854
+
+### Meaning
+
+Then he saw Sita, her face like the full moon, pressed down under the weight of grief like a laden boat low in the water.
+
+### Explanation
+
+The burden of sorrow has a visible effect on her bearing.
+
+## 5.855
+
+### Meaning
+
+Longing for a closer look at Vaidehi, Hanuman, the Wind’s son, saw terrible rakshasis posted nearby.
+
+### Explanation
+
+The guards come into view around Sita.
+
+## 5.856
+
+### Meaning
+
+One had a single eye, another a single ear. One could wrap herself in her ears, another had none. One had pointed ears and another breathed through a nose on top of her head.
+
+### Explanation
+
+The account passes from guard to guard, beginning with their eyes, ears and noses.
+
+## 5.857
+
+### Meaning
+
+One had an enormous body and head, another a long, thin neck. One had her hair in disarray, one was bald, another wore a blanket of hair.
+
+### Explanation
+
+The hair of the last forms a covering for her body.
+
+## 5.858
+
+### Meaning
+
+One had drooping ears and forehead, another a hanging belly and breasts. One had dangling lips, another lips that reached her chin. One had a long face, another dangling knees.
+
+### Explanation
+
+The repeated word *lamba* describes features that hang down.
+
+## 5.859
+
+### Meaning
+
+One was short, another tall, one bent double, one misshapen and another a dwarf. One had a gaping mouth, another a twisted mouth, one tawny eyes and another a distorted face.
+
+### Explanation
+
+Hanuman sees no uniformity of height or build among the guards.
+
+## 5.860
+
+### Meaning
+
+Misshapen, some tawny and some black, quick to anger and fond of quarrelling, they carried great spears, hammers and clubs of black iron.
+
+### Explanation
+
+The final word for a club appears shortened here. It occurs in full at 5.866.
+
+## 5.861
+
+### Meaning
+
+They had the faces of boars, deer, tigers, buffaloes, goats and jackals. Some had the feet of elephants, camels or horses. Others had heads sunk down into their bodies.
+
+### Explanation
+
+The animal features extend from their faces to their feet.
+
+## 5.862
+
+### Meaning
+
+Some had only one hand and one foot. Some had the ears of asses or horses, others those of cows, elephants or monkeys.
+
+### Explanation
+
+The word *hari* in the last comparison is taken here as a monkey.
+
+## 5.863
+
+### Meaning
+
+Some had enormous noses, others noses set sideways, others no noses at all. Some had noses like elephants’ trunks, others breathed through noses on their foreheads.
+
+### Explanation
+
+The comparison with an elephant has extra letters in the source.
+
+## 5.864
+
+### Meaning
+
+Some had elephant feet, huge feet, cows’ feet or tufts on their feet. Some had enormous heads and necks, others enormous breasts and bellies.
+
+### Explanation
+
+The unusual *pādacūḷikāḥ* appears to describe tufts on the feet.
+
+## 5.865
+
+### Meaning
+
+Some had enormous mouths and eyes, others long tongues and nails. Some had the faces of goats, elephants, cows or sows,
+
+### Explanation
+
+The opening compound appears to lack a vowel in the word for mouth.
+
+## 5.866
+
+### Meaning
+
+others the faces of horses, camels or asses. Terrible to behold, these rakshasis bore spears and clubs in their hands, quick to anger and fond of quarrels.
+
+### Explanation
+
+The weapons and temper of the guards are mentioned again together.
+
+## 5.867
+
+### Meaning
+
+Gaping mouths, hair the colour of smoke, faces all out of shape. The rakshasis drank constantly, always fond of meat and liquor.
+
+### Explanation
+
+The word for meat, *māṃsa*, is divided between two printed forms.
+
+## 5.868
+
+### Meaning
+
+Their limbs were smeared with flesh and blood and they fed on flesh and blood. The best of vanaras saw them, a sight to make the hair stand on end,
+
+### Explanation
+
+The words for flesh and blood occur twice, first on their bodies and then as their food.
+
+## 5.869
+
+### Meaning
+
+seated in a ring around a great thick-trunked tree. Beneath it was the queen, the blameless princess.
+
+### Explanation
+
+The circle of guards frames the place where Sita sits.
+
+## 5.870
+
+### Meaning
+
+Glorious Hanuman marked Janaka’s daughter, her radiance gone, tormented by grief, her hair caked with dirt.
+
+### Explanation
+
+The names of Janaka and of grief have irregular spellings in the line.
+
+## 5.871
+
+### Meaning
+
+She was like a star that had exhausted its store of merit and fallen to earth. Rich in the reputation of her virtue, she was denied a sight of her husband.
+
+### Explanation
+
+The image assumes that a heavenly being falls when the merit that earned its place runs out.
+
+## 5.872
+
+### Meaning
+
+Stripped of her finest ornaments, she had her love for her husband as her ornament. The king of the rakshasas held her captive, cut off from her kin.
+
+### Explanation
+
+The second use of ornament gives the place of the lost jewels to her devotion.
+
+## 5.873
+
+### Meaning
+
+She was like a cow elephant parted from her herd, trapped by a lion and held fast, like a crescent moon veiled by autumn clouds at the close of the rains.
+
+### Explanation
+
+The elephant suggests captivity and the moon a brightness scarcely visible.
+
+## 5.874
+
+### Meaning
+
+Her looks had suffered, like a lute gone out of tune for want of a hand to touch it. Her proper place was under her husband’s authority. How out of place she was in the power of rakshasis!
+
+### Explanation
+
+The word for being in tune also conveys fitness in the comparison of the two households.
+
+## 5.875
+
+### Meaning
+
+In the midst of the ashoka grove she was plunged into an ocean of sorrow, surrounded by those women like Rohini beset by a planet.
+
+### Explanation
+
+The juxtaposition of *aśoka*, free of sorrow, and *śoka*, sorrow, returns.
+
+## 5.876
+
+### Meaning
+
+Hanuman saw the queen like a creeper without flowers. Her limbs were smeared with dirt, yet her own beauty adorned her.
+
+### Explanation
+
+The flowerless vine recalls the ornaments she has lost.
+
+## 5.877
+
+### Meaning
+
+Like a lotus stalk coated in mud, she shone and did not shine. In a dirty, threadbare cloth
+
+### Explanation
+
+The two statements about her lustre stand side by side.
+
+## 5.878
+
+### Meaning
+
+Hanuman saw that radiant, fawn-eyed woman, the queen whose face was sad but whose spirit remained high through her husband’s might.
+
+### Explanation
+
+The paired words *dīna* and *adīna* distinguish her expression from her spirit.
+
+## 5.879
+
+### Meaning
+
+Her own conduct protected dark-eyed Sita. Hanuman saw her, her eyes like those of a fawn, looking about her in every direction like a frightened young doe,
+
+### Explanation
+
+Her eyes suggest both the beauty and the alarm of the animal.
+
+## 5.880
+
+### Meaning
+
+seeming to burn the trees in tender leaf with her sighs, a mass of sorrows, a wave of suffering risen up before him.
+
+### Explanation
+
+The heat of her breath seems enough to scorch the fresh leaves.
+
+## 5.881
+
+### Meaning
+
+At the sight of Maithili, so patient, her limbs so finely proportioned, beautiful without ornaments, the Wind’s son felt incomparable delight.
+
+### Explanation
+
+The joy belongs to Hanuman, who has at last found the woman he sought.
+
+## 5.882
+
+### Meaning
+
+Seeing her with her intoxicating eyes, Hanuman shed tears of joy there and paid homage to Raghava.
+
+### Explanation
+
+His earlier tears of grief have given way to tears of joy.
+
+## 5.883
+
+### Meaning
+
+Having bowed to Rama and Lakshmana, valiant Hanuman, delighted at the sight of Sita, concealed himself.
+
+### Explanation
+
+Hanuman remains out of sight as he watches the grove.
+
+## 5.884
+
+### Meaning
+
+As he looked about the grove of flowering trees, searching for Vaidehi, little of the night remained.
+
+### Explanation
+
+The difficult *kiṃcicceṣā* appears to mean that only a little of the night was left.
+
+## 5.885
+
+### Meaning
+
+Late in the night he heard the sacred recitations of brahmarakshasas who knew the Veda with its six limbs and performed the foremost sacrifices.
+
+### Explanation
+
+The six limbs are the auxiliary disciplines of Vedic study.
+
+## 5.886
+
+### Meaning
+
+Then the mighty ten-necked one, strong of arm, woke to the sweet sounds of instruments playing auspicious music.
+
+### Explanation
+
+The sound of the instruments marks the awakening of Ravana.
+
+## 5.887
+
+### Meaning
+
+The powerful king of the rakshasas woke at his usual hour. His garlands and clothes hung loose as his thoughts turned to Vaidehi.
+
+### Explanation
+
+Ravana thinks of Sita as soon as he wakes.
+
+## 5.888
+
+### Meaning
+
+Wild with intoxication and drawn powerfully to her by the god of love, the rakshasa could not keep that desire hidden within him.
+
+### Explanation
+
+The god Madana is named as the force driving Ravana towards her.
+
+## 5.889
+
+### Meaning
+
+Decked in all his ornaments and bearing a splendour beyond compare, he went to the grove, where many trees grew bearing every kind of flower and fruit,
+
+### Explanation
+
+The description follows Ravana to the entrance of the grove.
+
+## 5.890
+
+### Meaning
+
+ringed with lotus pools, adorned with flowers of many kinds, marvellous in the changing colours of birds always in high spirits,
+
+### Explanation
+
+The flowers and moving birds give the grove its variety of colour.
+
+## 5.891
+
+### Meaning
+
+full of fabulous beasts of many sorts that delighted the eye. Looking along avenues with gateways of gems and gold,
+
+### Explanation
+
+The term *īhāmṛga* can denote an animal of the imagination.
+
+## 5.892
+
+### Meaning
+
+he entered the ashoka grove itself, thick with trees, crowded with herds of deer of many kinds and carpeted with fallen fruit.
+
+### Explanation
+
+The verb for entering completes the movement begun several lines earlier.
+
+## 5.893
+
+### Meaning
+
+About a hundred women followed the descendant of Pulastya as he walked, like the women of the gods and Gandharvas following great Indra.
+
+### Explanation
+
+The patronymic identifies Ravana through his ancestor Pulastya.
+
+## 5.894
+
+### Meaning
+
+Some of the women took up golden lamps. Some held whisks of hair and others palm-leaf fans.
+
+### Explanation
+
+The procession includes light bearers and attendants carrying two kinds of fan.
+
+## 5.895
+
+### Meaning
+
+Some walked ahead carrying water in golden pitchers. Others took up swords and mats and walked behind.
+
+### Explanation
+
+The forms for swords and seats appear shortened. The latter is taken as a word for woven mats.
+
+## 5.896
+
+### Meaning
+
+One skilful woman took in her right hand a gleaming vessel made of gems and filled with drink.
+
+### Explanation
+
+The words for skilful and right echo one another. The irregular *brājatam* appears to describe the gleam of the vessel.
+
+## 5.897
+
+### Meaning
+
+Another walked behind him holding a parasol with a staff of gold, white as a royal swan and bright as the full moon.
+
+### Explanation
+
+The golden staff stands out against the white canopy.
+
+## 5.898
+
+### Meaning
+
+Their eyes heavy with sleep and drink, Ravana’s finest women followed their heroic husband like streaks of lightning following a cloud.
+
+### Explanation
+
+In the comparison Ravana is the dark cloud.
+
+## 5.899
+
+### Meaning
+
+Their necklaces and armlets were awry, their cosmetics smudged, their hair coming loose and their faces moist with sweat.
+
+### Explanation
+
+The ornaments have shifted from their proper places.
+
+## 5.900
+
+### Meaning
+
+The fair-faced women swayed with sleep and the lingering effects of drink. Sweat had wilted the flowers on their bodies and fine garlands tangled in their hair.
+
+### Explanation
+
+The description of the women still shows the effects of the night.
+
+## 5.901
+
+### Meaning
+
+His beloved wives, women with intoxicating eyes, followed the lord of the rakshasas as he went, out of both great regard and desire.
+
+### Explanation
+
+Their feelings for Ravana lead into the account of where his own thoughts lie.
+
+## 5.902
+
+### Meaning
+
+Their mighty husband, a fool enslaved by desire, his mind fixed on Sita, looked splendid with his slow and graceful gait.
+
+### Explanation
+
+The repetition of *manda* describes his folly and then the pace of his walk.
+
+## 5.903
+
+### Meaning
+
+Then the vanara son of the Wind heard the jingling of the fine women’s girdles and the sound of their anklets.
+
+### Explanation
+
+Hanuman hears the procession approaching.
+
+## 5.904
+
+### Meaning
+
+Hanuman saw the man of unmatched deeds and inconceivable strength and valour arrive at the gate,
+
+### Explanation
+
+The king has come within sight of Hanuman’s perch.
+
+## 5.905
+
+### Meaning
+
+lit on every side by the many lamps soaked in fragrant oil that were carried ahead of him.
+
+### Explanation
+
+The lamps taken up by the women now illuminate the king.
+
+## 5.906
+
+### Meaning
+
+Full of lust, pride and intoxication, with long coppery eyes glancing sideways, he looked like Kandarpa in person with his bow cast aside.
+
+### Explanation
+
+Kandarpa is the god of love, usually pictured with his bow.
+
+## 5.907
+
+### Meaning
+
+He gracefully trailed a fine spotless garment, bright as the foam of nectar churned up, which had slipped loose and caught on his armlet.
+
+### Explanation
+
+The whiteness of the cloth recalls the foam produced in the churning for nectar.
+
+## 5.908
+
+### Meaning
+
+Hidden among leafy boughs and screened by dense flowers, Hanuman began to study him closely as he seemed to draw near.
+
+### Explanation
+
+The branches conceal the watcher while the lamps show him the approaching king.
+
+## 5.909
+
+### Meaning
+
+Watching, that elephant among vanaras then saw Ravana’s choicest women in the fullness of beauty and youth.
+
+### Explanation
+
+Hanuman now sees the women whose ornaments he heard.
+
+## 5.910
+
+### Meaning
+
+Encircled by those beautiful women, the renowned king entered the pleasure grove resounding with the calls of deer and birds.
+
+### Explanation
+
+The compressed wording at the opening of the description of the grove is irregular.
+
+## 5.911
+
+### Meaning
+
+He saw the king of the rakshasas, son of Vishravas, drunk, mighty, with pointed ears and ornaments of many kinds.
+
+### Explanation
+
+Vishravas is Ravana’s father.
+
+## 5.912
+
+### Meaning
+
+The powerful vanara saw that radiant king surrounded by the loveliest women like the moon among the stars.
+
+### Explanation
+
+The text ascribes brilliance to both the watcher and the king.
+
+## 5.913
+
+### Meaning
+
+“This is mighty-armed Ravana,” thought the radiant vanara Hanuman, son of the Wind, and sprang down.
+
+### Explanation
+
+Hanuman recognises the figure at the centre of the procession.
+
+## 5.914
+
+### Meaning
+
+Fierce as his own radiance was, Hanuman was shaken by Ravana’s splendour. He nestled in a hollow among the leaves and hid himself.
+
+### Explanation
+
+His movement ends in another hiding place in the tree.
+
+## 5.915
+
+### Meaning
+
+Ravana drew near, eager to see the woman with dark tresses, lovely hips, breasts set close together and eyes dark at the corners.
+
+### Explanation
+
+The next numbered passage opens with Sita’s reply. The words of Ravana to which she responds do not intervene in this source.
+
+## 5.916
+
+### Meaning
+
+Hearing those words of the fierce rakshasa, Sita in her distress softly gave a sorrowful answer in a plaintive voice.
+
+### Explanation
+
+Sita replies to Ravana. The speeches that follow show what he has asked of her.
+
+## 5.917
+
+### Meaning
+
+Weeping, trembling and stricken with sorrow, the lovely, suffering Sita, faithful to her husband and thinking of him alone,
+
+### Explanation
+
+Her thoughts remain with Rama even as she prepares to answer Ravana.
+
+## 5.918
+
+### Meaning
+
+placed a blade of grass between them. She of the pure smile replied, “Turn your mind away from me. Set it on your own women.
+
+### Explanation
+
+Sita puts the grass between herself and Ravana before speaking.
+
+## 5.919
+
+### Meaning
+
+You have no more right to seek me than an evildoer has to seek success. Faithful to one husband, born into a great family and married into a righteous one, I cannot do a forbidden and disgraceful deed.”
+
+### Explanation
+
+Sita speaks of what she owes both to the family of her birth and to the one she joined in marriage.
+
+## 5.920
+
+### Meaning
+
+Having said this to Ravana, illustrious Vaidehi turned her back on the rakshasa and spoke again,
+
+### Explanation
+
+Having placed the grass between them, she now faces away.
+
+## 5.921
+
+### Meaning
+
+“I am another man’s wife. I cannot be a wife for you. Consider dharma carefully and follow the practice of good men faithfully.
+
+### Explanation
+
+The repetition of *sādhu* gives emphasis to both considering dharma and acting on it.
+
+## 5.922
+
+### Meaning
+
+Night-rover, other men’s wives deserve protection just as yours do. Judge by your own case and take your pleasure with your own wives.
+
+### Explanation
+
+Sita asks Ravana to apply to other households the standard he would expect for his own.
+
+## 5.923
+
+### Meaning
+
+Other men’s wives bring ruin on a man who is dissatisfied with his own, fickle, ruled by wandering senses and bent on deceit.
+
+### Explanation
+
+The irregular ending of *nikṛtiprajñām* is taken with the description of the deceitful man.
+
+## 5.924
+
+### Meaning
+
+Are there no good men here? Or do you refuse to follow them? Led astray, do you disregard the wholesome advice of men of discernment?
+
+### Explanation
+
+Sita asks whether the fault lies in the absence of counsel or in Ravana’s refusal to heed it.
+
+## 5.925
+
+### Meaning
+
+Even prosperous kingdoms and cities perish under a king who cannot govern himself and delights in misrule.
+
+### Explanation
+
+Self-command is the first requirement Sita sets for a ruler.
+
+## 5.926
+
+### Meaning
+
+So too this Lanka, crammed with jewels, has fallen under your rule. Through your wrongdoing alone it will soon perish.
+
+### Explanation
+
+She places responsibility for the fate of the whole city on its king.
+
+## 5.927
+
+### Meaning
+
+Ravana, when a shortsighted evildoer is struck down by his own deeds, all creatures rejoice at his destruction.
+
+### Explanation
+
+The warning concerns how his subjects will greet his end.
+
+## 5.928
+
+### Meaning
+
+The people you have wronged, delighted, will say of you, a doer of evil, ‘What good fortune that such a calamity has overtaken this brute!’
+
+### Explanation
+
+Sita gives the injured people a voice in the scene she foresees.
+
+## 5.929
+
+### Meaning
+
+You cannot tempt me with power or wealth. I am as inseparable from Raghava as light is from the sun.
+
+### Explanation
+
+Her refusal rests on a bond she regards as part of her very nature.
+
+## 5.930
+
+### Meaning
+
+Having pillowed my head on the honoured arm of the lord of the world, how could I rest it on another man’s arm?
+
+### Explanation
+
+The repeated verb for placing something beneath oneself makes the question intimate.
+
+## 5.931
+
+### Meaning
+
+I am a fitting wife for that lord of the earth alone, as knowledge befits a Brahmin who knows himself and has bathed at the end of his vows.
+
+### Explanation
+
+The bath marks the completion of a period of disciplined study.
+
+## 5.932
+
+### Meaning
+
+Ravana, please reunite me in my misery with Rama, as one would bring the lord of elephants together with a cow elephant in heat in the forest.
+
+### Explanation
+
+The image reverses the order of the pair, naming the male elephant as the one brought to his mate.
+
+## 5.933
+
+### Meaning
+
+If you wish to keep your position and escape a dreadful death, you would do well to make a friend of Rama, that bull among men.
+
+### Explanation
+
+Sita offers Ravana a way to preserve his own rule.
+
+## 5.934
+
+### Meaning
+
+A thunderbolt once hurled might spare one like you. Death might spare you for a long time. But Raghava, lord of the world, will not spare you once angered.
+
+### Explanation
+
+Sita sets Rama’s wrath beyond even the reach of Death.
+
+## 5.935
+
+### Meaning
+
+You will hear the mighty sound of Rama’s bow like the crash of a thunderbolt released by Indra of the hundred sacrifices.
+
+### Explanation
+
+The thunderbolt now gives the sound of the coming attack.
+
+## 5.936
+
+### Meaning
+
+Before long well-jointed arrows bearing the marks of Rama and Lakshmana will rain down here like serpents with blazing mouths.
+
+### Explanation
+
+The marks identify the two archers whose arrows reach Lanka.
+
+## 5.937
+
+### Meaning
+
+Fletched with heron feathers, they will fall on every side, slaying rakshasas and making the city impassable.
+
+### Explanation
+
+The density of the falling arrows will close off movement through the city.
+
+## 5.938
+
+### Meaning
+
+That great Garuda, Rama, will swoop down and snatch up the great serpents, the chiefs of the rakshasas, as Vinata’s son seizes snakes.
+
+### Explanation
+
+The bird and his prey stand for Rama and the rakshasa leaders.
+
+## 5.939
+
+### Meaning
+
+Soon my husband, the subduer of enemies, will take me away from you as Vishnu with three strides took radiant glory from the asuras.
+
+### Explanation
+
+Sita compares her recovery with Vishnu’s recovery of prosperity from the asuras.
+
+## 5.940
+
+### Meaning
+
+Rakshasa, when Janasthana’s stronghold lay in ruins and the rakshasa army had been cut down, you were powerless. That was when you did this evil deed.
+
+### Explanation
+
+Sita recalls the defeat of the forces at Janasthana before her abduction.
+
+## 5.941
+
+### Meaning
+
+Vilest of men, you entered the empty hermitage of those two lions among men and carried me off when the brothers had gone out.
+
+### Explanation
+
+Ravana chose the moment when neither brother was there to confront him.
+
+## 5.942
+
+### Meaning
+
+Once you had caught the scent of Rama and Lakshmana, you could no more stand in their sight than a dog could in the sight of two tigers.
+
+### Explanation
+
+Even the scent of the two would be enough to drive him away.
+
+## 5.943
+
+### Meaning
+
+In battle your grip on that pair would last no longer than Vritra’s hold when he tried to check both arms of Indra with one of his own.
+
+### Explanation
+
+The compressed comparison sets one arm against two, as Ravana would face both brothers.
+
+## 5.944
+
+### Meaning
+
+My lord Rama, together with Sumitra’s son, will soon draw out your life with his arrows as the sun draws up a little water.”
+
+### Explanation
+
+The small quantity of water suggests how quickly the sun can take it away.
+
+## 5.945
+
+### Meaning
+
+Hearing Sita’s harsh words, the king of the rakshasas gave an unwelcome answer to the woman so pleasing to behold.
+
+### Explanation
+
+The wordplay sets the displeasure of his words against the pleasure of seeing her.
+
+## 5.946
+
+### Meaning
+
+“The more a man coaxes women, the more he falls into their power. The more pleasantly he speaks, the more they despise him.
+
+### Explanation
+
+Ravana treats Sita’s refusal as an affront to his efforts to win her.
+
+## 5.947
+
+### Meaning
+
+The desire you have aroused in me reins in my anger like a skilful charioteer checking horses that have found an open road.
+
+### Explanation
+
+The horses represent the anger that would otherwise race ahead.
+
+## 5.948
+
+### Meaning
+
+Desire plays men strange tricks. They come to feel pity and affection for the very person on whom their desire is fixed.
+
+### Explanation
+
+Ravana describes the attachment that restrains him.
+
+## 5.949
+
+### Meaning
+
+That is why I do not have you killed, fair-faced woman, though you deserve death and humiliation for your devotion to a sham renunciation.
+
+### Explanation
+
+Ravana calls Sita’s austerity false. The irregular verb is read as *ghātayāmi*, have someone killed.
+
+## 5.950
+
+### Meaning
+
+For each and every harsh word you speak to me, Maithili, you deserve a terrible death.”
+
+### Explanation
+
+The repeated pronouns apply the threat separately to every word.
+
+## 5.951
+
+### Meaning
+
+Having said this to Vaidehi, Ravana, king of the rakshasas, flew into a rage and spoke further to Sita,
+
+### Explanation
+
+His account of holding his anger in check gives way to an explicit threat.
+
+## 5.952
+
+### Meaning
+
+“I must honour the two months I set as your limit. Then, beautiful woman, come to my bed.
+
+### Explanation
+
+Ravana specifies the interval he will allow her.
+
+## 5.953
+
+### Meaning
+
+If after those two months you still refuse to have me as your husband, they will slaughter you in the kitchen for my breakfast.”
+
+### Explanation
+
+The threat names both the place of slaughter and the meal for which she will be prepared.
+
+## 5.954
+
+### Meaning
+
+Seeing Janaki threatened by the rakshasa king, the wide-eyed daughters of the gods and Gandharvas despaired.
+
+### Explanation
+
+The attendants witness the threat and respond to Sita’s plight.
+
+## 5.955
+
+### Meaning
+
+Some by movements of their lips, others by their eyes and faces gave courage to Sita as the rakshasa threatened her.
+
+### Explanation
+
+Their reassurance takes the form of gestures.
+
+## 5.956
+
+### Meaning
+
+Reassured by them, Sita spoke in her own defence to Ravana, king of the rakshasas, proud of her conduct and her courage.
+
+### Explanation
+
+Sita answers on the strength of her own character.
+
+## 5.957
+
+### Meaning
+
+“Surely you have no one here who has your highest good at heart, since no one holds you back from this disgraceful deed.
+
+### Explanation
+
+The opening compound is irregular. Sita is asking whether anyone sees where Ravana’s conduct will lead him.
+
+## 5.958
+
+### Meaning
+
+I am the wife of a righteous man, as Shachi is the wife of Indra. Who but you in all three worlds would seek me even in thought?
+
+### Explanation
+
+Indra is named through Shachi as her husband.
+
+## 5.959
+
+### Meaning
+
+Lowest of rakshasas, where will you go to escape the evil of what you have said to the wife of Rama of boundless splendour?
+
+### Explanation
+
+Sita makes Ravana answerable for what he has said.
+
+## 5.960
+
+### Meaning
+
+Think of a proud elephant and a hare together in the forest. Rama is the elephant, you wretch, and you are reckoned the hare.
+
+### Explanation
+
+The two animals give Sita’s estimate of the two men’s strength.
+
+## 5.961
+
+### Meaning
+
+Are you not ashamed to insult the lord of the Ikshvakus here, while you have yet to come within his sight?
+
+### Explanation
+
+She draws attention to Rama’s absence when Ravana speaks against him.
+
+## 5.962
+
+### Meaning
+
+Why have those two cruel, hideous, tawny-black eyes of yours not fallen to the ground for looking at me, ignoble man?
+
+### Explanation
+
+The final form of the verb for looking is irregular. The question concerns the eyes that looked at Sita.
+
+## 5.963
+
+### Meaning
+
+Wicked man, how is it that your tongue does not fall to pieces as you address me, the wife of that righteous man and daughter-in-law of Dasharatha?
+
+### Explanation
+
+The tongue that spoke follows the eyes that looked.
+
+## 5.964
+
+### Meaning
+
+Ten-necked one, you deserve to be ashes. I refrain from burning you to ashes with my power because Rama has given me no such command and I must preserve the fruits of my austerities.
+
+### Explanation
+
+Sita gives two reasons for withholding the power she claims.
+
+## 5.965
+
+### Meaning
+
+You could never have carried me away from wise Rama. Fate arranged it for your death. Of that there is no doubt.
+
+### Explanation
+
+Sita understands the very success of the abduction as a means to Ravana’s destruction.
+
+## 5.966
+
+### Meaning
+
+Why did you, the brother of Kubera, a hero with armies at your command, get Rama out of the way and steal his wife?”
+
+### Explanation
+
+The printed word for stealing a wife is broken and misspelled. The question makes Ravana’s claim to heroism ring hollow.
+
+## 5.967
+
+### Meaning
+
+Hearing Sita’s words, Ravana, lord of the rakshasas, opened his cruel eyes wide and stared at Janaki.
+
+### Explanation
+
+The narrative returns to Ravana’s eyes just after Sita has questioned how he can look at her.
+
+## 5.968
+
+### Meaning
+
+Dark as a rain cloud, massive in arms and neck, he had the strength and gait of a lion. Resplendent, his tongue blazing, his eyes fierce,
+
+### Explanation
+
+The description moves from the king’s whole figure to his face.
+
+## 5.969
+
+### Meaning
+
+he stood tall, the tip of his crown swaying. Varied garlands and unguents adorned him. He wore red garlands and clothes and burnished armlets.
+
+### Explanation
+
+The movement of the crown draws the eye to his height.
+
+## 5.970
+
+### Meaning
+
+A great cord encircled his hips as the serpent encircled Mount Mandara when the nectar of immortality was made.
+
+### Explanation
+
+The uncertain *mekakena* follows the word for a hip cord. The serpent served as the rope in the churning for nectar.
+
+## 5.971
+
+### Meaning
+
+Adorned with two earrings the colour of the rising sun, he looked like a mountain with two ashoka trees bearing red shoots and blossoms.
+
+### Explanation
+
+The two red earrings correspond to the two flowering trees.
+
+## 5.972
+
+### Meaning
+
+Looking at Vaidehi with eyes reddened by anger, Ravana hissed like a snake and said to Sita,
+
+### Explanation
+
+The sound of his breathing precedes the threat.
+
+## 5.973
+
+### Meaning
+
+“Faithful woman, what you say is full of wrong and empty of sense. I shall destroy you today as the sun in its might dispels twilight.”
+
+### Explanation
+
+The opening descriptions appear to refer to her words. The immediate threat follows the two-month limit he announced earlier.
+
+## 5.974
+
+### Meaning
+
+Having spoken thus to Maithili, King Ravana, who made his enemies cry out, gave orders to all the terrifying rakshasis,
+
+### Explanation
+
+The epithet plays on the sound of Ravana’s name.
+
+## 5.975
+
+### Meaning
+
+the one-eyed and the one-eared, the one wrapped in her ears, the cow-eared, the elephant-eared, the long-eared and the earless,
+
+### Explanation
+
+The list returns to the guards Hanuman saw around the tree.
+
+## 5.976
+
+### Meaning
+
+those with the feet of elephants, dogs and cows, the one with tufts on her feet, the one-eyed and the one-footed, the broad-footed and the footless,
+
+### Explanation
+
+The opening words are divided irregularly and are taken together as two kinds of animal feet.
+
+## 5.977
+
+### Meaning
+
+those of enormous head and neck, huge breasts and belly, vast mouth and eyes, the long-tongued and the tongueless, the noseless, the lion-faced, the cow-faced and the sow-faced.
+
+### Explanation
+
+The catalogue ends with the faces of the women who receive the order.
+
+## 5.978
+
+### Meaning
+
+“Rakshasis, all of you come together at once and see to it that Sita, daughter of Janaka, comes quickly under my power.
+
+### Explanation
+
+The repeated order for speed leaves the guards no time to waste.
+
+## 5.979
+
+### Meaning
+
+Turn Vaidehi to my will by harsh means or gentle, by conciliation, gifts, sowing division and the threat of punishment.”
+
+### Explanation
+
+Ravana gives the guards a choice of means, including the use of threats.
+
+## 5.980
+
+### Meaning
+
+Having given these orders, the rakshasa king, his mind seized by desire and anger, threatened Janaki again and again.
+
+### Explanation
+
+Even after handing the task to the guards he continues his threats.
+
+## 5.981
+
+### Meaning
+
+Then the rakshasi Dhanyamalini quickly came up and embraced the ten-necked one. She said,
+
+### Explanation
+
+One of the women now intervenes directly.
+
+## 5.982
+
+### Meaning
+
+“Sport with me, great king. What have you to do with this Sita? A man who desires an unwilling woman burns in body. A man who desires a woman who wants him knows delightful pleasure.”
+
+### Explanation
+
+Dhanyamalini offers herself and contrasts desire on one side with mutual desire.
+
+## 5.983
+
+### Meaning
+
+Roused by the rakshasi’s words, the mighty one then entered his residence, bright as the blazing sun.
+
+### Explanation
+
+The participle *samutkṣiptaḥ* suggests that he was stirred or lifted up.
+
+## 5.984
+
+### Meaning
+
+The daughters of the gods, Gandharvas and Nagas surrounded the ten-necked one and went into that splendid house.
+
+### Explanation
+
+The attendants now enter the house around Ravana as they earlier followed him to the grove.
+
+## 5.985
+
+### Meaning
+
+Having threatened Maithili, who trembled yet stood firm in her devotion to dharma, Ravana
+
+### Explanation
+
+The verse breaks after the subject, with the movement of departure still to come.
+
+## 5.986
+
+### Meaning
+
+left Sita and, deluded by desire, entered his own radiant dwelling.
+
+### Explanation
+
+The close recounts the departure a second time from the point of view of the woman left behind.
+
+## 5.987
+
+### Meaning
+
+Having spoken thus to Maithili and given his orders to all the rakshasis, King Ravana, who made his enemies cry out, went away.
+
+### Explanation
+
+The opening recalls the order given to Sita’s guards before Ravana left.
+
+## 5.988
+
+### Meaning
+
+When the king of the rakshasas had gone out and returned to his inner apartments, those terrible-looking rakshasis rushed at Sita.
+
+### Explanation
+
+The guards close in as soon as the king has gone.
+
+## 5.989
+
+### Meaning
+
+Coming up to Sita, the rakshasis, beside themselves with anger, spoke to Vaidehi in the harshest tones,
+
+### Explanation
+
+The women first speak together before individual guards come forward.
+
+## 5.990
+
+### Meaning
+
+“Sita, do you think so little of becoming the wife of the great and eminent Ravana, ten-necked descendant of Pulastya?”
+
+### Explanation
+
+The first argument concerns the honour they believe his family name confers.
+
+## 5.991
+
+### Meaning
+
+Then the rakshasi called Ekajata, her eyes copper-red with anger, addressed Sita, whose waist was slender as the palm of a hand,
+
+### Explanation
+
+The speaker’s name means one with a single matted lock.
+
+## 5.992
+
+### Meaning
+
+“The fourth of the six lords of creatures is the famous Pulastya, a son born of Brahma’s mind.
+
+### Explanation
+
+Ekajata traces the king’s ancestry back to Brahma.
+
+## 5.993
+
+### Meaning
+
+The radiant great sage Vishravas, as brilliant as Prajapati himself, was in turn the mind-born son of Pulastya.
+
+### Explanation
+
+A second birth from the mind links Pulastya and Vishravas.
+
+## 5.994
+
+### Meaning
+
+Wide-eyed woman, his son is Ravana, who makes his enemies cry out. You ought to become the wife of that king of the rakshasas. Lovely in every limb, why will you not agree to what I say?”
+
+### Explanation
+
+The genealogy leads back to the demand that Sita marry Ravana.
+
+## 5.995
+
+### Meaning
+
+Then a rakshasi named Harijata opened her catlike eyes wide in anger and spoke,
+
+### Explanation
+
+The next speaker turns from descent to conquest.
+
+## 5.996
+
+### Meaning
+
+“You should be the wife of the rakshasa king who defeated the thirty-three gods and the king of the gods himself.
+
+### Explanation
+
+Indra is singled out beside the body of thirty-three gods.
+
+## 5.997
+
+### Meaning
+
+Why will you not become the wife of a mighty hero overflowing with valour, full of strength, who never turns back in battle?
+
+### Explanation
+
+The boast repeats the words for courage and strength.
+
+## 5.998
+
+### Meaning
+
+Mighty King Ravana will leave the wife he loves and holds in high regard, the most fortunate of them all, and come to you.
+
+### Explanation
+
+The speaker claims Ravana would abandon even his favourite wife.
+
+## 5.999
+
+### Meaning
+
+Ravana will leave his rich inner apartments, with a thousand women and jewels of every kind, and come to you.
+
+### Explanation
+
+The same promise is repeated, this time with all the women and riches of the palace.
+
+## 5.1000
+
+### Meaning
+
+The man who has repeatedly defeated gods, Nagas, Gandharvas and Danavas in battle has come to your side.
+
+### Explanation
+
+The victor over powerful beings is presented as a suitor who has come in person.
+
+## 5.1001
+
+### Meaning
+
+You low woman, why do you refuse to become the wife of great Ravana, king of the rakshasas, who has wealth of every kind?
+
+### Explanation
+
+When promises fail, the speaker adds an insult to the demand.
+
+## 5.1002
+
+### Meaning
+
+For fear of him the sun gives no heat and the wind does not blow. Why will you not stand by him, woman of long, lovely eyes?
+
+### Explanation
+
+The epithet for Sita’s eyes is irregular. The claim about the sun and wind magnifies the reach of Ravana’s power.
+
+## 5.1003
+
+### Meaning
+
+For fear of him the trees showered down flowers. When he wishes it, fair-browed woman, mountains and clouds yield him water.
+
+### Explanation
+
+The speaker makes the very landscape responsive to the king’s will.
+
+## 5.1004
+
+### Meaning
+
+Radiant woman, why will you not resolve to be the wife of Ravana, king of kings and ruler of the rakshasas?
+
+### Explanation
+
+The two royal titles bring the demands of the speech together.
+
+## 5.1005
+
+### Meaning
+
+Queen, we have truly told you what is good for you. Radiant woman of the lovely smile, accept our advice gladly or you will not live.”
+
+### Explanation
+
+The speech that began with an offer of marriage ends in a threat of death.
+
+## 5.1006
+
+### Meaning
+
+Then those harsh women, the rakshasis with misshapen faces, came up to Sita and spoke bitter, unwelcome words,
+
+### Explanation
+
+The renewed approach begins another round of pressure.
+
+## 5.1007
+
+### Meaning
+
+“Sita, why will you not agree to live in the inner apartments that delight every creature, furnished with beds of great price?
+
+### Explanation
+
+The guards offer the comforts of the palace first.
+
+## 5.1008
+
+### Meaning
+
+A human woman, you set great store by being the wife of a mere man. Turn your mind away from Rama or you will never survive.
+
+### Explanation
+
+The speakers turn Sita’s humanity into a reason to belittle her marriage.
+
+## 5.1009
+
+### Meaning
+
+Beautiful, blameless woman, you are human and you want that human Rama, helpless, driven from his kingdom, his purpose unfulfilled!”
+
+### Explanation
+
+The guards present Rama’s exile as a failure.
+
+## 5.1010
+
+### Meaning
+
+Hearing the words of the rakshasis, lotus-eyed Sita, her eyes full of tears, said,
+
+### Explanation
+
+Sita’s tears accompany a decisive answer.
+
+## 5.1011
+
+### Meaning
+
+“These sinful words that you have gathered to utter, words the world abhors, find no place in my mind.
+
+### Explanation
+
+Sita rejects the advice of the whole company.
+
+## 5.1012
+
+### Meaning
+
+A human woman cannot be the wife of a rakshasa. All of you may eat me if you like. I will not do as you say. Wretched or stripped of his kingdom, my husband is the one I revere.”
+
+### Explanation
+
+Sita takes up the very conditions the guards have held against Rama.
+
+## 5.1013
+
+### Meaning
+
+Hearing Sita’s answer, the rakshasis, driven by Ravana’s orders and beside themselves with anger, reviled her in harsh words.
+
+### Explanation
+
+The guards are acting on the instructions Ravana gave before leaving.
+
+## 5.1014
+
+### Meaning
+
+Hidden in the shimshapa tree, Hanuman kept silent. The vanara heard those rakshasis threatening Sita.
+
+### Explanation
+
+Hanuman is close enough to hear the entire exchange.
+
+## 5.1015
+
+### Meaning
+
+They advanced in fury on the trembling woman from all sides and eagerly licked their gleaming, drooping lips.
+
+### Explanation
+
+The long word for lips literally means coverings of the teeth.
+
+## 5.1016
+
+### Meaning
+
+In a rage they quickly seized their axes and cried, “She does not deserve to have Ravana, lord of the rakshasas, for a husband!”
+
+### Explanation
+
+The guards now brandish weapons as they speak.
+
+## 5.1017
+
+### Meaning
+
+Threatened by the terrible rakshasis, the lovely-faced woman wiped away her tears and went towards that shimshapa tree.
+
+### Explanation
+
+Sita moves towards the very tree in which Hanuman is hiding.
+
+## 5.1018
+
+### Meaning
+
+Surrounded by rakshasis, wide-eyed Sita came up to the shimshapa and stood there overwhelmed with grief.
+
+### Explanation
+
+The guards continue to surround her as she moves.
+
+## 5.1019
+
+### Meaning
+
+Thin, sad-faced and clad in soiled cloth, she heard those fearsome rakshasis assail her with threats on every side.
+
+### Explanation
+
+The description of Sita recalls the figure Hanuman first saw from the tree.
+
+## 5.1020
+
+### Meaning
+
+Then a fearsome rakshasi named Vinata, gaping-mouthed and hollow-bellied, spoke to her with anger in her face,
+
+### Explanation
+
+Vinata is the name of the guard who now steps forward.
+
+## 5.1021
+
+### Meaning
+
+“Sita, enough! You have shown how much you love your husband. Excess in anything, good lady, leads to disaster.
+
+### Explanation
+
+Vinata tries to make Sita believe that her duty to Rama has a limit.
+
+## 5.1022
+
+### Meaning
+
+I am satisfied. Good fortune to you. You have done what human custom requires. Now, Maithili, do as I say too, for I speak for your good.
+
+### Explanation
+
+She claims that Sita’s earlier refusals have discharged her obligations.
+
+## 5.1023
+
+### Meaning
+
+Take Ravana as your husband, the lord of all the rakshasas, valiant and handsome as Indra, king of the gods,
+
+### Explanation
+
+The repeated *bhartāram* describes a husband and a ruler in succession.
+
+## 5.1024
+
+### Meaning
+
+courteous and generous, with a kind word for everyone. Leave that wretched mortal Rama and turn to Ravana.
+
+### Explanation
+
+The praise of Ravana is Vinata’s argument for abandoning Rama.
+
+## 5.1025
+
+### Meaning
+
+Vaidehi, anointed with celestial perfumes and decked in heavenly jewels, be mistress of all the worlds from this day on, lovely woman, like the goddess Svaha beside Agni and Shachi beside Indra.
+
+### Explanation
+
+Vinata offers Sita the rank of the consorts of gods.
+
+## 5.1026
+
+### Meaning
+
+What use have you, Vaidehi, for that wretched Rama whose span of life is spent?
+
+### Explanation
+
+The guard speaks as though Rama’s life were already over.
+
+## 5.1027
+
+### Meaning
+
+If you do not do as I have told you, we will all eat you this very moment.”
+
+### Explanation
+
+Her claim to offer good counsel ends in a threat.
+
+## 5.1028
+
+### Meaning
+
+Another, named Vikata, with hanging breasts, raised her fist in anger and roared at Sita,
+
+### Explanation
+
+The raised fist accompanies the change of speaker.
+
+## 5.1029
+
+### Meaning
+
+“You utter fool! Out of pity and gentleness we have put up with many unseemly words from you, Maithili. And you will not heed our timely advice for your own good.
+
+### Explanation
+
+Vikata counts the guards’ restraint as a favour to Sita.
+
+## 5.1030
+
+### Meaning
+
+You have been brought to the far side of the ocean where others can scarcely come. You have entered Ravana’s dreadful inner precincts, Maithili.
+
+### Explanation
+
+The guard invokes the distance that separates Sita from anyone who might come to help her.
+
+## 5.1031
+
+### Meaning
+
+Confined in Ravana’s house and closely guarded by us, you are beyond the power of even Indra himself to rescue.
+
+### Explanation
+
+The irregular *rudhā* is taken as *ruddhā*, confined.
+
+## 5.1032
+
+### Meaning
+
+Maithili, listen to me. I speak for your good. Enough of these floods of tears. Give up this useless grief.
+
+### Explanation
+
+Vikata demands an end to the mourning that keeps Sita’s attachment to Rama before her.
+
+## 5.1033
+
+### Meaning
+
+Give yourself over to joy and delight. Cast off this unending misery, Sita. Sport with the king of the rakshasas as you please.
+
+### Explanation
+
+The invitation to pleasure comes from one of the very guards who hold her captive.
+
+## 5.1034
+
+### Meaning
+
+You know how fleeting a woman’s youth is, timid one. Take your pleasure before it slips away.
+
+### Explanation
+
+Vikata invokes the passing of youth to press for a quick decision.
+
+## 5.1035
+
+### Meaning
+
+Walk with the king of the rakshasas through lovely gardens and mountain groves, woman of intoxicating eyes.
+
+### Explanation
+
+The guard pictures the places Sita could visit with Ravana.
+
+## 5.1036
+
+### Meaning
+
+Seven thousand women will be at your command, beautiful woman. Take Ravana as your husband, the lord of all the rakshasas.
+
+### Explanation
+
+Vikata repeats Vinata’s exact appeal after promising Sita authority in the palace.
+
+## 5.1037
+
+### Meaning
+
+Or I shall tear out your heart and eat it, Maithili, if you fail to do exactly as I say.”
+
+### Explanation
+
+The threat now comes from Vikata in her own name.
+
+## 5.1038
+
+### Meaning
+
+Then a fierce-looking rakshasi named Chandodari swung a great spear round and spoke,
+
+### Explanation
+
+The weapon distinguishes this guard from Vikata with her raised fist.
+
+## 5.1039
+
+### Meaning
+
+“Ever since I saw this doe-eyed woman carried off by Ravana, her breasts trembling with fright, I have had a great craving.
+
+### Explanation
+
+The word for the eyes is irregular but appears to contain the familiar comparison with a deer.
+
+## 5.1040
+
+### Meaning
+
+I want to eat her liver, her spleen, a lump of her flesh, her heart with all its attachments, her intestines and her head too.”
+
+### Explanation
+
+The exact part meant by *utpīḍam* in the list of organs is uncertain.
+
+## 5.1041
+
+### Meaning
+
+Then the rakshasi Praghasa said, “Let us squeeze this cruel woman’s throat. Why sit here waiting?
+
+### Explanation
+
+Praghasa proposes killing Sita at once.
+
+## 5.1042
+
+### Meaning
+
+Then let the king be told, ‘The human woman is dead.’ There is no doubt about it. He will tell us, ‘Eat her.’”
+
+### Explanation
+
+The guard proposes concealing how Sita died.
+
+## 5.1043
+
+### Meaning
+
+Then the rakshasi Ajamukhi said, “Butcher her and make the pieces all the same size.
+
+### Explanation
+
+Ajamukhi is concerned with the division of the flesh.
+
+## 5.1044
+
+### Meaning
+
+Then let us all divide them among ourselves. I have no taste for quarrels. Bring drink at once and plenty of garlands of many kinds.”
+
+### Explanation
+
+She wants the portions equal so that no one will quarrel.
+
+## 5.1045
+
+### Meaning
+
+Then the rakshasi named Shurpanakha said, “What Ajamukhi said suits me exactly.
+
+### Explanation
+
+Shurpanakha takes up the proposal to share out the meat.
+
+## 5.1046
+
+### Meaning
+
+Bring liquor quickly too, the destroyer of all sorrow. Once we have human flesh, let us dance our way to Nikumbhila.”
+
+### Explanation
+
+The name Nikumbhila gives the destination of their dance.
+
+## 5.1047
+
+### Meaning
+
+Threatened like this by the dreadful rakshasis, Sita, lovely as a daughter of the gods, lost her courage and wept.
+
+### Explanation
+
+The threats end with the sight of Sita in tears.
+
+## 5.1048
+
+### Meaning
+
+As those fierce rakshasis went on speaking to her so harshly and cruelly, Janaka’s daughter wept.
+
+### Explanation
+
+The threats continue as Sita breaks down in tears. This account recurs from 5.1117.
+
+## 5.1049
+
+### Meaning
+
+Addressed in this way by the rakshasis, the steadfast princess of Videha, though terrified, said in a voice choked with tears,
+
+### Explanation
+
+Her fear is audible even as she stands by her decision.
+
+## 5.1050
+
+### Meaning
+
+“A human woman cannot properly become the wife of a rakshasa. Eat me, all of you, if you like. I will not do as you say.”
+
+### Explanation
+
+Sita would sooner suffer the threatened punishment than agree to the marriage.
+
+## 5.1051
+
+### Meaning
+
+In the midst of the rakshasis, Sita, lovely as a daughter of the gods, found no peace, tormented by sorrow and threatened by Ravana.
+
+### Explanation
+
+Ravana’s threat still weighs on her among the guards.
+
+## 5.1052
+
+### Meaning
+
+Sita trembled violently, as if shrinking into her own body, like a doe that has strayed from its herd in the forest and is beset by wolves.
+
+### Explanation
+
+The simile sets one isolated animal against a pack.
+
+## 5.1053
+
+### Meaning
+
+Taking hold of a broad flowering branch of the ashoka tree, she thought of her husband, her spirit broken by grief.
+
+### Explanation
+
+She reaches for support as she thinks of Rama.
+
+## 5.1054
+
+### Meaning
+
+Streams of tears bathed her full breasts. As she pondered, she could see no end to her grief.
+
+### Explanation
+
+The flow of tears gives outward expression to the grief that seems endless.
+
+## 5.1055
+
+### Meaning
+
+Trembling, she fell like a plantain tree in a gale. Terror of the rakshasis drained the colour from her face.
+
+### Explanation
+
+The movement of the plantain recalls the trembling of her whole body.
+
+## 5.1056
+
+### Meaning
+
+As Sita shook, her long thick braid could be seen quivering like a snake gliding along.
+
+### Explanation
+
+The form *sītayā* is awkward beside the genitive describing her trembling. The moving braid is what comes into view.
+
+## 5.1057
+
+### Meaning
+
+Sighing in distress, her mind overcome with grief, the princess of Mithila shed tears and broke into lament.
+
+### Explanation
+
+Her words now turn from the guards to the people from whom she is parted.
+
+## 5.1058
+
+### Meaning
+
+“Ah, Rama!” she cried in her distress, and again, “Ah, Lakshmana! Ah, Kausalya, my mother-in-law! Ah, noble Sumitra!
+
+### Explanation
+
+Sita calls first to the brothers and then to their mothers. The last word here reads *bhāvini*.
+
+## 5.1059
+
+### Meaning
+
+How true the common saying repeated by the wise, ‘It is hard for a woman or a man to die before the appointed time.’
+
+### Explanation
+
+The saying concerns the time fixed for death.
+
+## 5.1060
+
+### Meaning
+
+How else could I live even a moment, wretched without Rama, tormented here by these cruel rakshasis?
+
+### Explanation
+
+Sita takes her survival as evidence for the saying.
+
+## 5.1061
+
+### Meaning
+
+Poor creature that I am, with so little merit, I shall perish like one without a protector, like a fully laden ship battered by gales in mid-ocean.
+
+### Explanation
+
+The ship is exposed to the wind far from any shore.
+
+## 5.1062
+
+### Meaning
+
+Unable to see my husband, fallen into the power of the rakshasis, I crumble under grief like a bank beaten by water.
+
+### Explanation
+
+The image shifts from a vessel in the sea to the eroding bank itself.
+
+## 5.1063
+
+### Meaning
+
+Fortunate are those who see my lord with his lotus-petal eyes and the bold stride of a lion, who remembers a kindness and speaks gently.
+
+### Explanation
+
+The description turns from Rama’s appearance to his dealings with others.
+
+## 5.1064
+
+### Meaning
+
+Without that self-possessed Rama I can scarcely live, as if I had tasted a powerful poison.
+
+### Explanation
+
+The irregular *tīṣkṇam* is read as *tīkṣṇam*, potent, as in 5.1133.
+
+## 5.1065
+
+### Meaning
+
+What sin did I commit long ago in another body to suffer this terrible, unbearable pain?
+
+### Explanation
+
+Sita asks what act in an earlier embodiment could have brought this upon her.
+
+## 5.1066
+
+### Meaning
+
+Hemmed in by great sorrow and by rakshasis, I want to give up my life. Under guard I cannot reach Rama.
+
+### Explanation
+
+The form *rakṣantyā* is difficult here. The parallel at 5.1135 points to Sita being guarded.
+
+## 5.1067
+
+### Meaning
+
+A curse on being human! A curse on being subject to others, when one cannot give up even one’s life at will!”
+
+### Explanation
+
+The lament ends with the loss of the power to choose.
+
+## 5.1068
+
+### Meaning
+
+With tears streaming down her face as she spoke, the young daughter of Janaka bowed her head and began to lament,
+
+### Explanation
+
+The next part of Sita’s lament begins with her face turned to the ground.
+
+## 5.1069
+
+### Meaning
+
+grieving as if mad, as if drunk, as if her mind had gone astray, turning over and writhing on the ground like a filly.
+
+### Explanation
+
+The repeated comparisons describe how grief has taken hold of her body.
+
+## 5.1070
+
+### Meaning
+
+“Though Raghava was watchful, the rakshasa Ravana, who can take any shape at will, overpowered me and brought me here by force as I screamed.
+
+### Explanation
+
+Here Raghava is *apramatta*, vigilant. The parallel at 5.1139 has the opposite reading.
+
+## 5.1071
+
+### Meaning
+
+I have fallen into the hands of rakshasis who threaten me most cruelly. Thinking it over in my bitter distress, I cannot bear to live.
+
+### Explanation
+
+The threat is clear from the form *bhartsyamānā* in the parallel at 5.1140.
+
+## 5.1072
+
+### Meaning
+
+What use have I for life, for riches or for ornaments, living among rakshasis without Rama, the great chariot warrior?
+
+### Explanation
+
+In captivity even the ornaments of a queen have lost their value for her.
+
+## 5.1073
+
+### Meaning
+
+Shame on me, ignoble, unfaithful woman, living in sin! Parted from him I preserve my life even for an instant.
+
+### Explanation
+
+Sita reproaches herself for surviving the separation.
+
+## 5.1074
+
+### Meaning
+
+What desire can I have for life or happiness without my beloved, the gentle-spoken lord of the earth bounded by the ocean?
+
+### Explanation
+
+The word *bhartṛ* links the husband she loves with the ruler of the earth.
+
+## 5.1075
+
+### Meaning
+
+Let my body be torn apart or devoured. I give it up. Without my beloved I could not long endure this pain.
+
+### Explanation
+
+She answers the threats of the rakshasis in their own terms.
+
+## 5.1076
+
+### Meaning
+
+I would not touch the night-rover Ravana even with my left foot. How then could I desire that contemptible man?
+
+### Explanation
+
+The mention of the left foot expresses her contempt.
+
+## 5.1077
+
+### Meaning
+
+He does not know what refusal means. He knows neither himself nor his own family, seeking to win me with his cruel nature.
+
+### Explanation
+
+Sita charges Ravana with failing to understand even his own standing.
+
+## 5.1078
+
+### Meaning
+
+Cut up, pierced, torn limb from limb or set alight in a blazing fire, I would never submit to Ravana. What use is all your long babbling?
+
+### Explanation
+
+The question is addressed to the rakshasis urging her to yield.
+
+## 5.1079
+
+### Meaning
+
+Raghava is famed for wisdom, gratitude, compassion and good conduct. I fear that as my good fortune has run out, he has lost his pity for me.
+
+### Explanation
+
+Sita measures her apparent abandonment against Rama’s reputation.
+
+## 5.1080
+
+### Meaning
+
+He single-handedly destroyed fourteen thousand rakshasas at Janasthana. Why does he not come to my aid?
+
+### Explanation
+
+She recalls how many enemies he once faced alone.
+
+## 5.1081
+
+### Meaning
+
+I am held prisoner by Ravana, a rakshasa of little strength. My husband is certainly capable of killing Ravana in battle.
+
+### Explanation
+
+Sita judges Ravana’s strength against that of Rama.
+
+## 5.1082
+
+### Meaning
+
+Rama killed Viradha, champion of the rakshasas, in battle in the Dandaka forest. Why does he not come to my aid?
+
+### Explanation
+
+The question about Janasthana returns after another example of Rama’s prowess.
+
+## 5.1083
+
+### Meaning
+
+Granted that Lanka in the midst of the ocean is hard to attack, still there is nothing that can bar the way of Raghava’s arrows.
+
+### Explanation
+
+The sea offers no defence against the reach of his bow.
+
+## 5.1084
+
+### Meaning
+
+What reason can there be for Rama, so steadfast in his valour, to leave his beloved wife unrescued after a rakshasa has carried her off?
+
+### Explanation
+
+The question turns from his power to his reason for delay.
+
+## 5.1085
+
+### Meaning
+
+I suspect Lakshmana’s elder brother does not know I am here. Could that man of fiery valour endure this outrage if he knew?
+
+### Explanation
+
+The second sentence gives her reason for supposing Rama has no news.
+
+## 5.1086
+
+### Meaning
+
+Even the vulture king who could have told Raghava of my abduction was struck down by Ravana in battle.
+
+### Explanation
+
+Jatayu witnessed the abduction and fought the abductor.
+
+## 5.1087
+
+### Meaning
+
+What a great deed Jatayu did then, coming to my aid and standing up to Ravana in single combat despite his age!
+
+### Explanation
+
+Jatayu’s old age makes his effort on her behalf all the greater.
+
+## 5.1088
+
+### Meaning
+
+If Raghava knew I was here, in his fury he would rid the world of rakshasas with his arrows this very day.
+
+### Explanation
+
+Sita imagines the reach of his anger extending beyond Lanka.
+
+## 5.1089
+
+### Meaning
+
+He would scatter the city of Lanka, dry up the great ocean and wipe out the fame and very name of vile Ravana.
+
+### Explanation
+
+She foresees the loss of Ravana’s reputation as well as his city.
+
+## 5.1090
+
+### Meaning
+
+Then in house after house the rakshasis, their husbands slain, would weep as I am weeping now, and more, no doubt. Once he had sought out the Lanka of the rakshasas, Rama with Lakshmana would make it so.
+
+### Explanation
+
+The end of this entry appears separately in the parallel at 5.1161. The object of “would make” is left implicit.
+
+## 5.1091
+
+### Meaning
+
+No enemy those two set eyes on survives even a moment. With streets choked by smoke from funeral pyres and vultures circling thick overhead, Lanka would soon look like a cremation ground.
+
+### Explanation
+
+The image places the fires of the dead in the streets of Lanka.
+
+## 5.1092
+
+### Meaning
+
+My wish will soon be granted. This ill-omened departure foretells a reversal of fortune for all of you.
+
+### Explanation
+
+The word *duṣprasthāna* suggests setting out under bad signs. Whose departure is meant is uncertain.
+
+## 5.1093
+
+### Meaning
+
+Judging from the evil signs seen in Lanka, the city will soon lose its splendour.
+
+### Explanation
+
+Sita reads the signs as foretelling the city’s fall.
+
+## 5.1094
+
+### Meaning
+
+When wicked Ravana, lord of the rakshasas, is killed, impregnable Lanka will surely waste away like a widow.
+
+### Explanation
+
+The city is cast as the wife of its ruler.
+
+## 5.1095
+
+### Meaning
+
+The city of Lanka, rich in festivals of Pushya, will lose her lord along with her rakshasas. She will be like a woman who has lost her husband.
+
+### Explanation
+
+The same word *naṣṭabhartrī* describes both city and widow. The festival has a different reading at 5.1166.
+
+## 5.1096
+
+### Meaning
+
+Surely before long I shall hear the sound of the daughters of the rakshasas weeping here in agony from house to house.
+
+### Explanation
+
+Sita anticipates hearing throughout the city the lament she now utters alone.
+
+## 5.1097
+
+### Meaning
+
+The city of Lanka will be dark, its light put out, its rakshasa chiefs slain, burned to the ground by Rama’s arrows.
+
+### Explanation
+
+The extinction of the city’s light accompanies the death of its leaders.
+
+## 5.1098
+
+### Meaning
+
+If only that hero Rama with the red-rimmed eyes knew I was here in Ravana’s dwelling!
+
+### Explanation
+
+Everything she has pictured depends on Rama learning her whereabouts.
+
+## 5.1099
+
+### Meaning
+
+But now the time is here, the deadline that cruel, vile Ravana set for me.
+
+### Explanation
+
+The threat to Sita brings her back to her immediate danger.
+
+## 5.1100
+
+### Meaning
+
+Those wicked rakshasas have no idea what deeds are forbidden. A great calamity will come of their wrongdoing now.
+
+### Explanation
+
+She attributes the coming disaster to the rakshasas’ disregard for dharma.
+
+## 5.1101
+
+### Meaning
+
+These flesh-eating rakshasas have no understanding of dharma. The rakshasa will surely have me prepared for breakfast.
+
+### Explanation
+
+The singular rakshasa is Ravana, who has threatened to have her killed for his meal.
+
+## 5.1102
+
+### Meaning
+
+What am I to do without him, in such misery, unable to see Rama with his red-rimmed eyes, so lovely to behold?
+
+### Explanation
+
+The face she longs to see is the one she described when wishing for his arrival.
+
+## 5.1103
+
+### Meaning
+
+If someone here would give me poison today, I could soon see the god who is the son of Vivasvat, parted as I am from my husband.
+
+### Explanation
+
+The son of Vivasvat here is Yama, the god of death.
+
+## 5.1104
+
+### Meaning
+
+Rama, Lakshmana’s elder brother, did not know I was alive. If the two knew, they could hardly fail to search the earth for me.
+
+### Explanation
+
+Sita reasons that the brothers would act together if they knew she lived.
+
+## 5.1105
+
+### Meaning
+
+Surely that hero, Lakshmana’s elder brother, has died of grief for me alone, leaving his body on earth and going from here to the world of the gods.
+
+### Explanation
+
+This is another explanation Sita imagines for the absence of news.
+
+## 5.1106
+
+### Meaning
+
+Fortunate are the gods and Gandharvas, the perfected beings and the great seers who see my lord, lotus-eyed Rama!
+
+### Explanation
+
+Having imagined Rama in heaven, she envies those who would see him there.
+
+## 5.1107
+
+### Meaning
+
+Or perhaps wise Rama, that great-souled royal sage who loves dharma, has no need of me, his wife.
+
+### Explanation
+
+The irregular *tasyārthe* is read with *tasyārtho* in the parallel at 5.1178.
+
+## 5.1108
+
+### Meaning
+
+One may feel affection for someone in sight. When one sees them no longer, affection is gone. The ungrateful let it die, but Rama will never let it die.
+
+### Explanation
+
+Sita checks her own fear by remembering Rama’s gratitude.
+
+## 5.1109
+
+### Meaning
+
+Have I no virtues at all, or has my good fortune run out, that I, Sita, a woman of beauty, am parted from Rama who deserves the best?
+
+### Explanation
+
+She turns the question on herself after ruling out ingratitude in Rama.
+
+## 5.1110
+
+### Meaning
+
+Better for me to die than live apart from great-hearted Rama, blameless in conduct, a hero who destroys his enemies.
+
+### Explanation
+
+The praise of Rama accompanies her judgement on life apart from him.
+
+## 5.1111
+
+### Meaning
+
+Or perhaps those two brothers, the best of men, have laid their weapons down and wander the forest, living on roots and fruit.
+
+### Explanation
+
+A life without weapons would take the brothers away from battle.
+
+## 5.1112
+
+### Meaning
+
+Or have the heroic brothers Rama and Lakshmana been killed through the deceit of the wicked rakshasa king Ravana?
+
+### Explanation
+
+She imagines trickery as the means by which Ravana could have killed both.
+
+## 5.1113
+
+### Meaning
+
+With the time gone by like this, I want to die at all costs. Yet even in this misery death has not been ordained for me.
+
+### Explanation
+
+Her words return to the appointed hour of death.
+
+## 5.1114
+
+### Meaning
+
+Fortunate indeed are the great-souled sages esteemed for truth, masters of themselves, richly blessed, for whom there is neither dear nor hateful.
+
+### Explanation
+
+The sages are free of the distinction that governs her grief.
+
+## 5.1115
+
+### Meaning
+
+From what is dear no grief should arise, nor greater fear from what is hateful. Homage to the great souls who are free of both!
+
+### Explanation
+
+The negative in *priyān na* is retained here with the sages of the preceding line in view.
+
+## 5.1116
+
+### Meaning
+
+Here, abandoned by my beloved Rama, master of himself, and fallen into the power of wicked Ravana, I shall give up my life.”
+
+### Explanation
+
+Sita ends with her own plight after praising the detachment of the sages.
+
+## 5.1117
+
+### Meaning
+
+As those fierce rakshasis went on speaking to her so harshly and cruelly, Janaka’s daughter wept.
+
+### Explanation
+
+The account at 5.1048–1067 recurs here under a new sarga number with small differences in wording.
+
+## 5.1118
+
+### Meaning
+
+Addressed in this way by the rakshasis, the steadfast princess of Videha, though terrified, said in a voice choked with tears,
+
+### Explanation
+
+Her fear is audible even as she stands by her decision.
+
+## 5.1119
+
+### Meaning
+
+“A human woman cannot properly become the wife of a rakshasa. Eat me, all of you, if you like. I will not do as you say.”
+
+### Explanation
+
+Sita would sooner suffer the threatened punishment than agree to the marriage.
+
+## 5.1120
+
+### Meaning
+
+In the midst of the rakshasis, Sita, lovely as a daughter of the gods, found no peace, tormented by sorrow and threatened by Ravana.
+
+### Explanation
+
+Ravana’s threat still weighs on her among the guards.
+
+## 5.1121
+
+### Meaning
+
+Sita trembled violently, as if shrinking into her own body, like a doe that has strayed from its herd in the forest and is beset by wolves.
+
+### Explanation
+
+The simile sets one isolated animal against a pack.
+
+## 5.1122
+
+### Meaning
+
+Taking hold of a broad flowering branch of the ashoka tree, she thought of her husband, her spirit broken by grief.
+
+### Explanation
+
+She reaches for support as she thinks of Rama.
+
+## 5.1123
+
+### Meaning
+
+Streams of tears bathed her full breasts. As she pondered, she could see no end to her grief.
+
+### Explanation
+
+The flow of tears gives outward expression to the grief that seems endless.
+
+## 5.1124
+
+### Meaning
+
+Trembling, she fell like a plantain tree in a gale. Terror of the rakshasis drained the colour from her face.
+
+### Explanation
+
+The movement of the plantain recalls the trembling of her whole body.
+
+## 5.1125
+
+### Meaning
+
+As Sita shook, her long thick braid could be seen quivering like a snake gliding along.
+
+### Explanation
+
+The form *sītayā* is awkward beside the genitive describing her trembling. The moving braid is what comes into view.
+
+## 5.1126
+
+### Meaning
+
+Sighing in distress, her mind overcome with grief, the princess of Mithila shed tears and broke into lament.
+
+### Explanation
+
+Her words now turn from the guards to the people from whom she is parted.
+
+## 5.1127
+
+### Meaning
+
+“Ah, Rama!” cried the radiant woman in her distress, and again, “Ah, Lakshmana! Ah, Kausalya, my mother-in-law! Ah, Sumitra!
+
+### Explanation
+
+The opening *rā* appears to stand for *hā* as at 5.1058. Here *bhāminī* describes Sita.
+
+## 5.1128
+
+### Meaning
+
+How true the common saying repeated by the wise, ‘It is hard for a woman or a man to die before the appointed time.’
+
+### Explanation
+
+The saying concerns the time fixed for death.
+
+## 5.1129
+
+### Meaning
+
+How else could I live even a moment, wretched without Rama, tormented like this by cruel rakshasis here?
+
+### Explanation
+
+This version has *evam*, “like this”, where 5.1060 points to “these” rakshasis.
+
+## 5.1130
+
+### Meaning
+
+Poor creature that I am, with so little merit, I shall perish like one without a protector, like a fully laden ship battered by gales in mid-ocean.
+
+### Explanation
+
+The ship is exposed to the wind far from any shore.
+
+## 5.1131
+
+### Meaning
+
+Unable to see my husband, fallen into the power of the rakshasis, I crumble under grief like a bank beaten by water.
+
+### Explanation
+
+The image shifts from a vessel in the sea to the eroding bank itself.
+
+## 5.1132
+
+### Meaning
+
+Fortunate are those who see my lord with his lotus-petal eyes and the bold stride of a lion, who remembers a kindness and speaks gently.
+
+### Explanation
+
+The description turns from Rama’s appearance to his dealings with others.
+
+## 5.1133
+
+### Meaning
+
+Without that self-possessed Rama I can scarcely live, as if I had tasted a powerful poison.
+
+### Explanation
+
+Here *tīkṣṇam*, potent, clarifies the spelling in the comparison with poison at 5.1064.
+
+## 5.1134
+
+### Meaning
+
+What sin did I commit long ago in another birth to suffer this terrible, unbearable pain?
+
+### Explanation
+
+This version speaks of a previous birth where 5.1065 speaks of a different body.
+
+## 5.1135
+
+### Meaning
+
+Hemmed in by great sorrow and by rakshasis, I want to give up my life. Under guard I cannot reach Rama.
+
+### Explanation
+
+The passive sense of *rakṣyantyā* makes Sita the one under guard.
+
+## 5.1136
+
+### Meaning
+
+A curse on being human! A curse on being subject to others, when one cannot give up even one’s life at will!”
+
+### Explanation
+
+The lament ends with the loss of the power to choose.
+
+## 5.1137
+
+### Meaning
+
+With tears streaming down her face as she spoke, the young daughter of Janaka bowed her head and began to lament,
+
+### Explanation
+
+The lament that began at 5.1068 returns. Its wording changes at several points and this version adds the image of the heart of stone.
+
+## 5.1138
+
+### Meaning
+
+grieving as if mad, as if drunk, as if her mind had gone astray, turning over and writhing on the ground like a filly.
+
+### Explanation
+
+The repeated comparisons describe how grief has taken hold of her body.
+
+## 5.1139
+
+### Meaning
+
+“While Raghava was off guard, the rakshasa Ravana, who can take any shape at will, overpowered me and brought me here by force as I screamed.
+
+### Explanation
+
+The word *pramattasya* here contrasts with *apramattasya*, “watchful”, at 5.1070.
+
+## 5.1140
+
+### Meaning
+
+I have fallen into the hands of rakshasis who threaten me most cruelly. Thinking it over in my bitter distress, I cannot bear to live.
+
+### Explanation
+
+Here the word for the threats is written out clearly, unlike the form at 5.1071.
+
+## 5.1141
+
+### Meaning
+
+What use have I for life, for riches or for ornaments, living among rakshasis without Rama, the great chariot warrior?
+
+### Explanation
+
+In captivity even the ornaments of a queen have lost their value for her.
+
+## 5.1142
+
+### Meaning
+
+Surely this heart of mine is hard as stone, or else it is ageless and immortal, since it does not break with grief.
+
+### Explanation
+
+Sita marvels that her heart has survived. This verse is absent from the earlier sequence between 5.1072 and 5.1073.
+
+## 5.1143
+
+### Meaning
+
+Shame on me, ignoble, unfaithful woman, living in sin! Parted from him I preserve my life even for an instant.
+
+### Explanation
+
+Sita reproaches herself for surviving the separation.
+
+## 5.1144
+
+### Meaning
+
+What desire can I have for life or happiness without my beloved, the gentle-spoken lord of the earth bounded by the ocean?
+
+### Explanation
+
+The word *bhartṛ* links the husband she loves with the ruler of the earth.
+
+## 5.1145
+
+### Meaning
+
+Let my body be torn apart or devoured. I give it up. Without my beloved I could not long endure this pain.
+
+### Explanation
+
+She answers the threats of the rakshasis in their own terms.
+
+## 5.1146
+
+### Meaning
+
+I would not touch the night-rover Ravana even with my left foot. How then could I desire that contemptible man?
+
+### Explanation
+
+The mention of the left foot expresses her contempt.
+
+## 5.1147
+
+### Meaning
+
+He does not know what refusal means. He knows neither himself nor his own family, seeking to win me with his cruel nature.
+
+### Explanation
+
+Sita charges Ravana with failing to understand even his own standing.
+
+## 5.1148
+
+### Meaning
+
+Cut up, pierced, torn limb from limb or set alight in a blazing fire, I would never submit to Ravana. What use is all your long babbling?
+
+### Explanation
+
+The question is addressed to the rakshasis urging her to yield.
+
+## 5.1149
+
+### Meaning
+
+Raghava is famed for wisdom, gratitude, compassion and good conduct. I fear that as my good fortune has run out, he has lost his pity for me.
+
+### Explanation
+
+Sita measures her apparent abandonment against Rama’s reputation.
+
+## 5.1150
+
+### Meaning
+
+He single-handedly destroyed fourteen thousand rakshasas at Janasthana. Why does he not come to my aid?
+
+### Explanation
+
+She recalls how many enemies he once faced alone.
+
+## 5.1151
+
+### Meaning
+
+I am held prisoner by Ravana, a rakshasa of little strength. My husband is certainly capable of killing Ravana in battle.
+
+### Explanation
+
+Sita judges Ravana’s strength against that of Rama.
+
+## 5.1152
+
+### Meaning
+
+Rama killed Viradha, champion of the rakshasas, in battle in the Dandaka forest. Why does he not come to my aid?
+
+### Explanation
+
+The question about Janasthana returns after another example of Rama’s prowess.
+
+## 5.1153
+
+### Meaning
+
+Granted that Lanka in the midst of the ocean is hard to attack, still there is nothing that can bar the way of Raghava’s arrows.
+
+### Explanation
+
+The sea offers no defence against the reach of his bow.
+
+## 5.1154
+
+### Meaning
+
+What reason can there be for Rama, so steadfast in his valour, to leave his beloved wife unrescued after a rakshasa has carried her off?
+
+### Explanation
+
+The question turns from his power to his reason for delay.
+
+## 5.1155
+
+### Meaning
+
+I suspect Lakshmana’s elder brother does not know I am here. Could that man of fiery valour endure this outrage if he knew?
+
+### Explanation
+
+The second sentence gives her reason for supposing Rama has no news.
+
+## 5.1156
+
+### Meaning
+
+Even the vulture king who could have told Raghava of my abduction was struck down by Ravana in battle.
+
+### Explanation
+
+Jatayu witnessed the abduction and fought the abductor.
+
+## 5.1157
+
+### Meaning
+
+What a great deed Jatayu did, coming in this way to my aid and standing up to Ravana in single combat despite his age!
+
+### Explanation
+
+The reading here is *tathā*, “in this way”, in place of *tadā*, “then”, at 5.1087.
+
+## 5.1158
+
+### Meaning
+
+If Raghava knew I was here, in his fury he would rid the world of rakshasas with his arrows this very day.
+
+### Explanation
+
+Sita imagines the reach of his anger extending beyond Lanka.
+
+## 5.1159
+
+### Meaning
+
+He would scatter the city of Lanka, dry up the great ocean and wipe out the fame and very name of vile Ravana.
+
+### Explanation
+
+She foresees the loss of Ravana’s reputation as well as his city.
+
+## 5.1160
+
+### Meaning
+
+Then in house after house the rakshasis, their husbands slain, would weep as I am weeping now, and more, no doubt.
+
+### Explanation
+
+Lanka’s households will echo the lament of the captive woman.
+
+## 5.1161
+
+### Meaning
+
+Once he had sought out the Lanka of the rakshasas, Rama with Lakshmana would make it so. No enemy those two set eyes on survives even a moment.
+
+### Explanation
+
+The two halves here are divided between 5.1090 and 5.1091 in the earlier lament.
+
+## 5.1162
+
+### Meaning
+
+With streets choked by smoke from funeral pyres and vultures circling thick overhead, Lanka would soon look like a cremation ground.
+
+### Explanation
+
+The unusual *atireṇa* is read as *acireṇa*, “soon”, in the parallel at 5.1091.
+
+## 5.1163
+
+### Meaning
+
+My wish will soon be granted. This ill-omened departure foretells a reversal of fortune for all of you.
+
+### Explanation
+
+The word *duṣprasthāna* suggests setting out under bad signs. Whose departure is meant is uncertain.
+
+## 5.1164
+
+### Meaning
+
+Judging from the evil signs seen in Lanka, the city will soon lose its splendour.
+
+### Explanation
+
+Sita reads the signs as foretelling the city’s fall.
+
+## 5.1165
+
+### Meaning
+
+When wicked Ravana, lowest of the rakshasas, is killed, impregnable Lanka will surely waste away like a widow.
+
+### Explanation
+
+Here Ravana is the lowest of the rakshasas where 5.1094 calls him their ruler.
+
+## 5.1166
+
+### Meaning
+
+The city of Lanka, once astir with sacred festivals, will lose her lord along with her rakshasis, like a woman who has lost her husband.
+
+### Explanation
+
+The opening compound is uncertain. It appears to refer to sacred celebrations where 5.1095 names Pushya.
+
+## 5.1167
+
+### Meaning
+
+Surely before long I shall hear the sound of the daughters of the rakshasas weeping here in agony from house to house.
+
+### Explanation
+
+Sita anticipates hearing throughout the city the lament she now utters alone.
+
+## 5.1168
+
+### Meaning
+
+The city of Lanka will be dark, its light put out, its rakshasa chiefs slain, burned to the ground by Rama’s arrows.
+
+### Explanation
+
+The extinction of the city’s light accompanies the death of its leaders.
+
+## 5.1169
+
+### Meaning
+
+If only that hero Rama with the red-rimmed eyes knew I was here in Ravana’s dwelling!
+
+### Explanation
+
+Everything she has pictured depends on Rama learning her whereabouts.
+
+## 5.1170
+
+### Meaning
+
+But now the time is here, the deadline that cruel, vile Ravana set for me.
+
+### Explanation
+
+The threat to Sita brings her back to her immediate danger.
+
+## 5.1171
+
+### Meaning
+
+Those wicked rakshasas have no idea what deeds are forbidden. A great calamity will come of their wrongdoing now.
+
+### Explanation
+
+She attributes the coming disaster to the rakshasas’ disregard for dharma.
+
+## 5.1172
+
+### Meaning
+
+These flesh-eating rakshasas have no understanding of dharma. The rakshasa will surely have me prepared for breakfast.
+
+### Explanation
+
+The singular rakshasa is Ravana, who has threatened to have her killed for his meal.
+
+## 5.1173
+
+### Meaning
+
+What am I to do without him, in such misery, unable to see Rama with his red-rimmed eyes, so lovely to behold?
+
+### Explanation
+
+The face she longs to see is the one she described when wishing for his arrival.
+
+## 5.1174
+
+### Meaning
+
+If someone here would give me poison today, I could soon see the god who is the son of Vivasvat, parted as I am from my husband.
+
+### Explanation
+
+The son of Vivasvat here is Yama, the god of death.
+
+## 5.1175
+
+### Meaning
+
+Rama, Lakshmana’s elder brother, did not know I was alive. If the two knew, they could hardly fail to search the earth for me.
+
+### Explanation
+
+Sita reasons that the brothers would act together if they knew she lived.
+
+## 5.1176
+
+### Meaning
+
+Surely that hero, Lakshmana’s elder brother, has died of grief for me alone, leaving his body on earth and going from here to the world of the gods.
+
+### Explanation
+
+This is another explanation Sita imagines for the absence of news.
+
+## 5.1177
+
+### Meaning
+
+Fortunate are the gods and Gandharvas, the perfected beings and the great seers who see my lord, lotus-eyed Rama!
+
+### Explanation
+
+Having imagined Rama in heaven, she envies those who would see him there.
+
+## 5.1178
+
+### Meaning
+
+Or perhaps wise Rama, that great-souled royal sage who loves dharma, has no need of me, his wife.
+
+### Explanation
+
+Rama’s devotion to dharma gives Sita another possible explanation for his absence.
+
+## 5.1179
+
+### Meaning
+
+Affection may arise when someone is in sight. When one sees them no longer, affection is gone. The ungrateful let it die, but Rama will never let it die.
+
+### Explanation
+
+The text uses the noun *prītiḥ*, affection, where 5.1108 describes someone as feeling affection.
+
+## 5.1180
+
+### Meaning
+
+Have I no virtues at all, or has my good fortune run out, that I, a woman of beauty, languish parted from Rama, the foremost of men?
+
+### Explanation
+
+The reading *sīdāmi*, “I languish”, takes the place of the name Sita in 5.1109.
+
+## 5.1181
+
+### Meaning
+
+Better for me to die than live apart from great-hearted Rama, blameless in conduct, a hero who destroys his enemies.
+
+### Explanation
+
+The praise of Rama accompanies her judgement on life apart from him.
+
+## 5.1182
+
+### Meaning
+
+Or perhaps those two brothers, the best of men, have laid their weapons down and become wanderers in the forest, living on roots and fruit.
+
+### Explanation
+
+The verb here describes the change in the brothers’ way of life.
+
+## 5.1183
+
+### Meaning
+
+Or has wicked Ravana, king of the rakshasas, struck down the heroic brothers Rama and Lakshmana by deceit?
+
+### Explanation
+
+The verb for striking down here replaces the explicit killing in 5.1112.
+
+## 5.1184
+
+### Meaning
+
+With the time gone by like this, I want to die at all costs. Yet even in this misery death has not been ordained for me.
+
+### Explanation
+
+Her words return to the appointed hour of death.
+
+## 5.1185
+
+### Meaning
+
+Fortunate indeed are the great-souled sages who have cast off sin, masters of themselves, richly blessed, for whom there is neither dear nor hateful.
+
+### Explanation
+
+Here the sages have renounced sin, where 5.1114 describes their reputation for truth.
+
+## 5.1186
+
+### Meaning
+
+From what is dear no grief should arise, nor greater fear from what is hateful. Homage to the great souls who are free of both!
+
+### Explanation
+
+The negative in *priyān na* is retained here with the sages of the preceding line in view.
+
+## 5.1187
+
+### Meaning
+
+Here, abandoned by my beloved Rama, master of himself, and fallen into the power of wicked Ravana, I shall give up my life.”
+
+### Explanation
+
+Sita ends with her own plight after praising the detachment of the sages.
+
+## 5.1188
+
+### Meaning
+
+At these words of Sita the terrible rakshasis were beside themselves with anger. Some went to report it to mighty Ravana.
+
+### Explanation
+
+The guards divide into those who leave and those who return to Sita.
+
+## 5.1189
+
+### Meaning
+
+Then the fearsome rakshasis approached Sita again and spoke harshly with one intent, to do her harm.
+
+### Explanation
+
+The remaining women share a single purpose.
+
+## 5.1190
+
+### Meaning
+
+“This very day, this very moment, base Sita, bent on sin, the rakshasis will eat your flesh to their hearts’ content.”
+
+### Explanation
+
+The end of the line is damaged. The rendering takes the last part as *yathāsukham*, at pleasure.
+
+## 5.1191
+
+### Meaning
+
+Seeing those vile women threatening Sita, an old rakshasi named Trijata, who was lying there, spoke up.
+
+### Explanation
+
+The intervention comes from one of the rakshasis themselves.
+
+## 5.1192
+
+### Meaning
+
+“Eat yourselves, you vile women! You shall not eat Sita, Janaka’s beloved daughter and Dasharatha’s daughter-in-law.
+
+### Explanation
+
+Trijata hurls the threat back at the guards.
+
+## 5.1193
+
+### Meaning
+
+Today I had a terrible dream that made my hair stand on end. It foretells the destruction of the rakshasas and the good fortune of this woman’s husband.”
+
+### Explanation
+
+Trijata gives the meaning of her dream before describing it.
+
+## 5.1194
+
+### Meaning
+
+At Trijata’s words the rakshasis, beside themselves with rage a moment before, all turned to her in fear. “Tell us what sort of dream you saw in the night.”
+
+### Explanation
+
+Fear displaces anger as the women hear their own fate.
+
+## 5.1195
+
+### Meaning
+
+When Trijata heard the words that fell from the mouths of the rakshasis, she took the occasion to tell them of her dream.
+
+### Explanation
+
+The following account is in Trijata’s own voice.
+
+## 5.1196
+
+### Meaning
+
+“A celestial palanquin made of ivory, travelling through the sky,
+
+### Explanation
+
+This short numbered line introduces the vehicle. Its rider is named next.
+
+## 5.1197
+
+### Meaning
+
+drawn by a thousand swans, carried Raghava himself. Wearing white garlands and white clothes, he travelled with Lakshmana.
+
+### Explanation
+
+White marks several of the auspicious sights in the dream.
+
+## 5.1198
+
+### Meaning
+
+Today in my dream I saw Sita robed in white on a white mountain encircled by the sea. Sita was reunited with Rama as sunlight with the sun.
+
+### Explanation
+
+The likeness makes Sita the radiance of the sun to which she returns.
+
+## 5.1199
+
+### Meaning
+
+I saw Raghava riding a mountainlike elephant with four tusks. Lakshmana went along with him.
+
+### Explanation
+
+The dream changes from the palanquin to an elephant. The number of tusks distinguishes this mount.
+
+## 5.1200
+
+### Meaning
+
+Then the two tigers among men, shining with their own brilliance and wearing white garlands and garments, approached Janaki.
+
+### Explanation
+
+The damaged epithet *nahaśārdūlau* is understood as *naraśārdūlau*, tigers among men.
+
+## 5.1201
+
+### Meaning
+
+There on the mountaintop Janaki took her place on the shoulder of the elephant that stood in the air under her husband’s command.
+
+### Explanation
+
+The mountain and the airborne elephant meet at the summit.
+
+## 5.1202
+
+### Meaning
+
+Then I saw the lotus-eyed woman spring from her husband’s lap and stroke the moon and sun with her hand.
+
+### Explanation
+
+The dream brings both lights of the sky within Sita’s reach.
+
+## 5.1203
+
+### Meaning
+
+That magnificent elephant, bearing the two princes and wide-eyed Sita, stood above Lanka.
+
+### Explanation
+
+All three now look down on the city.
+
+## 5.1204
+
+### Meaning
+
+Kakutstha himself came here with his wife Sita in a chariot drawn by eight white bulls.
+
+### Explanation
+
+The dream changes vehicles again while keeping the colour white.
+
+## 5.1205
+
+### Meaning
+
+With his brother Lakshmana and with Sita, that valiant man
+
+### Explanation
+
+The companions are named again as the next journey begins.
+
+## 5.1206
+
+### Meaning
+
+climbed into the divine aerial car Pushpaka, bright as the sun. That best of men looked north and departed.
+
+### Explanation
+
+The direction in which Rama looks will differ from the course taken by Ravana.
+
+## 5.1207
+
+### Meaning
+
+Thus I saw Rama, mighty as Vishnu, in my dream with his brother Lakshmana and his wife Sita.
+
+### Explanation
+
+Trijata closes the account of the three travelling together.
+
+## 5.1208
+
+### Meaning
+
+No gods or asuras, rakshasas or anyone else can conquer radiant Rama, any more than sinners can win heaven.
+
+### Explanation
+
+The same verb serves for overcoming Rama and gaining heaven.
+
+## 5.1209
+
+### Meaning
+
+I saw Ravana on the ground drenched in oil, dressed in red, drinking and drunk, wearing a garland of oleanders.
+
+### Explanation
+
+Red and oil enter the dream with the sight of Ravana.
+
+## 5.1210
+
+### Meaning
+
+Today I saw Ravana fallen from the aerial car Pushpaka to the ground. Again I saw him being dragged by a woman, his head shaven, his clothes black.
+
+### Explanation
+
+The car in which Rama departed is the one from which Ravana falls.
+
+## 5.1211
+
+### Meaning
+
+In a chariot drawn by asses, wearing red garlands and red unguents, he drank oil, laughed and danced, his mind astray and his senses in turmoil. Riding an ass, he sped south.
+
+### Explanation
+
+The account shifts from a chariot to a single mount.
+
+## 5.1212
+
+### Meaning
+
+Again I saw Ravana, lord of the rakshasas, bewildered by fear, fallen headfirst from the ass to the ground.
+
+### Explanation
+
+The damaged *’vāvicharā* appears to indicate a headlong fall. The exact form is uncertain.
+
+## 5.1213
+
+### Meaning
+
+He got up suddenly, frantic, terrified, overcome with drink. Naked as a madman, he babbled endlessly in foul language.
+
+### Explanation
+
+The literal description of his nakedness is “clothed in the directions”.
+
+## 5.1214
+
+### Meaning
+
+Ravana rushed into a foul-smelling, unbearable darkness, terrible as hell, and sank there in a mire of filth.
+
+### Explanation
+
+The dream takes him from a fall on the ground to immersion in filth.
+
+## 5.1215
+
+### Meaning
+
+A dark woman with mud smeared over her limbs bound the ten-necked one by the neck with red cloth and dragged him towards the quarter of Yama.
+
+### Explanation
+
+The direction of the god of death is south, the way Ravana was already going.
+
+## 5.1216
+
+### Meaning
+
+I saw the night-rover Kumbhakarna there in the same plight, and all Ravana’s sons drenched in oil.
+
+### Explanation
+
+The number ending of Kumbhakarna’s name is irregular. The verb for seeing the sons is read as *dṛṣṭāḥ*.
+
+## 5.1217
+
+### Meaning
+
+The ten-necked one set out south on a boar, Indrajit on a river dolphin and Kumbhakarna on a camel.
+
+### Explanation
+
+Each rider has a different mount but all three travel south.
+
+## 5.1218
+
+### Meaning
+
+Vibhishana alone I saw there under a white parasol,
+
+### Explanation
+
+The white parasol distinguishes Vibhishana from his kin.
+
+## 5.1219
+
+### Meaning
+
+wearing white garlands and clothes, anointed with white perfume, honoured with the blast of conches, the roll of drums, dancing and singing.
+
+### Explanation
+
+Sound and ceremony accompany the signs of distinction.
+
+## 5.1220
+
+### Meaning
+
+Vibhishana sat on a celestial four-tusked elephant, mountainlike and loud as thunder. With four ministers he had risen into the sky.
+
+### Explanation
+
+The elephant recalls the mount of Rama and Lakshmana. The spelling *śaula* is taken as *śaila*, mountain.
+
+## 5.1221
+
+### Meaning
+
+I saw a gathering of rakshasas drinking, wearing red garlands and red clothes, amid the sounds of singing and instruments.
+
+### Explanation
+
+The music continues but the colour changes to the red worn by Ravana.
+
+## 5.1222
+
+### Meaning
+
+I saw this lovely city of Lanka fallen into the sea, horses, chariots, elephants and all, its gate towers and arches broken.
+
+### Explanation
+
+The city’s defences have given way in the dream.
+
+## 5.1223
+
+### Meaning
+
+In my dream I saw Lanka, guarded by Ravana, burnt by a powerful vanara, Rama’s messenger.
+
+### Explanation
+
+The dream names the agent of the city’s destruction by his mission.
+
+## 5.1224
+
+### Meaning
+
+The rakshasa women drank oil, danced and laughed aloud as they entered Lanka, rough with ashes.
+
+### Explanation
+
+The dancers enter the city after the fire.
+
+## 5.1225
+
+### Meaning
+
+Kumbhakarna and all these other chiefs of the rakshasas took up red garments and went into a pool of cow dung.
+
+### Explanation
+
+Trijata’s last sight of the chiefs returns to red clothing and immersion in filth.
+
+## 5.1226
+
+### Meaning
+
+Go away! Get out of sight! When Raghava reaches Sita he may have you killed along with all the rakshasas, so fierce is his anger.
+
+### Explanation
+
+The form *āpa* is difficult in this warning. The rendering takes it in the sense of *āpya*, having reached.
+
+## 5.1227
+
+### Meaning
+
+Raghava will never tolerate insults or threats to his beloved wife, whom he holds in such esteem and who followed him into forest exile.
+
+### Explanation
+
+Trijata reminds the guards of Sita’s loyalty and her standing with Rama.
+
+## 5.1228
+
+### Meaning
+
+Enough of your cruel words! Speak only to comfort her. Let us beg Vaidehi for mercy. That is what I advise.
+
+### Explanation
+
+Trijata includes herself in the appeal she proposes.
+
+## 5.1229
+
+### Meaning
+
+A woman in distress about whom such a dream is seen is freed from her many sorrows and attains unsurpassed joy.
+
+### Explanation
+
+Trijata gives a rule for interpreting a dream about someone in trouble.
+
+## 5.1230
+
+### Meaning
+
+Rakshasis, beg her pardon, though you have reviled her. Why say any more? Terrible danger from Raghava is upon the rakshasas.
+
+### Explanation
+
+The guards must now appeal to the very woman they have threatened.
+
+## 5.1231
+
+### Meaning
+
+Rakshasis, the princess of Mithila, Janaka’s daughter, will be appeased if you fall at her feet. She can save you from this great danger.
+
+### Explanation
+
+Trijata places the power to save the guards in Sita’s hands.
+
+## 5.1232
+
+### Meaning
+
+Besides, I can see no ill-favoured mark on the limbs of this wide-eyed woman, not even the slightest.
+
+### Explanation
+
+The reading takes the truncated *lakṣaṇ* as a mark by which to judge her prospects.
+
+## 5.1233
+
+### Meaning
+
+Only her complexion is impaired. I think sorrow has come upon this queen who deserves no sorrow, whom I saw rise into the sky.
+
+### Explanation
+
+The irregular *śaṅkeḥ* is read as *śaṅke*, “I think”. The mention of the sky recalls the dream.
+
+## 5.1234
+
+### Meaning
+
+But I see the fulfilment of Vaidehi’s wish close at hand, the destruction of the king of the rakshasas and victory for Raghava.
+
+### Explanation
+
+Trijata now gives her judgement on what lies ahead for all three.
+
+## 5.1235
+
+### Meaning
+
+Here is a sign that she will hear very glad news.
+
+### Explanation
+
+The short line introduces signs visible even while Trijata is awake.
+
+## 5.1236
+
+### Meaning
+
+Her eye, long as a lotus petal, visibly throbs. There is a slight thrill in the left arm of this gracious woman.
+
+### Explanation
+
+The play on *dakṣiṇā*, gracious, and *adakṣiṇa*, left, links the woman to the side on which the sign appears.
+
+## 5.1237
+
+### Meaning
+
+One arm of Vaidehi quivers for no apparent reason. Her matchless left thigh, like the trunk of a cow elephant, trembles, telling her that Raghava will stand before her.
+
+### Explanation
+
+The tremor now extends from the eye and arm to the thigh.
+
+## 5.1238
+
+### Meaning
+
+And a delighted bird perched on a branch calls out again and again in the most comforting tones. Again and again it seems to urge her on with a joyful cry of welcome.”
+
+### Explanation
+
+The bird’s repeated call sounds to Trijata like words of greeting.
+
+## 5.1239
+
+### Meaning
+
+Hearing those hateful words of Ravana, lord of the rakshasas, Sita, tormented by the injury, was terrified like a daughter of the king of elephants attacked by a lion at the forest’s edge.
+
+### Explanation
+
+The narrative returns to Sita’s fear at Ravana’s threat.
+
+## 5.1240
+
+### Meaning
+
+Frightened among the rakshasis, sorely threatened by Ravana’s words, Sita lamented like a young girl left alone in the depths of a deserted wilderness.
+
+### Explanation
+
+The many guards around her leave Sita as helpless as a child alone.
+
+## 5.1241
+
+### Meaning
+
+“How true, alas, the good people of the world are when they say there is no death before one’s time! Otherwise how could I, devoid of merit and abused like this, live even for an instant?
+
+### Explanation
+
+Sita returns to the saying about the appointed time of death.
+
+## 5.1242
+
+### Meaning
+
+My heart, empty of joy and full of pain, must be strong indeed, since it does not shatter into a thousand pieces today like a mountain peak struck by a thunderbolt.
+
+### Explanation
+
+Her sorrow is compared in force to a thunderbolt.
+
+## 5.1243
+
+### Meaning
+
+Surely I am blameless in this. That man so hateful to see will kill me, for I can no more grant his wish than a twice-born man can impart a sacred formula to one who is not twice-born.
+
+### Explanation
+
+Sita illustrates the binding nature of the prohibition through the restriction on transmitting a mantra.
+
+## 5.1244
+
+### Meaning
+
+If the lord of the world does not come, that vile king of the rakshasas will surely soon cut off my limbs with sharp weapons as a surgeon cuts those of a child in the womb.
+
+### Explanation
+
+The lord of the world whom she awaits is Rama. The comparison describes the cutting apart of the unborn child.
+
+## 5.1245
+
+### Meaning
+
+Alas for my misery! How long these two months will be for me, like the night for a thief bound and condemned to die at dawn for an offence against the king!
+
+### Explanation
+
+The wording about time passing is difficult. The two months are the interval Ravana has allowed her.
+
+## 5.1246
+
+### Meaning
+
+Ah, Rama! Ah, Lakshmana! Ah, Sumitra! Ah, mother of Rama, and my own mother too! Unfortunate as I am, I perish like a ship driven astray by the wind on the great ocean.
+
+### Explanation
+
+Sita now includes her own mother in the cry to the absent family.
+
+## 5.1247
+
+### Meaning
+
+Surely the creature that assumed a deer’s shape has slaughtered those two powerful princes on my account, like two great lions struck by lightning.
+
+### Explanation
+
+The irregular *vaidyatena* is understood to refer to lightning. Sita imagines both brothers dead.
+
+## 5.1248
+
+### Meaning
+
+Surely it was Death in the shape of a deer that tempted unfortunate me when in my folly I sent them both away, Rama’s younger brother and the noble prince himself, Lakshmana’s elder brother.
+
+### Explanation
+
+The line names each brother through the other. The noble prince is Rama, for whom Sita sent Lakshmana after the deer appeared.
+
+## 5.1249
+
+### Meaning
+
+Ah, Rama, true to your vow, long of arm! Ah, you whose face is like the full moon! Rama, dear to all living beings and mindful of their good, you do not know that the rakshasas mean to kill me.
+
+### Explanation
+
+The word for face appears as *vakra* where *vaktra* is expected. The isolated *rā* is taken as the start of Rama’s name.
+
+## 5.1250
+
+### Meaning
+
+To have no other god, to endure, to sleep on the ground, to hold fast to dharma and be faithful to my husband, all this has borne me no fruit, like a kindness done to ungrateful people.
+
+### Explanation
+
+Sita recalls both her observances and the devotion that sustains them.
+
+## 5.1251
+
+### Meaning
+
+In vain have I practised this dharma. My fidelity to one husband has served no purpose. I cannot see you. Thin and pale, parted from you, I have no hope of reunion.
+
+### Explanation
+
+She judges the fruit of her observances by whether they bring her back to Rama.
+
+## 5.1252
+
+### Meaning
+
+You will obey your father’s command to the letter, I think, and return from the forest with your vow fulfilled. Free of fear, your purpose achieved, you will take your pleasure with wide-eyed women.
+
+### Explanation
+
+In Sita’s imagining, Rama returns after his exile while she remains lost to him.
+
+## 5.1253
+
+### Meaning
+
+But I, Rama, who longed for you and set my heart on you so long to my own ruin, have kept my vow of austerity in vain. Shame on it! I shall give up my unlucky life.
+
+### Explanation
+
+She sets her own fate beside the homecoming she imagines for Rama.
+
+## 5.1254
+
+### Meaning
+
+I would soon give up my life by poison or a sharp weapon. But here in the rakshasa’s house there is no one to give me either poison or a weapon.”
+
+### Explanation
+
+The lament closes with her powerlessness in the house of her captor.
+
+## 5.1255
+
+### Meaning
+
+Lamenting in many such ways, remembering Rama with all her being, the queen trembled, her mouth parched, and came up to a magnificent tree in flower.
+
+### Explanation
+
+The narration resumes as Sita moves towards the tree.
+
+## 5.1256
+
+### Meaning
+
+Scorched by grief, Sita turned many thoughts over in her mind and took hold of the binding of her braid. “I shall hang myself with the binding of my braid and soon go to Yama.”
+
+### Explanation
+
+Going to Yama means dying. The Sanskrit repeats the expression for the binding of the braid.
+
+## 5.1257
+
+### Meaning
+
+Tender in every limb, she stood there holding a branch of the tree.
+
+### Explanation
+
+The short line leaves Sita standing at the tree.
+
+## 5.1258
+
+### Meaning
+
+As the lovely woman thought of Rama, his younger brother and her own family, many signs appeared to her in her grief, won by her fortitude, among the best known in the world, signs she had seen come true before.
+
+### Explanation
+
+The compound beginning *śoka* is difficult. The signs are identified as favourable by their earlier fulfilment and by what follows.
+
+## 5.1259
+
+### Meaning
+
+Auspicious signs came to that lovely, blameless woman in her distress, bereft of joy and utterly dejected, as dependants gather round a man favoured by fortune.
+
+### Explanation
+
+The likeness gives the signs a movement of their own towards Sita.
+
+## 5.1260
+
+### Meaning
+
+The lovely-haired woman’s auspicious left eye, dark with a wide expanse of white and fringed by curved lashes, began to twitch like a copper-red lotus struck by a fish.
+
+### Explanation
+
+The tiny movement of the eyelid recalls a flower stirred from below the water.
+
+## 5.1261
+
+### Meaning
+
+Her left arm, beautifully curved, full and round, worthy of the finest black aloeswood and sandalwood, on which her matchless beloved had rested, suddenly quivered after a long interval.
+
+### Explanation
+
+The arm bears both the memory of Rama’s touch and the new sign.
+
+## 5.1262
+
+### Meaning
+
+Again her thigh quivered, full and shapely, one of the close-set pair, like the trunk of a lordly elephant. It foretold that Rama would stand before her.
+
+### Explanation
+
+The narrator gives the same meaning to the tremor that Trijata gave it earlier.
+
+## 5.1263
+
+### Meaning
+
+The clear-eyed woman stood there, lovely of limb, her teeth like pointed buds. Her fine garment, golden in colour and a little dulled by dust, slipped down slightly.
+
+### Explanation
+
+The small shift of the cloth is counted among the favourable signs.
+
+## 5.1264
+
+### Meaning
+
+Roused by these and other signs that had proved true before, the fair-browed woman rejoiced again like a seed worn out by wind and sun, seemingly dead, reviving in the rain.
+
+### Explanation
+
+The seed’s return to life conveys the sudden revival of her spirits.
+
+## 5.1265
+
+### Meaning
+
+Her face shone again like the moon freed from Rahu’s mouth, her lower lip like a bimba fruit, her eyes, brows and hairline lovely, her lashes curved, her teeth gleaming white.
+
+### Explanation
+
+The moon’s release from Rahu is its emergence from eclipse.
+
+## 5.1266
+
+### Meaning
+
+Grief gone, weariness dispelled, fever stilled, her spirit strengthened by joy, the noble lady shone with that face as a night in the bright fortnight shines with the rising moon.
+
+### Explanation
+
+The moon of the preceding comparison now gives light to the whole night.
+
+## 5.1267
+
+### Meaning
+
+Hanuman, resting there, had heard everything exactly as it happened, the words of Sita and Trijata and the threats of the rakshasis.
+
+### Explanation
+
+Hanuman has listened to the captive, the woman who spoke of her dream and the other guards.
+
+## 5.1268
+
+### Meaning
+
+As he watched the queen, like a goddess in the garden of Nandana, the vanara turned many thoughts over in his mind.
+
+### Explanation
+
+The sight of Sita in the grove recalls the garden of the gods.
+
+## 5.1269
+
+### Meaning
+
+“I have found the very woman whom thousands upon tens of thousands of vanaras are seeking in every direction.
+
+### Explanation
+
+Hanuman begins by taking stock of what the expedition has achieved.
+
+## 5.1270
+
+### Meaning
+
+So far, moving about in disguise as a well-prepared scout gauging the enemy’s strength, I have seen all this.
+
+### Explanation
+
+His work as a scout has required him to remain hidden.
+
+## 5.1271
+
+### Meaning
+
+I have examined the distinguishing traits of the rakshasas, the city itself and the power of Ravana, their lord.
+
+### Explanation
+
+He separates what he has learnt about the people from what he knows of their ruler.
+
+## 5.1272
+
+### Meaning
+
+It is only right to reassure the wife of that immeasurably great man who has compassion for every creature. She longs to see her husband.
+
+### Explanation
+
+Hanuman gives Rama’s own compassion as a reason to help Sita.
+
+## 5.1273
+
+### Meaning
+
+Let me comfort her whose face is like the full moon. Once a stranger to sorrow, she suffers now and sees no end to it.
+
+### Explanation
+
+The repeated word *duḥkha* measures the change in Sita’s life.
+
+## 5.1274
+
+### Meaning
+
+Even if I could leave without reassuring this queen whose mind is stricken with grief, there would be harm in my going.
+
+### Explanation
+
+His return to Rama would leave Sita in danger.
+
+## 5.1275
+
+### Meaning
+
+Once I have gone back there, this famed princess, Janaka’s daughter, might give up her life for want of anyone to save her.
+
+### Explanation
+
+The danger lies in what she may do before help arrives.
+
+## 5.1276
+
+### Meaning
+
+And I must also reassure that mighty-armed man with a face like the full moon who longs to see Sita.
+
+### Explanation
+
+The same likeness to the moon and the same longing are attributed to both husband and wife.
+
+## 5.1277
+
+### Meaning
+
+But it would be wrong to speak in full view of the night-roaming women. How am I to do this? I am in a difficult spot.
+
+### Explanation
+
+The guards stand between the messenger and his listener.
+
+## 5.1278
+
+### Meaning
+
+If I fail to reassure her in what remains of the night, she will certainly give up her life. I have no doubt about it.
+
+### Explanation
+
+Hanuman sees the end of the night as his deadline.
+
+## 5.1279
+
+### Meaning
+
+And if Rama asks me, ‘What did Sita say to me?’ what could I tell him without having spoken to the slender-waisted woman?
+
+### Explanation
+
+The isolated *daṃ* is difficult. The sense suggests *tam*, referring to Rama as the one awaiting an answer.
+
+## 5.1280
+
+### Meaning
+
+If I hurry away from here without a message from Sita, Kakutstha in his anger might burn me up with a single fierce look.
+
+### Explanation
+
+Hanuman imagines the look on Rama’s face at such a report.
+
+## 5.1281
+
+### Meaning
+
+If I set my master in motion on Rama’s behalf, his coming with his army will be in vain.
+
+### Explanation
+
+The master who would bring his army is Sugriva. Hanuman fears the army might arrive too late.
+
+## 5.1282
+
+### Meaning
+
+I shall stay here and wait for a chance among the rakshasis to speak softly and comfort this woman in such anguish.
+
+### Explanation
+
+He decides to look for an opening while he remains in the tree.
+
+## 5.1283
+
+### Meaning
+
+But I am very small, and above all I am a vanara. Am I to use the refined human speech of Sanskrit here?
+
+### Explanation
+
+Hanuman considers how the sound of his speech will accord with the body Sita sees.
+
+## 5.1284
+
+### Meaning
+
+If I speak Sanskrit like a twice-born man, Sita will take me for Ravana and be afraid. How, of all creatures, could a vanara speak that way?
+
+### Explanation
+
+A vanara speaking in the manner of a learned man could suggest a disguise.
+
+## 5.1285
+
+### Meaning
+
+I must certainly say something meaningful in human speech. There is no other way to console this blameless woman.
+
+### Explanation
+
+He needs words she can understand and trust.
+
+## 5.1286
+
+### Meaning
+
+Yet when Janaki sees my shape and hears me speak, she who has already been frightened by rakshasas will take fright again.
+
+### Explanation
+
+Her earlier experience of rakshasas could determine how she receives him.
+
+## 5.1287
+
+### Meaning
+
+Then in her alarm that strong-minded, wide-eyed woman might cry out, taking me for Ravana, who can assume any form at will.
+
+### Explanation
+
+Hanuman follows the consequences of that possible mistake.
+
+## 5.1288
+
+### Meaning
+
+As soon as Sita cried out, the terrible band of rakshasis would gather, armed with all sorts of weapons, like Death himself.
+
+### Explanation
+
+A single sound could bring the guards together.
+
+## 5.1289
+
+### Meaning
+
+Those misshapen faces would close in on me from every side as the women tried with all their might to kill or capture me.
+
+### Explanation
+
+Either outcome would prevent his return with a message.
+
+## 5.1290
+
+### Meaning
+
+Seeing me dart about, seizing the branches, smaller boughs and trunks of the great trees, they would suspect danger.
+
+### Explanation
+
+His attempts to escape could alarm the guards still more.
+
+## 5.1291
+
+### Meaning
+
+The rakshasis with their distorted faces would be terrified at the sight of my huge body moving through the grove.
+
+### Explanation
+
+He expects to need his larger form to escape.
+
+## 5.1292
+
+### Meaning
+
+Then the rakshasis would call out to the rakshasas whom their king has posted at his residence.
+
+### Explanation
+
+The commotion would spread beyond the grove.
+
+## 5.1293
+
+### Meaning
+
+Tridents, javelins, swords and every kind of weapon in hand, they would rush into the fray, striking terror by their speed.
+
+### Explanation
+
+Hanuman imagines the armed reinforcements arriving together.
+
+## 5.1294
+
+### Meaning
+
+Hemmed in on every side, I might scatter the rakshasa force and still lack the strength to reach the far shore of the great ocean.
+
+### Explanation
+
+Winning a fight would leave the sea crossing still to come.
+
+## 5.1295
+
+### Meaning
+
+Or a great many of them, quick to act, might spring on me and seize me. She would never learn why I had come and I would be a prisoner.
+
+### Explanation
+
+He could lose his freedom before Sita understood his purpose.
+
+## 5.1296
+
+### Meaning
+
+Or in their love of violence they might kill Janaka’s daughter. That would ruin this undertaking of Rama and Sugriva.
+
+### Explanation
+
+Sita herself could become the target of the attack.
+
+## 5.1297
+
+### Meaning
+
+Janaki lives under guard here in a place with no discernible way in, surrounded by rakshasas and ringed by the sea.
+
+### Explanation
+
+The sea and the guards form two barriers to another search party.
+
+## 5.1298
+
+### Meaning
+
+If the rakshasas kill or capture me in battle, I see no one else who can help Rama complete the task.
+
+### Explanation
+
+Hanuman thinks of the work still to be done if he himself is lost.
+
+## 5.1299
+
+### Meaning
+
+Think as I may, I see no vanara who could leap this great ocean a hundred yojanas wide if I were killed.
+
+### Explanation
+
+The question turns on who else could make the crossing.
+
+## 5.1300
+
+### Meaning
+
+Granted, I could kill thousands of rakshasas. But I would be unable to reach the other shore of the great ocean.
+
+### Explanation
+
+He distinguishes the strength needed for the fight from the strength needed afterwards.
+
+## 5.1301
+
+### Meaning
+
+Battles are unpredictable, and I have no taste for uncertainty. What wise man would put a sure undertaking at risk?
+
+### Explanation
+
+Hanuman judges battle by the uncertainty it introduces into his mission.
+
+## 5.1302
+
+### Meaning
+
+If I say nothing, Vaidehi may give up her life. Yet speaking to Sita would expose me to this great danger.
+
+### Explanation
+
+The two courses carry different dangers, one for Sita and one for the messenger.
+
+## 5.1303
+
+### Meaning
+
+Even ends already attained can perish at the hands of a flustered envoy who acts at odds with place and time, as darkness vanishes at sunrise.
+
+### Explanation
+
+The image conveys how swiftly a messenger can undo an achievement.
+
+## 5.1304
+
+### Meaning
+
+Even a settled judgement looks poor on the narrow line between gain and loss. Envoys who fancy themselves wise ruin undertakings.
+
+### Explanation
+
+Certainty about one’s own judgement can itself mislead an envoy.
+
+## 5.1305
+
+### Meaning
+
+How can I keep the undertaking from failing? How can I avoid losing my nerve? How can I keep my leap across the sea from going to waste?
+
+### Explanation
+
+He asks what conduct will preserve the gains already made.
+
+## 5.1306
+
+### Meaning
+
+How can she hear my words without taking alarm?” Having thought it through, wise Hanuman made up his mind.
+
+### Explanation
+
+The decisive question is how Sita will hear him.
+
+## 5.1307
+
+### Meaning
+
+“If I speak of Rama, tireless in action, as one speaks of one’s own kin, I shall not alarm her whose thoughts are fixed on that dear one.
+
+### Explanation
+
+The word *bandhu* links the familiar person in Hanuman’s account with the one already in Sita’s thoughts.
+
+## 5.1308
+
+### Meaning
+
+I shall tell her good and righteous things about Rama, who knows himself, the foremost of the Ikshvakus.
+
+### Explanation
+
+His first subject will be the man Sita knows best.
+
+## 5.1309
+
+### Meaning
+
+Speaking gently, I shall let her hear it all. I shall arrange everything so that she will believe me.”
+
+### Explanation
+
+The voice and the order of the story both matter to him.
+
+## 5.1310
+
+### Meaning
+
+With these many thoughts in mind, great-hearted Hanuman, nestled among the branches and watching the wife of the lord of the earth, spoke words both sweet and true.
+
+### Explanation
+
+Hanuman begins his account while he is still hidden.
+
+## 5.1311
+
+### Meaning
+
+Having weighed these many thoughts, the great vanara spoke gently within Vaidehi’s hearing.
+
+### Explanation
+
+Hanuman places his opening words where Sita can hear them.
+
+## 5.1312
+
+### Meaning
+
+“There was a king named Dasharatha, rich in chariots, elephants and horses, upright and virtuous, a man of great fame and renown.
+
+### Explanation
+
+He opens with the name of Rama’s father.
+
+## 5.1313
+
+### Meaning
+
+Foremost in virtue among royal sages and equal to the seers in austerity, he was born into a line of universal monarchs. In strength he equalled Indra.
+
+### Explanation
+
+The king is measured against sages in one respect and the king of gods in another.
+
+## 5.1314
+
+### Meaning
+
+He delighted in doing no harm. Generous and compassionate, unfailing in valour, he was chief of Ikshvaku’s line, prosperous and a source of prosperity.
+
+### Explanation
+
+The opening compound is damaged. The reading assumes *ahiṃsāratiḥ* and *akṣudraḥ*, one who delights in nonviolence and is free of meanness.
+
+## 5.1315
+
+### Meaning
+
+Endowed with the marks of kingship and great splendour, that bull among kings was known to the four ends of the earth. Happy himself, he gave happiness to others.
+
+### Explanation
+
+The two closing words pair the king’s happiness with what he gave his people.
+
+## 5.1316
+
+### Meaning
+
+His beloved eldest son, whose face resembled the lord of the stars, was named Rama. Discerning, he was the best of all bowmen.
+
+### Explanation
+
+The lord of the stars is the moon.
+
+## 5.1317
+
+### Meaning
+
+A scourge to his enemies, he guarded his own duty, guarded his people and guarded the world of living beings and dharma itself.
+
+### Explanation
+
+The repeated *rakṣitā* names Rama as protector in each sphere.
+
+## 5.1318
+
+### Meaning
+
+At the word of his aged father, true to his promise, the hero went into exile in the forest with his wife and brother.
+
+### Explanation
+
+Dasharatha’s fidelity to his word sent the three into exile.
+
+## 5.1319
+
+### Meaning
+
+As he ranged over the great forest on the hunt he killed many valiant rakshasas who could change form at will.
+
+### Explanation
+
+The power of changing shape prepares for the deception that follows.
+
+## 5.1320
+
+### Meaning
+
+Hearing of the slaughter at Janasthana and the deaths of Khara and Dushana, Ravana in his anger carried Janaki off after deceiving Rama in the forest with the magic form of a deer.
+
+### Explanation
+
+Hanuman compresses the ruse of the deer and the abduction into one account.
+
+## 5.1321
+
+### Meaning
+
+Searching the forest for that queen, blameless Sita, Rama found a friend in a vanara named Sugriva.
+
+### Explanation
+
+The search brought Rama into contact with Hanuman’s king.
+
+## 5.1322
+
+### Meaning
+
+Then mighty Rama, conqueror of enemy cities, killed Vali and gave the vanara kingdom to Sugriva.
+
+### Explanation
+
+Hanuman tells what Rama did for his new ally.
+
+## 5.1323
+
+### Meaning
+
+At Sugriva’s command in turn, thousands of vanaras who can change form at will are searching in every direction for the queen.
+
+### Explanation
+
+Sugriva has put the resources of his kingdom at Rama’s disposal.
+
+## 5.1324
+
+### Meaning
+
+On Sampati’s word I leapt swiftly across the ocean a hundred yojanas wide for the sake of that wide-eyed woman.
+
+### Explanation
+
+Hanuman now tells his own part in the expedition.
+
+## 5.1325
+
+### Meaning
+
+I have found her here, just as I heard Raghava describe her, in appearance, complexion and every distinguishing mark.”
+
+### Explanation
+
+Hanuman ends by announcing that his search has succeeded.
+
+## 5.1326
+
+### Meaning
+
+Having uttered these words the foremost vanara fell silent. Janaki was filled with wonder when she heard them.
+
+### Explanation
+
+The pause gives Sita time to look for the speaker.
+
+## 5.1327
+
+### Meaning
+
+Then the timid woman with the lovely curling locks raised her face, veiled in hair, and looked at the shimshapa tree.
+
+### Explanation
+
+Her first movement is towards the tree from which the voice came.
+
+## 5.1328
+
+### Meaning
+
+Hearing the vanara’s words, Sita looked all around, to every quarter and the spaces between. Remembering Rama with her whole being, she felt the greatest delight.
+
+### Explanation
+
+The account has turned her thoughts to Rama even as her eyes seek the speaker.
+
+## 5.1329
+
+### Meaning
+
+Looking sideways, up and down, she saw that being of unfathomable intelligence, minister of the lord of the tawny vanaras, the Wind’s son, like the rising sun.
+
+### Explanation
+
+The narrator identifies the figure Sita has just sighted.
+
+## 5.1330
+
+### Meaning
+
+Her mind stirred at the sight of him hidden among the branches, wrapped in white cloth, tawny as a mass of lightning.
+
+### Explanation
+
+The white garment stands out against the colour of his body.
+
+## 5.1331
+
+### Meaning
+
+There she saw a vanara, modest and gentle of speech, glowing like a mass of ashoka blossoms, his eyes like molten gold.
+
+### Explanation
+
+Flower and metal supply the two bright colours.
+
+## 5.1332
+
+### Meaning
+
+The princess of Mithila wondered greatly. “Oh, how frightening this vanara looks! How hard to approach, how hard even to look at!” At the thought she fainted again.
+
+### Explanation
+
+The sight of the speaker has alarmed her despite his gentle words.
+
+## 5.1333
+
+### Meaning
+
+Bewildered with fear, the radiant Sita lamented bitterly. In her sorrow she cried out piteously, “Rama! Rama! Lakshmana!”
+
+### Explanation
+
+Sita calls out the names of those who accompanied her to the forest.
+
+## 5.1334
+
+### Meaning
+
+Sita wept in many ways, softly, her voice grown faint.
+
+### Explanation
+
+This short passage repeats the word for softness in describing her voice.
+
+## 5.1335
+
+### Meaning
+
+Seeing the chief of vanaras standing humbly before her, the radiant princess of Mithila thought, “This is a dream.”
+
+### Explanation
+
+The unusual *vinītabad* is understood as *vinītavat*, with humility.
+
+## 5.1336
+
+### Meaning
+
+Looking closely, she saw his broad, curved face. Here was the Wind’s son, wisest of the wise, minister of the lord of the tawny vanaras, carrying out the orders of the king of the tree dwellers.
+
+### Explanation
+
+Both titles for the king refer to Sugriva.
+
+## 5.1337
+
+### Meaning
+
+The very sight of him left Sita senseless, as though life had nearly gone out of her. After a long time the wide-eyed woman came to herself and reflected again,
+
+### Explanation
+
+Sita now tries to account for what she has seen.
+
+## 5.1338
+
+### Meaning
+
+“Today in a dream I have seen a strange-looking monkey, a sight forbidden by the treatises. May all be well with Rama and Lakshmana and with my father, King Janaka!
+
+### Explanation
+
+Taking the dream as an ill omen, she prays for her family.
+
+## 5.1339
+
+### Meaning
+
+But this cannot be a dream. Tormented by grief and pain, I get no sleep. I have had no happiness since I lost the company of him whose face is like the full moon.
+
+### Explanation
+
+Her sleeplessness makes her question the explanation she has just offered.
+
+## 5.1340
+
+### Meaning
+
+I think ‘Rama, Rama’ all the time. I speak only of him. Now I see and hear that very subject in a story that fits him so well.
+
+### Explanation
+
+The irregular *tam artam* is read as *tam artham*, that very matter.
+
+## 5.1341
+
+### Meaning
+
+I am so oppressed by love of him today, every feeling fixed on him, my thoughts always of him alone, that what I see and hear takes that very form.
+
+### Explanation
+
+She considers whether longing itself might account for the story.
+
+## 5.1342
+
+### Meaning
+
+It could be a wish of mine, I think. Yet when I reason it out, how could that be? A wish has no shape. This being has a perfectly distinct shape and speaks to me.
+
+### Explanation
+
+The visible form and audible voice give Sita grounds for belief.
+
+## 5.1343
+
+### Meaning
+
+Homage to the Lord of Speech and the bearer of the thunderbolt, to the Self-born and to Fire. May what this forest dweller has said before me be just so and no other way.”
+
+### Explanation
+
+She invokes the gods for the truth of the message.
+
+## 5.1344
+
+### Meaning
+
+The vanara with a face like coral came down from the tree, modest in appearance and humble in manner. He bowed low and approached her.
+
+### Explanation
+
+The Sanskrit places *druma*, tree, beside *vidruma*, coral.
+
+## 5.1345
+
+### Meaning
+
+Radiant Hanuman, son of the Wind, raised his joined palms to his head and addressed Sita in a gentle voice.
+
+### Explanation
+
+The raised hands express reverence.
+
+## 5.1346
+
+### Meaning
+
+“Who are you, blameless lady with eyes like lotus petals, dressed in worn silk, standing here holding on to a branch of this tree?
+
+### Explanation
+
+He begins with the details visible to him from his perch.
+
+## 5.1347
+
+### Meaning
+
+Why do tears born of grief flow from your eyes like water scattered from two white lotus petals?
+
+### Explanation
+
+The comparison with petals extends to the drops they shed.
+
+## 5.1348
+
+### Meaning
+
+Beautiful lady, who are you among the gods or asuras, the Nagas, Gandharvas or rakshasas, the Yakshas or Kinnaras?
+
+### Explanation
+
+Hanuman asks which of several orders of beings she belongs to.
+
+## 5.1349
+
+### Meaning
+
+Fair-faced lady, which of the Rudras, Maruts or Vasus are you? Lovely woman, you seem a goddess to me.
+
+### Explanation
+
+He names three distinct companies of gods.
+
+## 5.1350
+
+### Meaning
+
+Could you be Rohini, foremost of the stars, endowed with every excellence, fallen from the home of the gods and parted from the Moon?
+
+### Explanation
+
+The separation of Rohini from the Moon would account for the woman’s grief.
+
+## 5.1351
+
+### Meaning
+
+Who are you, gracious lady? Who are you, woman of flawless eyes?
+
+### Explanation
+
+The brief line asks twice, with a different address each time.
+
+## 5.1352
+
+### Meaning
+
+Or are you Arundhati, gentle, dark-eyed lady, who in anger or bewilderment has provoked her husband Vasishtha to anger?
+
+### Explanation
+
+Hanuman imagines a quarrel that might have separated another celebrated pair.
+
+## 5.1353
+
+### Meaning
+
+Whom do you mourn, slender-waisted lady, who has gone from this world to the next? A son, father, brother or husband?
+
+### Explanation
+
+He asks if death has taken someone close to her.
+
+## 5.1354
+
+### Meaning
+
+From your weeping, your deep sighs, the touch of your feet on the earth and your recognition of the king’s name, I think you are no goddess.
+
+### Explanation
+
+The damaged form *bhūtami* is read as *bhūmi*, earth. Hanuman noticed her response to the royal name.
+
+## 5.1355
+
+### Meaning
+
+From the signs and distinguishing marks I see in you, I take you for the queen of a king and yourself a king’s daughter.
+
+### Explanation
+
+Her bearing suggests both royal birth and royal marriage.
+
+## 5.1356
+
+### Meaning
+
+If you are Sita, whom Ravana carried off by force from Janasthana, blessings on you! Tell me so, I pray you.
+
+### Explanation
+
+Hanuman finally names the woman he seeks.
+
+## 5.1357
+
+### Meaning
+
+Your distress, your beauty beyond the human and the austerity of your dress all tell me that you are surely Rama’s queen.”
+
+### Explanation
+
+The three signs bring him to a single conclusion.
+
+## 5.1358
+
+### Meaning
+
+Hearing his words, Vaidehi rejoiced at the mention of Rama and answered Hanuman, who had taken shelter in the tree.
+
+### Explanation
+
+Rama’s name brings a reply from Sita.
+
+## 5.1359
+
+### Meaning
+
+“I am the daughter-in-law of Dasharatha, foremost among the lions of kings on earth, a man of self-knowledge who scorched his enemies’ armies.
+
+### Explanation
+
+Sita begins with the royal house into which she married.
+
+## 5.1360
+
+### Meaning
+
+I am the daughter of great Janaka of Videha. My name is Sita and I am the wife of wise Rama.
+
+### Explanation
+
+She gives her own name between those of her father and husband.
+
+## 5.1361
+
+### Meaning
+
+For twelve years there in Raghava’s house I enjoyed the pleasures of human life with every wish fulfilled.
+
+### Explanation
+
+Sita gives the length of her married life in the palace.
+
+## 5.1362
+
+### Meaning
+
+In the thirteenth year the king and his preceptor began to prepare to consecrate the joy of the Ikshvakus as king.
+
+### Explanation
+
+The intended heir is Rama.
+
+## 5.1363
+
+### Meaning
+
+While preparations were under way for Raghava’s consecration, the queen named Kaikeyi told her husband,
+
+### Explanation
+
+Sita now recalls the words that changed the succession.
+
+## 5.1364
+
+### Meaning
+
+‘I shall neither drink nor eat my daily meal. If Rama is consecrated, that will be the end of my life.
+
+### Explanation
+
+Kaikeyi makes her own survival depend on the king’s decision.
+
+## 5.1365
+
+### Meaning
+
+Best of kings, if the word you gave me in affection is not to be proved false, let Raghava go to the forest.’
+
+### Explanation
+
+She demands that Dasharatha make good his promise.
+
+## 5.1366
+
+### Meaning
+
+True to his word, the king remembered the boons he had granted the queen. Hearing Kaikeyi’s harsh, unwelcome words he fainted.
+
+### Explanation
+
+The earlier promises give Kaikeyi’s words their force.
+
+## 5.1367
+
+### Meaning
+
+Then the aged king, steadfast in truth and duty, wept and begged his renowned eldest son to give up the kingdom.
+
+### Explanation
+
+The king is in the position of asking his son for the kingdom.
+
+## 5.1368
+
+### Meaning
+
+To glorious Rama his father’s word was dearer than consecration. He accepted it first in his heart and then aloud.
+
+### Explanation
+
+Consent in thought precedes consent in speech.
+
+## 5.1369
+
+### Meaning
+
+Rama, unfailing in valour, would give and take nothing in return. He would never say an unkind word, even to save his life.
+
+### Explanation
+
+Sita describes the character behind her husband’s ready consent.
+
+## 5.1370
+
+### Meaning
+
+That man of great renown put aside his costly upper garments, dismissed all thought of the kingdom and entrusted me to his mother.
+
+### Explanation
+
+Rama’s first arrangement would have left Sita at home.
+
+## 5.1371
+
+### Meaning
+
+I at once set out ahead of him to roam the forest. Without him I would take no pleasure even in living in heaven.
+
+### Explanation
+
+Her place in front of him shows how promptly she made her choice.
+
+## 5.1372
+
+### Meaning
+
+Even before that, illustrious Lakshmana, Sumitra’s son and the delight of his friends, had dressed himself in tree bark to follow his elder brother.
+
+### Explanation
+
+The garbled compound at the end describes the bark garments of exile.
+
+## 5.1373
+
+### Meaning
+
+Firm in our vows, we honoured our lord’s command and entered a forest we had never seen, deep and imposing to look upon.
+
+### Explanation
+
+The three travellers act on the command given to Rama.
+
+## 5.1374
+
+### Meaning
+
+As that man of boundless might lived in the Dandaka forest, I, his wife, was carried off by the wicked rakshasa Ravana.
+
+### Explanation
+
+Sita names the place of the abduction. A stray vowel mark interrupts the name Dandaka.
+
+## 5.1375
+
+### Meaning
+
+He has granted me two months to live. When those two months are over, I shall give up my life.”
+
+### Explanation
+
+Sita tells Hanuman how little time remains.
+
+## 5.1376
+
+### Meaning
+
+Hearing those sorrowful words from a woman overwhelmed by suffering, Hanuman, leader of a vanara troop, gave a comforting reply.
+
+### Explanation
+
+The messenger now speaks on behalf of those who sent him.
+
+## 5.1377
+
+### Meaning
+
+“Queen, I have come to you as a messenger at Rama’s command. Lady of Videha, Rama is well and asked after your welfare.
+
+### Explanation
+
+Hanuman gives Sita news of her husband before passing on his question.
+
+## 5.1378
+
+### Meaning
+
+The best of those who know the Vedas, who knows both the weapon of Brahma and the Vedas, Rama, Dasharatha’s son, asks after your welfare, my queen.
+
+### Explanation
+
+He names both kinds of knowledge Rama possesses.
+
+## 5.1379
+
+### Meaning
+
+Radiant Lakshmana, your husband’s dear companion and follower, bows his head to you, tormented by grief.”
+
+### Explanation
+
+Lakshmana sends his greeting as an act of homage.
+
+## 5.1380
+
+### Meaning
+
+Hearing that those two lions among men were well, the queen thrilled with joy in every limb and said to Hanuman,
+
+### Explanation
+
+Sita now has news of both brothers.
+
+## 5.1381
+
+### Meaning
+
+“How welcome that old saying sounds to me! ‘Joy comes to a person who stays alive, even after a hundred years.’”
+
+### Explanation
+
+Sita finds her own experience in a saying current among the people.
+
+## 5.1382
+
+### Meaning
+
+Their meeting gave rise to extraordinary delight, and the two spoke to one another in confidence.
+
+### Explanation
+
+For a moment the conversation flows freely between them.
+
+## 5.1383
+
+### Meaning
+
+Hearing her words, Hanuman, leader of a vanara troop, drew closer to Sita, bowed down with grief.
+
+### Explanation
+
+The change in physical distance will change Sita’s response.
+
+## 5.1384
+
+### Meaning
+
+The closer Hanuman came, the more Sita suspected that he was Ravana.
+
+### Explanation
+
+His approach renews the fear of a disguise.
+
+## 5.1385
+
+### Meaning
+
+“Oh, shame on me! What a mistake I have made in telling him about myself! It is Ravana himself in a different form.”
+
+### Explanation
+
+She fears she has confided in her captor.
+
+## 5.1386
+
+### Meaning
+
+Wasted by grief, the woman of faultless limbs let go of the ashoka branch and sat down on the ground right there.
+
+### Explanation
+
+The printed *vimuktā* is taken in the sense of *vimucya*, having released the branch.
+
+## 5.1387
+
+### Meaning
+
+When mighty-armed Hanuman saw Janaka’s daughter distraught with suffering and bewildered by fear, he bowed to her. In her terror she would not look up at him again.
+
+### Explanation
+
+His gesture of respect at first fails to reassure her.
+
+## 5.1388
+
+### Meaning
+
+Seeing the vanara bow, moon-faced Sita drew a long sigh and spoke to him in her sweet voice,
+
+### Explanation
+
+Her first words put her suspicion directly to him.
+
+## 5.1389
+
+### Meaning
+
+“If you are Ravana himself, master of illusion, practising your magic to torment me all over again, you do wrong.
+
+### Explanation
+
+She challenges the apparent messenger’s identity.
+
+## 5.1390
+
+### Meaning
+
+You are that very Ravana I saw in Janasthana, who put aside his own form and took the guise of a wandering ascetic.
+
+### Explanation
+
+She has seen Ravana deceive her in another guise before.
+
+## 5.1391
+
+### Meaning
+
+Night wanderer, able to take whatever form you wish, you do wrong to torment me again, wretched and wasted by fasting, already in pain.
+
+### Explanation
+
+The reproach repeats the words with which she opened.
+
+## 5.1392
+
+### Meaning
+
+Or perhaps what I suspect is untrue. My heart has felt joy at the sight of you.
+
+### Explanation
+
+Her own delight makes her reconsider.
+
+## 5.1393
+
+### Meaning
+
+If you have come as Rama’s envoy, blessings on you! Foremost vanara, I beg you, for I love to hear of Rama, tell me the virtues of my dear Rama.
+
+### Explanation
+
+She puts the request in a form a messenger from Rama should be able to answer.
+
+## 5.1394
+
+### Meaning
+
+Gentle friend, you carry my heart away as a rushing river carries away its bank. I ask you, best of vanaras, for I love to hear of Rama.
+
+### Explanation
+
+The surviving *mi* appears to be the last syllable of *pṛcchāmi*, “I ask”, in the phrase repeated from the preceding passage.
+
+## 5.1395
+
+### Meaning
+
+Oh, the joy of a dream! Carried off so long ago, here I am actually seeing a forest dweller sent by Raghava.
+
+### Explanation
+
+The possibility of a dream returns, this time as a source of happiness.
+
+## 5.1396
+
+### Meaning
+
+If only in a dream I could see heroic Raghava with Lakshmana, I would not sink into despair. Even my dream begrudges me that.
+
+### Explanation
+
+She longs to see the brothers themselves.
+
+## 5.1397
+
+### Meaning
+
+I cannot think this a dream. No good can come of seeing a vanara in a dream, and good fortune has come to me.
+
+### Explanation
+
+The joy of the message contradicts the omen she feared.
+
+## 5.1398
+
+### Meaning
+
+Could this be a delusion of my mind, a disturbance of the wind in my body, a disorder born of madness or a mirage?
+
+### Explanation
+
+She considers bodily as well as mental causes for what she sees.
+
+## 5.1399
+
+### Meaning
+
+Yet this is no madness or the confusion that marks madness. I recognise both myself and this forest dweller.”
+
+### Explanation
+
+Sita tests her awareness of herself and her surroundings.
+
+## 5.1400
+
+### Meaning
+
+Having weighed the arguments for and against in all these ways, Sita took him for the rakshasa king because rakshasas can assume any form they wish.
+
+### Explanation
+
+Ravana’s power to change shape outweighs her other considerations for the moment.
+
+## 5.1401
+
+### Meaning
+
+Having come to that conclusion, slender-waisted Sita, Janaka’s daughter, gave the vanara no further answer.
+
+### Explanation
+
+Her silence is a consequence of her suspicion.
+
+## 5.1402
+
+### Meaning
+
+Understanding what Sita was thinking, Hanuman, the Wind’s son, gladdened her with words pleasant to her ears.
+
+### Explanation
+
+He answers the fear she has left unspoken.
+
+## 5.1403
+
+### Meaning
+
+“Radiant as the sun, dear to the world as the moon, king of the whole world like the god Vaishravana, endowed with the prowess of renowned Vishnu,
+
+### Explanation
+
+Hanuman begins Rama’s praises with a series of divine comparisons.
+
+## 5.1404
+
+### Meaning
+
+truthful and sweet of speech like the divine Lord of Speech, handsome, gracious and glorious as the god of love in person,
+
+### Explanation
+
+The comparisons move from Rama’s power to his voice and appearance.
+
+## 5.1405
+
+### Meaning
+
+he is angry only on a fitting occasion and strikes when he must, the foremost chariot warrior in the world.
+
+### Explanation
+
+Hanuman praises Rama’s restraint along with his ability to strike.
+
+## 5.1406
+
+### Meaning
+
+The world rests in the shelter of that great man’s arms.
+
+### Explanation
+
+The shade cast by Rama’s arms is an image of protection.
+
+## 5.1407
+
+### Meaning
+
+You will see the fruit of the deed of the man who lured Raghava away from the hermitage with the form of a deer and carried you off when the place was deserted.
+
+### Explanation
+
+The damaged verb *dkṣyasi* is read as *drakṣyasi*, you will see.
+
+## 5.1408
+
+### Meaning
+
+Soon that valiant Rama will kill Ravana in battle with arrows let loose in anger like blazing fires.
+
+### Explanation
+
+Hanuman now names the fate awaiting the abductor.
+
+## 5.1409
+
+### Meaning
+
+He sent me here to you as his messenger. Grieving at his separation from you, he asked after your welfare.
+
+### Explanation
+
+The envoy identifies himself through the hero he has just described.
+
+## 5.1410
+
+### Meaning
+
+Radiant, mighty-armed Lakshmana, who adds to Sumitra’s joy, bows to you and asks after your welfare.
+
+### Explanation
+
+Lakshmana’s salutation accompanies his question.
+
+## 5.1411
+
+### Meaning
+
+Queen, Rama’s friend, the vanara named Sugriva, king of the vanara chiefs, also asks after your welfare.
+
+### Explanation
+
+The king of the vanaras adds his greeting to those of the brothers.
+
+## 5.1412
+
+### Meaning
+
+Rama, Sugriva and Lakshmana think of you constantly. Thank heaven you are alive, Vaidehi, though you have fallen into the power of the rakshasis.
+
+### Explanation
+
+The three senders of greetings are joined in their concern for Sita.
+
+## 5.1413
+
+### Meaning
+
+Soon you will see Rama, mighty Lakshmana and Sugriva of boundless energy amid tens of millions of vanaras.
+
+### Explanation
+
+The Sanskrit counts the army in *koṭis*, units of ten million.
+
+## 5.1414
+
+### Meaning
+
+I am a vanara named Hanuman, minister of Sugriva. I leapt across the great ocean and entered the city of Lanka.
+
+### Explanation
+
+He gives his own name, office and route.
+
+## 5.1415
+
+### Meaning
+
+Setting my foot on wicked Ravana’s head, I have come by my own prowess to see you.
+
+### Explanation
+
+The image of treading on Ravana’s head expresses defiance of his power.
+
+## 5.1416
+
+### Meaning
+
+Queen, I am not what you take me for. Let go of that suspicion. Trust what I tell you.”
+
+### Explanation
+
+Hanuman closes by asking Sita to accept his identity.
+
+## 5.1417
+
+### Meaning
+
+On hearing this account of Rama from the foremost of vanaras, Vaidehi spoke these gentle words in a sweet voice,
+
+### Explanation
+
+Sita is ready to question the messenger again.
+
+## 5.1418
+
+### Meaning
+
+“Where did you meet Rama? How do you know Lakshmana? How did the vanaras and the men come together?
+
+### Explanation
+
+She asks for the history of the alliance from one who claims to have been there.
+
+## 5.1419
+
+### Meaning
+
+Vanara, tell me again the distinguishing signs of Rama and Lakshmana, so that grief may not take hold of me.
+
+### Explanation
+
+The details will bring the brothers before her mind.
+
+## 5.1420
+
+### Meaning
+
+How is Rama built? What does he look like? What are his thighs and arms like? Tell me about Lakshmana too.”
+
+### Explanation
+
+The questions ask for particulars that someone who knew the brothers would recognise.
+
+## 5.1421
+
+### Meaning
+
+When Vaidehi spoke to him in this way, Hanuman, son of the Wind, began to describe Rama exactly as he was.
+
+### Explanation
+
+Hanuman takes up the question of appearance first.
+
+## 5.1422
+
+### Meaning
+
+“Lady of Videha, how fortunate that you ask me in detail about your husband’s build and Lakshmana’s too, lotus-eyed lady, though you know them yourself!
+
+### Explanation
+
+Hanuman acknowledges that his listener can judge the description.
+
+## 5.1423
+
+### Meaning
+
+Wide-eyed lady, listen as I tell you the marks I observed on Rama and on Lakshmana.
+
+### Explanation
+
+He offers what he has seen for himself.
+
+## 5.1424
+
+### Meaning
+
+Daughter of Janaka, Rama has eyes like lotus petals and captivates the hearts of all creatures. Beauty and courtesy were his from birth.
+
+### Explanation
+
+Hanuman begins with the eyes and the effect Rama has on others.
+
+## 5.1425
+
+### Meaning
+
+He resembles the sun in brilliance, the earth in patience, Brihaspati in intelligence and Indra in renown.
+
+### Explanation
+
+Each comparison singles out a different excellence.
+
+## 5.1426
+
+### Meaning
+
+That scourge of his enemies protects the world of living beings and guards his own people. He watches over his own conduct and guards dharma.
+
+### Explanation
+
+The irregular *svarajanasya* is read as *svajanasya*, of his own people.
+
+## 5.1427
+
+### Meaning
+
+Radiant lady, Rama protects the four varnas of the world. He lays down the bounds of conduct for the world and sees that they are observed.
+
+### Explanation
+
+Rama is credited with both establishing and enforcing these limits.
+
+## 5.1428
+
+### Meaning
+
+Radiant and greatly honoured, he stands firm in his vow of brahmacharya. He remembers the kindness of good people and knows how duties are to be carried out.
+
+### Explanation
+
+The vow of *brahmacarya* entails sexual restraint.
+
+## 5.1429
+
+### Meaning
+
+Trained in statecraft, he attends upon the Brahmins. Learned and of good character, that scourge of his enemies is disciplined.
+
+### Explanation
+
+Hanuman places the king’s education beside his personal conduct.
+
+## 5.1430
+
+### Meaning
+
+Schooled in the Yajurveda and highly honoured by those who know the Vedas, he is thoroughly grounded in archery, the Vedas and their auxiliary disciplines.
+
+### Explanation
+
+The *vedāṅgas* are the disciplines used in the study and practice of the Vedas.
+
+## 5.1431
+
+### Meaning
+
+Queen, people know Rama by his broad shoulders, mighty arms, conch-like neck, handsome face, well-covered collarbones and eyes of a fine coppery hue.
+
+### Explanation
+
+Hanuman turns to the marks of the body for which Sita asked.
+
+## 5.1432
+
+### Meaning
+
+His voice resounds like a kettledrum. He has a lustrous complexion and commanding presence. His body is symmetrical, his limbs evenly proportioned and his colouring dark.
+
+### Explanation
+
+The passage gives sound as well as visible signs.
+
+## 5.1433
+
+### Meaning
+
+He is firm in three places, long in three, even in three, raised in three, coppery in three, smooth in three and always deep in three.
+
+### Explanation
+
+The text lists the marks in groups of three without naming the parts in each group.
+
+## 5.1434
+
+### Meaning
+
+He has three folds, three depressions, four distinctive marks, three crowns on his head, four divisions and four lines. He stands four cubits tall and is even in four respects.
+
+### Explanation
+
+The terms *caturvyaṅga* and *catuṣkala* are uncertain in this compressed list. The unit of height is the *kiṣku*.
+
+## 5.1435
+
+### Meaning
+
+He has fourteen matching pairs of features, four canine teeth and four kinds of gait. His lips, jaw and nose are large. He is smooth in five places and has eight long features.
+
+### Explanation
+
+The word *vaṃśa*, a shaft or reed, is taken to describe elongated features.
+
+## 5.1436
+
+### Meaning
+
+Raghava has ten lotus-like features and ten large ones. Three pervade him. He has two white features, six raised ones and nine fine ones. By three he pervades all.
+
+### Explanation
+
+The verse reverses the relation between being pervaded and pervading. It leaves the two groups of three unnamed.
+
+## 5.1437
+
+### Meaning
+
+Glorious Rama is devoted to truth and dharma. He delights in gathering people to him and favouring them, knows how to distinguish times and places and speaks kindly to everyone.
+
+### Explanation
+
+After the count of bodily marks Hanuman returns to Rama’s dealings with people.
+
+## 5.1438
+
+### Meaning
+
+His brother by another mother, Sumitra’s unconquered son, is like him in affection, appearance and virtues.
+
+### Explanation
+
+Hanuman uses Rama’s description as the measure for Lakshmana.
+
+## 5.1439
+
+### Meaning
+
+Those two tigers among men, longing to see you and searching the whole earth, met us.
+
+### Explanation
+
+Hanuman now answers how the men and vanaras came together.
+
+## 5.1440
+
+### Meaning
+
+As those two ranged the earth seeking you alone, they saw the lord of the beasts whom his elder brother had deposed,
+
+### Explanation
+
+The account introduces the dispossessed king through his circumstances.
+
+## 5.1441
+
+### Meaning
+
+the handsome Sugriva, sitting on the thickly wooded heights of Rishyamuka, tormented by fear of his brother.
+
+### Explanation
+
+The mountain was Sugriva’s refuge from Vali.
+
+## 5.1442
+
+### Meaning
+
+We serve that king of the vanaras, Sugriva, true to his pledge, whom his elder brother drove from the kingdom.
+
+### Explanation
+
+Hanuman places himself among the followers who remained with Sugriva.
+
+## 5.1443
+
+### Meaning
+
+Then those two, dressed in bark and holding fine bows, came to the lovely region of Mount Rishyamuka.
+
+### Explanation
+
+Their dress and weapons are what the watchers could see from the mountain.
+
+## 5.1444
+
+### Meaning
+
+Seeing the two archers, those tigers among men, the foremost vanara leapt away in a panic to the peak of that mountain.
+
+### Explanation
+
+Sugriva’s fear of his brother makes the sight of armed strangers alarming.
+
+## 5.1445
+
+### Meaning
+
+Once on that summit, the king of the vanaras sent me at once to meet the two of them.
+
+### Explanation
+
+Hanuman gives the occasion of his first meeting with the brothers.
+
+## 5.1446
+
+### Meaning
+
+At Sugriva’s word I stood with palms joined before those two mighty tigers among men, endowed with beauty and auspicious marks.
+
+### Explanation
+
+His first approach to the brothers was a formal greeting.
+
+## 5.1447
+
+### Meaning
+
+When I had learnt their true purpose, I took the two rejoicing bulls among men on my back and brought them to that place.
+
+### Explanation
+
+Hanuman himself carried the brothers up to Sugriva.
+
+## 5.1448
+
+### Meaning
+
+I introduced them to great-hearted Sugriva and told him the facts. As the two talked together, a deep affection sprang up between them.
+
+### Explanation
+
+The two now conversing are the leaders Rama and Sugriva.
+
+## 5.1449
+
+### Meaning
+
+Then the lord of vanaras and the lord of men, full of affection, reassured each other as they told of what had happened to them.
+
+### Explanation
+
+Each man’s history gave the other grounds for trust.
+
+## 5.1450
+
+### Meaning
+
+Lakshmana’s elder brother comforted Sugriva, whom his powerful brother Vali had driven out on account of a woman.
+
+### Explanation
+
+Rama heard of the wrong Sugriva had suffered.
+
+## 5.1451
+
+### Meaning
+
+Then Lakshmana told Sugriva, king of the vanaras, of the grief your disappearance had brought upon Rama, tireless in action.
+
+### Explanation
+
+Lakshmana speaks of his brother’s loss.
+
+## 5.1452
+
+### Meaning
+
+When the vanara king heard Lakshmana’s words, all the light went out of him like the sun in an eclipse.
+
+### Explanation
+
+The image is of the sun seized by the eclipsing power.
+
+## 5.1453
+
+### Meaning
+
+Then the sets of ornaments that adorned your limbs, which you dropped to the ground while the rakshasa was carrying you away,
+
+### Explanation
+
+Hanuman turns to evidence Sita can recall from the abduction itself.
+
+## 5.1454
+
+### Meaning
+
+the delighted vanara chiefs brought them all out and showed them to Rama. But they did not know where you had gone.
+
+### Explanation
+
+The ornaments gave evidence of Sita’s passage without revealing her destination.
+
+## 5.1455
+
+### Meaning
+
+I brought them myself and they were given to Rama. As he lost consciousness they scattered with a ringing sound.
+
+### Explanation
+
+The fall of the ornaments is heard as well as seen.
+
+## 5.1456
+
+### Meaning
+
+Taking those lovely things of yours into his lap, that lord of godlike splendour lamented in many ways.
+
+### Explanation
+
+The same pieces of jewellery now lie close to Rama.
+
+## 5.1457
+
+### Meaning
+
+As Dasharatha’s son looked at them, wept and grew faint again and again, they kindled the fire of his grief.
+
+### Explanation
+
+The objects that connect him to Sita also intensify his pain.
+
+## 5.1458
+
+### Meaning
+
+That great man lay for a long time stricken with sorrow. Only with difficulty, speaking to him in many ways, did I get him up again.
+
+### Explanation
+
+Hanuman recalls the effort it took to rouse Rama.
+
+## 5.1459
+
+### Meaning
+
+Having examined them and shown them again and again, mighty-armed Raghava, together with Sumitra’s son, entrusted them to Sugriva.
+
+### Explanation
+
+The ornaments went back into the keeping of the vanara king.
+
+## 5.1460
+
+### Meaning
+
+Noble lady, unable to see you, Raghava burns constantly like a mountain of fire with a great blaze inside.
+
+### Explanation
+
+Hanuman describes the heat of Rama’s suffering.
+
+## 5.1461
+
+### Meaning
+
+Sleeplessness, grief and anxiety on your account sear great-hearted Raghava like the fires heating the hall where they are kept.
+
+### Explanation
+
+Three afflictions are likened to fires gathered in one enclosure.
+
+## 5.1462
+
+### Meaning
+
+The terrible grief of being unable to see you shakes Raghava like a great mountain in an earthquake.
+
+### Explanation
+
+The very mass of the mountain makes its trembling more striking.
+
+## 5.1463
+
+### Meaning
+
+Daughter of a king, even as he wanders through delightful groves, past rivers and springs, he finds no pleasure without seeing you.
+
+### Explanation
+
+The sights of the forest give Rama no relief.
+
+## 5.1464
+
+### Meaning
+
+Daughter of Janaka, Raghava, that tiger among men, will soon reach you after killing Ravana along with his friends and kinsmen.
+
+### Explanation
+
+Hanuman assures Sita that Rama’s grief will lead to action.
+
+## 5.1465
+
+### Meaning
+
+Rama and Sugriva together made an agreement then to kill Vali and to search for you.
+
+### Explanation
+
+The two tasks belong to the same pact.
+
+## 5.1466
+
+### Meaning
+
+Then the two heroic princes reached Kishkindha and brought down Vali, lord of the vanaras, in battle.
+
+### Explanation
+
+The brothers’ expedition brought them to Vali’s capital.
+
+## 5.1467
+
+### Meaning
+
+Having slain Vali by force in battle, Rama made Sugriva lord of all the hosts of bears and vanaras.
+
+### Explanation
+
+Rama himself is named as the one who killed Vali.
+
+## 5.1468
+
+### Meaning
+
+Queen, that is how Rama and Sugriva came together. Know me as Hanuman, their messenger come here to you.
+
+### Explanation
+
+The account answers Sita’s question about the meeting of men and vanaras.
+
+## 5.1469
+
+### Meaning
+
+Once he had won back his kingdom, Sugriva assembled the powerful vanara lords and sent them in all ten directions for your sake.
+
+### Explanation
+
+The search extended to every direction.
+
+## 5.1470
+
+### Meaning
+
+At mighty Sugriva’s command they set out across the earth on every side, each like a king among mountains.
+
+### Explanation
+
+The comparison expresses the size of the searchers.
+
+## 5.1471
+
+### Meaning
+
+Eager to carry out Sugriva’s orders, they range the whole earth in search of you, as do we other vanaras.
+
+### Explanation
+
+Hanuman includes his own party in the wider search.
+
+## 5.1472
+
+### Meaning
+
+Mighty Angada, Vali’s illustrious son, that tiger among vanaras, set out surrounded by a third of the force.
+
+### Explanation
+
+Sugriva entrusted a large part of the army to Vali’s son.
+
+## 5.1473
+
+### Meaning
+
+Many days and nights passed while we were lost on the Vindhya, that foremost mountain, overcome with grief.
+
+### Explanation
+
+Time slipped away as the party struggled to find its way.
+
+## 5.1474
+
+### Meaning
+
+Despairing of success, past our deadline and afraid of the vanara king, we resolved to give up our lives.
+
+### Explanation
+
+The irregular *kālaśyātikrameṇa* refers to exceeding the time allowed.
+
+## 5.1475
+
+### Meaning
+
+We had searched the forest fastnesses and the mountain springs and found no trace of you, my queen. We were ready to die.
+
+### Explanation
+
+The word *padam* here is the trace the searchers hoped to find.
+
+## 5.1476
+
+### Meaning
+
+Seeing all the vanara champions seated to fast until death, Angada sank deep into an ocean of grief and lamented
+
+### Explanation
+
+The young leader names several losses in what follows.
+
+## 5.1477
+
+### Meaning
+
+your disappearance, Vaidehi, the killing of Vali, our fast until death and the death of Jatayu.
+
+### Explanation
+
+The reference to the dead vulture will bring help to the searchers.
+
+## 5.1478
+
+### Meaning
+
+While we had no hope of carrying out our master’s orders and wanted to die, a great and powerful bird appeared as if to further our purpose.
+
+### Explanation
+
+Hanuman recalls the unexpected turn in the expedition.
+
+## 5.1479
+
+### Meaning
+
+It was Sampati, king of vultures and brother of the vulture king by the same mother. Hearing of his brother’s killing, he said in anger,
+
+### Explanation
+
+The brother whose death he hears about is Jatayu.
+
+## 5.1480
+
+### Meaning
+
+‘Who killed my younger brother? Where was he struck down? Foremost vanaras, I want you to tell me this.’
+
+### Explanation
+
+Sampati asks both the killer’s identity and the place of death.
+
+## 5.1481
+
+### Meaning
+
+Angada told him exactly how the rakshasa of terrible appearance had killed his great brother at Janasthana on your account.
+
+### Explanation
+
+The ending printed on *janasthāneḥ* is irregular. The name gives the place Sampati asked about.
+
+## 5.1482
+
+### Meaning
+
+Grieved to hear of the killing of Jatayu, that son of Aruna told us, lovely lady, that you were living in Ravana’s house.
+
+### Explanation
+
+Sampati supplied the first definite news of the captive.
+
+## 5.1483
+
+### Meaning
+
+Hearing those heartening words from Sampati, we set out at once with Angada at our head.
+
+### Explanation
+
+The name shortened to *Aṅga* here appears in full two passages later.
+
+## 5.1484
+
+### Meaning
+
+Rising from the Vindhya, we vanaras reached the northern shore of the sea, glad and content, full of zeal to see you.
+
+### Explanation
+
+It was the northern shore from which Hanuman would have to cross to Lanka.
+
+## 5.1485
+
+### Meaning
+
+But when all of us led by Angada stood at the water’s edge, fear returned. Eager as we were to see you, we began to worry.
+
+### Explanation
+
+The ocean itself had become the obstacle.
+
+## 5.1486
+
+### Meaning
+
+As the vanara army lost heart at the sight of the sea, I shook off that terrible fear and leapt a hundred yojanas.
+
+### Explanation
+
+The unusual *tāvram* is understood as *tīvram*, intense.
+
+## 5.1487
+
+### Meaning
+
+By night I entered Lanka, crowded with rakshasas. I saw Ravana, and I saw you overwhelmed with grief.
+
+### Explanation
+
+The search at night brings his story to the present encounter.
+
+## 5.1488
+
+### Meaning
+
+Blameless lady, I have told you everything just as it happened. Speak to me, queen. I am the messenger of Dasharatha’s son.
+
+### Explanation
+
+Hanuman asks Sita to break her silence.
+
+## 5.1489
+
+### Meaning
+
+Queen, recognise me as the Wind’s son, Sugriva’s minister, who has undertaken Rama’s work and come here for your sake.
+
+### Explanation
+
+He gives his parentage, his office and the purpose of his journey.
+
+## 5.1490
+
+### Meaning
+
+Your Kakutstha, the best of all who bear arms, is well, as is Lakshmana, a man of auspicious marks devoted to serving his elder brother.
+
+### Explanation
+
+The report of the brothers’ welfare is now supported by the story of how he met them.
+
+## 5.1491
+
+### Meaning
+
+Queen, devoted to the welfare of your valiant husband, I came here alone at Sugriva’s command.
+
+### Explanation
+
+The king sent the party, but one member made the crossing.
+
+## 5.1492
+
+### Meaning
+
+Able to take any shape at will, I have traversed this southern quarter unaided, seeking to trace your route.
+
+### Explanation
+
+Hanuman describes the particular direction his search took.
+
+## 5.1493
+
+### Meaning
+
+How fortunate that by announcing I have met you I shall relieve the distress of the vanara armies mourning your disappearance!
+
+### Explanation
+
+He anticipates the effect his news will have on the search parties.
+
+## 5.1494
+
+### Meaning
+
+How fortunate, queen, that my leap across the ocean was no wasted effort! How fortunate that I shall win the fame of having seen you!
+
+### Explanation
+
+The repeated *diṣṭyā* expresses his joy at the successful crossing.
+
+## 5.1495
+
+### Meaning
+
+Mighty Raghava will soon reach you after killing Ravana, king of rakshasas, along with his friends and kin.
+
+### Explanation
+
+The reassurance repeats his promise after describing Rama’s suffering.
+
+## 5.1496
+
+### Meaning
+
+Vaidehi, there is a mountain called Malyavan, foremost of mountains. From there the vanara Kesarin goes to Mount Gokarna.
+
+### Explanation
+
+Hanuman now traces his own family history through his father’s journey.
+
+## 5.1497
+
+### Meaning
+
+At the direction of the divine seers my father, that great vanara, destroyed Shambasadana at a sacred bathing place of the ocean, lord of rivers.
+
+### Explanation
+
+The printed *tārthe* is read as *tīrthe*, at a sacred ford.
+
+## 5.1498
+
+### Meaning
+
+Maithili, the Wind begot me on that vanara’s wife. By my own deeds I am known in the world as Hanuman.
+
+### Explanation
+
+The phrase “in his field” names Kesarin’s household while assigning the begetting to the Wind.
+
+## 5.1499
+
+### Meaning
+
+Vaidehi, I have told you your husband’s virtues to win your trust. Faultless queen, Raghava will soon take you away from here.”
+
+### Explanation
+
+The description Sita asked for has served as evidence of Hanuman’s identity.
+
+## 5.1500
+
+### Meaning
+
+Reassured by his reasoning and convincing tokens of recognition, Sita, worn thin by grief, understood that he was the messenger.
+
+### Explanation
+
+The tokens so far are details he knows about the brothers and their search.
+
+## 5.1501
+
+### Meaning
+
+Joy beyond measure came to Janaki. From her eyes with their curved lashes she shed tears of delight.
+
+### Explanation
+
+The water in Sita’s eyes now comes from joy.
+
+## 5.1502
+
+### Meaning
+
+That lovely face of the wide-eyed woman, her long eyes coppery and white, shone like the lord of stars released from Rahu.
+
+### Explanation
+
+The moon emerges from eclipse as Sita’s face brightens.
+
+## 5.1503
+
+### Meaning
+
+She was certain he was the vanara Hanuman and no one else. Then Hanuman spoke further to that lovely woman,
+
+### Explanation
+
+The doubt that had broken off their conversation is settled.
+
+## 5.1504
+
+### Meaning
+
+“Maithili, I have told you everything. Take heart. What shall I do? What do you wish? Shall I go back?
+
+### Explanation
+
+Hanuman now asks what Sita wants him to do next.
+
+## 5.1505
+
+### Meaning
+
+After that champion of vanaras killed the asura Shambasadana in battle at a great sage’s prompting, I was born of the Wind, Maithili, a vanara equal to him in power.”
+
+### Explanation
+
+Hanuman returns to the story of Kesarin’s battle and his own descent from the Wind.
+
+## 5.1506
+
+### Meaning
+
+Once more radiant Hanuman, the Wind’s son, spoke respectfully to win Sita’s confidence.
+
+### Explanation
+
+Hanuman has given his account of Rama. Now he offers her something she can examine for herself.
+
+## 5.1507
+
+### Meaning
+
+“Noble lady, I am a vanara, a messenger of wise Rama. Look, my queen, at this ring engraved with Rama’s name.
+
+### Explanation
+
+The inscription identifies the owner of the ring.
+
+## 5.1508
+
+### Meaning
+
+That great man gave it to me to bring you as proof. Take heart. May all be well with you. Your time of suffering is nearly over.”
+
+### Explanation
+
+The ring has come from Rama’s own hand.
+
+## 5.1509
+
+### Meaning
+
+Janaki took the ornament her husband wore on his hand and gazed at it. She rejoiced as though she had found her husband himself.
+
+### Explanation
+
+The familiar object brings Rama close to her.
+
+## 5.1510
+
+### Meaning
+
+Lovely was the face of that wide-eyed woman, her long eyes tinged with red and white. It shone like the lord of stars released from Rahu.
+
+### Explanation
+
+The moon emerging from eclipse gives the image of joy returning to her face.
+
+## 5.1511
+
+### Meaning
+
+Delighted by her husband’s message, the modest young woman was well pleased. She paid the great vanara the kindness of praising him.
+
+### Explanation
+
+Sita now speaks to Hanuman of his own achievement.
+
+## 5.1512
+
+### Meaning
+
+“You are brave, you are capable, you are wise, best of vanaras. Single-handed you have challenged the rakshasas in their own domain.
+
+### Explanation
+
+Each of the three praises addresses Hanuman directly.
+
+## 5.1513
+
+### Meaning
+
+With your admirable prowess you stepped across the ocean, home of makaras, a hundred yojanas wide, as though it were the hollow of a cow’s hoofprint.
+
+### Explanation
+
+A little water in a hoofprint gives the measure of the sea to Hanuman.
+
+## 5.1514
+
+### Meaning
+
+Champion of vanaras, I know you are no ordinary vanara. Ravana inspires neither fear nor alarm in you.
+
+### Explanation
+
+Sita judges his strength by his composure in Lanka.
+
+## 5.1515
+
+### Meaning
+
+Best of vanaras, I can properly speak to you if indeed you were sent by Rama, who is master of himself.
+
+### Explanation
+
+Sita connects her freedom to speak with Hanuman’s authority as a messenger.
+
+## 5.1516
+
+### Meaning
+
+Unassailable Rama would never send anyone untried, above all to me, without knowing his prowess.
+
+### Explanation
+
+Rama’s choice of a messenger is itself a recommendation.
+
+## 5.1517
+
+### Meaning
+
+How fortunate that righteous Rama, true to his word, is well, and radiant Lakshmana too, the joy of Sumitra.
+
+### Explanation
+
+She welcomes the news about both brothers.
+
+## 5.1518
+
+### Meaning
+
+If Kakutstha is well, why does he not rise like the fire at the end of an age and burn up the ocean-girdled earth in his anger?
+
+### Explanation
+
+The printed question lacks an explicit negative. The sense supplied here follows Sita’s astonishment that Rama has yet to act.
+
+## 5.1519
+
+### Meaning
+
+Or perhaps, though those two could subdue even the gods, it is my sorrows alone that can never be reversed.
+
+### Explanation
+
+She puts the delay down to her own misfortune.
+
+## 5.1520
+
+### Meaning
+
+Surely Rama is not distraught? Is he suffering greatly? Does that best of men take up the tasks that lie ahead?
+
+### Explanation
+
+Sita begins a series of questions about Rama’s state and conduct.
+
+## 5.1521
+
+### Meaning
+
+Has he kept his spirits and his presence of mind? Does he see his way clearly in his undertakings? Does the king’s son do what a man must do?
+
+### Explanation
+
+The irregular *purṣakāryāṇi* is taken as the deeds expected of a man.
+
+## 5.1522
+
+### Meaning
+
+Does he use the twofold and the threefold means of gaining victory? Is the scourge of his foes a true friend to his allies?
+
+### Explanation
+
+The text mentions two divisions of strategy without naming their individual measures.
+
+## 5.1523
+
+### Meaning
+
+Does he gain allies? Do allies seek him out? Are his friends good men, and do they hold him in honour?
+
+### Explanation
+
+Sita asks what his allies think of him as well as whom he has chosen.
+
+## 5.1524
+
+### Meaning
+
+Does the king’s son look for the favour of the gods? Does he reckon with both human effort and fate?
+
+### Explanation
+
+Her question leaves a place for action alongside divine favour.
+
+## 5.1525
+
+### Meaning
+
+Surely Raghava has not lost his affection for me? Will he in his kindness deliver me from this distress, vanara?
+
+### Explanation
+
+She turns from the concerns of kingship to the bond between them.
+
+## 5.1526
+
+### Meaning
+
+Always accustomed to comfort and unused to hardship, does Rama keep from sinking under this greater sorrow?
+
+### Explanation
+
+The additional sorrow is separation from Sita during exile.
+
+## 5.1527
+
+### Meaning
+
+Does he often hear that Kausalya is well? And Sumitra too? And does he have good news of Bharata?
+
+### Explanation
+
+Her questions reach back to the family in Ayodhya.
+
+## 5.1528
+
+### Meaning
+
+Is Raghava, worthy of all honour, grieving on my account? Surely Rama’s thoughts have not turned elsewhere? Will he rescue me?
+
+### Explanation
+
+The first question has no expressed verb. The following questions make her fear of being forgotten clear.
+
+## 5.1529
+
+### Meaning
+
+Will Bharata, so fond of his brother, send a formidable army for my sake, a whole akshauhini with banners flying, guarded by his ministers?
+
+### Explanation
+
+An *akṣauhiṇī* is a full division of an army.
+
+## 5.1530
+
+### Meaning
+
+Will glorious Sugriva, lord of the vanaras, come for my sake surrounded by heroic vanaras armed with teeth and nails?
+
+### Explanation
+
+Sugriva’s warriors carry their weapons in their own bodies.
+
+## 5.1531
+
+### Meaning
+
+And will brave Lakshmana, the joy of Sumitra, skilled in weapons, scatter the rakshasas with a net of arrows?
+
+### Explanation
+
+The interlacing shafts give the image of a net.
+
+## 5.1532
+
+### Meaning
+
+Shall I soon see Ravana and his friends struck dead in battle by a terrible blazing weapon?
+
+### Explanation
+
+The question turns from the forces coming to her aid to the fate of Ravana.
+
+## 5.1533
+
+### Meaning
+
+Surely that face of his, golden in colour and fragrant as a lotus, is not wasting away in grief without me, like a lotus in the heat when the water dries up?
+
+### Explanation
+
+The fragrance of Rama’s face leads to the image of a lotus losing the water that sustains it.
+
+## 5.1534
+
+### Meaning
+
+When he gave up the kingdom for duty’s sake and took me on foot into the forest, he felt no distress, fear or grief. Does he still keep that courage in his heart?
+
+### Explanation
+
+Sita measures his present endurance against the day of their exile.
+
+## 5.1535
+
+### Meaning
+
+Neither his mother nor his father nor anyone else surpasses me or even equals me in his affection. Messenger, I wish to live as long as I can hear news of my beloved.”
+
+### Explanation
+
+The last wish tells Hanuman what hearing of Rama means to her.
+
+## 5.1536
+
+### Meaning
+
+With these sweet words of deep import the lovely queen fell silent, waiting to hear the vanara chief speak again of Rama in words that delighted her.
+
+### Explanation
+
+The passage plays on *Rāma*, *rāmā*, the lovely woman, and *abhirāma*, delightful.
+
+## 5.1537
+
+### Meaning
+
+Hearing Sita’s words, the Wind’s son of formidable prowess raised his joined palms to his head and answered her.
+
+### Explanation
+
+The raised hands show his respect for the queen.
+
+## 5.1538
+
+### Meaning
+
+“Lotus-eyed lady, Rama does not know you are here. That is why he has not brought you back at once as Indra brought back Shachi.
+
+### Explanation
+
+Hanuman answers the question about the delay first.
+
+## 5.1539
+
+### Meaning
+
+As soon as Raghava hears my report he will come swiftly at the head of a great army thronged with companies of vanaras and bears.
+
+### Explanation
+
+Hanuman’s return will give Rama the knowledge he lacks.
+
+## 5.1540
+
+### Meaning
+
+With volleys of arrows Kakutstha will hold back the unshakeable ocean, Varuna’s abode, and lay the rakshasas of Lanka low.
+
+### Explanation
+
+The printed *bāṇaudhaiḥ* is taken as *bāṇaughaiḥ*, volleys of arrows.
+
+## 5.1541
+
+### Meaning
+
+If Death himself stands in Rama’s path, or the gods together with the asuras, he will kill even them.
+
+### Explanation
+
+Hanuman names the greatest obstacles he can imagine.
+
+## 5.1542
+
+### Meaning
+
+Noble lady, overwhelmed by grief at not seeing you, Rama finds no peace, like an elephant beset by a lion.
+
+### Explanation
+
+An animal of great strength can still be harried beyond endurance.
+
+## 5.1543
+
+### Meaning
+
+Queen, I swear to you by Malaya, Vindhya, Meru, Mandara and Dardura, and by the roots and fruit I live on,
+
+### Explanation
+
+Hanuman invokes both the great mountains and his daily food.
+
+## 5.1544
+
+### Meaning
+
+that you will see Rama’s lovely face, his fine eyes, his lips like bimba fruit and his beautiful earrings, like the full moon just risen.
+
+### Explanation
+
+The oath answers Sita’s fear that grief has withered Rama’s face.
+
+## 5.1545
+
+### Meaning
+
+Soon, princess of Videha, you will see Rama on Mount Prasravana like Indra seated at the summit of heaven.
+
+### Explanation
+
+Indra is called Shatakratu, he of a hundred sacrifices.
+
+## 5.1546
+
+### Meaning
+
+Raghava eats no meat and takes no honey. At the fifth mealtime he eats a properly prepared portion of forest food.
+
+### Explanation
+
+The expression *bhaktam pañcamam* counts the meal by its place in a sequence. *Madhu* can also mean a drink made with honey.
+
+## 5.1547
+
+### Meaning
+
+With his whole heart fixed on you, Raghava will not even brush biting flies, mosquitoes, insects or creeping things from his body.
+
+### Explanation
+
+His absorption extends to neglect of the smallest bodily discomforts.
+
+## 5.1548
+
+### Meaning
+
+Rama is always deep in thought, always given over to grief. In the grip of longing he thinks of nothing else.
+
+### Explanation
+
+The repetition of “always” answers the fear that his thoughts have turned elsewhere.
+
+## 5.1549
+
+### Meaning
+
+Rama passes his time without sleep. Even when that best of men falls asleep he wakes uttering the sweet name ‘Sita’.
+
+### Explanation
+
+Even his brief sleep ends with her name.
+
+## 5.1550
+
+### Meaning
+
+When he sees a fruit or flower or anything else particularly lovely, he sighs again and again and speaks to you, ‘Ah, my love!’
+
+### Explanation
+
+He still addresses Sita as though she were beside him to share the sight.
+
+## 5.1551
+
+### Meaning
+
+Queen, that noble prince, steadfast in his vows, is in constant torment. He calls out ‘Sita!’ to you alone and bends every effort to winning you back.”
+
+### Explanation
+
+His grief and his efforts to recover her go together.
+
+## 5.1552
+
+### Meaning
+
+Hearing of Rama lifted the sorrow of the daughter of Videha, yet Rama’s grief became her own. She was like a night at the beginning of autumn, the moon shining among the last clouds.
+
+### Explanation
+
+The moon and lingering clouds make room in a single image for relief and grief.
+
+## 5.1553
+
+### Meaning
+
+Hearing his words, full-moon-faced Sita spoke to Hanuman of duty and what would serve their purpose.
+
+### Explanation
+
+Sita weighs what she owes Rama alongside the practical means of rescue.
+
+## 5.1554
+
+### Meaning
+
+“Vanara, what you have told me is nectar mixed with poison. Rama’s thoughts turn to no one else, yet he is lost in grief.
+
+### Explanation
+
+The assurance of Rama’s love brings with it the knowledge that he suffers.
+
+## 5.1555
+
+### Meaning
+
+Whether a man enjoys vast dominion or suffers the cruellest misfortune, fate binds him as with a rope and drags him along.
+
+### Explanation
+
+Both extremes of fortune leave a man in the same grasp.
+
+## 5.1556
+
+### Meaning
+
+Best of leapers, living beings surely cannot turn aside their destiny. Look at Sumitra’s son, at me and at Rama, all bewildered by our troubles.
+
+### Explanation
+
+Sita counts Lakshmana among those caught in the same calamity.
+
+## 5.1557
+
+### Meaning
+
+When will Raghava reach the far shore of this grief, like a shipwrecked man exhausted from swimming in the sea?
+
+### Explanation
+
+Rama is the swimmer in this image of the sea that separates them.
+
+## 5.1558
+
+### Meaning
+
+When will my husband see me again, once he has killed the rakshasas, slain Ravana and torn Lanka up by the roots?
+
+### Explanation
+
+Sita pictures the destruction of Lanka before their reunion.
+
+## 5.1559
+
+### Meaning
+
+You must tell him, ‘Hurry, before this year runs out.’ That is all the time I have to live.
+
+### Explanation
+
+She gives the messenger the very words to carry back.
+
+## 5.1560
+
+### Meaning
+
+This is the tenth month, leaper. Two remain of the time cruel Ravana fixed for me.
+
+### Explanation
+
+Her reckoning measures the deadline imposed by Ravana.
+
+## 5.1561
+
+### Meaning
+
+His brother Vibhishana has pleaded earnestly with him to hand me back, but Ravana will not make up his mind to do it.
+
+### Explanation
+
+Vibhishana has already urged the course that might avert a battle.
+
+## 5.1562
+
+### Meaning
+
+Ravana has no wish to return me. He has fallen under the sway of Time and Death seeks him out in battle.
+
+### Explanation
+
+Time and Death act upon Ravana as fate acts upon all in Sita’s earlier image.
+
+## 5.1563
+
+### Meaning
+
+Vanara, Vibhishana’s eldest daughter is called Anala. Her mother sent her and she told me this herself.
+
+### Explanation
+
+Sita identifies the person who brought her news of the brothers’ discussion.
+
+## 5.1564
+
+### Meaning
+
+Best of vanaras, my husband will surely reach me soon. My heart is pure, and his virtues are many.
+
+### Explanation
+
+Sita grounds her confidence in what she knows of herself and of Rama.
+
+## 5.1565
+
+### Meaning
+
+Raghava has energy, prowess, fortitude, kindness, gratitude, courage and power, vanara.
+
+### Explanation
+
+Her list brings kindness and gratitude into the company of martial virtues.
+
+## 5.1566
+
+### Meaning
+
+What enemy would not tremble before the man who killed fourteen thousand rakshasas at Janasthana without his brother’s help?
+
+### Explanation
+
+She cites the fight at Janasthana as proof of Rama’s unaided strength.
+
+## 5.1567
+
+### Meaning
+
+No misfortune can shake that best of men. I know his power as the daughter of Puloman knows Indra’s.
+
+### Explanation
+
+The daughter of Puloman is Shachi, Indra’s wife.
+
+## 5.1568
+
+### Meaning
+
+Vanara, the heroic sun that is Rama, with his web of arrows for rays, will dry up the waters that are the hostile rakshasas.”
+
+### Explanation
+
+The same heat that dries up water becomes the force of Rama’s arrows.
+
+## 5.1569
+
+### Meaning
+
+As she spoke of Rama, wasted by grief, her eyes full of tears, the vanara said to her,
+
+### Explanation
+
+The confident prediction of victory comes from a woman still in tears.
+
+## 5.1570
+
+### Meaning
+
+“Once he has my word, Raghava will come swiftly, leading a great army thronged with companies of vanaras and bears.
+
+### Explanation
+
+The opening *kṛtvaiva tu vayo mahyam* is obscure. The rendering follows the parallel promise at 5.1539, where Rama hears Hanuman’s report.
+
+## 5.1571
+
+### Meaning
+
+Or, lovely lady, I shall free you from this sorrow today. Blameless one, climb on my back.
+
+### Explanation
+
+Hanuman offers an alternative that would spare her the wait for the army.
+
+## 5.1572
+
+### Meaning
+
+With you on my back I shall cross the ocean. Why, I have strength enough to carry Lanka itself with Ravana in it.
+
+### Explanation
+
+He measures the load he offers to carry against the whole city.
+
+## 5.1573
+
+### Meaning
+
+Today itself, princess of Videha, you will see Raghava with Lakshmana, as resolute as Vishnu when he slew the Daityas,
+
+### Explanation
+
+The resolve belongs to Rama, whose likeness to Vishnu Hanuman invokes.
+
+## 5.1574
+
+### Meaning
+
+mighty and eager to see you, seated in his hermitage like Indra at the summit of heaven.
+
+### Explanation
+
+The hermitage becomes the counterpart of the seat of the king of heaven.
+
+## 5.1575
+
+### Meaning
+
+Climb on my back, my queen. Have no misgivings, lovely lady. Seek reunion with Rama as Rohini does with the moon.
+
+### Explanation
+
+The meeting of the star Rohini and the moon gives an image of reunion.
+
+## 5.1576
+
+### Meaning
+
+Mount my back and cross the sky and the great ocean, as though in conversation with the moon and the blazing sun.
+
+### Explanation
+
+Hanuman imagines flying so high that Sita could speak to the heavenly bodies.
+
+## 5.1577
+
+### Meaning
+
+Lady, once I set out carrying you from here, all the inhabitants of Lanka together could never keep pace with me.
+
+### Explanation
+
+He counts on speed to prevent pursuit.
+
+## 5.1578
+
+### Meaning
+
+Just as I came here, so shall I go, beyond a doubt. Watch, princess of Videha, as I lift you into the sky.”
+
+### Explanation
+
+His arrival in Lanka is the proof he offers of his ability to return.
+
+## 5.1579
+
+### Meaning
+
+Hearing those astonishing words from the foremost vanara, Maithili thrilled in every limb with joy and wonder. Then she said to Hanuman,
+
+### Explanation
+
+The offer surprises her even before she considers its practicality.
+
+## 5.1580
+
+### Meaning
+
+“Hanuman, how do you propose to carry me so far? There speaks the monkey in you, I think, leader of the troop!
+
+### Explanation
+
+The word *kapitva* brings out what Sita takes to be the impulsiveness of a monkey.
+
+## 5.1581
+
+### Meaning
+
+How can you, with so small a body, hope to take me from here to my husband, the lord of men, champion of leapers?”
+
+### Explanation
+
+She judges the proposal by the small form in which Hanuman has approached her.
+
+## 5.1582
+
+### Meaning
+
+Hearing Sita’s words, glorious Hanuman, son of the Wind, reflected on this fresh slight.
+
+### Explanation
+
+He takes her doubt about his size as a slight to his powers.
+
+## 5.1583
+
+### Meaning
+
+“The dark-eyed lady knows neither my mettle nor my power. Let the princess of Videha see what form I can take at will.”
+
+### Explanation
+
+Hanuman decides to show her what his earlier account could not convey.
+
+## 5.1584
+
+### Meaning
+
+With that thought Hanuman, best of leapers and crusher of enemies, showed Vaidehi his own form.
+
+### Explanation
+
+The small figure had been chosen for the search.
+
+## 5.1585
+
+### Meaning
+
+That wise champion of leapers sprang from the tree and began to grow to win Sita’s confidence.
+
+### Explanation
+
+The same purpose that prompted him to show the ring now prompts a display of strength.
+
+## 5.1586
+
+### Meaning
+
+Like Meru and Mandara, shining with the light of a blazing fire, the foremost vanara stood before Sita.
+
+### Explanation
+
+The mountains suggest his height and the fire his brilliance.
+
+## 5.1587
+
+### Meaning
+
+Mountainous, copper-faced, immensely strong, terrible with fangs and claws hard as the thunderbolt, the vanara told Vaidehi,
+
+### Explanation
+
+She can now see both his size and his natural weapons.
+
+## 5.1588
+
+### Meaning
+
+“I can carry off this Lanka with its mountains and forests, its towers, walls and gateways, and its lord as well.
+
+### Explanation
+
+The list adds the whole weight of the fortifications to his claim.
+
+## 5.1589
+
+### Meaning
+
+So make up your mind, my queen. Enough hesitation. Princess of Videha, relieve Raghava and Lakshmana of their grief.”
+
+### Explanation
+
+He asks her to think of the joy her arrival would bring the brothers.
+
+## 5.1590
+
+### Meaning
+
+Seeing him in that fearsome form, Janaka’s daughter, her eyes wide as lotus petals, spoke to the Wind’s own son.
+
+### Explanation
+
+Sita answers the demonstration directly.
+
+## 5.1591
+
+### Meaning
+
+“Great vanara, I know your mettle and strength, your speed like the Wind’s and your marvellous brilliance like fire.
+
+### Explanation
+
+She grants the powers that his transformation has made visible.
+
+## 5.1592
+
+### Meaning
+
+How could any ordinary creature have come to this land on the far side of the measureless ocean, champion of vanaras?
+
+### Explanation
+
+His presence there is evidence enough.
+
+## 5.1593
+
+### Meaning
+
+I know your power to travel and to carry me too. But we must consider at once how the great man’s undertaking is to succeed.
+
+### Explanation
+
+The question expands from the flight itself to the success of Rama’s cause.
+
+## 5.1594
+
+### Meaning
+
+Best of vanaras, blameless one, it would be wrong for me to go with you. You travel as fast as the wind. Your speed might make me faint.
+
+### Explanation
+
+The speed on which Hanuman relies presents a danger to his passenger.
+
+## 5.1595
+
+### Meaning
+
+Up in the sky, high above the ocean, I might fall from your back in terror as you sped along.
+
+### Explanation
+
+She imagines losing her hold even without pursuit.
+
+## 5.1596
+
+### Meaning
+
+If I fell helpless into the sea teeming with whales, crocodiles and great fish, I would soon make a fine meal for its creatures.
+
+### Explanation
+
+The prospect of falling recalls the inhabitants of the waters below.
+
+## 5.1597
+
+### Meaning
+
+Destroyer of enemies, I cannot go with you. With me in your care even you would certainly be in danger.
+
+### Explanation
+
+The word *kalatra* here refers to someone entrusted to another’s protection.
+
+## 5.1598
+
+### Meaning
+
+Seeing me carried away, rakshasas of terrible prowess might pursue us at wicked Ravana’s command.
+
+### Explanation
+
+She now considers an organised pursuit.
+
+## 5.1599
+
+### Meaning
+
+Hero, surrounded by those warriors with spears and clubs in hand, you would be in peril with me to protect.
+
+### Explanation
+
+The passenger would claim some of his attention in combat.
+
+## 5.1600
+
+### Meaning
+
+Many armed rakshasas in the sky and you without weapons! How could you keep going and guard me too?
+
+### Explanation
+
+She sets the number and equipment of the pursuers against a lone carrier.
+
+## 5.1601
+
+### Meaning
+
+As you fought those cruel rakshasas, best of vanaras, terror might make me fall from your back.
+
+### Explanation
+
+Battle would give her another reason to lose her grip.
+
+## 5.1602
+
+### Meaning
+
+Or those huge, fearsome, powerful rakshasas might somehow defeat you in battle, best of vanaras.
+
+### Explanation
+
+Even after seeing his strength Sita allows for a reversal in combat.
+
+## 5.1603
+
+### Meaning
+
+Or I might fall while you turned away to fight. The wicked rakshasas might catch me as I fell and carry me off.
+
+### Explanation
+
+The danger here comes from a momentary turn in battle.
+
+## 5.1604
+
+### Meaning
+
+They might snatch me from your hands or even butcher me. Victory and defeat in battle are both uncertain, as we see.
+
+### Explanation
+
+The uncertainty of combat underlies the different outcomes she has imagined.
+
+## 5.1605
+
+### Meaning
+
+I myself might die under the threats of the rakshasas. All your effort would then be fruitless, best of vanaras.
+
+### Explanation
+
+A successful escape for Hanuman alone would leave his undertaking unfulfilled.
+
+## 5.1606
+
+### Meaning
+
+Granted, you are capable of killing all the rakshasas. But if you killed them, Raghava’s glory would suffer.
+
+### Explanation
+
+Even victory has a cost in her reckoning. The irregular wording is taken to refer to the rakshasas slain by Hanuman.
+
+## 5.1607
+
+### Meaning
+
+Or the rakshasas could take me and hide me where neither the vanaras nor the two sons of Raghu would know to look. Then this undertaking of yours on my behalf would come to nothing.
+
+### Explanation
+
+The broken opening after *athavā* is understood as *ādāya*, taking me.
+
+## 5.1608
+
+### Meaning
+
+There is great advantage in Rama coming with you.
+
+### Explanation
+
+This short line gives the alternative Sita favours.
+
+## 5.1609
+
+### Meaning
+
+Mighty-armed one, on me depend the lives of great Raghava, of his brothers and of your royal house.
+
+### Explanation
+
+The consequences of losing her would reach both families.
+
+## 5.1610
+
+### Meaning
+
+If those two lost hope of me, worn down by the torment of grief they would give up their hold on life, and all the bears and vanaras with them.
+
+### Explanation
+
+The two are Rama and Lakshmana, who would await news from the search.
+
+## 5.1611
+
+### Meaning
+
+Vanara, I put devotion to my husband first. I will not touch the body of any man other than Rama, foremost of vanaras.
+
+### Explanation
+
+The printed *bhartṛmaktim* is read as *bhartṛbhaktim*, devotion to one’s husband.
+
+## 5.1612
+
+### Meaning
+
+As for my body touching Ravana’s, that was by force. What could I do, powerless, without a protector, utterly helpless?
+
+### Explanation
+
+Sita distinguishes the contact forced on her by Ravana from a choice she can make now.
+
+## 5.1613
+
+### Meaning
+
+If Rama killed the ten-necked one here with all his kin and took me away, that would be worthy of him.
+
+### Explanation
+
+She wants Rama himself to come to Lanka and take her back.
+
+## 5.1614
+
+### Meaning
+
+I have heard of the exploits of that great crusher of foes in battle and seen them too. Gods, Gandharvas, serpents and rakshasas are no match for Rama in combat.
+
+### Explanation
+
+Sita’s confidence rests on experience as well as report.
+
+## 5.1615
+
+### Meaning
+
+Who could face mighty Raghava in battle, with his splendid bow and prowess equal to Indra’s, when he stands with Lakshmana like a blazing fire fanned by the wind?
+
+### Explanation
+
+The wind makes the brothers’ fire burn all the more fiercely.
+
+## 5.1616
+
+### Meaning
+
+Chief of vanaras, who in battle could withstand Raghava, crusher of armies, standing with Lakshmana like a great elephant of the quarters in rut, like the sun at the end of an age, his arrows its flames?
+
+### Explanation
+
+The elephant gives the image of his stance and the sun that of his shafts.
+
+## 5.1617
+
+### Meaning
+
+Best of vanaras, bring my husband here quickly with Lakshmana and the troop leaders. Chief of vanaras, give joy to me who have wasted away so long in grief for Rama.”
+
+### Explanation
+
+Sita gives Hanuman a task to carry out in place of the flight he offered.
+
+## 5.1618
+
+### Meaning
+
+Delighted to hear these words, that tiger among vanaras, skilled in speech, replied to Sita,
+
+### Explanation
+
+Hanuman welcomes the reasons she gives for staying behind.
+
+## 5.1619
+
+### Meaning
+
+“Lovely queen, what you have said is entirely fitting, true to a woman’s nature and to the modesty of virtuous women.
+
+### Explanation
+
+Hanuman praises Sita’s refusal in terms of the conduct he expects of a virtuous woman.
+
+## 5.1620
+
+### Meaning
+
+A woman could hardly ride on my back across the vast ocean that stretches a hundred yojanas.
+
+### Explanation
+
+He accepts her objection to the dangers of the crossing.
+
+## 5.1621
+
+### Meaning
+
+And your second reason, modest Janaki, ‘I ought not to touch anyone other than Rama,’
+
+### Explanation
+
+Hanuman repeats Sita’s words as her second reason.
+
+## 5.1622
+
+### Meaning
+
+is worthy of you, my queen, the wife of that great man. Who but you, my queen, would say such a thing?
+
+### Explanation
+
+He takes her answer as evidence of her devotion to Rama.
+
+## 5.1623
+
+### Meaning
+
+Kakutstha will hear everything without omission, my queen, all you have done and all you have said in my presence.
+
+### Explanation
+
+The irregular *coṣṭitam* is read as *ceṣṭitam*, conduct.
+
+## 5.1624
+
+### Meaning
+
+I made this offer for many reasons, my queen, with my heart melted by affection and a wish to please Rama.
+
+### Explanation
+
+Hanuman explains why he proposed an immediate escape.
+
+## 5.1625
+
+### Meaning
+
+Lanka is hard to enter, the great ocean hard to cross, and I have the power to cross it. That is why I spoke as I did.
+
+### Explanation
+
+The two obstacles to an army are obstacles Hanuman has already overcome.
+
+## 5.1626
+
+### Meaning
+
+I long to reunite you this very day with the scion of Raghu, out of deep affection and devotion. I meant nothing else by it.
+
+### Explanation
+
+His wish to bring the two together remains unchanged.
+
+## 5.1627
+
+### Meaning
+
+Blameless lady, if you are unwilling to go with me, give me a token Raghava will recognise.”
+
+### Explanation
+
+Rama’s ring served as proof for Sita. Hanuman now needs proof to carry back.
+
+## 5.1628
+
+### Meaning
+
+At Hanuman’s request Sita, lovely as a daughter of the gods, spoke softly, her syllables catching in her tears.
+
+### Explanation
+
+Her first token will be a story that only Rama could recognise.
+
+## 5.1629
+
+### Meaning
+
+“Tell my beloved this. It is the best proof I can give. ‘Long ago, at the northeastern foot of Mount Chitrakuta,
+
+### Explanation
+
+Sita gives the message in words addressed directly to Rama.
+
+## 5.1630
+
+### Meaning
+
+when I lived in the hermitage of the ascetics, there by the dwelling of the siddhas, rich in roots, fruit and water, not far from the Mandakini,
+
+### Explanation
+
+The river and the abundance of food locate their forest dwelling.
+
+## 5.1631
+
+### Meaning
+
+I played in its groves, fragrant with flowers of many kinds. Still wet from the water, I sat down in your lap.
+
+### Explanation
+
+The first details of the memory belong to a quiet day together.
+
+## 5.1632
+
+### Meaning
+
+Then a crow intent on flesh began pecking at me. I picked up a clod of earth to drive it off.
+
+### Explanation
+
+The compound *māṃsasamāyuktaḥ* is obscure. The following line makes the crow’s hunger clear.
+
+## 5.1633
+
+### Meaning
+
+The crow kept close, tearing at me. That eater of offerings wanted food and would not leave the flesh alone.
+
+### Explanation
+
+The crow is called an eater of the portions set out as offerings.
+
+## 5.1634
+
+### Meaning
+
+Angry with the bird, I was pulling up my girdle as my garment slipped. Just then you saw me.
+
+### Explanation
+
+Sita’s hands are occupied with her clothing as she tries to drive off the bird.
+
+## 5.1635
+
+### Meaning
+
+You laughed at me. Angry and deeply embarrassed, torn by that greedy crow, I came to you.
+
+### Explanation
+
+She recalls Rama’s laughter as part of the private memory.
+
+## 5.1636
+
+### Meaning
+
+Weary, I climbed back into your lap as you sat there. I was still angry and you, in high spirits, comforted me.
+
+### Explanation
+
+Their different moods bring the scene back to life for Rama.
+
+## 5.1637
+
+### Meaning
+
+My lord, you saw me with my face wet with tears, gently wiping my eyes, provoked by the crow.
+
+### Explanation
+
+The memory includes the small gesture of wiping her eyes.
+
+## 5.1638
+
+### Meaning
+
+Exhausted, I slept a long time in Raghava’s lap. Then Bharata’s elder brother slept in mine. The crow came back again.
+
+### Explanation
+
+Sita shifts into the third person as she recalls how they took turns sleeping.
+
+## 5.1639
+
+### Meaning
+
+I had woken and risen from Rama’s lap when the crow suddenly flew at me and tore the flesh between my breasts.
+
+### Explanation
+
+The broken letters before *vidadāra* are taken as *āgamya*, coming up to her.
+
+## 5.1640
+
+### Meaning
+
+Again and again it sprang up and tore at me fiercely. Drops of my blood spattered Rama.
+
+### Explanation
+
+The blood falls on Rama while he lies asleep.
+
+## 5.1641
+
+### Meaning
+
+Tormented beyond endurance by that crow, I woke the glorious scourge of his foes from his sound sleep.
+
+### Explanation
+
+Sita now rouses him herself.
+
+## 5.1642
+
+### Meaning
+
+Seeing me wounded at the breasts, mighty-armed Rama breathed hard like an angry venomous snake and said,
+
+### Explanation
+
+The sound of Rama’s breathing precedes his angry question.
+
+## 5.1643
+
+### Meaning
+
+“Lady with thighs like an elephant’s trunk, who has wounded you between the breasts? Who is playing with an angry five-headed serpent?”
+
+### Explanation
+
+The reckless attacker has provoked Rama’s anger.
+
+## 5.1644
+
+### Meaning
+
+Looking about, he saw the crow standing directly facing me, its sharp claws wet with blood.
+
+### Explanation
+
+The blood on the claws identifies the attacker.
+
+## 5.1645
+
+### Meaning
+
+That crow, they say, was Indra’s son, foremost among birds, ranging swiftly over the earth, a match for the wind in flight.
+
+### Explanation
+
+The bird’s speed matters when the chase begins.
+
+## 5.1646
+
+### Meaning
+
+The mighty-armed man, wisest of the wise, his eyes rolling in anger, formed a fierce resolve against the crow.
+
+### Explanation
+
+Rama has fixed on the object of his anger.
+
+## 5.1647
+
+### Meaning
+
+He took a blade of darbha grass from the bedding and charged it with Brahma’s weapon. Facing the bird, it blazed like the fire of destruction.
+
+### Explanation
+
+The printed forms for Brahma’s weapon and the final fire are irregular. The blade of grass becomes the bearer of the weapon.
+
+## 5.1648
+
+### Meaning
+
+He hurled the blazing grass at the crow. The blade followed the crow into the sky.
+
+### Explanation
+
+The missile pursues its target after leaving Rama’s hand.
+
+## 5.1649
+
+### Meaning
+
+Pursued, the crow tried flight in every direction. Seeking a place to live, it wandered through the whole world.
+
+### Explanation
+
+The compressed *lokakāma* is taken as the wish for a place of safety.
+
+## 5.1650
+
+### Meaning
+
+Abandoned by its father, by the gods and the great seers, it circled the three worlds and came for refuge to Rama himself.
+
+### Explanation
+
+Even the crow’s divine father could give it no sanctuary.
+
+## 5.1651
+
+### Meaning
+
+The crow fell to the ground at his feet seeking refuge. Though it deserved death, Kakutstha, a refuge to those in need, took pity on it and protected it.
+
+### Explanation
+
+The same root links the one who seeks shelter and the one who grants it.
+
+## 5.1652
+
+### Meaning
+
+Finding no peace, it came for refuge to him alone.
+
+### Explanation
+
+This short line returns to the crow’s appeal after telling how Rama received it.
+
+## 5.1653
+
+### Meaning
+
+As it approached, exhausted and despondent, he said, “Brahma’s weapon cannot be made to fail. Tell me, then, what it should strike.”
+
+### Explanation
+
+The last question supplies the object left unspoken in the command to answer.
+
+## 5.1654
+
+### Meaning
+
+“Let your arrow strike my right eye,” it said. Then he struck the crow’s right eye. By giving up that eye it saved its life.
+
+### Explanation
+
+The weapon finds its mark and the suppliant survives.
+
+## 5.1655
+
+### Meaning
+
+The crow bowed to Rama and to King Dasharatha. Released by that hero, it returned to its own home.
+
+### Explanation
+
+A stray syllable *ṇam* follows the word for home.
+
+## 5.1656
+
+### Meaning
+
+Lord of the earth, for my sake you launched Brahma’s weapon against a mere crow. How can you tolerate the man who carried me away from you?
+
+### Explanation
+
+The damaged *karmādyo* is understood tentatively as *kasmād yo*, “why … the one who”. She contrasts Rama’s response to the crow with his forbearance towards the abductor.
+
+## 5.1657
+
+### Meaning
+
+Best of men, so great in endeavour, have pity on me. My lord, I have you for my protector and yet I seem to have none.
+
+### Explanation
+
+She asks for the same mercy Rama showed the crow.
+
+## 5.1658
+
+### Meaning
+
+I heard from your own lips that compassion is the highest duty.
+
+### Explanation
+
+Sita appeals to a teaching she attributes to Rama himself.
+
+## 5.1659
+
+### Meaning
+
+I know your great prowess, energy and strength. Boundless, unshakeable, deep as the ocean, you are lord of the earth with its seas, the equal of Indra.’
+
+### Explanation
+
+Sita ends her direct address with a declaration of Rama’s power.
+
+## 5.1660
+
+### Meaning
+
+Why does Raghava, so skilled in weapons, the best of all who know them, truthful and strong, fail to turn a weapon against the rakshasas?
+
+### Explanation
+
+She speaks of Rama in the third person again.
+
+## 5.1661
+
+### Meaning
+
+Neither Nagas nor Gandharvas nor asuras nor the companies of Maruts could withstand Rama’s onslaught in battle.
+
+### Explanation
+
+The list extends beyond the enemies in Lanka.
+
+## 5.1662
+
+### Meaning
+
+If that valiant man has any concern for me, why does he not destroy the rakshasas with his sharp arrows?
+
+### Explanation
+
+The delay makes her question his concern despite her confidence in his strength.
+
+## 5.1663
+
+### Meaning
+
+Or why does mighty Lakshmana, that heroic scourge of enemies, not take his brother’s orders and save me?
+
+### Explanation
+
+Lakshmana would act on Rama’s command.
+
+## 5.1664
+
+### Meaning
+
+If those two tigers among men, equal in might to wind and fire, are hard for even the gods to overcome, why do they neglect me?
+
+### Explanation
+
+She pairs the brothers with two powers that grow fiercer in combination.
+
+## 5.1665
+
+### Meaning
+
+I must have done some great wrong myself, beyond a doubt, since those two scourges of foes have the power to help me and still take no heed of me.”
+
+### Explanation
+
+Sita draws this conclusion about herself from the brothers’ absence.
+
+## 5.1666
+
+### Meaning
+
+Hearing Vaidehi’s pitiful words spoken through tears, radiant Hanuman, son of the Wind, replied,
+
+### Explanation
+
+Hanuman responds to the fear that Rama has forsaken her.
+
+## 5.1667
+
+### Meaning
+
+“My queen, I swear by my truthfulness that grief for you has turned Rama away from everything else. When Rama is in distress Lakshmana suffers too.
+
+### Explanation
+
+Hanuman describes the younger brother’s grief as bound up with Rama’s.
+
+## 5.1668
+
+### Meaning
+
+Somehow I have found you. This is no time to grieve.
+
+### Explanation
+
+The brief assurance marks what has changed since Hanuman’s arrival.
+
+## 5.1669
+
+### Meaning
+
+Blameless lady, this very moment you will see the end of your sorrows. The two princes, those mighty tigers among men,
+
+### Explanation
+
+Hanuman speaks as though relief were already within sight.
+
+## 5.1670
+
+### Meaning
+
+eager to see you, will burn Lanka to ashes.
+
+### Explanation
+
+The two princes are the subject carried over from the previous passage.
+
+## 5.1671
+
+### Meaning
+
+Wide-eyed lady, once he has killed cruel Ravana and his kin in battle, Raghava will take you to his own city. Tell me what to say to Raghava and mighty Lakshmana,
+
+### Explanation
+
+Hanuman turns from the promise of rescue to the message he must carry.
+
+## 5.1672
+
+### Meaning
+
+to radiant Sugriva and the assembled vanaras.” When he had spoken, Sita, lovely as a daughter of the gods, tormented by grief, said to the vanara Hanuman,
+
+### Explanation
+
+The greetings will go to the whole company that organised the search.
+
+## 5.1673
+
+### Meaning
+
+“Ask after the welfare of the sustainer of the world whom high-minded Kausalya bore. Bow your head to him for me.
+
+### Explanation
+
+Sita names Rama through his mother.
+
+## 5.1674
+
+### Meaning
+
+Garlands, precious stones of every kind, the beautiful women dear to him, power hard to come by even on this vast earth,
+
+### Explanation
+
+The list begins what Lakshmana gave up when he left Ayodhya.
+
+## 5.1675
+
+### Meaning
+
+all these he left when he honoured his father and mother, won their leave and followed Rama into exile. Sumitra is blessed in such a son.
+
+### Explanation
+
+The son is identified by his departure with Rama and by his mother’s name.
+
+## 5.1676
+
+### Meaning
+
+Out of devotion that righteous man gave up unsurpassed comfort and follows Kakutstha, guarding his brother in the forest.
+
+### Explanation
+
+Lakshmana chose the hardships of the exile to protect Rama.
+
+## 5.1677
+
+### Meaning
+
+Lion-shouldered, mighty-armed, high-minded and pleasing to look upon, he treats Rama as a father and me as a mother.
+
+### Explanation
+
+Sita describes how Lakshmana ordered the family relationships in the forest.
+
+## 5.1678
+
+### Meaning
+
+But brave Lakshmana did not know I was being carried away then.
+
+### Explanation
+
+His absence at the abduction qualifies the account of his watchfulness.
+
+## 5.1679
+
+### Meaning
+
+He serves his elders, is splendid and capable, a man of few words. That beloved prince, the best of men, is the equal of my father-in-law.
+
+### Explanation
+
+The father-in-law with whom she compares Lakshmana is Dasharatha.
+
+## 5.1680
+
+### Meaning
+
+Rama’s brother Lakshmana has always been especially dear to me. Whatever burden is laid upon him, he has the strength to bear it.
+
+### Explanation
+
+The word *dhur* evokes the load carried at a yoke.
+
+## 5.1681
+
+### Meaning
+
+At the sight of him Raghava would never recall what had happened. Ask after Lakshmana for me in my own words. Always gentle, pure and capable, he is dear to Rama.
+
+### Explanation
+
+The phrase *vṛttam āryam* is difficult. The word for a past event is clear, but the event is unnamed and the connection of *āryam*, “noble”, is uncertain.
+
+## 5.1682
+
+### Meaning
+
+Best of vanaras, see that he brings my grief to an end. Foremost of vanaras, I rely on you to carry out this charge.
+
+### Explanation
+
+Sita makes Hanuman responsible for conveying the urgency of her request.
+
+## 5.1683
+
+### Meaning
+
+Your initiative should move Raghava to devote all his efforts to me.
+
+### Explanation
+
+The short line states what the messenger must accomplish with his words.
+
+## 5.1684
+
+### Meaning
+
+And tell my lord, brave Rama, again and again, ‘Son of Dasharatha, I shall keep myself alive for one month.
+
+### Explanation
+
+This is the limit Sita sets on her endurance. At 5.1560 she counted two months left of Ravana’s deadline.
+
+## 5.1685
+
+### Meaning
+
+Beyond that month I could not live. I tell you the truth. Wicked Ravana has trapped me here by deceit.
+
+### Explanation
+
+Sita’s message gives the reason for haste.
+
+## 5.1686
+
+### Meaning
+
+Hero, you must rescue me as Kaushiki was rescued from the underworld.’” Then Sita untied the lovely celestial crest jewel from her garment and gave it to Hanuman. “Give this to Raghava.”
+
+### Explanation
+
+The story of the crow is now accompanied by a tangible token.
+
+## 5.1687
+
+### Meaning
+
+The hero took that peerless jewel and fitted it on his finger. His arm would not fit through it.
+
+### Explanation
+
+The small size of the ornament determines how Hanuman carries it.
+
+## 5.1688
+
+### Meaning
+
+Having accepted the precious jewel and saluted Sita, the best of vanaras circled her with his right side towards her and stood beside her, bowed.
+
+### Explanation
+
+The respectful circuit prepares for his departure.
+
+## 5.1689
+
+### Meaning
+
+Filled with the great joy of seeing Sita, he had already gone to Rama in his heart, though his body still stood there.
+
+### Explanation
+
+His thought travels ahead of him as it did before the leap from Mahendra.
+
+## 5.1690
+
+### Meaning
+
+Taking the priceless jewel King Janaka’s daughter had worn, glad at heart, he turned to the journey back, like a mountain shaken free by the force of the wind.
+
+### Explanation
+
+The compound describing the wind’s action on the mountain is damaged. The image of release is tentative.
+
+## 5.1691
+
+### Meaning
+
+After giving him the jewel Sita said to Hanuman, “Rama truly knows this token well.
+
+### Explanation
+
+Sita continues to speak as Hanuman prepares to leave.
+
+## 5.1692
+
+### Meaning
+
+When he sees the jewel, the hero Rama will remember three people, my mother, me and King Dasharatha.
+
+### Explanation
+
+The jewel carries memories of both families.
+
+## 5.1693
+
+### Meaning
+
+Best of vanaras, take fresh courage and consider what comes next in this undertaking.
+
+### Explanation
+
+Sita looks beyond the delivery of the token.
+
+## 5.1694
+
+### Meaning
+
+Best of vanaras, I rely on you to carry out this charge. Hanuman, exert yourself and bring grief to an end. May the efforts of him who ponders the matter put an end to grief.”
+
+### Explanation
+
+The closing line leaves the man considering the matter unnamed.
+
+## 5.1695
+
+### Meaning
+
+“So I shall,” promised the Wind’s son of terrible prowess. He bowed his head to Vaidehi and made ready to go.
+
+### Explanation
+
+The broken spelling before Vaidehi’s name is understood as an act of salutation.
+
+## 5.1696
+
+### Meaning
+
+Seeing that the vanara son of the Wind was setting out, Queen Maithili spoke in a voice choked with tears,
+
+### Explanation
+
+The sight of his departure prompts a further message.
+
+## 5.1697
+
+### Meaning
+
+“Hanuman, give my good wishes to Rama and Lakshmana together,
+
+### Explanation
+
+The brothers receive a joint greeting.
+
+## 5.1698
+
+### Meaning
+
+and to Sugriva with his ministers and all the elder vanaras. Best of vanaras, give them my greetings as duty requires.
+
+### Explanation
+
+The irregular *vārarān* is read as *vānarān*, vanaras.
+
+## 5.1699
+
+### Meaning
+
+You must arrange for mighty-armed Raghava to bear me across these waters of grief that close me in.
+
+### Explanation
+
+The sea that hems her in gives form to her grief.
+
+## 5.1700
+
+### Meaning
+
+Speak in such a way, Hanuman, that glorious Rama will believe I am alive. Fulfil your duty.
+
+### Explanation
+
+The assurance of her survival is the essential news.
+
+## 5.1701
+
+### Meaning
+
+Hearing your words, always full of energy, Dasharatha’s son will gain fresh strength to recover me.
+
+### Explanation
+
+She counts on the spirit in which Hanuman will speak.
+
+## 5.1702
+
+### Meaning
+
+The moment heroic Raghava hears you deliver my message he will make proper arrangements for action.”
+
+### Explanation
+
+Sita expects the report to lead directly to preparations for the campaign.
+
+## 5.1703
+
+### Meaning
+
+Hearing Sita’s words, Hanuman, the Wind’s son, raised his joined palms to his head and replied,
+
+### Explanation
+
+The salute repeats the gesture with which he answered her questions after showing the ring.
+
+## 5.1704
+
+### Meaning
+
+“Kakutstha will come quickly with the foremost vanaras and bears. He will defeat your enemies in battle and take away your grief.
+
+### Explanation
+
+Hanuman promises both the coming of the army and the result of the battle.
+
+## 5.1705
+
+### Meaning
+
+Among mortals, asuras and gods I see no one who would dare stand before him as he looses his arrows.
+
+### Explanation
+
+The irregular ending of *utsahato* is understood as referring to the person who might dare face Rama.
+
+## 5.1706
+
+### Meaning
+
+He could withstand even the Sun, the rain god and Yama son of Vivasvat in battle, above all for your sake.
+
+### Explanation
+
+Hanuman names three divine powers Rama could face.
+
+## 5.1707
+
+### Meaning
+
+He seeks to rule the earth as far as the sea. Daughter of Janaka, you are the reason for Rama’s victory.”
+
+### Explanation
+
+The ocean marks the bounds of the dominion he describes.
+
+## 5.1708
+
+### Meaning
+
+Janaki listened to his words, so true and well spoken, valued them highly and then spoke in turn.
+
+### Explanation
+
+Her regard for Hanuman prepares the request that follows.
+
+## 5.1709
+
+### Meaning
+
+Looking again and again at Hanuman as he set out, Sita made an affectionate appeal in words full of love for her husband.
+
+### Explanation
+
+She is reluctant to lose the companion who brings her news of Rama.
+
+## 5.1710
+
+### Meaning
+
+“Hero, subduer of foes, if you think fit, stay one day in some secluded spot. Rest and leave tomorrow.
+
+### Explanation
+
+The seclusion would allow Hanuman to remain unseen in Lanka.
+
+## 5.1711
+
+### Meaning
+
+Vanara, your nearness might give a woman as unfortunate as I am a moment’s release from this great grief.
+
+### Explanation
+
+Even a single day of company promises relief.
+
+## 5.1712
+
+### Meaning
+
+Once you go, tiger among vanaras, I shall be unsure of surviving until you come back. Of that I am certain.
+
+### Explanation
+
+She is certain of the danger to her life during the wait.
+
+## 5.1713
+
+### Meaning
+
+The grief of losing sight of you would torment me again, vanara, as though setting me on fire, grief upon grief.
+
+### Explanation
+
+Hanuman’s absence would add to the pain of separation from Rama.
+
+## 5.1714
+
+### Meaning
+
+And a very great doubt stands before me, hero, lord of vanaras, about your companions, the vanaras and bears.
+
+### Explanation
+
+Her concern moves from the wait to the means of reaching Lanka.
+
+## 5.1715
+
+### Meaning
+
+How will those armies of vanaras and bears cross the great ocean so hard to traverse? How will the two sons of the best of men cross it?
+
+### Explanation
+
+The question concerns the entire force, including Rama and Lakshmana.
+
+## 5.1716
+
+### Meaning
+
+Only three beings could have the power to leap this sea, Vinata’s son, yourself and the Wind.
+
+### Explanation
+
+Her reckoning recalls the three named by Hanuman before he crossed.
+
+## 5.1717
+
+### Meaning
+
+Hero, what solution do you see to so difficult a task? You are the foremost of those who know how to get things done.
+
+### Explanation
+
+She asks Hanuman to apply his practical knowledge to the crossing.
+
+## 5.1718
+
+### Meaning
+
+Slayer of enemy heroes, granted that you alone could carry out this task, its success would bring you glory.
+
+### Explanation
+
+She credits Hanuman with the ability to accomplish the rescue alone.
+
+## 5.1719
+
+### Meaning
+
+If Rama defeated Ravana in battle with his full forces and returned victorious to his own city with me, that would bring me honour.
+
+### Explanation
+
+The pronoun for Sita is taken with the return to Rama’s city.
+
+## 5.1720
+
+### Meaning
+
+If Kakutstha, destroyer of his enemies’ forces, filled Lanka with arrows and took me home, that would be worthy of him.
+
+### Explanation
+
+The broken verb *yed* is read in the sense of taking Sita away, following the preceding line.
+
+## 5.1721
+
+### Meaning
+
+Arrange things so that the deed befits that great man, a hero in battle.”
+
+### Explanation
+
+She asks for a rescue in keeping with Rama’s prowess.
+
+## 5.1722
+
+### Meaning
+
+Hanuman listened to her reasoned words directed to that end and gave the rest of his answer,
+
+### Explanation
+
+The answer addresses the army’s ability to cross.
+
+## 5.1723
+
+### Meaning
+
+“My queen, valiant Sugriva, lord of the armies of vanaras and bears and the best of leapers, has made up his mind to act for you.
+
+### Explanation
+
+Sugriva’s resolve is the starting point of Hanuman’s assurance.
+
+## 5.1724
+
+### Meaning
+
+He will come quickly, princess of Videha, a destroyer of rakshasas surrounded by crores upon crores of vanaras.
+
+### Explanation
+
+The Sanskrit counts the host in crores of thousands.
+
+## 5.1725
+
+### Meaning
+
+At his command stand vanaras of courage, spirit and immense strength, able to fly as fast as thought.
+
+### Explanation
+
+The speed that Sita thought exceptional belongs to many members of Sugriva’s force.
+
+## 5.1726
+
+### Meaning
+
+Nothing checks their movement above, below or across. Their energy knows no bounds and they never falter in great undertakings.
+
+### Explanation
+
+The directions describe the freedom of their flight.
+
+## 5.1727
+
+### Meaning
+
+More than once those energetic warriors have followed the path of the wind and circled the earth with its oceans and mountains.
+
+### Explanation
+
+Their past circuits of the earth include crossings over water.
+
+## 5.1728
+
+### Meaning
+
+There are forest dwellers there who surpass me and others who equal me. No one in Sugriva’s company is inferior to me.
+
+### Explanation
+
+Hanuman places himself at the bottom of the company to reassure Sita.
+
+## 5.1729
+
+### Meaning
+
+Even I have got here. What then of those mighty warriors? The very best men are never sent on errands. Others are sent.
+
+### Explanation
+
+He offers his own selection as messenger as evidence of the strength held in reserve.
+
+## 5.1730
+
+### Meaning
+
+So enough anguish, my queen. Let your grief pass. Those vanara chiefs will reach Lanka in a single leap.
+
+### Explanation
+
+The chiefs can repeat the very feat Sita feared was beyond them.
+
+## 5.1731
+
+### Meaning
+
+Riding on my back like the moon and sun rising together, those two great-hearted lions among men will come to you.
+
+### Explanation
+
+Hanuman answers separately for the two princes.
+
+## 5.1732
+
+### Meaning
+
+Once they reach the city of Lanka the two heroes, Rama and Lakshmana, foremost of men, will lay it waste together with their arrows.
+
+### Explanation
+
+The brothers act together in the assault.
+
+## 5.1733
+
+### Meaning
+
+Raghava, the joy of Raghu’s line, will kill Ravana and his followers and return to his own city with you, lovely lady.
+
+### Explanation
+
+Hanuman describes the homecoming Sita has asked for.
+
+## 5.1734
+
+### Meaning
+
+So take heart. Good fortune to you. Wait for the time to come. Soon you will see Rama like a blazing fire.
+
+### Explanation
+
+He asks her to endure the interval before their arrival.
+
+## 5.1735
+
+### Meaning
+
+When this king of the rakshasas has fallen with his sons, ministers and kin, you will be reunited with Rama as Rohini is with the moon.
+
+### Explanation
+
+The image of Rohini returns from Hanuman’s offer to carry her away.
+
+## 5.1736
+
+### Meaning
+
+Soon, my queen, princess of Mithila, you will reach the far shore of grief. Before long you will see Rama strike Ravana dead.”
+
+### Explanation
+
+The sea of grief now has a shore within reach.
+
+## 5.1737
+
+### Meaning
+
+After comforting Vaidehi in this way, Hanuman, son of the Wind, made up his mind to leave and addressed her again,
+
+### Explanation
+
+He speaks once more before departing.
+
+## 5.1738
+
+### Meaning
+
+“Soon you will see self-disciplined Raghava, slayer of foes, and Lakshmana with bow in hand at the gate of Lanka.
+
+### Explanation
+
+The arrival he promised is pictured at a definite place.
+
+## 5.1739
+
+### Meaning
+
+Soon you will see the vanaras gathered there, warriors armed with claws and fangs, with the prowess of lions and tigers, massive as lordly elephants.
+
+### Explanation
+
+Their natural weapons accompany the bow of the prince.
+
+## 5.1740
+
+### Meaning
+
+Noble lady, you will see troop after troop of vanara chiefs like mountains and clouds, roaring on the slopes of Malaya in Lanka.
+
+### Explanation
+
+The line adds the sound of the approaching host.
+
+## 5.1741
+
+### Meaning
+
+Pierced to the quick by Love’s terrible arrow, Rama finds no peace, like an elephant assailed by a lion.
+
+### Explanation
+
+The elephant beset by a lion returns from the first account of Rama’s grief.
+
+## 5.1742
+
+### Meaning
+
+Do not weep in sorrow, my queen. Let no unhappy thought enter your mind. You have a husband to protect you as Shachi has Indra.
+
+### Explanation
+
+The comparison answers Sita’s complaint that she seems to have no protector.
+
+## 5.1743
+
+### Meaning
+
+Who surpasses Rama? Who else is the equal of Sumitra’s son? Those brothers, like fire and wind, are your two protectors.
+
+### Explanation
+
+Hanuman repeats the comparison Sita herself made.
+
+## 5.1744
+
+### Meaning
+
+You will not live long in this dreadful place haunted by bands of rakshasas, my queen. Your beloved will come before long. Be patient just until I meet him.”
+
+### Explanation
+
+The final compound measures the wait by the time Hanuman needs to reach Rama.
+
+## 5.1745
+
+### Meaning
+
+After hearing the words of the great-hearted son of the Wind, Sita, lovely as a daughter of the gods, spoke in her own interest.
+
+### Explanation
+
+Sita has further words for Hanuman to carry to Rama.
+
+## 5.1746
+
+### Meaning
+
+“Vanara, the sight of you bearing good news makes me rejoice like the earth receiving rain when her crops are half grown.
+
+### Explanation
+
+The rain comes when growth has begun and the harvest still lies ahead.
+
+## 5.1747
+
+### Meaning
+
+Have pity on me. Grant me my wish to touch that tiger among men with these limbs wasted by grief.
+
+### Explanation
+
+The wish is for the bodily presence of Rama after so long a separation.
+
+## 5.1748
+
+### Meaning
+
+Best of the vanara host, give Rama this sign of recognition too, the reed shaft he hurled in anger that destroyed one eye of the crow.
+
+### Explanation
+
+Sita recalls the story she has just told, here calling the missile a reed.
+
+## 5.1749
+
+### Meaning
+
+‘When my tilaka had worn away you put a mark of red mineral pigment on the side of my cheek. Surely you remember it.
+
+### Explanation
+
+This second private memory turns on where Rama placed the mark.
+
+## 5.1750
+
+### Meaning
+
+How can you, so valiant, the equal of great Indra and Varuna, allow Sita to be carried off and live among the rakshasas?
+
+### Explanation
+
+Speaking to Rama through Hanuman, she names herself in the third person.
+
+## 5.1751
+
+### Meaning
+
+I have guarded this celestial crest jewel with great care. In my misfortune the sight of it cheers me as though I saw you, blameless one.
+
+### Explanation
+
+The jewel has served as an image of Rama in his absence.
+
+## 5.1752
+
+### Meaning
+
+I have sent you this splendid jewel born of water. From now on, consumed by grief, I shall not be able to live.
+
+### Explanation
+
+In sending Rama the token Sita parts with a source of comfort.
+
+## 5.1753
+
+### Meaning
+
+Is it not for your sake that I endure unbearable suffering and the heart-piercing words of these terrible rakshasis?
+
+### Explanation
+
+The negative *na* is taken as introducing a question in light of Sita’s declaration that she endures it for Rama.
+
+## 5.1754
+
+### Meaning
+
+Slayer of enemies, I will keep myself alive for a month. Beyond that month I cannot live without you, prince.
+
+### Explanation
+
+She repeats the limit she gave Hanuman earlier.
+
+## 5.1755
+
+### Meaning
+
+This king of the rakshasas is terrifying. I take no pleasure in the way he looks at me. If I heard you were delaying, I would not live another moment.’”
+
+### Explanation
+
+The last clause is uncertain. The difficult *viṣajjanam* is taken to suggest lingering or being held up.
+
+## 5.1756
+
+### Meaning
+
+Hearing Vaidehi’s pitiful words spoken through tears, radiant Hanuman, son of the Wind, replied,
+
+### Explanation
+
+The exchange returns to the assurance he gave after the story of the crow.
+
+## 5.1757
+
+### Meaning
+
+“My queen, I swear to you in truth that grief for you has turned Rama away from everything else. When Rama is overcome by sorrow Lakshmana suffers too.
+
+### Explanation
+
+The two brothers share the anguish of separation.
+
+## 5.1758
+
+### Meaning
+
+Somehow I have found you. This is no time to grieve. This very moment I shall see the end of your sorrows, radiant lady.
+
+### Explanation
+
+This passage has *drakṣyāmi*, “I shall see”, where the earlier assurance at 5.1669 has “you will see”.
+
+## 5.1759
+
+### Meaning
+
+Those two princes, tigers among men and subduers of their foes, eager to see you, will burn Lanka to ashes.
+
+### Explanation
+
+The two halves of the earlier promise come together in this passage.
+
+## 5.1760
+
+### Meaning
+
+Once they have killed cruel Ravana and his kin in battle, the two sons of Raghu will bring you to their own city, wide-eyed lady.
+
+### Explanation
+
+Here both brothers will escort her home.
+
+## 5.1761
+
+### Meaning
+
+Blameless lady, you should give me a further token that Rama will recognise and that will bring him joy.”
+
+### Explanation
+
+Hanuman asks again for evidence of the meeting.
+
+## 5.1762
+
+### Meaning
+
+She said, “I have already given you the best token. This very ornament from my hair will convince Rama when he sees it that he can trust your words, brave Hanuman.”
+
+### Explanation
+
+Sita refers him to the jewel already in his keeping.
+
+## 5.1763
+
+### Meaning
+
+Taking that splendid jewel, the glorious champion of leapers bowed his head to the queen and prepared to leave.
+
+### Explanation
+
+The account returns to the moment of farewell.
+
+## 5.1764
+
+### Meaning
+
+Janaka’s daughter saw that foremost vanara gathering strength for the leap and growing in size. She addressed the swift warrior,
+
+### Explanation
+
+Hanuman expands from the form in which he has spoken with Sita.
+
+## 5.1765
+
+### Meaning
+
+distraught, her face wet with tears, her voice choked with weeping,
+
+### Explanation
+
+This short passage describes Sita as she gives her last instructions.
+
+## 5.1766
+
+### Meaning
+
+“Hanuman, give my good wishes to the two lionlike brothers Rama and Lakshmana and to Sugriva with all his ministers.
+
+### Explanation
+
+The word for the ministers has an irregular consonant in the source.
+
+## 5.1767
+
+### Meaning
+
+You must arrange for mighty-armed Raghava to bear me across these waters of grief that close me in.
+
+### Explanation
+
+She repeats her charge to Hanuman in the same image of surrounding water.
+
+## 5.1768
+
+### Meaning
+
+When you reach Rama, tell him how fiercely my grief surges and how these rakshasas threaten me. May your journey be fortunate, hero among vanaras!”
+
+### Explanation
+
+She entrusts both the inward grief and the threats from outside to the messenger.
+
+## 5.1769
+
+### Meaning
+
+Informed by the princess of all he needed to know, the vanara rejoiced at having achieved his aim. Considering how little of his task remained, he turned northward in thought.
+
+### Explanation
+
+His mind turns to the return crossing before he leaves Lanka.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Sundara Kanda, sargas 1–15. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Sundara Kanda, sargas 1–40. The English translation follows the Devanagari text in this reader.

@@ -15,6 +15,7 @@ import { articleRoute } from '../../utils/article-route';
 import { localizeContentLinks } from '../../i18n/content-urls';
 import { PageViewService } from '../../services/page-view.service';
 import { ArticleReactionsComponent } from '../../components/article-reactions/article-reactions.component';
+import { SeoService } from '../../services/seo.service';
 
 @Component({
   selector: 'app-article-detail',
@@ -30,6 +31,7 @@ export class ArticleDetailComponent implements OnInit {
   private readonly recommendations = inject(BookRecommendationsService);
   private readonly periodsService = inject(PeriodsService);
   private readonly sanitizer = inject(DomSanitizer);
+  private readonly seo = inject(SeoService, { optional: true });
   readonly locale = inject(LocaleService);
   readonly devMode = inject(DevModeService);
   readonly articleRoute = articleRoute;
@@ -201,6 +203,46 @@ export class ArticleDetailComponent implements OnInit {
     }
 
     this.loading.set(false);
+    if (found) {
+      const canonical = articleRoute(found).join('/').replace(/^\/+/, '');
+      const canonicalUrl = this.seo?.localizedCanonicalUrl(canonical);
+      this.seo?.update({
+        title: found.title,
+        description: found.excerpt,
+        canonicalPath: canonical,
+        type: 'article',
+        image: found.thumbnail?.src,
+        imageAlt: found.thumbnail?.alt || found.title,
+        publishedAt: found.publishedAt,
+        updatedAt: found.updatedAt,
+        robots: found.draft ? 'noindex, nofollow' : 'index, follow',
+        jsonLd: found.draft ? undefined : {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'Article',
+              headline: found.title,
+              description: found.excerpt,
+              inLanguage: this.locale.language,
+              datePublished: found.publishedAt,
+              dateModified: found.updatedAt || found.publishedAt,
+              mainEntityOfPage: canonicalUrl,
+              image: found.thumbnail?.src ? [this.seo?.absoluteUrl(found.thumbnail.src)] : undefined,
+              publisher: { '@type': 'Organization', name: this.locale.translate('India History') },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: this.locale.translate('India History'), item: this.seo?.localizedCanonicalUrl('') },
+                { '@type': 'ListItem', position: 2, name: found.title, item: canonicalUrl },
+              ],
+            },
+          ],
+        },
+      });
+    } else {
+      this.seo?.update({ title: 'Article not found', canonicalPath: `article/${slug}`, robots: 'noindex, follow' });
+    }
     if (found && !found.draft && found.slug !== this.lastCountedSlug) this.pageViews.record(found.slug);
     this.lastCountedSlug = found?.slug ?? null;
   }

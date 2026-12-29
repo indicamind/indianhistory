@@ -4,10 +4,53 @@ export interface Period {
   range: string;
   shortDescription: string;
   description: string;
+  englishOnly?: boolean;
   children?: Period[];
 }
 
 export const periods: Period[] = [
+  {
+    slug: 'journey-of-india',
+    name: 'When India Crashed Into Asia',
+    range: 'c. 200 million – 2.6 million years ago',
+    shortDescription:
+      'From Gondwana and the breakup of Pangaea across the Tethys Ocean to the collision with Eurasia and the rise of the Himalayas.',
+    description:
+      'Long before human history, the landmass that became the Indian subcontinent spent hundreds of millions of years on the move. Its ancient Precambrian cratons formed part of the southern supercontinent Gondwana within Pangaea. As Gondwana broke apart beginning around 180–160 million years ago, the Indian plate rifted away from Antarctica, Australia, and Africa, and later from Madagascar (c. 88 million years ago) and the Seychelles (c. 66 million years ago). Driven northward across the Tethys Ocean at unusually high tectonic speeds — briefly exceeding 15 cm per year — it passed over the Réunion volcanic hotspot, erupting the vast Deccan Traps flood basalts. Around 55–50 million years ago, the Indian plate began colliding with the Eurasian plate, closing the Tethys Ocean, driving up the Himalayas and Tibetan Plateau, and creating the river systems and monsoon climate that shaped the subcontinent.',
+    englishOnly: true,
+    children: [
+      {
+        slug: 'gondwana-breakup',
+        name: 'Gondwana & Continental Breakup',
+        range: 'c. 200 – 90 million years ago',
+        shortDescription:
+          'India’s ancient continental core within Gondwana and the rifting away from Africa, Antarctica, Australia, and Madagascar.',
+        description:
+          'The Indian peninsula sits on some of Earth’s oldest continental crust — Precambrian cratons assembled more than 2.5 billion years ago that later formed part of the southern supercontinent Gondwana. As Pangaea fractured during the Jurassic and Cretaceous, India rifted away from East Gondwana (Antarctica and Australia) around 130–120 million years ago and separated from Madagascar around 88 million years ago, becoming an isolated island continent moving toward the equator.',
+        englishOnly: true
+      },
+      {
+        slug: 'northward-drift',
+        name: 'Drift Across the Tethys & Deccan Traps',
+        range: 'c. 90 – 55 million years ago',
+        shortDescription:
+          'Rapid northward movement across the Tethys Ocean and the massive Deccan Traps volcanic eruptions.',
+        description:
+          'During the Late Cretaceous and Paleocene, the Indian plate raced northward across the Tethys Ocean at exceptional speeds — peaking around 15–20 cm per year. Around 66 million years ago, as it drifted over the Réunion mantle plume, vast fissure eruptions poured out the Deccan Traps flood basalts across west-central India and coincided with the rifting away of the Seychelles.',
+        englishOnly: true
+      },
+      {
+        slug: 'eurasian-collision',
+        name: 'Collision with Eurasia & Rise of the Himalayas',
+        range: 'c. 55 – 2.6 million years ago',
+        shortDescription:
+          'Continental collision closing the Tethys Ocean, uplifting the Himalayas and Tibetan Plateau, and shaping India’s rivers and monsoon.',
+        description:
+          'Beginning around 55–50 million years ago in the Eocene, the Indian plate collided with Eurasia, gradually closing the Tethys Ocean and slowing its northward advance. Continued convergence thickened the crust and pushed up the Himalayas and the Tibetan Plateau. Erosion from the rising mountains filled the foreland basin to form the Indo-Gangetic plains and intensified the South Asian monsoon, establishing the landscape and climate into which the earliest hominins later arrived.',
+        englishOnly: true
+      }
+    ]
+  },
   {
     slug: 'prehistory',
     name: 'Prehistory & the Stone Age',

@@ -15,6 +15,7 @@ import { PageViewService } from '../../services/page-view.service';
 import { PeriodsService } from '../../services/periods.service';
 import { ArticleSectionLinksComponent } from '../../components/article-section-links/article-section-links.component';
 import { ArticleReactionsComponent } from '../../components/article-reactions/article-reactions.component';
+import { SeoService } from '../../services/seo.service';
 
 @Component({
   selector: 'app-blog-detail',
@@ -31,6 +32,7 @@ export class BlogDetailComponent implements OnInit {
   private readonly sanitizer = inject(DomSanitizer);
   private readonly document = inject(DOCUMENT);
   private readonly recommendations = inject(BookRecommendationsService);
+  private readonly seo = inject(SeoService, { optional: true });
   readonly devMode = inject(DevModeService);
   readonly locale = inject(LocaleService);
   private requestId = 0;
@@ -81,6 +83,30 @@ export class BlogDetailComponent implements OnInit {
         this.htmlParts.set([]);
       }
       this.loading.set(false);
+      if (post) {
+        const canonical = `blogs/${post.slug}`;
+        const canonicalUrl = this.seo?.localizedCanonicalUrl(canonical);
+        this.seo?.update({
+          title: post.title,
+          description: post.excerpt,
+          canonicalPath: canonical,
+          type: 'article',
+          publishedAt: post.publishedAt,
+          updatedAt: post.updatedAt,
+          robots: post.draft ? 'noindex, nofollow' : 'index, follow',
+          jsonLd: post.draft ? undefined : {
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: post.title,
+            description: post.excerpt,
+            inLanguage: this.locale.language,
+            datePublished: post.publishedAt,
+            dateModified: post.updatedAt || post.publishedAt,
+            mainEntityOfPage: canonicalUrl,
+            publisher: { '@type': 'Organization', name: this.locale.translate('India History') },
+          },
+        });
+      }
       if (post && !post.draft && post.slug !== this.lastCountedSlug) this.pageViews.record(post.slug);
       this.lastCountedSlug = post?.slug ?? null;
     });

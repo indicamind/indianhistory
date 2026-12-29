@@ -5,7 +5,6 @@ import { ArticleDetailComponent } from './pages/article-detail/article-detail.co
 import { BlogsComponent } from './pages/blogs/blogs.component';
 import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
 import { HomeComponent } from './pages/home/home.component';
-import { PeriodDetailComponent } from './pages/period-detail/period-detail.component';
 import { SearchComponent } from './pages/search/search.component';
 import { ArticleService } from './services/article.service';
 import { articleRoute } from './utils/article-route';
@@ -45,10 +44,10 @@ export const routes: Routes = [
   { path: 'worldhistory/:slug', component: ArticleDetailComponent },
   { path: 'article/:slug', component: ArticleDetailComponent, canActivate: [canonicalArticleGuard] },
   { path: 'post/:slug', redirectTo: 'article/:slug', pathMatch: 'full' },
-  { path: 'period/:slug', component: PeriodDetailComponent },
-  { path: 'polity/:slug', component: PeriodDetailComponent },
-  { path: 'theme/:slug', component: PeriodDetailComponent },
-  { path: 'personality/:slug', component: PeriodDetailComponent },
+  { path: 'period/:slug', loadComponent: () => import('./pages/period-detail/period-detail.component').then(m => m.PeriodDetailComponent) },
+  { path: 'polity/:slug', loadComponent: () => import('./pages/period-detail/period-detail.component').then(m => m.PeriodDetailComponent) },
+  { path: 'theme/:slug', loadComponent: () => import('./pages/period-detail/period-detail.component').then(m => m.PeriodDetailComponent) },
+  { path: 'personality/:slug', loadComponent: () => import('./pages/period-detail/period-detail.component').then(m => m.PeriodDetailComponent) },
   { path: 'dev', redirectTo: () => '/?dev=true', pathMatch: 'full' },
   { path: '**', redirectTo: '' },
 ];

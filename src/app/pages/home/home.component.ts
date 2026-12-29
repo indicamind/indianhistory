@@ -12,6 +12,7 @@ import { articleRoute } from '../../utils/article-route';
 import { WebpPipe } from '../../pipes/webp.pipe';
 import { WebpFallbackDirective } from '../../directives/webp-fallback.directive';
 import { ArticleSectionLinksComponent } from '../../components/article-section-links/article-section-links.component';
+import { DEFAULT_DESCRIPTION, SeoService } from '../../services/seo.service';
 
 interface TimelinePeriod {
   slug: string;
@@ -63,6 +64,7 @@ export class HomeComponent implements OnInit {
   private readonly periodsSvc = inject(PeriodsService);
   private readonly route = inject(ActivatedRoute);
   private readonly viewportScroller = inject(ViewportScroller);
+  private readonly seo = inject(SeoService, { optional: true });
   readonly locale = inject(LocaleService);
   readonly devMode = inject(DevModeService);
   readonly articleRoute = articleRoute;
@@ -113,12 +115,12 @@ export class HomeComponent implements OnInit {
     // Visual "Long Arc" on home: the broad top-level periods only.
     // Sub-periods (e.g. Mauryan, Mughal) appear when you drill into their parent period.
     // Counts include articles in sub-periods.
-    const displaySlugs = ['prehistory', 'indus-valley', 'early-historic', 'classical', 'medieval', 'colonial', 'modern'];
+    const displaySlugs = ['journey-of-india', 'prehistory', 'indus-valley', 'early-historic', 'classical', 'medieval', 'colonial', 'modern'];
     const withCounts: TimelinePeriod[] = [];
 
     for (const slug of displaySlugs) {
       const p = this.periodsSvc.getBySlug(slug);
-      if (!p) continue;
+      if (!p || (p.englishOnly && this.locale.language !== 'en')) continue;
       const count = await this.periodsSvc.getArticleCount(slug);
       withCounts.push({
         slug: p.slug,
@@ -193,6 +195,34 @@ export class HomeComponent implements OnInit {
 
     this.list.set(this.pickFeaturedArticle(this.articlesSvc.allArticles()));
     this.loading.set(false);
+    this.seo?.update({
+      title: this.locale.translate('India History'),
+      description: DEFAULT_DESCRIPTION,
+      canonicalPath: '',
+      type: 'website',
+      includeSiteName: false,
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebSite',
+            name: this.locale.translate('India History'),
+            url: this.seo.localizedCanonicalUrl(''),
+            inLanguage: this.locale.language,
+            potentialAction: {
+              '@type': 'SearchAction',
+              target: `${this.seo.localizedCanonicalUrl('search')}?q={search_term_string}`,
+              'query-input': 'required name=search_term_string',
+            },
+          },
+          {
+            '@type': 'Organization',
+            name: this.locale.translate('India History'),
+            url: this.seo.absoluteUrl(''),
+          },
+        ],
+      },
+    });
 
     // The sections above World History grow after article counts load. Re-align
     // the header anchor once that content has rendered.

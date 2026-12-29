@@ -10,6 +10,7 @@ import { PeriodsService } from '../../services/periods.service';
 import { LocaleService } from '../../i18n/locale.service';
 import { DevModeService } from '../../services/dev-mode.service';
 import { ScriptureSearchService } from '../../services/scripture-search.service';
+import { SeoService } from '../../services/seo.service';
 
 const SEARCH_DEBOUNCE_MS = 300;
 
@@ -47,6 +48,7 @@ export class SearchComponent implements OnInit {
   readonly devMode = inject(DevModeService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
+  private readonly seo = inject(SeoService, { optional: true });
   private readonly destroyRef = inject(DestroyRef);
   private readonly searchInput$ = new Subject<string>();
 
@@ -74,6 +76,12 @@ export class SearchComponent implements OnInit {
     // Ensure the article index (and any future async data) is ready before first search
     await this.articles.whenReady();
     this.loading.set(false);
+    this.seo?.update({
+      title: this.locale.translate('Search'),
+      description: 'Search articles, scriptures, periods, empires, kingdoms, themes, personalities, and books across India History.',
+      canonicalPath: 'search',
+      robots: 'noindex, follow',
+    });
 
     this.activeFilter.set(this.toFilter(this.route.snapshot.queryParamMap.get('type')));
     this.applySearch();

@@ -389,4 +389,22 @@ describe('PeriodsService', () => {
     expect(service.getSectionsForArticle(article).map(link => link.route.join('/'))).toEqual(['/period/early-historic', '/period/mauryan']);
   });
 
+  it('shows english-only geological periods only in English dev mode until localized or populated', () => {
+    expect(service.isVisiblePeriod('journey-of-india')).toBeFalsy();
+    isDevMode.set(true);
+    expect(service.isVisiblePeriod('journey-of-india')).toBeTruthy();
+    expect(service.isVisiblePeriod('gondwana-breakup')).toBeTruthy();
+    const hindiInjector = Injector.create({
+      providers: [
+        { provide: ArticleService, useValue: { whenReady: async () => {}, allArticles: () => [], search: async () => [], getBySlug: () => undefined } },
+        { provide: BlogService, useValue: { whenReady: async () => {}, allPosts: () => [] } },
+        { provide: LocaleService, useValue: { language: 'hi', translate: (s: string) => s, format: (s: string) => s } },
+        { provide: DevModeService, useValue: { isDevMode } },
+      ],
+    });
+    const hindiService = runInInjectionContext(hindiInjector, () => new PeriodsService());
+    expect(hindiService.isVisiblePeriod('journey-of-india')).toBeFalsy();
+    expect(hindiService.isVisiblePeriod('gondwana-breakup')).toBeFalsy();
+  });
+
 });

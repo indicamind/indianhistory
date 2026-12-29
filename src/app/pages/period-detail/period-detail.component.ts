@@ -13,10 +13,12 @@ import { ArticleSectionLinksComponent } from '../../components/article-section-l
 import { PersonalityProfileComponent } from '../../components/personality-profile/personality-profile.component';
 import { PersonalityProfile } from '../../services/personality-profiles.service';
 import { ThemeStoriesService } from '../../services/theme-stories.service';
+import { JourneyOfIndiaComponent } from '../../components/journey-of-india/journey-of-india.component';
+import { SeoService } from '../../services/seo.service';
 
 @Component({
   selector: 'app-period-detail',
-  imports: [RouterLink, DatePipe, ArticleSectionLinksComponent, PersonalityProfileComponent],
+  imports: [RouterLink, DatePipe, ArticleSectionLinksComponent, PersonalityProfileComponent, JourneyOfIndiaComponent],
   templateUrl: './period-detail.component.html',
   styleUrl: './period-detail.component.css',
 })
@@ -25,6 +27,7 @@ export class PeriodDetailComponent implements OnInit {
   private readonly periodsService = inject(PeriodsService);
   private readonly articlesService = inject(ArticleService);
   private readonly themeStories = inject(ThemeStoriesService);
+  private readonly seo = inject(SeoService, { optional: true });
   readonly locale = inject(LocaleService);
   readonly articleRoute = articleRoute;
   private readonly destroyRef = inject(DestroyRef);
@@ -234,5 +237,40 @@ export class PeriodDetailComponent implements OnInit {
     }
 
     this.loading.set(false);
+    const ent = this.period() || this.polity() || this.theme() || this.personality();
+    if (!this.notFound() && this.visible() && ent) {
+      const kind = this.isPolity() ? 'polity' : this.isTheme() ? 'theme' : this.isPersonality() ? 'personality' : 'period';
+      const canonical = `${kind}/${ent.slug}`;
+      const canonicalUrl = this.seo?.localizedCanonicalUrl(canonical);
+      this.seo?.update({
+        title: ent.name,
+        description: ent.description || ent.shortDescription,
+        canonicalPath: canonical,
+        type: 'website',
+        image: ent.slug === 'journey-of-india' ? 'assets/media/images/india-geo-tibet-himalaya-plain-modis.jpg' : undefined,
+        imageAlt: ent.slug === 'journey-of-india' ? 'NASA MODIS satellite view of the Tibetan Plateau, Himalayas, and Indo-Gangetic Plain.' : undefined,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'CollectionPage',
+              name: ent.name,
+              description: ent.description || ent.shortDescription,
+              url: canonicalUrl,
+              inLanguage: this.locale.language,
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: this.locale.translate('India History'), item: this.seo?.localizedCanonicalUrl('') },
+                { '@type': 'ListItem', position: 2, name: ent.name, item: canonicalUrl },
+              ],
+            },
+          ],
+        },
+      });
+    } else if (this.notFound()) {
+      this.seo?.update({ title: 'Period not found', canonicalPath: `period/${slug}`, robots: 'noindex, follow' });
+    }
   }
 }

@@ -177,7 +177,14 @@ function collectSiteStrings() {
   for (const name of SOURCE_FILES) {
     const file = path.join(ROOT, name);
     const source = ts.createSourceFile(file, fs.readFileSync(file, 'utf8'), ts.ScriptTarget.Latest, true);
+    function isEnglishOnlyObject(node) {
+      return ts.isObjectLiteralExpression(node) && node.properties.some(prop =>
+        ts.isPropertyAssignment(prop) && prop.name.getText(source) === 'englishOnly' &&
+        prop.initializer.kind === ts.SyntaxKind.TrueKeyword
+      );
+    }
     function visit(node) {
+      if (isEnglishOnlyObject(node)) return;
       if (ts.isPropertyAssignment(node) && VISIBLE_FIELDS.has(node.name.getText(source)) &&
           (ts.isStringLiteral(node.initializer) || ts.isNoSubstitutionTemplateLiteral(node.initializer))) {
         STRINGS.add(node.initializer.text);

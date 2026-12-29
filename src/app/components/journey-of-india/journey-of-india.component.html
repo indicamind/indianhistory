@@ -1,0 +1,148 @@
+<article class="journey-essay">
+  <header class="journey-hero">
+    <picture class="hero-media" aria-hidden="true">
+      <source [srcset]="copy.heroImage.webp" type="image/webp" />
+      <img [src]="copy.heroImage.src" [alt]="copy.heroImage.alt" loading="eager" fetchpriority="high" decoding="async" />
+    </picture>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">{{ copy.eyebrow }}</p>
+      <h1 class="hero-title">{{ copy.title }}</h1>
+      <p class="hero-range">{{ copy.range }}</p>
+      <p class="hero-lede">{{ copy.lede }}</p>
+      <div class="hero-actions">
+        <a class="hero-btn hero-btn-primary" [routerLink]="articleLink(copy.guideSlug)" [queryParams]="{ fromPeriod: 'journey-of-india', lang: locale.language }">
+          {{ copy.primaryCta }}
+        </a>
+        <button type="button" class="hero-btn hero-btn-ghost" (click)="scrollToChapter(chapters[0].id)">
+          {{ copy.scrollCta }}
+        </button>
+      </div>
+    </div>
+    <span class="hero-credit">{{ copy.heroImage.credit }}</span>
+  </header>
+
+  <nav class="chapter-strip" [attr.aria-label]="copy.title">
+    @for (chapter of chapters; track chapter.id) {
+      <button type="button" class="chapter-pill" (click)="scrollToChapter(chapter.id)">
+        <span class="pill-num">{{ chapter.numeral }}</span>
+        <span class="pill-label">{{ chapter.shortNav }}</span>
+      </button>
+    }
+  </nav>
+
+  <div class="narrative-spine">
+    @for (chapter of chapters; track chapter.id) {
+      <section [id]="chapter.id" class="chapter-band" [attr.data-mood]="chapter.mood" [attr.data-layout]="chapter.layout">
+        <div class="spine-node" aria-hidden="true">
+          <span>{{ chapter.numeral }}</span>
+        </div>
+
+        <div class="chapter-inner">
+          <div class="chapter-copy">
+            <p class="chapter-era">{{ chapter.era }}</p>
+            <h2 class="chapter-title">{{ chapter.title }}</h2>
+
+            @for (paragraph of chapter.paragraphs; track $index) {
+              <p class="chapter-prose">
+                @for (seg of paragraph; track $index) {
+                  @if (seg.articleSlug) {
+                    <a class="inline-article-link" [routerLink]="articleLink(seg.articleSlug)" [queryParams]="{ fromPeriod: 'journey-of-india', lang: locale.language }">{{ seg.text }}</a>
+                  } @else if (seg.periodSlug) {
+                    <a class="inline-article-link" [routerLink]="['/period', seg.periodSlug]" [queryParams]="{ lang: locale.language }">{{ seg.text }}</a>
+                  } @else {
+                    {{ seg.text }}
+                  }
+                }
+              </p>
+            }
+
+            @if (chapter.stats?.length) {
+              <div class="chapter-stats">
+                @for (stat of chapter.stats; track stat.value) {
+                  <div class="stat-chip">
+                    <strong>{{ stat.value }}</strong>
+                    <span>{{ stat.label }}</span>
+                  </div>
+                }
+              </div>
+            }
+          </div>
+
+          <div class="chapter-gallery" [class.single]="chapter.images.length === 1" [class.pair]="chapter.images.length === 2" [class.trio]="chapter.images.length >= 3">
+            @for (img of chapter.images; track img.src) {
+              <figure class="story-figure" [class.portrait]="img.fit === 'portrait'">
+                <button type="button" class="figure-zoom" (click)="openImage(img)" [attr.aria-label]="copy.viewImageLabel + ': ' + img.caption">
+                  <picture>
+                    <source [srcset]="img.webp" type="image/webp" />
+                    <img [src]="img.src" [alt]="img.alt" loading="lazy" decoding="async" />
+                  </picture>
+                </button>
+                <figcaption>
+                  <span class="fig-caption-text">{{ img.caption }}</span>
+                  <span class="fig-credit">{{ img.credit }}</span>
+                </figcaption>
+              </figure>
+            }
+          </div>
+
+          @if (chapter.articleSlugs.length) {
+            <div class="chapter-links">
+              <span class="links-eyebrow">{{ copy.deepDiveLabel }}</span>
+              <div class="links-row">
+                @for (slug of chapter.articleSlugs; track slug) {
+                  <a class="deep-link-card" [routerLink]="articleLink(slug)" [queryParams]="{ fromPeriod: 'journey-of-india', lang: locale.language }">
+                    @if (articleThumb(slug); as thumb) {
+                      <img class="deep-link-thumb" [src]="thumb" [alt]="articleTitle(slug)" loading="lazy" decoding="async" />
+                    }
+                    <div class="deep-link-copy">
+                      <strong>{{ articleTitle(slug) }}</strong>
+                      @if (articleExcerpt(slug); as ex) {
+                        <span class="deep-link-excerpt">{{ ex }}</span>
+                      }
+                      <span class="deep-link-cta">{{ copy.readArticleLabel }}</span>
+                    </div>
+                  </a>
+                }
+              </div>
+            </div>
+          }
+        </div>
+      </section>
+    }
+  </div>
+
+  <section class="horizon-band">
+    <p class="horizon-eyebrow">{{ copy.horizon.eyebrow }}</p>
+    <h2 class="horizon-title">{{ copy.horizon.title }}</h2>
+    <p class="horizon-body">{{ copy.horizon.body }}</p>
+    <div class="horizon-actions">
+      <a class="horizon-btn horizon-btn-primary" [routerLink]="['/period', copy.horizon.periodSlug]" [queryParams]="{ lang: locale.language }">
+        {{ copy.horizon.periodLabel }}
+      </a>
+      <a class="horizon-btn" [routerLink]="articleLink(copy.horizon.articleSlug)" [queryParams]="{ lang: locale.language }">
+        {{ copy.horizon.articleLabel }}
+      </a>
+      <a class="horizon-btn horizon-btn-quiet" [routerLink]="articleLink(copy.horizon.guideSlug)" [queryParams]="{ fromPeriod: 'journey-of-india', lang: locale.language }">
+        {{ copy.horizon.guideLabel }}
+      </a>
+    </div>
+    <p class="credits-note">{{ copy.creditsNote }}</p>
+  </section>
+</article>
+
+@if (activeImage(); as zoomed) {
+  <div class="lightbox-backdrop" role="dialog" aria-modal="true" (click)="closeImage()">
+    <div class="lightbox-frame" (click)="$event.stopPropagation()">
+      <button type="button" class="lightbox-close" (click)="closeImage()" [attr.aria-label]="copy.closeLabel">×</button>
+      <picture>
+        <source [srcset]="zoomed.webp" type="image/webp" />
+        <img [src]="zoomed.src" [alt]="zoomed.alt" />
+      </picture>
+      <div class="lightbox-caption">
+        <p>{{ zoomed.caption }}</p>
+        <span>{{ zoomed.credit }}</span>
+      </div>
+    </div>
+  </div>
+}

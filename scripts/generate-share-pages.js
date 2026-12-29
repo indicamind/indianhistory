@@ -5,6 +5,7 @@ const sharp = require('sharp');
 const { IN_PROGRESS_LANGUAGES } = require('./translation-languages');
 
 const SITE_NAME = 'India History';
+const HOME_DESCRIPTION = 'Explore Indian history from deep geological time and the Stone Age through the Sindhu-Saraswati civilization, ancient empires, medieval kingdoms, colonial rule, scriptures, book reviews, and Sanskrit lessons.';
 const OG_LOCALES = {
   en: 'en_IN', hi: 'hi_IN', bn: 'bn_IN', ta: 'ta_IN', te: 'te_IN', mr: 'mr_IN',
   ur: 'ur_PK', gu: 'gu_IN', kn: 'kn_IN', ml: 'ml_IN', pa: 'pa_IN',
@@ -44,6 +45,43 @@ function firstImage(html = '') {
   return { src: attribute('src'), alt: attribute('alt') };
 }
 
+function escapeJsonLd(data) {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
+
+function escapeXml(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;',
+  })[character]);
+}
+
+function historySections(root) {
+  const file = path.join(root, 'src/app/data/periods.ts');
+  if (!fs.existsSync(file)) return { periods: [], polities: [], themes: [], personalities: [] };
+  const ts = require('typescript');
+  const vm = require('vm');
+  const compiled = ts.transpileModule(fs.readFileSync(file, 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+    fileName: file,
+  });
+  const context = { exports: {} };
+  vm.runInNewContext(compiled.outputText, context, { filename: file });
+  const flat = [];
+  const walk = list => {
+    for (const item of list || []) {
+      flat.push(item);
+      if (item.children) walk(item.children);
+    }
+  };
+  walk(context.exports.periods);
+  return {
+    periods: flat,
+    polities: context.exports.polities || [],
+    themes: context.exports.themes || [],
+    personalities: context.exports.personalities || [],
+  };
+}
+
 function scriptureCatalogue(root) {
   const ts = require('typescript');
   const vm = require('vm');
@@ -58,11 +96,15 @@ function scriptureCatalogue(root) {
 }
 
 function renderHtml(template, page) {
-  const clean = template.replace(/<!-- share-metadata:start -->[\s\S]*?<!-- share-metadata:end -->\s*/g, '');
+  const clean = template
+    .replace(/<!-- share-metadata:start -->[\s\S]*?<!-- share-metadata:end -->\s*/g, '')
+    .replace(/[ \t]*<meta\s+name="(?:description|robots)"[^>]*>\s*/gi, '')
+    .replace(/[ \t]*<link\s+rel="canonical"[^>]*>\s*/gi, '');
   const tags = [];
   const meta = (attribute, name, value) => tags.push(`  <meta ${attribute}="${name}" content="${escapeHtml(value)}">`);
   tags.push(`  <link rel="canonical" href="${escapeHtml(page.url)}">`);
   meta('name', 'description', page.description);
+  meta('name', 'robots', page.robots || 'index, follow');
   meta('property', 'og:type', page.type);
   meta('property', 'og:site_name', page.siteName || SITE_NAME);
   meta('property', 'og:locale', OG_LOCALES[page.language || 'en']);
@@ -90,6 +132,9 @@ function renderHtml(template, page) {
   meta('name', 'twitter:image:alt', page.image.alt);
   if (page.publishedAt) meta('property', 'article:published_time', new Date(page.publishedAt).toISOString());
   if (page.updatedAt) meta('property', 'article:modified_time', new Date(page.updatedAt).toISOString());
+  if (page.jsonLd) {
+    tags.push(`  <script type="application/ld+json" id="seo-jsonld">${escapeJsonLd(page.jsonLd)}</script>`);
+  }
   const title = page.type === 'article' ? `${page.title} | ${page.siteName || SITE_NAME}` : page.title;
   return clean.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`)
     .replace(/<html\b([^>]*)>/i, (_, attributes) => `<html${attributes.replace(/\s(?:lang|dir)="[^"]*"/gi, '')} lang="${page.language || 'en'}" dir="${['ar', 'ur', 'fa', 'ks', 'he'].includes(page.language) ? 'rtl' : 'ltr'}">`)
@@ -149,11 +194,19 @@ async function generateSharePages(options = {}) {
   }
 
   const pages = [];
+  const sitemapMain = [];
+  const sitemapScripturesEn = [];
+  const sitemapScripturesBooks = [];
   const writePage = (route, html) => {
     const file = path.join(output, route, 'index.html');
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, html);
     pages.push(route);
+  };
+  const isoDay = value => {
+    if (!value) return undefined;
+    const d = new Date(value);
+    return Number.isNaN(d.getTime()) ? undefined : d.toISOString().slice(0, 10);
   };
   // The content build emits localized assets only after its release gate passes.
   // Configuring a locale alone must not publish share pages or hreflang links.
@@ -185,14 +238,46 @@ async function generateSharePages(options = {}) {
       if (!entry) throw new Error(`Missing ${language} share translation: ${source.slug}`);
       const canonical = canonicalRoute(source);
       const route = routeFor(language, canonical);
+      const alternates = languages.filter(code => variants.get(code).some(variant => variant.kind === source.kind && variant.slug === source.slug))
+        .map(code => ({ language: code, url: absolute(routeFor(code, canonical)) }));
+      const image = await imageFor(entry);
+      const pageUrl = absolute(route);
       const html = renderHtml(template, {
         title: entry.title, description: entry.excerpt, type: 'article', language, siteName,
-        url: absolute(route), image: await imageFor(entry),
+        url: pageUrl, image,
         publishedAt: source.publishedAt, updatedAt: source.updatedAt,
-        alternates: languages.filter(code => variants.get(code).some(variant => variant.kind === source.kind && variant.slug === source.slug))
-          .map(code => ({ language: code, url: absolute(routeFor(code, canonical)) })),
+        alternates,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': entry.kind === 'blogs' ? 'BlogPosting' : 'Article',
+              headline: entry.title,
+              description: entry.excerpt,
+              inLanguage: language,
+              image: [image.url],
+              datePublished: source.publishedAt ? new Date(source.publishedAt).toISOString() : undefined,
+              dateModified: source.updatedAt ? new Date(source.updatedAt).toISOString() : (source.publishedAt ? new Date(source.publishedAt).toISOString() : undefined),
+              mainEntityOfPage: pageUrl,
+              publisher: { '@type': 'Organization', name: siteName },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: siteName, item: absolute(routeFor(language, '')) },
+                { '@type': 'ListItem', position: 2, name: entry.title, item: pageUrl },
+              ],
+            },
+          ],
+        },
       });
       writePage(route, html);
+      sitemapMain.push({
+        loc: pageUrl,
+        lastmod: isoDay(source.updatedAt || source.publishedAt),
+        priority: entry.kind === 'blogs' ? '0.8' : '0.8',
+        alternates: language === 'en' ? alternates : [],
+      });
       // Existing /post links and the legacy /article world-history overview URL.
       if (entry.kind === 'article') {
         writePage(routeFor(language, `post/${entry.slug}`), html);
@@ -219,16 +304,44 @@ async function generateSharePages(options = {}) {
         const image = await imageFor({
           title: name, shareImage: metadata.shareImage, imageAlt: translate(metadata.imageAlt || metadata.name),
         });
-        const writeScripturePage = (canonical, title, excerpt) => {
+        const writeScripturePage = (canonical, title, excerpt, isBookRoot = false) => {
           const route = routeFor(language, canonical);
+          const pageUrl = absolute(route);
+          const alternates = languages.map(code => ({ language: code, url: absolute(routeFor(code, canonical)) }));
           writePage(route, renderHtml(template, {
             title, description: excerpt, type: 'website', language, siteName, image,
-            url: absolute(route),
-            alternates: languages.map(code => ({ language: code, url: absolute(routeFor(code, canonical)) })),
+            url: pageUrl,
+            alternates,
+            jsonLd: {
+              '@context': 'https://schema.org',
+              '@graph': [
+                {
+                  '@type': isBookRoot ? 'Book' : 'WebPage',
+                  name: title,
+                  description: excerpt,
+                  url: pageUrl,
+                  inLanguage: language,
+                  image: image.url,
+                },
+                {
+                  '@type': 'BreadcrumbList',
+                  itemListElement: [
+                    { '@type': 'ListItem', position: 1, name: siteName, item: absolute(routeFor(language, '')) },
+                    { '@type': 'ListItem', position: 2, name: translate('Scriptures'), item: absolute(routeFor(language, 'scriptures')) },
+                    { '@type': 'ListItem', position: 3, name: title, item: pageUrl },
+                  ],
+                },
+              ],
+            },
           }));
+          if (language === 'en') {
+            sitemapScripturesEn.push({ loc: pageUrl, priority: isBookRoot ? '0.8' : '0.6' });
+          } else if (isBookRoot) {
+            sitemapScripturesBooks.push({ loc: pageUrl, priority: '0.7' });
+          }
           scripturePages++;
         };
-        writeScripturePage(`scriptures/${book.slug}`, name, description);
+        writeScripturePage(`scriptures/${book.slug}`, name, description, true);
         const available = language === 'en'
           ? (book.englishCommentaryChapters ?? book.commentaryChapters) : book.commentaryChapters;
         for (const chapter of book.chapters) {
@@ -246,14 +359,138 @@ async function generateSharePages(options = {}) {
       }
     }
   }
+  // Hub, section, book-review, and Learn Sanskrit static SEO pages (English).
+  const enSiteImage = { ...defaultImage, alt: SITE_NAME };
+  const hubs = [
+    ['blogs', 'Blogs', 'Long-form essays and visual investigations exploring evidence, timelines, and debates across Indian history.'],
+    ['books', 'Books', 'Curated reading recommendations spanning ancient, medieval, colonial, and modern Indian history.'],
+    ['book-reviews', 'Book Reviews', 'In-depth reviews and notes on essential books about Indian history, civilization, and historiography.'],
+    ['scriptures', 'Indian Scriptures', 'Read Sanskrit and classic Indian texts in Devanagari and IAST transliteration with chapter navigation and search.'],
+    ['learn-sanskrit', 'Learn Sanskrit', 'Structured Sanskrit lessons with Devanagari reading, grammar, vocabulary, and interactive practice.'],
+  ];
+  for (const [route, title, description] of hubs) {
+    const pageUrl = absolute(route);
+    writePage(route, renderHtml(template, {
+      title: `${title} | ${SITE_NAME}`, description, type: 'website', language: 'en', siteName: SITE_NAME,
+      url: pageUrl, image: enSiteImage,
+      jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: pageUrl, inLanguage: 'en' },
+    }));
+    sitemapMain.push({ loc: pageUrl, priority: '0.8' });
+  }
+  const sections = historySections(root);
+  for (const [kind, list] of [['period', sections.periods], ['polity', sections.polities], ['theme', sections.themes], ['personality', sections.personalities]]) {
+    for (const item of list) {
+      if (!item?.slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug)) continue;
+      const route = `${kind}/${item.slug}`;
+      const pageUrl = absolute(route);
+      const description = item.description || item.shortDescription || HOME_DESCRIPTION;
+      const image = item.slug === 'journey-of-india' && fs.existsSync(path.join(output, 'assets/media/images/india-geo-tibet-himalaya-plain-modis.jpg'))
+        ? await imageFor({ title: item.name, shareImage: '/assets/media/images/india-geo-tibet-himalaya-plain-modis.jpg', imageAlt: 'NASA MODIS satellite view of the Tibetan Plateau, Himalayas, and Indo-Gangetic Plain.' })
+        : enSiteImage;
+      writePage(route, renderHtml(template, {
+        title: `${item.name} | ${SITE_NAME}`, description, type: 'website', language: 'en', siteName: SITE_NAME,
+        url: pageUrl, image,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            { '@type': 'CollectionPage', name: item.name, description, url: pageUrl, inLanguage: 'en', image: image.url },
+            { '@type': 'BreadcrumbList', itemListElement: [
+              { '@type': 'ListItem', position: 1, name: SITE_NAME, item: site.href },
+              { '@type': 'ListItem', position: 2, name: item.name, item: pageUrl },
+            ] },
+          ],
+        },
+      }));
+      sitemapMain.push({ loc: pageUrl, priority: kind === 'period' ? '0.8' : '0.7' });
+    }
+  }
+  if (fs.existsSync(path.join(generated, 'book-reviews.json'))) {
+    const reviewsData = readJson('book-reviews.json');
+    const reviews = Array.isArray(reviewsData) ? reviewsData : (reviewsData.reviews || []);
+    for (const review of reviews) {
+      if (!review?.slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(review.slug)) continue;
+      const route = `book-reviews/${review.slug}`;
+      const pageUrl = absolute(route);
+      const description = review.excerpt || review.summary || `${review.title} review on ${SITE_NAME}.`;
+      writePage(route, renderHtml(template, {
+        title: review.title || review.slug, description, type: 'article', language: 'en', siteName: SITE_NAME,
+        url: pageUrl, image: enSiteImage, publishedAt: review.publishedAt, updatedAt: review.updatedAt,
+        jsonLd: { '@context': 'https://schema.org', '@type': 'Review', name: review.title, description, url: pageUrl, inLanguage: 'en' },
+      }));
+      sitemapMain.push({ loc: pageUrl, lastmod: isoDay(review.updatedAt || review.publishedAt), priority: '0.7' });
+    }
+  }
+  if (fs.existsSync(path.join(generated, 'learn-sanskrit.json'))) {
+    const course = readJson('learn-sanskrit.json');
+    for (const mod of course.modules || []) {
+      for (const lesson of mod.lessons || []) {
+        if (!lesson?.slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(lesson.slug)) continue;
+        const route = `learn-sanskrit/${lesson.slug}`;
+        const pageUrl = absolute(route);
+        const description = lesson.summary || lesson.excerpt || `${lesson.title} — Learn Sanskrit on ${SITE_NAME}.`;
+        writePage(route, renderHtml(template, {
+          title: `${lesson.title} | Learn Sanskrit`, description, type: 'website', language: 'en', siteName: SITE_NAME,
+          url: pageUrl, image: enSiteImage,
+          jsonLd: { '@context': 'https://schema.org', '@type': 'LearningResource', name: lesson.title, description, url: pageUrl, inLanguage: 'en' },
+        }));
+        sitemapMain.push({ loc: pageUrl, priority: '0.7' });
+      }
+    }
+  }
+
+  sitemapMain.unshift({ loc: site.href, priority: '1.0' });
+  const writeUrlSet = (fileName, items) => {
+    const body = items.map(item => {
+      const lines = [`    <loc>${escapeXml(item.loc)}</loc>`];
+      if (item.lastmod) lines.push(`    <lastmod>${escapeXml(item.lastmod)}</lastmod>`);
+      if (item.priority) lines.push(`    <priority>${escapeXml(item.priority)}</priority>`);
+      for (const alt of item.alternates || []) {
+        lines.push(`    <xhtml:link rel="alternate" hreflang="${escapeXml(alt.language)}" href="${escapeXml(alt.url)}"/>`);
+      }
+      return `  <url>\n${lines.join('\n')}\n  </url>`;
+    }).join('\n');
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${body}\n</urlset>\n`;
+    fs.writeFileSync(path.join(output, fileName), xml);
+  };
+  const sitemaps = [];
+  if (sitemapMain.length) { writeUrlSet('sitemap-main.xml', sitemapMain); sitemaps.push('sitemap-main.xml'); }
+  if (sitemapScripturesEn.length) { writeUrlSet('sitemap-scriptures-en.xml', sitemapScripturesEn); sitemaps.push('sitemap-scriptures-en.xml'); }
+  if (sitemapScripturesBooks.length) { writeUrlSet('sitemap-scriptures-books.xml', sitemapScripturesBooks); sitemaps.push('sitemap-scriptures-books.xml'); }
+  const today = new Date().toISOString().slice(0, 10);
+  const indexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemaps.map(name => `  <sitemap>\n    <loc>${escapeXml(absolute(name))}</loc>\n    <lastmod>${today}</lastmod>\n  </sitemap>`).join('\n')}\n</sitemapindex>\n`;
+  fs.writeFileSync(path.join(output, 'sitemap.xml'), indexXml);
+
   fs.writeFileSync(path.join(output, 'index.html'), renderHtml(template, {
-    title: SITE_NAME, description: SITE_NAME, type: 'website', url: site.href,
+    title: SITE_NAME, description: HOME_DESCRIPTION, type: 'website', url: site.href,
     image: { ...defaultImage, alt: SITE_NAME },
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          name: SITE_NAME,
+          description: HOME_DESCRIPTION,
+          url: site.href,
+          inLanguage: 'en',
+          potentialAction: {
+            '@type': 'SearchAction',
+            target: `${absolute('search')}?q={search_term_string}`,
+            'query-input': 'required name=search_term_string',
+          },
+        },
+        {
+          '@type': 'Organization',
+          name: SITE_NAME,
+          url: site.href,
+          logo: defaultImage.url,
+        },
+      ],
+    },
   }));
-  return { entries: entries.length, languages: languages.length, pages: pages.length, images: imageCache.size + 1, scripturePages };
+  return { entries: entries.length, languages: languages.length, pages: pages.length, images: imageCache.size + 1, scripturePages, sitemaps: sitemaps.length };
 }
 
-module.exports = { scriptureCatalogue, escapeHtml, firstImage, renderHtml, generateSharePages };
+module.exports = { scriptureCatalogue, historySections, escapeHtml, escapeJsonLd, firstImage, renderHtml, generateSharePages };
 if (require.main === module) {
   generateSharePages().then(result => console.log(`Generated share previews: ${result.entries} entries, ${result.languages} languages, ${result.pages} routes, ${result.images} JPEG images`))
     .catch(error => { console.error(error); process.exitCode = 1; });

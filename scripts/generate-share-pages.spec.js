@@ -378,4 +378,35 @@ describe('Build-time social previews', () => {
     expect(fs.existsSync(path.join(output, 'sa/article/two/index.html'))).toBeFalsy();
     expect(fs.existsSync(path.join(output, 'sa/blogs/blog/index.html'))).toBeFalsy();
   });
+
+  it('generates homepage SEO metadata, escaped JSON-LD, hub pages, and valid sitemap index', async () => {
+    content();
+    const result = await generateSharePages({ root, output, languages: ['en'], siteUrl: 'https://example.test/' });
+    expect(result.sitemaps).toBeGreaterThanOrEqual(1);
+    const home = fs.readFileSync(path.join(output, 'index.html'), 'utf8');
+    expect(home).toContain('name="robots" content="index, follow"');
+    expect(home).toContain('Explore Indian history from deep geological time');
+    expect(home).toContain('type="application/ld+json" id="seo-jsonld"');
+    expect(home).toContain('"@type":"WebSite"');
+    expect(home).toContain('"@type":"SearchAction"');
+
+    const article = fs.readFileSync(path.join(output, 'article/one/index.html'), 'utf8');
+    expect(article).toContain('"@type":"Article"');
+    expect(article).toContain('"@type":"BreadcrumbList"');
+    expect(article).not.toContain('<C>');
+    expect((article.match(/name="description"/g) || []).length).toBe(1);
+    expect((article.match(/name="robots"/g) || []).length).toBe(1);
+    expect((article.match(/rel="canonical"/g) || []).length).toBe(1);
+
+    const sitemapIndex = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8');
+    expect(sitemapIndex).toContain('<sitemapindex');
+    expect(sitemapIndex).toContain('https://example.test/sitemap-main.xml');
+
+    const mainSitemap = fs.readFileSync(path.join(output, 'sitemap-main.xml'), 'utf8');
+    expect(mainSitemap).toContain('<loc>https://example.test/</loc>');
+    expect(mainSitemap).toContain('<loc>https://example.test/article/one</loc>');
+    expect(mainSitemap).toContain('<loc>https://example.test/blogs</loc>');
+    expect(mainSitemap).not.toContain('unreleased');
+    expect(mainSitemap).not.toContain('blogs/draft');
+  });
 });

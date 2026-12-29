@@ -111,6 +111,8 @@ export class PeriodsService {
   }
 
   isVisiblePeriod(slug: string): boolean {
+    const period = this.getBySlug(slug);
+    if (!period || (period.englishOnly && this.locale.language !== 'en')) return false;
     return this.devMode.isDevMode() || this.articlesForPeriod(slug).length > 0 || this.blogsForSection('period', slug).length > 0;
   }
 

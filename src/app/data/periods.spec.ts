@@ -12,8 +12,9 @@ import {
 describe('Periods Data and Helpers', () => {
   it('should return all top-level periods', () => {
     const top = getTopLevelPeriods();
-    expect(top.length).toBeGreaterThanOrEqual(7);
+    expect(top.length).toBeGreaterThanOrEqual(8);
     const slugs = top.map(p => p.slug);
+    expect(slugs[0]).toBe('journey-of-india');
     expect(slugs).toContain('prehistory');
     expect(slugs).toContain('indus-valley');
     expect(slugs).toContain('early-historic');
@@ -21,6 +22,21 @@ describe('Periods Data and Helpers', () => {
     expect(slugs).toContain('medieval');
     expect(slugs).toContain('colonial');
     expect(slugs).toContain('modern');
+  });
+
+  it('should define the geological journey period and its sub-periods', () => {
+    const journey = findPeriod('journey-of-india')!;
+    expect(journey).toBeDefined();
+    expect(journey.englishOnly).toBe(true);
+    expect(getSubtreeSlugs(journey)).toEqual([
+      'journey-of-india',
+      'gondwana-breakup',
+      'northward-drift',
+      'eurasian-collision',
+    ]);
+    expect(findParent('gondwana-breakup')?.slug).toBe('journey-of-india');
+    expect(findParent('northward-drift')?.slug).toBe('journey-of-india');
+    expect(findParent('eurasian-collision')?.slug).toBe('journey-of-india');
   });
 
   it('should find periods at root and nested levels by slug', () => {

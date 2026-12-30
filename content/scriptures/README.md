@@ -168,6 +168,8 @@ Shanti Parva 12.44.1–12.71.33 adds 1,282 original English readings, explanatio
 
 Shanti Parva 12.72.1–12.104.58 adds 1,266 original English readings, explanations and sets of individual word meanings. The notes compare 12.79.21 with 14.11.4 and 12.95.26 with 7.88.13. In 12.98 the gaps in the account of Sudeva’s ascent are retained, as are the differing descriptions of the place for offerings in 12.98.49 and 12.98.63. The parallel at 6.3.83–84 supports the reading of fifty warriors at 12.102.20. The advice to Kshemadarshin at 12.104.54 echoes the warning at 5.133.25–26.
 
+Shanti Parva 12.105.1–12.172.25 adds 2,574 original English readings, explanations and sets of individual word meanings. The notes preserve the difference between 12.109.8 and 8.72.38 on Kaushika, mark the gaps in the story of the three fish at 12.137.13–15 and compare Palita’s image of catching elephants in 12.138.112 with Arjuna’s in 12.8.20. The closing group covers the birth of the sword, the debate over the three aims of life and the account of Gautama and the crane Rajadharma. The three lines grouped at 12.164.10 retain their reader ID despite the shift in source numbering.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

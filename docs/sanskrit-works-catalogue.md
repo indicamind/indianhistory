@@ -4,7 +4,7 @@ This planning catalogue has **889 entries**. It overlaps the [179 titles already
 
 ## Work in progress
 
-See the [progress table for all 179 works](scripture-progress.md) for the 30 December 2026 snapshot. Run `node scripts/scripture-progress.js` for the latest counts and next reader IDs. The English columns count published translations, entries with only English summaries, additional translations in review drafts and passages still unwritten. The next English ID includes passages that have only a summary. A draft may repeat the approved opening of a chapter. The report counts that opening only once. Draft counts indicate structural coverage and still require editorial review.
+See the [progress table for all 179 works](scripture-progress.md) for the 31 December 2026 snapshot. Run `node scripts/scripture-progress.js` for the latest counts and next reader IDs. The English columns count published translations, entries with only English summaries, additional translations in review drafts and passages still unwritten. The next English ID includes passages that have only a summary. A draft may repeat the approved opening of a chapter. The report counts that opening only once. Draft counts indicate structural coverage and still require editorial review.
 
 The word columns count passages with original verse-specific meanings, passages still needing that work and entries with no Devanagari words. A shared glossary can supply matches while individual passages await review. Run `npm run reminders -- --check --coverage` on macOS for the reader’s combined coverage.
 
@@ -54,8 +54,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Śalya Parva](/scriptures/mahabharata/1376?lang=en) in English with individual word meanings, 9.1.1–9.66.44. Its 3,595 passages end with [the consecration of Ashvatthaman as commander and the departure of the survivors](/scriptures/mahabharata/1440?lang=en).
 - [x] Complete the [Sauptika Parva](/scriptures/mahabharata/1441?lang=en) in English with individual word meanings, 10.1.1–10.18.26. Its 815 passages end with [Krishna’s account of how Shiva empowered Ashvatthaman](/scriptures/mahabharata/1458?lang=en).
 - [x] Complete the [Strī Parva](/scriptures/mahabharata/1459?lang=en) in English with individual word meanings, 11.1.1–11.27.33. Its 811 passages end with [the rites for Karna and the brothers leaving the Ganges](/scriptures/mahabharata/1485?lang=en).
-- [x] Continue the Mahābhārata through [Śānti Parva 172](/scriptures/mahabharata/1657?lang=en), 12.172.25, in English with individual word meanings.
-- [ ] **Resume at 12.173.1.** Chapter 1658 contains 65 passages.
+- [x] Continue the Mahābhārata through [Śānti Parva 234](/scriptures/mahabharata/1715?lang=en), 12.234.119, in English with individual word meanings.
+- [ ] **Resume at 12.235.1.** Chapter 1716 contains 122 passages.
 - [ ] Continue the original English translation through parvas 12–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
@@ -74,7 +74,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 9. Śalya | 65 | 11 | 9.1.1–9.66.44 |
 | 10. Sauptika | 18 | — | 10.1.1–10.18.26 |
 | 11. Strī | 27 | — | 11.1.1–11.27.33 |
-| 12. Śānti | 370 | 188, 189, 190, 227, 290 | 12.1.1–12.172.25 |
+| 12. Śānti | 370 | 188, 189, 190, 227, 290 | 12.1.1–12.234.119 |
 | 13. Anuśāsana | 274 | — | Pending |
 | 14. Āśvamedhika | 118 | — | Pending |
 | 15. Āśramavāsika | 41 | — | Pending |

@@ -170,6 +170,8 @@ Shanti Parva 12.72.1–12.104.58 adds 1,266 original English readings, explanati
 
 Shanti Parva 12.105.1–12.172.25 adds 2,574 original English readings, explanations and sets of individual word meanings. The notes preserve the difference between 12.109.8 and 8.72.38 on Kaushika, mark the gaps in the story of the three fish at 12.137.13–15 and compare Palita’s image of catching elephants in 12.138.112 with Arjuna’s in 12.8.20. The closing group covers the birth of the sword, the debate over the three aims of life and the account of Gautama and the crane Rajadharma. The three lines grouped at 12.164.10 retain their reader ID despite the shift in source numbering.
 
+Shanti Parva 12.173.1–12.234.119 adds 2,514 original English readings, explanations and sets of individual word meanings. The supplied Sanskrit goes from 12.187 to 12.191 and from 12.226 to 12.228. The notes mark both jumps and keep the source references. They compare 12.202.19 with the Bhagavad Gita at 6.26.59, distinguish reliance at 12.202.8 from doubt at 12.204.33, and relate the man in the well at 12.205.7–29 to the account in 11.5–6 without importing its missing details. Janaka’s question about awareness after death at 12.221.2 has no negative, while 12.222.2 has one. Both readings stand. The chapters end with the encounters of Indra with Prahlada, Bali and Namuchi.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

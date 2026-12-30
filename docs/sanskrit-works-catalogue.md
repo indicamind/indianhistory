@@ -51,8 +51,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Bhīṣma Parva](/scriptures/mahabharata/953?lang=en) in English with individual word meanings, 6.1.1–6.122.44. Its 5,914 passages end with [instructions to feed Brahmins and give them good drinking water](/scriptures/mahabharata/1074?lang=en).
 - [x] Complete the [Droṇa Parva](/scriptures/mahabharata/1075?lang=en) in English with individual word meanings, 7.1.1–7.203.158. Its 10,057 passages end with [Vyasa’s account of Shiva and the rewards of reading or hearing the book](/scriptures/mahabharata/1277?lang=en).
 - [x] Complete the [Karṇa Parva](/scriptures/mahabharata/1278?lang=en) in English with individual word meanings, 8.1.1–8.101.60. Its 4,907 passages end with [the rewards of reading or hearing the account of Arjuna and Karna’s battle](/scriptures/mahabharata/1375?lang=en).
-- [x] Continue the Mahābhārata through [Śalya Parva 7](/scriptures/mahabharata/1382?lang=en), 9.7.44, in English with individual word meanings.
-- [ ] **Resume at 9.8.1.** Chapter 1383 contains 47 passages.
+- [x] Continue the Mahābhārata through [Śalya Parva 30](/scriptures/mahabharata/1404?lang=en), 9.30.69, in English with individual word meanings.
+- [ ] **Resume at 9.31.1.** Chapter 1405 contains 73 passages.
 - [ ] Continue the original English translation through parvas 9–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
@@ -68,7 +68,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 6. Bhīṣma | 122 | — | 6.1.1–6.122.44 |
 | 7. Droṇa | 203 | — | 7.1.1–7.203.158 |
 | 8. Karṇa | 98 | 45, 78, 99 | 8.1.1–8.101.60 |
-| 9. Śalya | 65 | 11 | 9.1.1–9.7.44 |
+| 9. Śalya | 65 | 11 | 9.1.1–9.30.69 |
 | 10. Sauptika | 18 | — | Pending |
 | 11. Strī | 27 | — | Pending |
 | 12. Śānti | 370 | 188, 189, 190, 227, 290 | Pending |

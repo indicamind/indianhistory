@@ -156,6 +156,8 @@ Karna Parva 8.83.1–8.101.60 and Shalya Parva 9.1.1–9.7.44 add 1,297 original
 
 Shalya Parva 9.8.1–9.30.69 adds 1,256 original English readings, explanations and sets of individual word meanings. The supplied chapters go from 9.10 to 9.12. The English follows the two accounts of Bhima losing his horses in 9.10, the fall of Shalya, the deaths of Uluka and Shakuni, and Duryodhana’s retreat to the lake. The notes compare Sahadeva’s killing of Uluka at 9.27.31 with Nakula’s vow at 2.99.43–46.
 
+Shalya Parva 9.31.1–9.56.48 adds 1,358 original English readings, explanations and sets of individual word meanings. These chapters include the challenge at the lake and Balarama’s pilgrimage along the Sarasvati. The notes on Agni’s disappearance at 9.48 compare Bhrigu’s curse at 1.6.14 and Brahma’s reply at 1.7.22.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

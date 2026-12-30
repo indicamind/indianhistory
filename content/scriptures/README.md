@@ -118,6 +118,8 @@ Udyoga Parva 5.42.1–5.80.10 preserves the broken close of 5.44.8, the repeated
 
 Udyoga Parva 5.81.1–5.124.62 follows Krishna’s embassy through his appeal to Duryodhana. The notes distinguish the serpent kings and their varying head counts in 5.103, the change of speaker at 5.104.24 and the broken lines in Suparna’s northern itinerary at 5.111.17–19. Madhavi’s four sons and the fall of Yayati in 5.121–123 can be compared with 1.82–87. The two calls to ascend at 5.121.28 and 5.122.18 differ by one word.
 
+Udyoga Parva 5.125.1–5.160.125 adds 1,344 English readings, explanations and sets of individual word meanings. The list at 5.128.27 names Somadatta twice. At 5.151.56–57 the short line and the resumption of source numbering at 59 are preserved. The deployment figures and the names of the units at 5.155.22–29 follow this account even where they differ from 1.2.19–21. The two versions of Duryodhana’s message give different details. The notes at 5.160.94–104 compare the Sanskrit in 5.161 without replacing the damaged forms.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

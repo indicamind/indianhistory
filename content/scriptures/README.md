@@ -92,6 +92,8 @@ In Aranyaka Parva 28 the source breaks off at 3.28.15 and repeats a pair of line
 
 The question and reply at 3.67.9–11 and 3.68.8–12 return in a different form at 3.72.18–20 and 3.72.25–29. The English keeps the changes in the woman’s words and Bahuka’s reply. The repeated line about food for Rituparna at 3.73.10 and the short account of Harishchandra after the story of Nala at 3.77.24–42 follow the supplied text.
 
+In 3.81 the source numbering goes from 168 to 170 at reader entry 3.81.169. At 3.107.46 the source numbering restarts at 1 with a second account of the deaths of Sagara’s sons. Keep both accounts. Within the second sequence the numbering goes from 15 to 17 at 3.107.61. The final line of 3.107.69 repeats the second half of 3.107.23.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

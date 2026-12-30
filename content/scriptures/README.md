@@ -114,6 +114,8 @@ Virata Parva 4.58.1–4.78.54 completes all 3,499 passages of the fourth book. T
 
 Udyoga Parva 5.10.1–5.41.12 follows Indra’s return, Sanjaya’s embassy and Vidura’s counsel to the appearance of Sanatsujata. The line at 5.16.33 stops in mid-speech and the source continues with number 35. The notes retain the incomplete thought at 5.29.26, the out-of-sequence 69 at reader 5.36.58, the half-verse breaks in 5.38.20–29, the gap in 5.39.76 and the unusual form of Sanatsujata’s name at 5.41.2. Reader and source references are preserved.
 
+Udyoga Parva 5.42.1–5.80.10 preserves the broken close of 5.44.8, the repeated refrain in 5.46, the differing descriptions of Bhima’s mace at 5.51.8 and 28, and Duryodhana’s own estimate of his advantage at 5.55.66–67. Yudhishthira names four villages and leaves the fifth open in 5.71.23. Krishna’s account of Bhishma’s reckoning at 5.78.19–20 refers back to 4.52.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

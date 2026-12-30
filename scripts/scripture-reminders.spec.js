@@ -30,7 +30,7 @@ describe('Scripture Reminders', () => {
   });
 
   it('covers each source form in the completed books and excerpts', () => {
-    const excerpts = {'mahabharata':17362, 'rigveda-samhita':629, 'panchatantra':79, 'raghuvamsa':170, 'ramcharitmanas':30, 'taittiriya-upanishad':42};
+    const excerpts = {'mahabharata':18682, 'rigveda-samhita':629, 'panchatantra':79, 'raghuvamsa':170, 'ramcharitmanas':30, 'taittiriya-upanishad':42};
     const books = ['bhagavad-gita','valmiki-ramayana','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',

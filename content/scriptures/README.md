@@ -90,6 +90,8 @@ Aranyaka Parva preserves the bracketed material and repeated names in the solar 
 
 In Aranyaka Parva 28 the source breaks off at 3.28.15 and repeats a pair of lines in 3.28.17. At 3.37.8 it groups what appear to be two units before number 10. At 3.40.25 a clause about Shiva touching Arjuna breaks off before a command that occurs again at 3.40.26. These divisions and repetitions remain in place, with the alternatives explained beside the Sanskrit.
 
+The question and reply at 3.67.9–11 and 3.68.8–12 return in a different form at 3.72.18–20 and 3.72.25–29. The English keeps the changes in the woman’s words and Bahuka’s reply. The repeated line about food for Rituparna at 3.73.10 and the short account of Harishchandra after the story of Nala at 3.77.24–42 follow the supplied text.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

@@ -172,6 +172,8 @@ Shanti Parva 12.105.1–12.172.25 adds 2,574 original English readings, explanat
 
 Shanti Parva 12.173.1–12.234.119 adds 2,514 original English readings, explanations and sets of individual word meanings. The supplied Sanskrit goes from 12.187 to 12.191 and from 12.226 to 12.228. The notes mark both jumps and keep the source references. They compare 12.202.19 with the Bhagavad Gita at 6.26.59, distinguish reliance at 12.202.8 from doubt at 12.204.33, and relate the man in the well at 12.205.7–29 to the account in 11.5–6 without importing its missing details. Janaka’s question about awareness after death at 12.221.2 has no negative, while 12.222.2 has one. Both readings stand. The chapters end with the encounters of Indra with Prahlada, Bali and Namuchi.
 
+Shanti Parva 12.235.1–12.304.47 adds 2,529 original English readings, explanations and sets of individual word meanings. The notes retain the gap after the speaker at 12.257.1, the conflicting totals at 12.261.12 and the jump from 12.289 to 12.291. The account of Death at 12.263–264 is compared with 7.53–54, including the difference between bringing desire and anger together and casting them aside. Both the spirits in the water and the voice in the sky direct Jajali to Tuladhara at 12.267.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

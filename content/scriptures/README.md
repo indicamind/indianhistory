@@ -94,6 +94,8 @@ The question and reply at 3.67.9–11 and 3.68.8–12 return in a different form
 
 In 3.81 the source numbering goes from 168 to 170 at reader entry 3.81.169. At 3.107.46 the source numbering restarts at 1 with a second account of the deaths of Sagara’s sons. Keep both accounts. Within the second sequence the numbering goes from 15 to 17 at 3.107.61. The final line of 3.107.69 repeats the second half of 3.107.23.
 
+The descent of Ganga at 3.108–109 follows the second account of Sagara’s sons. The English marks the gap in Markandeya’s request at 3.130.27 and the fragment at 3.134.5. It keeps both ages given for Ashtavakra at 3.134.18 and 3.135.17. The reference to the path at 3.143.27 is uncertain. The apparent denial of both death and birth in 3.144.36 stands alongside the increase in living creatures in the next two verses.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

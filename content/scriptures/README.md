@@ -104,6 +104,8 @@ The 1,292 readings at 3.212.1–3.249.17 retain the bracketed counts in 3.212.8,
 
 In 3.250.1–3.284.54, the opening bracket in 3.254.16 and the two accounts of earlier patrons of the Vaishnava sacrifice in 3.256.20 and 3.258.6 are preserved. The speaker heading for Draupadi remains at the end of 3.268.23. The repetitions across 3.273.72–73 and 3.276.1–2 and the interrupted question in 3.281.20 follow the supplied boundaries. The story of Rama here follows Markandeya’s telling. It names Prabhavati in the cave at 3.283.41 and includes the damaged description of the jewel at 3.283.68. The notes distinguish these readings from conjectures.
 
+The complete Aranyaka Parva (3.1.1–3.315.29) contains 12,209 original English readings with notes and passage-specific word meanings. Its final section, 3.285.1–3.315.29, follows Markandeya’s telling of Rama’s return, Savitri’s recovery of Satyavan, Karna’s gift to Indra and the Yaksha’s questions. In this telling Lakshmana kills Kumbhakarna (3.288.19) and Sita calls on the gods to witness her fidelity (3.292). The notes preserve the names Manavi and Malavi for Savitri’s mother, the repeated attribution at 3.308.22, the identical statements at 3.314.83–84 and the affirmative wording at 3.314.113. The reading of the damaged word for years at 3.315.28 is marked as uncertain.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

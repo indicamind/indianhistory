@@ -148,6 +148,8 @@ Drona Parva 7.184.1–7.203.158 adds 1,365 original English readings with explan
 
 Karna Parva 8.1.1–8.27.47 adds 1,353 original English readings with explanations and individual word meanings. Both invocations at 8.1.1 and 8.1.39, the repeated lines at 8.7.22, and the gaps at 8.13.9 and 8.23.72 are retained. Compare 8.24.25 with 7.203.65 for the different assignments of the gold and silver cities.
 
+Karna Parva 8.28.1–8.52.68 adds 1,336 original English readings with explanations and individual word meanings. The source proceeds from 8.44 to 8.46 without a separate chapter 8.45. The notes compare the repeated agreement at 8.23.70–71 and 8.29.29–30, and flag the unspecified count at 8.48.49 and the broken numeral at 8.50.21. In 8.51 the source jumps from 110 to 112. Reader entries 111–123 correspond to source numbers 112–124.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

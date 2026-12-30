@@ -164,6 +164,8 @@ Sauptika Parva 10.14.1–10.18.26, Stri Parva 11.1.1–11.27.33 and Shanti Parva
 
 Shanti Parva 12.12.1–12.43.16 adds 1,290 original English readings, explanations and sets of word meanings. The notes compare the accounts of the kings in 12.28 with their parallels in Book 7, including the differing numbers of cattle in 12.28.127 and 7.67.17.
 
+Shanti Parva 12.44.1–12.71.33 adds 1,282 original English readings, explanations and sets of individual word meanings. The notes retain the two salutations under 12.46.97, the gap in 12.56.20 and the uncertain second item paid to Manu in 12.66.23. At 12.67.25 the reader can compare the king’s protection with the power of punishment in 12.15.39.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

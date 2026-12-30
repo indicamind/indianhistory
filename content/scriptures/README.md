@@ -102,6 +102,8 @@ The source passes from 13 to 15 at reader entry 3.184.14. It marks two gaps in 3
 
 The 1,292 readings at 3.212.1–3.249.17 retain the bracketed counts in 3.212.8, the repetition at 3.213.42 and the unclear list of fires at 3.217.29. The notes mark broken passages in the Skanda narrative, including 3.223.18 and 3.228.51–54, and the two accounts of the Krittikas at 3.229.36–39. The repeated fragment at 3.234.38–39 and the closing repetition of 3.247.15 in 3.248.14 remain with their respective entries. In the cattle expedition, 3.243.13 repeats Durmukha and 3.247.16 is uncertain about the net and the action of the captives.
 
+In 3.250.1–3.284.54, the opening bracket in 3.254.16 and the two accounts of earlier patrons of the Vaishnava sacrifice in 3.256.20 and 3.258.6 are preserved. The speaker heading for Draupadi remains at the end of 3.268.23. The repetitions across 3.273.72–73 and 3.276.1–2 and the interrupted question in 3.281.20 follow the supplied boundaries. The story of Rama here follows Markandeya’s telling. It names Prabhavati in the cave at 3.283.41 and includes the damaged description of the jewel at 3.283.68. The notes distinguish these readings from conjectures.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

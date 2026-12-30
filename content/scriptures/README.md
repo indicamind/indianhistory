@@ -96,6 +96,8 @@ In 3.81 the source numbering goes from 168 to 170 at reader entry 3.81.169. At 3
 
 The descent of Ganga at 3.108–109 follows the second account of Sagara’s sons. The English marks the gap in Markandeya’s request at 3.130.27 and the fragment at 3.134.5. It keeps both ages given for Ashtavakra at 3.134.18 and 3.135.17. The reference to the path at 3.143.27 is uncertain. The apparent denial of both death and birth in 3.144.36 stands alongside the increase in living creatures in the next two verses.
 
+The source gives number 20 at reader entry 3.152.30 and skips number 79 in 3.161, where reader entry 3.161.79 carries number 80. The accounts of the fall in Arjuna’s fight with Shiva at 3.39.63 and 3.168.40 differ. The weapon’s name and description repeat in 3.175.49–50. The heading for Arjuna’s reply comes at the end of 3.175.69. In 3.182.6 the serpent repeats the first half of Yudhishthira’s appeal from 3.182.5.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

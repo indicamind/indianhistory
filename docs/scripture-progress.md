@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 30 December 2026 through all seven books of the Taittiriya Samhita, all three books of the Taittiriya Brahmana, all 40 chapters of the Shukla Yajurveda Samhita, all seven reader chapters of the Taittiriya Aranyaka, all three versions of the Maitrayani Upanishad, both chapters of the Gopatha Brahmana, all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, all seven books of the Valmiki Ramayana, Mahabharata 3.149.34 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 30 December 2026 through all seven books of the Taittiriya Samhita, all three books of the Taittiriya Brahmana, all 40 chapters of the Shukla Yajurveda Samhita, all seven reader chapters of the Taittiriya Aranyaka, all three versions of the Maitrayani Upanishad, both chapters of the Gopatha Brahmana, all 30 chapters of the Kaushitaki Brahmana, all eight chapters of the Aitareya Brahmana, all 25 chapters of the Panchavimsha Brahmana, all twelve chapters of the Samaveda Samhita, Aitareya Aranyaka, Shadvimsha Brahmana, Samavidhana Brahmana, Shatapatha Brahmana Book 14, Kathaka Samhita section 40, Maitrayani Samhita Book 4, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, all seven books of the Valmiki Ramayana, Mahabharata 3.182.38 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
-| English readings | 356,418 | 111,666 | 244,752 | 31.33% |
-| Passage-specific word meanings | 354,933 | 96,557 | 258,376 | 27.20% |
+| English readings | 356,418 | 112,958 | 243,460 | 31.69% |
+| Passage-specific word meanings | 354,933 | 97,849 | 257,084 | 27.57% |
 
-The two readers share 2,260,066 individual meanings for 1,643,599 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,217 passages. Those passages still need a review of each word in context.
+The two readers share 2,278,740 individual meanings for 1,654,662 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,217 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (18)
 
@@ -24,7 +24,7 @@ The two readers share 2,260,066 individual meanings for 1,643,599 written forms.
 | Kalika Purana | 8,660 | 0 | 8,660 | 0 | 8,660 | 0 | 1.1 | 1.1 |
 | Kalki Purana | 9,546 | 0 | 9,546 | 0 | 9,530 | 16 | 1.1 | 1.1 |
 | Kurma Purana | 6,038 | 0 | 6,038 | 0 | 6,038 | 0 | 1.1 | 1.1 |
-| Mahabharata | 96,304 | 21,312 | 74,992 | 21,312 | 74,992 | 0 | 3.150.1 | 3.150.1 |
+| Mahabharata | 96,304 | 22,604 | 73,700 | 22,604 | 73,700 | 0 | 3.183.1 | 3.183.1 |
 | Markandeya Purana | 7,735 | 0 | 7,735 | 0 | 7,703 | 32 | 1.1 | 1.1 |
 | Matsya Purana | 12,367 | 0 | 12,367 | 0 | 12,366 | 1 | 1.1 | 1.1 |
 | Narada Purana | 20,949 | 0 | 20,949 | 0 | 20,944 | 5 | 1.1 | 1.1 |

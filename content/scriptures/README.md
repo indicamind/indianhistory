@@ -160,6 +160,8 @@ Shalya Parva 9.31.1–9.56.48 adds 1,358 original English readings, explanations
 
 Shalya Parva 9.57.1–9.66.44 and Sauptika Parva 10.1.1–10.13.21 add 1,243 original English readings, explanations and sets of individual word meanings. The closing duel, the night attack and the pursuit of Ashvatthaman include the bracketed and damaged readings of this Sanskrit text. The note at 10.8.93 distinguishes the hundred moons on Ashvatthaman’s shield from the thousand at 10.8.59.
 
+Sauptika Parva 10.14.1–10.18.26, Stri Parva 11.1.1–11.27.33 and Shanti Parva 12.1.1–12.11.28 add 1,281 original English readings, explanations and sets of individual word meanings. Both runs of 18 verses at 11.21 and 11.22 are preserved. The note at 12.1.23 compares the account of Karna’s abandonment with the route of the chest in 3.309.8 and 3.309.26–27.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

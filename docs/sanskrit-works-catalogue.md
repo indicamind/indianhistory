@@ -4,7 +4,7 @@ This planning catalogue has **889 entries**. It overlaps the [179 titles already
 
 ## Work in progress
 
-See the [progress table for all 179 works](scripture-progress.md) for the 29 December 2026 snapshot. Run `node scripts/scripture-progress.js` for the latest counts and next reader IDs. The English columns count published translations, entries with only English summaries, additional translations in review drafts and passages still unwritten. The next English ID includes passages that have only a summary. A draft may repeat the approved opening of a chapter. The report counts that opening only once. Draft counts indicate structural coverage and still require editorial review.
+See the [progress table for all 179 works](scripture-progress.md) for the 30 December 2026 snapshot. Run `node scripts/scripture-progress.js` for the latest counts and next reader IDs. The English columns count published translations, entries with only English summaries, additional translations in review drafts and passages still unwritten. The next English ID includes passages that have only a summary. A draft may repeat the approved opening of a chapter. The report counts that opening only once. Draft counts indicate structural coverage and still require editorial review.
 
 The word columns count passages with original verse-specific meanings, passages still needing that work and entries with no Devanagari words. A shared glossary can supply matches while individual passages await review. Run `npm run reminders -- --check --coverage` on macOS for the reader’s combined coverage.
 
@@ -48,10 +48,12 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Āraṇyaka Parva](/scriptures/mahabharata/364?lang=en) in English with individual word meanings, 3.1.1–3.315.29. Its 12,209 passages end with [the Pandavas preparing for their year in disguise](/scriptures/mahabharata/678?lang=en).
 - [x] Complete the [Virāṭa Parva](/scriptures/mahabharata/679?lang=en) in English with individual word meanings, 4.1.1–4.78.54. Its 3,499 passages end with [the marriage of Uttara and Abhimanyu](/scriptures/mahabharata/756?lang=en).
 - [x] Complete the [Udyoga Parva](/scriptures/mahabharata/757?lang=en) in English with individual word meanings, 5.1.1–5.196.35. Its 6,709 passages end with [the march of Yudhishthira’s forces](/scriptures/mahabharata/952?lang=en).
-- [ ] **Resume at 6.1.1.** Chapter 953 contains 34 passages.
+- [x] Continue the Mahābhārata through [Bhīṣma Parva 42](/scriptures/mahabharata/994?lang=en), 6.42.78, in English with individual word meanings.
+- [ ] **Resume at 6.43.1.** Chapter 995 contains 111 passages.
 - [ ] Continue the original English translation through parvas 6–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
-- [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
+- [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
+- [ ] Check the edition boundaries and cross-link the Harivaṃśa supplement.
 
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
@@ -60,7 +62,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 3. Āraṇyaka | 315 | — | 3.1.1–3.315.29 |
 | 4. Virāṭa | 78 | — | 4.1.1–4.78.54 |
 | 5. Udyoga | 196 | — | 5.1.1–5.196.35 |
-| 6. Bhīṣma | 122 | — | Pending |
+| 6. Bhīṣma | 122 | — | 6.1.1–6.42.78 |
 | 7. Droṇa | 203 | — | Pending |
 | 8. Karṇa | 98 | 45, 78, 99 | Pending |
 | 9. Śalya | 65 | 11 | Pending |
@@ -73,6 +75,31 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 16. Mausala | 9 | — | Pending |
 | 17. Mahāprasthānika | 3 | — | Pending |
 | 18. Svargārohaṇa | 6 | — | Pending |
+
+#### Bhagavad Gita in the two readers
+
+All 701 numbered passages correspond in order. The last number of a verse stays the same in both editions. For example, Arjuna’s question at Gita 13.1 is Mahābhārata 6.37.1, reader entry 989.1. The Sanskrit wording sometimes differs. Each reader keeps its own source text.
+
+| Standalone Gita | Bhīṣma Parva | Epic reader chapter |
+| --- | --- | ---: |
+| [1.1–1.47](/scriptures/bhagavad-gita/1?lang=en) | [6.25.1–6.25.47](/scriptures/mahabharata/977?lang=en) | 977 |
+| [2.1–2.72](/scriptures/bhagavad-gita/2?lang=en) | [6.26.1–6.26.72](/scriptures/mahabharata/978?lang=en) | 978 |
+| [3.1–3.43](/scriptures/bhagavad-gita/3?lang=en) | [6.27.1–6.27.43](/scriptures/mahabharata/979?lang=en) | 979 |
+| [4.1–4.42](/scriptures/bhagavad-gita/4?lang=en) | [6.28.1–6.28.42](/scriptures/mahabharata/980?lang=en) | 980 |
+| [5.1–5.29](/scriptures/bhagavad-gita/5?lang=en) | [6.29.1–6.29.29](/scriptures/mahabharata/981?lang=en) | 981 |
+| [6.1–6.47](/scriptures/bhagavad-gita/6?lang=en) | [6.30.1–6.30.47](/scriptures/mahabharata/982?lang=en) | 982 |
+| [7.1–7.30](/scriptures/bhagavad-gita/7?lang=en) | [6.31.1–6.31.30](/scriptures/mahabharata/983?lang=en) | 983 |
+| [8.1–8.28](/scriptures/bhagavad-gita/8?lang=en) | [6.32.1–6.32.28](/scriptures/mahabharata/984?lang=en) | 984 |
+| [9.1–9.34](/scriptures/bhagavad-gita/9?lang=en) | [6.33.1–6.33.34](/scriptures/mahabharata/985?lang=en) | 985 |
+| [10.1–10.42](/scriptures/bhagavad-gita/10?lang=en) | [6.34.1–6.34.42](/scriptures/mahabharata/986?lang=en) | 986 |
+| [11.1–11.55](/scriptures/bhagavad-gita/11?lang=en) | [6.35.1–6.35.55](/scriptures/mahabharata/987?lang=en) | 987 |
+| [12.1–12.20](/scriptures/bhagavad-gita/12?lang=en) | [6.36.1–6.36.20](/scriptures/mahabharata/988?lang=en) | 988 |
+| [13.1–13.35](/scriptures/bhagavad-gita/13?lang=en) | [6.37.1–6.37.35](/scriptures/mahabharata/989?lang=en) | 989 |
+| [14.1–14.27](/scriptures/bhagavad-gita/14?lang=en) | [6.38.1–6.38.27](/scriptures/mahabharata/990?lang=en) | 990 |
+| [15.1–15.20](/scriptures/bhagavad-gita/15?lang=en) | [6.39.1–6.39.20](/scriptures/mahabharata/991?lang=en) | 991 |
+| [16.1–16.24](/scriptures/bhagavad-gita/16?lang=en) | [6.40.1–6.40.24](/scriptures/mahabharata/992?lang=en) | 992 |
+| [17.1–17.28](/scriptures/bhagavad-gita/17?lang=en) | [6.41.1–6.41.28](/scriptures/mahabharata/993?lang=en) | 993 |
+| [18.1–18.78](/scriptures/bhagavad-gita/18?lang=en) | [6.42.1–6.42.78](/scriptures/mahabharata/994?lang=en) | 994 |
 
 <details>
 <summary>Ādi Parva readings to check against a second Sanskrit witness</summary>

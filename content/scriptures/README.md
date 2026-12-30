@@ -158,6 +158,8 @@ Shalya Parva 9.8.1–9.30.69 adds 1,256 original English readings, explanations 
 
 Shalya Parva 9.31.1–9.56.48 adds 1,358 original English readings, explanations and sets of individual word meanings. These chapters include the challenge at the lake and Balarama’s pilgrimage along the Sarasvati. The notes on Agni’s disappearance at 9.48 compare Bhrigu’s curse at 1.6.14 and Brahma’s reply at 1.7.22.
 
+Shalya Parva 9.57.1–9.66.44 and Sauptika Parva 10.1.1–10.13.21 add 1,243 original English readings, explanations and sets of individual word meanings. The closing duel, the night attack and the pursuit of Ashvatthaman include the bracketed and damaged readings of this Sanskrit text. The note at 10.8.93 distinguishes the hundred moons on Ashvatthaman’s shield from the thousand at 10.8.59.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

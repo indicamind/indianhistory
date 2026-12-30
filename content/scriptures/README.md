@@ -100,6 +100,8 @@ The source gives number 20 at reader entry 3.152.30 and skips number 79 in 3.161
 
 The source passes from 13 to 15 at reader entry 3.184.14. It marks two gaps in 3.192.24 and breaks off at the king’s challenge in 3.199.10. A separate number, 3.199.14, appears inside 3.202.23. The bracketed opening of 3.204, like the start of 3.203, refers back to Indradyumna in 3.202. The sea of sand is called Ujjalaka in 3.205.16 and Ujjanaka in 3.207.7. The last line of 3.209.51 concerns gifts of clothes. The first part of the word for five in 3.210.63 is followed by the full word at 3.211.2.
 
+The 1,292 readings at 3.212.1–3.249.17 retain the bracketed counts in 3.212.8, the repetition at 3.213.42 and the unclear list of fires at 3.217.29. The notes mark broken passages in the Skanda narrative, including 3.223.18 and 3.228.51–54, and the two accounts of the Krittikas at 3.229.36–39. The repeated fragment at 3.234.38–39 and the closing repetition of 3.247.15 in 3.248.14 remain with their respective entries. In the cattle expedition, 3.243.13 repeats Durmukha and 3.247.16 is uncertain about the net and the action of the captives.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

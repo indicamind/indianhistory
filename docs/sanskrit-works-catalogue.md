@@ -47,8 +47,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Sabhā Parva](/scriptures/mahabharata/261?lang=en) in English with individual word meanings, 2.1.1–2.103.39. Its 4,364 passages end with [Dhritarashtra’s admission to Sanjaya](/scriptures/mahabharata/363?lang=en).
 - [x] Complete the [Āraṇyaka Parva](/scriptures/mahabharata/364?lang=en) in English with individual word meanings, 3.1.1–3.315.29. Its 12,209 passages end with [the Pandavas preparing for their year in disguise](/scriptures/mahabharata/678?lang=en).
 - [x] Complete the [Virāṭa Parva](/scriptures/mahabharata/679?lang=en) in English with individual word meanings, 4.1.1–4.78.54. Its 3,499 passages end with [the marriage of Uttara and Abhimanyu](/scriptures/mahabharata/756?lang=en).
-- [x] Continue the Mahābhārata through [Udyoga Parva 80](/scriptures/mahabharata/836?lang=en), 5.80.10, in English with individual word meanings.
-- [ ] **Resume at 5.81.1.** Chapter 837 contains 49 passages.
+- [x] Continue the Mahābhārata through [Udyoga Parva 124](/scriptures/mahabharata/880?lang=en), 5.124.62, in English with individual word meanings.
+- [ ] **Resume at 5.125.1.** Chapter 881 contains 27 passages.
 - [ ] Continue the original English translation through parvas 5–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
@@ -59,7 +59,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 2. Sabhā | 103 | — | 2.1.1–2.103.39 |
 | 3. Āraṇyaka | 315 | — | 3.1.1–3.315.29 |
 | 4. Virāṭa | 78 | — | 4.1.1–4.78.54 |
-| 5. Udyoga | 196 | — | 5.1.1–5.80.10 |
+| 5. Udyoga | 196 | — | 5.1.1–5.124.62 |
 | 6. Bhīṣma | 122 | — | Pending |
 | 7. Droṇa | 203 | — | Pending |
 | 8. Karṇa | 98 | 45, 78, 99 | Pending |

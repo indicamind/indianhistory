@@ -116,6 +116,8 @@ Udyoga Parva 5.10.1–5.41.12 follows Indra’s return, Sanjaya’s embassy and 
 
 Udyoga Parva 5.42.1–5.80.10 preserves the broken close of 5.44.8, the repeated refrain in 5.46, the differing descriptions of Bhima’s mace at 5.51.8 and 28, and Duryodhana’s own estimate of his advantage at 5.55.66–67. Yudhishthira names four villages and leaves the fifth open in 5.71.23. Krishna’s account of Bhishma’s reckoning at 5.78.19–20 refers back to 4.52.
 
+Udyoga Parva 5.81.1–5.124.62 follows Krishna’s embassy through his appeal to Duryodhana. The notes distinguish the serpent kings and their varying head counts in 5.103, the change of speaker at 5.104.24 and the broken lines in Suparna’s northern itinerary at 5.111.17–19. Madhavi’s four sons and the fall of Yayati in 5.121–123 can be compared with 1.82–87. The two calls to ascend at 5.121.28 and 5.122.18 differ by one word.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

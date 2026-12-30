@@ -48,8 +48,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Āraṇyaka Parva](/scriptures/mahabharata/364?lang=en) in English with individual word meanings, 3.1.1–3.315.29. Its 12,209 passages end with [the Pandavas preparing for their year in disguise](/scriptures/mahabharata/678?lang=en).
 - [x] Complete the [Virāṭa Parva](/scriptures/mahabharata/679?lang=en) in English with individual word meanings, 4.1.1–4.78.54. Its 3,499 passages end with [the marriage of Uttara and Abhimanyu](/scriptures/mahabharata/756?lang=en).
 - [x] Complete the [Udyoga Parva](/scriptures/mahabharata/757?lang=en) in English with individual word meanings, 5.1.1–5.196.35. Its 6,709 passages end with [the march of Yudhishthira’s forces](/scriptures/mahabharata/952?lang=en).
-- [x] Continue the Mahābhārata through [Bhīṣma Parva 42](/scriptures/mahabharata/994?lang=en), 6.42.78, in English with individual word meanings.
-- [ ] **Resume at 6.43.1.** Chapter 995 contains 111 passages.
+- [x] Continue the Mahābhārata through [Bhīṣma Parva 63](/scriptures/mahabharata/1015?lang=en), 6.63.33, in English with individual word meanings.
+- [ ] **Resume at 6.64.1.** Chapter 1016 contains 88 passages.
 - [ ] Continue the original English translation through parvas 6–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
@@ -62,7 +62,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 3. Āraṇyaka | 315 | — | 3.1.1–3.315.29 |
 | 4. Virāṭa | 78 | — | 4.1.1–4.78.54 |
 | 5. Udyoga | 196 | — | 5.1.1–5.196.35 |
-| 6. Bhīṣma | 122 | — | 6.1.1–6.42.78 |
+| 6. Bhīṣma | 122 | — | 6.1.1–6.63.33 |
 | 7. Droṇa | 203 | — | Pending |
 | 8. Karṇa | 98 | 45, 78, 99 | Pending |
 | 9. Śalya | 65 | 11 | Pending |
@@ -79,6 +79,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 #### Bhagavad Gita in the two readers
 
 All 701 numbered passages correspond in order. The last number of a verse stays the same in both editions. For example, Arjuna’s question at Gita 13.1 is Mahābhārata 6.37.1, reader entry 989.1. The Sanskrit wording sometimes differs. Each reader keeps its own source text.
+
+The epic gives a different total just after the dialogue. In [6.43.4–5](/scriptures/mahabharata/995?lang=en#verse-995-4) Vaishampayana assigns 620 verses to Krishna, 57 to Arjuna, 67 to Sanjaya and one to Dhritarashtra. These add up to 745. The table counts the numbered entries in the two texts held here.
 
 | Standalone Gita | Bhīṣma Parva | Epic reader chapter |
 | --- | --- | ---: |

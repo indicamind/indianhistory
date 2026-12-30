@@ -136,6 +136,8 @@ Drona Parva 7.18.1–7.49.41 adds 1,290 original English readings, explanations 
 
 Drona Parva 7.50.1–7.90.37 adds 1,331 original English readings with explanations and individual word meanings. Notes mark the repetition at 7.51.3, the incomplete lines at 7.57.10 and 7.60.14, the gap at 7.69.5 and the difficult wording of Prithu’s answer at 7.69.18–19. Compare the offering at 7.81.2 with 7.79.3–4, Shiva’s renewed gift at 7.81.20–22 with 3.40.8 and 3.40.15, the report of Drona’s fall in 7.85.46 with 7.9.10, and the epithet at 7.90.13 with 1.146.22. The counts at 7.87.18 are uncertain.
 
+Drona Parva 7.91.1–7.113.75 adds 1,297 original English readings with explanations and individual word meanings. Distinguish Shrutayudha at 7.92 and the two warriors called Shrutayus at 7.93. The cross references at 7.94.29–30, the repeated half verses in 7.96.4, the brackets in 7.99.55–57 and 61–62, the two accounts of the transmission of the armour in 7.103.19 and 7.94.69–70 and the variant names and parentage in 7.109.48–88 are retained. Compare the order in 7.84.33 with 7.110.105 and 7.111.10–22, and the comparison with a bird in 7.110.17 and 7.111.25. The name Marana in 7.110.62 may be Sarana as at 2.4.36 and 2.97.16. See Satyaki’s reply to Drona at 7.113.34–37 alongside 7.91.32–36.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

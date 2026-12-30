@@ -55,8 +55,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Sauptika Parva](/scriptures/mahabharata/1441?lang=en) in English with individual word meanings, 10.1.1–10.18.26. Its 815 passages end with [Krishna’s account of how Shiva empowered Ashvatthaman](/scriptures/mahabharata/1458?lang=en).
 - [x] Complete the [Strī Parva](/scriptures/mahabharata/1459?lang=en) in English with individual word meanings, 11.1.1–11.27.33. Its 811 passages end with [the rites for Karna and the brothers leaving the Ganges](/scriptures/mahabharata/1485?lang=en).
 - [x] Complete the [Śānti Parva](/scriptures/mahabharata/1486?lang=en) in English with individual word meanings, 12.1.1–12.375.9. Its 14,796 supplied passages end with [the Brahmin retiring to the forest to live by gleaning](/scriptures/mahabharata/1855?lang=en).
-- [x] Continue the Mahābhārata through [Anuśāsana Parva 48](/scriptures/mahabharata/1903?lang=en), 13.48.179, in English with individual word meanings.
-- [ ] **Resume at 13.49.1.** Chapter 1904 contains 83 passages.
+- [x] Continue the Mahābhārata through [Anuśāsana Parva 117](/scriptures/mahabharata/1972?lang=en), 13.117.24, in English with individual word meanings.
+- [ ] **Resume at 13.118.1.** Chapter 1973 contains 29 passages.
 - [ ] Continue the original English translation through parvas 13–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
@@ -76,7 +76,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 10. Sauptika | 18 | — | 10.1.1–10.18.26 |
 | 11. Strī | 27 | — | 11.1.1–11.27.33 |
 | 12. Śānti | 370 | 188, 189, 190, 227, 290 | 12.1.1–12.375.9 |
-| 13. Anuśāsana | 274 | — | 13.1.1–13.48.179 |
+| 13. Anuśāsana | 274 | — | 13.1.1–13.117.24 |
 | 14. Āśvamedhika | 118 | — | Pending |
 | 15. Āśramavāsika | 41 | — | Pending |
 | 16. Mausala | 9 | — | Pending |

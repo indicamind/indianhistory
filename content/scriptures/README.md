@@ -108,6 +108,8 @@ The complete Aranyaka Parva (3.1.1–3.315.29) contains 12,209 original English 
 
 Virata Parva 4.1.1–4.26.54 covers the choice of disguises, the concealing of the weapons, the hymn to Durga, service in Virata’s household and the death of Kichaka. The opening invocation counts as 4.1.1. The hymn in 4.8 and the list at 4.22.63–66 retain their source brackets. Reader 4.22.110 carries the source number 120, and the final two passages in 4.23 both carry 32. The notes compare the number of Kichakas in 4.21.14–15 with 4.27.60–62 and distinguish the names used in disguise, including Valala and Damagranthi.
 
+Virata Parva 4.27.1–4.57.68 preserves the two totals for Kichaka’s kinsmen (4.27.62, 64), the differing intervals in 4.28.41 and 47 and the return to Susharma’s release in 4.36.21–22. The notes distinguish Prince Uttara and Princess Uttara, explain shifts in the way Brihannala is addressed and compare the account of the hidden bows in 4.40.50 with the earlier concealment. Bhishma’s own calendar figures stand at 4.52.3–5. The end of 4.53.21 repeats a line from 4.52.22. The readings follow the existing passage divisions even where Sanskrit verse endings fall inside them, particularly in chapters 39, 54 and 55.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

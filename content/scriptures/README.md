@@ -150,6 +150,8 @@ Karna Parva 8.1.1–8.27.47 adds 1,353 original English readings with explanatio
 
 Karna Parva 8.28.1–8.52.68 adds 1,336 original English readings with explanations and individual word meanings. The source proceeds from 8.44 to 8.46 without a separate chapter 8.45. The notes compare the repeated agreement at 8.23.70–71 and 8.29.29–30, and flag the unspecified count at 8.48.49 and the broken numeral at 8.50.21. In 8.51 the source jumps from 110 to 112. Reader entries 111–123 correspond to source numbers 112–124.
 
+Karna Parva 8.53.1–8.82.64 adds 1,330 original English readings with explanations and individual word meanings. The notes mark the gaps in 8.62.31–36, 8.62.73 and 8.66.27, the repetition in 8.77.21–22 and the earlier Sanskrit account of Abhimanyu’s last stand in 7.46–48. Reader entries 8.76.26–32 and 8.77.100–129 carry source numbers 27–33 and 101–130 respectively. The source proceeds from 8.77 to 8.79 without a separate chapter 8.78.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

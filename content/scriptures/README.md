@@ -134,6 +134,8 @@ Bhishma Parva 6.116.1–6.122.44 and Drona Parva 7.1.1–7.17.50 add 1,308 origi
 
 Drona Parva 7.18.1–7.49.41 adds 1,290 original English readings, explanations and individual word meanings. The source skips from 5 to 7 in 7.18, crosses line boundaries at 7.19.38–43, and jumps from 13 to a half-verse numbered 15 in 7.40. See Bhimaratha in 7.25.25, the uncertain chariot in 7.26.32 and the fragment at 7.41.26. See also Keshava at 7.23.70, the names in 7.25.26–28, the extra negative in Abhimanyu’s oath at 7.35.27, the wordplay on Karna, the ear and the barbed arrow at 7.47.10 and 7.48.1, and the fragment at 7.48.37. Compare Jayadratha’s boon at 7.42.20–21 with 3.273.78–79, and the ranks of princes at 7.45.16 with 6.93.3 and 7.47.6.
 
+Drona Parva 7.50.1–7.90.37 adds 1,331 original English readings with explanations and individual word meanings. Notes mark the repetition at 7.51.3, the incomplete lines at 7.57.10 and 7.60.14, the gap at 7.69.5 and the difficult wording of Prithu’s answer at 7.69.18–19. Compare the offering at 7.81.2 with 7.79.3–4, Shiva’s renewed gift at 7.81.20–22 with 3.40.8 and 3.40.15, the report of Drona’s fall in 7.85.46 with 7.9.10, and the epithet at 7.90.13 with 1.146.22. The counts at 7.87.18 are uncertain.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

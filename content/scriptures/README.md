@@ -166,6 +166,8 @@ Shanti Parva 12.12.1–12.43.16 adds 1,290 original English readings, explanatio
 
 Shanti Parva 12.44.1–12.71.33 adds 1,282 original English readings, explanations and sets of individual word meanings. The notes retain the two salutations under 12.46.97, the gap in 12.56.20 and the uncertain second item paid to Manu in 12.66.23. At 12.67.25 the reader can compare the king’s protection with the power of punishment in 12.15.39.
 
+Shanti Parva 12.72.1–12.104.58 adds 1,266 original English readings, explanations and sets of individual word meanings. The notes compare 12.79.21 with 14.11.4 and 12.95.26 with 7.88.13. In 12.98 the gaps in the account of Sudeva’s ascent are retained, as are the differing descriptions of the place for offerings in 12.98.49 and 12.98.63. The parallel at 6.3.83–84 supports the reading of fifty warriors at 12.102.20. The advice to Kshemadarshin at 12.104.54 echoes the warning at 5.133.25–26.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

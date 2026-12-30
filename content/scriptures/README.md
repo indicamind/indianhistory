@@ -112,6 +112,8 @@ Virata Parva 4.27.1–4.57.68 preserves the two totals for Kichaka’s kinsmen (
 
 Virata Parva 4.58.1–4.78.54 completes all 3,499 passages of the fourth book. The notes keep the repeated imagery in 4.58, the two counts of shots at the horses in 4.58.70, the duplicate Varuna in 4.62.31 and the bracketed material in 4.63.39–45. The notes also identify the clipped speaker headings in 4.68.14–15 and the repeated complaint under different speakers in 4.70.19–20. The line labelled 36 at 4.75.35 follows 34. The list at 4.78.40–41 gives Yuyudhana and Satyaki separate places. Udyoga Parva 5.1.1–5.9.68 opens with the council after the wedding. The fragment at 5.1.12, the conflicting accounts of who challenged whom at dice, the repeated names in 5.4, the two descriptions of the size of Krishna’s army in 5.7 and the changing lists of birds in 5.9 remain visible. The source has not been renumbered.
 
+Udyoga Parva 5.10.1–5.41.12 follows Indra’s return, Sanjaya’s embassy and Vidura’s counsel to the appearance of Sanatsujata. The line at 5.16.33 stops in mid-speech and the source continues with number 35. The notes retain the incomplete thought at 5.29.26, the out-of-sequence 69 at reader 5.36.58, the half-verse breaks in 5.38.20–29, the gap in 5.39.76 and the unusual form of Sanatsujata’s name at 5.41.2. Reader and source references are preserved.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

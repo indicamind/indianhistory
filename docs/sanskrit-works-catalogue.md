@@ -48,9 +48,10 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Āraṇyaka Parva](/scriptures/mahabharata/364?lang=en) in English with individual word meanings, 3.1.1–3.315.29. Its 12,209 passages end with [the Pandavas preparing for their year in disguise](/scriptures/mahabharata/678?lang=en).
 - [x] Complete the [Virāṭa Parva](/scriptures/mahabharata/679?lang=en) in English with individual word meanings, 4.1.1–4.78.54. Its 3,499 passages end with [the marriage of Uttara and Abhimanyu](/scriptures/mahabharata/756?lang=en).
 - [x] Complete the [Udyoga Parva](/scriptures/mahabharata/757?lang=en) in English with individual word meanings, 5.1.1–5.196.35. Its 6,709 passages end with [the march of Yudhishthira’s forces](/scriptures/mahabharata/952?lang=en).
-- [x] Continue the Mahābhārata through [Bhīṣma Parva 115](/scriptures/mahabharata/1067?lang=en), 6.115.43, in English with individual word meanings.
-- [ ] **Resume at 6.116.1.** Chapter 1068 contains 80 passages.
-- [ ] Continue the original English translation through parvas 6–18. Publish each English batch after review and verification.
+- [x] Complete the [Bhīṣma Parva](/scriptures/mahabharata/953?lang=en) in English with individual word meanings, 6.1.1–6.122.44. Its 5,914 passages end with [instructions to feed Brahmins and give them good drinking water](/scriptures/mahabharata/1074?lang=en).
+- [x] Continue the Mahābhārata through [Droṇa Parva 17](/scriptures/mahabharata/1091?lang=en), 7.17.50, in English with individual word meanings.
+- [ ] **Resume at 7.18.1.** Chapter 1092 contains 33 passages.
+- [ ] Continue the original English translation through parvas 7–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
 - [ ] Check the edition boundaries and cross-link the Harivaṃśa supplement.
@@ -62,8 +63,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 3. Āraṇyaka | 315 | — | 3.1.1–3.315.29 |
 | 4. Virāṭa | 78 | — | 4.1.1–4.78.54 |
 | 5. Udyoga | 196 | — | 5.1.1–5.196.35 |
-| 6. Bhīṣma | 122 | — | 6.1.1–6.115.43 |
-| 7. Droṇa | 203 | — | Pending |
+| 6. Bhīṣma | 122 | — | 6.1.1–6.122.44 |
+| 7. Droṇa | 203 | — | 7.1.1–7.17.50 |
 | 8. Karṇa | 98 | 45, 78, 99 | Pending |
 | 9. Śalya | 65 | 11 | Pending |
 | 10. Sauptika | 18 | — | Pending |

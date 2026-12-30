@@ -146,6 +146,8 @@ Drona Parva 7.159.1–7.183.47 adds 1,316 original English readings with explana
 
 Drona Parva 7.184.1–7.203.158 adds 1,365 original English readings with explanations and individual word meanings. All 10,057 passages of the Drona Parva now have original English readings and passage-specific word meanings. The translated text includes the bracketed lines at 7.201.50–63, the unmatched opening bracket in the source at 7.201.88 and the marked passages at 7.202.100 and 7.203.85–93, 96–99 and 133–137. The notes compare 7.193.63 with 7.193.44–51 and 7.199.31 on Drona’s weapons, and 7.203.65 with 8.24.25 on the rulers of the gold and silver cities. The last reader entry, 7.203.158, carries source number 159.
 
+Karna Parva 8.1.1–8.27.47 adds 1,353 original English readings with explanations and individual word meanings. Both invocations at 8.1.1 and 8.1.39, the repeated lines at 8.7.22, and the gaps at 8.13.9 and 8.23.72 are retained. Compare 8.24.25 with 7.203.65 for the different assignments of the gold and silver cities.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

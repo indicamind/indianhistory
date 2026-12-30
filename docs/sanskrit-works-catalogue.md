@@ -50,7 +50,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Udyoga Parva](/scriptures/mahabharata/757?lang=en) in English with individual word meanings, 5.1.1–5.196.35. Its 6,709 passages end with [the march of Yudhishthira’s forces](/scriptures/mahabharata/952?lang=en).
 - [x] Complete the [Bhīṣma Parva](/scriptures/mahabharata/953?lang=en) in English with individual word meanings, 6.1.1–6.122.44. Its 5,914 passages end with [instructions to feed Brahmins and give them good drinking water](/scriptures/mahabharata/1074?lang=en).
 - [x] Complete the [Droṇa Parva](/scriptures/mahabharata/1075?lang=en) in English with individual word meanings, 7.1.1–7.203.158. Its 10,057 passages end with [Vyasa’s account of Shiva and the rewards of reading or hearing the book](/scriptures/mahabharata/1277?lang=en).
-- [ ] **Resume at 8.1.1.** Chapter 1278 contains 110 passages.
+- [x] Continue the Mahābhārata through [Karṇa Parva 27](/scriptures/mahabharata/1304?lang=en), 8.27.47, in English with individual word meanings.
+- [ ] **Resume at 8.28.1.** Chapter 1305 contains 35 passages.
 - [ ] Continue the original English translation through parvas 8–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [x] Check the two Gita editions verse by verse and [pair the chapters](#bhagavad-gita-in-the-two-readers).
@@ -65,7 +66,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 5. Udyoga | 196 | — | 5.1.1–5.196.35 |
 | 6. Bhīṣma | 122 | — | 6.1.1–6.122.44 |
 | 7. Droṇa | 203 | — | 7.1.1–7.203.158 |
-| 8. Karṇa | 98 | 45, 78, 99 | Pending |
+| 8. Karṇa | 98 | 45, 78, 99 | 8.1.1–8.27.47 |
 | 9. Śalya | 65 | 11 | Pending |
 | 10. Sauptika | 18 | — | Pending |
 | 11. Strī | 27 | — | Pending |

@@ -106,6 +106,8 @@ In 3.250.1–3.284.54, the opening bracket in 3.254.16 and the two accounts of e
 
 The complete Aranyaka Parva (3.1.1–3.315.29) contains 12,209 original English readings with notes and passage-specific word meanings. Its final section, 3.285.1–3.315.29, follows Markandeya’s telling of Rama’s return, Savitri’s recovery of Satyavan, Karna’s gift to Indra and the Yaksha’s questions. In this telling Lakshmana kills Kumbhakarna (3.288.19) and Sita calls on the gods to witness her fidelity (3.292). The notes preserve the names Manavi and Malavi for Savitri’s mother, the repeated attribution at 3.308.22, the identical statements at 3.314.83–84 and the affirmative wording at 3.314.113. The reading of the damaged word for years at 3.315.28 is marked as uncertain.
 
+Virata Parva 4.1.1–4.26.54 covers the choice of disguises, the concealing of the weapons, the hymn to Durga, service in Virata’s household and the death of Kichaka. The opening invocation counts as 4.1.1. The hymn in 4.8 and the list at 4.22.63–66 retain their source brackets. Reader 4.22.110 carries the source number 120, and the final two passages in 4.23 both carry 32. The notes compare the number of Kichakas in 4.21.14–15 with 4.27.60–62 and distinguish the names used in disguise, including Valala and Damagranthi.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

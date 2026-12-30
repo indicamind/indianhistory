@@ -46,7 +46,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 - [x] Complete the [Ādi Parva](/scriptures/mahabharata/1?lang=en) in English with individual word meanings, 1.1.1–1.260.21. Its 11,076 passages end with [Agni’s farewell to Krishna and Arjuna](/scriptures/mahabharata/260?lang=en).
 - [x] Complete the [Sabhā Parva](/scriptures/mahabharata/261?lang=en) in English with individual word meanings, 2.1.1–2.103.39. Its 4,364 passages end with [Dhritarashtra’s admission to Sanjaya](/scriptures/mahabharata/363?lang=en).
 - [x] Complete the [Āraṇyaka Parva](/scriptures/mahabharata/364?lang=en) in English with individual word meanings, 3.1.1–3.315.29. Its 12,209 passages end with [the Pandavas preparing for their year in disguise](/scriptures/mahabharata/678?lang=en).
-- [ ] **Resume at 4.1.1.** Chapter 679 contains 51 passages.
+- [x] Continue the Mahābhārata through [Virāṭa Parva 26](/scriptures/mahabharata/704?lang=en), 4.26.54, in English with individual word meanings.
+- [ ] **Resume at 4.27.1.** Chapter 705 contains 65 passages.
 - [ ] Continue the original English translation through parvas 4–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
@@ -56,7 +57,7 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 | 1. Ādi | 260 | — | 1.1.1–1.260.21 |
 | 2. Sabhā | 103 | — | 2.1.1–2.103.39 |
 | 3. Āraṇyaka | 315 | — | 3.1.1–3.315.29 |
-| 4. Virāṭa | 78 | — | Pending |
+| 4. Virāṭa | 78 | — | 4.1.1–4.26.54 |
 | 5. Udyoga | 196 | — | Pending |
 | 6. Bhīṣma | 122 | — | Pending |
 | 7. Droṇa | 203 | — | Pending |
